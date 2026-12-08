@@ -256012,5 +256012,351 @@
         "answer": "Fresh lemon adds bioavailable vitamin C and brightens the woody root aroma, while soaked sabja (basil) seeds add cooling mucilage fiber that extends summer hydration."
       }
     ]
+  },
+  "moringa-flowers": {
+    "id": "moringa-flowers",
+    "name": "Moringa Flowers (Murungai Poo)",
+    "category": "Vegetables",
+    "subCategory": "other-vegetables",
+    "botanicalName": "Moringa oleifera",
+    "originClimate": "South India, Deccan Tropics & Tropical Asia",
+    "badge": "Siddha Botanical Blossom",
+    "badgeType": "popular",
+    "views": "4.6k views",
+    "rating": 9.4,
+    "reviewCount": 135,
+    "image": "/vegetables/images/moringa-flowers.webp",
+    "description": "Delicate cream-white blossoms of the Miracle Drumstick Tree (Moringa oleifera), prized in South Indian kitchens and classical Siddha wellness as Murungai Poo; abundant in quercetin, kaempferol, vitamin C, potassium, and gentle digestive amino acids.",
+    "type": "Vegetables",
+    "origin": "South India, Deccan Tropics & Tropical Asia",
+    "calories": "38 kcal (per 100g)",
+    "bestFor": "Male & female reproductive vitality (Siddha), joint comfort, eye microcirculation, and cellular antioxidant defense",
+    "benefits": [
+      {
+        "id": "b1",
+        "title": "Quercetin & Kaempferol Flavonoids",
+        "description": "Supports healthy endothelial nitric oxide signaling, joint comfort, and cellular longevity."
+      },
+      {
+        "id": "b2",
+        "title": "Classical Siddha Vitality & Tonic Action",
+        "description": "Traditionally prepared as Murungai Poo Paal or ghee poriyal to nourish strength, immunity, and restful vitality."
+      },
+      {
+        "id": "b3",
+        "title": "55mg Vitamin C & Plant Amino Acids",
+        "description": "Delivers dense floral ascorbic acid alongside 3.2g protein and soluble fiber per 100g."
+      }
+    ],
+    "nutritionRings": [
+      {
+        "label": "Energy / Cal",
+        "amount": "38 kcal",
+        "percentage": 22,
+        "color": "text-amber-500 stroke-amber-500"
+      },
+      {
+        "label": "Carbs",
+        "amount": "5.8 g",
+        "percentage": 30,
+        "color": "text-sky-500 stroke-sky-500"
+      },
+      {
+        "label": "Protein",
+        "amount": "3.2 g",
+        "percentage": 28,
+        "color": "text-emerald-500 stroke-emerald-500"
+      },
+      {
+        "label": "Fat",
+        "amount": "0.4 g",
+        "percentage": 6,
+        "color": "text-rose-500 stroke-rose-500"
+      }
+    ],
+    "quickNutrients": [
+      {
+        "label": "Calories",
+        "value": "38 kcal"
+      },
+      {
+        "label": "Protein",
+        "value": "3.2 g"
+      },
+      {
+        "label": "Vitamin C",
+        "value": "55.0 mg"
+      },
+      {
+        "label": "Potassium",
+        "value": "280 mg"
+      }
+    ],
+    "bestTime": {
+      "morning": "Enjoy Murungai Poo Poriyal or rasam with warm midday lunch for smooth digestion.",
+      "evening": "Enjoy warm spiced Murungai Poo milk tonic (Murungai Poo Paal) 1–2 hours after dinner."
+    },
+    "healthScore": {
+      "overall": 9.4,
+      "ratingText": "Verified Clinical & Nutritional Profile",
+      "breakdown": {
+        "heart": 93,
+        "brain": 92,
+        "energy": 95,
+        "immunity": 96,
+        "skin": 94
+      }
+    },
+    "howToEat": {
+      "title": "Best Ways to Prepare Moringa Flowers (Murungai Poo)",
+      "tips": [
+        "Lightly sauté cleaned Murungai Poo in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Murungai Poo Poriyal).",
+        "Traditional Siddha Milk Tonic: simmer a handful of fresh moringa flowers gently in milk with cracked pepper, turmeric, and palm jaggery."
+      ]
+    },
+    "cautions": [
+      "Always rinse gently and remove woody stems/stalks before cooking; avoid eating large quantities completely raw.",
+      "Pregnant women should stick strictly to normal small culinary portions and avoid concentrated medicinal moringa flower or root extracts."
+    ],
+    "selectionTips": [
+      "Choose fresh, fragrant, creamy ivory-white intact blossoms without dark browning, damp wilt, or tiny insects."
+    ],
+    "comparison": {
+      "target": {
+        "id": "moringa-flowers",
+        "name": "Moringa Flowers (Murungai Poo)",
+        "serving": "Per 100g",
+        "image": "/vegetables/images/moringa-flowers.webp",
+        "calories": 38,
+        "protein": "3.2 g",
+        "fiber": "2.8 g",
+        "omega3": "Low",
+        "bestFor": "Male & female reproductive vitality (Siddha), joint comfort, eye microcirculation, and cellular antioxidant defense"
+      },
+      "competitor": {
+        "id": "cauliflower",
+        "name": "Cauliflower",
+        "serving": "Per 100g",
+        "image": "/vegetables/images/cauliflower.webp",
+        "calories": 25,
+        "protein": "1.9 g",
+        "fiber": "2.0 g",
+        "omega3": "Low",
+        "bestFor": "Cruciferous sulforaphane & low-carb culinary swap"
+      }
+    },
+    "recipes": [
+      {
+        "id": "recipe-moringa-flowers-1",
+        "title": "Traditional South Indian Murungai Poo Poriyal",
+        "time": "15 mins",
+        "servings": "2 servings",
+        "difficulty": "Easy",
+        "image": "/vegetables/images/moringa-flowers.webp"
+      }
+    ],
+    "similarFoods": [
+      {
+        "id": "drumstick",
+        "name": "Drumstick / Moringa Pods",
+        "rating": 9.3,
+        "image": "/vegetables/images/drumstick.webp"
+      },
+      {
+        "id": "banana-flower",
+        "name": "Banana Flower",
+        "rating": 8.8,
+        "image": "/vegetables/images/banana-flower.webp"
+      },
+      {
+        "id": "moringa-leaves",
+        "name": "Moringa Leaves",
+        "rating": 9.7,
+        "image": "/greens/images/moringa-leaves.webp"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do you clean Murungai Poo before cooking?",
+        "answer": "Pick out thick green twigs and bruised buds, shake gently to loosen tiny ants/petals, rinse quickly in a colander of clean water, and drain before sautéing."
+      },
+      {
+        "question": "Can Moringa Flowers be shade-dried for later use?",
+        "answer": "Yes — clean fresh Murungai Poo blossoms and shade-dry them indoors on a cotton cloth for 2–3 days until crisp, then store in an airtight glass jar for herbal teas and milk decoctions."
+      }
+    ]
+  },
+  "veg-moringa-flowers": {
+    "id": "moringa-flowers",
+    "name": "Moringa Flowers (Murungai Poo)",
+    "category": "Vegetables",
+    "subCategory": "other-vegetables",
+    "botanicalName": "Moringa oleifera",
+    "originClimate": "South India, Deccan Tropics & Tropical Asia",
+    "badge": "Siddha Botanical Blossom",
+    "badgeType": "popular",
+    "views": "4.6k views",
+    "rating": 9.4,
+    "reviewCount": 135,
+    "image": "/vegetables/images/moringa-flowers.webp",
+    "description": "Delicate cream-white blossoms of the Miracle Drumstick Tree (Moringa oleifera), prized in South Indian kitchens and classical Siddha wellness as Murungai Poo; abundant in quercetin, kaempferol, vitamin C, potassium, and gentle digestive amino acids.",
+    "type": "Vegetables",
+    "origin": "South India, Deccan Tropics & Tropical Asia",
+    "calories": "38 kcal (per 100g)",
+    "bestFor": "Male & female reproductive vitality (Siddha), joint comfort, eye microcirculation, and cellular antioxidant defense",
+    "benefits": [
+      {
+        "id": "b1",
+        "title": "Quercetin & Kaempferol Flavonoids",
+        "description": "Supports healthy endothelial nitric oxide signaling, joint comfort, and cellular longevity."
+      },
+      {
+        "id": "b2",
+        "title": "Classical Siddha Vitality & Tonic Action",
+        "description": "Traditionally prepared as Murungai Poo Paal or ghee poriyal to nourish strength, immunity, and restful vitality."
+      },
+      {
+        "id": "b3",
+        "title": "55mg Vitamin C & Plant Amino Acids",
+        "description": "Delivers dense floral ascorbic acid alongside 3.2g protein and soluble fiber per 100g."
+      }
+    ],
+    "nutritionRings": [
+      {
+        "label": "Energy / Cal",
+        "amount": "38 kcal",
+        "percentage": 22,
+        "color": "text-amber-500 stroke-amber-500"
+      },
+      {
+        "label": "Carbs",
+        "amount": "5.8 g",
+        "percentage": 30,
+        "color": "text-sky-500 stroke-sky-500"
+      },
+      {
+        "label": "Protein",
+        "amount": "3.2 g",
+        "percentage": 28,
+        "color": "text-emerald-500 stroke-emerald-500"
+      },
+      {
+        "label": "Fat",
+        "amount": "0.4 g",
+        "percentage": 6,
+        "color": "text-rose-500 stroke-rose-500"
+      }
+    ],
+    "quickNutrients": [
+      {
+        "label": "Calories",
+        "value": "38 kcal"
+      },
+      {
+        "label": "Protein",
+        "value": "3.2 g"
+      },
+      {
+        "label": "Vitamin C",
+        "value": "55.0 mg"
+      },
+      {
+        "label": "Potassium",
+        "value": "280 mg"
+      }
+    ],
+    "bestTime": {
+      "morning": "Enjoy Murungai Poo Poriyal or rasam with warm midday lunch for smooth digestion.",
+      "evening": "Enjoy warm spiced Murungai Poo milk tonic (Murungai Poo Paal) 1–2 hours after dinner."
+    },
+    "healthScore": {
+      "overall": 9.4,
+      "ratingText": "Verified Clinical & Nutritional Profile",
+      "breakdown": {
+        "heart": 93,
+        "brain": 92,
+        "energy": 95,
+        "immunity": 96,
+        "skin": 94
+      }
+    },
+    "howToEat": {
+      "title": "Best Ways to Prepare Moringa Flowers (Murungai Poo)",
+      "tips": [
+        "Lightly sauté cleaned Murungai Poo in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Murungai Poo Poriyal).",
+        "Traditional Siddha Milk Tonic: simmer a handful of fresh moringa flowers gently in milk with cracked pepper, turmeric, and palm jaggery."
+      ]
+    },
+    "cautions": [
+      "Always rinse gently and remove woody stems/stalks before cooking; avoid eating large quantities completely raw.",
+      "Pregnant women should stick strictly to normal small culinary portions and avoid concentrated medicinal moringa flower or root extracts."
+    ],
+    "selectionTips": [
+      "Choose fresh, fragrant, creamy ivory-white intact blossoms without dark browning, damp wilt, or tiny insects."
+    ],
+    "comparison": {
+      "target": {
+        "id": "moringa-flowers",
+        "name": "Moringa Flowers (Murungai Poo)",
+        "serving": "Per 100g",
+        "image": "/vegetables/images/moringa-flowers.webp",
+        "calories": 38,
+        "protein": "3.2 g",
+        "fiber": "2.8 g",
+        "omega3": "Low",
+        "bestFor": "Male & female reproductive vitality (Siddha), joint comfort, eye microcirculation, and cellular antioxidant defense"
+      },
+      "competitor": {
+        "id": "cauliflower",
+        "name": "Cauliflower",
+        "serving": "Per 100g",
+        "image": "/vegetables/images/cauliflower.webp",
+        "calories": 25,
+        "protein": "1.9 g",
+        "fiber": "2.0 g",
+        "omega3": "Low",
+        "bestFor": "Cruciferous sulforaphane & low-carb culinary swap"
+      }
+    },
+    "recipes": [
+      {
+        "id": "recipe-moringa-flowers-1",
+        "title": "Traditional South Indian Murungai Poo Poriyal",
+        "time": "15 mins",
+        "servings": "2 servings",
+        "difficulty": "Easy",
+        "image": "/vegetables/images/moringa-flowers.webp"
+      }
+    ],
+    "similarFoods": [
+      {
+        "id": "drumstick",
+        "name": "Drumstick / Moringa Pods",
+        "rating": 9.3,
+        "image": "/vegetables/images/drumstick.webp"
+      },
+      {
+        "id": "banana-flower",
+        "name": "Banana Flower",
+        "rating": 8.8,
+        "image": "/vegetables/images/banana-flower.webp"
+      },
+      {
+        "id": "moringa-leaves",
+        "name": "Moringa Leaves",
+        "rating": 9.7,
+        "image": "/greens/images/moringa-leaves.webp"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do you clean Murungai Poo before cooking?",
+        "answer": "Pick out thick green twigs and bruised buds, shake gently to loosen tiny ants/petals, rinse quickly in a colander of clean water, and drain before sautéing."
+      },
+      {
+        "question": "Can Moringa Flowers be shade-dried for later use?",
+        "answer": "Yes — clean fresh Murungai Poo blossoms and shade-dry them indoors on a cotton cloth for 2–3 days until crisp, then store in an airtight glass jar for herbal teas and milk decoctions."
+      }
+    ]
   }
 }

@@ -4780,6 +4780,63 @@
       "sources": [],
       "published": true,
       "image": "/vegetables/images/sugarcane.webp"
+    },
+    {
+      "id": "moringa-flowers",
+      "name": "Moringa Flowers (Murungai Poo)",
+      "slug": "moringa-flowers",
+      "category": "Other vegetables",
+      "botanicalName": "Moringa oleifera",
+      "commonNames": [
+        "Murungai Poo",
+        "Drumstick Flowers",
+        "Moringa Blossoms",
+        "Sahjan Phool",
+        "Nugge Hoovu"
+      ],
+      "description": "Delicate cream-white blossoms of the Miracle Drumstick Tree (Moringa oleifera), prized in South Indian kitchens and classical Siddha wellness as Murungai Poo; abundant in quercetin, kaempferol, vitamin C, potassium, and gentle digestive amino acids.",
+      "nutrition": {
+        "basis": "per 100 g edible fresh flowers, raw",
+        "calories_kcal": 38,
+        "carbohydrates_g": 5.8,
+        "fiber_g": 2.8,
+        "protein_g": 3.2,
+        "fat_g": 0.4,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 55.0,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [
+        "Quercetin & Kaempferol Flavonoids: Supports healthy endothelial nitric oxide signaling, joint comfort, and cellular longevity.",
+        "Classical Siddha Vitality & Tonic Action: Traditionally prepared as Murungai Poo Paal or ghee poriyal to nourish strength, immunity, and restful vitality.",
+        "55mg Vitamin C & Plant Amino Acids: Delivers dense floral ascorbic acid alongside 3.2g protein and soluble fiber per 100g."
+      ],
+      "cautions": [
+        "Always rinse gently and remove woody stems/stalks before cooking; avoid eating large quantities completely raw.",
+        "Pregnant women should stick strictly to normal small culinary portions and avoid concentrated medicinal moringa flower or root extracts."
+      ],
+      "servingSuggestions": [
+        "Lightly sauté cleaned Murungai Poo in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Murungai Poo Poriyal).",
+        "Traditional Siddha Milk Tonic: simmer a handful of fresh moringa flowers gently in milk with cracked pepper, turmeric, and palm jaggery."
+      ],
+      "selectionTips": "Choose fresh, fragrant, creamy ivory-white intact blossoms without dark browning, damp wilt, or tiny insects.",
+      "storageTips": "Keep unwashed flowers loosely wrapped in dry paper towels inside a ventilated container in the crisper for 1–2 days, or shade-dry crisp for long-term jar storage.",
+      "season": "Year-round (Peaks Spring & Late Summer)",
+      "images": {
+        "thumbnail": "/vegetables/images/moringa-flowers.webp",
+        "hero": "/vegetables/images/moringa-flowers.webp"
+      },
+      "seo": {
+        "title": "Moringa Flowers (Murungai Poo) nutrition, benefits and health information",
+        "description": "Verified nutrition, calories, Siddha benefits, cooking tips and storage guide for Moringa Flowers (Murungai Poo).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (ICMR-NIN)",
+        "USDA FoodData Central (Moringa reference)"
+      ],
+      "published": true,
+      "image": "/vegetables/images/moringa-flowers.webp"
     }
   ]
 }

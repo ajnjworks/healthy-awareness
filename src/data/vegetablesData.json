@@ -4594,6 +4594,57 @@
       },
       "calories_kcal": 74,
       "calories": 74
+    },
+    {
+      "id": "moringa-flowers",
+      "name": "Moringa Flowers (Murungai Poo)",
+      "score": 9.4,
+      "subtitle": "Delicate ivory-cream South Indian Murungai Poo blossoms rich in quercetin, calcium, vitamin C, and Siddha vitality polyphenols",
+      "category": "other-vegetables",
+      "botanicalName": "Moringa oleifera",
+      "originClimate": "South India, Deccan Tropics & Tropical Asia",
+      "nutrients": [
+        {
+          "label": "Vit C: 55.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.8g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Cal: 38 kcal",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/moringa-flowers.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "energy",
+          "name": "Natural Vitality"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible fresh flowers, raw",
+        "calories_kcal": 38,
+        "carbohydrates_g": 5.8,
+        "fiber_g": 2.8,
+        "protein_g": 3.2,
+        "fat_g": 0.4,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 55.0,
+        "potassium_mg": 280
+      },
+      "calories_kcal": 38,
+      "calories": 38
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "searchQuery": "fruits",
-  "totalResults": 648,
+  "totalResults": 649,
   "hero": {
     "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80"
   },
@@ -8,7 +8,7 @@
     {
       "id": "all",
       "label": "All Categories",
-      "count": 648
+      "count": 649
     },
     {
       "id": "fruits",
@@ -18,7 +18,7 @@
     {
       "id": "vegetables",
       "label": "Vegetables",
-      "count": 98
+      "count": 99
     },
     {
       "id": "groceries",
@@ -18887,6 +18887,36 @@
         "Cal: 18 kcal",
         "Vit C: 6.5mg",
         "Potassium: 95mg"
+      ],
+      "tags": []
+    },
+    {
+      "id": "moringa-flowers",
+      "name": "Moringa Flowers (Murungai Poo)",
+      "subtitle": "Delicate ivory-cream South Indian Murungai Poo blossoms rich in quercetin, calcium, vitamin C, and Siddha vitality polyphenols",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "energy",
+        "digestion"
+      ],
+      "foodType": "fresh",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf",
+        "keto"
+      ],
+      "image": "/vegetables/images/moringa-flowers.webp",
+      "actionText": "View Details",
+      "botanicalName": "Moringa oleifera",
+      "nutrients": [
+        "Vit C: 55.0mg",
+        "Fiber: 2.8g",
+        "Cal: 38 kcal"
       ],
       "tags": []
     }
