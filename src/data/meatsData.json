@@ -2548,19 +2548,15 @@
     {
       "id": "bacon",
       "name": "Pork Bacon (Streaky Bacon)",
-      "score": 9.0,
-      "subtitle": "Cured and smoked pork belly cut into crispy rashers, delivering legendary savory richness to morning breakfasts and savories.",
+      "score": 3.0,
+      "subtitle": "Nitrite-cured & smoked pork belly — WHO Group 1 processed meat risk with high sodium and saturated fat",
       "category": "Pork Cuts",
       "originClimate": "Artisanal Smokehouse & Farm",
-      "badge": "Savory Crisp Slices",
-      "badgeType": "popular",
+      "badge": "Processed Meat · High Risk",
+      "badgeType": "danger",
       "views": "27.5k views",
       "image": "/meats/images/bacon.webp",
-      "benefits": [
-        "energy",
-        "satiety",
-        "flavor"
-      ],
+      "benefits": [],
       "nutrients": [
         {
           "label": "Protein: 14g",
@@ -2581,19 +2577,15 @@
     {
       "id": "ham",
       "name": "Ham (Prosciutto / Cured Leg)",
-      "score": 9.4,
-      "subtitle": "Whole dry-cured hind leg sliced paper-thin, embodying centuries of artisanal Mediterranean charcuterie craft.",
+      "score": 3.5,
+      "subtitle": "Salt- and nitrite-cured pork leg — very high sodium load & processed meat nitrosamine risk",
       "category": "Pork Cuts",
       "originClimate": "Artisanal Curing Cellars",
-      "badge": "Artisanal Charcuterie",
-      "badgeType": "top-rated",
+      "badge": "Cured Meat · Limit",
+      "badgeType": "danger",
       "views": "21.2k views",
       "image": "/meats/images/ham.webp",
-      "benefits": [
-        "muscle",
-        "energy",
-        "metabolism"
-      ],
+      "benefits": [],
       "nutrients": [
         {
           "label": "Protein: 21g",
@@ -2614,19 +2606,15 @@
     {
       "id": "pork-sausage",
       "name": "Pork Sausage (Bratwurst)",
-      "score": 9.1,
-      "subtitle": "Freshly seasoned minced pork stuffed into natural casings, seared on griddles for hearty rustic satisfaction.",
+      "score": 3.2,
+      "subtitle": "Processed ground pork with curing salts & high sodium — increases cardiovascular & metabolic strain",
       "category": "Pork Cuts",
       "originClimate": "Traditional Farmstead Butchery",
-      "badge": "Seasoned Farmhouse Link",
-      "badgeType": "popular",
+      "badge": "Processed Meat · Limit",
+      "badgeType": "danger",
       "views": "18.3k views",
       "image": "/meats/images/pork-sausage.webp",
-      "benefits": [
-        "energy",
-        "muscle",
-        "satiety"
-      ],
+      "benefits": [],
       "nutrients": [
         {
           "label": "Protein: 15g",

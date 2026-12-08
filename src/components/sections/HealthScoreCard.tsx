@@ -21,9 +21,50 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
         : score.overall
       : 8.5;
 
+  const isDanger = overallNum < 6;
+  const isModerate = overallNum >= 6 && overallNum < 8;
+
   const ratingText =
     score?.ratingText ||
-    (overallNum >= 9 ? 'Exceptional' : overallNum >= 8 ? 'Excellent' : 'Good');
+    (overallNum >= 9
+      ? 'Exceptional'
+      : overallNum >= 8
+      ? 'Excellent'
+      : overallNum >= 6
+      ? 'Moderate / Limit'
+      : 'Limit / Avoid');
+
+  const starCount = Math.max(1, Math.min(5, Math.round(overallNum / 2)));
+
+  const boxStyle = isDanger
+    ? 'bg-rose-50 dark:bg-rose-950/50 border-rose-200 dark:border-rose-800/80'
+    : isModerate
+    ? 'bg-amber-50 dark:bg-amber-950/50 border-amber-200 dark:border-amber-800/80'
+    : 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-200 dark:border-emerald-800/80';
+
+  const circleBorder = isDanger
+    ? 'border-rose-500'
+    : isModerate
+    ? 'border-amber-500'
+    : 'border-emerald-500';
+
+  const numColor = isDanger
+    ? 'text-rose-600 dark:text-rose-400'
+    : isModerate
+    ? 'text-amber-600 dark:text-amber-400'
+    : 'text-emerald-600 dark:text-emerald-400';
+
+  const labelColor = isDanger
+    ? 'text-rose-700 dark:text-rose-300'
+    : isModerate
+    ? 'text-amber-700 dark:text-amber-300'
+    : 'text-emerald-700 dark:text-emerald-300';
+
+  const barColor = isDanger
+    ? 'bg-rose-500'
+    : isModerate
+    ? 'bg-amber-500'
+    : 'bg-emerald-500';
 
   // Breakdown entries: support dynamic categories (e.g. muscle, blood, bone for meats, brain/eye for eggs, heart/skin for fruits)
   const breakdown = score?.breakdown || {};
@@ -41,25 +82,40 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
   const itemsToRender = breakdownEntries.length > 0 ? breakdownEntries : defaultEntries;
 
   return (
-    <section className="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-3 w-full h-full flex flex-col">
+    <section
+      className={`bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border shadow-sm space-y-3 w-full h-full flex flex-col ${
+        isDanger
+          ? 'border-rose-300 dark:border-rose-800/80'
+          : 'border-slate-200/90 dark:border-slate-800'
+      }`}
+    >
       <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
         {i18n.healthScore.title}
       </h3>
 
       <div className="flex items-center gap-4">
         {/* Overall Score Circle Badge */}
-        <div className="flex flex-col items-center justify-center p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/80 min-w-28 text-center space-y-1">
-          <div className="w-16 h-16 rounded-full border-4 border-emerald-500 flex items-center justify-center bg-white dark:bg-slate-900 shadow-inner">
-            <span className="text-2xl font-black text-emerald-600 dark:text-emerald-400">
+        <div className={`flex flex-col items-center justify-center p-3 rounded-2xl border min-w-28 text-center space-y-1 ${boxStyle}`}>
+          <div className={`w-16 h-16 rounded-full border-4 flex items-center justify-center bg-white dark:bg-slate-900 shadow-inner ${circleBorder}`}>
+            <span className={`text-2xl font-black ${numColor}`}>
               {overallNum.toFixed(1)}
             </span>
           </div>
-          <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300">
+          <span className={`text-xs font-bold ${labelColor}`}>
             {ratingText}
           </span>
-          <div className="flex items-center gap-0.5 text-amber-400">
+          <div className="flex items-center gap-0.5">
             {[...Array(5)].map((_, i) => (
-              <Star key={i} className="w-3 h-3 fill-amber-400" />
+              <Star
+                key={i}
+                className={`w-3 h-3 ${
+                  i < starCount
+                    ? isDanger
+                      ? 'fill-rose-500 text-rose-500'
+                      : 'fill-amber-400 text-amber-400'
+                    : 'fill-slate-200 text-slate-300 dark:fill-slate-700 dark:text-slate-600'
+                }`}
+              />
             ))}
           </div>
         </div>
@@ -76,7 +132,7 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
                 label={label}
                 value={numVal}
                 max={10}
-                color="bg-emerald-500"
+                color={barColor}
               />
             );
           })}

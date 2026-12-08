@@ -30,13 +30,13 @@
     {
       "id": "white-rice",
       "name": "White Rice",
-      "score": 8.9,
-      "subtitle": "Milled rice is a widely consumed staple grain.",
+      "score": 7.2,
+      "subtitle": "Gentle polished rice stripped of bran/germ — pair with dal, vegetables & healthy fats or cool for resistant starch",
       "category": "Heirloom & Traditional Rices",
       "botanicalName": "Oryza sativa",
       "originClimate": "Cultivated & Prepared Globally",
-      "badge": "Staple Grain",
-      "badgeType": "popular",
+      "badge": "Polished Grain · Pair With Fiber",
+      "badgeType": "warning",
       "views": "13.3k views",
       "image": "/grains-cereals/images/white-rice.webp",
       "benefits": [
@@ -162,19 +162,16 @@
     {
       "id": "refined-wheat-flour",
       "name": "Refined Wheat Flour",
-      "score": 9.6,
-      "subtitle": "Finely milled refined wheat flour.",
+      "score": 2.5,
+      "subtitle": "Stripped white wheat starch lacking bran & germ — causes fast glucose spikes and low satiety",
       "category": "Ancient Heritage Wheats",
       "botanicalName": "Triticum aestivum",
       "originClimate": "Cultivated & Prepared Globally",
-      "badge": "Staple Grain",
-      "badgeType": "popular",
+      "badge": "Refined Flour · Limit Strictly",
+      "badgeType": "danger",
       "views": "10.3k views",
       "image": "/grains-cereals/images/refined-wheat-flour.webp",
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
+      "benefits": [],
       "nutrients": [
         {
           "label": "Cal: 364 kcal",

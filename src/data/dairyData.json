@@ -854,12 +854,12 @@
     {
       "id": "butter",
       "name": "Table Butter (Salted)",
-      "subtitle": "Classic creamery butter churned from fresh cream with a pinch of salt for baking, spreading, and pan-roasting.",
+      "subtitle": "Salted table butter (~80% dairy fat) — keep portions small or upgrade to Grass-Fed Butter / A2 Ghee",
       "category": "Traditional Creams & Butters",
-      "score": 8.9,
+      "score": 6.8,
       "image": "/dairy/images/butter.webp",
-      "badge": "Classic Culinary Spread",
-      "badgeType": "popular",
+      "badge": "Moderate Saturated Fat & Salt",
+      "badgeType": "warning",
       "benefits": [
         "energy",
         "flavor",

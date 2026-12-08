@@ -1,6 +1,6 @@
 {
   "searchQuery": "fruits",
-  "totalResults": 649,
+  "totalResults": 632,
   "hero": {
     "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80"
   },
@@ -8,7 +8,7 @@
     {
       "id": "all",
       "label": "All Categories",
-      "count": 649
+      "count": 632
     },
     {
       "id": "fruits",
@@ -23,7 +23,7 @@
     {
       "id": "groceries",
       "label": "Groceries & Pantry",
-      "count": 85
+      "count": 84
     },
     {
       "id": "nuts-seeds",
@@ -51,11 +51,6 @@
       "count": 4
     },
     {
-      "id": "bakery",
-      "label": "Bakery & Breads",
-      "count": 5
-    },
-    {
       "id": "beverages",
       "label": "Beverages & Drinks",
       "count": 107
@@ -69,11 +64,6 @@
       "id": "grains-cereals",
       "label": "Grains & Cereals",
       "count": 11
-    },
-    {
-      "id": "breakfast",
-      "label": "Breakfast Foods",
-      "count": 5
     },
     {
       "id": "dairy",
@@ -94,11 +84,6 @@
       "id": "millets",
       "label": "Ancient Millets",
       "count": 8
-    },
-    {
-      "id": "snacks",
-      "label": "Snacks & Packaged Foods",
-      "count": 6
     },
     {
       "id": "spices",
@@ -4413,11 +4398,11 @@
     {
       "id": "white-rice",
       "name": "White Rice",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
+      "subtitle": "Gentle polished rice stripped of bran/germ — pair with dal, vegetables & healthy fats or cool for resistant starch",
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.7,
+      "score": 7.2,
       "benefits": [
         "energy",
         "heart"
@@ -5277,15 +5262,12 @@
     {
       "id": "maida",
       "name": "Refined Wheat Flour / Maida",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
+      "subtitle": "Bleached wheat endosperm stripped of ~80% fiber & vitamins — fast glycemic spikes and sluggish digestion",
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.1,
-      "benefits": [
-        "energy",
-        "heart"
-      ],
+      "score": 2.5,
+      "benefits": [],
       "foodType": "organic",
       "dietTypes": [
         "veg",
@@ -5601,15 +5583,12 @@
     {
       "id": "canola-oil",
       "name": "Canola / Rapeseed Oil",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
+      "subtitle": "Solvent-refined industrial seed oil — high-heat processing degrades stability & oxidizes during frying",
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.1,
-      "benefits": [
-        "energy",
-        "heart"
-      ],
+      "score": 4.5,
+      "benefits": [],
       "foodType": "organic",
       "dietTypes": [
         "veg",
@@ -5655,11 +5634,11 @@
     {
       "id": "butter",
       "name": "Butter",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
+      "subtitle": "Salted table butter (~80% dairy fat) — keep portions small or upgrade to Grass-Fed Butter / A2 Ghee",
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.9,
+      "score": 6.8,
       "benefits": [
         "energy",
         "heart"
@@ -5682,15 +5661,12 @@
     {
       "id": "white-sugar",
       "name": "White Sugar",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
-      "category": "GROCERIES & PANTRY",
-      "categoryId": "groceries",
+      "subtitle": "Pure empty-calorie refined sucrose — spikes blood sugar & promotes fatty liver with zero fiber or nutrients",
+      "category": "SWEETENERS & SUGARS",
+      "categoryId": "sweeteners",
       "type": "food",
-      "score": 9.4,
-      "benefits": [
-        "energy",
-        "heart"
-      ],
+      "score": 2.0,
+      "benefits": [],
       "foodType": "organic",
       "dietTypes": [
         "veg",
@@ -5844,15 +5820,12 @@
     {
       "id": "iodized-salt",
       "name": "Iodized Salt",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
+      "subtitle": "Bleached ~99% refined NaCl with anti-caking additives — easy sodium overload stresses blood pressure",
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.8,
-      "benefits": [
-        "energy",
-        "heart"
-      ],
+      "score": 5.0,
+      "benefits": [],
       "foodType": "organic",
       "dietTypes": [
         "veg",
@@ -11672,34 +11645,6 @@
       "tags": []
     },
     {
-      "id": "white-sugar",
-      "name": "White Sugar",
-      "subtitle": "Refined sucrose used as a sweetener.",
-      "category": "SWEETENERS & SUGARS",
-      "categoryId": "sweeteners",
-      "type": "food",
-      "score": 9.2,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/groceries/images/white-sugar.webp",
-      "actionText": "View Details",
-      "botanicalName": "Saccharum officinarum",
-      "nutrients": [
-        "Cal: 387 kcal",
-        "Sugars: 100g",
-        "Sweetener"
-      ],
-      "tags": []
-    },
-    {
       "id": "jaggery",
       "name": "Jaggery",
       "subtitle": "Traditional concentrated cane or palm sweetener.",
@@ -11780,141 +11725,6 @@
         "Cal: 375 kcal",
         "Sugars: 87g",
         "Sweetener"
-      ],
-      "tags": []
-    },
-    {
-      "id": "whole-wheat-bread",
-      "name": "Whole Wheat Bread",
-      "subtitle": "Bread made primarily with whole-wheat flour.",
-      "category": "BAKERY & BREADS",
-      "categoryId": "bakery",
-      "type": "food",
-      "score": 9,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan"
-      ],
-      "image": "/bakery/images/whole-wheat-bread.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Cal: 247 kcal",
-        "Fiber: 6g",
-        "Protein: 13g"
-      ],
-      "tags": []
-    },
-    {
-      "id": "white-bread",
-      "name": "White Bread",
-      "subtitle": "Bread made primarily from refined wheat flour.",
-      "category": "BAKERY & BREADS",
-      "categoryId": "bakery",
-      "type": "food",
-      "score": 9.2,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan"
-      ],
-      "image": "/bakery/images/white-bread.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Cal: 266 kcal",
-        "Fiber: 2.7g",
-        "Protein: 7.6g"
-      ],
-      "tags": []
-    },
-    {
-      "id": "multigrain-bread",
-      "name": "Multigrain Bread",
-      "subtitle": "Bread made with two or more grain ingredients; composition varies by product.",
-      "category": "BAKERY & BREADS",
-      "categoryId": "bakery",
-      "type": "food",
-      "score": 9.7,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan"
-      ],
-      "image": "/bakery/images/multigrain-bread.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Cal: 250 kcal",
-        "Fiber: 6g",
-        "Protein: 11g"
-      ],
-      "tags": []
-    },
-    {
-      "id": "chapati",
-      "name": "Chapati",
-      "subtitle": "Flatbread commonly made from whole-wheat atta.",
-      "category": "BAKERY & BREADS",
-      "categoryId": "bakery",
-      "type": "food",
-      "score": 9,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan"
-      ],
-      "image": "/bakery/images/chapati.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Cal: 297 kcal",
-        "Fiber: 9g",
-        "Protein: 11g"
-      ],
-      "tags": []
-    },
-    {
-      "id": "pav-bread",
-      "name": "Pav Bread",
-      "subtitle": "Soft wheat bread roll commonly used in Indian meals.",
-      "category": "BAKERY & BREADS",
-      "categoryId": "bakery",
-      "type": "food",
-      "score": 9.6,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan"
-      ],
-      "image": "/bakery/images/pav-bread.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Cal: 270 kcal",
-        "Fiber: 2.5g",
-        "Protein: 8.5g"
       ],
       "tags": []
     },
@@ -12240,11 +12050,11 @@
     {
       "id": "white-rice",
       "name": "White Rice",
-      "subtitle": "Milled rice is a widely consumed staple grain.",
+      "subtitle": "Gentle polished rice stripped of bran/germ — pair with dal, vegetables & healthy fats or cool for resistant starch",
       "category": "GRAINS & CEREALS",
       "categoryId": "grains-cereals",
       "type": "food",
-      "score": 8.9,
+      "score": 7.2,
       "benefits": [
         "energy",
         "digestion"
@@ -12352,15 +12162,12 @@
     {
       "id": "refined-wheat-flour",
       "name": "Refined Wheat Flour",
-      "subtitle": "Finely milled refined wheat flour.",
+      "subtitle": "Stripped white wheat starch lacking bran & germ — causes fast glucose spikes and low satiety",
       "category": "GRAINS & CEREALS",
       "categoryId": "grains-cereals",
       "type": "food",
-      "score": 9.6,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
+      "score": 2.5,
+      "benefits": [],
       "foodType": "organic",
       "dietTypes": [
         "veg",
@@ -12544,166 +12351,6 @@
         "Protein: 7.4g"
       ],
       "tags": []
-    },
-    {
-      "id": "idli",
-      "name": "Idli",
-      "subtitle": "Steamed fermented rice-and-urad batter cakes.",
-      "category": "BREAKFAST FOODS",
-      "categoryId": "breakfast",
-      "type": "food",
-      "score": 9.1,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "fresh",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/breakfast/images/idli.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Protein",
-        "Carbs",
-        "Fiber"
-      ],
-      "tags": [
-        "Breakfast Foods",
-        "Fermented Steamed & Crepes"
-      ]
-    },
-    {
-      "id": "plain-dosa",
-      "name": "Plain Dosa",
-      "subtitle": "Thin fermented crepe made mainly from rice and urad dal.",
-      "category": "BREAKFAST FOODS",
-      "categoryId": "breakfast",
-      "type": "food",
-      "score": 8.9,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "fresh",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/breakfast/images/plain-dosa.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Protein",
-        "Carbs",
-        "Fiber"
-      ],
-      "tags": [
-        "Breakfast Foods",
-        "Fermented Steamed & Crepes"
-      ]
-    },
-    {
-      "id": "vegetable-upma",
-      "name": "Vegetable Upma",
-      "subtitle": "Savoury semolina-based breakfast dish, often prepared with vegetables.",
-      "category": "BREAKFAST FOODS",
-      "categoryId": "breakfast",
-      "type": "food",
-      "score": 9.1,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "fresh",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/breakfast/images/vegetable-upma.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Protein",
-        "Carbs",
-        "Fiber"
-      ],
-      "tags": [
-        "Breakfast Foods",
-        "Savoury Flakes & Semolina"
-      ]
-    },
-    {
-      "id": "vegetable-poha",
-      "name": "Vegetable Poha",
-      "subtitle": "Flattened rice cooked with vegetables and seasonings.",
-      "category": "BREAKFAST FOODS",
-      "categoryId": "breakfast",
-      "type": "food",
-      "score": 9.1,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "fresh",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/breakfast/images/vegetable-poha.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Protein",
-        "Carbs",
-        "Fiber"
-      ],
-      "tags": [
-        "Breakfast Foods",
-        "Savoury Flakes & Semolina"
-      ]
-    },
-    {
-      "id": "ven-pongal",
-      "name": "Ven Pongal",
-      "subtitle": "Rice-and-moong-dal dish seasoned with spices and usually ghee.",
-      "category": "BREAKFAST FOODS",
-      "categoryId": "breakfast",
-      "type": "food",
-      "score": 8.9,
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
-      "foodType": "fresh",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/breakfast/images/ven-pongal.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Protein",
-        "Carbs",
-        "Fiber"
-      ],
-      "tags": [
-        "Breakfast Foods",
-        "Traditional Porridges"
-      ]
     },
     {
       "id": "whole-milk",
@@ -13731,198 +13378,6 @@
       "tags": [
         "Millets",
         "Minor & Ancient Millets"
-      ]
-    },
-    {
-      "id": "roasted-chana",
-      "name": "Roasted Bengal Gram",
-      "subtitle": "Dry-roasted chickpea product commonly eaten as a snack.",
-      "category": "SNACKS & PACKAGED FOODS",
-      "categoryId": "snacks",
-      "type": "food",
-      "score": 9.6,
-      "benefits": [
-        "digestion",
-        "immunity"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/snacks/images/roasted-chana.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Carbs",
-        "Protein",
-        "Fiber"
-      ],
-      "tags": [
-        "Snacks & Packaged Foods",
-        "Roasted & Whole Snacks"
-      ]
-    },
-    {
-      "id": "roasted-makhana",
-      "name": "Roasted Makhana",
-      "subtitle": "Popped seeds of Euryale ferox commonly roasted as a snack.",
-      "category": "SNACKS & PACKAGED FOODS",
-      "categoryId": "snacks",
-      "type": "food",
-      "score": 9.4,
-      "benefits": [
-        "digestion",
-        "immunity"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/snacks/images/roasted-makhana.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Carbs",
-        "Protein",
-        "Fiber"
-      ],
-      "tags": [
-        "Snacks & Packaged Foods",
-        "Roasted & Whole Snacks"
-      ]
-    },
-    {
-      "id": "air-popped-popcorn",
-      "name": "Air-Popped Popcorn",
-      "subtitle": "Whole-kernel corn popped with hot air and without added oil.",
-      "category": "SNACKS & PACKAGED FOODS",
-      "categoryId": "snacks",
-      "type": "food",
-      "score": 9.3,
-      "benefits": [
-        "digestion",
-        "immunity"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/snacks/images/air-popped-popcorn.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Carbs",
-        "Protein",
-        "Fiber"
-      ],
-      "tags": [
-        "Snacks & Packaged Foods",
-        "Roasted & Whole Snacks"
-      ]
-    },
-    {
-      "id": "potato-chips",
-      "name": "Potato Chips",
-      "subtitle": "Sliced potatoes fried or baked and commonly seasoned.",
-      "category": "SNACKS & PACKAGED FOODS",
-      "categoryId": "snacks",
-      "type": "food",
-      "score": 9.5,
-      "benefits": [
-        "digestion",
-        "immunity"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/snacks/images/potato-chips.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Carbs",
-        "Protein",
-        "Fiber"
-      ],
-      "tags": [
-        "Snacks & Packaged Foods",
-        "Savouries & Crisps"
-      ]
-    },
-    {
-      "id": "plain-biscuits",
-      "name": "Plain Biscuits",
-      "subtitle": "Packaged baked snack made mainly from flour and fat, with composition varying by product.",
-      "category": "SNACKS & PACKAGED FOODS",
-      "categoryId": "snacks",
-      "type": "food",
-      "score": 9.1,
-      "benefits": [
-        "digestion",
-        "immunity"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/snacks/images/plain-biscuits.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Carbs",
-        "Protein",
-        "Fiber"
-      ],
-      "tags": [
-        "Snacks & Packaged Foods",
-        "Savouries & Crisps"
-      ]
-    },
-    {
-      "id": "namkeen-mixture",
-      "name": "Namkeen / Mixture",
-      "subtitle": "Indian savoury snack mix that may contain fried legumes, flour, nuts and spices.",
-      "category": "SNACKS & PACKAGED FOODS",
-      "categoryId": "snacks",
-      "type": "food",
-      "score": 9,
-      "benefits": [
-        "digestion",
-        "immunity"
-      ],
-      "foodType": "processed",
-      "dietTypes": [
-        "veg",
-        "vegan",
-        "gf"
-      ],
-      "image": "/snacks/images/namkeen-mixture.webp",
-      "actionText": "View Details",
-      "botanicalName": "",
-      "nutrients": [
-        "Calories",
-        "Carbs",
-        "Protein",
-        "Fiber"
-      ],
-      "tags": [
-        "Snacks & Packaged Foods",
-        "Savouries & Crisps"
       ]
     },
     {

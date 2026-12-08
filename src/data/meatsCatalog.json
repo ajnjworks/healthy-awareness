@@ -2580,7 +2580,7 @@
         "Rashers",
         "Smoked Bacon"
       ],
-      "description": "Pork Bacon is cured and naturally hardwood-smoked pork belly featuring distinct parallel ribbons of lean meat and flavorful fat. Fried until shatteringly crisp, a small portion imparts tremendous culinary aroma, satiety, and essential B-vitamins.",
+      "description": "Salt- and nitrite-cured smoked pork belly rashers. While bacon supplies protein and fat, curing chemicals form N-nitroso compounds (nitrosamines) linked directly to colorectal risk.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 450,
@@ -2606,7 +2606,17 @@
         "ICMR-NIN Indian Food Composition Tables"
       ],
       "published": true,
-      "image": "/meats/images/bacon.webp"
+      "image": "/meats/images/bacon.webp",
+      "healthBenefits": [],
+      "cautions": [
+        "Classified as a Group 1 processed meat risk due to sodium nitrite/nitrate preservatives forming carcinogenic nitrosamines when fried crispy.",
+        "Extremely high sodium (~1,700mg+ per 100g) raises blood pressure and strains kidneys.",
+        "High saturated fat and advanced glycation end products (AGEs) promote arterial inflammation."
+      ],
+      "servingSuggestions": [
+        "Swap cured bacon for pasture-raised eggs cooked gently in olive oil or grass-fed ghee.",
+        "If eating pork, choose fresh, uncured, additive-free lean Pork Tenderloin."
+      ]
     },
     {
       "id": "ham",
@@ -2620,7 +2630,7 @@
         "Country Ham",
         "Cured Pork Leg"
       ],
-      "description": "Ham (Prosciutto / Jamón) is whole pork leg cured exclusively with sea salt and aged in mountain breezes for months. Sliced paper-thin, it melts on the tongue with nutty, savory umami, delivering rich concentrated protein, oleic acid, and metabolic zinc.",
+      "description": "Dry-cured or brine-cured hind leg of pork preserved with heavy sea salt and curing nitrites.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 163,
@@ -2646,7 +2656,16 @@
         "ICMR-NIN Indian Food Composition Tables"
       ],
       "published": true,
-      "image": "/meats/images/ham.webp"
+      "image": "/meats/images/ham.webp",
+      "healthBenefits": [],
+      "cautions": [
+        "Processed/cured meat linked with increased colorectal risk due to nitrite-derived N-nitroso compounds.",
+        "Massive sodium density (often >1,100–2,000mg per 100g) promotes hypertension and water retention.",
+        "Often cured with added sugar or industrial sodium phosphates in sliced deli ham."
+      ],
+      "servingSuggestions": [
+        "Use fresh roasted, home-sliced chicken breast, turkey, or fresh uncured pork loin instead of deli/cured ham."
+      ]
     },
     {
       "id": "pork-sausage",
@@ -2659,7 +2678,7 @@
         "Pork Links",
         "Fresh Sausage"
       ],
-      "description": "Pork Sausage is a timeless farmhouse preparation combining coarsely chopped pork shoulder, aromatic herbs (marjoram, nutmeg, sage), and black pepper in natural casings. Griddled to a golden sizzle, it supplies dense energy, protein, and robust culinary satisfaction.",
+      "description": "Finely minced pork fat and meat seasoned with curing salts, sodium, and commercial binders.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 290,
@@ -2685,7 +2704,17 @@
         "ICMR-NIN Indian Food Composition Tables"
       ],
       "published": true,
-      "image": "/meats/images/pork-sausage.webp"
+      "image": "/meats/images/pork-sausage.webp",
+      "healthBenefits": [],
+      "cautions": [
+        "Ultra-processed meat structure combined with curing salts / preservatives linked to colorectal & vascular risks.",
+        "High sodium (~800–1,200mg/100g) and dense saturated trimmings strain blood pressure and lipid profiles.",
+        "Commercial sausages frequently hide dextrose/corn syrup, phosphates, and artificial flavor enhancers."
+      ],
+      "servingSuggestions": [
+        "Prepare fresh homemade spiced lean mince patties using uncured pasture poultry, lamb, or pork loin.",
+        "Pair fresh grilled proteins with antioxidant-rich herbs (rosemary, garlic, turmeric) to cut cooking oxidation."
+      ]
     },
     {
       "id": "cornish-hen",

@@ -40,7 +40,9 @@
         "Versatile and easy to combine with vegetables and protein."
       ],
       "cautions": [
-        "Portion size matters because it is carbohydrate-dense."
+        "Milling strips away the outer bran, B-vitamins (especially B1/thiamine), magnesium, and fiber.",
+        "Eating hot polished white rice alone in large portions spikes blood glucose quickly (GI ~70–85).",
+        "Better habit: eat moderate portions cooled/reheated (builds resistant starch) alongside dal, leafy greens, curd, or switch partly to Parboiled / Hand-Pounded / Red Rice."
       ],
       "servingSuggestions": [
         "Serve with dal, vegetables, fish or other protein."
@@ -246,7 +248,7 @@
         "Maida",
         "Refined flour"
       ],
-      "description": "Finely milled refined wheat flour.",
+      "description": "Finely sifted refined white wheat flour (Maida / All-Purpose Flour) containing pure starchy endosperm with bran and nutrient-dense wheat germ removed.",
       "nutrition": {
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 364,
@@ -258,15 +260,16 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "healthBenefits": [
-        "Provides carbohydrate and some protein."
-      ],
+      "healthBenefits": [],
       "cautions": [
-        "Lower in fibre than whole-wheat flour.",
-        "Contains gluten."
+        "Bran and germ are completely removed during roller milling, stripping away natural fiber, B-vitamins, zinc, and vitamin E.",
+        "Causes rapid spikes in blood sugar and insulin response with minimal fullness (high hunger rebound).",
+        "Low dietary fiber contributes to sluggish bowel motility and poor gut microbiome diversity.",
+        "Often chemically bleached or treated with dough conditioners in commercial baking."
       ],
       "servingSuggestions": [
-        "Use occasionally where refined flour is traditionally required."
+        "Replace with stone-milled Whole Wheat, Emmer (Khapli), or Spelt flour.",
+        "Use Oats, Quinoa, or Millet flours to add fiber, minerals, and steady complex energy."
       ],
       "selectionTips": [
         "Choose clean, dry flour in sealed packaging."

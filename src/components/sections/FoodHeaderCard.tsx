@@ -28,6 +28,10 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
     ? `${botanical} • ${food.type || food.category}`
     : `${food.type || food.category || 'Nutrient-rich whole food'}`;
 
+  const numericScore = Number((food as any).healthScore?.overall ?? food.rating ?? (food as any).score ?? 8.5);
+  const isDanger = numericScore < 6;
+  const isModerate = numericScore >= 6 && numericScore < 8;
+
   return (
     <div className="space-y-6">
       {/* Share / Save Actions Bar */}
@@ -58,7 +62,13 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
       )}
 
       {/* Main Header Content: Image + Details */}
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-center bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm w-full max-w-full overflow-hidden">
+      <div
+        className={`grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-center bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border shadow-sm w-full max-w-full overflow-hidden ${
+          isDanger
+            ? 'border-rose-300 dark:border-rose-800/80'
+            : 'border-slate-200/90 dark:border-slate-800'
+        }`}
+      >
         {/* Left Food Image Container - Clickable with Subtle Enlarge Image Pill */}
         <div
           role="button"
@@ -103,10 +113,14 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
           </h1>
 
           <div className="flex flex-wrap items-center gap-3">
-            <Badge variant="superfood" size="md">
+            <Badge variant={isDanger ? 'danger' : isModerate ? 'warning' : 'superfood'} size="md">
               {food.badge}
             </Badge>
-            <StarRating rating={food.rating} reviewCount={food.reviewCount} showNumeric />
+            <StarRating
+              rating={isDanger ? Math.max(1, Number((numericScore / 2).toFixed(1))) : food.rating}
+              reviewCount={food.reviewCount}
+              showNumeric
+            />
           </div>
 
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed font-medium">
@@ -127,9 +141,23 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
               <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Calories</span>
               <p className="text-sm font-bold text-slate-900 dark:text-white">{food.calories}</p>
             </div>
-            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Best For</span>
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{food.bestFor}</p>
+            <div
+              className={`p-3 rounded-2xl border space-y-0.5 ${
+                isDanger
+                  ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800/70'
+                  : 'bg-slate-50 dark:bg-slate-800/60 border-slate-100 dark:border-slate-700/60'
+              }`}
+            >
+              <span
+                className={`text-[11px] font-semibold uppercase tracking-wider ${
+                  isDanger ? 'text-rose-600 dark:text-rose-400' : 'text-slate-400 dark:text-slate-500'
+                }`}
+              >
+                {isDanger ? 'Awareness Note' : 'Best For'}
+              </span>
+              <p className={`text-sm font-bold ${isDanger ? 'text-rose-900 dark:text-rose-200' : 'text-slate-900 dark:text-white'}`}>
+                {food.bestFor}
+              </p>
             </div>
           </div>
         </div>

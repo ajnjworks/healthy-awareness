@@ -1,10 +1,10 @@
 import React from 'react';
 import { clsx } from 'clsx';
-import { Flame, Zap, Shield, Heart, Sparkles, Award } from 'lucide-react';
+import { Flame, Zap, Shield, Heart, Sparkles, Award, AlertTriangle } from 'lucide-react';
 
 interface BadgeProps {
   children?: React.ReactNode;
-  variant?: 'superfood' | 'protein' | 'energy' | 'immunity' | 'calcium' | 'neutral' | 'outline';
+  variant?: 'superfood' | 'protein' | 'energy' | 'immunity' | 'calcium' | 'neutral' | 'outline' | 'warning' | 'danger';
   size?: 'sm' | 'md' | 'lg';
   icon?: React.ReactNode;
   className?: string;
@@ -33,6 +33,8 @@ export const Badge: React.FC<BadgeProps> = ({
     calcium: 'bg-amber-600 text-white shadow-xs',
     neutral: 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700',
     outline: 'bg-transparent border border-emerald-600 text-emerald-600 dark:text-emerald-400 dark:border-emerald-500',
+    warning: 'bg-amber-600 text-white shadow-xs',
+    danger: 'bg-rose-600 text-white shadow-xs',
   };
 
   const defaultIcons = {
@@ -43,6 +45,8 @@ export const Badge: React.FC<BadgeProps> = ({
     calcium: <Sparkles className="w-3 h-3" />,
     neutral: null,
     outline: null,
+    warning: <AlertTriangle className="w-3 h-3" />,
+    danger: <AlertTriangle className="w-3 h-3" />,
   };
 
   return (

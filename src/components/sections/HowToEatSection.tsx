@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { CheckCircle2, Lightbulb, Sparkles } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, Lightbulb, Sparkles } from 'lucide-react';
 import { getCategorySlug } from '../../utils/foodUrl';
 
 interface HowToEatSectionProps {
@@ -19,6 +19,7 @@ interface HowToEatSectionProps {
   category?: string;
   foodName?: string;
   foodImage?: string;
+  isWarning?: boolean;
 }
 
 const CATEGORY_BANNER_IMAGES: Record<string, string> = {
@@ -127,6 +128,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
   category,
   foodName,
   foodImage,
+  isWarning = false,
 }) => {
   const catSlug = getCategorySlug(category);
   const defaultCategoryBanner = CATEGORY_BANNER_IMAGES[catSlug] || CATEGORY_BANNER_IMAGES.groceries;
@@ -164,18 +166,28 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
 
   return (
     <div id="how-to-eat" className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-      {/* Left Column: How to Eat Card (7 cols) */}
-      <div className="lg:col-span-7 bg-emerald-50/70 dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-emerald-200/80 dark:border-slate-800 shadow-sm space-y-5 flex flex-col justify-between">
+      {/* Left Column: How to Eat or Safe Swaps Card (7 cols) */}
+      <div
+        className={`lg:col-span-7 rounded-3xl p-5 sm:p-6 border shadow-sm space-y-5 flex flex-col justify-between ${
+          isWarning
+            ? 'bg-rose-50/70 dark:bg-slate-900 border-rose-200/80 dark:border-rose-900/50'
+            : 'bg-emerald-50/70 dark:bg-slate-900 border-emerald-200/80 dark:border-slate-800'
+        }`}
+      >
         <div className="space-y-4">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-            How to Eat
+            {isWarning ? 'What to Watch Out For & Better Swaps' : 'How to Eat'}
           </h3>
 
           <div className="flex flex-col sm:flex-row items-center gap-5">
             <ul className="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 flex-1">
               {bullets.map((bullet: string, idx: number) => (
                 <li key={idx} className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                  {isWarning ? (
+                    <AlertTriangle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" />
+                  ) : (
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                  )}
                   <span>{bullet}</span>
                 </li>
               ))}
@@ -195,14 +207,28 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
           </div>
         </div>
 
-        {/* Recommended Daily Intake Banner Box */}
-        <div className="bg-emerald-100/70 dark:bg-emerald-950/60 rounded-2xl p-3.5 border border-emerald-200 dark:border-emerald-800/80 flex items-center gap-3">
-          <div className="p-2 rounded-xl bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 shrink-0 shadow-xs">
-            <Sparkles className="w-4 h-4" />
+        {/* Recommended Daily Intake or Limit Banner Box */}
+        <div
+          className={`rounded-2xl p-3.5 border flex items-center gap-3 ${
+            isWarning
+              ? 'bg-rose-100/70 dark:bg-rose-950/60 border-rose-200 dark:border-rose-800/80'
+              : 'bg-emerald-100/70 dark:bg-emerald-950/60 border-emerald-200 dark:border-emerald-800/80'
+          }`}
+        >
+          <div
+            className={`p-2 rounded-xl bg-white dark:bg-slate-900 shrink-0 shadow-xs ${
+              isWarning ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400'
+            }`}
+          >
+            {isWarning ? <AlertTriangle className="w-4 h-4" /> : <Sparkles className="w-4 h-4" />}
           </div>
           <div className="space-y-0.5 text-xs">
-            <h4 className="font-extrabold text-emerald-950 dark:text-emerald-200">
-              Recommended Daily Intake
+            <h4
+              className={`font-extrabold ${
+                isWarning ? 'text-rose-950 dark:text-rose-200' : 'text-emerald-950 dark:text-emerald-200'
+              }`}
+            >
+              {isWarning ? 'Consumption Caution' : 'Recommended Daily Intake'}
             </h4>
             <p className="text-slate-700 dark:text-slate-300 font-medium">
               {recommendedDose}

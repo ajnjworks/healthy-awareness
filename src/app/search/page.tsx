@@ -35,6 +35,7 @@ import {
   CheckCircle2,
   Users,
   Lightbulb,
+  AlertTriangle,
 } from 'lucide-react';
 
 import searchData from '../../data/searchResultsData.json';
@@ -646,10 +647,18 @@ function SearchResultsContent() {
                     : 'space-y-4'
                 }
               >
-                {paginatedResults.map((item) => (
+                {paginatedResults.map((item) => {
+                  const numScore = Number(item.score) || 8.5;
+                  const isDanger = numScore < 6;
+                  const isModerate = numScore >= 6 && numScore < 8;
+                  return (
                   <div
                     key={`${item.categoryId}-${item.id}`}
-                    className={`bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/80 dark:border-slate-800 shadow-2xs hover:shadow-md transition-all duration-200 ${
+                    className={`bg-white dark:bg-slate-900 rounded-3xl p-3.5 border shadow-2xs hover:shadow-md transition-all duration-200 ${
+                      isDanger
+                        ? 'border-rose-300 dark:border-rose-800/80'
+                        : 'border-slate-200/80 dark:border-slate-800'
+                    } ${
                       viewMode === 'list'
                         ? 'flex flex-col sm:flex-row sm:items-center justify-between gap-4'
                         : 'flex flex-col justify-between'
@@ -667,7 +676,15 @@ function SearchResultsContent() {
                           className="w-full h-full object-contain"
                         />
                         {/* Score Badge */}
-                        <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-lg bg-emerald-700 text-white text-[11px] font-black shadow-xs">
+                        <div
+                          className={`absolute top-2.5 right-2.5 px-2 py-0.5 rounded-lg text-white text-[11px] font-black shadow-xs ${
+                            isDanger
+                              ? 'bg-rose-600'
+                              : isModerate
+                              ? 'bg-amber-600'
+                              : 'bg-emerald-700'
+                          }`}
+                        >
                           {item.score}
                         </div>
 
@@ -686,13 +703,20 @@ function SearchResultsContent() {
                           {item.subtitle}
                         </p>
 
-                        {/* Benefit Icons Bar */}
-                        <div className="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 pt-1">
-                          <Heart className="w-3.5 h-3.5" />
-                          <Brain className="w-3.5 h-3.5" />
-                          <ShieldCheck className="w-3.5 h-3.5" />
-                          <Users className="w-3.5 h-3.5" />
-                        </div>
+                        {/* Benefit Icons Bar or Health Risk Warning */}
+                        {isDanger ? (
+                          <div className="inline-flex items-center gap-1.5 text-[10px] font-extrabold text-rose-700 dark:text-rose-400 pt-1">
+                            <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
+                            <span>Health Risks — Limit / Avoid</span>
+                          </div>
+                        ) : (
+                          <div className="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 pt-1">
+                            <Heart className="w-3.5 h-3.5" />
+                            <Brain className="w-3.5 h-3.5" />
+                            <ShieldCheck className="w-3.5 h-3.5" />
+                            <Users className="w-3.5 h-3.5" />
+                          </div>
+                        )}
                       </div>
                     </div>
 
@@ -700,14 +724,19 @@ function SearchResultsContent() {
                     <div className={`${viewMode === 'list' ? 'sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0 sm:mt-0' : 'pt-3 border-t mt-3'} border-slate-100 dark:border-slate-800 shrink-0`}>
                       <button
                         onClick={() => router.push(getFoodUrl(item.id, item.category))}
-                        className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 cursor-pointer"
+                        className={`text-[11px] font-extrabold hover:underline flex items-center gap-1 cursor-pointer ${
+                          isDanger
+                            ? 'text-rose-700 dark:text-rose-400'
+                            : 'text-emerald-700 dark:text-emerald-400'
+                        }`}
                       >
-                        <span>{item.actionText}</span>
+                        <span>{isDanger ? 'View Risks' : item.actionText}</span>
                         <ArrowRight className="w-3 h-3" />
                       </button>
                     </div>
                   </div>
-                ))}
+                  );
+                })}
               </div>
             )}
 

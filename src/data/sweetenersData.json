@@ -30,19 +30,16 @@
     {
       "id": "white-sugar",
       "name": "White Sugar",
-      "score": 9.2,
-      "subtitle": "Refined sucrose used as a sweetener.",
+      "score": 2.0,
+      "subtitle": "Pure empty-calorie refined sucrose — spikes blood sugar & promotes fatty liver with zero fiber or nutrients",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Saccharum officinarum",
       "originClimate": "Cultivated & Prepared Globally",
-      "badge": "Natural Energy",
-      "badgeType": "popular",
+      "badge": "High Risk · Limit Strictly",
+      "badgeType": "danger",
       "views": "17.8k views",
       "image": "/sweeteners/images/white-sugar.webp",
-      "benefits": [
-        "energy",
-        "digestion"
-      ],
+      "benefits": [],
       "nutrients": [
         {
           "label": "Cal: 387 kcal",
@@ -704,20 +701,16 @@
     {
       "id": "blue-agave",
       "name": "Raw Blue Agave Nectar",
-      "score": 9.1,
-      "subtitle": "Smooth, golden nectar expressed from the core (piña) of the organic Weber blue agave plant...",
+      "score": 5.2,
+      "subtitle": "75–85% concentrated free fructose syrup — silently taxes liver fat synthesis despite a low GI label",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Agave tequilana",
       "originClimate": "Volcanic Red Soil Highlands of Jalisco, Mexico",
-      "badge": "Cold Soluble",
-      "badgeType": "popular",
+      "badge": "High-Fructose · Limit",
+      "badgeType": "danger",
       "views": "12.2k views",
       "image": "/sweeteners/images/blue-agave.webp",
-      "benefits": [
-        "energy",
-        "digestion",
-        "immunity"
-      ],
+      "benefits": [],
       "nutrients": [
         {
           "label": "Cal: 310 kcal",
@@ -738,13 +731,13 @@
     {
       "id": "brown-rice-syrup",
       "name": "Organic Fermented Brown Rice Syrup",
-      "score": 9.3,
-      "subtitle": "Rich, amber syrup crafted by culturing whole cooked brown rice grains with all-natural bar...",
+      "score": 6.0,
+      "subtitle": "Natural maltose-glucose syrup (~GI 98) — steep rapid blood-sugar rise despite being fructose-free",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Oryza sativa",
       "originClimate": "Temperate & Subtropical Rice Cultivation Belts",
-      "badge": "100% Fructose Free",
-      "badgeType": "popular",
+      "badge": "Very High GI · Use Sparingly",
+      "badgeType": "warning",
       "views": "18.0k views",
       "image": "/sweeteners/images/brown-rice-syrup.webp",
       "benefits": [

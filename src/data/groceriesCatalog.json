@@ -33,7 +33,11 @@
         "potassium_mg": null
       },
       "healthBenefits": null,
-      "cautions": null,
+      "cautions": [
+        "Milling strips away the outer bran, B-vitamins (especially B1/thiamine), magnesium, and fiber.",
+        "Eating hot polished white rice alone in large portions spikes blood glucose quickly (GI ~70–85).",
+        "Better habit: eat moderate portions cooled/reheated (builds resistant starch) alongside dal, leafy greens, curd, or switch partly to Parboiled / Hand-Pounded / Red Rice."
+      ],
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
@@ -1237,7 +1241,7 @@
       "category": "Flours",
       "botanicalName": "Triticum aestivum",
       "commonNames": null,
-      "description": "Refined wheat flour finely sifted from the inner endosperm, prized for smooth dough elasticity and texture.",
+      "description": "Finely milled white wheat flour from which the nutrient-rich outer bran and vitamin-E wheat germ have been completely stripped, leaving mostly fast-digesting starch (high GI ~71+).",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 364,
@@ -1246,11 +1250,19 @@
         "fat_g": 1.0,
         "fiber_g": 2.7
       },
-      "healthBenefits": [
-        "Fast Carb Energy"
+      "healthBenefits": [],
+      "cautions": [
+        "Stripped of wheat bran and germ — loses roughly 80% of dietary fiber, iron, magnesium, and B-vitamins.",
+        "High glycemic index triggers rapid post-meal blood sugar spikes nearly matching table sugar.",
+        "Virtually no prebiotic roughage slows gut transit, contributing to constipation and bloating.",
+        "Industrial bleaching/maturing agents (like benzoyl peroxide or chlorine gas) raise oxidative & alloxan trace concerns.",
+        "Sticky gluten network with zero bran makes regular maida flatbreads and pastries hard on gut health."
       ],
-      "cautions": null,
-      "servingSuggestions": null,
+      "servingSuggestions": [
+        "Swap maida directly for stone-ground Whole Wheat Atta, Khapli (Emmer) wheat, or Einkorn flour.",
+        "Mix 30–50% Jowar, Ragi, or Besan (chickpea flour) into rotis and batters for higher fiber and protein.",
+        "Read bakery & noodle labels carefully—'Enriched Wheat Flour' or 'Refined Flour' means maida."
+      ],
       "selectionTips": null,
       "storageTips": null,
       "season": null,
@@ -1692,7 +1704,7 @@
       "category": "Cooking oils",
       "botanicalName": "Brassica napus",
       "commonNames": null,
-      "description": "Low-erucic acid rapeseed oil rich in monounsaturated oleic acid and an optimal 2:1 omega-6 to omega-3 ratio.",
+      "description": "Industrial refined rapeseed/canola oil typically extracted using petroleum-derived hexane solvents, degummed, bleached, and deodorized at high heat.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
@@ -1701,11 +1713,16 @@
         "fat_g": 100.0,
         "fiber_g": 0.0
       },
-      "healthBenefits": [
-        "Cardiovascular Vitality"
+      "healthBenefits": [],
+      "cautions": [
+        "Usually undergoes harsh chemical hexane extraction, bleaching, and high-heat deodorization (~230°C+) that can create trace trans isomers.",
+        "Delicate polyunsaturated omega fats oxidize readily under repeated pan/deep frying, producing harmful lipid aldehydes.",
+        "Heavily stripped of the protective polyphenols and tocopherols found naturally in cold-pressed olive, mustard, or sesame oils."
       ],
-      "cautions": null,
-      "servingSuggestions": null,
+      "servingSuggestions": [
+        "Use Cold-Pressed Extra Virgin Olive Oil or Avocado Oil for sautéing and dressings.",
+        "Use Cold-Pressed Mustard Oil, Coconut Oil, Groundnut Oil, or Grass-Fed Ghee for traditional high-heat Indian cooking."
+      ],
       "selectionTips": null,
       "storageTips": null,
       "season": null,
@@ -1780,7 +1797,10 @@
         "potassium_mg": null
       },
       "healthBenefits": null,
-      "cautions": null,
+      "cautions": [
+        "High saturated fat (~51g/100g) and ~717 kcal density—excess intake elevates ApoB/LDL cholesterol in sensitive people.",
+        "Salted commercial table butter adds extra sodium (~640mg/100g) and lacks the rich K2/omega-3 profile of Grass-Fed Pasture Butter or homemade White Makhan."
+      ],
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
@@ -1805,7 +1825,7 @@
       "category": "Sweeteners",
       "botanicalName": "Saccharum officinarum",
       "commonNames": null,
-      "description": "Refined sucrose used as a sweetener.",
+      "description": "Chemically refined sucrose crystal stripped of all sugarcane molasses, minerals, vitamins, and fiber. Delivers pure empty calories (387 kcal/100g) that rapidly trigger blood glucose swings, hepatic fat accumulation, and dental erosion.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 387,
@@ -1817,9 +1837,19 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
+      "healthBenefits": [],
+      "cautions": [
+        "Zero fiber, vitamins, minerals, or antioxidants — 100% empty calories.",
+        "Causes rapid blood glucose spikes followed by reactive insulin surges and energy crashes.",
+        "Excess unbound fructose is metabolized directly in the liver, driving fatty liver (MASLD) and elevated triglycerides.",
+        "Accelerates tooth enamel demineralization, cavity bacteria growth, and glycation-linked skin aging.",
+        "Promotes chronic systemic inflammation and heightened cravings without physical satiety."
+      ],
+      "servingSuggestions": [
+        "Replace white sugar in tea/coffee with cinnamon, cardamom, or 1–2 drops of whole green stevia.",
+        "For baking or porridge, use pitted dates, Whole Date Sugar, Palmyra Palm Jaggery, or zero-glycemic Allulose.",
+        "WHO advises keeping all free/added sugars strictly under 25g (6 tsp) per day—less is better."
+      ],
       "selectionTips": null,
       "storageTips": null,
       "season": null,
@@ -2032,7 +2062,7 @@
       "category": "Salt",
       "botanicalName": null,
       "commonNames": null,
-      "description": "Purified vacuum-evaporated table salt fortified with essential potassium iodate for optimal thyroid metabolism.",
+      "description": "Heavily refined, chemically bleached table salt (~99% pure sodium chloride) stripped of natural trace marine minerals and stabilized with commercial anti-caking agents.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
@@ -2041,11 +2071,16 @@
         "fat_g": 0.0,
         "fiber_g": 0.0
       },
-      "healthBenefits": [
-        "Thyroid Hormone Synthesis"
+      "healthBenefits": [],
+      "cautions": [
+        "Stripped of trace potassium, magnesium, calcium, and natural oceanic minerals found in unrefined rock/sea salt.",
+        "Frequently contains free-flowing anti-caking additives (potassium ferrocyanide or sodium aluminosilicate) and trace dextrose stabilizers.",
+        "Excess dietary sodium chloride directly drives hypertension, water retention, arterial stiffness, and kidney strain."
       ],
-      "cautions": null,
-      "servingSuggestions": null,
+      "servingSuggestions": [
+        "Use natural Sendha Namak (Pink Rock Salt) or unrefined Sea Salt in strict moderation alongside iodine-rich sea vegetables or dairy/eggs.",
+        "Flavor food with lemon juice, black pepper, cumin, garlic, and fresh herbs so you naturally need far less salt."
+      ],
       "selectionTips": null,
       "storageTips": null,
       "season": null,
@@ -4175,7 +4210,7 @@
         "Vermicelli",
         "Sewai"
       ],
-      "description": "Fine extruded semolina strands widely used for savory upma & festive kheer",
+      "description": "Thin extruded white semolina or refined wheat pasta strands common in kheer and upma; typically milled without the outer fiber-rich wheat bran.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
@@ -4188,13 +4223,15 @@
         "calcium_mg": 18,
         "potassium_mg": 180
       },
-      "healthBenefits": [
-        "Sustained Starch",
-        "Culinary Versatility"
+      "healthBenefits": [],
+      "cautions": [
+        "Most commercial vermicelli uses refined endosperm semolina/maida with very low fiber (~2g or less cooked).",
+        "Digests quickly into simple glucose, causing post-meal blood sugar elevation and rapid hunger return.",
+        "Frequently roasted in refined oils/ghee with sugar (sweet seviyan kheer), compounding calorie and sugar load."
       ],
-      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
       "servingSuggestions": [
-        "Culinary use as a wholesome pantry staples staple"
+        "Upgrade to 100% Ragi (Finger Millet), Jowar, or Whole-Wheat Semiya loaded with 50% vegetables and roasted peanuts/lentils.",
+        "Even better: swap upma base to Broken Wheat (Dalia), Rolled Oats, or Foxtail Millet."
       ],
       "selectionTips": "Choose clean, unadulterated Vermicelli free from moisture or foreign matter.",
       "storageTips": "Store in airtight food-grade glass or stainless steel containers.",

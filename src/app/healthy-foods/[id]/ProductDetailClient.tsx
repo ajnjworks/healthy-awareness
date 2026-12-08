@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { useParams, useRouter, usePathname } from 'next/navigation';
+import { AlertTriangle, ShieldAlert } from 'lucide-react';
 import { Navbar } from '../../../components/layout/Navbar';
 import { Footer } from '../../../components/layout/Footer';
 import { Breadcrumb } from '../../../components/common/Breadcrumb';
@@ -140,12 +141,14 @@ export default function ProductDetailClient() {
 
   // HealthScoreCard accesses score.breakdown
   const rawHealthScore = (foodData as any).healthScore;
+  const formatRatingText = (val: number) =>
+    val >= 9 ? 'Exceptional' : val >= 8 ? 'Excellent' : val >= 6 ? 'Moderate / Use Sparingly' : 'Limit / Avoid';
   const safeHealthScore = (() => {
     if (typeof rawHealthScore === 'number') {
       const overall = rawHealthScore > 10 ? rawHealthScore / 10 : rawHealthScore;
       return {
         overall,
-        ratingText: overall >= 9 ? 'Exceptional' : overall >= 8 ? 'Excellent' : 'Good',
+        ratingText: formatRatingText(overall),
         breakdown: { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 },
       };
     }
@@ -164,9 +167,7 @@ export default function ProductDetailClient() {
           : { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 };
       return {
         overall,
-        ratingText:
-          rawHealthScore.ratingText ||
-          (overall >= 9 ? 'Exceptional' : overall >= 8 ? 'Excellent' : 'Good'),
+        ratingText: rawHealthScore.ratingText || formatRatingText(overall),
         breakdown,
       };
     }
@@ -174,10 +175,16 @@ export default function ProductDetailClient() {
       typeof (foodData as any).score === 'number' ? (foodData as any).score : 8.5;
     return {
       overall: defaultScore,
-      ratingText: defaultScore >= 9 ? 'Exceptional' : defaultScore >= 8 ? 'Excellent' : 'Good',
+      ratingText: formatRatingText(defaultScore),
       breakdown: { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 },
     };
   })();
+
+  const isLowScoreWarning = safeHealthScore.overall < 7.5;
+  const isDangerItem = safeHealthScore.overall < 6;
+  const safeCautions: string[] = Array.isArray((normalizedDetailRecord as any)?.cautions)
+    ? (normalizedDetailRecord as any).cautions.filter((c: unknown) => typeof c === 'string' && c.trim().length > 0)
+    : [];
 
   const safeComparison = (foodData as any).comparison ?? {
     target: { name: '', nutrients: [] },
@@ -217,15 +224,12 @@ export default function ProductDetailClient() {
 
   const getCategoryInfo = (cat: string) => {
     const c = (cat || '').toLowerCase();
-    if (c.includes('snack') || c.includes('package')) return { label: 'Snacks & Packaged Foods', path: '/healthy-foods/snacks' };
     if (c.includes('spice') || c.includes('herb')) return { label: 'Spices & Herbs', path: '/healthy-foods/spices' };
-    if (c.includes('breakfast')) return { label: 'Breakfast Foods', path: '/healthy-foods/breakfast' };
     if (c.includes('dairy') || c.includes('milk')) return { label: 'Milk & Dairy', path: '/healthy-foods/dairy' };
     if (c.includes('millet')) return { label: 'Millets', path: '/healthy-foods/millets' };
     if (c.includes('pulse') || c.includes('dal') || c.includes('legume')) return { label: 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' };
     if (c === 'seeds' || c.includes('seed')) return { label: 'Seeds', path: '/healthy-foods/seeds' };
     if (c.includes('sweetener') || c.includes('sugar')) return { label: 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' };
-    if (c.includes('bake') || c.includes('bread') || c.includes('bakery')) return { label: 'Bakery & Breads', path: '/healthy-foods/bakery' };
     if (c.includes('beverage') || c.includes('drink')) return { label: 'Beverages', path: '/healthy-foods/beverages' };
     if (c.includes('oil') || c.includes('fat')) return { label: 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' };
     if (c.includes('grain') || c.includes('cereal') || c.includes('flour') || c.includes('rice')) return { label: 'Grains & Cereals', path: '/healthy-foods/grains-cereals' };
@@ -309,7 +313,71 @@ export default function ProductDetailClient() {
               <FoodHeaderCard food={foodData} />
             </div>
 
-            {/* 2. 5 Color Health Benefits Grid */}
+            {/* 2. Health Problems Warning (Red Highlight for Refined/Risky Foods) */}
+            {isLowScoreWarning && safeCautions.length > 0 && (
+              <section
+                aria-label="Health risks and negative points"
+                className={`rounded-3xl p-5 sm:p-6 border shadow-sm space-y-4 ${
+                  isDangerItem
+                    ? 'bg-rose-50/90 dark:bg-rose-950/35 border-rose-300 dark:border-rose-800/80'
+                    : 'bg-amber-50/85 dark:bg-amber-950/30 border-amber-300 dark:border-amber-800/70'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <div
+                    className={`p-2 rounded-xl text-white shrink-0 ${
+                      isDangerItem ? 'bg-rose-600' : 'bg-amber-600'
+                    }`}
+                  >
+                    <ShieldAlert className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h2
+                      className={`text-base sm:text-lg font-extrabold tracking-tight ${
+                        isDangerItem
+                          ? 'text-rose-900 dark:text-rose-200'
+                          : 'text-amber-900 dark:text-amber-200'
+                      }`}
+                    >
+                      {isDangerItem ? 'Health Problems & Risks (Limit / Avoid)' : 'Things to Watch Out For (Use Sparingly)'}
+                    </h2>
+                    <p
+                      className={`text-xs font-semibold ${
+                        isDangerItem
+                          ? 'text-rose-700 dark:text-rose-300'
+                          : 'text-amber-700 dark:text-amber-300'
+                      }`}
+                    >
+                      {isDangerItem
+                        ? 'Key downsides and metabolic concerns you should know before consuming:'
+                        : 'Moderation notes and nutritional trade-offs:'}
+                    </p>
+                  </div>
+                </div>
+
+                <ul className="space-y-2.5">
+                  {safeCautions.map((problem, idx) => (
+                    <li
+                      key={idx}
+                      className={`flex items-start gap-2.5 p-3 rounded-2xl border text-xs sm:text-sm font-semibold ${
+                        isDangerItem
+                          ? 'bg-white/90 dark:bg-slate-900/80 border-rose-200/90 dark:border-rose-900/70 text-rose-950 dark:text-rose-100'
+                          : 'bg-white/90 dark:bg-slate-900/80 border-amber-200/90 dark:border-amber-900/60 text-amber-950 dark:text-amber-100'
+                      }`}
+                    >
+                      <AlertTriangle
+                        className={`w-4 h-4 shrink-0 mt-0.5 ${
+                          isDangerItem ? 'text-rose-600 dark:text-rose-400' : 'text-amber-600 dark:text-amber-400'
+                        }`}
+                      />
+                      <span>{problem}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {/* 3. Health Benefits Grid (Hidden automatically when food has no benefits) */}
             <div id="benefits" className="scroll-mt-24">
               <HealthBenefitsGrid benefits={safeBenefits} />
             </div>
@@ -344,6 +412,7 @@ export default function ProductDetailClient() {
             category={foodData.category}
             foodName={foodData.name}
             foodImage={foodData.image}
+            isWarning={isDangerItem}
           />
 
           {/* 6. Compare With & Popular Recipes Dual Grid (12 Columns: 50% / 50%) */}

@@ -55,8 +55,8 @@
     {
       "id": "white-rice",
       "name": "White Rice",
-      "score": 8.9,
-      "subtitle": "Milled rice is a widely consumed staple grain.",
+      "score": 7.2,
+      "subtitle": "Gentle polished rice stripped of bran/germ — pair with dal, vegetables & healthy fats or cool for resistant starch",
       "category": "grains",
       "botanicalName": "Oryza sativa",
       "originClimate": "Global Agricultural Regions",
@@ -97,8 +97,8 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "badge": "Staple Grain",
-      "badgeType": "popular",
+      "badge": "Polished Grain · Pair With Fiber",
+      "badgeType": "warning",
       "calories_kcal": 356,
       "calories": 356
     },
@@ -1812,8 +1812,8 @@
     {
       "id": "maida",
       "name": "Refined Wheat Flour / Maida",
-      "score": 9.1,
-      "subtitle": "Refined wheat flour finely sifted from the inner endosperm, prized for smooth dough elasticity and texture.",
+      "score": 2.5,
+      "subtitle": "Bleached wheat endosperm stripped of ~80% fiber & vitamins — fast glycemic spikes and sluggish digestion",
       "category": "flours",
       "botanicalName": "Triticum aestivum",
       "originClimate": "Global Agricultural Regions",
@@ -1835,12 +1835,7 @@
         }
       ],
       "image": "/groceries/images/maida.webp",
-      "benefits": [
-        {
-          "id": "energy",
-          "name": "Fast Carb Energy"
-        }
-      ],
+      "benefits": [],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 364,
@@ -1853,7 +1848,9 @@
         "potassium_mg": 257.5
       },
       "calories_kcal": 364,
-      "calories": 364
+      "calories": 364,
+      "badge": "Refined Flour · Limit Strictly",
+      "badgeType": "danger"
     },
     {
       "id": "ragi-flour",
@@ -2417,8 +2414,8 @@
     {
       "id": "canola-oil",
       "name": "Canola / Rapeseed Oil",
-      "score": 9.1,
-      "subtitle": "Low-erucic acid rapeseed oil rich in monounsaturated oleic acid and an optimal 2:1 omega-6 to omega-3 ratio.",
+      "score": 4.5,
+      "subtitle": "Solvent-refined industrial seed oil — high-heat processing degrades stability & oxidizes during frying",
       "category": "cooking-oils",
       "botanicalName": "Brassica napus",
       "originClimate": "Global Agricultural Regions",
@@ -2440,12 +2437,7 @@
         }
       ],
       "image": "/groceries/images/canola-oil.webp",
-      "benefits": [
-        {
-          "id": "heart",
-          "name": "Cardiovascular Vitality"
-        }
-      ],
+      "benefits": [],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
@@ -2458,7 +2450,9 @@
         "potassium_mg": 0.0
       },
       "calories_kcal": 884,
-      "calories": 884
+      "calories": 884,
+      "badge": "Refined Seed Oil · Limit",
+      "badgeType": "danger"
     },
     {
       "id": "ghee",
@@ -2512,8 +2506,8 @@
     {
       "id": "butter",
       "name": "Butter",
-      "score": 8.9,
-      "subtitle": "Classic creamery butter churned from fresh cream with a pinch of salt for baking, spreading, and pan-roasting.",
+      "score": 6.8,
+      "subtitle": "Salted table butter (~80% dairy fat) — keep portions small or upgrade to Grass-Fed Butter / A2 Ghee",
       "category": "dairy-fats",
       "originClimate": "Global Agricultural Regions",
       "nutrients": [
@@ -2561,16 +2555,16 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "badge": "Classic Culinary Spread",
-      "badgeType": "popular",
+      "badge": "Moderate Saturated Fat & Salt",
+      "badgeType": "warning",
       "calories_kcal": 717,
       "calories": 717
     },
     {
       "id": "white-sugar",
       "name": "White Sugar",
-      "score": 9.2,
-      "subtitle": "Refined sucrose used as a sweetener.",
+      "score": 2.0,
+      "subtitle": "Pure empty-calorie refined sucrose — spikes blood sugar & promotes fatty liver with zero fiber or nutrients",
       "category": "sweeteners",
       "botanicalName": "Saccharum officinarum",
       "originClimate": "Global Agricultural Regions",
@@ -2590,16 +2584,7 @@
         }
       ],
       "image": "/sweeteners/images/white-sugar.webp",
-      "benefits": [
-        {
-          "id": "energy",
-          "name": "Energy"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestion"
-        }
-      ],
+      "benefits": [],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 387,
@@ -2611,8 +2596,8 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "badge": "Natural Energy",
-      "badgeType": "popular",
+      "badge": "High Risk · Limit Strictly",
+      "badgeType": "danger",
       "calories_kcal": 387,
       "calories": 387
     },
@@ -2857,8 +2842,8 @@
     {
       "id": "iodized-salt",
       "name": "Iodized Salt",
-      "score": 8.8,
-      "subtitle": "Purified vacuum-evaporated table salt fortified with essential potassium iodate for optimal thyroid metabolism.",
+      "score": 5.0,
+      "subtitle": "Bleached ~99% refined NaCl with anti-caking additives — easy sodium overload stresses blood pressure",
       "category": "salt",
       "originClimate": "Global Agricultural Regions",
       "nutrients": [
@@ -2874,12 +2859,7 @@
         }
       ],
       "image": "/groceries/images/iodized-salt.webp",
-      "benefits": [
-        {
-          "id": "thyroid",
-          "name": "Thyroid Hormone Synthesis"
-        }
-      ],
+      "benefits": [],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
@@ -2892,7 +2872,9 @@
         "potassium_mg": 0.0
       },
       "calories_kcal": 0,
-      "calories": 0
+      "calories": 0,
+      "badge": "Refined Salt · Use Sparingly",
+      "badgeType": "danger"
     },
     {
       "id": "turmeric",
@@ -5241,8 +5223,8 @@
     {
       "id": "vermicelli",
       "name": "Vermicelli (Sevaiya / Semiya)",
-      "score": 8.9,
-      "subtitle": "Fine extruded semolina strands widely used for savory upma & festive kheer",
+      "score": 5.0,
+      "subtitle": "Low-fiber extruded white wheat/semolina strands — fast starch digestion & quick blood-sugar rise",
       "category": "pantry-staples",
       "botanicalName": "Triticum durum",
       "originClimate": "Mediterranean & Subtropical",
@@ -5262,16 +5244,7 @@
         }
       ],
       "image": "/groceries/images/vermicelli.webp",
-      "benefits": [
-        {
-          "id": "energy",
-          "name": "Sustained Starch"
-        },
-        {
-          "id": "versatile",
-          "name": "Culinary Versatility"
-        }
-      ],
+      "benefits": [],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
@@ -5285,7 +5258,9 @@
         "potassium_mg": 180
       },
       "calories_kcal": 360,
-      "calories": 360
+      "calories": 360,
+      "badge": "Refined Pasta · Use Sparingly",
+      "badgeType": "danger"
     },
     {
       "id": "kasuri-methi",

@@ -23,7 +23,7 @@
         "Table sugar",
         "Sucrose"
       ],
-      "description": "Refined sucrose used as a sweetener.",
+      "description": "Chemically refined sucrose crystal stripped of all sugarcane molasses, minerals, vitamins, and fiber. Delivers pure empty calories (387 kcal/100g) that rapidly trigger blood glucose swings, hepatic fat accumulation, and dental erosion.",
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 387,
@@ -35,13 +35,19 @@
         "vitaminC_mg": 0,
         "potassium_mg": 2
       },
-      "healthBenefits": [
-        "Provides sweetness and energy."
-      ],
+      "healthBenefits": [],
       "cautions": [
-        "Added sugars provide calories with little micronutrient value; limit intake."
+        "Zero fiber, vitamins, minerals, or antioxidants — 100% empty calories.",
+        "Causes rapid blood glucose spikes followed by reactive insulin surges and energy crashes.",
+        "Excess unbound fructose is metabolized directly in the liver, driving fatty liver (MASLD) and elevated triglycerides.",
+        "Accelerates tooth enamel demineralization, cavity bacteria growth, and glycation-linked skin aging.",
+        "Promotes chronic systemic inflammation and heightened cravings without physical satiety."
       ],
-      "servingSuggestions": "Use small amounts and compare labels on packaged foods.",
+      "servingSuggestions": [
+        "Replace white sugar in tea/coffee with cinnamon, cardamom, or 1–2 drops of whole green stevia.",
+        "For baking or porridge, use pitted dates, Whole Date Sugar, Palmyra Palm Jaggery, or zero-glycemic Allulose.",
+        "WHO advises keeping all free/added sugars strictly under 25g (6 tsp) per day—less is better."
+      ],
       "selectionTips": "Choose clean, dry food-grade sugar.",
       "storageTips": "Keep dry and airtight.",
       "season": "Year-round",
@@ -1051,7 +1057,7 @@
         "Agave Syrup",
         "Maguey Nectar"
       ],
-      "description": "Smooth, golden nectar expressed from the core (piña) of the organic Weber blue agave plant, celebrated for its neutral sweetness and effortless cold solubility.",
+      "description": "Processed sap syrup from blue agave plants marketed for its 'low glycemic index'—yet thermally concentrated until ~80% pure unbound fructose.",
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 310,
@@ -1063,16 +1069,15 @@
         "vitaminC_mg": 0.5,
         "potassium_mg": 4
       },
-      "healthBenefits": [
-        "Very low glycemic index (GI 15-20), preventing the abrupt blood glucose fluctuations caused by standard table sugar.",
-        "Dissolves instantly in iced tea, cold brew coffee, cocktails, and smoothies without requiring a hot water simple syrup stage.",
-        "Approximately 1.4 times sweeter than sucrose by volume, allowing you to use smaller culinary quantities."
-      ],
+      "healthBenefits": [],
       "cautions": [
-        "High in natural fructose; individuals managing non-alcoholic fatty liver disease (NAFLD) or hypertriglyceridemia should consume sparingly.",
-        "Look for raw, low-temperature processed syrups to avoid high thermal degradation."
+        "Contains 75–85% free fructose — higher fructose concentration than even High-Fructose Corn Syrup (~55%).",
+        "Bypassing normal glucose/insulin pathways means excess fructose goes straight to the liver, accelerating de novo lipogenesis (fatty liver) and elevated uric acid.",
+        "Heavy thermal hydrolysis removes traditional plant saponins and prebiotic inulin fibers."
       ],
-      "servingSuggestions": "Stir into iced matcha lattes, lemonade, fruit smoothies, or whisk into lime-jalapeno dressings.",
+      "servingSuggestions": [
+        "Switch to Andean Yacon Syrup (low sugar, high prebiotic FOS), Pure D-Allulose, or Whole Date Sugar."
+      ],
       "selectionTips": "Choose 100% organic raw light or amber blue agave certified free of high-fructose corn syrup additives.",
       "storageTips": "Store in a cool pantry at room temperature; retains fluid consistency indefinitely.",
       "season": "Year-round",
@@ -1121,8 +1126,9 @@
         "Functions as an exceptional sticky binder in homemade sports energy bars, granola clusters, and flapjacks."
       ],
       "cautions": [
-        "Less intense sweetness than cane sugar (about 50% as sweet); best evaluated by texture and clean fuel delivery.",
-        "Ensure purchase of certified arsenic-tested organic brown rice syrup."
+        "Extremely high Glycemic Index (~98)—causes steep blood glucose and insulin surges.",
+        "Unsafe for diabetics or insulin-resistant individuals despite natural grain origins.",
+        "Must test arsenic-free organic certification since rice plants absorb trace soil arsenic."
       ],
       "servingSuggestions": "Use as the primary binder in homemade athletic protein bars, granola clusters, or pecan pies.",
       "selectionTips": "Select certified non-GMO, organic brown rice syrup with heavy honey-like viscosity and a warm golden sheen.",

@@ -68,11 +68,19 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
     }
   };
 
+  const numericScore = Number(item.score) || 8.5;
+  const isDangerScore = numericScore < 6;
+  const isModerateScore = numericScore >= 6 && numericScore < 8;
+
   if (viewMode === 'list') {
     return (
       <div
         onClick={handleCardClick}
-        className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden"
+        className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden ${
+          isDangerScore
+            ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
+            : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+        }`}
       >
         {/* Left Thumbnail & Info */}
         <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1 w-full">
@@ -94,8 +102,16 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
               <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2 leading-snug">
                 {item.name}
               </h3>
-              <span className="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 text-[10px] sm:text-[11px] font-extrabold shrink-0">
-                {(Number(item.score) || 8.5).toFixed(1)} Rating
+              <span
+                className={`px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-extrabold shrink-0 ${
+                  isDangerScore
+                    ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300'
+                    : isModerateScore
+                    ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300'
+                    : 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300'
+                }`}
+              >
+                {numericScore.toFixed(1)} {isDangerScore ? 'Limit / Avoid' : 'Rating'}
               </span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed line-clamp-1 sm:line-clamp-2">
@@ -142,7 +158,11 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
   return (
     <div
       onClick={handleCardClick}
-      className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
+      className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden ${
+        isDangerScore
+          ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
+          : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+      }`}
     >
       {/* Top Image Container - Responsive Aspect Ratio */}
       <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-2.5 sm:p-3 shrink-0 flex items-center justify-center">
@@ -174,8 +194,16 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
         </button>
 
         {/* Rating Score Badge */}
-        <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-xl bg-emerald-600 text-white font-extrabold text-xs shadow-xs flex items-center gap-1 z-20">
-          <span>{(Number(item.score) || 8.5).toFixed(1)}</span>
+        <div
+          className={`absolute top-2.5 right-2.5 px-2.5 py-1 rounded-xl text-white font-extrabold text-xs shadow-xs flex items-center gap-1 z-20 ${
+            isDangerScore
+              ? 'bg-rose-600'
+              : isModerateScore
+              ? 'bg-amber-600'
+              : 'bg-emerald-600'
+          }`}
+        >
+          <span>{numericScore.toFixed(1)}</span>
         </div>
       </div>
 
