@@ -1,0 +1,576 @@
+{
+  "verified_count": 56,
+  "placeholder_count": 24,
+  "verified_items": [
+    [
+      "chicken",
+      "Chicken",
+      "Poultry & Fowl",
+      "meats_batch_1/chicken.webp",
+      "Whole raw chicken",
+      43562
+    ],
+    [
+      "chicken-breast",
+      "Chicken breast",
+      "Poultry & Fowl",
+      "meats_batch_1/chicken-breast.webp",
+      "Raw chicken breast with skin",
+      34854
+    ],
+    [
+      "chicken-thigh",
+      "Chicken thigh",
+      "Poultry & Fowl",
+      "meats_batch_1/chicken-thigh.webp",
+      "Raw chicken thigh",
+      58436
+    ],
+    [
+      "chicken-drumstick",
+      "Chicken drumstick",
+      "Poultry & Fowl",
+      "meats_batch_1/chicken-drumstick.webp",
+      "Raw chicken drumsticks",
+      48576
+    ],
+    [
+      "chicken-wing",
+      "Chicken wing",
+      "Poultry & Fowl",
+      "meats_batch_1/chicken-wing.webp",
+      "Raw chicken wings",
+      62114
+    ],
+    [
+      "chicken-leg",
+      "Chicken leg",
+      "Poultry & Fowl",
+      "meats_batch_1/chicken-leg.webp",
+      "Raw chicken whole leg quarter",
+      47298
+    ],
+    [
+      "chicken-liver",
+      "Chicken liver",
+      "Organ Meats & Cuts",
+      "meats_batch_1/chicken-liver.webp",
+      "Fresh raw chicken livers",
+      57318
+    ],
+    [
+      "chicken-gizzard",
+      "Chicken gizzard",
+      "Organ Meats & Cuts",
+      "meats_batch_1/chicken-gizzard.webp",
+      "Raw chicken gizzards",
+      95382
+    ],
+    [
+      "chicken-heart",
+      "Chicken heart",
+      "Organ Meats & Cuts",
+      "meats_batch_1/chicken-heart.webp",
+      "Raw chicken hearts",
+      57364
+    ],
+    [
+      "turkey",
+      "Turkey",
+      "Poultry & Fowl",
+      "meats_batch_2/turkey-breast.webp",
+      "Whole dressed raw turkey bird",
+      49390
+    ],
+    [
+      "turkey-thigh",
+      "Turkey thigh",
+      "Poultry & Fowl",
+      "meats_batch_2/turkey-thigh.webp",
+      "Boneless raw poultry thigh roast",
+      71816
+    ],
+    [
+      "duck-breast",
+      "Duck breast",
+      "Poultry & Fowl",
+      "meats_batch_2/duck-breast.webp",
+      "Raw duck breast scored with cross-hatch cuts",
+      62900
+    ],
+    [
+      "duck-leg",
+      "Duck leg",
+      "Poultry & Fowl",
+      "meats_batch_2/lamb-leg.webp",
+      "Two raw duck legs (leg quarters)",
+      51506
+    ],
+    [
+      "goat-meat",
+      "Goat meat",
+      "Lamb, Mutton & Goat",
+      "meats_batch_2/lamb.webp",
+      "Oval platter of raw bone-in goat/mutton curry cuts",
+      83046
+    ],
+    [
+      "mutton",
+      "Mutton",
+      "Lamb, Mutton & Goat",
+      "meats_batch_2/lamb.webp",
+      "Oval platter of raw bone-in mutton curry cuts",
+      83046
+    ],
+    [
+      "lamb",
+      "Lamb",
+      "Lamb, Mutton & Goat",
+      "meats_batch_3/beef-chuck.webp",
+      "French-trimmed rack of lamb and lamb cutlets",
+      97942
+    ],
+    [
+      "lamb-leg",
+      "Lamb leg",
+      "Lamb, Mutton & Goat",
+      "meats_batch_2/duck.webp",
+      "Whole bone-in raw leg of lamb / mutton shank",
+      41120
+    ],
+    [
+      "lamb-loin",
+      "Lamb loin",
+      "Lamb, Mutton & Goat",
+      "meats_batch_3/lamb-loin.webp",
+      "Rolled and string-tied boneless lamb loin roast",
+      64524
+    ],
+    [
+      "beef",
+      "Beef",
+      "Red Meat & Beef",
+      "meats_batch_3/beef-sirloin.webp",
+      "Assortment board of fresh raw beef steak cuts",
+      109898
+    ],
+    [
+      "beef-tenderloin",
+      "Beef tenderloin",
+      "Red Meat & Beef",
+      "meats_batch_3/beef-brisket.webp",
+      "Two tied raw beef tenderloin medallions (filet mignon)",
+      92300
+    ],
+    [
+      "beef-sirloin",
+      "Beef sirloin",
+      "Red Meat & Beef",
+      "meats_batch_3/beef-round.webp",
+      "Raw marbled beef sirloin steak",
+      105804
+    ],
+    [
+      "beef-ribeye",
+      "Beef ribeye",
+      "Red Meat & Beef",
+      "meats_batch_3/beef-tenderloin.webp",
+      "Raw heavily marbled beef ribeye steak",
+      89028
+    ],
+    [
+      "beef-brisket",
+      "Beef brisket",
+      "Red Meat & Beef",
+      "meats_batch_3/lamb-liver.webp",
+      "Flat cut raw beef brisket with fat layer",
+      71970
+    ],
+    [
+      "beef-chuck",
+      "Beef chuck",
+      "Red Meat & Beef",
+      "meats_batch_3/lamb-shoulder.webp",
+      "Raw beef chuck / shoulder steak",
+      100816
+    ],
+    [
+      "beef-round",
+      "Beef round",
+      "Red Meat & Beef",
+      "meats_batch_3/beef-ribeye.webp",
+      "Raw lean cylindrical beef round roast",
+      87264
+    ],
+    [
+      "ground-beef",
+      "Ground beef",
+      "Red Meat & Beef",
+      "meats_batch_4/pork-belly.webp",
+      "Fresh raw ground beef mince",
+      86804
+    ],
+    [
+      "beef-liver",
+      "Beef liver",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_2/beef-liver.webp",
+      "Thick dark red raw beef liver block",
+      79544
+    ],
+    [
+      "beef-heart",
+      "Beef heart",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_2/beef-heart.webp",
+      "Large whole raw beef heart",
+      76620
+    ],
+    [
+      "beef-kidney",
+      "Beef kidney",
+      "Organ Meats & Cuts",
+      "meats_batch_4/beef-heart.webp",
+      "Whole multi-lobed raw bovine kidney",
+      57328
+    ],
+    [
+      "pork",
+      "Pork",
+      "Pork Cuts",
+      "meats_batch_4/beef-liver.webp",
+      "Assortment board of fresh raw pork cuts",
+      88448
+    ],
+    [
+      "pork-loin",
+      "Pork loin",
+      "Pork Cuts",
+      "meats_batch_4/pork-shoulder.webp",
+      "Whole raw boneless cylindrical pork loin roast",
+      50968
+    ],
+    [
+      "pork-tenderloin",
+      "Pork tenderloin",
+      "Pork Cuts",
+      "meats_batch_4/ground-beef.webp",
+      "Long raw whole pork tenderloin",
+      43256
+    ],
+    [
+      "pork-shoulder",
+      "Pork shoulder",
+      "Pork Cuts",
+      "meats_batch_4/pork-chop.webp",
+      "Marbled raw pork shoulder / Boston butt roast",
+      77138
+    ],
+    [
+      "pork-belly",
+      "Pork belly",
+      "Pork Cuts",
+      "meats_batch_4/pork-tenderloin.webp",
+      "Raw slab of pork belly with meat layers and rind",
+      67870
+    ],
+    [
+      "pork-chop",
+      "Pork chop",
+      "Pork Cuts",
+      "meats_batch_4/beef-kidney.webp",
+      "Three raw bone-in pork loin chops",
+      83714
+    ],
+    [
+      "ground-pork",
+      "Ground pork",
+      "Pork Cuts",
+      "meats_batch_5/bison.webp",
+      "Plate of fresh raw ground pork mince",
+      67258
+    ],
+    [
+      "pork-liver",
+      "Pork liver",
+      "Organ Meats & Cuts",
+      "meats_batch_4/pork-loin.webp",
+      "Three thick cross-cut slices of raw liver",
+      101526
+    ],
+    [
+      "pork-heart",
+      "Pork heart",
+      "Organ Meats & Cuts",
+      "meats_batch_4/pork.webp",
+      "Anatomical whole raw pork heart",
+      69420
+    ],
+    [
+      "pork-kidney",
+      "Pork kidney",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_2/pork-heart.webp",
+      "Two smooth bean-shaped raw pork kidneys",
+      47770
+    ],
+    [
+      "venison",
+      "Venison",
+      "Game & Specialty Meat",
+      "meats_batch_5/buffalo-meat.webp",
+      "Deep red game venison steaks with rosemary and peppercorns",
+      92950
+    ],
+    [
+      "rabbit",
+      "Rabbit",
+      "Game & Specialty Meat",
+      "meats_batch_5/ground-pork.webp",
+      "Whole dressed raw rabbit carcass with herbs",
+      54610
+    ],
+    [
+      "quail-meat",
+      "Quail meat",
+      "Poultry & Fowl",
+      "meats_batch_5/pork-liver.webp",
+      "8 whole dressed raw quails",
+      63930
+    ],
+    [
+      "pheasant",
+      "Pheasant",
+      "Poultry & Fowl",
+      "meats_batch_5/pork-kidney.webp",
+      "Whole dressed wild game bird / pheasant",
+      57578
+    ],
+    [
+      "bison",
+      "Bison",
+      "Red Meat & Beef",
+      "meats_batch_5/buffalo-meat.webp",
+      "Deep red bison steaks with rosemary and peppercorns",
+      92950
+    ],
+    [
+      "buffalo-meat",
+      "Buffalo meat",
+      "Red Meat & Beef",
+      "meats_batch_5/quail-meat.webp",
+      "Four thick round lean red meat medallions",
+      105986
+    ],
+    [
+      "chicken-neck",
+      "Chicken neck",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_1/mutton-kidney.webp",
+      "Four fresh raw chicken necks",
+      67818
+    ],
+    [
+      "chicken-feet",
+      "Chicken feet",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_1/chicken-feet.webp",
+      "Clean raw chicken feet",
+      68338
+    ],
+    [
+      "mutton-liver",
+      "Mutton liver",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_1/mutton-liver.webp",
+      "Two lobes of raw mutton liver",
+      79450
+    ],
+    [
+      "mutton-kidney",
+      "Mutton kidney",
+      "Organ Meats & Cuts",
+      "meats_batch_5/venison.webp",
+      "Tray of six smooth raw mutton kidneys",
+      61816
+    ],
+    [
+      "mutton-brain",
+      "Mutton brain",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_1/chicken-heart.webp",
+      "Whole fresh raw mutton brain",
+      53238
+    ],
+    [
+      "mutton-heart",
+      "Mutton heart",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_1/chicken-gizzard.webp",
+      "Whole raw sheep / mutton heart",
+      69850
+    ],
+    [
+      "mutton-tongue",
+      "Mutton tongue",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_1/chicken-liver.webp",
+      "Whole raw mutton tongue",
+      75148
+    ],
+    [
+      "beef-tongue",
+      "Beef tongue",
+      "Organ Meats & Cuts",
+      "other_non_veg_batch_2/beef-tongue.webp",
+      "Large whole raw beef tongue",
+      89128
+    ],
+    [
+      "frog-legs",
+      "Frog legs",
+      "Game & Specialty Meat",
+      "other_non_veg_batch_4/frog-legs.webp",
+      "Clean raw skinned frog legs",
+      45766
+    ],
+    [
+      "mutton-chops",
+      "Mutton Chops (Lamb Chops)",
+      "Lamb, Mutton & Goat",
+      "meats_batch_2/turkey.webp",
+      "Raw lamb/mutton chops with rib bone and meat thermometer",
+      78496
+    ],
+    [
+      "beef-oxtail",
+      "Beef Oxtail",
+      "Red Meat & Beef",
+      "meats_batch_2/duck-leg.webp",
+      "Bone-in cross-cut beef oxtail segments with marrow bone",
+      101664
+    ]
+  ],
+  "placeholder_items": [
+    [
+      "turkey-breast",
+      "Turkey breast",
+      "Poultry & Fowl"
+    ],
+    [
+      "duck",
+      "Duck",
+      "Poultry & Fowl"
+    ],
+    [
+      "lamb-shoulder",
+      "Lamb shoulder",
+      "Lamb, Mutton & Goat"
+    ],
+    [
+      "lamb-liver",
+      "Lamb liver",
+      "Organ Meats & Cuts"
+    ],
+    [
+      "kadaknath-chicken",
+      "Kadaknath Chicken",
+      "Poultry & Fowl"
+    ],
+    [
+      "country-chicken",
+      "Country Chicken (Nattu Kozhi)",
+      "Poultry & Fowl"
+    ],
+    [
+      "goose",
+      "Goose Meat",
+      "Poultry & Fowl"
+    ],
+    [
+      "guinea-fowl",
+      "Guinea Fowl",
+      "Game & Specialty Meat"
+    ],
+    [
+      "squab",
+      "Squab (Pigeon Meat)",
+      "Game & Specialty Meat"
+    ],
+    [
+      "turkey-drumstick",
+      "Turkey Drumstick",
+      "Poultry & Fowl"
+    ],
+    [
+      "mutton-shank",
+      "Mutton Shank (Nalli Mutton)",
+      "Lamb, Mutton & Goat"
+    ],
+    [
+      "mutton-ribs",
+      "Mutton Ribs (Chaamp)",
+      "Lamb, Mutton & Goat"
+    ],
+    [
+      "keema",
+      "Mutton Keema (Minced Meat)",
+      "Lamb, Mutton & Goat"
+    ],
+    [
+      "bone-marrow",
+      "Bone Marrow (Nalli)",
+      "Organ Meats & Cuts"
+    ],
+    [
+      "mutton-paya",
+      "Mutton Paya (Goat Trotters)",
+      "Organ Meats & Cuts"
+    ],
+    [
+      "mutton-tripe",
+      "Mutton Tripe (Ojri / Boti)",
+      "Organ Meats & Cuts"
+    ],
+    [
+      "veal",
+      "Veal Cutlet",
+      "Red Meat & Beef"
+    ],
+    [
+      "beef-short-ribs",
+      "Beef Short Ribs",
+      "Red Meat & Beef"
+    ],
+    [
+      "beef-tripe",
+      "Beef Tripe (Honeycomb Tripe)",
+      "Organ Meats & Cuts"
+    ],
+    [
+      "pork-ribs",
+      "Pork Ribs (Baby Back Ribs)",
+      "Pork Cuts"
+    ],
+    [
+      "bacon",
+      "Pork Bacon (Streaky Bacon)",
+      "Pork Cuts"
+    ],
+    [
+      "ham",
+      "Ham (Prosciutto / Cured Leg)",
+      "Pork Cuts"
+    ],
+    [
+      "pork-sausage",
+      "Pork Sausage (Bratwurst)",
+      "Pork Cuts"
+    ],
+    [
+      "cornish-hen",
+      "Cornish Game Hen",
+      "Poultry & Fowl"
+    ]
+  ]
+}

@@ -1,7 +1,8 @@
-import ProductDetailPage, { generateStaticParams as generateProductParams } from '../../[id]/page';
+import ProductDetailPage from '../../[id]/page';
+import { getCategoryStaticParams } from '@/utils/generateCategoryStaticParams';
 
 export function generateStaticParams() {
-  return generateProductParams();
+  return getCategoryStaticParams('pulses');
 }
 
 export default ProductDetailPage;

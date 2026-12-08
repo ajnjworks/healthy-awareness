@@ -2,24 +2,37 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Flame, Star, CheckCircle2, ArrowRight, Sparkles, ChevronRight } from 'lucide-react';
-import { TRENDING_FOODS } from '../../data/foodsData';
+import { Flame, Star, CheckCircle2, ArrowRight, Sparkles, ChevronRight, RotateCw } from 'lucide-react';
 import { TrendingCard } from './TrendingCard';
 import { Button } from '../ui/Button';
+import { DailyPickItem, DynamicTrendingItem } from '../../utils/dynamicHomeData';
 
 import i18n from '../../data/i18n/en.json';
 
 interface TrendingAndPickSectionProps {
   onSelectFood: (foodId: string) => void;
+  dailyPick?: DailyPickItem | null;
+  trendingFoods?: DynamicTrendingItem[] | null;
+  onRefreshPick?: () => void;
+  onRefreshTrending?: () => void;
 }
 
-export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({ onSelectFood }) => {
+export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
+  onSelectFood,
+  dailyPick,
+  trendingFoods,
+  onRefreshPick,
+  onRefreshTrending,
+}) => {
+  const pick = dailyPick;
+  const trendingList = trendingFoods;
+
   return (
     <section className="pt-1 pb-4 sm:pt-1.5 sm:pb-5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Left Container: Trending Today */}
-          <div className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800/80 shadow-xs flex flex-col justify-between space-y-4">
+          <div className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800/80 shadow-sm flex flex-col justify-between space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Flame className="w-5 h-5 text-orange-500 fill-orange-500" />
@@ -27,98 +40,176 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({ 
                   {i18n.trending.title}
                 </h2>
               </div>
-              <Link
-                href="/healthy-foods"
-                className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
-              >
-                {i18n.trending.viewAll} <ChevronRight className="w-4 h-4" />
-              </Link>
+              <div className="flex items-center gap-2">
+                {onRefreshTrending && (
+                  <button
+                    onClick={onRefreshTrending}
+                    className="p-1 rounded-full text-slate-400 hover:text-orange-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                    title="Shuffle Trending Items"
+                    aria-label="Shuffle Trending Items"
+                  >
+                    <RotateCw className="w-3.5 h-3.5" />
+                  </button>
+                )}
+                <Link
+                  href="/healthy-foods"
+                  className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
+                >
+                  {i18n.trending.viewAll} <ChevronRight className="w-4 h-4" />
+                </Link>
+              </div>
             </div>
 
             {/* 5 Columns Grid for Trending Cards */}
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3">
-              {TRENDING_FOODS.map((item) => (
-                <TrendingCard
-                  key={item.id}
-                  id={item.id}
-                  name={item.name}
-                  badge={item.badge}
-                  badgeType={item.badgeType}
-                  views={item.views}
-                  image={item.image}
-                  onClick={onSelectFood}
-                />
-              ))}
+              {trendingList ? (
+                trendingList.map((item: any) => (
+                  <TrendingCard
+                    key={item.id}
+                    id={item.id}
+                    name={item.name}
+                    badge={item.badge}
+                    badgeType={item.badgeType}
+                    views={item.views}
+                    image={item.image}
+                    category={item.category}
+                    categorySlug={item.categorySlug}
+                    onClick={onSelectFood}
+                  />
+                ))
+              ) : (
+                Array.from({ length: 5 }).map((_, idx) => (
+                  <div
+                    key={idx}
+                    className="rounded-2xl shimmer-box border border-slate-200/80 dark:border-slate-800 h-48 sm:h-52"
+                  />
+                ))
+              )}
             </div>
           </div>
 
           {/* Right Container: Daily Healthy Pick */}
-          <div className="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800/80 shadow-xs flex flex-col justify-between space-y-4">
-            <div className="flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-amber-500 fill-amber-500" />
-              <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight">
-                {i18n.trending.dailyPick}
-              </h2>
+          <div className="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800/80 shadow-sm flex flex-col justify-between space-y-4">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Sparkles className="w-5 h-5 text-amber-500 fill-amber-500" />
+                <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight">
+                  {i18n.trending.dailyPick}
+                </h2>
+              </div>
+              <div className="flex items-center gap-2">
+                {onRefreshPick && (
+                  <button
+                    onClick={onRefreshPick}
+                    className="p-1 rounded-full text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                    title="Change Daily Pick"
+                    aria-label="Change Daily Pick"
+                  >
+                    <RotateCw className="w-3.5 h-3.5" />
+                  </button>
+                )}
+                {pick && (
+                  <Link
+                    href={`/healthy-foods/${pick.categorySlug}`}
+                    className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
+                  >
+                    All {pick.categoryDisplayName} <ChevronRight className="w-4 h-4" />
+                  </Link>
+                )}
+              </div>
             </div>
 
             {/* Featured Daily Pick Card Layout */}
+            {pick ? (
             <div className="grid grid-cols-12 gap-4 items-center flex-1">
-              {/* Almonds Image Showcase */}
-              <div className="col-span-5 relative aspect-square rounded-2xl overflow-hidden shadow-xs border border-slate-100 dark:border-slate-800">
+              {/* Daily Pick Image Showcase */}
+              <div
+                role="button"
+                tabIndex={0}
+                onClick={() => onSelectFood(pick.id)}
+                className="col-span-5 relative aspect-square rounded-2xl overflow-hidden shadow-xs border border-slate-200/70 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-800/60 p-2 flex items-center justify-center cursor-pointer group"
+                title={`Click to view ${pick.name} details`}
+              >
                 <img
-                  src="https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=400&q=80"
-                  alt="Almonds bowl"
+                  src={pick.image}
+                  alt={pick.name}
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80';
+                    (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                   }}
-                  className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal transform group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
 
               {/* Details & Bullet Points */}
               <div className="col-span-7 space-y-3">
                 <div className="space-y-1">
-                  <h3 className="text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Almonds
+                  <div className="flex items-center gap-1.5 flex-wrap">
+                    <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/70 px-2 py-0.5 rounded-md border border-emerald-200/50 dark:border-emerald-800/50">
+                      {pick.categoryDisplayName}
+                    </span>
+                    <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                      {pick.badge}
+                    </span>
+                  </div>
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight line-clamp-1">
+                    {pick.name}
                   </h3>
-                  <div className="flex items-center gap-0.5 text-amber-400">
+                  <div className="flex items-center gap-1 text-amber-400">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-amber-400" />
+                      <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
                     ))}
+                    <span className="text-xs font-bold text-slate-600 dark:text-slate-400 ml-1">
+                      {pick.rating || 5.0}
+                    </span>
                   </div>
                 </div>
 
                 <ul className="space-y-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    <span>Supports Heart Health</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    <span>Brain Health</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    <span>Rich in Vitamin E</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    <span>Good Source of Protein</span>
-                  </li>
+                  {pick.bullets.slice(0, 4).map((bullet, idx) => (
+                    <li key={idx} className="flex items-start gap-1.5">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                      <span className="line-clamp-1">{bullet}</span>
+                    </li>
+                  ))}
                 </ul>
 
-                <div className="pt-1">
+                <div className="pt-1 flex flex-wrap items-center gap-2">
                   <Button
                     variant="primary"
-                    onClick={() => onSelectFood('almonds')}
+                    onClick={() => onSelectFood(pick.id)}
                     icon={<ArrowRight className="w-4 h-4 ml-1" />}
-                    className="bg-emerald-600 hover:bg-emerald-700 font-bold text-xs px-4 py-2"
+                    className="bg-emerald-600 hover:bg-emerald-700 font-bold text-xs px-3 py-2 cursor-pointer shadow-xs"
                   >
                     {i18n.trending.learnMore}
                   </Button>
+                  <Link
+                    href={`/healthy-foods/${pick.categorySlug}`}
+                    className="inline-flex items-center gap-1 text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-emerald-500 transition-colors bg-white dark:bg-slate-800/80 shadow-2xs"
+                  >
+                    <span>View all {pick.categoryDisplayName}</span>
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </Link>
                 </div>
               </div>
             </div>
+            ) : (
+              <div className="grid grid-cols-12 gap-4 items-center flex-1">
+                <div className="col-span-5 aspect-square rounded-2xl shimmer-box" />
+                <div className="col-span-7 space-y-3">
+                  <div className="h-4 w-24 rounded shimmer-box" />
+                  <div className="h-7 w-40 rounded-md shimmer-box" />
+                  <div className="space-y-2 pt-1">
+                    <div className="h-3 w-full rounded shimmer-box" />
+                    <div className="h-3 w-5/6 rounded shimmer-box" />
+                    <div className="h-3 w-4/5 rounded shimmer-box" />
+                  </div>
+                  <div className="flex gap-2 pt-1">
+                    <div className="h-8 w-24 rounded-xl shimmer-box" />
+                    <div className="h-8 w-28 rounded-xl shimmer-box" />
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </div>

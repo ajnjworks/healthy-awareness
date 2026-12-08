@@ -9,7 +9,7 @@ interface BestTimeSectionProps {
 
 export const BestTimeSection: React.FC<BestTimeSectionProps> = ({ bestTime }) => {
   return (
-    <section id="best-time" className="scroll-mt-24 bg-amber-50/70 dark:bg-amber-950/30 rounded-3xl p-4 sm:p-5 border border-amber-100 dark:border-amber-900/40 shadow-xs space-y-3 w-full h-full flex flex-col">
+    <section id="best-time" className="scroll-mt-24 bg-amber-50/90 dark:bg-amber-950/30 rounded-3xl p-4 sm:p-5 border border-amber-200/80 dark:border-amber-900/40 shadow-sm space-y-3 w-full h-full flex flex-col">
       <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
         {i18n.bestTime.title}
       </h3>

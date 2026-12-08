@@ -47,8 +47,8 @@
       "storageTips": "Keep powder dry and airtight; refrigerate fresh rhizome.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/turmeric.webp",
+        "hero": "/spices/images/turmeric.webp"
       },
       "seo": {
         "title": "Turmeric nutrition, benefits and health information",
@@ -59,7 +59,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/turmeric.webp"
     },
     {
       "id": "spice-cumin",
@@ -94,8 +95,8 @@
       "storageTips": "Store airtight away from heat and moisture.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/cumin.webp",
+        "hero": "/spices/images/cumin.webp"
       },
       "seo": {
         "title": "Cumin nutrition, benefits and health information",
@@ -106,7 +107,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/cumin.webp"
     },
     {
       "id": "spice-coriander",
@@ -141,8 +143,8 @@
       "storageTips": "Store airtight and dry.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/coriander-seeds.webp",
+        "hero": "/spices/images/coriander-seeds.webp"
       },
       "seo": {
         "title": "Coriander Seeds nutrition, benefits and health information",
@@ -153,7 +155,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/coriander-seeds.webp"
     },
     {
       "id": "spice-black-pepper",
@@ -188,8 +191,8 @@
       "storageTips": "Store airtight away from moisture.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/black-pepper.webp",
+        "hero": "/spices/images/black-pepper.webp"
       },
       "seo": {
         "title": "Black Pepper nutrition, benefits and health information",
@@ -200,7 +203,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/black-pepper.webp"
     },
     {
       "id": "spice-cinnamon",
@@ -235,8 +239,8 @@
       "storageTips": "Store airtight and dry.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/cinnamon.webp",
+        "hero": "/spices/images/cinnamon.webp"
       },
       "seo": {
         "title": "Cinnamon nutrition, benefits and health information",
@@ -247,7 +251,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/cinnamon.webp"
     },
     {
       "id": "spice-ginger",
@@ -283,8 +288,8 @@
       "storageTips": "Refrigerate fresh ginger; keep dry.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/ginger.webp",
+        "hero": "/spices/images/ginger.webp"
       },
       "seo": {
         "title": "Ginger nutrition, benefits and health information",
@@ -295,7 +300,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/ginger.webp"
     },
     {
       "id": "spice-garlic",
@@ -331,8 +337,8 @@
       "storageTips": "Store in a cool, dry, ventilated place.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/spices/images/garlic.webp",
+        "hero": "/spices/images/garlic.webp"
       },
       "seo": {
         "title": "Garlic nutrition, benefits and health information",
@@ -343,7 +349,1285 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/spices/images/garlic.webp"
+    },
+    {
+      "id": "spice-green-cardamom",
+      "name": "Green Cardamom",
+      "slug": "green-cardamom",
+      "category": "Spices & Herbs",
+      "botanicalName": "Elettaria cardamomum",
+      "commonNames": [
+        "Chhoti Elaichi",
+        "Elaichi",
+        "Yelakkai"
+      ],
+      "description": "Fragrant, sweet-pungent green pods essential for aromatic chai, biryanis, and traditional desserts.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 311,
+        "carbohydrates_g": 68.5,
+        "fiber_g": 28.0,
+        "protein_g": 10.8,
+        "fat_g": 6.7,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 1119
+      },
+      "healthBenefits": [
+        "Provides potent volatile terpenes that stimulate digestive enzymes and reduce bloating.",
+        "Naturally freshens breath and supports oral microbial balance.",
+        "Contains plant antioxidants that support blood pressure regulation."
+      ],
+      "cautions": [
+        "Culinary whole pods and ground seeds are safe; do not ingest undiluted essential oils.",
+        "Use in moderation if prone to gallstones."
+      ],
+      "servingSuggestions": "Lightly crush whole pods and simmer in tea, rice dishes, curries, or ground into puddings.",
+      "selectionTips": "Choose plump, vibrant green pods that feel heavy and tightly sealed without yellow fading.",
+      "storageTips": "Store whole unopened pods in an airtight, opaque container away from heat to retain volatile oils.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/green-cardamom.webp",
+        "hero": "/spices/images/green-cardamom.webp"
+      },
+      "seo": {
+        "title": "Green Cardamom nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Green Cardamom.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/green-cardamom.webp"
+    },
+    {
+      "id": "spice-cloves",
+      "name": "Cloves",
+      "slug": "cloves",
+      "category": "Spices & Herbs",
+      "botanicalName": "Syzygium aromaticum",
+      "commonNames": [
+        "Laung",
+        "Lavang",
+        "Kirambu"
+      ],
+      "description": "Dried aromatic flower buds containing an extraordinarily high concentration of eugenol and antioxidant polyphenols.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 274,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 33.9,
+        "protein_g": 6.0,
+        "fat_g": 13.0,
+        "sugars_g": 2.4,
+        "vitaminC_mg": 0.2,
+        "potassium_mg": 1020
+      },
+      "healthBenefits": [
+        "One of the highest natural dietary sources of antioxidant polyphenols.",
+        "Eugenol acts as a potent antimicrobial agent supporting tooth and gum health.",
+        "Helps soothe gastric spasms and stimulates digestive enzyme secretion."
+      ],
+      "cautions": [
+        "Extremely potent spice; only 1 to 3 cloves are needed per whole family meal.",
+        "Clove essential oil is caustic to mucus membranes if used undiluted."
+      ],
+      "servingSuggestions": "Stud whole into onions for broths, infuse in spiced chai, or temper into curries and biryanis.",
+      "selectionTips": "Look for unbroken flower buds with a plump reddish-brown stem and intact pale head.",
+      "storageTips": "Keep whole cloves in an airtight glass jar in a dark pantry for up to one year.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/cloves.webp",
+        "hero": "/spices/images/cloves.webp"
+      },
+      "seo": {
+        "title": "Cloves nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Cloves.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/cloves.webp"
+    },
+    {
+      "id": "spice-mustard-seeds",
+      "name": "Mustard Seeds",
+      "slug": "mustard-seeds",
+      "category": "Spices & Herbs",
+      "botanicalName": "Brassica nigra / juncea",
+      "commonNames": [
+        "Rai",
+        "Sarson",
+        "Kadugu"
+      ],
+      "description": "Small pungent round seeds that crackle in hot oil to release distinctive nutty, brassica aromatics and isothiocyanates.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 508,
+        "carbohydrates_g": 28.1,
+        "fiber_g": 12.2,
+        "protein_g": 26.1,
+        "fat_g": 36.2,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 7.1,
+        "potassium_mg": 738
+      },
+      "healthBenefits": [
+        "Glucosinolates hydrolyze into allylisothiocyanate upon heating, stimulating metabolism.",
+        "Rich in dietary selenium and magnesium supporting cellular anti-inflammatory pathways.",
+        "Essential tadka component that activates gastric juices for smooth digestion."
+      ],
+      "cautions": [
+        "Mustard is an identified allergen in food safety standards; label clearly.",
+        "Raw unheated seeds have an intense burning pungency; always crackle in oil or grind with water."
+      ],
+      "servingSuggestions": "Sizzle in warm ghee or coconut oil until they pop as the opening foundation for dals and curries.",
+      "selectionTips": "Choose clean, uniform, shiny dark brown or black seeds free of debris.",
+      "storageTips": "Store in a dry airtight container away from ambient kitchen moisture.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/mustard-seeds.webp",
+        "hero": "/spices/images/mustard-seeds.webp"
+      },
+      "seo": {
+        "title": "Mustard Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Mustard Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/mustard-seeds.webp"
+    },
+    {
+      "id": "spice-fennel-seeds",
+      "name": "Fennel Seeds",
+      "slug": "fennel-seeds",
+      "category": "Spices & Herbs",
+      "botanicalName": "Foeniculum vulgare",
+      "commonNames": [
+        "Saunf",
+        "Somp",
+        "Perunjeeragam"
+      ],
+      "description": "Sweet, aromatic licorice-tinged seeds widely chewed as an after-meal digestive refresher and culinary spice.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 345,
+        "carbohydrates_g": 52.3,
+        "fiber_g": 39.8,
+        "protein_g": 15.8,
+        "fat_g": 14.9,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 1694
+      },
+      "healthBenefits": [
+        "Anethole helps relax intestinal smooth muscle, alleviating bloating and stomach cramps.",
+        "Natural breath cleanser that stimulates salivary flow and suppresses harmful mouth microbes.",
+        "Provides an impressive 39.8g of dietary fibre per 100g."
+      ],
+      "cautions": [
+        "Culinary amounts are very safe; avoid concentrated medicinal extracts during pregnancy without doctor advice."
+      ],
+      "servingSuggestions": "Chew half a teaspoon raw after rich meals, brew into soothing herbal tea, or roast into spice rubs.",
+      "selectionTips": "Opt for bright greenish seeds with pronounced ridges rather than dull yellowish ones.",
+      "storageTips": "Store in an airtight jar in a cool, shaded spice rack.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/fennel-seeds.webp",
+        "hero": "/spices/images/fennel-seeds.webp"
+      },
+      "seo": {
+        "title": "Fennel Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Fennel Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/fennel-seeds.webp"
+    },
+    {
+      "id": "spice-fenugreek-seeds",
+      "name": "Fenugreek Seeds",
+      "slug": "fenugreek-seeds",
+      "category": "Spices & Herbs",
+      "botanicalName": "Trigonella foenum-graecum",
+      "commonNames": [
+        "Methi Dana",
+        "Vendhayam",
+        "Menthulu"
+      ],
+      "description": "Golden amber rhombic seeds with a pleasant bitter-sweet maple note, renowned for glycemic and metabolic support.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 323,
+        "carbohydrates_g": 58.3,
+        "fiber_g": 24.6,
+        "protein_g": 23.0,
+        "fat_g": 6.4,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 770
+      },
+      "healthBenefits": [
+        "Soluble galactomannan fiber slows carbohydrate absorption and stabilizes postprandial blood sugar.",
+        "4-hydroxyisoleucine supports healthy pancreatic insulin response.",
+        "Supports healthy cholesterol profiles and gut mucosal integrity."
+      ],
+      "cautions": [
+        "May enhance the effect of glucose-lowering drugs; monitor levels closely.",
+        "Do not burn in oil as prolonged excessive frying yields an astringent bitterness."
+      ],
+      "servingSuggestions": "Soak overnight in water and drink on an empty stomach, or lightly roast into sambar and curry powders.",
+      "selectionTips": "Choose clean, hard, amber-yellow angular seeds free of dark discoloration.",
+      "storageTips": "Store airtight in a cool dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/fenugreek-seeds.webp",
+        "hero": "/spices/images/fenugreek-seeds.webp"
+      },
+      "seo": {
+        "title": "Fenugreek Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Fenugreek Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/fenugreek-seeds.webp"
+    },
+    {
+      "id": "spice-ajwain",
+      "name": "Ajwain (Carom Seeds)",
+      "slug": "ajwain",
+      "category": "Spices & Herbs",
+      "botanicalName": "Trachyspermum ammi",
+      "commonNames": [
+        "Carom Seeds",
+        "Omam",
+        "Vamu"
+      ],
+      "description": "Pungent, thyme-scented tiny seeds loaded with natural thymol, delivering rapid relief for gas, heaviness, and indigestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 305,
+        "carbohydrates_g": 43.0,
+        "fiber_g": 21.0,
+        "protein_g": 16.0,
+        "fat_g": 15.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1350
+      },
+      "healthBenefits": [
+        "Concentrated thymol relaxes the digestive tract and rapidly relieves flatulence and acidity.",
+        "Provides mild bronchial bronchodilation when inhaled in herbal steam.",
+        "Key traditional addition to heavy fried doughs (parathas, samosas) to assist effortless digestion."
+      ],
+      "cautions": [
+        "Intensely pungent; only a small pinch (1/4 tsp) is required per preparation.",
+        "Excessive intake can increase body heat in sensitive individuals."
+      ],
+      "servingSuggestions": "Rub between palms to release aromatic oils before adding to bread doughs, lentils, or boiling in water as omam water.",
+      "selectionTips": "Choose small, greyish-green striated seeds with a sharp aromatic thyme scent.",
+      "storageTips": "Keep in an airtight spice jar away from moisture.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/ajwain.webp",
+        "hero": "/spices/images/ajwain.webp"
+      },
+      "seo": {
+        "title": "Ajwain (Carom Seeds) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Ajwain (Carom Seeds).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/ajwain.webp"
+    },
+    {
+      "id": "spice-asafoetida",
+      "name": "Asafoetida (Hing)",
+      "slug": "asafoetida",
+      "category": "Spices & Herbs",
+      "botanicalName": "Ferula foetida",
+      "commonNames": [
+        "Hing",
+        "Perungayam",
+        "Inguva"
+      ],
+      "description": "Aromatic dried oleo-gum-resin that blooms in warm oil into a deeply savory, allium-like flavor, essential for digesting legumes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 297,
+        "carbohydrates_g": 67.8,
+        "fiber_g": 4.1,
+        "protein_g": 4.0,
+        "fat_g": 1.1,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 390
+      },
+      "healthBenefits": [
+        "Contains active sulfurous compounds that counteract the oligosaccharide gas produced by lentils and beans.",
+        "Stimulates pancreatic digestive enzymes, improving fat and carbohydrate breakdown.",
+        "Offers anti-spasmodic benefits for colicky abdominal pain."
+      ],
+      "cautions": [
+        "Commercial compounded hing powders often blend with wheat flour; use pure resin if gluten-sensitive.",
+        "Raw aroma is pungent and sulfurous; always cook in warm oil or ghee."
+      ],
+      "servingSuggestions": "Add a tiny pinch (1/8 tsp) directly into hot oil alongside cumin or mustard seeds at the start of cooking.",
+      "selectionTips": "Choose reputable compounded hing with a clean aroma or whole rock resin for intense purity.",
+      "storageTips": "Store in double-sealed airtight containers to prevent aroma from transferring to other spices.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/asafoetida.webp",
+        "hero": "/spices/images/asafoetida.webp"
+      },
+      "seo": {
+        "title": "Asafoetida (Hing) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Asafoetida (Hing).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/asafoetida.webp"
+    },
+    {
+      "id": "spice-star-anise",
+      "name": "Star Anise",
+      "slug": "star-anise",
+      "category": "Spices & Herbs",
+      "botanicalName": "Illicium verum",
+      "commonNames": [
+        "Chakra Phool",
+        "Badiyan",
+        "Anakkavadi"
+      ],
+      "description": "Exquisite eight-pointed star pods rich in antiviral shikimic acid, lending deep sweet-spicy licorice complexity to broths and curries.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 337,
+        "carbohydrates_g": 50.0,
+        "fiber_g": 14.6,
+        "protein_g": 17.6,
+        "fat_g": 15.9,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 1441
+      },
+      "healthBenefits": [
+        "Natural primary source of shikimic acid, a compound used in modern pharmaceutical antivirals.",
+        "Lignans and flavonoids provide potent antimicrobial protection.",
+        "Stimulates digestive secretions and relieves intestinal colic."
+      ],
+      "cautions": [
+        "Ensure purchase of authentic culinary Chinese star anise (Illicium verum); avoid toxic Japanese star anise (Illicium anisatum)."
+      ],
+      "servingSuggestions": "Simmer 1 whole star in biryani, Chinese master stocks, pho broths, or mulled ciders.",
+      "selectionTips": "Look for whole, unbroken 8-pointed stars with lustrous brown seeds intact within the boat-shaped pods.",
+      "storageTips": "Store whole in a tight-lidded glass jar in a dry, dark cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/star-anise.webp",
+        "hero": "/spices/images/star-anise.webp"
+      },
+      "seo": {
+        "title": "Star Anise nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Star Anise.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/star-anise.webp"
+    },
+    {
+      "id": "spice-nutmeg",
+      "name": "Nutmeg",
+      "slug": "nutmeg",
+      "category": "Spices & Herbs",
+      "botanicalName": "Myristica fragrans",
+      "commonNames": [
+        "Jaiphal",
+        "Jathikkai"
+      ],
+      "description": "Rich, warming seed kernel with woody sweet complexity, freshly grated into desserts, creamy sauces, and sleep-inducing milk.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 525,
+        "carbohydrates_g": 49.3,
+        "fiber_g": 20.8,
+        "protein_g": 5.8,
+        "fat_g": 36.3,
+        "sugars_g": 2.8,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 350
+      },
+      "healthBenefits": [
+        "Traditionally used in warm nighttime milk to promote relaxation and restful restorative sleep.",
+        "Stimulates gastrointestinal enzyme secretion and alleviates nausea.",
+        "Possesses antibacterial properties against oral pathogen Streptococcus mutans."
+      ],
+      "cautions": [
+        "Strictly consume in pinch culinary amounts (under 1/4 tsp); large doses (5g+) contain myristicin which is toxic.",
+        "Avoid supplemental doses during pregnancy."
+      ],
+      "servingSuggestions": "Grate fresh with a microplane over béchamel sauce, spiced milk, oatmeal, or baked pies.",
+      "selectionTips": "Choose whole, heavy, oval nuts that make a clean rattling sound when shaken.",
+      "storageTips": "Whole nuts stay fresh for years in an airtight jar; grate only when needed.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/nutmeg.webp",
+        "hero": "/spices/images/nutmeg.webp"
+      },
+      "seo": {
+        "title": "Nutmeg nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Nutmeg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/nutmeg.webp"
+    },
+    {
+      "id": "spice-saffron",
+      "name": "Saffron",
+      "slug": "saffron",
+      "category": "Spices & Herbs",
+      "botanicalName": "Crocus sativus",
+      "commonNames": [
+        "Kesar",
+        "Zafran",
+        "Kungumapoo"
+      ],
+      "description": "The world's most prized spice; delicate crimson flower stigmas delivering radiant golden hues, floral aroma, and mood enhancement.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 310,
+        "carbohydrates_g": 65.4,
+        "fiber_g": 3.9,
+        "protein_g": 11.4,
+        "fat_g": 5.9,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 80.8,
+        "potassium_mg": 1724
+      },
+      "healthBenefits": [
+        "Crocin and crocetin cross the blood-brain barrier to support dopamine and serotonin balance, enhancing mood.",
+        "Protects retinal cells and macula against oxidative photoreceptor stress.",
+        "Infuses skin with glowing carotenoid antioxidants that help neutralize UV-induced radicals."
+      ],
+      "cautions": [
+        "Extremely high-value spice; be wary of artificial adulterants. Authentic saffron colors water slowly to vibrant yellow.",
+        "Avoid high medicinal doses (>5g) in pregnancy."
+      ],
+      "servingSuggestions": "Steep 5-8 strands in 2 tablespoons of warm milk or water for 15 minutes before stirring into rice, desserts, or tea.",
+      "selectionTips": "Select deep crimson threads with slightly flared orange tips; avoid products with yellow filaments.",
+      "storageTips": "Wrap tightly in foil and keep inside an airtight opaque tin in a dark, cool cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/saffron.webp",
+        "hero": "/spices/images/saffron.webp"
+      },
+      "seo": {
+        "title": "Saffron nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Saffron.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/saffron.webp"
+    },
+    {
+      "id": "spice-white-pepper",
+      "name": "White Pepper",
+      "slug": "white-pepper",
+      "category": "Spices & Herbs",
+      "botanicalName": "Piper nigrum [white]",
+      "commonNames": [
+        "Safed Mirch",
+        "Vellai Milagu"
+      ],
+      "description": "Fully ripened peppercorns with the outer fruit skin removed, offering sharp, earthy, clean heat without black specks.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 296,
+        "carbohydrates_g": 68.6,
+        "fiber_g": 26.2,
+        "protein_g": 10.4,
+        "fat_g": 2.1,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 73
+      },
+      "healthBenefits": [
+        "Concentrated piperine stimulates digestive hydrochloric acid secretion in the stomach.",
+        "Ideal for white sauces, mashed potatoes, and clear broths where dark pepper flakes are undesirable.",
+        "Helps clear nasal passages and stimulates decongestion."
+      ],
+      "cautions": [
+        "Slightly fermented, pungent profile; use with a lighter touch than black pepper."
+      ],
+      "servingSuggestions": "Grind fresh into cream soups, mayonnaise, egg dishes, and Chinese hot and sour soups.",
+      "selectionTips": "Choose clean, creamy-white peppercorns of uniform size without grey or mildew spots.",
+      "storageTips": "Store in an airtight glass grinder away from kitchen steam.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/white-pepper.webp",
+        "hero": "/spices/images/white-pepper.webp"
+      },
+      "seo": {
+        "title": "White Pepper nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for White Pepper.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/white-pepper.webp"
+    },
+    {
+      "id": "spice-mace",
+      "name": "Mace (Javitri)",
+      "slug": "mace",
+      "category": "Spices & Herbs",
+      "botanicalName": "Myristica fragrans aril",
+      "commonNames": [
+        "Javitri",
+        "Jathipathri"
+      ],
+      "description": "The beautiful, lacy orange-red aril surrounding the nutmeg seed, providing a lighter, more refined, floral-nutty flavor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 475,
+        "carbohydrates_g": 50.5,
+        "fiber_g": 20.2,
+        "protein_g": 6.7,
+        "fat_g": 32.4,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 463
+      },
+      "healthBenefits": [
+        "Macelignan provides neuroprotective properties and supports memory retention.",
+        "Soothes nervous digestive tracts and assists in relieving gas and bloating.",
+        "Exhibits strong antibacterial activity against oral microorganisms."
+      ],
+      "cautions": [
+        "Contains myristicin; use in modest culinary quantities like nutmeg."
+      ],
+      "servingSuggestions": "Drop 1-2 dried blades of mace into biryanis, pot roasts, or grind into Mughlai spice blends.",
+      "selectionTips": "Choose whole, pliable, bright orange-yellow blades rather than dull brittle fragments.",
+      "storageTips": "Store in a light-proof tin in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/mace.webp",
+        "hero": "/spices/images/mace.webp"
+      },
+      "seo": {
+        "title": "Mace (Javitri) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Mace (Javitri).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/mace.webp"
+    },
+    {
+      "id": "spice-black-stone-flower",
+      "name": "Black Stone Flower (Kalpasi)",
+      "slug": "black-stone-flower",
+      "category": "Spices & Herbs",
+      "botanicalName": "Parmotrema perlatum",
+      "commonNames": [
+        "Kalpasi",
+        "Dagad Phool",
+        "Pathar Ke Phool"
+      ],
+      "description": "An edible wild lichen harvested from rock outcrops; blooms in warm oil to provide legendary Goda masala and Chettinad earthiness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 280,
+        "carbohydrates_g": 55.0,
+        "fiber_g": 30.0,
+        "protein_g": 8.0,
+        "fat_g": 3.5,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 2.0,
+        "potassium_mg": 520
+      },
+      "healthBenefits": [
+        "Possesses unique lichen polyphenols (usnic acid) with antibacterial and healing properties.",
+        "Traditional Indian medicine uses it to support renal health and urinary tract comfort.",
+        "Adds deep, woodsy, umami complexity to meat gravies and vegetarian curries without sodium."
+      ],
+      "cautions": [
+        "Wild-harvested product; inspect and rinse gently to remove any natural rock dust before toasting."
+      ],
+      "servingSuggestions": "Bloom a small pinch in warm oil or ghee during initial seasoning for authentic Chettinad or Maharashtrian dishes.",
+      "selectionTips": "Look for crisp, dry greyish-black ruffled lichen flakes with an earthy forest aroma.",
+      "storageTips": "Keep completely dry in an airtight container to maintain crispness.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/black-stone-flower.webp",
+        "hero": "/spices/images/black-stone-flower.webp"
+      },
+      "seo": {
+        "title": "Black Stone Flower (Kalpasi) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Black Stone Flower (Kalpasi).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/black-stone-flower.webp"
+    },
+    {
+      "id": "spice-long-pepper",
+      "name": "Long Pepper (Pippali)",
+      "slug": "long-pepper",
+      "category": "Spices & Herbs",
+      "botanicalName": "Piper longum",
+      "commonNames": [
+        "Pippali",
+        "Thippili",
+        "Indian Long Pepper"
+      ],
+      "description": "Ancient elongated catkin pepper with earthy sweetness and lingering sharp heat; the star rejuvenator of Ayurvedic rasayanas.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 255,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 28.0,
+        "protein_g": 9.5,
+        "fat_g": 1.5,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 890
+      },
+      "healthBenefits": [
+        "Piperlongumine has demonstrated remarkable pulmonary and cellular protective properties in modern research.",
+        "Core ingredient of Ayurvedic Trikatu, promoting metabolic fire (Agni) and nutrient assimilation.",
+        "Helps clear bronchial mucus and supports easy respiratory breathing."
+      ],
+      "cautions": [
+        "More thermogenic than standard black pepper; use cautiously in active gastritis or peptic ulcers."
+      ],
+      "servingSuggestions": "Grind one piece with honey for seasonal cough support, or simmer into traditional rasams and broths.",
+      "selectionTips": "Choose dark grey-black, firm, unbroken cone-like spikes that snap crisply.",
+      "storageTips": "Store in an airtight jar away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/long-pepper.webp",
+        "hero": "/spices/images/long-pepper.webp"
+      },
+      "seo": {
+        "title": "Long Pepper (Pippali) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Long Pepper (Pippali).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/long-pepper.webp"
+    },
+    {
+      "id": "spice-poppy-seeds",
+      "name": "Poppy Seeds (Khus Khus)",
+      "slug": "poppy-seeds",
+      "category": "Spices & Herbs",
+      "botanicalName": "Papaver somniferum",
+      "commonNames": [
+        "Khus Khus",
+        "Posto",
+        "Kasa Kasa"
+      ],
+      "description": "Tiny ivory oilseeds ground to create rich, velvety gravies, traditional sweets, and soothing evening drinks.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 525,
+        "carbohydrates_g": 28.1,
+        "fiber_g": 19.5,
+        "protein_g": 18.0,
+        "fat_g": 41.6,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 1.0,
+        "potassium_mg": 719
+      },
+      "healthBenefits": [
+        "Exceptionally high in dietary calcium (1438mg/100g) and phosphorus for bone mineral density.",
+        "Rich in oleic and linoleic unsaturated fatty acids that nourish the heart and cell membranes.",
+        "Provides trace magnesium and zinc that help soothe the central nervous system."
+      ],
+      "cautions": [
+        "Culinary food-grade white poppy seeds have harmless negligible opiate trace amounts; rinse before soaking.",
+        "Check regional customs regulations when traveling internationally with whole poppy seeds."
+      ],
+      "servingSuggestions": "Soak in warm milk or water and grind into a fine paste for korma gravies, aloo posto, or kheer.",
+      "selectionTips": "Look for creamy white, clean seeds free of dust or rancid odor.",
+      "storageTips": "High fat content makes them prone to rancidity; keep refrigerated in an airtight container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/poppy-seeds.webp",
+        "hero": "/spices/images/poppy-seeds.webp"
+      },
+      "seo": {
+        "title": "Poppy Seeds (Khus Khus) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Poppy Seeds (Khus Khus).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/poppy-seeds.webp"
+    },
+    {
+      "id": "spice-sichuan-pepper",
+      "name": "Sichuan Pepper (Tirphal)",
+      "slug": "sichuan-pepper",
+      "category": "Spices & Herbs",
+      "botanicalName": "Zanthoxylum rhetsa",
+      "commonNames": [
+        "Tirphal",
+        "Teppal",
+        "Sichuan Pepper"
+      ],
+      "description": "Aromatic citrus-berry husks producing a delightful electric tingling sensation on the tongue, celebrated in coastal fish curries.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 295,
+        "carbohydrates_g": 61.0,
+        "fiber_g": 32.0,
+        "protein_g": 8.5,
+        "fat_g": 4.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 15.0,
+        "potassium_mg": 980
+      },
+      "healthBenefits": [
+        "Hydroxy-alpha-sanshool activates tactile touch receptors on the tongue, boosting salivation and digestive appetite.",
+        "Contains citrus terpenes that aid gastrointestinal circulation and smooth digestion.",
+        "Traditional remedy along Konkan coasts for balancing rich seafood preparations."
+      ],
+      "cautions": [
+        "Discard the hard, gritty black seeds inside; use only the split reddish-brown aromatic husks."
+      ],
+      "servingSuggestions": "Lightly crush husks into hot oil before adding seafood, mushrooms, or Sichuan-style stir fries.",
+      "selectionTips": "Choose open, reddish-brown husks with minimal loose black seeds and an intense citrus perfume.",
+      "storageTips": "Store whole husks in an airtight jar away from light to preserve the tingling sanshool compounds.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/sichuan-pepper.webp",
+        "hero": "/spices/images/sichuan-pepper.webp"
+      },
+      "seo": {
+        "title": "Sichuan Pepper (Tirphal) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Sichuan Pepper (Tirphal).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/sichuan-pepper.webp"
+    },
+    {
+      "id": "spice-tulsi",
+      "name": "Tulsi (Holy Basil)",
+      "slug": "tulsi",
+      "category": "Spices & Herbs",
+      "botanicalName": "Ocimum tenuiflorum",
+      "commonNames": [
+        "Holy Basil",
+        "Rama Tulsi",
+        "Shyama Tulsi"
+      ],
+      "description": "Revered Queen of Herbs and premier Ayurvedic adaptogen, celebrated for reducing stress, easing respiration, and boosting vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 23,
+        "carbohydrates_g": 2.7,
+        "fiber_g": 1.6,
+        "protein_g": 3.2,
+        "fat_g": 0.6,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 18.0,
+        "potassium_mg": 295
+      },
+      "healthBenefits": [
+        "Powerful adaptogen that regulates cortisol levels and modulates the body's response to psychological and physical stress.",
+        "Eugenol and camphene support bronchodilation and calm irritated respiratory pathways.",
+        "Rich in rosmarinic acid, a potent antioxidant that shields cells from oxidative aging."
+      ],
+      "cautions": [
+        "May slightly thin blood and lower blood glucose; monitor if on anticoagulant therapy."
+      ],
+      "servingSuggestions": "Steep 5-10 freshly plucked or dried leaves in hot water for 5 minutes as a daily morning elixir with honey.",
+      "selectionTips": "Choose fresh, aromatic dark green or purple-veined leaves free of wilting or blemishes.",
+      "storageTips": "Store fresh sprigs upright with stems in a glass of water, or dry leaves in shade and keep airtight.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/tulsi.webp",
+        "hero": "/spices/images/tulsi.webp"
+      },
+      "seo": {
+        "title": "Tulsi (Holy Basil) nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Tulsi (Holy Basil).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/tulsi.webp"
+    },
+    {
+      "id": "spice-curry-leaves",
+      "name": "Curry Leaves",
+      "slug": "curry-leaves",
+      "category": "Spices & Herbs",
+      "botanicalName": "Murraya koenigii",
+      "commonNames": [
+        "Kadi Patta",
+        "Kariveppilai",
+        "Karivepaaku"
+      ],
+      "description": "Emerald aromatic leaves that create the quintessential sizzle and fragrance of South Indian tempering.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 108,
+        "carbohydrates_g": 18.7,
+        "fiber_g": 6.4,
+        "protein_g": 6.1,
+        "fat_g": 1.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 610
+      },
+      "healthBenefits": [
+        "Carbazole alkaloids (mahanimbine) assist in healthy lipid metabolism and liver protection.",
+        "Rich in beta-carotene and plant minerals traditionally revered for strengthening hair follicles.",
+        "Helps regulate carbohydrate metabolism and supports insulin sensitivity."
+      ],
+      "cautions": [
+        "Always wash fresh leaves thoroughly to remove garden dust or pesticide traces before cooking."
+      ],
+      "servingSuggestions": "Splutter in hot mustard oil or ghee with cumin and chilies to crown dals, chutneys, and curries.",
+      "selectionTips": "Choose dark green, crisp, intensely fragrant leaves still attached to pliable green stalks.",
+      "storageTips": "Strip leaves, wrap in a dry cotton cloth or paper towel, and refrigerate in an airtight container for up to 2 weeks.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/curry-leaves.webp",
+        "hero": "/spices/images/curry-leaves.webp"
+      },
+      "seo": {
+        "title": "Curry Leaves nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Curry Leaves.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/curry-leaves.webp"
+    },
+    {
+      "id": "spice-rosemary",
+      "name": "Rosemary",
+      "slug": "rosemary",
+      "category": "Spices & Herbs",
+      "botanicalName": "Salvia rosmarinus",
+      "commonNames": [
+        "Fresh Rosemary",
+        "Dried Rosemary"
+      ],
+      "description": "Needle-leaved Mediterranean herb with an invigorating pine aroma, renowned for boosting cerebral circulation and culinary roasts.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 131,
+        "carbohydrates_g": 20.7,
+        "fiber_g": 14.1,
+        "protein_g": 3.3,
+        "fat_g": 5.9,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 22.0,
+        "potassium_mg": 668
+      },
+      "healthBenefits": [
+        "Carnosic acid crosses into brain tissue to protect neural connections against free radical damage.",
+        "Aroma has been shown to increase alertness, working memory, and mental concentration.",
+        "Stimulates peripheral blood circulation and supports hair follicle vitality."
+      ],
+      "cautions": [
+        "Intense resinous flavor; strip needles and chop finely, or discard whole woody sprigs before plating."
+      ],
+      "servingSuggestions": "Toss with roasted root vegetables, infuse into olive oil, or infuse into herbal tea blends.",
+      "selectionTips": "Look for stiff, deeply green sprigs with flexible needle leaves that do not shed when touched.",
+      "storageTips": "Wrap fresh sprigs in a damp paper towel in the crisper drawer, or hang upside down to dry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/rosemary.webp",
+        "hero": "/spices/images/rosemary.webp"
+      },
+      "seo": {
+        "title": "Rosemary nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Rosemary.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/rosemary.webp"
+    },
+    {
+      "id": "spice-oregano",
+      "name": "Oregano",
+      "slug": "oregano",
+      "category": "Spices & Herbs",
+      "botanicalName": "Origanum vulgare",
+      "commonNames": [
+        "Wild Marjoram",
+        "Mediterranean Oregano"
+      ],
+      "description": "Robust, pungent Mediterranean herb brimming with carvacrol, beloved on pizzas, pastas, and as natural immune defense.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 265,
+        "carbohydrates_g": 68.9,
+        "fiber_g": 42.5,
+        "protein_g": 9.0,
+        "fat_g": 4.3,
+        "sugars_g": 4.1,
+        "vitaminC_mg": 2.3,
+        "potassium_mg": 1260
+      },
+      "healthBenefits": [
+        "Carvacrol possesses proven broad-spectrum antimicrobial activity against foodborne bacteria and yeasts.",
+        "One of the highest antioxidant ORAC ratings among all culinary dried herbs.",
+        "Supports gut microbial balance and soothes respiratory congestion."
+      ],
+      "cautions": [
+        "Essential oil is extremely hot and burning; always dilute heavily in a carrier oil if used topically."
+      ],
+      "servingSuggestions": "Rub dried leaves between fingers over pizza, pasta sauces, grilled vegetables, and Greek salads.",
+      "selectionTips": "Select dried oregano with a fragrant, pungent peppery punch and vibrant green-grey flecks.",
+      "storageTips": "Store dried leaves in a tightly sealed jar in a cool pantry away from steam.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/oregano.webp",
+        "hero": "/spices/images/oregano.webp"
+      },
+      "seo": {
+        "title": "Oregano nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Oregano.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/oregano.webp"
+    },
+    {
+      "id": "spice-thyme",
+      "name": "Thyme",
+      "slug": "thyme",
+      "category": "Spices & Herbs",
+      "botanicalName": "Thymus vulgaris",
+      "commonNames": [
+        "Garden Thyme",
+        "French Thyme"
+      ],
+      "description": "Delicate earthy herb with tiny leaves packing exceptional Vitamin C and antiseptic thymol to soothe respiratory tracts.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 101,
+        "carbohydrates_g": 24.5,
+        "fiber_g": 14.0,
+        "protein_g": 5.6,
+        "fat_g": 1.7,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 160.1,
+        "potassium_mg": 601
+      },
+      "healthBenefits": [
+        "Contains an astonishing 160mg of Vitamin C per 100g, supporting strong cellular immune defense.",
+        "Thymol is an approved natural expectorant that thins mucus and relieves spastic coughing.",
+        "Enhances digestion of fats in hearty stews and roasts."
+      ],
+      "cautions": [
+        "Woody stems should be stripped or removed prior to serving delicate dishes."
+      ],
+      "servingSuggestions": "Strip tiny leaves into soups, braised beans, egg scrambles, and marinades.",
+      "selectionTips": "Choose bunches with fresh, unblemished tiny leaves firmly anchored to green stems.",
+      "storageTips": "Keep refrigerated in a perforated bag or wrap in paper towels for up to 10 days.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/thyme.webp",
+        "hero": "/spices/images/thyme.webp"
+      },
+      "seo": {
+        "title": "Thyme nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Thyme.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/thyme.webp"
+    },
+    {
+      "id": "spice-sweet-basil",
+      "name": "Sweet Basil",
+      "slug": "sweet-basil",
+      "category": "Spices & Herbs",
+      "botanicalName": "Ocimum basilicum",
+      "commonNames": [
+        "Italian Basil",
+        "Genovese Basil"
+      ],
+      "description": "Glossy bright green leaves with sweet anise-clove fragrance; the undisputed culinary heart of Caprese salad and Genoese pesto.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 23,
+        "carbohydrates_g": 2.7,
+        "fiber_g": 1.6,
+        "protein_g": 3.2,
+        "fat_g": 0.6,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 18.0,
+        "potassium_mg": 295
+      },
+      "healthBenefits": [
+        "Linalool and eugenol help inhibit inflammatory COX enzymes similarly to non-steroidal anti-inflammatories.",
+        "Supports gut comfort and reduces stress-induced gastric spasms.",
+        "Provides Vitamin K and protective polyphenols in fresh, raw culinary uses."
+      ],
+      "cautions": [
+        "Leaves bruise and turn black easily under cold refrigeration; keep at room temperature with stems in water."
+      ],
+      "servingSuggestions": "Tear fresh leaves over warm pasta, blend with pine nuts, garlic, and olive oil into pesto, or pair with fresh tomatoes.",
+      "selectionTips": "Choose vibrant green, tender leaves with no dark bruising or moisture buildup.",
+      "storageTips": "Treat like fresh cut flowers in a cup of water on the kitchen counter away from direct sun.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/sweet-basil.webp",
+        "hero": "/spices/images/sweet-basil.webp"
+      },
+      "seo": {
+        "title": "Sweet Basil nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Sweet Basil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/sweet-basil.webp"
+    },
+    {
+      "id": "spice-sage",
+      "name": "Sage",
+      "slug": "sage",
+      "category": "Spices & Herbs",
+      "botanicalName": "Salvia officinalis",
+      "commonNames": [
+        "Garden Sage",
+        "Common Sage"
+      ],
+      "description": "Velvety, silvery-green leaves with an unmistakable warm camphor aroma, prized for throat soothing, memory, and brown butter sauces.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 315,
+        "carbohydrates_g": 60.7,
+        "fiber_g": 40.3,
+        "protein_g": 10.6,
+        "fat_g": 12.8,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 32.4,
+        "potassium_mg": 1070
+      },
+      "healthBenefits": [
+        "Inhibits acetylcholinesterase, supporting acetylcholine levels essential for focus and memory retention.",
+        "Traditional herbal gargle for sore throats and inflamed oral tissues.",
+        "Rich in rosmarinic acid that aids the digestion of rich, fatty foods."
+      ],
+      "cautions": [
+        "Sage essential oil contains thujone; avoid concentrated supplemental doses during pregnancy or nursing."
+      ],
+      "servingSuggestions": "Crisp whole leaves in browned butter over gnocchi, or brew with hot water and lemon for a soothing throat infusion.",
+      "selectionTips": "Look for velvety, fuzzy, silver-green leaves that feel supple and aromatic.",
+      "storageTips": "Refrigerate loosely wrapped in paper towels inside a sealed container for up to a week.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/sage.webp",
+        "hero": "/spices/images/sage.webp"
+      },
+      "seo": {
+        "title": "Sage nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Sage.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/sage.webp"
+    },
+    {
+      "id": "spice-lemongrass",
+      "name": "Lemongrass",
+      "slug": "lemongrass",
+      "category": "Spices & Herbs",
+      "botanicalName": "Cymbopogon citratus",
+      "commonNames": [
+        "Sera",
+        "Fever Grass",
+        "Citronella Grass"
+      ],
+      "description": "Crisp tropical grass stalks infused with intense citrus perfume; the uplifting aromatic soul of Tom Yum soups and herbal teas.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 99,
+        "carbohydrates_g": 25.3,
+        "fiber_g": 4.0,
+        "protein_g": 1.8,
+        "fat_g": 0.5,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 2.6,
+        "potassium_mg": 722
+      },
+      "healthBenefits": [
+        "Citral provides clean antimicrobial and anti-fungal defense against harmful pathogens.",
+        "Acts as a gentle natural diuretic that encourages kidney detoxification and fluid balance.",
+        "Soothes stomach cramps and stimulates healthy digestion without citrus acidity."
+      ],
+      "cautions": [
+        "Outer layers are very fibrous; peel to the pale tender core or bruise whole stalks and remove before serving."
+      ],
+      "servingSuggestions": "Bruise stalks with the back of a knife and simmer in curries, broths, or brew as a revitalizing herbal tea.",
+      "selectionTips": "Choose firm, pale green-white stalks with tightly packed layers that are not dry or woody.",
+      "storageTips": "Wrap in plastic wrap and refrigerate for up to 3 weeks, or freeze whole stalks for months.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/lemongrass.webp",
+        "hero": "/spices/images/lemongrass.webp"
+      },
+      "seo": {
+        "title": "Lemongrass nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Lemongrass.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/lemongrass.webp"
+    },
+    {
+      "id": "spice-parsley",
+      "name": "Parsley",
+      "slug": "parsley",
+      "category": "Spices & Herbs",
+      "botanicalName": "Petroselinum crispum",
+      "commonNames": [
+        "Flat-Leaf Parsley",
+        "Italian Parsley",
+        "Curly Parsley"
+      ],
+      "description": "Crisp, vibrant green culinary herb loaded with apigenin, Vitamin K, and natural chlorophyll that refreshes breath and cleanses the palate.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 36,
+        "carbohydrates_g": 6.3,
+        "fiber_g": 3.3,
+        "protein_g": 3.0,
+        "fat_g": 0.8,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 133.0,
+        "potassium_mg": 554
+      },
+      "healthBenefits": [
+        "Provides an extraordinary 1640 mcg of Vitamin K1 per 100g, essential for bone mineralization and healthy clotting.",
+        "High concentration of apigenin, a flavonoid with potent cellular antioxidant and anti-inflammatory properties.",
+        "Natural chlorophyll binds odor compounds to naturally cleanse breath after pungent meals."
+      ],
+      "cautions": [
+        "High in oxalates; consume in standard culinary amounts if prone to calcium oxalate kidney stones.",
+        "Avoid mega-doses of parsley seed oil during pregnancy."
+      ],
+      "servingSuggestions": "Finely chop into tabbouleh salads, chimichurri sauces, herb butter, or shower over roasted dishes as a fresh finish.",
+      "selectionTips": "Select crisp, bright emerald-green bunches with clean stems; avoid yellowing or slimy leaves.",
+      "storageTips": "Trim stem ends, place upright in a jar of water in the fridge, covered loosely with a plastic bag.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/parsley.webp",
+        "hero": "/spices/images/parsley.webp"
+      },
+      "seo": {
+        "title": "Parsley nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Parsley.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/spices/images/parsley.webp"
     }
   ]
 }

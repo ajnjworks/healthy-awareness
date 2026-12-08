@@ -50,7 +50,7 @@ const FISHES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Atlantic Sardine',
     tag: 'Calcium & CoQ10',
     description: 'Small cold-water fish rich in bioavailable calcium, phosphorus and cardiovascular CoQ10',
-    image: 'https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=300&q=80',
+    image: '/fishes/images/sardine.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
 ];
@@ -150,6 +150,9 @@ export default function FishesListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
@@ -161,7 +164,7 @@ export default function FishesListingPage() {
     isLoadingMore,
     hasMore,
   } = useInfiniteScroll(sortedAndFilteredItems.length, {
-    initialCount: 8,
+    initialCount: 24,
     batchSize: 8,
     rootMargin: '300px',
   });
@@ -171,7 +174,7 @@ export default function FishesListingPage() {
   }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -179,11 +182,11 @@ export default function FishesListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Fishes & Seafood' }]} />
 
         <FoodListingBanner
-          categoryTitle="Fishes & Seafood Catalog"
+          categoryTitle="Fishes & Seafood"
           categoryDescription="Cold-water fatty fish, freshwater treasures, wild crustaceans, mollusks and nutrient-packed roe rich in marine Omega-3 fatty acids."
           itemCountText={`${FISHES_LIST.length} Seafood Items Available`}
         />
@@ -253,6 +256,7 @@ export default function FishesListingPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={sortedAndFilteredItems.length}
               viewMode={viewMode}
               itemTypeLabel="seafood"

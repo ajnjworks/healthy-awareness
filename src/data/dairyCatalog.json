@@ -52,8 +52,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/whole-milk.webp",
+        "hero": "/dairy/images/whole-milk.webp"
       },
       "seo": {
         "title": "Whole Milk nutrition, benefits and health information",
@@ -65,7 +65,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/whole-milk.webp"
     },
     {
       "id": "dairy-low-fat-milk",
@@ -105,8 +106,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/low-fat-milk.webp",
+        "hero": "/dairy/images/low-fat-milk.webp"
       },
       "seo": {
         "title": "Low-Fat Milk nutrition, benefits and health information",
@@ -118,7 +119,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/low-fat-milk.webp"
     },
     {
       "id": "dairy-curd",
@@ -160,8 +162,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/plain-curd.webp",
+        "hero": "/dairy/images/plain-curd.webp"
       },
       "seo": {
         "title": "Plain Curd nutrition, benefits and health information",
@@ -173,7 +175,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/plain-curd.webp"
     },
     {
       "id": "dairy-buttermilk",
@@ -216,8 +219,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/buttermilk.webp",
+        "hero": "/dairy/images/buttermilk.webp"
       },
       "seo": {
         "title": "Buttermilk nutrition, benefits and health information",
@@ -229,7 +232,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/buttermilk.webp"
     },
     {
       "id": "dairy-paneer",
@@ -270,8 +274,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/paneer.webp",
+        "hero": "/dairy/images/paneer.webp"
       },
       "seo": {
         "title": "Paneer nutrition, benefits and health information",
@@ -283,7 +287,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/paneer.webp"
     },
     {
       "id": "dairy-cottage-cheese",
@@ -323,8 +328,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/cottage-cheese.webp",
+        "hero": "/dairy/images/cottage-cheese.webp"
       },
       "seo": {
         "title": "Cottage Cheese nutrition, benefits and health information",
@@ -336,7 +341,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/cottage-cheese.webp"
     },
     {
       "id": "dairy-cheddar",
@@ -376,8 +382,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/cheddar-cheese.webp",
+        "hero": "/dairy/images/cheddar-cheese.webp"
       },
       "seo": {
         "title": "Cheddar Cheese nutrition, benefits and health information",
@@ -389,7 +395,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/cheddar-cheese.webp"
     },
     {
       "id": "dairy-plain-greek-yogurt",
@@ -431,8 +438,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/dairy/images/plain-greek-yogurt.webp",
+        "hero": "/dairy/images/plain-greek-yogurt.webp"
       },
       "seo": {
         "title": "Plain Greek Yogurt nutrition, benefits and health information",
@@ -444,7 +451,1335 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/plain-greek-yogurt.webp"
+    },
+    {
+      "id": "dairy-a2-milk",
+      "name": "A2 Desi Cow Milk",
+      "slug": "a2-milk",
+      "category": "Milk & Dairy",
+      "botanicalName": "Bos indicus (Gir / Sahiwal)",
+      "commonNames": [
+        "Desi Cow Milk",
+        "A2 Beta-Casein Milk",
+        "Gir Cow Milk"
+      ],
+      "description": "A2 Desi Cow Milk is sourced from indigenous zebu breeds (such as Gir and Sahiwal). It naturally lacks the A1 beta-casein variant, preventing the release of BCM-7 opioid peptides upon digestion and delivering gentle, soothing nourishment for lactose-sensitive stomachs.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 65,
+        "carbohydrates_g": 4.8,
+        "fiber_g": 0.0,
+        "protein_g": 3.4,
+        "fat_g": 3.6,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 150
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/a2-milk.webp",
+        "hero": "/dairy/images/a2-milk.webp"
+      },
+      "seo": {
+        "title": "A2 Desi Cow Milk Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for A2 Desi Cow Milk.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/a2-milk.webp"
+    },
+    {
+      "id": "dairy-buffalo-milk",
+      "name": "Buffalo Milk",
+      "slug": "buffalo-milk",
+      "category": "Milk & Dairy",
+      "botanicalName": "Bubalus bubalis",
+      "commonNames": [
+        "Murrah Buffalo Milk",
+        "High-Fat Creamy Milk"
+      ],
+      "description": "Buffalo Milk is renowned for its thick, velvety body and snowy-white color due to complete carotene conversion into Vitamin A. Packing nearly 100% more calcium than cow milk, it is the prized gold standard for making thick dahi, paneer, and authentic mozzarella.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 97,
+        "carbohydrates_g": 5.2,
+        "fiber_g": 0.0,
+        "protein_g": 3.8,
+        "fat_g": 6.9,
+        "sugars_g": 5.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 178
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/buffalo-milk.webp",
+        "hero": "/dairy/images/buffalo-milk.webp"
+      },
+      "seo": {
+        "title": "Buffalo Milk Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Buffalo Milk.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/buffalo-milk.webp"
+    },
+    {
+      "id": "dairy-goat-milk",
+      "name": "Goat Milk",
+      "slug": "goat-milk",
+      "category": "Milk & Dairy",
+      "botanicalName": "Capra hircus",
+      "commonNames": [
+        "Caprine Milk",
+        "Naturally Homogenized Milk"
+      ],
+      "description": "Goat Milk has been revered for millennia as an easily assimilated, hypoallergenic dairy source. Its fat globules are one-third the size of cow milk fats and stay naturally suspended without industrial processing, ensuring rapid digestion and less gastric bloating.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 69,
+        "carbohydrates_g": 4.5,
+        "fiber_g": 0.0,
+        "protein_g": 3.6,
+        "fat_g": 4.1,
+        "sugars_g": 4.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 204
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/goat-milk.webp",
+        "hero": "/dairy/images/goat-milk.webp"
+      },
+      "seo": {
+        "title": "Goat Milk Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Goat Milk.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/goat-milk.webp"
+    },
+    {
+      "id": "dairy-camel-milk",
+      "name": "Camel Milk",
+      "slug": "camel-milk",
+      "category": "Milk & Dairy",
+      "botanicalName": "Camelus dromedarius",
+      "commonNames": [
+        "Desert White Gold",
+        "Dromedary Milk"
+      ],
+      "description": "Camel Milk is a therapeutic desert treasure loaded with protective nanobody immunoglobulins, bioactive lactoferrin, and three times more Vitamin C than cow milk. Free of A1 casein and beta-lactoglobulin, it is widely embraced for metabolic and glycemic balance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 54,
+        "carbohydrates_g": 4.2,
+        "fiber_g": 0.0,
+        "protein_g": 3.1,
+        "fat_g": 2.9,
+        "sugars_g": 4.2,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 156
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/camel-milk.webp",
+        "hero": "/dairy/images/camel-milk.webp"
+      },
+      "seo": {
+        "title": "Camel Milk Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Camel Milk.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/camel-milk.webp"
+    },
+    {
+      "id": "dairy-sheep-milk",
+      "name": "Sheep Milk (Ewe Milk)",
+      "slug": "sheep-milk",
+      "category": "Milk & Dairy",
+      "botanicalName": "Ovis aries",
+      "commonNames": [
+        "Ewe's Milk",
+        "Artisanal Sheep Milk"
+      ],
+      "description": "Sheep Milk is one of the most nutrient-dense fresh milks in agriculture, delivering an astonishing 6 grams of complete protein per 100g. Its rich, sweet flavor and high total solids make it the historic foundation of world-renowned cheeses like Pecorino and Roquefort.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 108,
+        "carbohydrates_g": 5.4,
+        "fiber_g": 0.0,
+        "protein_g": 6.0,
+        "fat_g": 7.0,
+        "sugars_g": 5.4,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 137
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/sheep-milk.webp",
+        "hero": "/dairy/images/sheep-milk.webp"
+      },
+      "seo": {
+        "title": "Sheep Milk (Ewe Milk) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Sheep Milk (Ewe Milk).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/sheep-milk.webp"
+    },
+    {
+      "id": "dairy-skim-milk",
+      "name": "Skimmed Milk (Fat-Free)",
+      "slug": "skim-milk",
+      "category": "Milk & Dairy",
+      "botanicalName": "Bos taurus (Skim)",
+      "commonNames": [
+        "Fat-Free Milk",
+        "Non-Fat Milk",
+        "Zero-Fat Milk"
+      ],
+      "description": "Skimmed Milk is centrifugal-separated to remove virtually 100% of milk fat while retaining all calcium, phosphorus, B-vitamins, and protein. Perfect for athletes and individuals monitoring daily lipid and caloric budgets.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 35,
+        "carbohydrates_g": 4.9,
+        "fiber_g": 0.0,
+        "protein_g": 3.4,
+        "fat_g": 0.1,
+        "sugars_g": 4.9,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 156
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/skim-milk.webp",
+        "hero": "/dairy/images/skim-milk.webp"
+      },
+      "seo": {
+        "title": "Skimmed Milk (Fat-Free) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Skimmed Milk (Fat-Free).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/skim-milk.webp"
+    },
+    {
+      "id": "dairy-kefir",
+      "name": "Milk Kefir",
+      "slug": "kefir",
+      "category": "Milk & Dairy",
+      "botanicalName": "Lactobacillus & Yeast Symbiotic Culture",
+      "commonNames": [
+        "Fermented Milk",
+        "Tibetan Mushroom Milk",
+        "Probiotic Kefir"
+      ],
+      "description": "Milk Kefir is an ancient Caucasus fermented drink cultured with live polysaccharide kefir grains harboring billions of diverse friendly bacteria and beneficial yeasts. It colonizes the intestinal tract, synthesizes vitamins, and significantly enhances gut barrier integrity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 64,
+        "carbohydrates_g": 4.8,
+        "fiber_g": 0.0,
+        "protein_g": 3.5,
+        "fat_g": 3.5,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 150
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/kefir.webp",
+        "hero": "/dairy/images/kefir.webp"
+      },
+      "seo": {
+        "title": "Milk Kefir Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Milk Kefir.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/kefir.webp"
+    },
+    {
+      "id": "dairy-hung-curd",
+      "name": "Hung Curd (Chakka / Labneh)",
+      "slug": "hung-curd",
+      "category": "Milk & Dairy",
+      "botanicalName": "Lactobacillus bulgaricus & S. thermophilus",
+      "commonNames": [
+        "Chakka",
+        "Strained Dahi",
+        "Labneh",
+        "Greek Curd"
+      ],
+      "description": "Hung Curd (Chakka) is created by tying fresh whole-milk curd in muslin cloth to drain acidic whey liquid. The resulting spreadable, decadent curd concentrates pure casein protein, live lactobacillus cultures, and bioavailable calcium into a thick culinary base for dips and shrikhand.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 130,
+        "carbohydrates_g": 4.0,
+        "fiber_g": 0.0,
+        "protein_g": 10.0,
+        "fat_g": 8.0,
+        "sugars_g": 3.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 140
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/hung-curd.webp",
+        "hero": "/dairy/images/hung-curd.webp"
+      },
+      "seo": {
+        "title": "Hung Curd (Chakka / Labneh) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Hung Curd (Chakka / Labneh).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/hung-curd.webp"
+    },
+    {
+      "id": "dairy-skyr",
+      "name": "Skyr (Icelandic Strained Dairy)",
+      "slug": "skyr",
+      "category": "Milk & Dairy",
+      "botanicalName": "Streptococcus thermophilus & L. delbrueckii",
+      "commonNames": [
+        "Icelandic Skyr",
+        "Nordic Cultured Dairy"
+      ],
+      "description": "Skyr has been an Icelandic vitality staple since the Viking age. Made by culturing skimmed milk with heirloom strains and straining away the whey, it requires nearly four cups of milk to produce one cup of Skyr, yielding an exceptionally dense, spoon-standing, fat-free protein source.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 65,
+        "carbohydrates_g": 4.0,
+        "fiber_g": 0.0,
+        "protein_g": 11.0,
+        "fat_g": 0.2,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 160
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/skyr.webp",
+        "hero": "/dairy/images/skyr.webp"
+      },
+      "seo": {
+        "title": "Skyr (Icelandic Strained Dairy) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Skyr (Icelandic Strained Dairy).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/skyr.webp"
+    },
+    {
+      "id": "dairy-sour-cream",
+      "name": "Sour Cream (Crème Fraîche)",
+      "slug": "sour-cream",
+      "category": "Milk & Dairy",
+      "botanicalName": "Lactococcus lactis culture",
+      "commonNames": [
+        "Crème Fraîche",
+        "Cultured Cream"
+      ],
+      "description": "Sour Cream is crafted by fermenting rich pasteurized cream with lactic acid cultures. Its luscious, thick texture and balanced tartness impart unmistakable richness to baked potatoes, Mexican dishes, and Central European soups while providing natural milk fat phospholipids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 193,
+        "carbohydrates_g": 4.6,
+        "fiber_g": 0.0,
+        "protein_g": 2.4,
+        "fat_g": 19.4,
+        "sugars_g": 3.4,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 125
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/sour-cream.webp",
+        "hero": "/dairy/images/sour-cream.webp"
+      },
+      "seo": {
+        "title": "Sour Cream (Crème Fraîche) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Sour Cream (Crème Fraîche).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/sour-cream.webp"
+    },
+    {
+      "id": "dairy-lassi",
+      "name": "Traditional Lassi",
+      "slug": "lassi",
+      "category": "Milk & Dairy",
+      "botanicalName": "Cultured Curd & Cumin Blend",
+      "commonNames": [
+        "Salted Lassi",
+        "Chaas Cousin",
+        "Punjabi Lassi"
+      ],
+      "description": "Lassi is the iconic Punjabi probiotic beverage hand-churned with a wooden mathani. Blending fresh curd with chilled water and digestive carminatives, it breaks down casein into micro-particles for effortless gastric transit and rapid rehydration.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 75,
+        "carbohydrates_g": 6.8,
+        "fiber_g": 0.0,
+        "protein_g": 3.2,
+        "fat_g": 3.5,
+        "sugars_g": 5.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 145
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/lassi.webp",
+        "hero": "/dairy/images/lassi.webp"
+      },
+      "seo": {
+        "title": "Traditional Lassi Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Traditional Lassi.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/lassi.webp"
+    },
+    {
+      "id": "dairy-white-butter",
+      "name": "Cultured White Butter (Makhan)",
+      "slug": "white-butter",
+      "category": "Milk & Dairy",
+      "botanicalName": "Bos taurus / Bubalus bubalis (Churned)",
+      "commonNames": [
+        "Makhan",
+        "Desi Makkhan",
+        "Safed Makhan"
+      ],
+      "description": "Cultured White Butter (Makhan) is hand-churned directly from fermented whole-milk curd rather than sweet cream. Retaining living enzymes, beneficial lactic cultures, and natural phospholipids, it melts effortlessly over hot parathas without the high sodium of industrial yellow butter.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.5,
+        "fiber_g": 0.0,
+        "protein_g": 0.8,
+        "fat_g": 81.0,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 24
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/white-butter.webp",
+        "hero": "/dairy/images/white-butter.webp"
+      },
+      "seo": {
+        "title": "Cultured White Butter (Makhan) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Cultured White Butter (Makhan).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/white-butter.webp"
+    },
+    {
+      "id": "dairy-malai",
+      "name": "Fresh Heavy Cream (Malai)",
+      "slug": "malai",
+      "category": "Milk & Dairy",
+      "botanicalName": "Clotted Whole Milk Fat",
+      "commonNames": [
+        "Malai",
+        "Fresh Milk Cream",
+        "Clotted Cream"
+      ],
+      "description": "Malai is the velvety, clotted fat layer that forms on the surface of whole buffalo or cow milk as it cools after simmering. Prized across the Indian subcontinent for softening curries and enriching desserts, it supplies clean short- and medium-chain fatty acids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 345,
+        "carbohydrates_g": 2.8,
+        "fiber_g": 0.0,
+        "protein_g": 2.1,
+        "fat_g": 37.0,
+        "sugars_g": 2.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 95
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/malai.webp",
+        "hero": "/dairy/images/malai.webp"
+      },
+      "seo": {
+        "title": "Fresh Heavy Cream (Malai) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Fresh Heavy Cream (Malai).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/malai.webp"
+    },
+    {
+      "id": "dairy-butter",
+      "name": "Table Butter (Salted)",
+      "slug": "butter",
+      "category": "Milk & Dairy",
+      "botanicalName": "Pasteurized Churned Cream",
+      "commonNames": [
+        "Salted Butter",
+        "Yellow Butter",
+        "Creamery Butter"
+      ],
+      "description": "Table Butter is the global benchmark culinary fat churned from fresh pasteurized cream with salt added for preservation and flavor. It delivers fat-soluble vitamins A, D, and E alongside pure culinary satisfaction when melting over warm sourdough and roasted vegetables.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.1,
+        "fiber_g": 0.0,
+        "protein_g": 0.9,
+        "fat_g": 81.1,
+        "sugars_g": 0.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 24
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/butter.webp",
+        "hero": "/dairy/images/butter.webp"
+      },
+      "seo": {
+        "title": "Table Butter (Salted) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Table Butter (Salted).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/butter.webp"
+    },
+    {
+      "id": "dairy-mozzarella",
+      "name": "Fresh Mozzarella",
+      "slug": "mozzarella",
+      "category": "Milk & Dairy",
+      "botanicalName": "Pasta Filata Pulled Curd",
+      "commonNames": [
+        "Fior di Latte",
+        "Bocconcini",
+        "Buffalo Mozzarella"
+      ],
+      "description": "Fresh Mozzarella is an Italian pasta-filata cheese kneaded in warm whey until glossy, elastic, and porcelain-white. Stored in light brine, its mild, sweet milkiness and high moisture make it significantly lower in sodium than aged cheeses while supplying complete protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 280,
+        "carbohydrates_g": 3.1,
+        "fiber_g": 0.0,
+        "protein_g": 22.0,
+        "fat_g": 19.5,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 95
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/mozzarella.webp",
+        "hero": "/dairy/images/mozzarella.webp"
+      },
+      "seo": {
+        "title": "Fresh Mozzarella Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Fresh Mozzarella.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/mozzarella.webp"
+    },
+    {
+      "id": "dairy-parmesan",
+      "name": "Parmesan Cheese (Parmigiano-Reggiano)",
+      "slug": "parmesan",
+      "category": "Milk & Dairy",
+      "botanicalName": "Aged Raw Cow Milk Hard Cheese",
+      "commonNames": [
+        "Parmigiano-Reggiano",
+        "Aged Hard Cheese"
+      ],
+      "description": "Parmigiano-Reggiano is the pinnacle of artisanal European cheesemaking. Handcrafted in copper vats and aged for up to 36 months, all milk lactose naturally breaks down completely while free glutamate amino acids crystallize into crunchy umami gems rich in bioavailable calcium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 431,
+        "carbohydrates_g": 4.1,
+        "fiber_g": 0.0,
+        "protein_g": 38.0,
+        "fat_g": 29.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 125
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/parmesan.webp",
+        "hero": "/dairy/images/parmesan.webp"
+      },
+      "seo": {
+        "title": "Parmesan Cheese (Parmigiano-Reggiano) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Parmesan Cheese (Parmigiano-Reggiano).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/parmesan.webp"
+    },
+    {
+      "id": "dairy-feta",
+      "name": "Feta Cheese",
+      "slug": "feta",
+      "category": "Milk & Dairy",
+      "botanicalName": "Brined Sheep & Goat Curd",
+      "commonNames": [
+        "Greek Feta",
+        "Brined White Cheese"
+      ],
+      "description": "Feta Cheese is the national cheese of Greece, crafted from at least 70% sheep milk blended with goat milk. Matured in wooden barrels submerged in sea-salt brine, its crumbly texture and sharp lactic tang deliver protective CLA fatty acids and bioavailable riboflavin.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 264,
+        "carbohydrates_g": 4.1,
+        "fiber_g": 0.0,
+        "protein_g": 14.2,
+        "fat_g": 21.3,
+        "sugars_g": 4.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 62
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/feta.webp",
+        "hero": "/dairy/images/feta.webp"
+      },
+      "seo": {
+        "title": "Feta Cheese Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Feta Cheese.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/feta.webp"
+    },
+    {
+      "id": "dairy-ricotta",
+      "name": "Ricotta Cheese",
+      "slug": "ricotta",
+      "category": "Milk & Dairy",
+      "botanicalName": "Re-cooked Sweet Whey Curd",
+      "commonNames": [
+        "Whey Ricotta",
+        "Fresh Italian Ricotta"
+      ],
+      "description": "Ricotta literally means 're-cooked' in Italian. Instead of using casein curds, it is crafted by heating the sweet whey left over from cheese production, capturing the light, fluffy albumin and globulin whey proteins into a creamy, low-salt fresh spread.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 150,
+        "carbohydrates_g": 3.8,
+        "fiber_g": 0.0,
+        "protein_g": 11.3,
+        "fat_g": 10.0,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 105
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/ricotta.webp",
+        "hero": "/dairy/images/ricotta.webp"
+      },
+      "seo": {
+        "title": "Ricotta Cheese Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Ricotta Cheese.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/ricotta.webp"
+    },
+    {
+      "id": "dairy-gouda",
+      "name": "Gouda Cheese",
+      "slug": "gouda",
+      "category": "Milk & Dairy",
+      "botanicalName": "Semi-Hard Washed Curd Cheese",
+      "commonNames": [
+        "Dutch Gouda",
+        "Aged Gouda"
+      ],
+      "description": "Gouda Cheese is an iconic Dutch cheese made by washing the curd with warm water to remove excess lactose, creating a smooth, sweet, creamy melt. Fermentation by specific lactic bacteria makes aged Gouda one of the world's richest whole-food sources of Vitamin K2 (MK-7).",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 356,
+        "carbohydrates_g": 2.2,
+        "fiber_g": 0.0,
+        "protein_g": 25.0,
+        "fat_g": 27.4,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 121
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/gouda.webp",
+        "hero": "/dairy/images/gouda.webp"
+      },
+      "seo": {
+        "title": "Gouda Cheese Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Gouda Cheese.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/gouda.webp"
+    },
+    {
+      "id": "dairy-swiss-cheese",
+      "name": "Swiss Cheese (Emmental)",
+      "slug": "swiss-cheese",
+      "category": "Milk & Dairy",
+      "botanicalName": "Propionibacterium Freudenreichii Curd",
+      "commonNames": [
+        "Emmental",
+        "Alpine Swiss Cheese"
+      ],
+      "description": "Swiss Cheese (Emmental) is famous worldwide for its iconic internal 'eyes' created by propionic acid bacteria consuming lactic acid and releasing carbon dioxide bubbles. Naturally low in sodium and 100% lactose-free, it provides 27g of dense protein and robust calcium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 380,
+        "carbohydrates_g": 1.5,
+        "fiber_g": 0.0,
+        "protein_g": 27.0,
+        "fat_g": 28.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 130
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/swiss-cheese.webp",
+        "hero": "/dairy/images/swiss-cheese.webp"
+      },
+      "seo": {
+        "title": "Swiss Cheese (Emmental) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Swiss Cheese (Emmental).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/swiss-cheese.webp"
+    },
+    {
+      "id": "dairy-khoya",
+      "name": "Khoya / Mawa (Dried Milk Solids)",
+      "slug": "khoya",
+      "category": "Milk & Dairy",
+      "botanicalName": "Evaporated Whole Milk Reduction",
+      "commonNames": [
+        "Mawa",
+        "Khoa",
+        "Dehydrated Whole Milk"
+      ],
+      "description": "Khoya (Mawa) is prepared by continuous slow-simmering of whole buffalo or cow milk in an open iron kadai until moisture evaporates and milk proteins and fats condense into a fudge-like solid. Rich in calcium and dairy energy, it is the royal foundation of authentic Indian confections.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 380,
+        "carbohydrates_g": 25.0,
+        "fiber_g": 0.0,
+        "protein_g": 15.0,
+        "fat_g": 25.0,
+        "sugars_g": 20.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 320
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/khoya.webp",
+        "hero": "/dairy/images/khoya.webp"
+      },
+      "seo": {
+        "title": "Khoya / Mawa (Dried Milk Solids) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Khoya / Mawa (Dried Milk Solids).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/khoya.webp"
+    },
+    {
+      "id": "dairy-chenna",
+      "name": "Chenna (Soft Cow Milk Curd)",
+      "slug": "chenna",
+      "category": "Milk & Dairy",
+      "botanicalName": "Acid-Coagulated Fresh Cow Milk",
+      "commonNames": [
+        "Chhana",
+        "Fresh Soft Paneer",
+        "Bengali Chenna"
+      ],
+      "description": "Chenna (Chhana) is fresh, crumbly, unpressed milk curd made by curdling boiling cow milk with lemon juice or whey. Softer and lighter than pressed paneer, it is revered in Bengali culinary heritage (sandesh, rasgulla) as the ultimate pure, non-bloating protein food.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 175,
+        "carbohydrates_g": 3.0,
+        "fiber_g": 0.0,
+        "protein_g": 18.0,
+        "fat_g": 10.0,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 110
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/chenna.webp",
+        "hero": "/dairy/images/chenna.webp"
+      },
+      "seo": {
+        "title": "Chenna (Soft Cow Milk Curd) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Chenna (Soft Cow Milk Curd).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/chenna.webp"
+    },
+    {
+      "id": "dairy-whey",
+      "name": "Fresh Liquid Whey",
+      "slug": "whey",
+      "category": "Milk & Dairy",
+      "botanicalName": "Bioactive Milk Serum Proteins",
+      "commonNames": [
+        "Paneer Water",
+        "Liquid Whey",
+        "Milk Serum"
+      ],
+      "description": "Fresh Liquid Whey (Paneer water) is the greenish-yellow liquid strained when milk curds separate. Rather than being discarded, this liquid gold contains the fastest-absorbing protein fractions (alpha-lactalbumin, immunoglobulins), electrolytes, and lactic acid to hydrate and replenish cells.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 27,
+        "carbohydrates_g": 5.1,
+        "fiber_g": 0.0,
+        "protein_g": 0.9,
+        "fat_g": 0.3,
+        "sugars_g": 5.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 160
+      },
+      "healthBenefits": [
+        "Provides complete bioavailable protein and essential calcium.",
+        "Naturally supports bone density, muscle repair and cellular energy."
+      ],
+      "cautions": [
+        "Individuals with diagnosed dairy protein allergies or lactose sensitivity should adjust portion sizes or choose fermented/lactose-free alternatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy fresh, whisk into beverages, or incorporate into wholesome daily culinary recipes."
+      ],
+      "selectionTips": [
+        "Select fresh, properly refrigerated products from trusted sustainable dairy sources."
+      ],
+      "storageTips": [
+        "Keep strictly refrigerated below 4°C (40°F) in original sealed containers."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/whey.webp",
+        "hero": "/dairy/images/whey.webp"
+      },
+      "seo": {
+        "title": "Fresh Liquid Whey Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable calcium, protein profile and culinary guide for Fresh Liquid Whey.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data"
+      ],
+      "published": true,
+      "image": "/dairy/images/whey.webp"
+    },
+    {
+      "id": "colostrum-milk",
+      "name": "Colostrum Milk (Seem Paal / Ginnu / Beestings)",
+      "slug": "colostrum-milk",
+      "category": "Specialty Dairy",
+      "botanicalName": "Bos indicus (First Postpartum Milk)",
+      "commonNames": [
+        "Seem Paal",
+        "Seempaal",
+        "Ginnu",
+        "Junnu",
+        "Kharvas",
+        "Bovine Colostrum"
+      ],
+      "description": "Nature’s first immunity elixir packed with bioactive immunoglobulins (IgG), lactoferrin & peptides that repair the gut wall",
+      "nutrition": {
+        "basis": "per 100 g whole fresh colostrum",
+        "calories_kcal": 130,
+        "carbohydrates_g": 3.5,
+        "fiber_g": 0.0,
+        "protein_g": 14.8,
+        "fat_g": 6.2,
+        "sugars_g": 3.4,
+        "potassium_mg": 195,
+        "vitaminC_mg": 1.2
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Gut Barrier Repair",
+        "Cellular Regeneration"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/colostrum-milk.webp",
+        "hero": "/dairy/images/colostrum-milk.webp"
+      },
+      "seo": {
+        "title": "Colostrum Milk (Seem Paal / Ginnu / Beestings) - Health Benefits & Nutrition",
+        "description": "Nature’s first immunity elixir packed with bioactive immunoglobulins (IgG), lactoferrin & peptides that repair the gut wall",
+        "keywords": "Seem Paal, Seempaal, Ginnu, Junnu, Kharvas, Bovine Colostrum"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/dairy/images/colostrum-milk.webp"
     }
   ]
 }

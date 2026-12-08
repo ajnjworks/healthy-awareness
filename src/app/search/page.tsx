@@ -8,7 +8,16 @@ import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
+import { DidYouKnowCard } from '../../components/foods/DidYouKnowCard';
 import { getFoodUrl } from '../../utils/foodUrl';
+import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
+
+const SEARCH_SORT_OPTIONS: SortOption[] = [
+  { value: 'relevance', label: 'Relevance' },
+  { value: 'score', label: 'Score: High to Low' },
+  { value: 'name', label: 'Name: A to Z' },
+  { value: 'name-desc', label: 'Name: Z to A' },
+];
 import {
   Search,
   X,
@@ -34,49 +43,49 @@ const ITEMS_PER_PAGE = 12;
 
 const CATEGORY_META: Record<string, { heroImg: string; fact: string; factImg: string }> = {
   fruits: {
-    heroImg: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/fruits.webp',
     fact: 'Eating fresh whole fruits daily supplies vital antioxidants like Vitamin C, flavonoids, and dietary fiber that naturally strengthen your immune system and protect against cellular oxidation.',
-    factImg: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/fruits.webp'
   },
   vegetables: {
-    heroImg: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/vegetables.webp',
     fact: 'Cruciferous vegetables and dark leafy greens contain glucosinolates and folate, powerful natural compounds that support cellular regeneration and liver detoxification.',
-    factImg: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/vegetables.webp'
   },
   groceries: {
-    heroImg: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/groceries.webp',
     fact: 'Whole pantry staples such as unpolished grains and cold-pressed oils preserve essential micronutrients, healthy lipids, and minerals lost during heavy industrial refining.',
-    factImg: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/groceries.webp'
   },
   'nuts-seeds': {
-    heroImg: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/nuts-seeds.webp',
     fact: 'Almonds and nutrient-dense seeds provide alpha-tocopherol (natural Vitamin E), magnesium, and plant sterols that actively protect cardiovascular cell membranes.',
-    factImg: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/nuts-seeds.webp'
   },
   fishes: {
-    heroImg: 'https://images.unsplash.com/photo-1534043464124-3be32fe000c9?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/fishes.webp',
     fact: 'Cold-water seafood is the premier dietary source of EPA and DHA long-chain omega-3 fatty acids, proven to enhance cognitive clarity and lower triglycerides.',
-    factImg: 'https://images.unsplash.com/photo-1534043464124-3be32fe000c9?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/fishes.webp'
   },
   meats: {
-    heroImg: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/meats.webp',
     fact: 'Lean poultry and grass-fed meats supply bioavailable heme iron, zinc, and complete protein complexes needed for tissue repair and sustained athletic stamina.',
-    factImg: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/meats.webp'
   },
   dairy: {
-    heroImg: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/dairy.webp',
     fact: 'Fermented dairy products such as curd and kefir supply active probiotics and bioavailable calcium that nourish your gut microbiome and bone density.',
-    factImg: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/dairy.webp'
   },
   millets: {
-    heroImg: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/millets.webp',
     fact: 'Ancient millets are rich in slow-release complex carbohydrates and resistant starches that prevent blood sugar spikes and sustain balanced daily energy.',
-    factImg: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/millets.webp'
   },
   spices: {
-    heroImg: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80',
+    heroImg: '/images/categories/spices.webp',
     fact: 'Culinary spices like turmeric, ginger, and cinnamon carry potent polyphenols with natural anti-inflammatory and cellular longevity benefits.',
-    factImg: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=400&q=80'
+    factImg: '/images/categories/spices.webp'
   }
 };
 
@@ -210,44 +219,79 @@ function SearchResultsContent() {
     });
   }, [query]);
 
+  // 1.5. Distinct food items matching search query (deduplicated by food id for 'All Categories' view)
+  const uniqueQueryMatchedResults = useMemo(() => {
+    const seen = new Map<string, (typeof searchData.results)[0]>();
+    for (const item of queryMatchedResults) {
+      const existing = seen.get(item.id);
+      if (!existing) {
+        seen.set(item.id, item);
+      } else {
+        // Priority: specialized category over generic groceries, or higher score
+        const isExistingGroceries = existing.categoryId === 'groceries';
+        const isItemGroceries = item.categoryId === 'groceries';
+        if (isExistingGroceries && !isItemGroceries) {
+          seen.set(item.id, item);
+        } else if (item.score > existing.score && (!isItemGroceries || isExistingGroceries)) {
+          seen.set(item.id, item);
+        }
+      }
+    }
+    return Array.from(seen.values());
+  }, [queryMatchedResults]);
+
   // 2. Dynamic Filter Counts based on current queryMatchedResults
   const dynamicCategories = useMemo(() => {
     return searchData.categories.map((cat) => {
       const count =
         cat.id === 'all'
-          ? queryMatchedResults.length
+          ? uniqueQueryMatchedResults.length
           : queryMatchedResults.filter((i) => i.categoryId === cat.id).length;
       return { ...cat, count };
     });
-  }, [queryMatchedResults]);
+  }, [queryMatchedResults, uniqueQueryMatchedResults]);
 
   const dynamicBenefits = useMemo(() => {
+    const source = selectedCategory === 'all'
+      ? uniqueQueryMatchedResults
+      : queryMatchedResults.filter((i) => i.categoryId === selectedCategory);
+
     return searchData.benefits.map((b) => {
-      const count = queryMatchedResults.filter((i) => i.benefits.includes(b.id)).length;
+      const count = source.filter((i) => i.benefits.includes(b.id)).length;
       return { ...b, count };
     });
-  }, [queryMatchedResults]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults]);
 
   const dynamicFoodTypes = useMemo(() => {
+    const source = selectedCategory === 'all'
+      ? uniqueQueryMatchedResults
+      : queryMatchedResults.filter((i) => i.categoryId === selectedCategory);
+
     return searchData.foodTypes.map((ft) => {
-      const count = queryMatchedResults.filter((i) => i.foodType === ft.id).length;
+      const count = source.filter((i) => i.foodType === ft.id).length;
       return { ...ft, count };
     });
-  }, [queryMatchedResults]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults]);
 
   const dynamicDietTypes = useMemo(() => {
+    const source = selectedCategory === 'all'
+      ? uniqueQueryMatchedResults
+      : queryMatchedResults.filter((i) => i.categoryId === selectedCategory);
+
     return searchData.dietTypes.map((dt) => {
-      const count = queryMatchedResults.filter((i) => i.dietTypes.includes(dt.id)).length;
+      const count = source.filter((i) => i.dietTypes.includes(dt.id)).length;
       return { ...dt, count };
     });
-  }, [queryMatchedResults]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults]);
 
   // 3. Final Filtered Results (Applying Sidebar Category & Checkboxes)
   const filteredResults = useMemo(() => {
-    const list = queryMatchedResults.filter((item) => {
-      const matchesCategory =
-        selectedCategory === 'all' || item.categoryId === selectedCategory;
+    const baseList =
+      selectedCategory === 'all'
+        ? uniqueQueryMatchedResults
+        : queryMatchedResults.filter((i) => i.categoryId === selectedCategory);
 
+    const list = baseList.filter((item) => {
       const matchesBenefit =
         selectedBenefits.length === 0 ||
         selectedBenefits.some((b) => item.benefits.includes(b));
@@ -259,22 +303,27 @@ function SearchResultsContent() {
         selectedDietTypes.length === 0 ||
         selectedDietTypes.some((d) => item.dietTypes.includes(d));
 
-      return (
-        matchesCategory &&
-        matchesBenefit &&
-        matchesFoodType &&
-        matchesDietType
-      );
+      return matchesBenefit && matchesFoodType && matchesDietType;
     });
 
     if (sortBy === 'score') {
       list.sort((a, b) => b.score - a.score);
     } else if (sortBy === 'name') {
       list.sort((a, b) => a.name.localeCompare(b.name));
+    } else if (sortBy === 'name-desc') {
+      list.sort((a, b) => b.name.localeCompare(a.name));
     }
 
     return list;
-  }, [queryMatchedResults, selectedCategory, selectedBenefits, selectedFoodTypes, selectedDietTypes, sortBy]);
+  }, [
+    queryMatchedResults,
+    uniqueQueryMatchedResults,
+    selectedCategory,
+    selectedBenefits,
+    selectedFoodTypes,
+    selectedDietTypes,
+    sortBy,
+  ]);
 
   // Pagination calculation
   const totalPages = Math.max(1, Math.ceil(filteredResults.length / ITEMS_PER_PAGE));
@@ -293,19 +342,10 @@ function SearchResultsContent() {
   const heroGraphic =
     CATEGORY_META[activeCategoryKey]?.heroImg ||
     filteredResults[0]?.image ||
-    'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80';
-
-  const didYouKnowFact =
-    CATEGORY_META[activeCategoryKey]?.fact ||
-    'Eating a diverse variety of colorful whole foods provides essential phytochemicals, vitamins, and minerals that protect your cells and optimize metabolism.';
-
-  const didYouKnowImage =
-    CATEGORY_META[activeCategoryKey]?.factImg ||
-    filteredResults[0]?.image ||
-    'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=400&q=80';
+    '/fruits/images/apple.webp';
 
   return (
-    <div className="min-h-screen bg-[#f8f9f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -328,7 +368,7 @@ function SearchResultsContent() {
       />
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Search Results' }]} />
 
@@ -379,7 +419,7 @@ function SearchResultsContent() {
                 src={heroGraphic}
                 alt={query ? `Search results for ${query}` : "Healthy food assortment"}
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80';
+                  (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                 }}
                 className="w-full h-full object-cover"
               />
@@ -393,20 +433,15 @@ function SearchResultsContent() {
             Found <span className="text-emerald-700 dark:text-emerald-400 font-extrabold">{filteredResults.length}</span> results {query ? `for "${query}"` : 'in catalog'}
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3 flex-wrap">
             {/* Sort Dropdown */}
-            <div className="flex items-center gap-2 text-xs">
-              <span className="font-semibold text-slate-500">Sort by:</span>
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
-                className="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-semibold text-slate-800 dark:text-slate-200 focus:outline-none cursor-pointer"
-              >
-                <option value="relevance">Relevance</option>
-                <option value="score">Health Score (High to Low)</option>
-                <option value="name">Alphabetical (A-Z)</option>
-              </select>
-            </div>
+            <SortDropdown
+              value={sortBy}
+              onChange={setSortBy}
+              options={SEARCH_SORT_OPTIONS}
+              label="Sort by:"
+              ariaLabel="Sort search results"
+            />
 
             {/* View Mode Toggle Buttons */}
             <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
@@ -613,7 +648,7 @@ function SearchResultsContent() {
               >
                 {paginatedResults.map((item) => (
                   <div
-                    key={item.id}
+                    key={`${item.categoryId}-${item.id}`}
                     className={`bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/80 dark:border-slate-800 shadow-2xs hover:shadow-md transition-all duration-200 ${
                       viewMode === 'list'
                         ? 'flex flex-col sm:flex-row sm:items-center justify-between gap-4'
@@ -622,14 +657,14 @@ function SearchResultsContent() {
                   >
                     <div className={`space-y-3 w-full ${viewMode === 'list' ? 'flex flex-col sm:flex-row sm:items-center gap-4 space-y-0 flex-1' : ''}`}>
                       {/* Image Box with Score Badge */}
-                      <div className={`relative ${viewMode === 'list' ? 'w-full sm:w-36 aspect-16/10 sm:aspect-square shrink-0' : 'aspect-4/3 w-full'} rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800`}>
+                      <div className={`relative ${viewMode === 'list' ? 'w-full sm:w-36 aspect-square shrink-0' : 'aspect-square w-full'} rounded-2xl overflow-hidden bg-slate-50 dark:bg-slate-800 p-2.5 flex items-center justify-center`}>
                         <img
                           src={item.image}
                           alt={item.name}
                           onError={(e) => {
-                            (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80';
+                            (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                           }}
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-contain"
                         />
                         {/* Score Badge */}
                         <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-lg bg-emerald-700 text-white text-[11px] font-black shadow-xs">
@@ -725,36 +760,7 @@ function SearchResultsContent() {
           {/* RIGHT COLUMN: WIDGETS SIDEBAR (3 cols) */}
           <aside className="lg:col-span-3 space-y-6">
             {/* Widget 1: Did You Know? */}
-            <div className="bg-[#f0f3eb] dark:bg-slate-900 rounded-[28px] p-5 border border-emerald-100/80 dark:border-slate-800 shadow-2xs space-y-3">
-              <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400">
-                <Lightbulb className="w-4 h-4" />
-                <h3 className="text-xs font-black uppercase tracking-wider">
-                  Did You Know?
-                </h3>
-              </div>
-
-              <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                {didYouKnowFact}
-              </p>
-
-              <div className="relative aspect-4/3 rounded-2xl overflow-hidden shadow-xs border border-white dark:border-slate-800">
-                <img
-                  src={didYouKnowImage}
-                  alt="Healthy food nutrition trivia"
-                  onError={(e) => {
-                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=400&q=80';
-                  }}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-              <div className="flex items-center justify-center gap-1.5 pt-1">
-                <span className="w-2 h-2 rounded-full bg-emerald-600"></span>
-                <span className="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span>
-                <span className="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span>
-                <span className="w-1.5 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></span>
-              </div>
-            </div>
+            <DidYouKnowCard category={activeCategoryKey} />
 
             {/* Widget 2: Popular Searches */}
             <div className="bg-white dark:bg-slate-900 rounded-[28px] p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs space-y-3">
@@ -792,7 +798,7 @@ function SearchResultsContent() {
               <div className="space-y-2.5">
                 {searchData.relatedFoods.map((rf) => (
                   <button
-                    key={rf.id}
+                    key={`${rf.category || 'rel'}-${rf.id}`}
                     onClick={() => router.push(getFoodUrl(rf.id, rf.category))}
                     className="w-full flex items-center justify-between p-2 rounded-2xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer text-left"
                   >
@@ -801,7 +807,7 @@ function SearchResultsContent() {
                         src={rf.image}
                         alt={rf.name}
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=150&q=80';
+                          (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                         }}
                         className="w-9 h-9 rounded-xl object-cover shrink-0"
                       />
@@ -922,7 +928,7 @@ function SearchResultsContent() {
 
 export default function SearchResultsPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#f8f9f6] flex items-center justify-center">Loading Search Results...</div>}>
+    <Suspense fallback={<div className="min-h-screen bg-[#eef2f6] flex items-center justify-center">Loading Search Results...</div>}>
       <SearchResultsContent />
     </Suspense>
   );

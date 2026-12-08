@@ -318,6 +318,9 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
 
 export function getArticleById(id: string): ArticleDetailData | null {
   const cleanId = (id || '').toLowerCase().trim();
+  if (cleanId === '[id]' || cleanId === '%5bid%5d') {
+    return GUIDE_ARTICLES['how-to-eat-fruits'];
+  }
   if (GUIDE_ARTICLES[cleanId]) {
     return GUIDE_ARTICLES[cleanId];
   }

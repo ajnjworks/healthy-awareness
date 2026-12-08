@@ -13,33 +13,43 @@ import { FoodCard } from '../../../components/foods/FoodCard';
 import { FoodFilterSidebar, SeasonalPickItem } from '../../../components/foods/FoodFilterSidebar';
 import { FoodListingControls, matchesFoodSearch } from '../../../components/foods/FoodListingControls';
 import { FoodEmptyState } from '../../../components/foods/FoodEmptyState';
+import { InfiniteScrollSentinel } from '../../../components/foods/InfiniteScrollSentinel';
+import { useInfiniteScroll } from '../../../utils/useInfiniteScroll';
 import { SWEETENERS_LIST, SWEETENERS_SUB_CATEGORIES } from '../../../data/sweetenersData';
 import { ChevronDown, Sparkles } from 'lucide-react';
 import i18n from '../../../data/i18n/en.json';
 
 const SWEETENERS_SEASONAL_PICKS: SeasonalPickItem[] = [
   {
-    id: 'honey',
-    name: 'Raw Honey',
-    tag: 'Bioactive Compounds',
-    description: 'Golden natural sweetener containing pollen, enzymes and soothing antioxidants',
-    image: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=300&q=80',
+    id: 'manuka-honey',
+    name: 'Raw Manuka Honey',
+    tag: 'MGO 514+ Active',
+    description: 'Certified bioactive honey with potent non-peroxide antibacterial properties',
+    image: '/sweeteners/images/manuka-honey.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
-    id: 'jaggery',
-    name: 'Organic Jaggery',
-    tag: 'Unrefined Minerals',
-    description: 'Traditional cane concentrate preserving natural iron, magnesium and potassium',
-    image: 'https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=300&q=80',
+    id: 'monk-fruit',
+    name: 'Pure Monk Fruit',
+    tag: 'Zero Glycemic',
+    description: 'Natural Mogroside V botanical extract with zero calories and zero blood sugar impact',
+    image: '/sweeteners/images/monk-fruit.webp',
+    tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
+  },
+  {
+    id: 'blackstrap-molasses',
+    name: 'Blackstrap Molasses',
+    tag: 'Iron & Calcium',
+    description: 'Concentrated third-boil cane syrup rich in plant iron, calcium and potassium',
+    image: '/sweeteners/images/blackstrap-molasses.webp',
     tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
   {
-    id: 'coconut-sugar',
-    name: 'Coconut Sugar',
-    tag: 'Palm Sap',
-    description: 'Caramel-noted unrefined sugar crystallized gently from blossom nectar',
-    image: 'https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=300&q=80',
+    id: 'maple-syrup',
+    name: 'Pure Maple Syrup',
+    tag: 'Manganese & Zinc',
+    description: '100% pure Grade A maple sap providing over 24 distinct antioxidant polyphenols',
+    image: '/sweeteners/images/maple-syrup.webp',
     tagBg: 'bg-orange-200/60 text-orange-800 dark:bg-orange-900/80 dark:text-orange-300',
   },
 ];
@@ -53,10 +63,7 @@ export default function SweetenersListingPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [visibleCount, setVisibleCount] = useState(8);
 
-  
-  
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') {
@@ -80,12 +87,10 @@ export default function SweetenersListingPage() {
     setSelectedBenefits([]);
     setSelectedSubCat('all');
     setSearchQuery('');
-    setVisibleCount(8);
   };
 
   const handleSearchChange = (query: string) => {
     setSearchQuery(query);
-    setVisibleCount(8);
   };
 
   const filteredItems = SWEETENERS_LIST.filter((item: any) => {
@@ -106,11 +111,31 @@ export default function SweetenersListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
+  // Infinite Scroll / Lazy Load on Scroll
+  const {
+    visibleCount,
+    resetCount,
+    sentinelRef,
+    isLoadingMore,
+    hasMore,
+  } = useInfiniteScroll(sortedAndFilteredItems.length, {
+    initialCount: 24,
+    batchSize: 12,
+    rootMargin: '300px',
+  });
+
+  useEffect(() => {
+    resetCount();
+  }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
+
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -118,7 +143,7 @@ export default function SweetenersListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Sweeteners & Sugars' }]} />
 
         <FoodListingBanner
@@ -175,6 +200,22 @@ export default function SweetenersListingPage() {
                 ))}
               </div>
             )}
+
+            {/* Infinite Scroll / Lazy Load on Scroll Sentinel */}
+            <InfiniteScrollSentinel
+              sentinelRef={sentinelRef}
+              hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
+              totalItems={sortedAndFilteredItems.length}
+              viewMode={viewMode}
+              itemTypeLabel="sweeteners & sugars"
+            />
+
+            {/* Bottom Tip Banner */}
+            <div className="bg-emerald-50/70 dark:bg-emerald-950/40 rounded-2xl p-4 border border-emerald-200/60 dark:border-emerald-800/60 flex items-center justify-center gap-2.5 text-center text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300">
+              <Sparkles className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+              <span>Tip: Natural sweeteners like raw honey and yacon syrup contain active enzymes and prebiotics—avoid boiling them at high heat to preserve their beneficial nutrients.</span>
+            </div>
           </div>
 
           <div className="lg:col-span-3 space-y-6">

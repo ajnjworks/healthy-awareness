@@ -53,8 +53,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/white-rice.webp",
+        "hero": "/grains-cereals/images/white-rice.webp"
       },
       "seo": {
         "title": "White Rice nutrition, benefits and health information",
@@ -66,7 +66,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/white-rice.webp"
     },
     {
       "id": "grain-brown-rice",
@@ -107,8 +108,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/brown-rice.webp",
+        "hero": "/grains-cereals/images/brown-rice.webp"
       },
       "seo": {
         "title": "Brown Rice nutrition, benefits and health information",
@@ -120,7 +121,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/brown-rice.webp"
     },
     {
       "id": "grain-parboiled-rice",
@@ -161,8 +163,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/parboiled-rice.webp",
+        "hero": "/grains-cereals/images/parboiled-rice.webp"
       },
       "seo": {
         "title": "Parboiled Rice nutrition, benefits and health information",
@@ -174,7 +176,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/parboiled-rice.webp"
     },
     {
       "id": "grain-whole-wheat-atta",
@@ -217,8 +220,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/whole-wheat-flour.webp",
+        "hero": "/grains-cereals/images/whole-wheat-flour.webp"
       },
       "seo": {
         "title": "Whole Wheat Flour nutrition, benefits and health information",
@@ -230,7 +233,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/whole-wheat-flour.webp"
     },
     {
       "id": "grain-maida",
@@ -272,8 +276,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/refined-wheat-flour.webp",
+        "hero": "/grains-cereals/images/refined-wheat-flour.webp"
       },
       "seo": {
         "title": "Refined Wheat Flour nutrition, benefits and health information",
@@ -285,7 +289,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/refined-wheat-flour.webp"
     },
     {
       "id": "grain-oats",
@@ -327,8 +332,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/oats.webp",
+        "hero": "/grains-cereals/images/oats.webp"
       },
       "seo": {
         "title": "Oats nutrition, benefits and health information",
@@ -340,7 +345,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/oats.webp"
     },
     {
       "id": "grain-barley",
@@ -381,8 +387,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/barley.webp",
+        "hero": "/grains-cereals/images/barley.webp"
       },
       "seo": {
         "title": "Barley nutrition, benefits and health information",
@@ -394,7 +400,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/barley.webp"
     },
     {
       "id": "grain-maize",
@@ -434,8 +441,8 @@
       ],
       "season": "Seasonal / year-round in processed form",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/maize.webp",
+        "hero": "/grains-cereals/images/maize.webp"
       },
       "seo": {
         "title": "Maize nutrition, benefits and health information",
@@ -447,7 +454,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/maize.webp"
     },
     {
       "id": "grain-semolina",
@@ -490,8 +498,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/semolina-rava.webp",
+        "hero": "/grains-cereals/images/semolina-rava.webp"
       },
       "seo": {
         "title": "Semolina nutrition, benefits and health information",
@@ -503,7 +511,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/semolina-rava.webp"
     },
     {
       "id": "grain-broken-wheat",
@@ -545,8 +554,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/broken-wheat-dalia.webp",
+        "hero": "/grains-cereals/images/broken-wheat-dalia.webp"
       },
       "seo": {
         "title": "Broken Wheat nutrition, benefits and health information",
@@ -558,7 +567,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/broken-wheat-dalia.webp"
     },
     {
       "id": "grain-poha",
@@ -600,8 +610,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/grains-cereals/images/poha.webp",
+        "hero": "/grains-cereals/images/poha.webp"
       },
       "seo": {
         "title": "Flattened Rice nutrition, benefits and health information",
@@ -613,7 +623,1009 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/poha.webp"
+    },
+    {
+      "id": "grain-cereal-quinoa",
+      "name": "Royal Tricolor Quinoa",
+      "slug": "quinoa",
+      "category": "Grains & Cereals",
+      "botanicalName": "Chenopodium quinoa",
+      "commonNames": [
+        "Quinoa",
+        "Incan Golden Grain",
+        "Tricolor Quinoa"
+      ],
+      "description": "Ancient Andean pseudocereal revered as the 'mother grain', offering complete plant protein with all 9 essential amino acids and rich quercetin flavonoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 368,
+        "carbohydrates_g": 64,
+        "fiber_g": 7,
+        "protein_g": 14.1,
+        "fat_g": 6.1,
+        "sugars_g": 1.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 563
+      },
+      "healthBenefits": [
+        "Delivers all nine essential amino acids in balanced proportion, promoting lean muscle synthesis and recovery.",
+        "High dietary fiber and complex starches slow glucose uptake, ensuring steady insulin release.",
+        "Loaded with anti-inflammatory quercetin and kaempferol polyphenols that combat cardiovascular oxidative stress."
+      ],
+      "cautions": [
+        "Coated naturally in bitter saponins; thoroughly rinse under cold running water before boiling.",
+        "High in phytates; soaking for 2 hours improves micronutrient bioavailability."
+      ],
+      "servingSuggestions": "Cook 1 part quinoa in 2 parts water or vegetable broth for 15 minutes; fluff with a fork for salads, grain bowls, and breakfast porridge.",
+      "selectionTips": "Look for pre-washed, certified organic tricolor (white, red, black) seeds for superior culinary texture and varied antioxidant pigments.",
+      "storageTips": "Store in an airtight container in a cool, dry pantry for up to 1 year.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/quinoa.webp",
+        "hero": "/grains-cereals/images/quinoa.webp"
+      },
+      "seo": {
+        "title": "Royal Tricolor Quinoa nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Royal Tricolor Quinoa.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/quinoa.webp"
+    },
+    {
+      "id": "grain-cereal-buckwheat",
+      "name": "Raw Buckwheat Groats",
+      "slug": "buckwheat",
+      "category": "Grains & Cereals",
+      "botanicalName": "Fagopyrum esculentum",
+      "commonNames": [
+        "Buckwheat",
+        "Kuttu",
+        "Grechka",
+        "Beech Wheat"
+      ],
+      "description": "Hearty, triangular pseudocereal related to rhubarb; naturally gluten-free and packed with rutin, a bioflavonoid that strengthens blood vessel walls.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 343,
+        "carbohydrates_g": 71.5,
+        "fiber_g": 10,
+        "protein_g": 13.3,
+        "fat_g": 3.4,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 0,
+        "potassium_mg": 460
+      },
+      "healthBenefits": [
+        "Rich dietary source of rutin, which strengthens capillary resilience and lowers hypertension risks.",
+        "Low glycemic index and high D-chiro-inositol content improve cellular insulin sensitivity.",
+        "Contains 10g of dietary fiber and resistant starch, supporting butyrate-producing intestinal microflora."
+      ],
+      "cautions": [
+        "Individuals with rare Fagopyrum allergies should introduce in small portions.",
+        "Overcooking groats can yield a mushy texture; maintain a 1:2 grain-to-water simmering ratio."
+      ],
+      "servingSuggestions": "Toast raw groats lightly into golden kasha, grind into Kuttu flour for fasting crepes, or simmer for hearty breakfast bowls.",
+      "selectionTips": "Choose raw, light greenish-tan pyramid groats rather than pre-roasted dark brown grains for fresh culinary versatility.",
+      "storageTips": "Store in a tightly sealed glass container in a cool pantry or refrigerator.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/buckwheat.webp",
+        "hero": "/grains-cereals/images/buckwheat.webp"
+      },
+      "seo": {
+        "title": "Raw Buckwheat Groats nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Raw Buckwheat Groats.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/buckwheat.webp"
+    },
+    {
+      "id": "grain-cereal-amaranth-grain",
+      "name": "Popping Amaranth Grain",
+      "slug": "amaranth-grain",
+      "category": "Grains & Cereals",
+      "botanicalName": "Amaranthus cruentus",
+      "commonNames": [
+        "Amaranth",
+        "Rajgira",
+        "Ramdana",
+        "Kiwicha"
+      ],
+      "description": "Ancient micro-grain cherished by the Aztecs and in Ayurveda; contains twice the calcium of milk, squalene for skin hydration, and complete lysine-rich protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 371,
+        "carbohydrates_g": 65.3,
+        "fiber_g": 6.7,
+        "protein_g": 13.6,
+        "fat_g": 7,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 4.2,
+        "potassium_mg": 508
+      },
+      "healthBenefits": [
+        "Provides 159mg bioavailable plant calcium per 100g, reinforcing bone density and skeletal remodeling.",
+        "Exceptional concentration of lysine, an essential amino acid typically deficient in conventional cereal grains.",
+        "Contains squalene and tocotrienols that support skin barrier lipid hydration and cellular longevity."
+      ],
+      "cautions": [
+        "Very tiny grains can burn quickly when dry-popping; use a hot skillet and pop in small tablespoons.",
+        "Gelatinous consistency when boiled alone; blend with quinoa or oats for textural balance."
+      ],
+      "servingSuggestions": "Dry-pop in a hot pan to make crunchy Rajgira puffs for granola and chikki, or simmer into creamy winter breakfast porridge.",
+      "selectionTips": "Look for pale ivory-golden whole seeds free from debris or dust.",
+      "storageTips": "Keep in an airtight jar in a cool, moisture-free location.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/amaranth-grain.webp",
+        "hero": "/grains-cereals/images/amaranth-grain.webp"
+      },
+      "seo": {
+        "title": "Popping Amaranth Grain nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Popping Amaranth Grain.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/amaranth-grain.webp"
+    },
+    {
+      "id": "grain-cereal-teff-grain",
+      "name": "Whole Teff Grain",
+      "slug": "teff-grain",
+      "category": "Grains & Cereals",
+      "botanicalName": "Eragrostis tef",
+      "commonNames": [
+        "Teff",
+        "Lovegrass Grain",
+        "Ethiopian Teff"
+      ],
+      "description": "The world's smallest whole grain, powering Ethiopian long-distance runners; loaded with non-heme iron, prebiotic resistant starch, and natural magnesium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 367,
+        "carbohydrates_g": 73.1,
+        "fiber_g": 8,
+        "protein_g": 13.3,
+        "fat_g": 2.4,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 427
+      },
+      "healthBenefits": [
+        "Delivers 7.6mg iron per 100g (over 42% DV), promoting hemoglobin synthesis and athletic oxygen transport.",
+        "High concentration of prebiotic resistant starch feeds healthy colonic bacteria and fosters metabolic satiety.",
+        "Milled whole with bran and germ 100% intact due to its tiny seed size, ensuring zero micronutrient loss."
+      ],
+      "cautions": [
+        "Due to minuscule seed size, cook using a fine-mesh lid or tight saucepan to avoid boiling over.",
+        "Strong earthy, mildly fermented flavor profile in brown teff; ivory teff offers milder sweetness."
+      ],
+      "servingSuggestions": "Ferment into sourdough batter for traditional spongy Injera flatbread, or cook with cinnamon as a nutrient-dense warm breakfast polenta.",
+      "selectionTips": "Choose ivory teff for subtle mild baking, or dark brown teff for richer, chocolatey, mineral-heavy porridges.",
+      "storageTips": "Store in an airtight ceramic or glass container in a dark cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/teff-grain.webp",
+        "hero": "/grains-cereals/images/teff-grain.webp"
+      },
+      "seo": {
+        "title": "Whole Teff Grain nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Whole Teff Grain.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/teff-grain.webp"
+    },
+    {
+      "id": "grain-cereal-wild-rice",
+      "name": "Cultivated Wild Rice",
+      "slug": "wild-rice",
+      "category": "Grains & Cereals",
+      "botanicalName": "Zizania palustris",
+      "commonNames": [
+        "Wild Rice",
+        "Manoomin",
+        "Water Oats",
+        "Indian Rice"
+      ],
+      "description": "Botanically an aquatic marsh grass seed rather than true rice; features long, dark, glossy grains with a firm nutty bite, twice the protein of brown rice, and rich anthocyanins.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 357,
+        "carbohydrates_g": 74.9,
+        "fiber_g": 6.2,
+        "protein_g": 14.7,
+        "fat_g": 1.1,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 426
+      },
+      "healthBenefits": [
+        "Provides nearly 15g protein per 100g with virtually zero fat, supporting lean body recomposition.",
+        "Abundant in purple-black anthocyanin pigments that protect vascular endothelial function.",
+        "High in phosphorus, zinc, and B-vitamins, facilitating cellular ATP energy generation."
+      ],
+      "cautions": [
+        "Requires longer boiling times (45 to 55 minutes) than standard rice; groats 'pop' open when fully tender.",
+        "Higher cost due to specialized marsh aquatic harvesting."
+      ],
+      "servingSuggestions": "Simmer in herb-infused stock, toss with dried cranberries and toasted pecans for a holiday pilaf, or blend 50/50 with brown rice.",
+      "selectionTips": "Select long, dark-brown to charcoal-black intact grains with no broken fragments or dust.",
+      "storageTips": "Keep in an airtight jar; uncooked wild rice maintains peak freshness for several years.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/wild-rice.webp",
+        "hero": "/grains-cereals/images/wild-rice.webp"
+      },
+      "seo": {
+        "title": "Cultivated Wild Rice nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Cultivated Wild Rice.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/wild-rice.webp"
+    },
+    {
+      "id": "grain-cereal-emmer-wheat",
+      "name": "Khapli Wheat (Emmer Farro)",
+      "slug": "emmer-wheat",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum dicoccum",
+      "commonNames": [
+        "Khapli Wheat",
+        "Emmer Wheat",
+        "Farro Medio",
+        "Samba Wheat"
+      ],
+      "description": "Sacred ancient hulled tetraploid wheat with a brittle rachis and low gluten index; renowned in Ayurveda for balancing blood glucose and easing digestive sensitivity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 340,
+        "carbohydrates_g": 68,
+        "fiber_g": 10.5,
+        "protein_g": 14.5,
+        "fat_g": 2.1,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 410
+      },
+      "healthBenefits": [
+        "Very low gluten index and high complex amylose starches prevent insulin surges, making it the premier wheat for diabetics.",
+        "Dense in dietary beta-glucans and insoluble fiber (10.5g), relieving chronic constipation and sluggish bowels.",
+        "Ancient non-hybridized genome preserves higher levels of zinc, iron, and magnesium than modern dwarf wheats."
+      ],
+      "cautions": [
+        "Contains gluten (not suitable for celiac disease), though significantly easier to digest for mild non-celiac sensitivities.",
+        "Dough has less elasticity than modern high-gluten wheat; knead with warm water and allow longer resting time."
+      ],
+      "servingSuggestions": "Stone-grind into wholesome Khapli atta for soft, nutty rotis and chapatis, or crack into therapeutic diabetic breakfast dalia.",
+      "selectionTips": "Choose 100% stone-ground unbleached Khapli wheat berries or certified non-GMO whole grain atta.",
+      "storageTips": "Keep in a cool, airtight bin; natural wheat germ oils mean refrigeration extends shelf life in hot climates.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/emmer-wheat.webp",
+        "hero": "/grains-cereals/images/emmer-wheat.webp"
+      },
+      "seo": {
+        "title": "Khapli Wheat (Emmer Farro) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Khapli Wheat (Emmer Farro).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/emmer-wheat.webp"
+    },
+    {
+      "id": "grain-cereal-einkorn-wheat",
+      "name": "Ancient Einkorn Wheat",
+      "slug": "einkorn-wheat",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum monococcum",
+      "commonNames": [
+        "Einkorn",
+        "Small Spelt",
+        "Single Grain Wheat"
+      ],
+      "description": "The oldest cultivated wheat known to humanity (over 10,000 years), possessing an intact 14-chromosome diploid (AA) structure, rich golden lutein, and exceptional digestibility.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 357,
+        "carbohydrates_g": 65,
+        "fiber_g": 9,
+        "protein_g": 16.5,
+        "fat_g": 2.5,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 390
+      },
+      "healthBenefits": [
+        "Contains 3 to 4 times more lutein and beta-carotene than standard wheat, imparting a golden hue and protecting macular eye health.",
+        "Simple AA chromosome structure produces a delicate gluten network lacking the inflammatory D-chromosome epitopes of modern wheat.",
+        "Packed with 16.5g protein and superior concentrations of zinc, phosphorus, and vitamin B6."
+      ],
+      "cautions": [
+        "CONTAINS GLUTEN: While well-tolerated by gluten-sensitive individuals, strictly contraindicated for biopsy-diagnosed celiac disease.",
+        "Absorbs liquids slower than modern flour in artisanal doughs; handle gently without over-kneading."
+      ],
+      "servingSuggestions": "Bake rustic sourdough boules, golden pancakes, or simmer whole einkorn berries as a toothsome grain base for roasted vegetables.",
+      "selectionTips": "Look for 100% pure organic whole einkorn flour with a characteristic rich creamy-yellow tinge.",
+      "storageTips": "Store in a cool, dry pantry or freeze flour in an airtight bag to maintain delicate ancestral nutrients.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/einkorn-wheat.webp",
+        "hero": "/grains-cereals/images/einkorn-wheat.webp"
+      },
+      "seo": {
+        "title": "Ancient Einkorn Wheat nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Ancient Einkorn Wheat.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/einkorn-wheat.webp"
+    },
+    {
+      "id": "grain-cereal-spelt-grain",
+      "name": "Whole Spelt Berries",
+      "slug": "spelt-grain",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum spelta",
+      "commonNames": [
+        "Spelt",
+        "Dinkel Wheat",
+        "Hulled Spelt"
+      ],
+      "description": "Ancient hexaploid heritage grain celebrated since Roman times; enclosed in a tough protective hull that shields its nutty kernel from pollutants and pests.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 338,
+        "carbohydrates_g": 70.2,
+        "fiber_g": 10.7,
+        "protein_g": 14.6,
+        "fat_g": 2.4,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 388
+      },
+      "healthBenefits": [
+        "Its fragile, water-soluble gluten structure dissolves effortlessly in digestive fluids, reducing abdominal heaviness.",
+        "Packed with special mucopolysaccharides (complex carbohydrates) that support joint cartilage lubrication and immunity.",
+        "Rich in dietary manganese, copper, and phosphorus, fostering connective tissue repair and energy metabolism."
+      ],
+      "cautions": [
+        "Contains gluten and is not suitable for celiac disease.",
+        "Doughs develop faster and can become slack if overmixed in commercial mixers."
+      ],
+      "servingSuggestions": "Substitute 1:1 for whole wheat flour in artisanal sourdoughs, rustic berry muffins, or cook whole berries like rice for warm winter salads.",
+      "selectionTips": "Select stone-ground 100% whole spelt flour or unbroken whole spelt berries packed in paper bags.",
+      "storageTips": "Store in an airtight container away from warmth and direct light.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/spelt-grain.webp",
+        "hero": "/grains-cereals/images/spelt-grain.webp"
+      },
+      "seo": {
+        "title": "Whole Spelt Berries nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Whole Spelt Berries.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/spelt-grain.webp"
+    },
+    {
+      "id": "grain-cereal-kamut-khorasan",
+      "name": "Kamut Khorasan Wheat",
+      "slug": "kamut-khorasan",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum turgidum",
+      "commonNames": [
+        "Kamut",
+        "Khorasan Wheat",
+        "King Tut Wheat",
+        "Giant Amber Wheat"
+      ],
+      "description": "Ancient giant grain twice the size of modern wheat berries, with a distinctive camel-hump shape, rich golden amber luster, and natural buttery sweet flavor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 337,
+        "carbohydrates_g": 70.4,
+        "fiber_g": 11.1,
+        "protein_g": 14.7,
+        "fat_g": 2.1,
+        "sugars_g": 7.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 403
+      },
+      "healthBenefits": [
+        "Delivers an impressive 70% of the daily recommended value of selenium, fueling cellular glutathione peroxidase antioxidant defenses.",
+        "Significantly higher concentrations of natural lipids, vitamin E, and amino acids compared to standard modern wheats.",
+        "Observed in human clinical trials to reduce systemic oxidative stress markers and total blood cholesterol levels."
+      ],
+      "cautions": [
+        "Contains gluten; prohibited for individuals with celiac disease.",
+        "Whole kernels require soaking overnight (8-10 hours) before simmering to achieve ideal chewiness."
+      ],
+      "servingSuggestions": "Boil soaked berries for 45 minutes for Mediterranean grain bowls, or stone-grind into sweet, buttery flour for pasta and focaccia.",
+      "selectionTips": "Look for the registered KAMUT® trademark certifying 100% pure, unmodified ancient Khorasan wheat with guaranteed non-GMO purity.",
+      "storageTips": "Keep in a cool, airtight pantry bin.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/kamut-khorasan.webp",
+        "hero": "/grains-cereals/images/kamut-khorasan.webp"
+      },
+      "seo": {
+        "title": "Kamut Khorasan Wheat nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Kamut Khorasan Wheat.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/kamut-khorasan.webp"
+    },
+    {
+      "id": "grain-cereal-farro",
+      "name": "Whole Farro Medio",
+      "slug": "farro",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum dicoccum",
+      "commonNames": [
+        "Farro",
+        "Farro Medio",
+        "Tuscan Emmer Farro"
+      ],
+      "description": "The foundational grain of ancient Roman legions, featuring plump, nutty kernels that maintain a firm 'al dente' bite when cooked in broths and stews.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 340,
+        "carbohydrates_g": 68,
+        "fiber_g": 10,
+        "protein_g": 14,
+        "fat_g": 2,
+        "sugars_g": 2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 400
+      },
+      "healthBenefits": [
+        "Rich in slow-burning complex starches and 10g dietary fiber, keeping you satiated for hours.",
+        "High concentration of vitamin B3 (niacin), assisting in cellular fatty acid and energy breakdown.",
+        "Packed with zinc, iron, and magnesium to promote healthy neuromuscular function and immunity."
+      ],
+      "cautions": [
+        "Contains gluten.",
+        "Ensure you differentiate between 'whole farro' (requires 35 min cooking) and 'pearled farro' (bran removed)."
+      ],
+      "servingSuggestions": "Simmer in vegetable broth with rosemary and garlic, toss with cherry tomatoes, basil, and feta, or stir into rustic Tuscan bean soups (Zuppa di Farro).",
+      "selectionTips": "Choose 'semi-pearled' (semi-perlato) or 'whole' (farro integro) to ensure the nutrient-dense germ and bran remain intact.",
+      "storageTips": "Store in a cool, dry place in an airtight container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/farro.webp",
+        "hero": "/grains-cereals/images/farro.webp"
+      },
+      "seo": {
+        "title": "Whole Farro Medio nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Whole Farro Medio.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/farro.webp"
+    },
+    {
+      "id": "grain-cereal-freekeh",
+      "name": "Roasted Green Wheat (Freekeh)",
+      "slug": "freekeh",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum durum",
+      "commonNames": [
+        "Freekeh",
+        "Firik",
+        "Green Wheat",
+        "Farik"
+      ],
+      "description": "Immature young durum wheat harvested while still green and moisture-rich, piled, dried, and flame-roasted to burn off chaff, leaving an unmistakable earthy, smoky flavor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 352,
+        "carbohydrates_g": 64,
+        "fiber_g": 13,
+        "protein_g": 14.9,
+        "fat_g": 2.2,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 410
+      },
+      "healthBenefits": [
+        "Boasts three times the dietary fiber of brown rice (13g per 100g) and twice that of quinoa, supporting optimal bowel motility.",
+        "Abundant in prebiotic fructooligosaccharides and resistant starch that nourish beneficial gut bacteria.",
+        "Harvested green when chlorophyll and the eye-protecting carotenoids lutein and zeaxanthin are at their lifetime peak."
+      ],
+      "cautions": [
+        "Contains gluten; not suitable for celiac diets.",
+        "Rinse thoroughly prior to cooking to remove any residual charred husk particles."
+      ],
+      "servingSuggestions": "Cook cracked freekeh 1:2 in vegetable or chicken stock for 20 minutes; serve beneath grilled vegetables, pomegranate seeds, and fresh mint.",
+      "selectionTips": "Cracked freekeh cooks in 20 minutes, while whole freekeh requires 45 minutes; both offer identical smoky flavor.",
+      "storageTips": "Keep in an airtight jar in a cool, dry cabinet away from steam.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/freekeh.webp",
+        "hero": "/grains-cereals/images/freekeh.webp"
+      },
+      "seo": {
+        "title": "Roasted Green Wheat (Freekeh) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Roasted Green Wheat (Freekeh).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/freekeh.webp"
+    },
+    {
+      "id": "grain-cereal-bulgur-wheat",
+      "name": "Coarse Bulgur Wheat",
+      "slug": "bulgur-wheat",
+      "category": "Grains & Cereals",
+      "botanicalName": "Triticum durum",
+      "commonNames": [
+        "Bulgur",
+        "Burghul",
+        "Cracked Wheat",
+        "Dalia Durum"
+      ],
+      "description": "Ancient whole durum wheat grain that has been cleaned, parboiled, dried, and coarsely cracked; virtually pre-cooked, making it nutritious, high in fiber, and lightning-fast to prepare.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 342,
+        "carbohydrates_g": 75.9,
+        "fiber_g": 12.5,
+        "protein_g": 12.3,
+        "fat_g": 1.3,
+        "sugars_g": 0.4,
+        "vitaminC_mg": 0,
+        "potassium_mg": 410
+      },
+      "healthBenefits": [
+        "Because it retains the intact bran and germ through the parboiling process, it supplies a massive 12.5g of dietary fiber per 100g.",
+        "Low glycemic index (GI 46) ensures gentle glucose absorption, preventing the sharp crashes associated with processed white grains.",
+        "Packed with manganese (nearly 150% DV), which supports bone connective tissue synthesis and antioxidant enzyme activity."
+      ],
+      "cautions": [
+        "Contains wheat gluten.",
+        "Fine bulgur only requires soaking, while coarse bulgur requires 10 to 12 minutes of gentle simmering."
+      ],
+      "servingSuggestions": "The authentic foundation for Lebanese Tabbouleh with abundant parsley and lemon, or simmered with tomatoes and spices as a quick pilaf.",
+      "selectionTips": "Look for #2 or #3 coarse bulgur for pilafs and stews, and #1 fine bulgur for cold herb salads.",
+      "storageTips": "Store in an airtight container in a cool, dry pantry for up to 18 months.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/bulgur-wheat.webp",
+        "hero": "/grains-cereals/images/bulgur-wheat.webp"
+      },
+      "seo": {
+        "title": "Coarse Bulgur Wheat nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Coarse Bulgur Wheat.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/bulgur-wheat.webp"
+    },
+    {
+      "id": "grain-cereal-black-rice",
+      "name": "Forbidden Black Rice (Chak-Hao)",
+      "slug": "black-rice",
+      "category": "Grains & Cereals",
+      "botanicalName": "Oryza sativa",
+      "commonNames": [
+        "Black Rice",
+        "Forbidden Rice",
+        "Chak-Hao",
+        "Emperor's Rice",
+        "Purple Rice"
+      ],
+      "description": "Legendary heirloom whole grain rice once reserved exclusively for Chinese emperors; its deep, inky purple-black bran layer holds higher concentrations of anthocyanin antioxidants than fresh blueberries.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 356,
+        "carbohydrates_g": 76,
+        "fiber_g": 3.5,
+        "protein_g": 8.5,
+        "fat_g": 3.3,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 268
+      },
+      "healthBenefits": [
+        "Concentrated anthocyanin cyanidin-3-glucoside antioxidants neutralize vascular free radicals and protect against lipid peroxidation.",
+        "Lowest glycemic index (GI 42) among whole rices, preventing post-prandial glycemic spikes.",
+        "Rich in dietary iron, zinc, and natural plant sterols that support optimal cardiovascular function."
+      ],
+      "cautions": [
+        "The natural deep purple pigments easily stain light-colored cooking surfaces, ceramic pots, and wooden spoons.",
+        "Requires soaking for 1 to 2 hours to soften the dense, fibrous bran pericarp before cooking."
+      ],
+      "servingSuggestions": "Cook 1:2 in water for 35 minutes for savory poke bowls, or simmer in coconut milk with cardamom for authentic Chak-Hao Kheer pudding.",
+      "selectionTips": "Look for GI-tagged Manipuri Chak-Hao or certified organic whole black rice with deep jet-black whole kernels.",
+      "storageTips": "Store in an airtight glass jar in a dark, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/black-rice.webp",
+        "hero": "/grains-cereals/images/black-rice.webp"
+      },
+      "seo": {
+        "title": "Forbidden Black Rice (Chak-Hao) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Forbidden Black Rice (Chak-Hao).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/black-rice.webp"
+    },
+    {
+      "id": "grain-cereal-red-rice",
+      "name": "Kerala Matta Red Rice",
+      "slug": "red-rice",
+      "category": "Grains & Cereals",
+      "botanicalName": "Oryza sativa",
+      "commonNames": [
+        "Matta Rice",
+        "Palakkadan Matta",
+        "Rosematta",
+        "Kerala Red Rice"
+      ],
+      "description": "Plump, reddish-gold heirloom rice parboiled with its nutritious red pericarp intact; deeply rooted in South Indian cuisine for its robust earthy flavor, magnesium density, and slow digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 360,
+        "carbohydrates_g": 76,
+        "fiber_g": 3.8,
+        "protein_g": 8,
+        "fat_g": 2.7,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 0,
+        "potassium_mg": 250
+      },
+      "healthBenefits": [
+        "Rich in natural proanthocyanidin bioflavonoids within the reddish bran that support cardiovascular capillary integrity.",
+        "Dense in cellular magnesium and zinc, which play critical roles in enzymatic metabolic regulation and glucose clearance.",
+        "Heavy whole-grain texture requires thorough chewing, promoting natural gastric satiety and smaller portion sizes."
+      ],
+      "cautions": [
+        "Dense grain requires generous water (1:3 or 1:4 ratio) and longer pressure-cooking (4 to 5 whistles) to achieve optimal tenderness.",
+        "Hearty texture pairs best with robust curries rather than light broths."
+      ],
+      "servingSuggestions": "The quintessential pairing for traditional Kerala Sambar, Avial, Moru Curry, and spicy fish curries.",
+      "selectionTips": "Choose GI-tagged Palakkadan Matta rice with visible pinkish-red striations across the kernel.",
+      "storageTips": "Store in a breathable stainless steel or airtight food-grade container in a dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/red-rice.webp",
+        "hero": "/grains-cereals/images/red-rice.webp"
+      },
+      "seo": {
+        "title": "Kerala Matta Red Rice nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Kerala Matta Red Rice.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/red-rice.webp"
+    },
+    {
+      "id": "grain-cereal-bamboo-rice",
+      "name": "Ayurvedic Bamboo Rice",
+      "slug": "bamboo-rice",
+      "category": "Grains & Cereals",
+      "botanicalName": "Bambusa arundinacea",
+      "commonNames": [
+        "Moongil Arisi",
+        "Bamboo Seed Rice",
+        "Mulayari",
+        "Bans Rice"
+      ],
+      "description": "Rare and sacred Ayurvedic grain harvested only when wild bamboo groves flower at the natural conclusion of their 40-to-60-year lifespan; deeply revered for relieving joint stiffness and restoring physical vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 348,
+        "carbohydrates_g": 74,
+        "fiber_g": 4.5,
+        "protein_g": 11.2,
+        "fat_g": 1.8,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 290
+      },
+      "healthBenefits": [
+        "Revered in classical Ayurveda and Siddha as a potent remedy for vata-induced joint pain, arthritis, and backache.",
+        "Significantly higher protein (11.2g) than conventional white or parboiled rice, fostering tissue repair.",
+        "Low glycemic index and high dietary silica content support collagen synthesis and bone connective matrix."
+      ],
+      "cautions": [
+        "Hard, compact grain kernel; mandatory soaking for at least 6 to 8 hours (or overnight) before cooking.",
+        "Seasonal and rare; ensure purchase from authentic tribal cooperative sources to avoid adulteration."
+      ],
+      "servingSuggestions": "Pressure-cook with twice the water for soft rice bowls, or simmer into sweet bamboo payasam, porridge (kanji), and nutritious breakfast idlis.",
+      "selectionTips": "Look for small, plump, greenish-brown seeds resembling miniature wheat berries with a fresh earthy forest fragrance.",
+      "storageTips": "Keep in an airtight container with a couple of cloves to deter pantry weevils.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/bamboo-rice.webp",
+        "hero": "/grains-cereals/images/bamboo-rice.webp"
+      },
+      "seo": {
+        "title": "Ayurvedic Bamboo Rice nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Ayurvedic Bamboo Rice.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/bamboo-rice.webp"
+    },
+    {
+      "id": "grain-cereal-kattuyanam-rice",
+      "name": "Traditional Kattuyanam Rice",
+      "slug": "kattuyanam-rice",
+      "category": "Grains & Cereals",
+      "botanicalName": "Oryza sativa",
+      "commonNames": [
+        "Kattuyanam",
+        "Wild Elephant Rice",
+        "Kaatuyanam"
+      ],
+      "description": "Towering ancient heritage red rice variety whose stalks grow so tall they can conceal an elephant ('Kaattu-Yaanam'); renowned in traditional Siddha medicine for reversing metabolic syndrome and enhancing deep gut resilience.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 355,
+        "carbohydrates_g": 75,
+        "fiber_g": 4.2,
+        "protein_g": 8.8,
+        "fat_g": 2.5,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [
+        "Celebrated in folk medicine for managing diabetes and insulin resistance due to slow-digesting resistant starch.",
+        "Deep red pericarp is saturated with natural anthocyanins that scavenge reactive oxygen species across vascular tissue.",
+        "Abundant in dietary fiber and essential minerals that encourage regular bowel movements and healthy gut microflora."
+      ],
+      "cautions": [
+        "Unmilled whole grain with thick red bran; soak for 4 to 6 hours before pressure cooking.",
+        "Bold earthy flavor and rustic chew; pairs best with spicy rasam, lentil sambar, or spiced buttermilk."
+      ],
+      "servingSuggestions": "Soak overnight and cook into traditional fermented breakfast gruel (Pazhaya Sadam), or grind into nutritious idli-dosa batter.",
+      "selectionTips": "Ensure the grains are 100% unpolished, displaying an intense uniform dark brick-red color without synthetic dye.",
+      "storageTips": "Store in a cool, airtight container in a moisture-free pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/kattuyanam-rice.webp",
+        "hero": "/grains-cereals/images/kattuyanam-rice.webp"
+      },
+      "seo": {
+        "title": "Traditional Kattuyanam Rice nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Traditional Kattuyanam Rice.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/kattuyanam-rice.webp"
+    },
+    {
+      "id": "grain-cereal-steel-cut-oats",
+      "name": "Steel-Cut Pinhead Oats",
+      "slug": "steel-cut-oats",
+      "category": "Grains & Cereals",
+      "botanicalName": "Avena sativa",
+      "commonNames": [
+        "Steel-Cut Oats",
+        "Pinhead Oats",
+        "Irish Oats",
+        "Coarse Oat Groats"
+      ],
+      "description": "Whole oat groats that have been chopped into two or three pinhead-sized pieces using steel blades without steaming or rolling; offers an unrivaled nutty, chewy texture and the lowest glycemic response of all oat styles.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 379,
+        "carbohydrates_g": 67.7,
+        "fiber_g": 10.6,
+        "protein_g": 13.2,
+        "fat_g": 6.5,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
+        "potassium_mg": 362
+      },
+      "healthBenefits": [
+        "Lowest glycemic index among oat forms (GI 45) due to minimal surface area processing, providing sustained steady glucose release.",
+        "Abundant in beta-glucan soluble fiber that binds intestinal bile acids to lower LDL cholesterol naturally.",
+        "Unique avenanthramide antioxidants exclusive to oats reduce systemic arterial inflammation and dilate blood vessels."
+      ],
+      "cautions": [
+        "Requires 25 to 30 minutes of gentle simmering; not an instant microwavable food.",
+        "Absorbs significant liquid (1:4 ratio of oats to water/milk)."
+      ],
+      "servingSuggestions": "Simmer in water or almond milk with a pinch of sea salt, topping with fresh blueberries, toasted walnuts, and a splash of pure maple syrup.",
+      "selectionTips": "Look for non-GMO, certified glyphosate-free coarse cut pinhead oats in sturdy vacuum packs.",
+      "storageTips": "Store in an airtight jar in a cool, dark cupboard; refrigerate during summer months to preserve healthy oat oils.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/steel-cut-oats.webp",
+        "hero": "/grains-cereals/images/steel-cut-oats.webp"
+      },
+      "seo": {
+        "title": "Steel-Cut Pinhead Oats nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Steel-Cut Pinhead Oats.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/steel-cut-oats.webp"
+    },
+    {
+      "id": "grain-cereal-rolled-oats",
+      "name": "Old-Fashioned Rolled Oats",
+      "slug": "rolled-oats",
+      "category": "Grains & Cereals",
+      "botanicalName": "Avena sativa",
+      "commonNames": [
+        "Rolled Oats",
+        "Old-Fashioned Oats",
+        "Jumbo Oat Flakes"
+      ],
+      "description": "Whole oat groats that are gently steamed to soften and then rolled into flat, wholesome flakes; delivers optimal creaminess while preserving 100% of the fiber-packed bran and germ.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 379,
+        "carbohydrates_g": 67.7,
+        "fiber_g": 10.1,
+        "protein_g": 13.2,
+        "fat_g": 6.5,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
+        "potassium_mg": 362
+      },
+      "healthBenefits": [
+        "Clinically proven daily consumption of 3g oat beta-glucan significantly decreases blood LDL and total cholesterol levels.",
+        "Promotes healthy feelings of fullness and delays gastric emptying, aiding in sustainable weight management.",
+        "Rich in avenanthramides, potent polyphenols that calm skin redness and enhance endothelial nitric oxide production."
+      ],
+      "cautions": [
+        "Avoid instant, flavored oat packets that contain artificial flavors, maltodextrin, and excessive refined sugars.",
+        "Ensure certified gluten-free processing if diagnosed with celiac disease due to shared agricultural harvesting mills."
+      ],
+      "servingSuggestions": "The gold standard for creamy overnight oats with chia seeds and almond milk, wholesome baked oatmeal, or homemade crunchy granola.",
+      "selectionTips": "Select thick, whole jumbo rolled oats rather than quick-cooking thin flakes for superior texture and glycemic stability.",
+      "storageTips": "Store in an airtight container in a cool, dry pantry for up to 12 months.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/rolled-oats.webp",
+        "hero": "/grains-cereals/images/rolled-oats.webp"
+      },
+      "seo": {
+        "title": "Old-Fashioned Rolled Oats nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Old-Fashioned Rolled Oats.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/rolled-oats.webp"
+    },
+    {
+      "id": "grain-cereal-hulled-barley",
+      "name": "Hulled Whole Barley (Pot Barley)",
+      "slug": "hulled-barley",
+      "category": "Grains & Cereals",
+      "botanicalName": "Hordeum vulgare",
+      "commonNames": [
+        "Hulled Barley",
+        "Pot Barley",
+        "Whole Grain Barley",
+        "Scotch Barley"
+      ],
+      "description": "The most nutritious and minimally processed form of barley, with only the inedible outer hull removed, leaving the entire bran and germ intact; nature's undisputed heavyweight champion of dietary fiber (over 17g per 100g).",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 354,
+        "carbohydrates_g": 73.5,
+        "fiber_g": 17.3,
+        "protein_g": 12.5,
+        "fat_g": 2.3,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 452
+      },
+      "healthBenefits": [
+        "Possesses an astonishing 17.3g of dietary fiber per 100g, creating massive quantities of beneficial gut butyrate fatty acids.",
+        "Boasts an ultra-low glycemic index (GI 28), providing the smoothest and slowest blood glucose response of any whole cereal grain.",
+        "Substantially reduces visceral abdominal fat accumulation and supports optimal metabolic cholesterol clearance."
+      ],
+      "cautions": [
+        "CONTAINS GLUTEN: Not suitable for celiac disease.",
+        "Takes 45 to 50 minutes to cook due to the intact, fibrous bran layer; soaking reduces boiling time."
+      ],
+      "servingSuggestions": "Simmer in classic mushroom barley stew, toss into roasted vegetable winter salads, or cook into hearty Mediterranean grain pilafs.",
+      "selectionTips": "Distinguish between 'Hulled' (pot) barley (whole grain, tan color) and 'Pearl' barley (polished, white, stripped of bran).",
+      "storageTips": "Keep in an airtight container in a cool, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/grains-cereals/images/hulled-barley.webp",
+        "hero": "/grains-cereals/images/hulled-barley.webp"
+      },
+      "seo": {
+        "title": "Hulled Whole Barley (Pot Barley) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Hulled Whole Barley (Pot Barley).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/grains-cereals/images/hulled-barley.webp"
     }
   ]
 }

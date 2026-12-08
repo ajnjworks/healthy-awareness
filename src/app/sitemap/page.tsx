@@ -64,17 +64,15 @@ export default function SitemapPage() {
         { label: 'All Categories', path: '/healthy-foods' },
         { label: 'Fruits', path: '/healthy-foods/fruits' },
         { label: 'Vegetables', path: '/healthy-foods/vegetables' },
+        { label: 'Spinach & Greens', path: '/healthy-foods/greens' },
         { label: 'Ancient Millets', path: '/healthy-foods/millets' },
         { label: 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' },
-        { label: 'Breakfast Foods', path: '/healthy-foods/breakfast' },
         { label: 'Milk & Dairy', path: '/healthy-foods/dairy' },
         { label: 'Nutrient Seeds', path: '/healthy-foods/seeds' },
         { label: 'Spices & Herbs', path: '/healthy-foods/spices' },
-        { label: 'Snacks & Packaged Foods', path: '/healthy-foods/snacks' },
         { label: 'Grains & Cereals', path: '/healthy-foods/grains-cereals' },
         { label: 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' },
         { label: 'Beverages & Drinks', path: '/healthy-foods/beverages' },
-        { label: 'Bakery & Breads', path: '/healthy-foods/bakery' },
         { label: 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' },
         { label: 'Groceries & Pantry', path: '/healthy-foods/groceries' },
         { label: 'Dry Fruits, Nuts & Seeds', path: '/healthy-foods/nuts-seeds' },
@@ -95,7 +93,7 @@ export default function SitemapPage() {
       icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
       items: [
         { label: 'Articles', path: '/articles' },
-        { label: 'Article Details', path: '/articles' },
+        { label: 'Article Details', path: '/articles/how-to-eat-fruits' },
         { label: 'Search Results', path: '/search' },
       ],
     },
@@ -166,7 +164,7 @@ export default function SitemapPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#f8f9f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org JSON-LD Structured Data */}
       <script
         type="application/ld+json"

@@ -1,3 +1,4 @@
+// Grains & Cereals Catalog - 30 Verified Items
 import rawData from './grainsCerealsData.json';
 import rawCatalog from './grainsCerealsCatalog.json';
 import { FruitCatalogRecord, FruitProduct, FruitSubCategory } from './fruitsData';

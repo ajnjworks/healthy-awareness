@@ -3,17 +3,27 @@
     {
       "id": "all",
       "name": "All Seeds",
-      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=500&q=80"
+      "image": "/seeds/images/chia-seeds.webp"
     },
     {
       "id": "Omega-3 Rich Seeds",
       "name": "Omega-3 Rich Seeds",
-      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=500&q=80"
+      "image": "/seeds/images/chia-seeds.webp"
     },
     {
-      "id": "Nutrient Kernels",
-      "name": "Nutrient Kernels",
-      "image": "https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=500&q=80"
+      "id": "Nutrient Kernels & Magaz",
+      "name": "Nutrient Kernels & Magaz",
+      "image": "/seeds/images/pumpkin-seeds.webp"
+    },
+    {
+      "id": "Ayurvedic & Healing Seeds",
+      "name": "Ayurvedic & Healing Seeds",
+      "image": "/seeds/images/basil-seeds.webp"
+    },
+    {
+      "id": "Sprouting & Digestive Seeds",
+      "name": "Sprouting & Digestive Seeds",
+      "image": "/seeds/images/alfalfa-seeds.webp"
     }
   ],
   "seedsList": [
@@ -23,7 +33,7 @@
       "subtitle": "Small seeds rich in fibre and plant omega-3 fats.",
       "category": "Omega-3 Rich Seeds",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/chia-seeds.webp",
       "badge": "Omega-3 & Fibre",
       "badgeType": "popular",
       "benefits": [
@@ -52,7 +62,9 @@
       "tags": [
         "Seeds",
         "Omega-3 Rich Seeds"
-      ]
+      ],
+      "calories_kcal": 486,
+      "calories": 486
     },
     {
       "id": "flax-seeds",
@@ -60,7 +72,7 @@
       "subtitle": "Seeds rich in fibre and alpha-linolenic acid.",
       "category": "Omega-3 Rich Seeds",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/flax-seeds.webp",
       "badge": "Omega-3 & Fibre",
       "badgeType": "popular",
       "benefits": [
@@ -89,15 +101,17 @@
       "tags": [
         "Seeds",
         "Omega-3 Rich Seeds"
-      ]
+      ],
+      "calories_kcal": 534,
+      "calories": 534
     },
     {
       "id": "sesame-seeds",
       "name": "Sesame Seeds",
       "subtitle": "Oil-rich seeds used in Indian cooking and sweets.",
-      "category": "Nutrient Kernels",
+      "category": "Nutrient Kernels & Magaz",
       "score": 9.5,
-      "image": "https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/sesame-seeds.webp",
       "badge": "Omega-3 & Fibre",
       "badgeType": "popular",
       "benefits": [
@@ -125,16 +139,18 @@
       ],
       "tags": [
         "Seeds",
-        "Nutrient Kernels"
-      ]
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 573,
+      "calories": 573
     },
     {
       "id": "sunflower-seeds",
       "name": "Sunflower Seeds",
       "subtitle": "Edible sunflower kernels used as a snack and ingredient.",
-      "category": "Nutrient Kernels",
+      "category": "Nutrient Kernels & Magaz",
       "score": 9.4,
-      "image": "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/sunflower-seeds.webp",
       "badge": "Omega-3 & Fibre",
       "badgeType": "popular",
       "benefits": [
@@ -162,16 +178,18 @@
       ],
       "tags": [
         "Seeds",
-        "Nutrient Kernels"
-      ]
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 584,
+      "calories": 584
     },
     {
       "id": "pumpkin-seeds",
       "name": "Pumpkin Seeds",
       "subtitle": "Nutrient-dense seeds commonly eaten roasted or added to meals.",
-      "category": "Nutrient Kernels",
+      "category": "Nutrient Kernels & Magaz",
       "score": 9.8,
-      "image": "https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/pumpkin-seeds.webp",
       "badge": "Omega-3 & Fibre",
       "badgeType": "popular",
       "benefits": [
@@ -199,8 +217,790 @@
       ],
       "tags": [
         "Seeds",
-        "Nutrient Kernels"
-      ]
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 559,
+      "calories": 559
+    },
+    {
+      "id": "hemp-seeds",
+      "name": "Hemp Seeds",
+      "subtitle": "Complete plant protein packed with balanced omega-3 and omega-6 fatty acids.",
+      "category": "Omega-3 Rich Seeds",
+      "score": 9.4,
+      "image": "/seeds/images/hemp-seeds.webp",
+      "badge": "Complete Protein",
+      "badgeType": "superfood",
+      "benefits": [
+        "muscle",
+        "heart",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "553 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "31.6g"
+        },
+        {
+          "label": "Fiber",
+          "value": "4.0g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "48.8g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Omega-3 Rich Seeds"
+      ],
+      "calories_kcal": 553,
+      "calories": 553
+    },
+    {
+      "id": "perilla-seeds",
+      "name": "Perilla Seeds",
+      "subtitle": "Himalayan and East Asian seed with world-class plant-based ALA omega-3 and rosmarinic acid.",
+      "category": "Omega-3 Rich Seeds",
+      "score": 9.5,
+      "image": "/seeds/images/perilla-seeds.webp",
+      "badge": "ALA Omega-3 Leader",
+      "badgeType": "superfood",
+      "benefits": [
+        "heart",
+        "respiratory",
+        "longevity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "535 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "22.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "18.0g"
+        },
+        {
+          "label": "Omega-3 ALA",
+          "value": "26.0g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Omega-3 Rich Seeds"
+      ],
+      "calories_kcal": 535,
+      "calories": 535
+    },
+    {
+      "id": "watermelon-seeds",
+      "name": "Watermelon Seeds",
+      "subtitle": "Dense plant protein, bioavailable zinc, and magnesium for heart and reproductive vitality.",
+      "category": "Nutrient Kernels & Magaz",
+      "score": 9.2,
+      "image": "/seeds/images/watermelon-seeds.webp",
+      "badge": "Zinc & Protein",
+      "badgeType": "popular",
+      "benefits": [
+        "heart",
+        "immunity",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "557 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "28.3g"
+        },
+        {
+          "label": "Fiber",
+          "value": "5.0g"
+        },
+        {
+          "label": "Zinc",
+          "value": "10.2mg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 557,
+      "calories": 557
+    },
+    {
+      "id": "muskmelon-seeds",
+      "name": "Muskmelon Seeds",
+      "subtitle": "Traditional Ayurvedic cooling kernel rich in dietary fiber, plant lipids, and eye-friendly carotenoids.",
+      "category": "Nutrient Kernels & Magaz",
+      "score": 9.0,
+      "image": "/seeds/images/muskmelon-seeds.webp",
+      "badge": "Ayurvedic Magaz",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "vision",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "530 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "24.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "7.0g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "42.0g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 530,
+      "calories": 530
+    },
+    {
+      "id": "cucumber-seeds",
+      "name": "Cucumber Seeds",
+      "subtitle": "Classic Char Magaz seed loaded with bioavailable silica, minerals, and cooling cellular hydration.",
+      "category": "Nutrient Kernels & Magaz",
+      "score": 8.9,
+      "image": "/seeds/images/cucumber-seeds.webp",
+      "badge": "Cooling & Silica",
+      "badgeType": "popular",
+      "benefits": [
+        "skin",
+        "kidney",
+        "hydration"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "525 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "6.8g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "43.5g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 525,
+      "calories": 525
+    },
+    {
+      "id": "apricot-kernels",
+      "name": "Sweet Apricot Kernels",
+      "subtitle": "Nutritious edible kernel delivering plant protein, oleic fatty acids, and essential trace minerals.",
+      "category": "Nutrient Kernels & Magaz",
+      "score": 9.0,
+      "image": "/seeds/images/apricot-kernels.webp",
+      "badge": "Heart & Protein",
+      "badgeType": "popular",
+      "benefits": [
+        "heart",
+        "respiratory",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "604 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "8.0g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "54.0g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Nutrient Kernels & Magaz"
+      ],
+      "calories_kcal": 604,
+      "calories": 604
+    },
+    {
+      "id": "basil-seeds",
+      "name": "Sweet Basil Seeds",
+      "subtitle": "Soluble prebiotic fiber, natural body coolant, and gut motility enhancer.",
+      "category": "Ayurvedic & Healing Seeds",
+      "score": 9.4,
+      "image": "/seeds/images/basil-seeds.webp",
+      "badge": "Prebiotic Mucilage",
+      "badgeType": "superfood",
+      "benefits": [
+        "digestion",
+        "weight",
+        "gut"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "442 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "40.0g"
+        },
+        {
+          "label": "Protein",
+          "value": "14.8g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "13.8g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Ayurvedic & Healing Seeds"
+      ],
+      "calories_kcal": 442,
+      "calories": 442
+    },
+    {
+      "id": "garden-cress-seeds",
+      "name": "Garden Cress Seeds",
+      "subtitle": "Botanical iron champion (100mg/100g) and folate for red blood cells and maternal stamina.",
+      "category": "Ayurvedic & Healing Seeds",
+      "score": 9.6,
+      "image": "/seeds/images/garden-cress-seeds.webp",
+      "badge": "Iron Powerhouse",
+      "badgeType": "superfood",
+      "benefits": [
+        "blood",
+        "energy",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "454 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "8.0g"
+        },
+        {
+          "label": "Iron",
+          "value": "100mg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Ayurvedic & Healing Seeds"
+      ],
+      "calories_kcal": 454,
+      "calories": 454
+    },
+    {
+      "id": "kalonji",
+      "name": "Black Seed",
+      "subtitle": "Celebrated 'seed of blessing' containing active thymoquinone for cellular defense and metabolic balance.",
+      "category": "Ayurvedic & Healing Seeds",
+      "score": 9.5,
+      "image": "/seeds/images/kalonji.webp",
+      "badge": "Thymoquinone Shield",
+      "badgeType": "superfood",
+      "benefits": [
+        "immunity",
+        "respiratory",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "375 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "17.8g"
+        },
+        {
+          "label": "Fiber",
+          "value": "10.5g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "22.0g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Ayurvedic & Healing Seeds"
+      ],
+      "calories_kcal": 375,
+      "calories": 375
+    },
+    {
+      "id": "poppy-seeds",
+      "name": "Poppy Seeds",
+      "subtitle": "Exceptional plant calcium (1,438mg/100g) and magnesium for nervous system relaxation and deep sleep.",
+      "category": "Ayurvedic & Healing Seeds",
+      "score": 9.3,
+      "image": "/seeds/images/poppy-seeds.webp",
+      "badge": "Calcium & Calm",
+      "badgeType": "superfood",
+      "benefits": [
+        "bone",
+        "sleep",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "525 kcal"
+        },
+        {
+          "label": "Calcium",
+          "value": "1438mg"
+        },
+        {
+          "label": "Fiber",
+          "value": "19.5g"
+        },
+        {
+          "label": "Protein",
+          "value": "18.0g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Ayurvedic & Healing Seeds"
+      ],
+      "calories_kcal": 525,
+      "calories": 525
+    },
+    {
+      "id": "lotus-seeds",
+      "name": "Lotus Seeds",
+      "subtitle": "Low-glycemic, antioxidant-dense seed kernel supporting renal and digestive vitality.",
+      "category": "Ayurvedic & Healing Seeds",
+      "score": 9.3,
+      "image": "/seeds/images/lotus-seeds.webp",
+      "badge": "Low GI Superfood",
+      "badgeType": "popular",
+      "benefits": [
+        "metabolism",
+        "kidney",
+        "longevity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "347 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "14.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "14.5g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "1.9g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Ayurvedic & Healing Seeds"
+      ],
+      "calories_kcal": 347,
+      "calories": 347
+    },
+    {
+      "id": "black-sesame-seeds",
+      "name": "Black Sesame Seeds",
+      "subtitle": "Superior calcium, sesamin lignans, and protective melanin antioxidants compared to white sesame.",
+      "category": "Ayurvedic & Healing Seeds",
+      "score": 9.4,
+      "image": "/seeds/images/black-sesame-seeds.webp",
+      "badge": "Calcium & Melanin",
+      "badgeType": "superfood",
+      "benefits": [
+        "bone",
+        "hair",
+        "longevity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "573 kcal"
+        },
+        {
+          "label": "Calcium",
+          "value": "975mg"
+        },
+        {
+          "label": "Protein",
+          "value": "17.7g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "49.7g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Ayurvedic & Healing Seeds"
+      ],
+      "calories_kcal": 573,
+      "calories": 573
+    },
+    {
+      "id": "alfalfa-seeds",
+      "name": "Alfalfa Seeds",
+      "subtitle": "Premier micro-sprouting seed bursting with chlorophyll precursors, saponins, and vitamin K.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.3,
+      "image": "/seeds/images/alfalfa-seeds.webp",
+      "badge": "Chlorophyll & Protein",
+      "badgeType": "superfood",
+      "benefits": [
+        "detox",
+        "cholesterol",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "385 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "35.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "25.0g"
+        },
+        {
+          "label": "Vitamin K",
+          "value": "High"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 385,
+      "calories": 385
+    },
+    {
+      "id": "quinoa-seeds",
+      "name": "Quinoa Seeds",
+      "subtitle": "Complete ancestral Andean seed providing all 9 essential amino acids and anti-inflammatory quercetin.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.4,
+      "image": "/seeds/images/quinoa-seeds.webp",
+      "badge": "Complete Protein Seed",
+      "badgeType": "superfood",
+      "benefits": [
+        "muscle",
+        "heart",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "368 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "14.1g"
+        },
+        {
+          "label": "Fiber",
+          "value": "7.0g"
+        },
+        {
+          "label": "Iron",
+          "value": "4.6mg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 368,
+      "calories": 368
+    },
+    {
+      "id": "amaranth-seeds",
+      "name": "Amaranth Seeds",
+      "subtitle": "High-lysine seed delivering complete protein, squalene, and bone-strengthening minerals.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.3,
+      "image": "/seeds/images/amaranth-seeds.webp",
+      "badge": "Lysine & Squalene",
+      "badgeType": "superfood",
+      "benefits": [
+        "bone",
+        "skin",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "371 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "13.6g"
+        },
+        {
+          "label": "Calcium",
+          "value": "159mg"
+        },
+        {
+          "label": "Iron",
+          "value": "7.6mg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 371,
+      "calories": 371
+    },
+    {
+      "id": "pomegranate-seeds",
+      "name": "Dried Pomegranate Seeds",
+      "subtitle": "Unique botanical source of punicic acid (omega-5 CLA) and astringent polyphenols.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.1,
+      "image": "/seeds/images/pomegranate-seeds.webp",
+      "badge": "Punicic Acid",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "310 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "12.0g"
+        },
+        {
+          "label": "Protein",
+          "value": "5.0g"
+        },
+        {
+          "label": "Potassium",
+          "value": "480mg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 310,
+      "calories": 310
+    },
+    {
+      "id": "fenugreek-seeds",
+      "name": "Fenugreek Seeds",
+      "subtitle": "Packed with galactomannan soluble fiber and 4-hydroxyisoleucine for blood glucose control.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.4,
+      "image": "/seeds/images/fenugreek-seeds.webp",
+      "badge": "Blood Sugar Balance",
+      "badgeType": "superfood",
+      "benefits": [
+        "metabolism",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "323 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "24.6g"
+        },
+        {
+          "label": "Protein",
+          "value": "23.0g"
+        },
+        {
+          "label": "Iron",
+          "value": "33.5mg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 323,
+      "calories": 323
+    },
+    {
+      "id": "mustard-seeds",
+      "name": "Brown Mustard Seeds",
+      "subtitle": "Rich in glucosinolates, allyl isothiocyanates, selenium, and thermogenic digestive stimulants.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.1,
+      "image": "/seeds/images/mustard-seeds.webp",
+      "badge": "Selenium & Glucosinolates",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "respiratory"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "508 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "26.1g"
+        },
+        {
+          "label": "Fiber",
+          "value": "12.2g"
+        },
+        {
+          "label": "Selenium",
+          "value": "208µg"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 508,
+      "calories": 508
+    },
+    {
+      "id": "fennel-seeds",
+      "name": "Fennel Seeds",
+      "subtitle": "High in anethole, fenchone, and prebiotic fiber for carminative digestion and anti-bloating.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.2,
+      "image": "/seeds/images/fennel-seeds.webp",
+      "badge": "Digestive Carminative",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "heart",
+        "gut"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "345 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "39.8g"
+        },
+        {
+          "label": "Potassium",
+          "value": "1694mg"
+        },
+        {
+          "label": "Protein",
+          "value": "15.8g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 345,
+      "calories": 345
+    },
+    {
+      "id": "coriander-seeds",
+      "name": "Coriander Seeds",
+      "subtitle": "Rich in linalool, pinene, and soluble fiber supporting healthy blood sugar and lipid profiles.",
+      "category": "Sprouting & Digestive Seeds",
+      "score": 9.1,
+      "image": "/seeds/images/coriander-seeds.webp",
+      "badge": "Linalool & Detox",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "heart",
+        "detox"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "298 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "41.9g"
+        },
+        {
+          "label": "Potassium",
+          "value": "1267mg"
+        },
+        {
+          "label": "Protein",
+          "value": "12.4g"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Sprouting & Digestive Seeds"
+      ],
+      "calories_kcal": 298,
+      "calories": 298
     }
   ]
 }

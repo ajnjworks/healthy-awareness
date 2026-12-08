@@ -44,7 +44,7 @@ export const StarRating: React.FC<StarRatingProps> = ({
       </div>
       {showNumeric && (
         <span className="text-xs font-bold text-slate-800 dark:text-slate-200 ml-1">
-          {rating.toFixed(1)}
+          {(Number(rating) || 0).toFixed(1)}
         </span>
       )}
       {reviewCount !== undefined && (

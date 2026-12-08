@@ -82,7 +82,7 @@ export default function ContactUsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f8f9f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -118,7 +118,7 @@ export default function ContactUsPage() {
             <div className="flex flex-wrap items-center gap-6 sm:gap-8 pt-2">
               {/* Item 1: We're here to help */}
               <div className="flex items-center gap-3.5 pr-6 sm:pr-8 border-r border-slate-200/80 dark:border-slate-800">
-                <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-100 dark:border-slate-700/80 flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-200/90 dark:border-slate-700/80 flex items-center justify-center shrink-0">
                   <Headphones className="w-5 h-5 text-emerald-700 dark:text-emerald-400 stroke-[1.8]" />
                 </div>
                 <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug">
@@ -129,7 +129,7 @@ export default function ContactUsPage() {
 
               {/* Item 2: Quick responses */}
               <div className="flex items-center gap-3.5 pr-6 sm:pr-8 border-r border-slate-200/80 dark:border-slate-800">
-                <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-100 dark:border-slate-700/80 flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-200/90 dark:border-slate-700/80 flex items-center justify-center shrink-0">
                   <Clock className="w-5 h-5 text-emerald-700 dark:text-emerald-400 stroke-[1.8]" />
                 </div>
                 <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug">
@@ -140,7 +140,7 @@ export default function ContactUsPage() {
 
               {/* Item 3: Your health matters to us */}
               <div className="flex items-center gap-3.5">
-                <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-100 dark:border-slate-700/80 flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-200/90 dark:border-slate-700/80 flex items-center justify-center shrink-0">
                   <Heart className="w-5 h-5 text-emerald-700 dark:text-emerald-400 stroke-[1.8]" />
                 </div>
                 <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug">

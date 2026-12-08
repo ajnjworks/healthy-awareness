@@ -36,11 +36,12 @@ export interface BestTimeInfo {
 }
 
 export interface HealthScoreBreakdown {
-  heart: number;
-  brain: number;
-  energy: number;
-  immunity: number;
-  skin: number;
+  heart?: number;
+  brain?: number;
+  energy?: number;
+  immunity?: number;
+  skin?: number;
+  [key: string]: number | undefined;
 }
 
 export interface FoodComparison {

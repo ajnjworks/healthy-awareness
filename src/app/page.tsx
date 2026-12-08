@@ -11,6 +11,12 @@ import { FoodDetailSection } from '../components/sections/FoodDetailSection';
 import { Footer } from '../components/layout/Footer';
 
 import { useRouter } from 'next/navigation';
+import {
+  getRandomDailyPick,
+  getRandomTrendingFoods,
+  DailyPickItem,
+  DynamicTrendingItem,
+} from '../utils/dynamicHomeData';
 
 export default function Home() {
   const router = useRouter();
@@ -18,10 +24,31 @@ export default function Home() {
   const [activeNav, setActiveNav] = useState('Home');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('nuts-seeds');
-  const [selectedFoodId, setSelectedFoodId] = useState('almonds');
+  const [dailyPick, setDailyPick] = useState<DailyPickItem | null>(null);
+  const [trendingFoods, setTrendingFoods] = useState<DynamicTrendingItem[] | null>(null);
+  const [selectedFoodId, setSelectedFoodId] = useState<string | null>(null);
 
-  
-  
+  // Pick fresh random Daily Pick & Trending Today items on mount without flashing a fallback set first
+  useEffect(() => {
+    const freshPick = getRandomDailyPick();
+    const freshTrending = getRandomTrendingFoods(freshPick.id);
+    setDailyPick(freshPick);
+    setTrendingFoods(freshTrending);
+    setSelectedFoodId(freshPick.id);
+  }, []);
+
+  const handleRefreshPick = () => {
+    const newPick = getRandomDailyPick(dailyPick?.id);
+    setDailyPick(newPick);
+    setSelectedFoodId(newPick.id);
+  };
+
+  const handleRefreshTrending = () => {
+    setTrendingFoods(getRandomTrendingFoods(dailyPick?.id));
+  };
+
+
+
   const handleSearch = (query: string) => {
     setSearchQuery(query);
     if (query.trim()) {
@@ -35,6 +62,8 @@ export default function Home() {
       router.push('/healthy-foods/fruits');
     } else if (categoryId === 'vegetables') {
       router.push('/healthy-foods/vegetables');
+    } else if (categoryId === 'greens' || categoryId === 'spinach' || categoryId === 'keeraigal') {
+      router.push('/healthy-foods/greens');
     } else if (categoryId === 'grains-cereals' || categoryId === 'grains') {
       router.push('/healthy-foods/grains-cereals');
     } else if (categoryId === 'groceries') {
@@ -51,24 +80,22 @@ export default function Home() {
       router.push('/healthy-foods/cooking-oils');
     } else if (categoryId === 'beverages' || categoryId === 'drinks') {
       router.push('/healthy-foods/beverages');
-    } else if (categoryId === 'bakery' || categoryId === 'breads') {
-      router.push('/healthy-foods/bakery');
     } else if (categoryId === 'sweeteners' || categoryId === 'sugars') {
       router.push('/healthy-foods/sweeteners');
     } else if (categoryId === 'millets') {
       router.push('/healthy-foods/millets');
     } else if (categoryId === 'pulses' || categoryId === 'dals' || categoryId === 'legumes') {
       router.push('/healthy-foods/pulses');
-    } else if (categoryId === 'breakfast' || categoryId === 'breakfast-foods') {
-      router.push('/healthy-foods/breakfast');
     } else if (categoryId === 'dairy' || categoryId === 'milk') {
       router.push('/healthy-foods/dairy');
     } else if (categoryId === 'seeds') {
       router.push('/healthy-foods/seeds');
-    } else if (categoryId === 'spices' || categoryId === 'herbs') {
+    } else if (categoryId === 'spices' || categoryId === 'herbs' || categoryId === 'herbs-spices') {
       router.push('/healthy-foods/spices');
-    } else if (categoryId === 'snacks' || categoryId === 'packaged-foods') {
-      router.push('/healthy-foods/snacks');
+    } else if (categoryId === 'sprouts' || categoryId === 'microgreens') {
+      router.push('/healthy-foods/sprouts');
+    } else {
+      router.push(`/healthy-foods/${categoryId}`);
     }
   };
 
@@ -95,7 +122,7 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* SEO WebSite Structured Data */}
       <script
         type="application/ld+json"
@@ -135,7 +162,13 @@ export default function Home() {
         />
 
         {/* Trending Today & Daily Pick Spotlight */}
-        <TrendingAndPickSection onSelectFood={handleSelectFood} />
+        <TrendingAndPickSection
+          onSelectFood={handleSelectFood}
+          dailyPick={dailyPick}
+          trendingFoods={trendingFoods}
+          onRefreshPick={handleRefreshPick}
+          onRefreshTrending={handleRefreshTrending}
+        />
 
         {/* Detailed Food Exploration Module */}
         <div id="food-details-section" className="scroll-mt-24">

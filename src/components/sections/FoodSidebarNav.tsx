@@ -35,7 +35,7 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
   return (
     <div className="sticky top-24 space-y-6">
       {/* Navigation List Container */}
-      <div className="bg-white dark:bg-slate-900 rounded-3xl p-3 border border-slate-100 dark:border-slate-800 shadow-xs space-y-1">
+      <div className="bg-white dark:bg-slate-900 rounded-3xl p-3 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-1">
         {navItems.map((item) => {
           const isActive = activeSection === item.id;
           return (

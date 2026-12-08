@@ -182,7 +182,7 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
   return (
     <aside className="space-y-6 w-full max-w-full min-w-0">
       {/* 1. Main Filter Card */}
-      <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4 w-full max-w-full overflow-hidden">
+      <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4 w-full max-w-full overflow-hidden">
         {/* Filter Title */}
         <div className="flex items-center gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
           <Filter className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
@@ -391,7 +391,7 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
       </div>
 
       {/* 2. Interactive Seasonal Picks Spotlight Slider Card */}
-      <div className="bg-amber-50/70 dark:bg-amber-950/30 rounded-3xl p-5 border border-amber-100 dark:border-amber-900/40 space-y-3 shadow-xs relative">
+      <div className="bg-amber-50/90 dark:bg-amber-950/30 rounded-3xl p-5 border border-amber-200/80 dark:border-amber-900/40 space-y-3 shadow-sm relative">
         <div className="flex items-center justify-between">
           <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
             Seasonal Picks
@@ -406,14 +406,14 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
 
         {/* Active Slide Display */}
         <div className="flex items-center gap-3 transition-all duration-500 w-full min-w-0">
-          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-amber-200 dark:border-amber-800 shadow-xs bg-white dark:bg-slate-800">
+          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-amber-200 dark:border-amber-800 shadow-xs bg-white dark:bg-slate-800 p-1 flex items-center justify-center">
             <img
               src={currentPick.image}
               alt={currentPick.name}
               onError={(e) => {
-                (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=300&q=80';
+                (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
               }}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal"
             />
           </div>
           <div className="space-y-1 min-w-0 flex-1">

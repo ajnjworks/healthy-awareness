@@ -115,7 +115,7 @@ export default function ArticleDetailClient() {
   const legacySuperfoods = articlesRaw.superfoodsDetail;
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Top Navbar */}
       <Navbar
         darkMode={darkMode}
@@ -185,7 +185,7 @@ export default function ArticleDetailClient() {
         />
 
         {/* SOCIAL SHARE & ACTION BAR */}
-        <div className="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-xs flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+        <div className="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <span className="text-xs font-bold text-slate-700 dark:text-slate-300">Share this guide</span>
             <div className="flex items-center gap-2">
@@ -262,7 +262,7 @@ export default function ArticleDetailClient() {
         {/* CONTENT GRID */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Main Article Body (8 Columns) */}
-          <div className="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-100 dark:border-slate-800 shadow-xs space-y-8">
+          <div className="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-8">
             {/* Intro Lead Paragraph */}
             <div className="p-4 sm:p-5 rounded-2xl bg-emerald-50/50 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
               <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 font-medium leading-relaxed">
@@ -452,7 +452,7 @@ export default function ArticleDetailClient() {
 
             {/* Related Whole Foods Card */}
             {article.relatedFoods && article.relatedFoods.length > 0 && (
-              <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+              <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
                 <div className="flex items-center justify-between">
                   <h3 className="text-sm font-extrabold text-slate-900 dark:text-white uppercase tracking-wider">
                     Featured Whole Foods
@@ -501,7 +501,7 @@ export default function ArticleDetailClient() {
             )}
 
             {/* Popular Articles Sidebar */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white uppercase tracking-wider">
                 Popular Articles
               </h3>

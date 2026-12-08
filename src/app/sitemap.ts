@@ -31,6 +31,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/healthy-foods/greens`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/healthy-foods/groceries`,
       lastModified: new Date(),
       changeFrequency: 'daily',
@@ -79,19 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/healthy-foods/bakery`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
       url: `${baseUrl}/healthy-foods/sweeteners`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/breakfast`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.9,
@@ -127,7 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/healthy-foods/snacks`,
+      url: `${baseUrl}/healthy-foods/sprouts`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.9,

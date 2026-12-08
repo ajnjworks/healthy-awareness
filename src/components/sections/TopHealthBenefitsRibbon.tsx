@@ -44,7 +44,7 @@ export const TopHealthBenefitsRibbon: React.FC = () => {
   ];
 
   return (
-    <section className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+    <section className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
       <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
         Top Health Benefits
       </h3>

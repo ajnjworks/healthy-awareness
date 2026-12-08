@@ -13,6 +13,8 @@ import { FoodCard } from '../../../components/foods/FoodCard';
 import { FoodFilterSidebar, SeasonalPickItem } from '../../../components/foods/FoodFilterSidebar';
 import { FoodListingControls, matchesFoodSearch } from '../../../components/foods/FoodListingControls';
 import { FoodEmptyState } from '../../../components/foods/FoodEmptyState';
+import { InfiniteScrollSentinel } from '../../../components/foods/InfiniteScrollSentinel';
+import { useInfiniteScroll } from '../../../utils/useInfiniteScroll';
 import { SEEDS_LIST, SEEDS_SUB_CATEGORIES } from '../../../data/seedsData';
 import { ChevronDown, Sparkles } from 'lucide-react';
 
@@ -52,10 +54,7 @@ export default function SeedsListingPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [visibleCount, setVisibleCount] = useState(8);
 
-  
-  
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') {
@@ -79,12 +78,10 @@ export default function SeedsListingPage() {
     setSelectedBenefits([]);
     setSelectedSubCat('all');
     setSearchQuery('');
-    setVisibleCount(8);
   };
 
   const handleSearchChange = (query: string) => {
     setSearchQuery(query);
-    setVisibleCount(8);
   };
 
   const filteredItems = SEEDS_LIST.filter((item: any) => {
@@ -105,11 +102,31 @@ export default function SeedsListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
+  // Infinite Scroll / Lazy Load on Scroll
+  const {
+    visibleCount,
+    resetCount,
+    sentinelRef,
+    isLoadingMore,
+    hasMore,
+  } = useInfiniteScroll(sortedAndFilteredItems.length, {
+    initialCount: 30,
+    batchSize: 12,
+    rootMargin: '300px',
+  });
+
+  useEffect(() => {
+    resetCount();
+  }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
+
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -117,7 +134,7 @@ export default function SeedsListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Seeds' }]} />
 
         <FoodListingBanner
@@ -174,6 +191,16 @@ export default function SeedsListingPage() {
                 ))}
               </div>
             )}
+
+            {/* Infinite Scroll / Lazy Load on Scroll Sentinel */}
+            <InfiniteScrollSentinel
+              sentinelRef={sentinelRef}
+              hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
+              totalItems={sortedAndFilteredItems.length}
+              viewMode={viewMode}
+              itemTypeLabel="nutrient seeds"
+            />
           </div>
 
           <div className="lg:col-span-3 space-y-6">

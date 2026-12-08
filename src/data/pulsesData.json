@@ -3,22 +3,27 @@
     {
       "id": "all",
       "name": "All Pulses, Dals & Legumes",
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80"
+      "image": "/pulses/images/toor-dal.webp"
     },
     {
-      "id": "Split Dals & Lentils",
-      "name": "Split Dals & Lentils",
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80"
+      "id": "Whole Grams & Sprouting Super-Pulses",
+      "name": "Whole Grams & Sprouting Super-Pulses",
+      "image": "/pulses/images/whole-green-moong.webp"
     },
     {
-      "id": "Whole Beans & Peas",
-      "name": "Whole Beans & Peas",
-      "image": "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&w=500&q=80"
+      "id": "Traditional Split Dals & Lentils",
+      "name": "Traditional Split Dals & Lentils",
+      "image": "/pulses/images/toor-dal.webp"
     },
     {
-      "id": "Legumes & Pulses",
-      "name": "Legumes & Pulses",
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80"
+      "id": "Hearty Kidney Beans & Peas",
+      "name": "Hearty Kidney Beans & Peas",
+      "image": "/pulses/images/chickpeas.webp"
+    },
+    {
+      "id": "Global & Mediterranean Beans",
+      "name": "Global & Mediterranean Beans",
+      "image": "/pulses/images/black-beans.webp"
     }
   ],
   "pulsesList": [
@@ -26,9 +31,9 @@
       "id": "toor-dal",
       "name": "Toor Dal",
       "subtitle": "Split pigeon peas commonly used to make dal.",
-      "category": "Split Dals & Lentils",
+      "category": "Traditional Split Dals & Lentils",
       "score": 9.3,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/toor-dal.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -56,16 +61,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Split Dals & Lentils"
-      ]
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 335,
+      "calories": 335
     },
     {
       "id": "moong-dal",
       "name": "Moong Dal",
       "subtitle": "Split mung beans used in dals, soups and khichdi.",
-      "category": "Split Dals & Lentils",
+      "category": "Traditional Split Dals & Lentils",
       "score": 9.6,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/moong-dal.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -93,16 +100,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Split Dals & Lentils"
-      ]
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 347,
+      "calories": 347
     },
     {
       "id": "masoor-dal",
       "name": "Masoor Dal",
       "subtitle": "Lentils commonly used in soups and Indian dals.",
-      "category": "Split Dals & Lentils",
+      "category": "Traditional Split Dals & Lentils",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/masoor-dal.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -130,16 +139,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Split Dals & Lentils"
-      ]
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 352,
+      "calories": 352
     },
     {
       "id": "chana-dal",
       "name": "Chana Dal",
       "subtitle": "Split Bengal gram commonly used in dal and savoury dishes.",
-      "category": "Split Dals & Lentils",
+      "category": "Traditional Split Dals & Lentils",
       "score": 9.6,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/chana-dal.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -167,16 +178,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Split Dals & Lentils"
-      ]
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 364,
+      "calories": 364
     },
     {
       "id": "chickpeas",
       "name": "Chickpeas",
       "subtitle": "Whole chickpeas used in curries, salads and hummus.",
-      "category": "Whole Beans & Peas",
+      "category": "Hearty Kidney Beans & Peas",
       "score": 9.6,
-      "image": "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/chickpeas.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -204,16 +217,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Whole Beans & Peas"
-      ]
+        "Hearty Kidney Beans & Peas"
+      ],
+      "calories_kcal": 378,
+      "calories": 378
     },
     {
       "id": "black-chana",
       "name": "Black Chickpeas",
       "subtitle": "Small dark-skinned chickpeas commonly eaten boiled or in curries.",
-      "category": "Whole Beans & Peas",
+      "category": "Whole Grams & Sprouting Super-Pulses",
       "score": 9.4,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/black-chana.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -241,16 +256,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Whole Beans & Peas"
-      ]
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 364,
+      "calories": 364
     },
     {
       "id": "rajma",
       "name": "Kidney Beans",
       "subtitle": "Kidney beans commonly used in curries.",
-      "category": "Whole Beans & Peas",
+      "category": "Hearty Kidney Beans & Peas",
       "score": 9.5,
-      "image": "https://images.unsplash.com/photo-1551462147-37885acc36f1?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/rajma.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -278,16 +295,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Whole Beans & Peas"
-      ]
+        "Hearty Kidney Beans & Peas"
+      ],
+      "calories_kcal": 333,
+      "calories": 333
     },
     {
       "id": "urad-dal",
       "name": "Urad Dal",
       "subtitle": "Black gram used in dals and fermented foods.",
-      "category": "Split Dals & Lentils",
+      "category": "Traditional Split Dals & Lentils",
       "score": 9.3,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/urad-dal.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -315,16 +334,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Split Dals & Lentils"
-      ]
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 341,
+      "calories": 341
     },
     {
       "id": "dried-peas",
       "name": "Dried Peas",
       "subtitle": "Dried peas used in soups, curries and stews.",
-      "category": "Legumes & Pulses",
+      "category": "Hearty Kidney Beans & Peas",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/dried-peas.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -352,16 +373,18 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Legumes & Pulses"
-      ]
+        "Hearty Kidney Beans & Peas"
+      ],
+      "calories_kcal": 341,
+      "calories": 341
     },
     {
       "id": "soybeans",
       "name": "Soybeans",
       "subtitle": "Protein-rich legume used whole or in soy foods.",
-      "category": "Whole Beans & Peas",
+      "category": "Whole Grams & Sprouting Super-Pulses",
       "score": 9.3,
-      "image": "https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/pulses/images/soybeans.webp",
       "badge": "Plant Protein",
       "badgeType": "popular",
       "benefits": [
@@ -389,8 +412,790 @@
       ],
       "tags": [
         "Pulses, Dals & Legumes",
-        "Whole Beans & Peas"
-      ]
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 446,
+      "calories": 446
+    },
+    {
+      "id": "whole-green-moong",
+      "name": "Whole Green Moong",
+      "subtitle": "Ayurvedic gold standard for gut detoxification and lightness; whole green mung beans are p...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.8,
+      "image": "/pulses/images/whole-green-moong.webp",
+      "badge": "Gut Detox & Easy Sprouting",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "347 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "23.9g"
+        },
+        {
+          "label": "Fiber",
+          "value": "16.3g"
+        },
+        {
+          "label": "Carbs",
+          "value": "62.6g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 347,
+      "calories": 347
+    },
+    {
+      "id": "horse-gram",
+      "name": "Horse Gram",
+      "subtitle": "Ancient drought-hardy pulse famous in Siddha and Ayurveda for dissolving kidney stones, bo...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.7,
+      "image": "/pulses/images/horse-gram.webp",
+      "badge": "Iron & Lipid Metabolism",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "321 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "22.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "12.0g"
+        },
+        {
+          "label": "Carbs",
+          "value": "57.2g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 321,
+      "calories": 321
+    },
+    {
+      "id": "moth-bean",
+      "name": "Moth Bean",
+      "subtitle": "Tiny, drought-defying legume celebrated across Maharashtra and Rajasthan; sprouts into ten...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.5,
+      "image": "/pulses/images/moth-bean.webp",
+      "badge": "Zinc-Rich Sprouting Pulse",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "343 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "23.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.3g"
+        },
+        {
+          "label": "Carbs",
+          "value": "61.5g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 343,
+      "calories": 343
+    },
+    {
+      "id": "cowpea-lobia",
+      "name": "Black-Eyed Peas (Lobia)",
+      "subtitle": "Creamy ivory beans distinguished by a signature black eye; extraordinary source of folate ...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.6,
+      "image": "/pulses/images/cowpea-lobia.webp",
+      "badge": "Folate & Heart Champion",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "336 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "23.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "10.6g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.0g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 336,
+      "calories": 336
+    },
+    {
+      "id": "whole-black-urad",
+      "name": "Whole Black Urad",
+      "subtitle": "The regal pulse of North India; intact black beans rich in iron, calcium, and mucilaginous...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.7,
+      "image": "/pulses/images/whole-black-urad.webp",
+      "badge": "Calcium & Dal Makhani Base",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "341 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "18.3g"
+        },
+        {
+          "label": "Carbs",
+          "value": "58.9g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 341,
+      "calories": 341
+    },
+    {
+      "id": "green-chickpeas",
+      "name": "Fresh Green Chickpeas (Cholia)",
+      "subtitle": "Seasonal winter delicacy harvested young when tender and emerald-green; packed with active...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.6,
+      "image": "/pulses/images/green-chickpeas.webp",
+      "badge": "Active Chlorophyll & Vitamin C",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "164 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "8.9g"
+        },
+        {
+          "label": "Fiber",
+          "value": "7.6g"
+        },
+        {
+          "label": "Carbs",
+          "value": "27.4g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 164,
+      "calories": 164
+    },
+    {
+      "id": "pigeon-pea-whole",
+      "name": "Whole Pigeon Peas",
+      "subtitle": "The whole, unsplit seed of the arhar crop; preserves its mineral-rich brown pericarp, deli...",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "score": 9.4,
+      "image": "/pulses/images/pigeon-pea-whole.webp",
+      "badge": "Rustic Intact Fiber",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "343 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "21.7g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.0g"
+        },
+        {
+          "label": "Carbs",
+          "value": "62.8g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Whole Grams & Sprouting Super-Pulses"
+      ],
+      "calories_kcal": 343,
+      "calories": 343
+    },
+    {
+      "id": "split-green-moong",
+      "name": "Split Green Moong Dal (Chilka)",
+      "subtitle": "Green mung beans split with their nutrient-dense green skin intact; the premier pulse for ...",
+      "category": "Traditional Split Dals & Lentils",
+      "score": 9.7,
+      "image": "/pulses/images/split-green-moong.webp",
+      "badge": "Perfect Khichdi & Light Fiber",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "342 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "24.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "16.0g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.5g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 342,
+      "calories": 342
+    },
+    {
+      "id": "split-black-urad",
+      "name": "Split Black Urad Dal (Chilka)",
+      "subtitle": "Split black gram with dark husk fragments clinging to ivory cotyledons; delivers rustic ea...",
+      "category": "Traditional Split Dals & Lentils",
+      "score": 9.5,
+      "image": "/pulses/images/split-black-urad.webp",
+      "badge": "Crisp Vadas & Rustic Dal",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "345 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "24.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "17.5g"
+        },
+        {
+          "label": "Carbs",
+          "value": "59.5g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 345,
+      "calories": 345
+    },
+    {
+      "id": "whole-masoor",
+      "name": "Whole Brown Masoor",
+      "subtitle": "Unskinned brown lens-shaped seeds enclosing a salmon-coral interior; holds its shape remar...",
+      "category": "Traditional Split Dals & Lentils",
+      "score": 9.6,
+      "image": "/pulses/images/whole-masoor.webp",
+      "badge": "Prebiotic Polyphenols & Shape Retention",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "352 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "24.6g"
+        },
+        {
+          "label": "Fiber",
+          "value": "10.7g"
+        },
+        {
+          "label": "Carbs",
+          "value": "63.4g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 352,
+      "calories": 352
+    },
+    {
+      "id": "french-green-lentils",
+      "name": "French Green Lentils (Puy Style)",
+      "subtitle": "The aristocrat of lentils; small dark speckled blue-green discs grown in mineral-rich volc...",
+      "category": "Traditional Split Dals & Lentils",
+      "score": 9.8,
+      "image": "/pulses/images/french-green-lentils.webp",
+      "badge": "Gourmet Peppery & Firm Al Dente",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "350 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.6g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.1g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 350,
+      "calories": 350
+    },
+    {
+      "id": "beluga-black-lentils",
+      "name": "Black Beluga Lentils",
+      "subtitle": "Tiny, glistening jet-black pearls named for their uncanny resemblance to wild beluga cavia...",
+      "category": "Traditional Split Dals & Lentils",
+      "score": 9.9,
+      "image": "/pulses/images/beluga-black-lentils.webp",
+      "badge": "Anthocyanin Caviar & 26% Protein",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "348 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "26.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.0g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.0g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Traditional Split Dals & Lentils"
+      ],
+      "calories_kcal": 348,
+      "calories": 348
+    },
+    {
+      "id": "kashmiri-rajma",
+      "name": "Kashmiri Chitra Rajma",
+      "subtitle": "Prized Himalayan kidney bean with beige speckles and crimson marbling; celebrated for its ...",
+      "category": "Hearty Kidney Beans & Peas",
+      "score": 9.8,
+      "image": "/pulses/images/kashmiri-rajma.webp",
+      "badge": "Melt-In-Mouth Mountain Kidney Bean",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "333 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "23.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "24.5g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.0g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Hearty Kidney Beans & Peas"
+      ],
+      "calories_kcal": 333,
+      "calories": 333
+    },
+    {
+      "id": "adzuki-beans",
+      "name": "Red Adzuki Beans",
+      "subtitle": "Compact, polished burgundy beans featuring an ivory ridge; celebrated in East Asian Tradit...",
+      "category": "Hearty Kidney Beans & Peas",
+      "score": 9.6,
+      "image": "/pulses/images/adzuki-beans.webp",
+      "badge": "Macrobiotic Kidney Tonic",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "329 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "19.9g"
+        },
+        {
+          "label": "Fiber",
+          "value": "12.7g"
+        },
+        {
+          "label": "Carbs",
+          "value": "62.9g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Hearty Kidney Beans & Peas"
+      ],
+      "calories_kcal": 329,
+      "calories": 329
+    },
+    {
+      "id": "black-beans",
+      "name": "Black Turtle Beans",
+      "subtitle": "Cornerstone of Latin American culinary longevity; rich in dark anthocyanin pigments, molyb...",
+      "category": "Global & Mediterranean Beans",
+      "score": 9.8,
+      "image": "/pulses/images/black-beans.webp",
+      "badge": "Anthocyanins & Colon Butyrate",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "341 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "21.6g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.2g"
+        },
+        {
+          "label": "Carbs",
+          "value": "62.4g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Global & Mediterranean Beans"
+      ],
+      "calories_kcal": 341,
+      "calories": 341
+    },
+    {
+      "id": "pinto-beans",
+      "name": "Pinto Beans",
+      "subtitle": "Beloved speckled bean of Mexican cuisine; turns into a creamy pinkish-brown puree when sim...",
+      "category": "Global & Mediterranean Beans",
+      "score": 9.6,
+      "image": "/pulses/images/pinto-beans.webp",
+      "badge": "Molybdenum Detox & Refried Beans",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "347 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "21.4g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.5g"
+        },
+        {
+          "label": "Carbs",
+          "value": "62.6g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Global & Mediterranean Beans"
+      ],
+      "calories_kcal": 347,
+      "calories": 347
+    },
+    {
+      "id": "cannellini-beans",
+      "name": "Cannellini Beans",
+      "subtitle": "Classic large white kidney bean of Tuscany; renowned for its silky, nutty flesh, thin skin...",
+      "category": "Global & Mediterranean Beans",
+      "score": 9.7,
+      "image": "/pulses/images/cannellini-beans.webp",
+      "badge": "Phaseolamin Starch Blocker & Tuscan Soups",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "333 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "23.4g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.2g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.3g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Global & Mediterranean Beans"
+      ],
+      "calories_kcal": 333,
+      "calories": 333
+    },
+    {
+      "id": "navy-beans",
+      "name": "Navy Beans (Haricot)",
+      "subtitle": "Historic staple of the US Navy and British breakfast baked beans; small oval white beans b...",
+      "category": "Global & Mediterranean Beans",
+      "score": 9.6,
+      "image": "/pulses/images/navy-beans.webp",
+      "badge": "Highest Soluble Fiber & Classic Baked Beans",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "337 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "22.3g"
+        },
+        {
+          "label": "Fiber",
+          "value": "15.3g"
+        },
+        {
+          "label": "Carbs",
+          "value": "60.8g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Global & Mediterranean Beans"
+      ],
+      "calories_kcal": 337,
+      "calories": 337
+    },
+    {
+      "id": "fava-beans",
+      "name": "Fava Beans (Broad Beans)",
+      "subtitle": "One of the oldest cultivated crops in human history; celebrated across Egypt and the Medit...",
+      "category": "Global & Mediterranean Beans",
+      "score": 9.7,
+      "image": "/pulses/images/fava-beans.webp",
+      "badge": "Natural L-DOPA & Cognitive Vitality",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "341 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "26.1g"
+        },
+        {
+          "label": "Fiber",
+          "value": "25.0g"
+        },
+        {
+          "label": "Carbs",
+          "value": "58.3g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Global & Mediterranean Beans"
+      ],
+      "calories_kcal": 341,
+      "calories": 341
+    },
+    {
+      "id": "lupin-beans",
+      "name": "Sweet Lupin Beans (Lupini)",
+      "subtitle": "The unrivaled king of plant protein; sweet lupin beans boast an astonishing 36-40% protein...",
+      "category": "Global & Mediterranean Beans",
+      "score": 9.9,
+      "image": "/pulses/images/lupin-beans.webp",
+      "badge": "40% Protein & Keto Super-Legume",
+      "badgeType": "trending",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "371 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "36.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "18.9g"
+        },
+        {
+          "label": "Carbs",
+          "value": "40.0g"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Global & Mediterranean Beans"
+      ],
+      "calories_kcal": 371,
+      "calories": 371
     }
   ]
 }

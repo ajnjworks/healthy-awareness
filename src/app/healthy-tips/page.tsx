@@ -116,7 +116,7 @@ export default function HealthyTipsPage() {
   }, [activeCategory, resetCount]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -230,7 +230,7 @@ export default function HealthyTipsPage() {
                 return (
                   <div
                     key={tip.id}
-                    className="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-md transition-all flex flex-col sm:flex-row items-stretch sm:items-center gap-4 group"
+                    className="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row items-stretch sm:items-center gap-4 group"
                   >
                     {/* Left Thumbnail Image */}
                     <div className="relative h-40 sm:h-36 w-full sm:w-48 lg:w-52 rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
@@ -295,6 +295,7 @@ export default function HealthyTipsPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={filteredTips.length}
               variant="tip"
               itemTypeLabel="tips"
@@ -304,7 +305,7 @@ export default function HealthyTipsPage() {
           {/* RIGHT 4 COLS: Sidebars */}
           <div className="lg:col-span-4 space-y-6">
             {/* Sidebar 1: Popular Tips Top 5 */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                 Popular Tips
               </h3>
@@ -438,7 +439,7 @@ export default function HealthyTipsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {/* Box 1 */}
-            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-xs space-y-2">
+            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-2">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 flex items-center justify-center">
                 <Moon className="w-4 h-4" />
               </div>
@@ -449,7 +450,7 @@ export default function HealthyTipsPage() {
             </div>
 
             {/* Box 2 */}
-            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-xs space-y-2">
+            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-2">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 flex items-center justify-center">
                 <ClipboardList className="w-4 h-4" />
               </div>
@@ -460,7 +461,7 @@ export default function HealthyTipsPage() {
             </div>
 
             {/* Box 3 */}
-            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-xs space-y-2">
+            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-2">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 flex items-center justify-center">
                 <Leaf className="w-4 h-4" />
               </div>
@@ -471,7 +472,7 @@ export default function HealthyTipsPage() {
             </div>
 
             {/* Box 4 */}
-            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-xs space-y-2">
+            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-2">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 flex items-center justify-center">
                 <Heart className="w-4 h-4 text-rose-500" />
               </div>
@@ -482,7 +483,7 @@ export default function HealthyTipsPage() {
             </div>
 
             {/* Box 5 */}
-            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-xs space-y-2">
+            <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-2">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 flex items-center justify-center">
                 <Users className="w-4 h-4" />
               </div>

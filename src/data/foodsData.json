@@ -6,7 +6,7 @@
       "iconName": "Apple",
       "color": "text-amber-500",
       "bgColor": "bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800",
-      "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/fruits.webp"
     },
     {
       "id": "vegetables",
@@ -14,15 +14,15 @@
       "iconName": "Salad",
       "color": "text-emerald-600",
       "bgColor": "bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800",
-      "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/vegetables.webp"
     },
     {
-      "id": "groceries",
-      "name": "Groceries",
-      "iconName": "ShoppingBag",
-      "color": "text-orange-600",
-      "bgColor": "bg-orange-50 dark:bg-orange-950/40 border-orange-200 dark:border-orange-800",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=300&q=80"
+      "id": "greens",
+      "name": "Greens",
+      "iconName": "Leaf",
+      "color": "text-emerald-600",
+      "bgColor": "bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800",
+      "image": "/images/categories/greens.webp"
     },
     {
       "id": "nuts-seeds",
@@ -30,15 +30,71 @@
       "iconName": "Nut",
       "color": "text-yellow-700",
       "bgColor": "bg-yellow-50 dark:bg-yellow-950/40 border-yellow-200 dark:border-yellow-800",
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/nuts-seeds.webp"
     },
     {
-      "id": "meat-seafood",
-      "name": "Meat & Seafood",
+      "id": "seeds",
+      "name": "Seeds",
+      "iconName": "Sprout",
+      "color": "text-teal-600",
+      "bgColor": "bg-teal-50 dark:bg-teal-950/40 border-teal-200 dark:border-teal-800",
+      "image": "/images/categories/seeds.webp"
+    },
+    {
+      "id": "sprouts",
+      "name": "Sprouts",
+      "iconName": "Sprout",
+      "color": "text-emerald-500",
+      "bgColor": "bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800",
+      "image": "/images/categories/sprouts.webp"
+    },
+    {
+      "id": "millets",
+      "name": "Millets",
+      "iconName": "Wheat",
+      "color": "text-amber-600",
+      "bgColor": "bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800",
+      "image": "/images/categories/millets.webp"
+    },
+    {
+      "id": "pulses",
+      "name": "Pulses & Dals",
+      "iconName": "Sprout",
+      "color": "text-emerald-700",
+      "bgColor": "bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800",
+      "image": "/images/categories/pulses.webp"
+    },
+    {
+      "id": "grains-cereals",
+      "name": "Grains",
+      "iconName": "Wheat",
+      "color": "text-yellow-600",
+      "bgColor": "bg-yellow-50 dark:bg-yellow-950/40 border-yellow-200 dark:border-yellow-800",
+      "image": "/images/categories/grains-cereals.webp"
+    },
+    {
+      "id": "fishes",
+      "name": "Seafood",
       "iconName": "Fish",
+      "color": "text-sky-600",
+      "bgColor": "bg-sky-50 dark:bg-sky-950/40 border-sky-200 dark:border-sky-800",
+      "image": "/images/categories/fishes.webp"
+    },
+    {
+      "id": "meats",
+      "name": "Meats",
+      "iconName": "Utensils",
       "color": "text-rose-600",
       "bgColor": "bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/meats.webp"
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs",
+      "iconName": "Egg",
+      "color": "text-yellow-500",
+      "bgColor": "bg-yellow-50 dark:bg-yellow-950/40 border-yellow-200 dark:border-yellow-800",
+      "image": "/images/categories/eggs.webp"
     },
     {
       "id": "dairy",
@@ -46,26 +102,57 @@
       "iconName": "Milk",
       "color": "text-sky-600",
       "bgColor": "bg-sky-50 dark:bg-sky-950/40 border-sky-200 dark:border-sky-800",
-      "image": "https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/dairy.webp"
     },
     {
-      "id": "drinks",
-      "name": "Drinks",
+      "id": "cooking-oils",
+      "name": "Cooking Oils",
+      "iconName": "Flame",
+      "color": "text-amber-500",
+      "bgColor": "bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800",
+      "image": "/images/categories/cooking-oils.webp"
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
       "iconName": "CupSoda",
       "color": "text-teal-600",
       "bgColor": "bg-teal-50 dark:bg-teal-950/40 border-teal-200 dark:border-teal-800",
-      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/beverages.webp"
     },
     {
-      "id": "herbs-spices",
-      "name": "Herbs & Spices",
+      "id": "spices",
+      "name": "Spices & Herbs",
       "iconName": "Flame",
       "color": "text-red-600",
       "bgColor": "bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800",
-      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/categories/spices.webp"
+    },
+    {
+      "id": "sweeteners",
+      "name": "Sweeteners",
+      "iconName": "Sparkles",
+      "color": "text-purple-600",
+      "bgColor": "bg-purple-50 dark:bg-purple-950/40 border-purple-200 dark:border-purple-800",
+      "image": "/images/categories/sweeteners.webp"
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "iconName": "ShoppingBag",
+      "color": "text-orange-600",
+      "bgColor": "bg-orange-50 dark:bg-orange-950/40 border-orange-200 dark:border-orange-800",
+      "image": "/images/categories/groceries.webp"
     }
   ],
-  "popularTags": ["Almonds", "Egg", "Banana", "Oats", "Chicken", "Spinach"],
+  "popularTags": [
+    "Almonds",
+    "Egg",
+    "Banana",
+    "Oats",
+    "Chicken",
+    "Spinach"
+  ],
   "trendingFoods": [
     {
       "id": "almonds",
@@ -73,7 +160,7 @@
       "badge": "Super Food",
       "badgeType": "superfood",
       "views": "1.2k views",
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80"
+      "image": "/nuts-seeds/images/almonds.webp"
     },
     {
       "id": "eggs",
@@ -81,7 +168,7 @@
       "badge": "High Protein",
       "badgeType": "protein",
       "views": "980 views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80"
+      "image": "/eggs/images/chicken-egg.webp"
     },
     {
       "id": "banana",
@@ -89,7 +176,7 @@
       "badge": "Energy Booster",
       "badgeType": "energy",
       "views": "870 views",
-      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=80"
+      "image": "/fruits/images/banana.webp"
     },
     {
       "id": "moringa",
@@ -97,7 +184,7 @@
       "badge": "Immunity Booster",
       "badgeType": "immunity",
       "views": "760 views",
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80"
+      "image": "/vegetables/images/moringa-leaves.webp"
     },
     {
       "id": "chicken",
@@ -105,7 +192,7 @@
       "badge": "High Protein",
       "badgeType": "protein",
       "views": "690 views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/chicken.webp"
     }
   ],
   "almondsData": {
@@ -117,7 +204,7 @@
     "views": "1.2k views",
     "rating": 4.8,
     "reviewCount": 128,
-    "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=800&q=80",
+    "image": "/nuts-seeds/images/almonds.webp",
     "description": "Almonds are nutrient-rich nuts packed with healthy fats, vitamins, minerals and antioxidants.",
     "type": "Nut",
     "origin": "Middle East",
@@ -176,18 +263,56 @@
       }
     ],
     "nutritionRings": [
-      { "label": "Protein", "amount": "6g", "percentage": 21, "color": "#16a34a" },
-      { "label": "Fiber", "amount": "3.5g", "percentage": 13, "color": "#0284c7" },
-      { "label": "Vitamin E", "amount": "7.3mg", "percentage": 49, "color": "#059669" },
-      { "label": "Magnesium", "amount": "76mg", "percentage": 19, "color": "#15803d" }
+      {
+        "label": "Protein",
+        "amount": "6g",
+        "percentage": 21,
+        "color": "#16a34a"
+      },
+      {
+        "label": "Fiber",
+        "amount": "3.5g",
+        "percentage": 13,
+        "color": "#0284c7"
+      },
+      {
+        "label": "Vitamin E",
+        "amount": "7.3mg",
+        "percentage": 49,
+        "color": "#059669"
+      },
+      {
+        "label": "Magnesium",
+        "amount": "76mg",
+        "percentage": 19,
+        "color": "#15803d"
+      }
     ],
     "quickNutrients": [
-      { "label": "Calories", "value": "164 kcal" },
-      { "label": "Carbs", "value": "6.1 g" },
-      { "label": "Fat", "value": "14.2 g" },
-      { "label": "Calcium", "value": "76 mg" },
-      { "label": "Iron", "value": "1 mg" },
-      { "label": "Potassium", "value": "208 mg" }
+      {
+        "label": "Calories",
+        "value": "164 kcal"
+      },
+      {
+        "label": "Carbs",
+        "value": "6.1 g"
+      },
+      {
+        "label": "Fat",
+        "value": "14.2 g"
+      },
+      {
+        "label": "Calcium",
+        "value": "76 mg"
+      },
+      {
+        "label": "Iron",
+        "value": "1 mg"
+      },
+      {
+        "label": "Potassium",
+        "value": "208 mg"
+      }
     ],
     "bestTime": {
       "morning": "Soaked almonds boost energy.",
@@ -209,7 +334,7 @@
         "id": "almonds",
         "name": "Almonds",
         "serving": "Per 28g",
-        "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=200&q=80",
+        "image": "/nuts-seeds/images/almonds.webp",
         "calories": 164,
         "protein": "6 g",
         "fiber": "3.5 g",
@@ -220,7 +345,7 @@
         "id": "walnuts",
         "name": "Walnuts",
         "serving": "Per 28g",
-        "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=200&q=80",
+        "image": "/nuts-seeds/images/walnuts.webp",
         "calories": 185,
         "protein": "4.3 g",
         "fiber": "1.9 g",
@@ -233,25 +358,25 @@
         "id": "cashews",
         "name": "Cashews",
         "rating": 4.7,
-        "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80"
+        "image": "/nuts-seeds/images/cashews.webp"
       },
       {
         "id": "pistachios",
         "name": "Pistachios",
         "rating": 4.6,
-        "image": "https://images.unsplash.com/photo-1526462705574-8b65313364f9?auto=format&fit=crop&w=300&q=80"
+        "image": "/nuts-seeds/images/pistachios.webp"
       },
       {
         "id": "peanuts",
         "name": "Peanuts",
         "rating": 4.5,
-        "image": "https://images.unsplash.com/photo-1567892320421-1c657571ea4a?auto=format&fit=crop&w=300&q=80"
+        "image": "/nuts-seeds/images/peanuts.webp"
       },
       {
         "id": "walnuts",
         "name": "Walnuts",
         "rating": 4.8,
-        "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=300&q=80"
+        "image": "/nuts-seeds/images/walnuts.webp"
       }
     ]
   }

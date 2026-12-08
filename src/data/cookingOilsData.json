@@ -3,17 +3,27 @@
     {
       "id": "all",
       "name": "All Cooking Oils & Fats",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+      "image": "/cooking-oils/images/olive-oil.webp"
+    },
+    {
+      "id": "Traditional Ghee & Butters",
+      "name": "Traditional Ghee & Butters",
+      "image": "/cooking-oils/images/desi-cow-ghee.webp"
+    },
+    {
+      "id": "Fruit & High-Heat Oils",
+      "name": "Fruit & High-Heat Oils",
+      "image": "/cooking-oils/images/avocado-oil.webp"
     },
     {
       "id": "Cold-Pressed Seed Oils",
       "name": "Cold-Pressed Seed Oils",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+      "image": "/cooking-oils/images/mustard-oil.webp"
     },
     {
-      "id": "Fruit & Plant Oils",
-      "name": "Fruit & Plant Oils",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+      "id": "Nut & Omega-Rich Finishing Oils",
+      "name": "Nut & Omega-Rich Finishing Oils",
+      "image": "/cooking-oils/images/flaxseed-oil.webp"
     }
   ],
   "cookingOilsList": [
@@ -28,7 +38,7 @@
       "badge": "Pure Fat",
       "badgeType": "popular",
       "views": "15.5k views",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
+      "image": "/cooking-oils/images/groundnut-oil.webp",
       "benefits": [
         "heart",
         "energy"
@@ -46,7 +56,9 @@
           "label": "Unsaturated: High",
           "icon": "Heart"
         }
-      ]
+      ],
+      "calories_kcal": 884,
+      "calories": 884
     },
     {
       "id": "mustard-oil",
@@ -59,7 +71,7 @@
       "badge": "Pure Fat",
       "badgeType": "popular",
       "views": "13.4k views",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
+      "image": "/cooking-oils/images/mustard-oil.webp",
       "benefits": [
         "heart",
         "energy"
@@ -77,7 +89,9 @@
           "label": "Unsaturated: High",
           "icon": "Heart"
         }
-      ]
+      ],
+      "calories_kcal": 884,
+      "calories": 884
     },
     {
       "id": "sesame-oil",
@@ -90,7 +104,7 @@
       "badge": "Pure Fat",
       "badgeType": "popular",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
+      "image": "/cooking-oils/images/sesame-oil.webp",
       "benefits": [
         "heart",
         "energy"
@@ -108,20 +122,22 @@
           "label": "Unsaturated: High",
           "icon": "Heart"
         }
-      ]
+      ],
+      "calories_kcal": 884,
+      "calories": 884
     },
     {
       "id": "coconut-oil",
       "name": "Coconut Oil",
       "score": 9.2,
       "subtitle": "Oil extracted from coconut.",
-      "category": "Fruit & Plant Oils",
+      "category": "Fruit & High-Heat Oils",
       "botanicalName": "Cocos nucifera",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Pure Fat",
       "badgeType": "popular",
       "views": "16.6k views",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
+      "image": "/cooking-oils/images/coconut-oil.webp",
       "benefits": [
         "heart",
         "energy"
@@ -139,7 +155,9 @@
           "label": "Unsaturated: High",
           "icon": "Heart"
         }
-      ]
+      ],
+      "calories_kcal": 892,
+      "calories": 892
     },
     {
       "id": "sunflower-oil",
@@ -152,7 +170,7 @@
       "badge": "Pure Fat",
       "badgeType": "popular",
       "views": "10.7k views",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
+      "image": "/cooking-oils/images/sunflower-oil.webp",
       "benefits": [
         "heart",
         "energy"
@@ -170,20 +188,22 @@
           "label": "Unsaturated: High",
           "icon": "Heart"
         }
-      ]
+      ],
+      "calories_kcal": 884,
+      "calories": 884
     },
     {
       "id": "olive-oil",
       "name": "Olive Oil",
       "score": 9.6,
       "subtitle": "Oil obtained from olives; extra virgin oil is minimally refined.",
-      "category": "Fruit & Plant Oils",
+      "category": "Fruit & High-Heat Oils",
       "botanicalName": "Olea europaea",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Pure Fat",
       "badgeType": "popular",
       "views": "12.7k views",
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
+      "image": "/cooking-oils/images/olive-oil.webp",
       "benefits": [
         "heart",
         "energy"
@@ -201,7 +221,689 @@
           "label": "Unsaturated: High",
           "icon": "Heart"
         }
-      ]
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "desi-cow-ghee",
+      "name": "Desi Cow A2 Ghee",
+      "score": 9.9,
+      "subtitle": "Ayurveda's premier cooking fat: butyric acid, CLA, and ultra-high smoke point.",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Bos indicus A2 Milk Fat",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Ayurvedic Gold",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/desi-cow-ghee.webp",
+      "benefits": [
+        "gut",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Smoke Pt: 250°C",
+          "icon": "Flame"
+        },
+        {
+          "label": "Butyric Acid",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "white-butter",
+      "name": "Cultured White Butter",
+      "score": 9.5,
+      "subtitle": "Traditional freshly churned cultured cream butter with live probiotics, lecithin, and light digestibility.",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Cultured Curd Cream Lipids",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Probiotic & Pure",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/dairy/images/white-butter.webp",
+      "benefits": [
+        "gut",
+        "brain",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 717 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Natural Lecithin",
+          "icon": "Heart"
+        },
+        {
+          "label": "Zero Salt",
+          "icon": "Check"
+        }
+      ],
+      "calories_kcal": 717,
+      "calories": 717
+    },
+    {
+      "id": "grass-fed-butter",
+      "name": "Grass-Fed Pasture Butter",
+      "score": 9.6,
+      "subtitle": "Pure unsalted pasture-raised butter rich in Vitamin K2 (MK-4), conjugated linoleic acid, and beta-carotene.",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Pasture-Fed Bovine Lipids",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Vitamin K2 & CLA",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/grass-fed-butter.webp",
+      "benefits": [
+        "bone",
+        "heart",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 717 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vitamin K2",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "Rich CLA",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 717,
+      "calories": 717
+    },
+    {
+      "id": "cacao-butter",
+      "name": "Pure Cacao Butter",
+      "score": 9.4,
+      "subtitle": "Unrefined, aromatic plant butter packed with stearic and oleic fatty acids; keto superfood fat.",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Theobroma cacao",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Stearic Acid & Keto",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/cacao-butter.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Stearic: 35%",
+          "icon": "Heart"
+        },
+        {
+          "label": "Zero Sugar",
+          "icon": "Check"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "avocado-oil",
+      "name": "Extra Virgin Avocado Oil",
+      "score": 9.8,
+      "subtitle": "Over 70% monounsaturated oleic acid, lutein, and the highest natural smoke point of any unrefined oil.",
+      "category": "Fruit & High-Heat Oils",
+      "botanicalName": "Persea americana",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Smoke Pt 271°C",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/avocado-oil.webp",
+      "benefits": [
+        "heart",
+        "eye",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Smoke Pt: 271°C",
+          "icon": "Flame"
+        },
+        {
+          "label": "Oleic Acid: 70%",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "rice-bran-oil",
+      "name": "Cold-Pressed Rice Bran Oil",
+      "score": 9.2,
+      "subtitle": "Rich in gamma-oryzanol, tocotrienols, and plant squalene that naturally optimize cholesterol profiles.",
+      "category": "Fruit & High-Heat Oils",
+      "botanicalName": "Oryza sativa",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Gamma-Oryzanol",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/rice-bran-oil.webp",
+      "benefits": [
+        "heart",
+        "cholesterol",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Smoke Pt: 232°C",
+          "icon": "Flame"
+        },
+        {
+          "label": "Oryzanol: High",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "red-palm-oil",
+      "name": "Virgin Red Palm Fruit Oil",
+      "score": 9.1,
+      "subtitle": "Unrefined crimson fruit oil brimming with tocotrienols (super-vitamin E) and mixed natural carotenoids.",
+      "category": "Fruit & High-Heat Oils",
+      "botanicalName": "Elaeis guineensis",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Carotenes & Tocotrienols",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/red-palm-oil.webp",
+      "benefits": [
+        "vision",
+        "brain",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Pro-Vitamin A",
+          "icon": "Sun"
+        },
+        {
+          "label": "Tocotrienols",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "safflower-oil",
+      "name": "Cold-Pressed Safflower Oil",
+      "score": 9.2,
+      "subtitle": "Traditional Indian cold-pressed oil; high-oleic variety with superior thermal stability and phytosterols.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Carthamus tinctorius",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "High-Oleic Stable",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/safflower-oil.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Smoke Pt: 232°C",
+          "icon": "Flame"
+        },
+        {
+          "label": "Vitamin E: 34mg",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "niger-seed-oil",
+      "name": "Cold-Pressed Niger Seed Oil",
+      "score": 9.1,
+      "subtitle": "Traditional tribal seed oil packed with linoleic fatty acids, natural tocopherols, and deep nutty aroma.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Guizotia abyssinica",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Tribal Heritage",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/niger-seed-oil.webp",
+      "benefits": [
+        "joint",
+        "skin",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Linoleic: 70%",
+          "icon": "Heart"
+        },
+        {
+          "label": "Deep Nutty Flavor",
+          "icon": "Check"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "black-seed-oil",
+      "name": "Cold-Pressed Black Seed Oil",
+      "score": 9.7,
+      "subtitle": "Therapeutic medicinal oil packed with active thymoquinone and nigellone for respiratory and immune defense.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Nigella sativa",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Thymoquinone Gold",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/black-seed-oil.webp",
+      "benefits": [
+        "immunity",
+        "respiratory",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Thymoquinone: 2-3%",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "Immunity Tonic",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "pumpkin-seed-oil",
+      "name": "Cold-Pressed Pumpkin Seed Oil",
+      "score": 9.5,
+      "subtitle": "Deep dark dichromatic green oil rich in delta-7-sterols, zinc, and carotenoids for prostate and hair vitality.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Cucurbita pepo",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Zinc & Phytosterols",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/pumpkin-seed-oil.webp",
+      "benefits": [
+        "prostate",
+        "hair",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Delta-7-Sterols",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "Dichromatic Green",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "perilla-seed-oil",
+      "name": "Cold-Pressed Perilla Seed Oil",
+      "score": 9.6,
+      "subtitle": "Up to 60% alpha-linolenic acid (ALA) and rosmarinic acid; East Asia's premier anti-inflammatory finishing oil.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Perilla frutescens",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "ALA Omega-3 Leader",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/perilla-seed-oil.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "allergy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Omega-3: 60%",
+          "icon": "Heart"
+        },
+        {
+          "label": "Rosmarinic Acid",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "chia-seed-oil",
+      "name": "Cold-Pressed Chia Seed Oil",
+      "score": 9.4,
+      "subtitle": "High-potency botanical omega-3 elixir for cellular rejuvenation and skin lipid barrier protection.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Salvia hispanica",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Plant Omega-3",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/chia-seed-oil.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "joint"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Omega-3: 63%",
+          "icon": "Heart"
+        },
+        {
+          "label": "Light & Mild",
+          "icon": "Check"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "flaxseed-oil",
+      "name": "Cold-Pressed Flaxseed Oil",
+      "score": 9.5,
+      "subtitle": "Over 50% ALA omega-3 for cardiovascular rhythm and cellular membrane flexibility (strictly raw finishing).",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Linum usitatissimum",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Heart Omega-3",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/flaxseed-oil.webp",
+      "benefits": [
+        "heart",
+        "joint",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Omega-3: 53g",
+          "icon": "Heart"
+        },
+        {
+          "label": "Raw Only",
+          "icon": "AlertCircle"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "walnut-oil",
+      "name": "Cold-Pressed Walnut Oil",
+      "score": 9.5,
+      "subtitle": "Highly prized for neuro-protection, brain health, and delicate gourmet salads; rich in ALA and polyphenols.",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Juglans regia",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Brain & Gourmet",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/walnut-oil.webp",
+      "benefits": [
+        "brain",
+        "heart",
+        "longevity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Omega-3 ALA: 10g",
+          "icon": "Heart"
+        },
+        {
+          "label": "Brain Neuro",
+          "icon": "Brain"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "hemp-seed-oil",
+      "name": "Cold-Pressed Hemp Seed Oil",
+      "score": 9.4,
+      "subtitle": "Unrefined dark green oil with a golden 3:1 ratio of omega-6 to omega-3 plus anti-inflammatory GLA and SDA.",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Cannabis sativa",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Golden 3:1 Ratio",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/hemp-seed-oil.webp",
+      "benefits": [
+        "skin",
+        "inflammation",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GLA & SDA",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "3:1 Omega Ratio",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "almond-oil",
+      "name": "Cold-Pressed Sweet Almond Oil",
+      "score": 9.6,
+      "subtitle": "Rich in alpha-tocopherol (natural Vitamin E), oleic acid, and nervous system restorative lipids.",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Prunus dulcis",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Vitamin E & Brain",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/almond-oil.webp",
+      "benefits": [
+        "brain",
+        "skin",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vitamin E: 39mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Oleic: 68%",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "macadamia-oil",
+      "name": "Cold-Pressed Macadamia Nut Oil",
+      "score": 9.3,
+      "subtitle": "Exceptionally rich in rare palmitoleic acid (omega-7) for metabolic and skin health, with high oxidative stability.",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Macadamia integrifolia",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Omega-7 Palmitoleic",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/macadamia-oil.webp",
+      "benefits": [
+        "skin",
+        "metabolism",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Omega-7: 20%",
+          "icon": "Heart"
+        },
+        {
+          "label": "Oleic: 60%",
+          "icon": "Check"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "hazelnut-oil",
+      "name": "Cold-Pressed Hazelnut Oil",
+      "score": 9.2,
+      "subtitle": "Over 80% monounsaturated oleic acid and vitamin E; sweet delicate aroma for heart health.",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Corylus avellana",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Oleic Acid & Aroma",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/hazelnut-oil.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Oleic Acid: 80%",
+          "icon": "Heart"
+        },
+        {
+          "label": "Vitamin E: 47mg",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "mct-oil",
+      "name": "Pure MCT Oil",
+      "score": 9.7,
+      "subtitle": "Clean coconut-derived medium-chain triglycerides rapidly converted to ketones for immediate cognitive fuel.",
+      "category": "Nut & Omega-Rich Finishing Oils",
+      "botanicalName": "Cocos nucifera Fractionated Lipids",
+      "originClimate": "Cultivated & Prepared Globally",
+      "badge": "Ketone Fuel C8/C10",
+      "badgeType": "superfood",
+      "views": "14.2k views",
+      "image": "/cooking-oils/images/mct-oil.webp",
+      "benefits": [
+        "brain",
+        "energy",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 860 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Pure C8/C10",
+          "icon": "Zap"
+        },
+        {
+          "label": "Instant Ketones",
+          "icon": "Brain"
+        }
+      ],
+      "calories_kcal": 860,
+      "calories": 860
     }
   ]
 }

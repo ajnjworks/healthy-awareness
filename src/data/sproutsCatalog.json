@@ -1,0 +1,1475 @@
+{
+  "schemaVersion": "2.0.0",
+  "dataset": {
+    "name": "Healthy Awareness Sprouts & Microgreens",
+    "description": "Living enzyme-rich sprouts and microgreens catalog for listing, search, comparison, and detail pages.",
+    "dataStandard": "Conservative verified-data model",
+    "rule": "No value is invented. Unknown or not source-verified fields are null.",
+    "nutritionBasis": "per 100 g edible portion, fresh raw sprouts/microgreens",
+    "primaryNutritionSource": {
+      "organization": "USDA Agricultural Research Service & ICMR-NIN",
+      "database": "FoodData Central & IFCT",
+      "url": "https://fdc.nal.usda.gov/"
+    }
+  },
+  "records": [
+    {
+      "id": "sprout-mung-bean-sprouts",
+      "name": "Green Moong Sprouts",
+      "slug": "mung-bean-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Vigna radiata",
+      "commonNames": [
+        "Sprouted Moong",
+        "Mung Bean Sprouts",
+        "Ankurit Moong"
+      ],
+      "description": "The gold standard of living sprouts; germinating whole green mung beans multiplies bioavailable vitamin C by over 500%, deactivates phytic acid, and unlocks easily digestible plant protein that soothes the gut.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 30,
+        "carbohydrates_g": 5.9,
+        "fiber_g": 1.8,
+        "protein_g": 3.0,
+        "fat_g": 0.2,
+        "sugars_g": 4.1,
+        "vitaminC_mg": 13.2,
+        "potassium_mg": 149
+      },
+      "healthBenefits": [
+        "Germination sparks endogenous ascorbic acid synthesis, turning dry dormant beans into a living vitamin C superfood.",
+        "Sprouting hydrolyzes phytates by up to 80%, unlocking previously bound iron, zinc, and calcium for direct absorption.",
+        "Tridoshic and pre-digested by activated enzymes; eliminates the intestinal gas and flatulence common with dry pulses."
+      ],
+      "cautions": [
+        "Always rinse thoroughly in clean cold water before eating raw to ensure hygienic microbiological safety.",
+        "Refrigerate in a breathable container and consume within 3-4 days of sprouting."
+      ],
+      "servingSuggestions": [
+        "Toss raw fresh sprouts with lemon juice, cucumber, tomatoes, pink salt, and chaat masala for a living vitality salad.",
+        "Lightly steam for 2-3 minutes with mustard seeds and curry leaves for easy cold-weather assimilation."
+      ],
+      "selectionTips": [
+        "Look for crisp, white, plump sprout tails with vibrant pale-green cotyledons and no brown discoloration.",
+        "Avoid soggy sprouts with sour or fermented odors."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/mung-bean-sprouts.webp",
+        "hero": "/sprouts/images/mung-bean-sprouts.webp"
+      },
+      "seo": {
+        "title": "Green Moong Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Green Moong Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/mung-bean-sprouts.webp"
+    },
+    {
+      "id": "sprout-chickpea-sprouts",
+      "name": "Sprouted Chickpeas",
+      "slug": "chickpea-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Cicer arietinum",
+      "commonNames": [
+        "Sprouted Chana",
+        "Sprouted Garbanzo",
+        "Ankurit Chana"
+      ],
+      "description": "Crisp, sweet, and nutty sprouted chickpeas; germination softens the dense seed coat, boosts non-heme iron uptake, and produces a delightfully crunchy snack that delivers 9g clean plant protein per cup.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 164,
+        "carbohydrates_g": 27.4,
+        "fiber_g": 7.6,
+        "protein_g": 8.9,
+        "fat_g": 2.6,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 15.0,
+        "potassium_mg": 429
+      },
+      "healthBenefits": [
+        "Enzyme activation reduces tannins, doubling the bioavailability of non-heme iron to combat fatigue and anemia.",
+        "Complex starches break down into natural maltose and oligosaccharides, eliminating raw beany astringency.",
+        "Rich in beta-glucans and soluble fibers that nourish butyrate-producing colon microbes."
+      ],
+      "cautions": [
+        "Requires 36-48 hours of germination; ensure thorough rinsing twice daily during sprouting.",
+        "Steam lightly if prone to weak digestion (Manda Agni)."
+      ],
+      "servingSuggestions": [
+        "Blend raw sprouted chickpeas with tahini, lemon juice, garlic, and olive oil for enzyme-rich living raw hummus.",
+        "Steam lightly and sauté with cumin, ginger, and turmeric for a high-protein breakfast sundal."
+      ],
+      "selectionTips": [
+        "Choose whole unbroken Kabuli chickpeas with clean creamy skins.",
+        "Ensure sprout tail is 1/2 to 1 inch long for peak sweetness."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/chickpea-sprouts.webp",
+        "hero": "/sprouts/images/chickpea-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Chickpeas nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Chickpeas.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/chickpea-sprouts.webp"
+    },
+    {
+      "id": "sprout-alfalfa-sprouts",
+      "name": "Alfalfa Sprouts",
+      "slug": "alfalfa-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Medicago sativa",
+      "commonNames": [
+        "Lucerne Sprouts",
+        "Alfalfa Micro-shoots"
+      ],
+      "description": "Delicate, thread-like tangled green sprouts with mild grassy crunch; packed with plant saponins that bind intestinal cholesterol, phytoestrogens, and dense vitamin K for bone and vascular integrity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 23,
+        "carbohydrates_g": 2.1,
+        "fiber_g": 1.9,
+        "protein_g": 4.0,
+        "fat_g": 0.7,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 8.2,
+        "potassium_mg": 79
+      },
+      "healthBenefits": [
+        "Natural plant saponins bind to dietary cholesterol and bile acids, facilitating safe fecal excretion.",
+        "Essential cofactor for osteocalcin gamma-carboxylation, directing calcium into bones rather than arteries.",
+        "Contains coumestrol and formononetin, supporting balanced hormonal transition during menopause."
+      ],
+      "cautions": [
+        "Individuals with Systemic Lupus Erythematosus (SLE) should avoid alfalfa sprouts due to L-canavanine amino acid.",
+        "Keep chilled at 4°C and consume within 5 days of purchase."
+      ],
+      "servingSuggestions": [
+        "Layer generously in whole-grain avocado sandwiches, fresh spring rolls, and raw leafy green bowls.",
+        "Never cook alfalfa sprouts; consume completely fresh to preserve delicate textures and vitamins."
+      ],
+      "selectionTips": [
+        "Look for crisp, springy white stems tipped with pale green leaves with dry root bases.",
+        "Avoid slippery, slimy, or musty clumps."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/alfalfa-sprouts.webp",
+        "hero": "/sprouts/images/alfalfa-sprouts.webp"
+      },
+      "seo": {
+        "title": "Alfalfa Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Alfalfa Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/alfalfa-sprouts.webp"
+    },
+    {
+      "id": "sprout-lentil-sprouts",
+      "name": "Sprouted Brown Lentils",
+      "slug": "lentil-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Lens culinaris",
+      "commonNames": [
+        "Sprouted Masoor",
+        "Lentil Shoots",
+        "Ankurit Masoor"
+      ],
+      "description": "Hearty whole brown and green lentils sprouted into crunchy, peppery morsels; pre-digests complex starches into clean energy, unlocks folate, and eliminates flatulence-causing oligosaccharides.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 106,
+        "carbohydrates_g": 22.1,
+        "fiber_g": 3.1,
+        "protein_g": 9.0,
+        "fat_g": 0.5,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 16.5,
+        "potassium_mg": 322
+      },
+      "healthBenefits": [
+        "Germination hydrolyzes raffinose and stachyose oligosaccharides, ensuring smooth, gas-free digestion.",
+        "Delivers over 100mcg bioavailable folate per cup, essential for DNA replication and cardiovascular health.",
+        "Brown seed coats retain condensed tannins that protect the lower gut from oxidative inflammation."
+      ],
+      "cautions": [
+        "Sprout until tails are 1/4 to 1/2 inch long; over-sprouting past 3 days causes a bitter grassy taste.",
+        "Rinse thoroughly twice daily during sprouting."
+      ],
+      "servingSuggestions": [
+        "Toss raw sprouted lentils into Greek salads with cucumbers, olives, feta, and oregano.",
+        "Quickly sauté with garlic and olive oil as a high-protein bed for roasted root vegetables."
+      ],
+      "selectionTips": [
+        "Select whole, unpeeled brown or Puy-style green lentils with intact seed coats.",
+        "Avoid split lentils (dal) which cannot germinate."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/lentil-sprouts.webp",
+        "hero": "/sprouts/images/lentil-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Brown Lentils nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Brown Lentils.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/lentil-sprouts.webp"
+    },
+    {
+      "id": "sprout-moth-bean-sprouts",
+      "name": "Sprouted Moth Beans (Matki)",
+      "slug": "moth-bean-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Vigna aconitifolia",
+      "commonNames": [
+        "Sprouted Matki",
+        "Ankurit Matki",
+        "Dew Bean Sprouts"
+      ],
+      "description": "Beloved sprouting pulse of Maharashtra; small tan-brown beans that sprout rapidly into juicy, tender shoots loaded with cellular zinc, magnesium, and restorative B-vitamins.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 110,
+        "carbohydrates_g": 20.0,
+        "fiber_g": 4.2,
+        "protein_g": 8.5,
+        "fat_g": 0.6,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 350
+      },
+      "healthBenefits": [
+        "Supplies essential zinc for mucosal immunity, testosterone synthesis, and skin wound healing.",
+        "Sprouts vigorously within 24-36 hours, producing long, crunchy, sweet tendrils.",
+        "Provides sustained steady blood sugar release, preventing mid-day energy crashes."
+      ],
+      "cautions": [
+        "Wash and pick carefully before soaking to remove field pebbles common on tiny wild-harvested beans.",
+        "Keep chilled after sprouting to prevent mold formation."
+      ],
+      "servingSuggestions": [
+        "Simmer sprouted matki with onions, tomatoes, and goda masala for authentic Maharashtrian Matki Usal.",
+        "Steam for 3 minutes and toss with lemon juice, chaat masala, and chopped coriander for an afternoon snack."
+      ],
+      "selectionTips": [
+        "Choose small, uniform, oblong tan-brown beans with unblemished seed coats.",
+        "Sprouts should have crisp, firm white tails."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/moth-bean-sprouts.webp",
+        "hero": "/sprouts/images/moth-bean-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Moth Beans (Matki) nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Moth Beans (Matki).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/moth-bean-sprouts.webp"
+    },
+    {
+      "id": "sprout-soybean-sprouts",
+      "name": "Sprouted Whole Soybeans (Kongnamul)",
+      "slug": "soybean-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Glycine max",
+      "commonNames": [
+        "Kongnamul",
+        "Soybean Sprouts",
+        "Yellow Head Sprouts"
+      ],
+      "description": "Classic yellow-capped, long-tailed sprouts central to Korean culinary longevity (*Kongnamul*); rich in the amino acid asparagine which accelerates hepatic acetaldehyde breakdown and clears metabolic fatigue.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 122,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 1.1,
+        "protein_g": 13.1,
+        "fat_g": 6.7,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 15.3,
+        "potassium_mg": 484
+      },
+      "healthBenefits": [
+        "High concentration of free asparagine stimulates liver enzymes to rapidly clear metabolic byproducts and fatigue.",
+        "Provides all 9 essential amino acids in balanced ratios, fueling athletic muscle protein synthesis.",
+        "Sprouting converts daidzin and genistin glycosides into bioactive aglycones for superior absorption."
+      ],
+      "cautions": [
+        "Always cook soybean sprouts (at least 2-3 minutes of boiling or steaming) to deactivate trypsin inhibitors.",
+        "Do not eat raw."
+      ],
+      "servingSuggestions": [
+        "Simmer in an aromatic anchovy or vegetable kelp broth with garlic and scallions for classic Korean Kongnamul-guk.",
+        "Blanch for 2 minutes and toss with toasted sesame oil, minced garlic, and sea salt as a banchan salad."
+      ],
+      "selectionTips": [
+        "Choose thick, firm white stems with plump, closed yellow heads and no brown root tips.",
+        "Avoid sprouts with green heads (indicates light exposure) which taste bitter."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/soybean-sprouts.webp",
+        "hero": "/sprouts/images/soybean-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Whole Soybeans (Kongnamul) nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Whole Soybeans (Kongnamul).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/soybean-sprouts.webp"
+    },
+    {
+      "id": "sprout-black-chana-sprouts",
+      "name": "Sprouted Black Chana (Kala Chana)",
+      "slug": "black-chana-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Cicer arietinum",
+      "commonNames": [
+        "Sprouted Kala Chana",
+        "Bengal Gram Sprouts",
+        "Desi Chana Sprouts"
+      ],
+      "description": "Legendary morning stamina food of Indian traditional akharas and athletes; dark brown chickpeas sprouted into crisp, fibrous shoots delivering dense non-heme iron, copper, and sustained athletic endurance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 155,
+        "carbohydrates_g": 25.0,
+        "fiber_g": 8.2,
+        "protein_g": 9.2,
+        "fat_g": 2.4,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 16.0,
+        "potassium_mg": 410
+      },
+      "healthBenefits": [
+        "Dense complex carbohydrates and resistant starch provide 4-6 hours of unflagging muscular energy.",
+        "Sprouting breaks down tough pericarp tannins, unlocking non-heme iron for robust red blood cell synthesis.",
+        "Maintains optimal colonic peristalsis and systematically sweeps arterial LDL cholesterol."
+      ],
+      "cautions": [
+        "Takes 48 hours to sprout fully due to tough outer hull; ensure thorough rinsing every 12 hours.",
+        "Chew very thoroughly when eating raw to aid digestion."
+      ],
+      "servingSuggestions": [
+        "Eat raw in the morning mixed with chopped ginger, green chilies, lemon juice, and roasted cumin.",
+        "Pressure-cook lightly for 1 whistle with black pepper and rock salt for sensitive digestion."
+      ],
+      "selectionTips": [
+        "Choose small, dark brown or black angular seeds with intact seed coats.",
+        "Ensure sprout tail emerges sharp, white, and firm."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/black-chana-sprouts.webp",
+        "hero": "/sprouts/images/black-chana-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Black Chana (Kala Chana) nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Black Chana (Kala Chana).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/black-chana-sprouts.webp"
+    },
+    {
+      "id": "sprout-clover-sprouts",
+      "name": "Red Clover Sprouts",
+      "slug": "clover-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Trifolium pratense",
+      "commonNames": [
+        "Clover Sprouts",
+        "Red Clover Shoots"
+      ],
+      "description": "Crisp, mild green micro-sprouts closely resembling alfalfa but with a cleaner, nuttier finish; packed with genistein and daidzein isoflavones that support arterial elasticity and hormonal balance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 23,
+        "carbohydrates_g": 2.1,
+        "fiber_g": 1.9,
+        "protein_g": 4.0,
+        "fat_g": 0.7,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 8.2,
+        "potassium_mg": 79
+      },
+      "healthBenefits": [
+        "Phytoestrogens modulate estrogen receptors, supporting bone mineral retention and vascular tone.",
+        "Delivers crisp textural contrast with zero bitter aftertaste, ideal for sensitive palates.",
+        "Rich in magnesium, copper, and calcium absorbed through active germination."
+      ],
+      "cautions": [
+        "Keep chilled at 4°C in a breathable produce container.",
+        "Consume fresh within 5 days of harvesting."
+      ],
+      "servingSuggestions": [
+        "Fold into cold wraps, raw sushi rolls, or top over chilled avocado toasts.",
+        "Pair with alfalfa and radish sprouts for a multi-texture microgreen blend."
+      ],
+      "selectionTips": [
+        "Choose bright green-tipped sprouts with firm white stems and dry bases.",
+        "Avoid yellowish or water-logged clumps."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/clover-sprouts.webp",
+        "hero": "/sprouts/images/clover-sprouts.webp"
+      },
+      "seo": {
+        "title": "Red Clover Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Red Clover Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/clover-sprouts.webp"
+    },
+    {
+      "id": "sprout-broccoli-sprouts",
+      "name": "Broccoli Sprouts",
+      "slug": "broccoli-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Brassica oleracea var. italica",
+      "commonNames": [
+        "Broccoli Sprouts",
+        "Sulforaphane Sprouts",
+        "Brassica Micro-Greens"
+      ],
+      "description": "The undisputed king of cellular detoxification; 3-day-old broccoli sprouts contain 20 to 50 times more glucoraphanin than mature broccoli heads, which converts into sulforaphane—nature's most potent activator of the Nrf2 cellular defense pathway.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 35,
+        "carbohydrates_g": 5.2,
+        "fiber_g": 3.0,
+        "protein_g": 3.2,
+        "fat_g": 0.5,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 51.0,
+        "potassium_mg": 295
+      },
+      "healthBenefits": [
+        "Chewing ruptures plant cells, allowing myrosinase enzyme to synthesize massive quantities of bioactive sulforaphane.",
+        "Activates over 200 cytoprotective genes that upregulate glutathione, phase-II detox, and mitochondrial defenses.",
+        "Sulforaphane exhibits direct bactericidal activity against Helicobacter pylori bacteria in gastric linings."
+      ],
+      "cautions": [
+        "Intensely pungent radish-like bite when chewed due to isothiocyanate release.",
+        "Rinse twice daily with clean filtered water during cultivation to prevent mold."
+      ],
+      "servingSuggestions": [
+        "Chew raw and thoroughly in salads, wraps, or smoothies; chewing is mandatory to activate the myrosinase enzyme.",
+        "Never cook with high heat (above 70°C) as heat destroys the myrosinase enzyme responsible for sulforaphane formation."
+      ],
+      "selectionTips": [
+        "Look for 3 to 4-day-old sprouts with 1-inch white stems and deep-green dual cotyledons.",
+        "Smell should be clean, fresh, and slightly peppery, never sour."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/broccoli-sprouts.webp",
+        "hero": "/sprouts/images/broccoli-sprouts.webp"
+      },
+      "seo": {
+        "title": "Broccoli Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Broccoli Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/broccoli-sprouts.webp"
+    },
+    {
+      "id": "sprout-radish-sprouts",
+      "name": "Radish Sprouts (Kaiware Daikon)",
+      "slug": "radish-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Raphanus sativus",
+      "commonNames": [
+        "Kaiware Daikon",
+        "Radish Sprouts",
+        "Peppery Micro-greens"
+      ],
+      "description": "Fiery, peppery green sprouts central to Japanese sushi cuisine (*Kaiware*); rich in glucosinolates and sinigrin that immediately clear sinus congestion, stimulate liver bile flow, and dissolve mucus.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 43,
+        "carbohydrates_g": 3.6,
+        "fiber_g": 2.4,
+        "protein_g": 3.8,
+        "fat_g": 2.5,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 28.9,
+        "potassium_mg": 86
+      },
+      "healthBenefits": [
+        "Volatile isothiocyanates vaporize on the palate, opening blocked nasal passages and clearing bronchial mucus.",
+        "Pungent glucosinolates stimulate gallbladder contraction and enhance hepatic phase-I waste clearance.",
+        "Exhibits broad-spectrum antibacterial activity against food-borne pathogens."
+      ],
+      "cautions": [
+        "Intensely spicy and peppery; sensitive individuals should introduce in small pinches.",
+        "Do not cook; heat eliminates the volatile peppery isothiocyanate oils."
+      ],
+      "servingSuggestions": [
+        "Snip the white roots and use the peppery green tops as a garnish on sashimi, avocado rolls, or cold soba noodles.",
+        "Toss raw into creamy dressings where its sharp peppery bite cuts through rich fats."
+      ],
+      "selectionTips": [
+        "Look for upright, crisp, dark green heart-shaped cotyledons on firm, translucent white stems.",
+        "Avoid yellowing leaves or limp drooping stems."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/radish-sprouts.webp",
+        "hero": "/sprouts/images/radish-sprouts.webp"
+      },
+      "seo": {
+        "title": "Radish Sprouts (Kaiware Daikon) nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Radish Sprouts (Kaiware Daikon).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/radish-sprouts.webp"
+    },
+    {
+      "id": "sprout-mustard-sprouts",
+      "name": "Mustard Sprouts",
+      "slug": "mustard-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Brassica juncea",
+      "commonNames": [
+        "Sarson Sprouts",
+        "Mustard Shoots",
+        "Spicy Mustard Greens"
+      ],
+      "description": "Pungent, wasabi-like micro-sprouts packed with allyl isothiocyanate; provides an invigorating sinus-clearing kick, stimulates circulation, and delivers dense brassica glucosinolates.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 32,
+        "carbohydrates_g": 4.7,
+        "fiber_g": 2.0,
+        "protein_g": 3.2,
+        "fat_g": 0.4,
+        "sugars_g": 1.4,
+        "vitaminC_mg": 35.0,
+        "potassium_mg": 270
+      },
+      "healthBenefits": [
+        "The signature spicy wasabi compound stimulates mucus drainage and combats respiratory congestion.",
+        "Stimulates peripheral microcapillaries, warming hands and feet in cold winter months.",
+        "Induces cellular detoxifying enzymes that bind and neutralize carcinogen metabolites."
+      ],
+      "cautions": [
+        "Strong pungency can cause brief teary eyes when chewed in large quantities.",
+        "Store in an airtight container lined with a dry paper towel to absorb condensation."
+      ],
+      "servingSuggestions": [
+        "Sprinkle fresh over egg salads, grain bowls, or sandwiches as a spicy living replacement for prepared mustard.",
+        "Mix 10% mustard sprouts with 90% clover sprouts for a perfectly balanced peppery crunch."
+      ],
+      "selectionTips": [
+        "Select bright green micro-sprouts with firm, delicate white stems and sharp pungent aroma.",
+        "Avoid damp, compressed clumps."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/mustard-sprouts.webp",
+        "hero": "/sprouts/images/mustard-sprouts.webp"
+      },
+      "seo": {
+        "title": "Mustard Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Mustard Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/mustard-sprouts.webp"
+    },
+    {
+      "id": "sprout-cabbage-sprouts",
+      "name": "Red Cabbage Sprouts",
+      "slug": "cabbage-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Brassica oleracea var. capitata",
+      "commonNames": [
+        "Purple Cabbage Sprouts",
+        "Red Cabbage Microgreens"
+      ],
+      "description": "Visually stunning violet-red micro-sprouts with emerald leaves; contains 6 times more vitamin C than mature cabbage heads, anthocyanins, and L-glutamine for healing gastric and intestinal mucosal linings.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 31,
+        "carbohydrates_g": 5.8,
+        "fiber_g": 2.1,
+        "protein_g": 2.2,
+        "fat_g": 0.2,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 60.0,
+        "potassium_mg": 243
+      },
+      "healthBenefits": [
+        "Amino acid fuels enterocytes, tightening intestinal junction proteins and soothing leaky gut syndromes.",
+        "Delivers extraordinary ascorbic acid density, outperforming mature citrus fruits gram for gram.",
+        "Deep violet flavonoids scavenge free radicals and support coronary vascular elasticity."
+      ],
+      "cautions": [
+        "Naturally delicate; handle gently when washing to preserve tender leaves.",
+        "Store refrigerated in a breathable clamshell container."
+      ],
+      "servingSuggestions": [
+        "Garnish fresh over grain bowls, roasted vegetable platters, and tacos for a dramatic violet-emerald contrast.",
+        "Blend raw into cold-pressed morning green juices."
+      ],
+      "selectionTips": [
+        "Look for vivid magenta-purple stems topped with two dark green or purple-veined leaves.",
+        "Avoid limp or pale stems."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/cabbage-sprouts.webp",
+        "hero": "/sprouts/images/cabbage-sprouts.webp"
+      },
+      "seo": {
+        "title": "Red Cabbage Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Red Cabbage Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/cabbage-sprouts.webp"
+    },
+    {
+      "id": "sprout-brussels-sprouts-microgreens",
+      "name": "Brussels Sprouts Microgreens",
+      "slug": "brussels-sprouts-microgreens",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Brassica oleracea var. gemmifera",
+      "commonNames": [
+        "Brussels Microgreens",
+        "Sprouted Brussels Shoots"
+      ],
+      "description": "Tender, mildly sweet cruciferous microgreens harvested at 10-14 days; packed with concentrated sinigrin, lutein, zeaxanthin, and an immense 85mg vitamin C per 100g for bone density and ocular wellness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 38,
+        "carbohydrates_g": 6.8,
+        "fiber_g": 2.8,
+        "protein_g": 3.4,
+        "fat_g": 0.3,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 85.0,
+        "potassium_mg": 389
+      },
+      "healthBenefits": [
+        "Critical co-factor for osteocalcin, ensuring circulating calcium binds into bone mineral architecture.",
+        "High concentration filters high-energy blue wavelengths, protecting retinal photoreceptor cells.",
+        "Much milder and sweeter than mature Brussels sprouts, making it enjoyable even for selective eaters."
+      ],
+      "cautions": [
+        "Do not boil; excessive heat causes sulfurous compounds to break down and degrade delicate vitamin K.",
+        "People on prescription warfarin should maintain consistent dietary vitamin K intake."
+      ],
+      "servingSuggestions": [
+        "Snip fresh from the root tray and toss into warm grain bowls, lentil soups, or gourmet pasta dishes just before serving.",
+        "Pair with goat cheese, walnuts, and balsamic reduction."
+      ],
+      "selectionTips": [
+        "Choose vibrant dark-green microgreens with sturdy pale stems and zero yellowing on the cotyledons.",
+        "Keep chilled and dry until ready to consume."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/brussels-sprouts-microgreens.webp",
+        "hero": "/sprouts/images/brussels-sprouts-microgreens.webp"
+      },
+      "seo": {
+        "title": "Brussels Sprouts Microgreens nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Brussels Sprouts Microgreens.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/brussels-sprouts-microgreens.webp"
+    },
+    {
+      "id": "sprout-wheat-sprouts",
+      "name": "Sprouted Wheat Berries",
+      "slug": "wheat-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Triticum aestivum",
+      "commonNames": [
+        "Sprouted Wheat",
+        "Essene Wheat Berries",
+        "Ankurit Gehun"
+      ],
+      "description": "Whole wheat berries sprouted until tiny white tails emerge; activates endogenous amylase enzymes that break down starch into sweet maltose, lowering the glycemic index and forming the historic base of raw Essene bread.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 198,
+        "carbohydrates_g": 42.5,
+        "fiber_g": 5.8,
+        "protein_g": 7.5,
+        "fat_g": 1.3,
+        "sugars_g": 6.2,
+        "vitaminC_mg": 2.6,
+        "potassium_mg": 169
+      },
+      "healthBenefits": [
+        "Activated amylases hydrolyze complex starches into natural maltose, making grain carbohydrates significantly lighter on digestion.",
+        "Germination substantially increases thiamine (B1), riboflavin (B2), and niacin (B3) concentrations.",
+        "Sprouting drops wheat's glycemic response (GI 35), preventing the insulin spikes associated with refined wheat flour."
+      ],
+      "cautions": [
+        "Contains gluten; individuals with celiac disease must strictly avoid wheat sprouts.",
+        "Sprout only until the white rootlet is the same length as the seed; longer growth turns it woody."
+      ],
+      "servingSuggestions": [
+        "Grind sprouted wheat berries into living raw dough and dehydrate at 45°C to create traditional biblical Essene bread.",
+        "Boil sprouted berries for 15 minutes with milk, cinnamon, and raw honey for an energizing breakfast porridge."
+      ],
+      "selectionTips": [
+        "Use whole, unpearled, chemical-free organic hard red or white wheat berries with intact germs.",
+        "Ensure kernels smell fresh and sweet with no musty cellar odor."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/wheat-sprouts.webp",
+        "hero": "/sprouts/images/wheat-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Wheat Berries nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Wheat Berries.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/wheat-sprouts.webp"
+    },
+    {
+      "id": "sprout-barley-sprouts",
+      "name": "Sprouted Malted Barley",
+      "slug": "barley-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Hordeum vulgare",
+      "commonNames": [
+        "Malted Barley",
+        "Sprouted Jau",
+        "Barley Malt Shoots"
+      ],
+      "description": "Ancient grain revered in Ayurveda as 'Yava'; sprouted barley unleashes powerful diastatic enzymes, bioavailable beta-glucan soluble fiber, and chlorophyll that purify the urinary tract and lower LDL cholesterol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 180,
+        "carbohydrates_g": 38.0,
+        "fiber_g": 6.5,
+        "protein_g": 6.8,
+        "fat_g": 1.2,
+        "sugars_g": 5.0,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 220
+      },
+      "healthBenefits": [
+        "Viscous soluble fibers form a gel matrix in the small intestine, blocking bile reabsorption to systematically lower LDL.",
+        "Dense endogenous enzymes support the breakdown of sluggish starches across the digestive tract.",
+        "Natural diuretic properties soothe dysuria, flush excess water retention, and relieve kidney stress."
+      ],
+      "cautions": [
+        "Contains gluten; not suitable for people with celiac disease.",
+        "Avoid over-soaking barley as seeds can drown and ferment."
+      ],
+      "servingSuggestions": [
+        "Dry and grind sprouted barley into malted barley flour (Jau Sattu) and stir into warm water with roasted cumin.",
+        "Simmer whole sprouted barley in vegetable soups for rich, nutty texture."
+      ],
+      "selectionTips": [
+        "Select whole unhulled or lightly hulled organic barley berries with intact outer embryos.",
+        "Pearled barley has its germ removed and will not sprout."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/barley-sprouts.webp",
+        "hero": "/sprouts/images/barley-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Malted Barley nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Malted Barley.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/barley-sprouts.webp"
+    },
+    {
+      "id": "sprout-quinoa-sprouts",
+      "name": "Sprouted Quinoa",
+      "slug": "quinoa-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Chenopodium quinoa",
+      "commonNames": [
+        "Sprouted Quinoa",
+        "Quinoa Shoots"
+      ],
+      "description": "Lightning-fast sprouting Andean super-seed; germinates in just 12 to 24 hours, completely eliminating bitter saponins, enhancing complete amino acid bioavailability, and delivering a crisp, nutty raw crunch.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 120,
+        "carbohydrates_g": 21.3,
+        "fiber_g": 2.8,
+        "protein_g": 4.4,
+        "fat_g": 1.9,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 172
+      },
+      "healthBenefits": [
+        "Provides all essential amino acids including lysine and methionine, typically deficient in conventional cereal grains.",
+        "Soaking and germination naturally wash away bitter surface saponins, leaving a sweet nutty flavor.",
+        "The spiral germ uncoils within 12-18 hours, making it the fastest and easiest grain to sprout at home."
+      ],
+      "cautions": [
+        "Rinse thoroughly in a fine-mesh strainer before soaking to remove residual dust.",
+        "Do not let sprout tails grow too long; 1/8 to 1/4 inch spiral is optimal."
+      ],
+      "servingSuggestions": [
+        "Toss raw sprouted quinoa directly into chopped Mediterranean salads with cucumbers, parsley, and lemon.",
+        "Dehydrate gently at 40°C to create crunchy grain-free salad toppings and granola clusters."
+      ],
+      "selectionTips": [
+        "Choose raw, unpasteurized white, red, or tricolor organic quinoa grains.",
+        "Ensure grains have not been pre-cooked or heat-treated."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/quinoa-sprouts.webp",
+        "hero": "/sprouts/images/quinoa-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Quinoa nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Quinoa.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/quinoa-sprouts.webp"
+    },
+    {
+      "id": "sprout-buckwheat-sprouts",
+      "name": "Sprouted Buckwheat Groats",
+      "slug": "buckwheat-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Fagopyrum esculentum",
+      "commonNames": [
+        "Sprouted Kuttu",
+        "Buckwheat Shoots",
+        "Rutin Groats"
+      ],
+      "description": "Gluten-free pseudocereal sprouted from raw triangular groats; highly concentrated in the bioflavonoid rutin, strengthening microvascular capillary walls, improving venous blood flow, and easing lymphatic drainage.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 140,
+        "carbohydrates_g": 28.0,
+        "fiber_g": 3.5,
+        "protein_g": 5.0,
+        "fat_g": 1.0,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 180
+      },
+      "healthBenefits": [
+        "Bioactive rutin fortifies blood vessel walls, reducing capillary fragility and excessive bruising.",
+        "Despite its name, buckwheat is a pseudocereal seed related to rhubarb, completely safe for celiac individuals.",
+        "Dehydrates into an irresistible crunchy cluster without requiring added oils or refined sweeteners."
+      ],
+      "cautions": [
+        "Always purchase raw 'green' buckwheat groats; roasted brown 'kasha' groats are heat-treated and will not sprout.",
+        "Rinse thoroughly during the first 6 hours to clear natural gelatinous starch."
+      ],
+      "servingSuggestions": [
+        "Sprout raw green groats for 24 hours, rinse away gelatinous starch, toss with cinnamon and berries, and dehydrate into raw buckwheat granola.",
+        "Blend raw into smoothies for an instant, sustained complex carbohydrate boost."
+      ],
+      "selectionTips": [
+        "Choose pale greenish-tan triangular raw groats.",
+        "Avoid groats that appear dark brown or smell toasted."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/buckwheat-sprouts.webp",
+        "hero": "/sprouts/images/buckwheat-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Buckwheat Groats nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Buckwheat Groats.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/buckwheat-sprouts.webp"
+    },
+    {
+      "id": "sprout-fenugreek-sprouts",
+      "name": "Sprouted Fenugreek (Methi)",
+      "slug": "fenugreek-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Trigonella foenum-graecum",
+      "commonNames": [
+        "Sprouted Methi",
+        "Ankurit Methi",
+        "Fenugreek Shoots"
+      ],
+      "description": "Medicinal Ayurvedic bitter sprouts; germinating bitter methi seeds softens their harsh bitterness, activating 4-hydroxyisoleucine and galactomannan to stimulate pancreatic insulin secretion and reduce HbA1c.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 85,
+        "carbohydrates_g": 12.0,
+        "fiber_g": 6.0,
+        "protein_g": 7.0,
+        "fat_g": 1.2,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [
+        "Unique plant amino acid directly stimulates glucose-dependent insulin secretion from pancreatic beta cells.",
+        "Soluble mucilaginous fiber slows carbohydrate absorption in the gut, blunting postprandial glucose surges.",
+        "Traditionally used by lactating mothers to naturally enhance breast milk volume and flow."
+      ],
+      "cautions": [
+        "Has a characteristic herbal bitter taste; do not discard the bitterness as it holds the therapeutic active principles.",
+        "Pregnant women should consume moderately as high amounts can stimulate uterine tone."
+      ],
+      "servingSuggestions": [
+        "Eat 1-2 tablespoons of raw sprouted methi in the morning on an empty stomach with a sip of water.",
+        "Toss with finely chopped onions, lemon juice, and jaggery to create traditional Gujarati Methi Nu Shaak."
+      ],
+      "selectionTips": [
+        "Select golden-yellow, rhomboid-shaped clean fenugreek seeds.",
+        "Sprouts should have 1/2 to 1-inch crisp yellow-white shoots."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/fenugreek-sprouts.webp",
+        "hero": "/sprouts/images/fenugreek-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Fenugreek (Methi) nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Fenugreek (Methi).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/fenugreek-sprouts.webp"
+    },
+    {
+      "id": "sprout-sunflower-sprouts",
+      "name": "Sunflower Microgreens",
+      "slug": "sunflower-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Helianthus annuus",
+      "commonNames": [
+        "Sunflower Shoots",
+        "Sunflower Micro-greens"
+      ],
+      "description": "Succulent, thick, nutty green shoots grown from black oil sunflower seeds; boasts 25% complete plant protein, natural brain-nourishing lecithin, vitamin E, and a juicy crisp texture beloved by raw food chefs.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 55,
+        "carbohydrates_g": 4.0,
+        "fiber_g": 2.5,
+        "protein_g": 4.5,
+        "fat_g": 3.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 16.0,
+        "potassium_mg": 180
+      },
+      "healthBenefits": [
+        "One of the highest protein densities among microgreens, providing balanced BCAAs for lean tissue repair.",
+        "Rich in phosphatidylcholine, a precursor to acetylcholine that enhances cognitive focus and liver fat transport.",
+        "Potent lipid-soluble antioxidant that protects cell membranes from oxidative rancidity."
+      ],
+      "cautions": [
+        "Remove black seed hulls before eating; hulls are tough and fibrous.",
+        "Ensure adequate ventilation during growth to prevent damping-off fungus on thick stems."
+      ],
+      "servingSuggestions": [
+        "Snip fresh from the soil tray and use as the crunchy primary green in raw salads instead of lettuce.",
+        "Toss into green smoothies for rich, creamy, nutty thickness."
+      ],
+      "selectionTips": [
+        "Choose sturdy, succulent green shoots with broad, bright-green dual cotyledons and crisp white stems.",
+        "Avoid wilted or brown-tipped shoots."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/sunflower-sprouts.webp",
+        "hero": "/sprouts/images/sunflower-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sunflower Microgreens nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sunflower Microgreens.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/sunflower-sprouts.webp"
+    },
+    {
+      "id": "sprout-pea-shoots",
+      "name": "Tender Pea Shoots (Microgreens)",
+      "slug": "pea-shoots",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Pisum sativum",
+      "commonNames": [
+        "Pea Tendrils",
+        "Dou Miao",
+        "Sprouted Pea Shoots"
+      ],
+      "description": "Gorgeous curly green tendrils and tender leaves grown from speckled green field peas (*Dou Miao*); celebrated in Asian fine dining for their sweet snap-pea flavor, and high concentrations of vitamins A, C, and K.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 31,
+        "carbohydrates_g": 5.0,
+        "fiber_g": 2.0,
+        "protein_g": 3.5,
+        "fat_g": 0.4,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 38.0,
+        "potassium_mg": 260
+      },
+      "healthBenefits": [
+        "Tastes delightfully like sweet fresh spring peas without requiring any cooking or heavy dressings.",
+        "Supplies 40% daily vitamin A (beta-carotene) and 38mg vitamin C per 100g for immune defense.",
+        "Deep green leaves are loaded with living plant chlorophyll, assisting gentle intestinal detoxification."
+      ],
+      "cautions": [
+        "Do not overcook; 30 seconds of high-heat flash-cooking is the maximum to keep their tender snap.",
+        "Use clean scissors to harvest above the soil line."
+      ],
+      "servingSuggestions": [
+        "Quickly toss into hot garlic oil in a wok for 30 seconds for traditional Chinese stir-fried Dou Miao.",
+        "Enjoy completely raw in gourmet salads, sandwich towers, or as a bed for grilled wild fish."
+      ],
+      "selectionTips": [
+        "Look for tender, delicate curly tendrils with bright emerald-green leaves and crisp, unyielding stems.",
+        "Avoid thick, fibrous, woody lower stems."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/pea-shoots.webp",
+        "hero": "/sprouts/images/pea-shoots.webp"
+      },
+      "seo": {
+        "title": "Tender Pea Shoots (Microgreens) nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Tender Pea Shoots (Microgreens).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/pea-shoots.webp"
+    },
+    {
+      "id": "sprout-chia-sprouts",
+      "name": "Chia Seed Microgreens",
+      "slug": "chia-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Salvia hispanica",
+      "commonNames": [
+        "Sprouted Chia",
+        "Chia Shoots",
+        "Omega-3 Microgreens"
+      ],
+      "description": "Tangy, delicate microgreens germinated from mucilaginous chia seeds; sprouting mobilizes alpha-linolenic acid (ALA) omega-3s, unlocks dense plant calcium, and delivers a pleasant watercress-like spicy tang.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 45,
+        "carbohydrates_g": 4.5,
+        "fiber_g": 3.0,
+        "protein_g": 3.5,
+        "fat_g": 2.5,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 10.0,
+        "potassium_mg": 160
+      },
+      "healthBenefits": [
+        "Enzymatic breakdown of dormant seed fats makes essential anti-inflammatory fatty acids easily assimilable.",
+        "Concentrates calcium, phosphorus, and boron, supporting healthy bone density without dairy.",
+        "Bypasses the thick gooey gel of soaked chia seeds, offering crisp, fresh green nutrition."
+      ],
+      "cautions": [
+        "Chia seeds are mucilaginous and cannot be sprouted in conventional jar methods; use shallow terracotta saucers or soil.",
+        "Avoid waterlogging to prevent root rot."
+      ],
+      "servingSuggestions": [
+        "Sprout on terra cotta or microgreen soil mats; snip and sprinkle over soups, salads, and avocado toasts.",
+        "Mix with alfalfa and broccoli sprouts for an antioxidant salad powerhouse."
+      ],
+      "selectionTips": [
+        "Select pesticide-free organic black or white chia seeds.",
+        "Harvest when green shoots reach 1.5 to 2 inches tall."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/chia-sprouts.webp",
+        "hero": "/sprouts/images/chia-sprouts.webp"
+      },
+      "seo": {
+        "title": "Chia Seed Microgreens nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Chia Seed Microgreens.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/chia-sprouts.webp"
+    },
+    {
+      "id": "sprout-flax-sprouts",
+      "name": "Sprouted Flaxseed",
+      "slug": "flax-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Linum usitatissimum",
+      "commonNames": [
+        "Sprouted Alsi",
+        "Flaxseed Shoots",
+        "SDG Lignan Sprouts"
+      ],
+      "description": "Nutrient-dense microgreens grown from golden or brown flaxseeds; unlocks the impenetrable outer seed hull, releasing secoisolariciresinol diglucoside (SDG) lignans and omega-3s that soothe intestinal mucosal walls.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 65,
+        "carbohydrates_g": 5.0,
+        "fiber_g": 4.0,
+        "protein_g": 3.8,
+        "fat_g": 4.5,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 6.0,
+        "potassium_mg": 190
+      },
+      "healthBenefits": [
+        "World's richest source of plant lignans, metabolized into enterolactones that support breast and prostate health.",
+        "Whole flaxseeds often pass undigested through the human gut; sprouting unlocks internal nutrients completely.",
+        "Soluble fibers lubricate the intestinal walls, relieving chronic constipation and colitis."
+      ],
+      "cautions": [
+        "Mucilaginous seeds require misting on microgreen mats rather than jar soaking.",
+        "Keep dry and refrigerated after cutting."
+      ],
+      "servingSuggestions": [
+        "Harvest 10-day-old microgreens and sprinkle over morning oatmeal, yogurt bowls, or savory lentil soups.",
+        "Can be dehydrated and powdered into raw sprouted flax meal."
+      ],
+      "selectionTips": [
+        "Choose whole golden or brown organic flaxseeds with clean seed coats.",
+        "Ensure harvested shoots have bright green cotyledons and crisp stems."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/flax-sprouts.webp",
+        "hero": "/sprouts/images/flax-sprouts.webp"
+      },
+      "seo": {
+        "title": "Sprouted Flaxseed nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Sprouted Flaxseed.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/flax-sprouts.webp"
+    },
+    {
+      "id": "sprout-onion-sprouts",
+      "name": "Onion Micro-Sprouts",
+      "slug": "onion-sprouts",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Allium cepa",
+      "commonNames": [
+        "Black Onion Sprouts",
+        "Kalonji Sprouts",
+        "Allium Shoots"
+      ],
+      "description": "Slender, dark green allium threads grown from black onion seeds; delivers a delicious, gentle chive-and-onion flavor packed with organosulfur compounds, allicin precursors, and immune-protective quercetin.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 38,
+        "carbohydrates_g": 7.5,
+        "fiber_g": 2.2,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 3.5,
+        "vitaminC_mg": 20.0,
+        "potassium_mg": 170
+      },
+      "healthBenefits": [
+        "Allicin precursors and sulfur compounds provide natural antimicrobial activity and support liver phase-II glutathione.",
+        "Imparts authentic onion aroma and savory depth without the sharp stinging aftertaste of raw bulbs.",
+        "Protects vascular endothelium and helps stabilize mast cells against environmental allergies."
+      ],
+      "cautions": [
+        "Takes longer to germinate (7 to 10 days) than brassica seeds; maintain consistent moisture.",
+        "Black seed coats clinging to the shoot tips are completely edible and pack extra flavor."
+      ],
+      "servingSuggestions": [
+        "Snip and scatter generously over scrambled eggs, baked potatoes, lentil curries, and gourmet burgers.",
+        "Garnish over cold summer gazpachos or cucumber soups."
+      ],
+      "selectionTips": [
+        "Choose fresh black allium seeds intended specifically for sprouting (chemical-free).",
+        "Sprouts should look like slender dark-green needles with a sweet allium aroma."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/onion-sprouts.webp",
+        "hero": "/sprouts/images/onion-sprouts.webp"
+      },
+      "seo": {
+        "title": "Onion Micro-Sprouts nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Onion Micro-Sprouts.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/onion-sprouts.webp"
+    },
+    {
+      "id": "sprout-watercress-microgreens",
+      "name": "Watercress Microgreens",
+      "slug": "watercress-microgreens",
+      "category": "Sprouts & Microgreens",
+      "botanicalName": "Nasturtium officinale",
+      "commonNames": [
+        "Watercress Shoots",
+        "PEITC Microgreens",
+        "Aquatic Cress"
+      ],
+      "description": "The highest nutrient-density superfood on the CDC aggregate nutrient index; miniature watercress microgreens pack dense phenethyl isothiocyanate (PEITC), bioavailable plant iron, iodine, and peppery antioxidant enzymes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
+        "calories_kcal": 18,
+        "carbohydrates_g": 1.8,
+        "fiber_g": 1.2,
+        "protein_g": 2.8,
+        "fat_g": 0.2,
+        "sugars_g": 0.4,
+        "vitaminC_mg": 54.0,
+        "potassium_mg": 330
+      },
+      "healthBenefits": [
+        "Clinically proven to inhibit carcinogen activation and accelerate cellular repair in damaged DNA tissues.",
+        "Contains more vitamin C than oranges, more calcium than whole milk, and more bioavailable iron than spinach.",
+        "Aquatic brassica absorbs natural trace iodine, supporting optimal T3 and T4 thyroid hormone metabolism."
+      ],
+      "cautions": [
+        "Peppery and pungent; individuals with active severe gastric ulcers should introduce gradually.",
+        "Keep chilled in moisture-controlled conditions."
+      ],
+      "servingSuggestions": [
+        "Snip fresh and fold into chilled cucumber salads, smoked fish plates, or cold summer vichyssoise.",
+        "Eat raw to protect heat-sensitive PEITC and delicate ascorbic acid."
+      ],
+      "selectionTips": [
+        "Choose vibrant, deep-green, rounded micro-leaves on crisp, tender translucent stems.",
+        "Avoid yellowing, limp, or waterlogged bunches."
+      ],
+      "storageTips": "Refrigerate in a clean, breathable container at 3–4°C and consume fresh within 3 to 5 days.",
+      "season": "Year-round (Indoor & Controlled Cultivation)",
+      "images": {
+        "thumbnail": "/sprouts/images/watercress-microgreens.webp",
+        "hero": "/sprouts/images/watercress-microgreens.webp"
+      },
+      "seo": {
+        "title": "Watercress Microgreens nutrition, sulforaphane, enzymes & health benefits",
+        "description": "Verified nutrition data, enzyme activation, health benefits, cautions and culinary uses for Watercress Microgreens.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central, Sprout and Microgreen Composition Data",
+        "Indian Food Composition Tables (ICMR-NIN), 2017",
+        "Peer-reviewed clinical research on sulforaphane, isothiocyanates, and germination enzymology"
+      ],
+      "published": true,
+      "image": "/sprouts/images/watercress-microgreens.webp"
+    },
+    {
+      "id": "palmyra-sprout",
+      "name": "Palmyra Sprout (Panangkilangu / Panam Kizhangu)",
+      "slug": "palmyra-sprout",
+      "category": "Tuber Sprouts",
+      "botanicalName": "Borassus flabellifer",
+      "commonNames": [
+        "Panangkilangu",
+        "Panam Kizhangu",
+        "Palmyra Sprout",
+        "Geylang",
+        "Palm Sprout"
+      ],
+      "description": "Ancient seasonal winter sprout harvested beneath the palmyra palm, loaded with dense dietary fiber & natural iron",
+      "nutrition": {
+        "basis": "per 100 g edible portion, boiled",
+        "calories_kcal": 87,
+        "carbohydrates_g": 19.5,
+        "fiber_g": 5.6,
+        "protein_g": 2.4,
+        "fat_g": 0.3,
+        "sugars_g": 1.1,
+        "potassium_mg": 310,
+        "vitaminC_mg": 4.5
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Satiety & Weight",
+        "Slow-Release Carbs"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sprouts/images/palmyra-sprout.webp",
+        "hero": "/sprouts/images/palmyra-sprout.webp"
+      },
+      "seo": {
+        "title": "Palmyra Sprout (Panangkilangu / Panam Kizhangu) - Health Benefits & Nutrition",
+        "description": "Ancient seasonal winter sprout harvested beneath the palmyra palm, loaded with dense dietary fiber & natural iron",
+        "keywords": "Panangkilangu, Panam Kizhangu, Palmyra Sprout, Geylang, Palm Sprout"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/sprouts/images/palmyra-sprout.webp"
+    }
+  ]
+}

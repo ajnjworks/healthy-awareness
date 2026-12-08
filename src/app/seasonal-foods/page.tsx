@@ -96,7 +96,7 @@ export default function SeasonalFoodsDesignPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
@@ -171,7 +171,7 @@ export default function SeasonalFoodsDesignPage() {
         />
 
         {/* 2. SEASON TABS BAR (Summer, Monsoon, Winter) */}
-        <div className="bg-white dark:bg-slate-900 p-2 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-xs grid grid-cols-3 gap-2">
+        <div className="bg-white dark:bg-slate-900 p-2 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-3 gap-2">
           {seasonalRaw.seasons.map((season) => {
             const isSelected = activeTab === season.id;
             return (
@@ -216,7 +216,7 @@ export default function SeasonalFoodsDesignPage() {
                   <div
                     key={food.id}
                     onClick={() => router.push(getFoodUrl(food.id))}
-                    className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer"
+                    className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer"
                   >
                     {/* Top Food Image Container */}
                     <div className="relative aspect-4/3 w-full rounded-2xl overflow-hidden bg-slate-50 dark:bg-slate-800 shrink-0">
@@ -264,7 +264,7 @@ export default function SeasonalFoodsDesignPage() {
             </div>
 
             {/* Why Eat Seasonal? Section */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-100 dark:border-slate-800 shadow-xs space-y-6">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">
               <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
                 Why Eat Seasonal?
               </h2>
@@ -312,7 +312,7 @@ export default function SeasonalFoodsDesignPage() {
           {/* Right Sidebar Column (4 Cards) */}
           <div className="lg:col-span-4 space-y-6">
             {/* Card 1: Seasonal Calendar */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <div className="space-y-0.5">
                 <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                   Seasonal Calendar
@@ -359,7 +359,7 @@ export default function SeasonalFoodsDesignPage() {
             </div>
 
             {/* Card 2: Top Benefits */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <div className="flex items-center gap-2">
                 <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600">
                   <CheckCircle2 className="w-4 h-4" />
@@ -380,7 +380,7 @@ export default function SeasonalFoodsDesignPage() {
             </div>
 
             {/* Card 3: Popular Seasonal Foods */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                 Popular Seasonal Foods
               </h3>
@@ -415,7 +415,7 @@ export default function SeasonalFoodsDesignPage() {
             </div>
 
             {/* Card 4: Stay Updated! */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-3">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600">
                   <Mail className="w-4 h-4" />

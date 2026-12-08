@@ -3,17 +3,27 @@
     {
       "id": "all",
       "name": "All Sweeteners & Sugars",
-      "image": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80"
+      "image": "/sweeteners/images/honey.webp"
     },
     {
-      "id": "Refined Sugars",
-      "name": "Refined Sugars",
-      "image": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80"
+      "id": "Herbal & Bioactive Honeys",
+      "name": "Herbal & Bioactive Honeys",
+      "image": "/sweeteners/images/manuka-honey.webp"
     },
     {
-      "id": "Natural Sweeteners",
-      "name": "Natural Sweeteners",
-      "image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=500&q=80"
+      "id": "Tree Sap & Whole-Fruit Sugars",
+      "name": "Tree Sap & Whole-Fruit Sugars",
+      "image": "/sweeteners/images/maple-syrup.webp"
+    },
+    {
+      "id": "Zero-Calorie Botanical Sweeteners",
+      "name": "Zero-Calorie Botanical Sweeteners",
+      "image": "/sweeteners/images/monk-fruit.webp"
+    },
+    {
+      "id": "Traditional Molasses & Prebiotic Syrups",
+      "name": "Traditional Molasses & Prebiotic Syrups",
+      "image": "/sweeteners/images/blackstrap-molasses.webp"
     }
   ],
   "sweetenersList": [
@@ -22,13 +32,13 @@
       "name": "White Sugar",
       "score": 9.2,
       "subtitle": "Refined sucrose used as a sweetener.",
-      "category": "Refined Sugars",
+      "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Saccharum officinarum",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Natural Energy",
       "badgeType": "popular",
       "views": "17.8k views",
-      "image": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80",
+      "image": "/sweeteners/images/white-sugar.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -46,19 +56,21 @@
           "label": "Sweetener",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 387,
+      "calories": 387
     },
     {
       "id": "jaggery",
       "name": "Jaggery",
       "score": 9,
       "subtitle": "Traditional concentrated cane or palm sweetener.",
-      "category": "Natural Sweeteners",
+      "category": "Traditional Molasses & Prebiotic Syrups",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Natural Energy",
       "badgeType": "popular",
       "views": "15.3k views",
-      "image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=500&q=80",
+      "image": "/sweeteners/images/jaggery.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -76,19 +88,21 @@
           "label": "Sweetener",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 383,
+      "calories": 383
     },
     {
       "id": "honey",
       "name": "Honey",
       "score": 9.4,
       "subtitle": "Sweet substance produced by bees from floral nectar.",
-      "category": "Natural Sweeteners",
+      "category": "Herbal & Bioactive Honeys",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Natural Energy",
       "badgeType": "popular",
       "views": "10.0k views",
-      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=500&q=80",
+      "image": "/sweeteners/images/honey.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -106,20 +120,22 @@
           "label": "Enzymes: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 304,
+      "calories": 304
     },
     {
       "id": "coconut-sugar",
       "name": "Coconut Sugar",
       "score": 9.8,
       "subtitle": "Sugar made from coconut palm sap.",
-      "category": "Natural Sweeteners",
+      "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Cocos nucifera",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Natural Energy",
       "badgeType": "popular",
       "views": "14.0k views",
-      "image": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80",
+      "image": "/sweeteners/images/coconut-sugar.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -137,7 +153,689 @@
           "label": "Sweetener",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 375,
+      "calories": 375
+    },
+    {
+      "id": "manuka-honey",
+      "name": "Raw Manuka Honey",
+      "score": 9.7,
+      "subtitle": "Monofloral bioactive honey sourced from the nectar of the wild Manuka tree, renowned for n...",
+      "category": "Herbal & Bioactive Honeys",
+      "botanicalName": "Leptospermum scoparium",
+      "originClimate": "New Zealand & Southeastern Australia",
+      "badge": "Active Bioactive",
+      "badgeType": "popular",
+      "views": "11.7k views",
+      "image": "/sweeteners/images/manuka-honey.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 304 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Sugars: 82g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "MGO: 514+",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 304,
+      "calories": 304
+    },
+    {
+      "id": "wildflower-honey",
+      "name": "Raw Forest Wildflower Honey",
+      "score": 9.5,
+      "subtitle": "Unpasteurized, coarse-filtered honey harvested from diverse woodland flora, containing act...",
+      "category": "Herbal & Bioactive Honeys",
+      "botanicalName": "Multifloral Apis mellifera",
+      "originClimate": "Temperate & Subtropical Forest Meadows Worldwide",
+      "badge": "Enzyme Rich",
+      "badgeType": "popular",
+      "views": "13.7k views",
+      "image": "/sweeteners/images/wildflower-honey.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 304 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Sugars: 82g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Raw Enzymes",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 304,
+      "calories": 304
+    },
+    {
+      "id": "acacia-honey",
+      "name": "Raw Acacia Honey",
+      "score": 9.4,
+      "subtitle": "Clear, pale-golden liquid honey with a remarkably high fructose-to-glucose ratio, ensuring...",
+      "category": "Herbal & Bioactive Honeys",
+      "botanicalName": "Robinia pseudoacacia",
+      "originClimate": "Temperate Woodlands of Europe & North America",
+      "badge": "Low Glycemic",
+      "badgeType": "popular",
+      "views": "11.6k views",
+      "image": "/sweeteners/images/acacia-honey.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 300 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 32",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Resists Sugar Crystalline",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 300,
+      "calories": 300
+    },
+    {
+      "id": "eucalyptus-honey",
+      "name": "Raw Eucalyptus Honey",
+      "score": 9.3,
+      "subtitle": "Distinctive amber-colored honey featuring bold herbal, woody undertones and natural cineol...",
+      "category": "Herbal & Bioactive Honeys",
+      "botanicalName": "Eucalyptus globulus",
+      "originClimate": "Mediterranean & Australian Eucalyptus Forests",
+      "badge": "Respiratory Support",
+      "badgeType": "popular",
+      "views": "11.4k views",
+      "image": "/sweeteners/images/eucalyptus-honey.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 304 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Potassium: 60mg",
+          "icon": "Heart"
+        },
+        {
+          "label": "Eucalyptol Traces",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 304,
+      "calories": 304
+    },
+    {
+      "id": "maple-syrup",
+      "name": "Pure Maple Syrup",
+      "score": 9.6,
+      "subtitle": "100% pure concentrated sap boiled down from sugar maple trees, naturally rich in zinc, man...",
+      "category": "Tree Sap & Whole-Fruit Sugars",
+      "botanicalName": "Acer saccharum",
+      "originClimate": "Hardwood Forests of Eastern Canada & Northeastern USA",
+      "badge": "Manganese Rich",
+      "badgeType": "popular",
+      "views": "17.7k views",
+      "image": "/sweeteners/images/maple-syrup.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 260 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Manganese: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Quebecol Polyphenol",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 260,
+      "calories": 260
+    },
+    {
+      "id": "date-sugar",
+      "name": "Whole Date Sugar",
+      "score": 9.8,
+      "subtitle": "Unrefined whole sweetener made solely by finely dehydrating and pulverizing ripe whole pit...",
+      "category": "Tree Sap & Whole-Fruit Sugars",
+      "botanicalName": "Phoenix dactylifera",
+      "originClimate": "Arid Oasis & Subtropical Desert Climates",
+      "badge": "Whole Food Fiber",
+      "badgeType": "popular",
+      "views": "12.0k views",
+      "image": "/sweeteners/images/date-sugar.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 656mg",
+          "icon": "Heart"
+        },
+        {
+          "label": "Whole Fruit",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 282,
+      "calories": 282
+    },
+    {
+      "id": "date-syrup",
+      "name": "Pure Date Syrup (Silan)",
+      "score": 9.5,
+      "subtitle": "Ancient, unrefined liquid nectar created by gently simmering whole dates in water and pres...",
+      "category": "Tree Sap & Whole-Fruit Sugars",
+      "botanicalName": "Phoenix dactylifera",
+      "originClimate": "Middle East, North Africa & Levant",
+      "badge": "Mineral Dense",
+      "badgeType": "popular",
+      "views": "16.8k views",
+      "image": "/sweeteners/images/date-syrup.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 270 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Potassium: 590mg",
+          "icon": "Heart"
+        },
+        {
+          "label": "Iron & Copper",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 270,
+      "calories": 270
+    },
+    {
+      "id": "palm-jaggery",
+      "name": "Palmyra Palm Jaggery (Karupatti)",
+      "score": 9.7,
+      "subtitle": "Traditional unrefined solid sweetener crystallized from the fresh sweet sap (neera) of the...",
+      "category": "Tree Sap & Whole-Fruit Sugars",
+      "botanicalName": "Borassus flabellifer",
+      "originClimate": "Tropical Coastal Groves of South India & Southeast Asia",
+      "badge": "Ayurvedic Tonic",
+      "badgeType": "popular",
+      "views": "17.2k views",
+      "image": "/sweeteners/images/palm-jaggery.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Iron: 11mg",
+          "icon": "Shield"
+        },
+        {
+          "label": "GI: 38",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Alkaline Minerals",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 380,
+      "calories": 380
+    },
+    {
+      "id": "birch-xylitol",
+      "name": "Natural Birch Xylitol",
+      "score": 9.4,
+      "subtitle": "Naturally occurring 5-carbon polyol sustainably extracted from hardwood birch bark, posses...",
+      "category": "Tree Sap & Whole-Fruit Sugars",
+      "botanicalName": "Betula pendula",
+      "originClimate": "Boreal & Hardwood Forests of Northern Europe",
+      "badge": "Dental Enamel Safe",
+      "badgeType": "popular",
+      "views": "13.9k views",
+      "image": "/sweeteners/images/birch-xylitol.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 7",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Sugars: 0g",
+          "icon": "Shield"
+        },
+        {
+          "label": "Enamel Defense",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 240,
+      "calories": 240
+    },
+    {
+      "id": "monk-fruit",
+      "name": "Pure Monk Fruit Extract",
+      "score": 9.9,
+      "subtitle": "Clean, intense natural sweetener extracted from the dried melon of Siraitia grosvenorii, d...",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Siraitia grosvenorii",
+      "originClimate": "Subtropical Mountain Slopes of Guilin, Southern China",
+      "badge": "Zero Glycemic",
+      "badgeType": "popular",
+      "views": "13.7k views",
+      "image": "/sweeteners/images/monk-fruit.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 0",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Mogroside V",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "green-stevia",
+      "name": "Whole Green Stevia Leaf Powder",
+      "score": 9.5,
+      "subtitle": "Unrefined, 100% natural green powder made by simply drying and milling whole stevia leaves...",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Stevia rebaudiana",
+      "originClimate": "Semi-Arid Highlands of Paraguay & Brazil",
+      "badge": "Unrefined Whole Leaf",
+      "badgeType": "popular",
+      "views": "16.5k views",
+      "image": "/sweeteners/images/green-stevia.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 0",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Whole Herb",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "allulose",
+      "name": "Pure D-Allulose",
+      "score": 9.8,
+      "subtitle": "Revolutionary 'rare sugar' that possesses 70% of the sweetness of sucrose and identical mo...",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "D-Psicose",
+      "originClimate": "Naturally Occurring in Figs, Raisins & Maple Sap",
+      "badge": "Rare Sugar",
+      "badgeType": "popular",
+      "views": "15.1k views",
+      "image": "/sweeteners/images/allulose.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Net Cal: 0.4 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 0",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Bakes & Browns",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "erythritol",
+      "name": "Organic Fermented Erythritol",
+      "score": 9.2,
+      "subtitle": "Four-carbon sugar alcohol produced through natural yeast fermentation of plant starch, pro...",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Fermented Polyol",
+      "originClimate": "Bio-fermentation of Non-GMO Plant Sugars",
+      "badge": "Yeast Fermented",
+      "badgeType": "popular",
+      "views": "14.5k views",
+      "image": "/sweeteners/images/erythritol.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 0.2 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 0",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Plaque Safe",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 20,
+      "calories": 20
+    },
+    {
+      "id": "glycyrrhiza-licorice",
+      "name": "Licorice Root Sweetener (Sweet Root)",
+      "score": 9.4,
+      "subtitle": "Finely pulverized root of the Glycyrrhiza glabra legume, containing glycyrrhizin, an activ...",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Glycyrrhiza glabra",
+      "originClimate": "Mediterranean Basin, Middle East & Northern India",
+      "badge": "Mucosal Soother",
+      "badgeType": "popular",
+      "views": "15.3k views",
+      "image": "/sweeteners/images/glycyrrhiza-licorice.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 0",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Gastric Shield",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "blackstrap-molasses",
+      "name": "Organic Blackstrap Molasses",
+      "score": 9.8,
+      "subtitle": "The dense, dark, nutrient-concentrated syrup remaining after the third boiling and crystal...",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Saccharum officinarum",
+      "originClimate": "Tropical Sugarcane Regions of Caribbean & South Asia",
+      "badge": "Iron & Calcium Powerhouse",
+      "badgeType": "popular",
+      "views": "11.9k views",
+      "image": "/sweeteners/images/blackstrap-molasses.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Potassium: 1464mg",
+          "icon": "Heart"
+        },
+        {
+          "label": "Iron: 4.7mg",
+          "icon": "Shield"
+        },
+        {
+          "label": "Calcium: 205mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 290,
+      "calories": 290
+    },
+    {
+      "id": "yacon-syrup",
+      "name": "Andean Yacon Root Syrup",
+      "score": 9.9,
+      "subtitle": "Exquisite dark nectar extracted and gently evaporated from the crisp tuberous roots of the...",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Smallanthus sonchifolius",
+      "originClimate": "High Andean Mountain Valleys of Peru & Bolivia",
+      "badge": "Prebiotic FOS",
+      "badgeType": "popular",
+      "views": "10.8k views",
+      "image": "/sweeteners/images/yacon-syrup.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 25g (FOS)",
+          "icon": "Wheat"
+        },
+        {
+          "label": "GI: 1",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Microbiome Fuel",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 133,
+      "calories": 133
+    },
+    {
+      "id": "blue-agave",
+      "name": "Raw Blue Agave Nectar",
+      "score": 9.1,
+      "subtitle": "Smooth, golden nectar expressed from the core (piña) of the organic Weber blue agave plant...",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Agave tequilana",
+      "originClimate": "Volcanic Red Soil Highlands of Jalisco, Mexico",
+      "badge": "Cold Soluble",
+      "badgeType": "popular",
+      "views": "12.2k views",
+      "image": "/sweeteners/images/blue-agave.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 310 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "GI: 17",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Instant Solubility",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 310,
+      "calories": 310
+    },
+    {
+      "id": "brown-rice-syrup",
+      "name": "Organic Fermented Brown Rice Syrup",
+      "score": 9.3,
+      "subtitle": "Rich, amber syrup crafted by culturing whole cooked brown rice grains with all-natural bar...",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Oryza sativa",
+      "originClimate": "Temperate & Subtropical Rice Cultivation Belts",
+      "badge": "100% Fructose Free",
+      "badgeType": "popular",
+      "views": "18.0k views",
+      "image": "/sweeteners/images/brown-rice-syrup.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Fructose: 0%",
+          "icon": "Shield"
+        },
+        {
+          "label": "Maltose Complex",
+          "icon": "Zap"
+        },
+        {
+          "label": "Clean Athletic Fuel",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 316,
+      "calories": 316
+    },
+    {
+      "id": "barley-malt-syrup",
+      "name": "Sprouted Organic Barley Malt Syrup",
+      "score": 9.4,
+      "subtitle": "Thick, dark, unrefined grain sweetener produced by naturally sprouting (malting) whole bar...",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Hordeum vulgare",
+      "originClimate": "Temperate Cereal Growing Regions of Europe & North America",
+      "badge": "Sprouted Grain",
+      "badgeType": "popular",
+      "views": "12.0k views",
+      "image": "/sweeteners/images/barley-malt-syrup.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 4.2g",
+          "icon": "Zap"
+        },
+        {
+          "label": "B-Vitamins",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Sprouted Maltose",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 313,
+      "calories": 313
+    },
+    {
+      "id": "mishri",
+      "name": "Ayurvedic Thread Mishri (Rock Sugar)",
+      "score": 9.5,
+      "subtitle": "Traditional unrefined, non-bleached crystallized cane sugar slowly grown over genuine cott...",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Saccharum officinarum (Unrefined Crystallized)",
+      "originClimate": "Ancient Indian Ayurvedic Traditions",
+      "badge": "Ayurvedic Cooling",
+      "badgeType": "popular",
+      "views": "11.8k views",
+      "image": "/sweeteners/images/mishri.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Ayurvedic Sheeta",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Authentic Dhaga",
+          "icon": "Shield"
+        },
+        {
+          "label": "Digestive Anupana",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 385,
+      "calories": 385
     }
   ]
 }

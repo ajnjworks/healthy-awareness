@@ -29,7 +29,7 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
 
   return (
     <>
-      <section id="nutrition" className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-5 w-full flex flex-col justify-between">
+      <section id="nutrition" className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-5 w-full flex flex-col justify-between">
         {/* Header & View Full Link */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">

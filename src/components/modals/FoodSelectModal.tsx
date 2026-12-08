@@ -171,11 +171,11 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {filteredFoods.map((food) => {
+              {filteredFoods.map((food, idx) => {
                 const isSelected = currentFoodId === food.id;
                 return (
                   <button
-                    key={food.id}
+                    key={`${food.category || 'cat'}-${food.id}-${idx}`}
                     onClick={() => {
                       onSelect(food.id);
                       onClose();
@@ -186,20 +186,19 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
                         : 'bg-slate-50/50 dark:bg-slate-800/40 border-slate-200/80 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 hover:border-slate-300'
                     }`}
                   >
-                    <div className="w-12 h-12 rounded-xl overflow-hidden bg-white dark:bg-slate-700 shrink-0 border border-slate-100 dark:border-slate-700">
+                    <div className="w-12 h-12 rounded-xl overflow-hidden bg-white dark:bg-slate-700 shrink-0 border border-slate-100 dark:border-slate-700 p-1 flex items-center justify-center">
                       <img
                         src={food.image}
                         alt={food.name}
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src =
-                            'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=200&q=80';
+                          (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                         }}
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-contain"
                       />
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center justify-between gap-1">
-                        <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white truncate">
+                        <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white line-clamp-2 leading-snug">
                           {food.name}
                         </h4>
                         {isSelected && <Check className="w-4 h-4 text-emerald-600 shrink-0" />}

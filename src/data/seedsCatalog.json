@@ -47,8 +47,8 @@
       "storageTips": "Store airtight in a cool, dry place; refrigeration can extend freshness.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/seeds/images/chia-seeds.webp",
+        "hero": "/seeds/images/chia-seeds.webp"
       },
       "seo": {
         "title": "Chia Seeds nutrition, benefits and health information",
@@ -59,7 +59,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/chia-seeds.webp"
     },
     {
       "id": "seed-flax",
@@ -96,8 +97,8 @@
       "storageTips": "Store airtight; ground flax is best refrigerated.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/seeds/images/flax-seeds.webp",
+        "hero": "/seeds/images/flax-seeds.webp"
       },
       "seo": {
         "title": "Flax Seeds nutrition, benefits and health information",
@@ -108,7 +109,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/flax-seeds.webp"
     },
     {
       "id": "seed-sesame",
@@ -145,8 +147,8 @@
       "storageTips": "Store airtight away from heat; refrigerate for longer storage.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/seeds/images/sesame-seeds.webp",
+        "hero": "/seeds/images/sesame-seeds.webp"
       },
       "seo": {
         "title": "Sesame Seeds nutrition, benefits and health information",
@@ -157,7 +159,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/sesame-seeds.webp"
     },
     {
       "id": "seed-sunflower",
@@ -193,8 +196,8 @@
       "storageTips": "Store airtight; refrigerate for longer storage.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/seeds/images/sunflower-seeds.webp",
+        "hero": "/seeds/images/sunflower-seeds.webp"
       },
       "seo": {
         "title": "Sunflower Seeds nutrition, benefits and health information",
@@ -205,7 +208,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/sunflower-seeds.webp"
     },
     {
       "id": "seed-pumpkin",
@@ -240,8 +244,8 @@
       "storageTips": "Store airtight; refrigerate for longer storage.",
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/seeds/images/pumpkin-seeds.webp",
+        "hero": "/seeds/images/pumpkin-seeds.webp"
       },
       "seo": {
         "title": "Pumpkin Seeds nutrition, benefits and health information",
@@ -252,7 +256,995 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/pumpkin-seeds.webp"
+    },
+    {
+      "id": "seed-hemp",
+      "name": "Hemp Seeds",
+      "slug": "hemp-seeds",
+      "category": "Seeds",
+      "botanicalName": "Cannabis sativa",
+      "commonNames": [
+        "Hemp Hearts",
+        "Shelled Hemp Seeds"
+      ],
+      "description": "Shelled hemp hearts offering complete bioavailable plant protein (all 9 essential amino acids), gamma-linolenic acid (GLA), and vital minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw shelled hearts",
+        "calories_kcal": 553,
+        "carbohydrates_g": 8.7,
+        "fiber_g": 4.0,
+        "protein_g": 31.6,
+        "fat_g": 48.8,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 1200
+      },
+      "healthBenefits": [
+        "Delivers 31.6g of complete plant protein containing all 9 essential amino acids to support muscle synthesis.",
+        "Features the golden 3:1 ratio of omega-6 to omega-3 along with anti-inflammatory gamma-linolenic acid (GLA)."
+      ],
+      "cautions": [
+        "Store refrigerated or frozen once opened to protect delicate polyunsaturated fats from heat oxidation."
+      ],
+      "servingSuggestions": "Sprinkle over avocado toast, salads, warm grain bowls, or blend into creamy smoothies.",
+      "selectionTips": "Look for vacuum-sealed bags of raw shelled hemp hearts with a clean nutty aroma and cream-green hue.",
+      "storageTips": "Keep tightly sealed in an opaque container in the refrigerator or freezer.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/hemp-seeds.webp",
+        "hero": "/seeds/images/hemp-seeds.webp"
+      },
+      "seo": {
+        "title": "Hemp Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Hemp Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/hemp-seeds.webp"
+    },
+    {
+      "id": "seed-perilla",
+      "name": "Perilla Seeds",
+      "slug": "perilla-seeds",
+      "category": "Seeds",
+      "botanicalName": "Perilla frutescens",
+      "commonNames": [
+        "Bhanjira",
+        "Deulkkae",
+        "Wild Sesame"
+      ],
+      "description": "Perilla seeds contain up to 60% alpha-linolenic acid (ALA) in their lipid profile alongside rosmarinic acid for profound respiratory and joint comfort.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 535,
+        "carbohydrates_g": 20.0,
+        "fiber_g": 18.0,
+        "protein_g": 22.0,
+        "fat_g": 43.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 480
+      },
+      "healthBenefits": [
+        "World's richest plant seed source of alpha-linolenic acid (ALA) to protect heart rhythm and arterial flexibility.",
+        "Supplies natural rosmarinic acid, a potent bioflavonoid that calms allergic airway responses."
+      ],
+      "cautions": [
+        "Store in an airtight container away from direct sunlight to preserve delicate omega-3 bonds."
+      ],
+      "servingSuggestions": "Lightly toast and grind into Korean deulkkaegaru powder for soups, noodle dishes, or curries.",
+      "selectionTips": "Choose plump, grayish-brown whole seeds with a pleasant earthy, slightly minty fragrance.",
+      "storageTips": "Refrigerate in a sealed glass jar once opened.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/perilla-seeds.webp",
+        "hero": "/seeds/images/perilla-seeds.webp"
+      },
+      "seo": {
+        "title": "Perilla Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Perilla Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/perilla-seeds.webp"
+    },
+    {
+      "id": "seed-watermelon",
+      "name": "Watermelon Seeds",
+      "slug": "watermelon-seeds",
+      "category": "Seeds",
+      "botanicalName": "Citrullus lanatus",
+      "commonNames": [
+        "Tarbuj Magaz",
+        "Watermelon Kernels"
+      ],
+      "description": "Dehulled watermelon seed kernels (Magaz) revered in traditional Indian culinary and Ayurvedic nutrition for clean plant protein and essential minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried kernels",
+        "calories_kcal": 557,
+        "carbohydrates_g": 15.3,
+        "fiber_g": 5.0,
+        "protein_g": 28.3,
+        "fat_g": 47.4,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 648
+      },
+      "healthBenefits": [
+        "Supplies over 28g of easily digestible plant protein and L-arginine to promote nitric oxide vascular dilation.",
+        "Rich in bioavailable elemental zinc (10.2mg/100g) and magnesium to strengthen immune defense and reproductive vitality."
+      ],
+      "cautions": [
+        "Consume shelled/dehulled white kernels; unshelled black outer seeds should be sprouted or roasted to aid digestion."
+      ],
+      "servingSuggestions": "Roast lightly with sea salt and black pepper for a satisfying high-protein desk snack., Grind into traditional Indian Magaz paste for royal gravies, korma, and festive sweets., Blend into seed butter or mix with pumpkin seeds and sunflower seeds in trail mixes.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/watermelon-seeds.webp",
+        "hero": "/seeds/images/watermelon-seeds.webp"
+      },
+      "seo": {
+        "title": "Watermelon Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Watermelon Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/watermelon-seeds.webp"
+    },
+    {
+      "id": "seed-muskmelon",
+      "name": "Muskmelon Seeds",
+      "slug": "muskmelon-seeds",
+      "category": "Seeds",
+      "botanicalName": "Cucumis melo",
+      "commonNames": [
+        "Kharbuja Magaz",
+        "Cantaloupe Seeds"
+      ],
+      "description": "Sun-dried and hulled muskmelon seeds, a prized Char Magaz ingredient celebrated for cellular hydration, digestive soothe, and cardiovascular tone.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried kernels",
+        "calories_kcal": 530,
+        "carbohydrates_g": 18.0,
+        "fiber_g": 7.0,
+        "protein_g": 24.5,
+        "fat_g": 42.0,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 580
+      },
+      "healthBenefits": [
+        "Traditional cooling seed that pacifies excess internal heat (Pitta) and promotes comfortable digestion.",
+        "Provides vital carotenoids (lutein, zeaxanthin) and vitamin A precursors that nourish retinal photoreceptors."
+      ],
+      "cautions": [
+        "Ensure kernels are properly dried to prevent fungal or moisture spoilage."
+      ],
+      "servingSuggestions": "Roast with a pinch of rock salt and cumin powder for a light crispy digestive snack., Incorporate into traditional Thandai and festive milk drinks for cooling rejuvenation., Toss over breakfast porridge, smoothie bowls, or fruit salads.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/muskmelon-seeds.webp",
+        "hero": "/seeds/images/muskmelon-seeds.webp"
+      },
+      "seo": {
+        "title": "Muskmelon Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Muskmelon Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/muskmelon-seeds.webp"
+    },
+    {
+      "id": "seed-cucumber",
+      "name": "Cucumber Seeds",
+      "slug": "cucumber-seeds",
+      "category": "Seeds",
+      "botanicalName": "Cucumis sativus",
+      "commonNames": [
+        "Khira Magaz",
+        "Cucumber Kernels"
+      ],
+      "description": "Dehulled cucumber seeds prized in Ayurvedic formulations for their deeply hydrating, urinary tract soothing, and skin-rejuvenating properties.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried kernels",
+        "calories_kcal": 525,
+        "carbohydrates_g": 16.5,
+        "fiber_g": 6.8,
+        "protein_g": 25.0,
+        "fat_g": 43.5,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 2.5,
+        "potassium_mg": 540
+      },
+      "healthBenefits": [
+        "Rich in bioavailable organic silica and sulfur that promote lustrous hair, strong nails, and supple connective tissue.",
+        "Acts as a natural diuretic and gentle coolant, supporting kidney filtration and fluid balance."
+      ],
+      "cautions": [
+        "Store in an airtight jar away from humidity to prevent moisture clumping."
+      ],
+      "servingSuggestions": "Roast lightly with sea salt for a refreshing, delicate nutty crunch., Grind with melon seeds and poppy seeds to form authentic Char Magaz gravy pastes., Sprinkle raw over fresh summer cucumber salads and chilled gazpacho.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/cucumber-seeds.webp",
+        "hero": "/seeds/images/cucumber-seeds.webp"
+      },
+      "seo": {
+        "title": "Cucumber Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Cucumber Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/cucumber-seeds.webp"
+    },
+    {
+      "id": "seed-apricot-kernel",
+      "name": "Sweet Apricot Kernels",
+      "slug": "apricot-kernels",
+      "category": "Seeds",
+      "botanicalName": "Prunus armeniaca",
+      "commonNames": [
+        "Sweet Khumani Giri",
+        "Edible Apricot Seeds"
+      ],
+      "description": "Sweet edible apricot kernels from Himalayan orchards; nutritious inner seeds offering almond-like flavor, protein, and heart-healthy monounsaturated fats.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw sweet kernels",
+        "calories_kcal": 604,
+        "carbohydrates_g": 13.0,
+        "fiber_g": 8.0,
+        "protein_g": 25.0,
+        "fat_g": 54.0,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 599
+      },
+      "healthBenefits": [
+        "Dense in oleic monounsaturated fats that foster balanced blood lipid levels and arterial flexibility.",
+        "Supplies trace magnesium, iron, and vitamin E isomers to protect respiratory pathways and cellular membranes."
+      ],
+      "cautions": [
+        "Ensure you choose certified sweet culinary kernels; bitter apricot kernels must be regulated due to natural amygdalin."
+      ],
+      "servingSuggestions": "Enjoy like almonds: raw or lightly dry roasted in measured portions., Chop and fold into morning muesli, oatmeal, or whole-grain breakfast bowls., Grind finely into marzipan-style almond pastry dough or crusts.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/apricot-kernels.webp",
+        "hero": "/seeds/images/apricot-kernels.webp"
+      },
+      "seo": {
+        "title": "Sweet Apricot Kernels nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Sweet Apricot Kernels.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/apricot-kernels.webp"
+    },
+    {
+      "id": "seed-basil",
+      "name": "Sweet Basil Seeds",
+      "slug": "basil-seeds",
+      "category": "Seeds",
+      "botanicalName": "Ocimum basilicum",
+      "commonNames": [
+        "Sabja",
+        "Tukmaria",
+        "Falooda Seeds"
+      ],
+      "description": "Tiny jet-black seeds that swell into translucent gelatinous spheres upon soaking, providing dense soluble fiber, cooling relief, and digestive comfort.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dry seeds",
+        "calories_kcal": 442,
+        "carbohydrates_g": 42.0,
+        "fiber_g": 40.0,
+        "protein_g": 14.8,
+        "fat_g": 13.8,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 1.2,
+        "potassium_mg": 450
+      },
+      "healthBenefits": [
+        "Supplies over 40% soluble prebiotic fiber that expands in the stomach to promote prolonged satiety and smooth elimination.",
+        "Ayurvedic cooling remedy that soothes acidity, heartburn, and excessive internal metabolic heat."
+      ],
+      "cautions": [
+        "Always soak in water for at least 10–15 minutes before consumption; never swallow dry seeds directly."
+      ],
+      "servingSuggestions": "Soak 1 teaspoon in 1 cup of water for 15 minutes until plump, translucent pearls form., Add soaked seeds to fresh lemonade, rose milk, coconut water, or herbal iced tea., Stir into fruit yogurts, puddings, or breakfast chia-sabja parfaits.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/basil-seeds.webp",
+        "hero": "/seeds/images/basil-seeds.webp"
+      },
+      "seo": {
+        "title": "Sweet Basil Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Sweet Basil Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/basil-seeds.webp"
+    },
+    {
+      "id": "seed-garden-cress",
+      "name": "Garden Cress Seeds",
+      "slug": "garden-cress-seeds",
+      "category": "Seeds",
+      "botanicalName": "Lepidium sativum",
+      "commonNames": [
+        "Halim",
+        "Aliv",
+        "Aselio"
+      ],
+      "description": "Small reddish-brown seeds celebrated in Ayurveda as Halim or Aliv, renowned as one of nature's most concentrated natural iron reservoirs.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 454,
+        "carbohydrates_g": 33.0,
+        "fiber_g": 8.0,
+        "protein_g": 25.0,
+        "fat_g": 24.0,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 69.0,
+        "potassium_mg": 606
+      },
+      "healthBenefits": [
+        "Extraordinary botanical iron content (up to 100mg/100g) and folic acid to support hemoglobin and combat fatigue.",
+        "Cherished in traditional postpartum care (Aliv laddus) for stimulating lactation and rebuilding physical vitality."
+      ],
+      "cautions": [
+        "Pregnant women should avoid consuming garden cress seeds due to mild uterine stimulating properties."
+      ],
+      "servingSuggestions": "Soak 1 teaspoon in fresh lemon water for 30 minutes to maximize non-heme iron bioavailability., Roll with freshly grated coconut, jaggery, and ghee into traditional Halim laddus., Stir into warm spiced milk with turmeric and almonds before bed.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/garden-cress-seeds.webp",
+        "hero": "/seeds/images/garden-cress-seeds.webp"
+      },
+      "seo": {
+        "title": "Garden Cress Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Garden Cress Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/garden-cress-seeds.webp"
+    },
+    {
+      "id": "seed-kalonji",
+      "name": "Black Seed",
+      "slug": "kalonji",
+      "category": "Seeds",
+      "botanicalName": "Nigella sativa",
+      "commonNames": [
+        "Kalonji",
+        "Black Cumin",
+        "Nigella"
+      ],
+      "description": "Matte-black triangular seeds revered across traditional Arabic, Mediterranean, and Ayurvedic medicine for immunomodulatory and cellular protection.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 375,
+        "carbohydrates_g": 44.0,
+        "fiber_g": 10.5,
+        "protein_g": 17.8,
+        "fat_g": 22.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 560
+      },
+      "healthBenefits": [
+        "Dense in active thymoquinone, a potent natural antioxidant that modulates immune pathways and cellular defense.",
+        "Supports healthy bronchial respiration, balanced blood glucose metabolism, and gastrointestinal harmony."
+      ],
+      "cautions": [
+        "Potent culinary seed; best consumed in small measured pinches rather than large tablespoon portions."
+      ],
+      "servingSuggestions": "Crush a pinch (1/4 tsp) with raw honey and warm water first thing in the morning., Sprinkle over naan, sourdough bread, and savoury baked crackers for an aromatic onion-peppery crust., Temper in warm oil with mustard seeds for pickles, curries, and lentil tadka.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/kalonji.webp",
+        "hero": "/seeds/images/kalonji.webp"
+      },
+      "seo": {
+        "title": "Black Seed nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Black Seed.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/kalonji.webp"
+    },
+    {
+      "id": "seed-poppy",
+      "name": "Poppy Seeds",
+      "slug": "poppy-seeds",
+      "category": "Seeds",
+      "botanicalName": "Papaver somniferum",
+      "commonNames": [
+        "Khus Khus",
+        "Khas Khas",
+        "White Poppy Seeds"
+      ],
+      "description": "Tiny ivory-white or slate-blue kidney-shaped seeds packed with dietary calcium, oleic lipids, and calming minerals that soothe the nervous system.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 525,
+        "carbohydrates_g": 28.1,
+        "fiber_g": 19.5,
+        "protein_g": 18.0,
+        "fat_g": 41.6,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 1.0,
+        "potassium_mg": 719
+      },
+      "healthBenefits": [
+        "Contains an astonishing 1,438mg of calcium per 100g (over 100% DV), reinforcing bone density and dental enamel.",
+        "Traditional sedative and calming tonic: rich in magnesium and oleic fatty acids that calm neurotransmitter activity."
+      ],
+      "cautions": [
+        "Culinary non-narcotic seeds; store in an airtight container in a cool spot to prevent natural oils from turning rancid."
+      ],
+      "servingSuggestions": "Soak in warm milk and grind into a silky paste for evening restorative sleep tonics., Use ground poppy seed paste (Posto) to thicken authentic Bengali gravies and curries., Sprinkle over lemon muffins, artisan rolls, and whole-grain breads.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/poppy-seeds.webp",
+        "hero": "/seeds/images/poppy-seeds.webp"
+      },
+      "seo": {
+        "title": "Poppy Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Poppy Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/poppy-seeds.webp"
+    },
+    {
+      "id": "seed-lotus",
+      "name": "Lotus Seeds",
+      "slug": "lotus-seeds",
+      "category": "Seeds",
+      "botanicalName": "Nelumbo nucifera",
+      "commonNames": [
+        "Phool Makhana",
+        "Fox Nuts",
+        "Gorgon Nut"
+      ],
+      "description": "Puffed lotus seed kernels (Phool Makhana) packed with kaempferol flavonoid antioxidants, slow-burning complex carbs, and essential minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried/puffed kernels",
+        "calories_kcal": 347,
+        "carbohydrates_g": 64.5,
+        "fiber_g": 14.5,
+        "protein_g": 14.5,
+        "fat_g": 1.9,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 500
+      },
+      "healthBenefits": [
+        "Low glycemic index and very low in sodium, making it ideal for diabetic and hypertensive nutrition.",
+        "Supplies natural kaempferol flavonoid antioxidants, which combat chronic inflammation and cellular aging."
+      ],
+      "cautions": [
+        "Very moisture-absorbent; keep sealed in airtight canisters to preserve crispy crunch."
+      ],
+      "servingSuggestions": "Roast in 1/2 tsp ghee with turmeric, black pepper, and pink salt for the ultimate crunchy healthy snack., Simmer in milk with crushed cardamom and saffron to make celebratory Makhana Kheer., Grind roasted seeds into high-protein gluten-free flour for flatbreads.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/lotus-seeds.webp",
+        "hero": "/seeds/images/lotus-seeds.webp"
+      },
+      "seo": {
+        "title": "Lotus Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Lotus Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/lotus-seeds.webp"
+    },
+    {
+      "id": "seed-black-sesame",
+      "name": "Black Sesame Seeds",
+      "slug": "black-sesame-seeds",
+      "category": "Seeds",
+      "botanicalName": "Sesamum indicum",
+      "commonNames": [
+        "Kala Til",
+        "Kurogoma"
+      ],
+      "description": "Unpolished dark sesame seeds revered in Traditional Chinese Medicine and Ayurveda for tonifying kidney essence (Jing), hair luster, and bone density.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 573,
+        "carbohydrates_g": 23.4,
+        "fiber_g": 11.8,
+        "protein_g": 17.7,
+        "fat_g": 49.7,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 468
+      },
+      "healthBenefits": [
+        "Contains 60% more calcium than hulled white sesame seeds, providing structural support for bones and teeth.",
+        "Dark outer hull is rich in natural melanin pigments and sesamolin that promote healthy hair pigmentation and cellular longevity."
+      ],
+      "cautions": [
+        "Chew thoroughly or grind lightly to break the fibrous outer seed coat for complete nutrient absorption."
+      ],
+      "servingSuggestions": "Toast lightly and crush into traditional Japanese Gomasio seasoning with sea salt., Blend with warm jaggery to make traditional mineral-rich Til Ladoos during winter., Sprinkle over steamed greens, brown rice, poke bowls, and avocado toast.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/black-sesame-seeds.webp",
+        "hero": "/seeds/images/black-sesame-seeds.webp"
+      },
+      "seo": {
+        "title": "Black Sesame Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Black Sesame Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/black-sesame-seeds.webp"
+    },
+    {
+      "id": "seed-alfalfa",
+      "name": "Alfalfa Seeds",
+      "slug": "alfalfa-seeds",
+      "category": "Seeds",
+      "botanicalName": "Medicago sativa",
+      "commonNames": [
+        "Lucerne Seeds",
+        "Sprouting Alfalfa"
+      ],
+      "description": "Known as the 'Father of All Foods', whole alfalfa sprouting seeds transform into living enzymes, chlorophyll, and dense micronutrient micro-shoots.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dry sprouting seeds",
+        "calories_kcal": 385,
+        "carbohydrates_g": 39.0,
+        "fiber_g": 25.0,
+        "protein_g": 35.0,
+        "fat_g": 2.6,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 8.2,
+        "potassium_mg": 790
+      },
+      "healthBenefits": [
+        "Plant saponins bind tightly to intestinal cholesterol and bile acids, aiding natural lipid balance.",
+        "Once sprouted, releases rich chlorophyll, vitamin K, and living antioxidant enzymes that support cellular alkalinity."
+      ],
+      "cautions": [
+        "Individuals with systemic lupus erythematosus should consult their physician before consuming large amounts of alfalfa."
+      ],
+      "servingSuggestions": "Sprout in a glass jar over 4 to 6 days until crisp green micro-greens emerge., Pile fresh crisp sprouts generously into avocado sandwiches, wraps, and salads., Blend sprouted shoots into green vitality juices.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/alfalfa-seeds.webp",
+        "hero": "/seeds/images/alfalfa-seeds.webp"
+      },
+      "seo": {
+        "title": "Alfalfa Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Alfalfa Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/alfalfa-seeds.webp"
+    },
+    {
+      "id": "seed-quinoa",
+      "name": "Quinoa Seeds",
+      "slug": "quinoa-seeds",
+      "category": "Seeds",
+      "botanicalName": "Chenopodium quinoa",
+      "commonNames": [
+        "Golden Quinoa",
+        "Inca Gold"
+      ],
+      "description": "Ancient Andean pseudocereal seed celebrated worldwide as a complete plant protein, naturally gluten-free and packed with fiber and flavonoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw dry seeds",
+        "calories_kcal": 368,
+        "carbohydrates_g": 64.2,
+        "fiber_g": 7.0,
+        "protein_g": 14.1,
+        "fat_g": 6.1,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 563
+      },
+      "healthBenefits": [
+        "Complete botanical protein containing optimal ratios of all 9 essential amino acids including lysine and methionine.",
+        "Rich in quercetin and kaempferol flavonoids, providing anti-inflammatory and cellular antioxidant protection."
+      ],
+      "cautions": [
+        "Rinse thoroughly in a fine-mesh strainer before cooking to remove bitter natural surface saponins."
+      ],
+      "servingSuggestions": "Simmer 1 part rinsed quinoa in 2 parts water or broth for 15 minutes until light and fluffy., Toss with diced cucumbers, cherry tomatoes, herbs, and lemon vinaigrette for a refreshing Mediterranean salad., Use as a high-protein nutrient-dense substitute for white rice.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/quinoa-seeds.webp",
+        "hero": "/seeds/images/quinoa-seeds.webp"
+      },
+      "seo": {
+        "title": "Quinoa Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Quinoa Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/quinoa-seeds.webp"
+    },
+    {
+      "id": "seed-amaranth",
+      "name": "Amaranth Seeds",
+      "slug": "amaranth-seeds",
+      "category": "Seeds",
+      "botanicalName": "Amaranthus cruentus",
+      "commonNames": [
+        "Rajgira",
+        "Ramdana",
+        "Amaranth Grain"
+      ],
+      "description": "Ancient sacred Aztec and Indian fasting seed (Rajgira) brimming with protein, exceptional lysine, squalene, and dense bone minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 371,
+        "carbohydrates_g": 65.3,
+        "fiber_g": 6.7,
+        "protein_g": 13.6,
+        "fat_g": 7.0,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 4.2,
+        "potassium_mg": 508
+      },
+      "healthBenefits": [
+        "High in lysine, an essential amino acid often lacking in true grains, supporting collagen and muscle synthesis.",
+        "Rich in squalene and tocotrienols, specialized antioxidants that nourish skin elasticity and cardiovascular tone."
+      ],
+      "cautions": [
+        "Cook thoroughly or pop in a dry pan; raw unprocessed amaranth contains mild antinutrients that heat neutralizes."
+      ],
+      "servingSuggestions": "Pop in a super-hot dry skillet to create tiny white puffed seeds for breakfast cereal or Rajgira laddoos., Simmer in water (1:3 ratio) into a comforting, creamy porridge topped with honey and nuts., Combine puffed amaranth with jaggery and almonds for traditional nutrient-dense energy snacks.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/amaranth-seeds.webp",
+        "hero": "/seeds/images/amaranth-seeds.webp"
+      },
+      "seo": {
+        "title": "Amaranth Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Amaranth Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/amaranth-seeds.webp"
+    },
+    {
+      "id": "seed-pomegranate",
+      "name": "Dried Pomegranate Seeds",
+      "slug": "pomegranate-seeds",
+      "category": "Seeds",
+      "botanicalName": "Punica granatum",
+      "commonNames": [
+        "Anardana",
+        "Dried Arils"
+      ],
+      "description": "Sun-dried wild pomegranate seed arils (Anardana) celebrated for their tangy flavor, punicic acid, and powerful digestive enzyme stimulation.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried seeds/arils",
+        "calories_kcal": 310,
+        "carbohydrates_g": 68.0,
+        "fiber_g": 12.0,
+        "protein_g": 5.0,
+        "fat_g": 4.5,
+        "sugars_g": 52.0,
+        "vitaminC_mg": 10.0,
+        "potassium_mg": 480
+      },
+      "healthBenefits": [
+        "Source of punicic acid, a rare conjugated linolenic acid (omega-5) that supports metabolic health and fat metabolism.",
+        "Dense in punicalagins and tannins that stimulate salivary enzymes, bile secretion, and smooth digestive transit."
+      ],
+      "cautions": [
+        "Naturally tart and firm; coarse grinding or light soaking is best for culinary use."
+      ],
+      "servingSuggestions": "Coarsely grind and add to chickpea curries (Chole) and spice blends for authentic tangy depth., Sprinkle whole dried arils over Middle Eastern grain salads and roasted cauliflower., Simmer with tamarind and dates for an antioxidant-rich digestive chutney.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/pomegranate-seeds.webp",
+        "hero": "/seeds/images/pomegranate-seeds.webp"
+      },
+      "seo": {
+        "title": "Dried Pomegranate Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Dried Pomegranate Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/pomegranate-seeds.webp"
+    },
+    {
+      "id": "seed-fenugreek",
+      "name": "Fenugreek Seeds",
+      "slug": "fenugreek-seeds",
+      "category": "Seeds",
+      "botanicalName": "Trigonella foenum-graecum",
+      "commonNames": [
+        "Methi Seeds",
+        "Greek Hay"
+      ],
+      "description": "Golden-amber rhombic seeds celebrated across traditional medicine for stabilizing glycemic response, lowering cholesterol, and supporting digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 323,
+        "carbohydrates_g": 58.4,
+        "fiber_g": 24.6,
+        "protein_g": 23.0,
+        "fat_g": 6.4,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 770
+      },
+      "healthBenefits": [
+        "Dense in galactomannan soluble fiber that slows carbohydrate absorption, blunting postprandial blood glucose spikes.",
+        "Supplies 4-hydroxyisoleucine, a unique amino acid that supports healthy pancreatic insulin secretion."
+      ],
+      "cautions": [
+        "Bitter taste is natural; soaking overnight dramatically softens the seeds and sweetens their profile."
+      ],
+      "servingSuggestions": "Soak 1 teaspoon in water overnight; drink the water and chew the softened seeds in the morning., Sprout seeds over 3 days to eliminate bitterness and enjoy as a crunchy salad superfood., Temper in hot oil with mustard and cumin to release warm maple-nut aroma in curries.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/fenugreek-seeds.webp",
+        "hero": "/seeds/images/fenugreek-seeds.webp"
+      },
+      "seo": {
+        "title": "Fenugreek Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Fenugreek Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/fenugreek-seeds.webp"
+    },
+    {
+      "id": "seed-mustard",
+      "name": "Brown Mustard Seeds",
+      "slug": "mustard-seeds",
+      "category": "Seeds",
+      "botanicalName": "Brassica juncea",
+      "commonNames": [
+        "Rai",
+        "Indian Mustard Seeds"
+      ],
+      "description": "Tiny round reddish-brown seeds that pop with pungent nutty flavor when tempered, providing sulfurous glucosinolates and cellular defense.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw seeds",
+        "calories_kcal": 508,
+        "carbohydrates_g": 28.1,
+        "fiber_g": 12.2,
+        "protein_g": 26.1,
+        "fat_g": 36.2,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 7.1,
+        "potassium_mg": 738
+      },
+      "healthBenefits": [
+        "High concentration of dietary selenium (over 300% DV) and magnesium, crucial for thyroid function and cellular defense.",
+        "Supplies sinigrin and myrosinase enzymes that convert into allyl isothiocyanates, stimulating sluggish digestion."
+      ],
+      "cautions": [
+        "Always crack or temper in hot oil before consuming to activate beneficial bioflavonoids and avoid bitter astringency."
+      ],
+      "servingSuggestions": "Pop in hot oil or ghee with curry leaves for the classic South Indian tadka seasoning., Coarsely grind with vinegar, turmeric, and sea salt to make homemade artisanal whole-grain mustard., Sprout seeds for zesty, peppery micro-greens on sandwiches and salads.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/mustard-seeds.webp",
+        "hero": "/seeds/images/mustard-seeds.webp"
+      },
+      "seo": {
+        "title": "Brown Mustard Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Brown Mustard Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/mustard-seeds.webp"
+    },
+    {
+      "id": "seed-fennel",
+      "name": "Fennel Seeds",
+      "slug": "fennel-seeds",
+      "category": "Seeds",
+      "botanicalName": "Foeniculum vulgare",
+      "commonNames": [
+        "Saunf",
+        "Sweet Fennel Seeds"
+      ],
+      "description": "Aromatic pale green seeds with a sweet licorice fragrance, celebrated worldwide as an after-meal digestive, breath freshener, and gut relaxant.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried seeds",
+        "calories_kcal": 345,
+        "carbohydrates_g": 52.3,
+        "fiber_g": 39.8,
+        "protein_g": 15.8,
+        "fat_g": 14.9,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 1694
+      },
+      "healthBenefits": [
+        "Rich in essential anethole and fenchone oils that relax smooth gastrointestinal muscles to relieve bloating and gas.",
+        "Supplies an impressive 1,694mg of potassium per 100g, supporting fluid balance and cardiovascular tone."
+      ],
+      "cautions": [
+        "Store in an airtight jar in a dark spot to prevent aromatic volatile oils from evaporating."
+      ],
+      "servingSuggestions": "Chew 1/2 teaspoon of raw or lightly roasted seeds after meals for refreshing breath and smooth digestion., Steep 1 teaspoon in boiling water for 5 minutes to brew a calming digestive herbal tea., Add to whole-grain rye breads, curries, and tomato pasta sauces for sweet anise warmth.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/fennel-seeds.webp",
+        "hero": "/seeds/images/fennel-seeds.webp"
+      },
+      "seo": {
+        "title": "Fennel Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Fennel Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/fennel-seeds.webp"
+    },
+    {
+      "id": "seed-coriander",
+      "name": "Coriander Seeds",
+      "slug": "coriander-seeds",
+      "category": "Seeds",
+      "botanicalName": "Coriandrum sativum",
+      "commonNames": [
+        "Dhania",
+        "Cilantro Seeds"
+      ],
+      "description": "Globular golden-brown ribbed seeds releasing warm citrus-sage aroma, celebrated in holistic traditions for supporting healthy lipid balance and digestive fire.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried seeds",
+        "calories_kcal": 298,
+        "carbohydrates_g": 55.0,
+        "fiber_g": 41.9,
+        "protein_g": 12.4,
+        "fat_g": 17.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 1267
+      },
+      "healthBenefits": [
+        "Contains active linalool, geraniol, and alpha-pinene which foster healthy lipid metabolism and cholesterol breakdown.",
+        "Supplies extraordinary soluble fiber (41.9g/100g) and trace minerals that soothe gut lining and assist kidney filtration."
+      ],
+      "cautions": [
+        "Toast lightly before grinding to volatilize rich essential oils and enhance digestibility."
+      ],
+      "servingSuggestions": "Soak 1 teaspoon of crushed seeds in water overnight; strain and drink in the morning (Dhania water)., Lightly dry roast and freshly grind into homemade garam masala and curry powders., Crush coarsely and rub over roasted vegetables, roasted potatoes, and grain pilafs.",
+      "selectionTips": "Choose clean, dry seeds free of moisture.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/coriander-seeds.webp",
+        "hero": "/seeds/images/coriander-seeds.webp"
+      },
+      "seo": {
+        "title": "Coriander Seeds nutrition, benefits and health information",
+        "description": "Nutrition, benefits, serving ideas, selection and storage information for Coriander Seeds.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/seeds/images/coriander-seeds.webp"
     }
   ]
 }

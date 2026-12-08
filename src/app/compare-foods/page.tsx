@@ -277,7 +277,7 @@ function CompareFoodsContent() {
   }, [allFoods, foodA.id, foodB.id]);
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Top Navbar */}
       <Navbar
         darkMode={darkMode}
@@ -347,7 +347,7 @@ function CompareFoodsContent() {
         {/* 2. HEAD-TO-HEAD FOOD COMPARISON SELECTOR */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Head-to-Head Cards (8 Cols) */}
-          <div className="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-100 dark:border-slate-800 shadow-xs relative">
+          <div className="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm relative">
             {/* Top Grid: Food A vs Food B Main Cards */}
             <div className="relative grid grid-cols-1 sm:grid-cols-2 gap-6 pb-6 border-b border-slate-100 dark:border-slate-800/80">
               {/* VS Badge & Swap Button in Center */}
@@ -497,7 +497,7 @@ function CompareFoodsContent() {
           </div>
 
           {/* Quick View & Share Sidebar (4 Cols) */}
-          <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+          <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
             <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
               Comparison Navigation
             </h3>
@@ -564,7 +564,7 @@ function CompareFoodsContent() {
         {/* 3. NUTRITIONAL COMPARISON DUAL BAR CHART SECTION */}
         <div id="nutritional-comparison" className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start scroll-mt-24">
           {/* Dual Bar Charts (8 Cols) */}
-          <div className="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-100 dark:border-slate-800 shadow-xs space-y-5">
+          <div className="lg:col-span-8 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
               <div>
                 <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
@@ -758,7 +758,7 @@ function CompareFoodsContent() {
         </div>
 
         {/* 5. RECOMMENDATION & OPTIMAL TIMING */}
-        <div id="recommendation" className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-100 dark:border-slate-800 shadow-xs grid grid-cols-1 md:grid-cols-12 gap-6 items-center scroll-mt-24">
+        <div id="recommendation" className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-6 items-center scroll-mt-24">
           <div className="md:col-span-8 flex items-start gap-4 border-l-4 border-emerald-600 pl-4">
             <div className="p-2.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 shrink-0">
               <Sparkles className="w-5 h-5" />
@@ -804,12 +804,12 @@ function CompareFoodsContent() {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
-            {relatedFoods.map((item) => (
+            {relatedFoods.map((item, idx) => (
               <div
-                key={item.id}
+                key={`${item.category || 'rel'}-${item.id}-${idx}`}
                 onClick={() => updateComparison(foodAId, item.id)}
                 title={`Compare ${foodA.name} with ${item.name}`}
-                className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center space-y-3 cursor-pointer relative"
+                className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center space-y-3 cursor-pointer relative"
               >
                 <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-[10px] font-black border border-emerald-200 dark:border-emerald-800">
                   ⭐ {item.rating}
@@ -870,7 +870,7 @@ export default function CompareFoodsPage() {
   return (
     <Suspense
       fallback={
-        <div className="min-h-screen flex items-center justify-center bg-slate-50 dark:bg-slate-950">
+        <div className="min-h-screen flex items-center justify-center bg-[#eef2f6] dark:bg-slate-950">
           <div className="text-sm font-bold text-slate-600 dark:text-slate-300 animate-pulse">
             Loading food comparison...
           </div>

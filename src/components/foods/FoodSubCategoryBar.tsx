@@ -5,6 +5,12 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight } from 'lucide-react';
 import { FRUIT_SUB_CATEGORIES, FruitSubCategory } from '../../data/fruitsData';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const withBasePath = (src: string) =>
+  BASE_PATH && src && src.startsWith('/') && !src.startsWith(`${BASE_PATH}/`)
+    ? `${BASE_PATH}${src}`
+    : src;
+
 interface FoodSubCategoryBarProps {
   selectedSubCat: string;
   onSelectSubCat: (subCatId: string) => void;
@@ -68,7 +74,7 @@ export const FoodSubCategoryBar: React.FC<FoodSubCategoryBarProps> = ({
             >
               <div className="w-6 h-6 rounded-full overflow-hidden shrink-0 border border-slate-100 dark:border-slate-800">
                 <img
-                  src={cat.image}
+                  src={withBasePath(cat.image)}
                   alt=""
                   aria-hidden="true"
                   onError={(e) => {

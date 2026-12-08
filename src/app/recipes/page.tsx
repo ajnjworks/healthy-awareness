@@ -10,6 +10,13 @@ import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
 import { InfiniteScrollSentinel } from '../../components/foods/InfiniteScrollSentinel';
+import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
+
+const RECIPE_SORT_OPTIONS: SortOption[] = [
+  { value: 'Newest First', label: 'Newest First' },
+  { value: 'Fastest Prep', label: 'Fastest Prep' },
+  { value: 'Popular', label: 'Most Popular' },
+];
 import { useInfiniteScroll } from '../../utils/useInfiniteScroll';
 import {
   Search,
@@ -66,7 +73,7 @@ export default function RecipesPage() {
   const [newsletterEmail, setNewsletterEmail] = useState('');
   const [newsletterSuccess, setNewsletterSuccess] = useState(false);
 
-  
+
   const toggleFavorite = (id: string, e: React.MouseEvent) => {
     e.stopPropagation();
     setFavorites((prev) =>
@@ -134,7 +141,7 @@ export default function RecipesPage() {
   const popularTop5 = recipesRaw.slice(0, 5);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -142,7 +149,7 @@ export default function RecipesPage() {
         onNavClick={(item) => setActiveNav(item)}
       />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Healthy Recipes' }]} />
 
@@ -204,11 +211,10 @@ export default function RecipesPage() {
                 <button
                   key={cat.id}
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
-                    isActive
+                  className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer ${isActive
                       ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/20'
                       : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800'
-                  }`}
+                    }`}
                 >
                   {cat.icon}
                   <span>{cat.label}</span>
@@ -218,17 +224,14 @@ export default function RecipesPage() {
           </div>
 
           {/* Sort Dropdown */}
-          <div className="relative shrink-0">
-            <select
+          <div className="shrink-0">
+            <SortDropdown
               value={sortOrder}
-              onChange={(e) => setSortOrder(e.target.value)}
-              className="appearance-none bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2 pl-4 pr-9 rounded-full shadow-xs focus:outline-none cursor-pointer"
-            >
-              <option value="Newest First">Newest First</option>
-              <option value="Fastest Prep">Fastest Prep</option>
-              <option value="Popular">Most Popular</option>
-            </select>
-            <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+              onChange={setSortOrder}
+              options={RECIPE_SORT_OPTIONS}
+              label="Sort by:"
+              ariaLabel="Sort recipes"
+            />
           </div>
         </div>
 
@@ -256,16 +259,18 @@ export default function RecipesPage() {
                 return (
                   <div
                     key={recipe.id}
-                    className="group bg-white dark:bg-slate-900 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col justify-between"
+                    className="group bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col justify-between"
                   >
                     <div className="space-y-3">
                       {/* Image Thumbnail */}
                       <div className="relative h-44 w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
-                        <img
-                          src={recipe.image}
-                          alt={recipe.title}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        />
+                        <Link href={`/recipes/${recipe.id}`} className="block w-full h-full">
+                          <img
+                            src={recipe.image}
+                            alt={recipe.title}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          />
+                        </Link>
 
                         {/* Favorite Heart Button Top Right */}
                         <button
@@ -274,9 +279,8 @@ export default function RecipesPage() {
                           className="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-xs border border-slate-200/60 dark:border-slate-700/60 flex items-center justify-center text-slate-400 hover:text-red-500 shadow-sm transition-colors cursor-pointer"
                         >
                           <Heart
-                            className={`w-4 h-4 ${
-                              isFav ? 'fill-red-500 text-red-500' : ''
-                            }`}
+                            className={`w-4 h-4 ${isFav ? 'fill-red-500 text-red-500' : ''
+                              }`}
                           />
                         </button>
                       </div>
@@ -289,7 +293,9 @@ export default function RecipesPage() {
                         </span>
 
                         <h3 className="text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-1">
-                          {recipe.title}
+                          <Link href={`/recipes/${recipe.id}`} className="hover:underline">
+                            {recipe.title}
+                          </Link>
                         </h3>
 
                         <p className="text-xs text-slate-600 dark:text-slate-400 font-medium line-clamp-2 leading-relaxed">
@@ -319,6 +325,7 @@ export default function RecipesPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={filteredRecipes.length}
               variant="recipe"
               itemTypeLabel="recipes"
@@ -328,7 +335,7 @@ export default function RecipesPage() {
           {/* RIGHT 4 COLS: Sidebars */}
           <div className="lg:col-span-4 space-y-6">
             {/* Sidebar 1: Find Recipes (Filter Panel) */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
                 <SlidersHorizontal className="w-4 h-4 text-emerald-600" />
                 <span>Find Recipes</span>
@@ -434,7 +441,7 @@ export default function RecipesPage() {
               {/* Filter Buttons */}
               <div className="space-y-2 pt-2">
                 <button
-                  onClick={() => {}}
+                  onClick={() => { }}
                   className="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer"
                 >
                   <Search className="w-4 h-4" />
@@ -451,7 +458,7 @@ export default function RecipesPage() {
             </div>
 
             {/* Sidebar 2: Popular Recipes Top 5 List */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                 Popular Recipes
               </h3>

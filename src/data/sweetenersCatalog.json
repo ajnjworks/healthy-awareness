@@ -46,8 +46,8 @@
       "storageTips": "Keep dry and airtight.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/sweeteners/images/white-sugar.webp",
+        "hero": "/sweeteners/images/white-sugar.webp"
       },
       "seo": {
         "title": "White Sugar nutrition, benefits and health information",
@@ -58,7 +58,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/white-sugar.webp"
     },
     {
       "id": "sweetener-jaggery",
@@ -94,8 +95,8 @@
       "storageTips": "Store dry and sealed.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/sweeteners/images/jaggery.webp",
+        "hero": "/sweeteners/images/jaggery.webp"
       },
       "seo": {
         "title": "Jaggery nutrition, benefits and health information",
@@ -106,7 +107,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/jaggery.webp"
     },
     {
       "id": "sweetener-honey",
@@ -141,8 +143,8 @@
       "storageTips": "Keep tightly closed at room temperature.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/sweeteners/images/honey.webp",
+        "hero": "/sweeteners/images/honey.webp"
       },
       "seo": {
         "title": "Honey nutrition, benefits and health information",
@@ -153,7 +155,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/honey.webp"
     },
     {
       "id": "sweetener-coconut-sugar",
@@ -187,8 +190,8 @@
       "storageTips": "Keep dry and airtight.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/sweeteners/images/coconut-sugar.webp",
+        "hero": "/sweeteners/images/coconut-sugar.webp"
       },
       "seo": {
         "title": "Coconut Sugar nutrition, benefits and health information",
@@ -199,7 +202,1052 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/coconut-sugar.webp"
+    },
+    {
+      "id": "sweetener-manuka-honey",
+      "name": "Raw Manuka Honey",
+      "slug": "manuka-honey",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Leptospermum scoparium",
+      "commonNames": [
+        "Manuka Honey",
+        "Active MGO Honey",
+        "New Zealand Bush Honey"
+      ],
+      "description": "Monofloral bioactive honey sourced from the nectar of the wild Manuka tree, renowned for non-peroxide antibacterial methylglyoxal (MGO).",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 304,
+        "carbohydrates_g": 82,
+        "fiber_g": 0,
+        "protein_g": 0.3,
+        "fat_g": 0,
+        "sugars_g": 82,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 52
+      },
+      "healthBenefits": [
+        "Potent antibacterial and wound healing properties driven by high dietary methylglyoxal (MGO 514+).",
+        "Soothes gastric inflammation and inhibits Helicobacter pylori in gastrointestinal mucosal linings.",
+        "Calms sore throats and supports upper respiratory immunity during seasonal transitions."
+      ],
+      "cautions": [
+        "Never administer to infants under 12 months of age due to risk of infant botulism.",
+        "High natural sugar content; monitor portion sizes for diabetic blood glucose management."
+      ],
+      "servingSuggestions": "Take 1 teaspoon raw daily by mouth, or stir into warm (not boiling) herbal teas to preserve active enzymes.",
+      "selectionTips": "Look for authentic certified UMF (Unique Manuka Factor 10+ to 15+) or MGO ratings verified by New Zealand MPI standards.",
+      "storageTips": "Store in a cool, dark cupboard at room temperature; avoid direct sunlight and refrigeration.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/manuka-honey.webp",
+        "hero": "/sweeteners/images/manuka-honey.webp"
+      },
+      "seo": {
+        "title": "Raw Manuka Honey nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Raw Manuka Honey.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/manuka-honey.webp"
+    },
+    {
+      "id": "sweetener-wildflower-honey",
+      "name": "Raw Forest Wildflower Honey",
+      "slug": "wildflower-honey",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Multifloral Apis mellifera",
+      "commonNames": [
+        "Wildflower Honey",
+        "Forest Blossom Honey",
+        "Raw Polyfloral Honey"
+      ],
+      "description": "Unpasteurized, coarse-filtered honey harvested from diverse woodland flora, containing active enzymes, bee propolis, and bioflavonoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 304,
+        "carbohydrates_g": 82.4,
+        "fiber_g": 0.2,
+        "protein_g": 0.3,
+        "fat_g": 0,
+        "sugars_g": 82.1,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 52
+      },
+      "healthBenefits": [
+        "Delivers live diastase and invertase digestive enzymes that support nutrient bioavailability.",
+        "Local pollen exposure acts as natural immunotherapy to ease seasonal pollen sensitivities.",
+        "Rich polyphenol and pinocembrin profile neutralizes oxidative stress across vascular tissues."
+      ],
+      "cautions": [
+        "Strictly contraindicated for infants under one year of age.",
+        "Individuals with severe bee venom or pollen allergies should introduce cautiously."
+      ],
+      "servingSuggestions": "Drizzle over overnight oats, Greek yogurt, or mix with apple cider vinegar as an energizing morning tonic.",
+      "selectionTips": "Choose raw, opaque, unheated honey displaying natural crystallization, indicating intact bee enzymes.",
+      "storageTips": "Store tightly capped at room temperature; gently warm the jar in warm water if decrystallization is desired.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/wildflower-honey.webp",
+        "hero": "/sweeteners/images/wildflower-honey.webp"
+      },
+      "seo": {
+        "title": "Raw Forest Wildflower Honey nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Raw Forest Wildflower Honey.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/wildflower-honey.webp"
+    },
+    {
+      "id": "sweetener-acacia-honey",
+      "name": "Raw Acacia Honey",
+      "slug": "acacia-honey",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Robinia pseudoacacia",
+      "commonNames": [
+        "Acacia Honey",
+        "Black Locust Blossom Honey",
+        "False Acacia Nectar"
+      ],
+      "description": "Clear, pale-golden liquid honey with a remarkably high fructose-to-glucose ratio, ensuring it stays liquid for years without crystallizing.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 300,
+        "carbohydrates_g": 82.4,
+        "fiber_g": 0,
+        "protein_g": 0.3,
+        "fat_g": 0,
+        "sugars_g": 81,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 45
+      },
+      "healthBenefits": [
+        "Exceptionally low glycemic index (GI ~32) among natural honeys, causing a gradual, smooth glycemic curve.",
+        "Mild, gentle non-acidic profile makes it ideal for soothing delicate gastric mucosa and heartburn.",
+        "Natural antibacterial flavonoid content combats mild oral and cutaneous bacteria."
+      ],
+      "cautions": [
+        "Unsuitable for infants under 12 months.",
+        "Contains high natural fructose; individuals with hereditary fructose intolerance should avoid."
+      ],
+      "servingSuggestions": "Because of its delicate floral notes, it pairs perfectly with green teas, delicate cheeses, and fruit bowls without overpowering flavors.",
+      "selectionTips": "Select pale, light straw-colored honey with glass-like transparency that has not been heat-clarified.",
+      "storageTips": "Store at room temperature away from sunlight; naturally resists granulation for up to 3 years.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/acacia-honey.webp",
+        "hero": "/sweeteners/images/acacia-honey.webp"
+      },
+      "seo": {
+        "title": "Raw Acacia Honey nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Raw Acacia Honey.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/acacia-honey.webp"
+    },
+    {
+      "id": "sweetener-eucalyptus-honey",
+      "name": "Raw Eucalyptus Honey",
+      "slug": "eucalyptus-honey",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Eucalyptus globulus",
+      "commonNames": [
+        "Eucalyptus Honey",
+        "Blue Gum Honey",
+        "Tasmanian Honey"
+      ],
+      "description": "Distinctive amber-colored honey featuring bold herbal, woody undertones and natural cineole trace monoterpenes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 304,
+        "carbohydrates_g": 82,
+        "fiber_g": 0,
+        "protein_g": 0.3,
+        "fat_g": 0,
+        "sugars_g": 81.5,
+        "vitaminC_mg": 1.2,
+        "potassium_mg": 60
+      },
+      "healthBenefits": [
+        "Natural cineole (eucalyptol) traces act as a gentle decongestant and expectorant for bronchial passages.",
+        "Exhibits superior antioxidant capacity compared to lighter floral honeys due to high phenolic acid content.",
+        "Acts as an anti-inflammatory throat coating during persistent dry or spasmodic coughs."
+      ],
+      "cautions": [
+        "Not for infants under 1 year of age.",
+        "Strong aromatic profile may overpower lightly flavored culinary preparations."
+      ],
+      "servingSuggestions": "Whisk with freshly squeezed lemon juice and warm ginger tea during colds or seasonal respiratory congestion.",
+      "selectionTips": "Look for rich amber coloration with a warm, menthol-herbal aroma and certified mono-floral origin.",
+      "storageTips": "Keep in an airtight amber glass jar at cool room temperature.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/eucalyptus-honey.webp",
+        "hero": "/sweeteners/images/eucalyptus-honey.webp"
+      },
+      "seo": {
+        "title": "Raw Eucalyptus Honey nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Raw Eucalyptus Honey.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/eucalyptus-honey.webp"
+    },
+    {
+      "id": "sweetener-maple-syrup",
+      "name": "Pure Maple Syrup",
+      "slug": "maple-syrup",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Acer saccharum",
+      "commonNames": [
+        "Maple Syrup",
+        "Pure Grade A Amber Maple",
+        "Sugar Maple Sap"
+      ],
+      "description": "100% pure concentrated sap boiled down from sugar maple trees, naturally rich in zinc, manganese, and unique antioxidant quebecol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 260,
+        "carbohydrates_g": 67,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0.1,
+        "sugars_g": 60.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 212
+      },
+      "healthBenefits": [
+        "Provides an extraordinary 165% DV of manganese per 100g, supporting bone cartilage synthesis and mitochondrial SOD enzyme activity.",
+        "Contains over 24 distinct polyphenolic compounds including quebecol, formed exclusively during the sap boiling process.",
+        "Lower glycemic index than table sugar and corn syrup, preventing sharp postprandial insulin surges."
+      ],
+      "cautions": [
+        "Beware of 'pancake syrups' made from high-fructose corn syrup; ensure ingredient label reads 100% pure maple syrup.",
+        "Still contains concentrated natural sugars; measure portions mindfully."
+      ],
+      "servingSuggestions": "Drizzle over sprouted grain waffles, roasted root vegetables (carrots, sweet potatoes), or whisk into Dijon vinaigrettes.",
+      "selectionTips": "Choose Grade A Dark Robust or Amber Rich syrup packed in glass bottles without added artificial flavorings.",
+      "storageTips": "Store unopened bottles in a cool pantry; refrigerate immediately upon opening to prevent mold formation.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/maple-syrup.webp",
+        "hero": "/sweeteners/images/maple-syrup.webp"
+      },
+      "seo": {
+        "title": "Pure Maple Syrup nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Pure Maple Syrup.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/maple-syrup.webp"
+    },
+    {
+      "id": "sweetener-date-sugar",
+      "name": "Whole Date Sugar",
+      "slug": "date-sugar",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Phoenix dactylifera",
+      "commonNames": [
+        "Date Sugar",
+        "Dehydrated Date Powder",
+        "Khajoor Sugar"
+      ],
+      "description": "Unrefined whole sweetener made solely by finely dehydrating and pulverizing ripe whole pitted dates, retaining all dietary fiber and minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 282,
+        "carbohydrates_g": 75,
+        "fiber_g": 8,
+        "protein_g": 2.5,
+        "fat_g": 0.4,
+        "sugars_g": 63,
+        "vitaminC_mg": 0.4,
+        "potassium_mg": 656
+      },
+      "healthBenefits": [
+        "The only granulated sweetener that is a whole unprocessed fruit containing 8g of dietary prebiotic fiber per 100g.",
+        "Dense in cellular potassium (656mg) and magnesium, buffering blood pressure and vascular muscle contraction.",
+        "Gradual digestive breakdown reduces blood sugar spikes compared to stripped crystalline sugars."
+      ],
+      "cautions": [
+        "Does not completely dissolve in hot or cold liquids because of intact fruit fiber; best suited for baking and toppings.",
+        "Absorbs ambient moisture rapidly; re-seal tightly after opening."
+      ],
+      "servingSuggestions": "Substitute 1:1 for brown sugar in whole-grain muffins, banana bread, crumbles, or sprinkle over warm porridge.",
+      "selectionTips": "Check that the ingredient list contains only 100% dried pitted Deglet Noor or Medjool dates with zero anti-caking agents.",
+      "storageTips": "Store in a hermetically sealed container in a cool, dry pantry or refrigerator to prevent clumping.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/date-sugar.webp",
+        "hero": "/sweeteners/images/date-sugar.webp"
+      },
+      "seo": {
+        "title": "Whole Date Sugar nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Whole Date Sugar.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/date-sugar.webp"
+    },
+    {
+      "id": "sweetener-date-syrup",
+      "name": "Pure Date Syrup (Silan)",
+      "slug": "date-syrup",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Phoenix dactylifera",
+      "commonNames": [
+        "Date Syrup",
+        "Silan",
+        "Date Molasses",
+        "Dibs el Temr"
+      ],
+      "description": "Ancient, unrefined liquid nectar created by gently simmering whole dates in water and pressing out the rich, mineral-packed concentrated juice.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 270,
+        "carbohydrates_g": 68,
+        "fiber_g": 3,
+        "protein_g": 1.4,
+        "fat_g": 0.1,
+        "sugars_g": 64,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 590
+      },
+      "healthBenefits": [
+        "Contains twice the potassium, magnesium, and calcium of maple syrup and honey, replenishing cellular electrolytes.",
+        "Rich in luteolin and quercetin bioflavonoids that protect cardiovascular endothelial cell integrity.",
+        "Offers smooth, deep toffee flavor without chemical processing or sulfur dioxide preservatives."
+      ],
+      "cautions": [
+        "High natural sugar content; exercise moderation for individuals with diabetes or insulin resistance.",
+        "Verify label to ensure no added corn syrup or sugar caramel dyes are present."
+      ],
+      "servingSuggestions": "Whisk with tahini for traditional Middle Eastern 'Halva spread', drizzle on roasted eggplant, or fold into chia puddings.",
+      "selectionTips": "Select single-ingredient date syrup with a dark, opaque mahogany luster and thick viscous pour.",
+      "storageTips": "Keep in a cool, dark pantry; refrigeration extends freshness but increases thickness.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/date-syrup.webp",
+        "hero": "/sweeteners/images/date-syrup.webp"
+      },
+      "seo": {
+        "title": "Pure Date Syrup (Silan) nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Pure Date Syrup (Silan).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/date-syrup.webp"
+    },
+    {
+      "id": "sweetener-palm-jaggery",
+      "name": "Palmyra Palm Jaggery (Karupatti)",
+      "slug": "palm-jaggery",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Borassus flabellifer",
+      "commonNames": [
+        "Karupatti",
+        "Palm Gur",
+        "Panakarkandu",
+        "Tala Jaggery"
+      ],
+      "description": "Traditional unrefined solid sweetener crystallized from the fresh sweet sap (neera) of the Palmyra palm tree, celebrated in Siddha and Ayurvedic medicine.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 380,
+        "carbohydrates_g": 86,
+        "fiber_g": 1.2,
+        "protein_g": 1.1,
+        "fat_g": 0.2,
+        "sugars_g": 84,
+        "vitaminC_mg": 2,
+        "potassium_mg": 140
+      },
+      "healthBenefits": [
+        "Exceptionally high in bioavailable non-heme iron (over 11mg per 100g), serving as a trusted dietary remedy for anemia.",
+        "Naturally alkaline sap supports gastric acid balance and relieves digestive bloating and sluggish metabolism.",
+        "Low glycemic index (GI ~35-40) compared to cane sugar, preventing acute insulin spikes."
+      ],
+      "cautions": [
+        "Beware of adulterated commercial blocks blended with refined cane sugar or synthetic brown colorings.",
+        "Hard block texture requires grating or crushing with a pestle prior to use."
+      ],
+      "servingSuggestions": "Shave into herbal Sukku Malli coffee (dry ginger coriander tea), traditional payasam, or warm spiced milk.",
+      "selectionTips": "Authentic Karupatti is deep dark brown to almost black, hard, matte, and carries a distinct earthy caramel aroma.",
+      "storageTips": "Store in an airtight ceramic or steel jar in a cool, moisture-free environment.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/palm-jaggery.webp",
+        "hero": "/sweeteners/images/palm-jaggery.webp"
+      },
+      "seo": {
+        "title": "Palmyra Palm Jaggery (Karupatti) nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Palmyra Palm Jaggery (Karupatti).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/palm-jaggery.webp"
+    },
+    {
+      "id": "sweetener-birch-xylitol",
+      "name": "Natural Birch Xylitol",
+      "slug": "birch-xylitol",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Betula pendula",
+      "commonNames": [
+        "Birch Sugar",
+        "Hardwood Xylitol",
+        "Birch Bark Polyol"
+      ],
+      "description": "Naturally occurring 5-carbon polyol sustainably extracted from hardwood birch bark, possessing the exact sweetness and crystalline texture of sucrose.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 240,
+        "carbohydrates_g": 100,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Clinically proven to starve and inhibit Streptococcus mutans oral bacteria, reducing plaque and remineralizing tooth enamel.",
+        "Ultra-low glycemic index (GI 7) with 40% fewer calories than table sugar, safe for diabetic blood glucose management.",
+        "Does not trigger insulin release and supports healthy oral and nasal microbiome balance."
+      ],
+      "cautions": [
+        "TOXIC TO DOGS: Even small ingested quantities trigger severe canine hypoglycemia and hepatic necrosis; keep strictly away from pets.",
+        "Excessive initial consumption (>40g/day) may cause transient osmotic bloating or mild laxative effects."
+      ],
+      "servingSuggestions": "Substitute 1:1 for white granulated table sugar in coffee, tea, lemonade, and cold-baked goods.",
+      "selectionTips": "Choose 100% hardwood birch-derived xylitol rather than chemically hydrogenated corn-cob derivatives.",
+      "storageTips": "Store in an airtight container in a dry place; highly hygroscopic and will absorb air moisture if unsealed.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/birch-xylitol.webp",
+        "hero": "/sweeteners/images/birch-xylitol.webp"
+      },
+      "seo": {
+        "title": "Natural Birch Xylitol nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Natural Birch Xylitol.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/birch-xylitol.webp"
+    },
+    {
+      "id": "sweetener-monk-fruit",
+      "name": "Pure Monk Fruit Extract",
+      "slug": "monk-fruit",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Siraitia grosvenorii",
+      "commonNames": [
+        "Luo Han Guo",
+        "Monkfruit Extract",
+        "Mogroside V Sweetener"
+      ],
+      "description": "Clean, intense natural sweetener extracted from the dried melon of Siraitia grosvenorii, deriving its sweetness from non-caloric Mogroside V antioxidants.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Provides zero calories and absolute zero glycemic impact, making it ideal for strict ketogenic, diabetic, and weight-loss protocols.",
+        "Mogrosides are potent triterpene glycoside antioxidants shown in clinical models to reduce systemic inflammatory cytokines.",
+        "Leaves zero bitter metallic aftertaste compared to first-generation chemical artificial sweeteners."
+      ],
+      "cautions": [
+        "Extremely potent (150-250x sweeter than sucrose); require only a pinhead speck for a cup of tea.",
+        "Many retail blends contain bulking agents like erythritol or maltodextrin; check the ingredient panel for pure extract."
+      ],
+      "servingSuggestions": "Use a tiny micro-scoop (1/32 tsp) to sweeten morning matcha, chia puddings, or protein recovery shakes.",
+      "selectionTips": "Seek standardized extracts guaranteeing at least 50% Mogroside V with no chemical carriers or silica fillers.",
+      "storageTips": "Store in a cool, airtight glass jar; keep away from kitchen steam and moisture.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/monk-fruit.webp",
+        "hero": "/sweeteners/images/monk-fruit.webp"
+      },
+      "seo": {
+        "title": "Pure Monk Fruit Extract nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Pure Monk Fruit Extract.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/monk-fruit.webp"
+    },
+    {
+      "id": "sweetener-green-stevia",
+      "name": "Whole Green Stevia Leaf Powder",
+      "slug": "green-stevia",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Stevia rebaudiana",
+      "commonNames": [
+        "Green Stevia Leaf",
+        "Sweetleaf Powder",
+        "Meethi Patti"
+      ],
+      "description": "Unrefined, 100% natural green powder made by simply drying and milling whole stevia leaves, free from chemical solvent bleaching.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0.5,
+        "protein_g": 0.2,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 1,
+        "potassium_mg": 18
+      },
+      "healthBenefits": [
+        "Delivers natural steviosides in their complete whole-plant matrix with intact flavonoids, chlorophyll, and trace minerals.",
+        "Has zero impact on blood glucose and has been observed in clinical trials to help maintain healthy blood pressure levels.",
+        "Completely unprocessed without the ethanol, acetone, or bleaching agents used in commercial white stevia drops."
+      ],
+      "cautions": [
+        "Imparts a distinct herbal green tea-like aroma and subtle licorice undertone; not flavor-neutral in light custards.",
+        "Does not dissolve fully in liquids; will settle like fine matcha powder."
+      ],
+      "servingSuggestions": "Brew directly with loose-leaf black tea, herbal infusions, green smoothies, or spiced chai.",
+      "selectionTips": "Confirm the powder is vibrant olive green (indicating true ground leaf) rather than white processed crystals.",
+      "storageTips": "Keep in an opaque, airtight container away from light to protect beneficial chlorophyll.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/green-stevia.webp",
+        "hero": "/sweeteners/images/green-stevia.webp"
+      },
+      "seo": {
+        "title": "Whole Green Stevia Leaf Powder nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Whole Green Stevia Leaf Powder.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/green-stevia.webp"
+    },
+    {
+      "id": "sweetener-allulose",
+      "name": "Pure D-Allulose",
+      "slug": "allulose",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "D-Psicose",
+      "commonNames": [
+        "D-Allulose",
+        "Rare Sugar",
+        "Psicose"
+      ],
+      "description": "Revolutionary 'rare sugar' that possesses 70% of the sweetness of sucrose and identical mouthfeel, but is excreted unmetabolized by the body.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 40,
+        "carbohydrates_g": 95,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Excreted in the urine intact without being metabolized into cellular glycogen, resulting in virtually zero net calories (0.4 kcal/g).",
+        "Clinically shown to stimulate GLP-1 gastrointestinal satiety hormone secretion and suppress post-meal glycemic spikes.",
+        "Caramelizes, browns (Maillard reaction), and bakes identically to real cane sugar without cooling aftertaste."
+      ],
+      "cautions": [
+        "Large single-bolus intake (>30g at once) may cause mild gastrointestinal motility or soft stools.",
+        "Sweeter than erythritol but roughly 30% less sweet than sucrose; recipes may require a 1.25:1 volume ratio."
+      ],
+      "servingSuggestions": "The gold standard for keto ice cream (prevents rock-hard freezing), caramel sauces, and low-carb keto baked cookies.",
+      "selectionTips": "Purchase 100% non-GMO crystallized D-allulose powder certified free from maltodextrin or corn syrup additives.",
+      "storageTips": "Keep tightly sealed in a dry pantry; resists clumping better than traditional polyols.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/allulose.webp",
+        "hero": "/sweeteners/images/allulose.webp"
+      },
+      "seo": {
+        "title": "Pure D-Allulose nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Pure D-Allulose.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/allulose.webp"
+    },
+    {
+      "id": "sweetener-erythritol",
+      "name": "Organic Fermented Erythritol",
+      "slug": "erythritol",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Fermented Polyol",
+      "commonNames": [
+        "Erythritol",
+        "Zero-Cal Sugar Alcohol",
+        "Fermented Crystalline Sweetener"
+      ],
+      "description": "Four-carbon sugar alcohol produced through natural yeast fermentation of plant starch, providing 70% of sucrose sweetness with a crisp, refreshing cooling finish.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 20,
+        "carbohydrates_g": 100,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Rapidly absorbed in the small intestine and excreted unchanged in urine, offering significantly superior digestive tolerance over maltitol or sorbitol.",
+        "Completely non-cariogenic; oral plaque bacteria cannot ferment it into enamel-eroding lactic acid.",
+        "Zero effect on blood glucose or serum insulin levels, ideal for ketogenic, low-carb, and Candida-cleansing diets."
+      ],
+      "cautions": [
+        "Produces a signature endothermic 'cooling effect' on the tongue when dissolved in the mouth.",
+        "Does not caramelize or dissolve well in high-fat chilled spreads."
+      ],
+      "servingSuggestions": "Powder in a blender to make zero-calorie confectioners' sugar for dusting baked goods, or sweeten cold iced teas.",
+      "selectionTips": "Look for USDA Organic, non-GMO verified erythritol derived from natural fungal biofermentation.",
+      "storageTips": "Store in a cool, dry cupboard in a well-closed container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/erythritol.webp",
+        "hero": "/sweeteners/images/erythritol.webp"
+      },
+      "seo": {
+        "title": "Organic Fermented Erythritol nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Organic Fermented Erythritol.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/erythritol.webp"
+    },
+    {
+      "id": "sweetener-glycyrrhiza-licorice",
+      "name": "Licorice Root Sweetener (Sweet Root)",
+      "slug": "glycyrrhiza-licorice",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Glycyrrhiza glabra",
+      "commonNames": [
+        "Mulethi",
+        "Licorice Sweet Root",
+        "Yashtimadhu",
+        "Sweetwood"
+      ],
+      "description": "Finely pulverized root of the Glycyrrhiza glabra legume, containing glycyrrhizin, an active triterpene saponin 30 to 50 times sweeter than sucrose.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 0,
+        "carbohydrates_g": 1.2,
+        "fiber_g": 0.5,
+        "protein_g": 0.1,
+        "fat_g": 0,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 24
+      },
+      "healthBenefits": [
+        "Acts as a renowned demulcent, coating and shielding inflamed gastric and esophageal linings against stomach acid reflux.",
+        "Relieves vocal fatigue, dry coughing, and pharyngeal irritation via glycyrrhizin mucosal hydration.",
+        "Supports healthy adrenal cortex activity during prolonged periods of physical and psychological stress."
+      ],
+      "cautions": [
+        "Avoid excessive daily consumption (>5g/day for multiple weeks) if diagnosed with hypertension, as glycyrrhizin can affect potassium balance.",
+        "Contraindicated during pregnancy in high therapeutic dosages."
+      ],
+      "servingSuggestions": "Simmer 1/2 teaspoon in chai, herbal throat-coat teas, or steep with warm water and ginger for an after-dinner digestive brew.",
+      "selectionTips": "Choose 100% pure organic Glycyrrhiza glabra root powder with a creamy tan color and fragrant anise-like sweetness.",
+      "storageTips": "Store in a cool, dry place in a sealed tin away from heat sources.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/glycyrrhiza-licorice.webp",
+        "hero": "/sweeteners/images/glycyrrhiza-licorice.webp"
+      },
+      "seo": {
+        "title": "Licorice Root Sweetener (Sweet Root) nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Licorice Root Sweetener (Sweet Root).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/glycyrrhiza-licorice.webp"
+    },
+    {
+      "id": "sweetener-blackstrap-molasses",
+      "name": "Organic Blackstrap Molasses",
+      "slug": "blackstrap-molasses",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Saccharum officinarum",
+      "commonNames": [
+        "Blackstrap Molasses",
+        "Unsulphured Cane Molasses",
+        "Black Treacle"
+      ],
+      "description": "The dense, dark, nutrient-concentrated syrup remaining after the third boiling and crystallization of sugarcane juice, stripped of pure sucrose and packed with vital earth minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 290,
+        "carbohydrates_g": 75,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0.1,
+        "sugars_g": 55,
+        "vitaminC_mg": 0,
+        "potassium_mg": 1464
+      },
+      "healthBenefits": [
+        "One of nature's richest plant sources of non-heme iron (4.7mg / 26% DV) and bioavailable calcium (205mg / 21% DV) per 100g.",
+        "Packed with 1,464mg potassium and magnesium, relieving nocturnal muscle cramps and PMS cramping.",
+        "Supports healthy hemoglobin synthesis, hair follicular strength, and bone mineral matrix density."
+      ],
+      "cautions": [
+        "Intense, robust, slightly bitter-caramel mineral taste that takes center stage in recipes.",
+        "Always choose unsulphured varieties to ensure absence of chemical sulfur dioxide preservatives."
+      ],
+      "servingSuggestions": "Stir 1 tablespoon into warm almond milk or hot water with lemon as an iron vitality tonic; use in gingerbread and baked beans.",
+      "selectionTips": "Look for certified organic, unsulphured 'Third-Boil' Blackstrap Molasses in heavy glass jars.",
+      "storageTips": "Keep in a cool, dark cupboard; wiping the jar rim prevents the cap from crystallizing shut.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/blackstrap-molasses.webp",
+        "hero": "/sweeteners/images/blackstrap-molasses.webp"
+      },
+      "seo": {
+        "title": "Organic Blackstrap Molasses nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Organic Blackstrap Molasses.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/blackstrap-molasses.webp"
+    },
+    {
+      "id": "sweetener-yacon-syrup",
+      "name": "Andean Yacon Root Syrup",
+      "slug": "yacon-syrup",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Smallanthus sonchifolius",
+      "commonNames": [
+        "Yacon Syrup",
+        "Peruvian Ground Apple Nectar",
+        "Prebiotic FOS Syrup"
+      ],
+      "description": "Exquisite dark nectar extracted and gently evaporated from the crisp tuberous roots of the Andean Yacon plant, containing up to 50% prebiotic fructooligosaccharides (FOS).",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 133,
+        "carbohydrates_g": 65,
+        "fiber_g": 25,
+        "protein_g": 1,
+        "fat_g": 0,
+        "sugars_g": 35,
+        "vitaminC_mg": 2,
+        "potassium_mg": 850
+      },
+      "healthBenefits": [
+        "Exceptionally high in prebiotic FOS (fructooligosaccharides) that pass undigested to nourish beneficial Bifidobacteria and Lactobacilli in the colon.",
+        "Negligible glycemic index (GI ~1) and half the calories of honey, helping reduce fasting insulin and support healthy weight loss.",
+        "Enhances intestinal calcium and magnesium absorption while promoting regular digestive transit."
+      ],
+      "cautions": [
+        "FOS prebiotic fiber can cause flatulence or intestinal gurgling if introduced in large amounts; start with 1 teaspoon per day.",
+        "Do not heat to high baking temperatures (>120°C / 250°F) to avoid breaking down delicate prebiotic FOS chains into simple sugars."
+      ],
+      "servingSuggestions": "Drizzle over Greek yogurt, fresh berries, chia pudding, or mix into unheated salad vinaigrettes and morning smoothies.",
+      "selectionTips": "Verify that the product is 100% pure organic raw Peruvian Yacon syrup with no fillers or high-fructose dilution.",
+      "storageTips": "Refrigerate after opening to preserve the integrity of active prebiotic oligosaccharides.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/yacon-syrup.webp",
+        "hero": "/sweeteners/images/yacon-syrup.webp"
+      },
+      "seo": {
+        "title": "Andean Yacon Root Syrup nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Andean Yacon Root Syrup.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/yacon-syrup.webp"
+    },
+    {
+      "id": "sweetener-blue-agave",
+      "name": "Raw Blue Agave Nectar",
+      "slug": "blue-agave",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Agave tequilana",
+      "commonNames": [
+        "Blue Agave Nectar",
+        "Agave Syrup",
+        "Maguey Nectar"
+      ],
+      "description": "Smooth, golden nectar expressed from the core (piña) of the organic Weber blue agave plant, celebrated for its neutral sweetness and effortless cold solubility.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 310,
+        "carbohydrates_g": 76,
+        "fiber_g": 0.2,
+        "protein_g": 0.1,
+        "fat_g": 0.5,
+        "sugars_g": 68,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 4
+      },
+      "healthBenefits": [
+        "Very low glycemic index (GI 15-20), preventing the abrupt blood glucose fluctuations caused by standard table sugar.",
+        "Dissolves instantly in iced tea, cold brew coffee, cocktails, and smoothies without requiring a hot water simple syrup stage.",
+        "Approximately 1.4 times sweeter than sucrose by volume, allowing you to use smaller culinary quantities."
+      ],
+      "cautions": [
+        "High in natural fructose; individuals managing non-alcoholic fatty liver disease (NAFLD) or hypertriglyceridemia should consume sparingly.",
+        "Look for raw, low-temperature processed syrups to avoid high thermal degradation."
+      ],
+      "servingSuggestions": "Stir into iced matcha lattes, lemonade, fruit smoothies, or whisk into lime-jalapeno dressings.",
+      "selectionTips": "Choose 100% organic raw light or amber blue agave certified free of high-fructose corn syrup additives.",
+      "storageTips": "Store in a cool pantry at room temperature; retains fluid consistency indefinitely.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/blue-agave.webp",
+        "hero": "/sweeteners/images/blue-agave.webp"
+      },
+      "seo": {
+        "title": "Raw Blue Agave Nectar nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Raw Blue Agave Nectar.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/blue-agave.webp"
+    },
+    {
+      "id": "sweetener-brown-rice-syrup",
+      "name": "Organic Fermented Brown Rice Syrup",
+      "slug": "brown-rice-syrup",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Oryza sativa",
+      "commonNames": [
+        "Brown Rice Syrup",
+        "Rice Malt",
+        "Brown Rice Nectar"
+      ],
+      "description": "Rich, amber syrup crafted by culturing whole cooked brown rice grains with all-natural barley malt enzymes to break grain starches down into slow-digesting maltose.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 316,
+        "carbohydrates_g": 78,
+        "fiber_g": 0.2,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "sugars_g": 45,
+        "vitaminC_mg": 0,
+        "potassium_mg": 19
+      },
+      "healthBenefits": [
+        "Completely 100% fructose-free, making it the premier choice for individuals suffering from dietary fructose malabsorption or liver stress.",
+        "Composed predominantly of maltose (45%) and complex maltotriose (33%), delivering long-burning cellular energy without sharp sugar crashes.",
+        "Functions as an exceptional sticky binder in homemade sports energy bars, granola clusters, and flapjacks."
+      ],
+      "cautions": [
+        "Less intense sweetness than cane sugar (about 50% as sweet); best evaluated by texture and clean fuel delivery.",
+        "Ensure purchase of certified arsenic-tested organic brown rice syrup."
+      ],
+      "servingSuggestions": "Use as the primary binder in homemade athletic protein bars, granola clusters, or pecan pies.",
+      "selectionTips": "Select certified non-GMO, organic brown rice syrup with heavy honey-like viscosity and a warm golden sheen.",
+      "storageTips": "Store tightly sealed at room temperature in a dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/brown-rice-syrup.webp",
+        "hero": "/sweeteners/images/brown-rice-syrup.webp"
+      },
+      "seo": {
+        "title": "Organic Fermented Brown Rice Syrup nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Organic Fermented Brown Rice Syrup.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/brown-rice-syrup.webp"
+    },
+    {
+      "id": "sweetener-barley-malt-syrup",
+      "name": "Sprouted Organic Barley Malt Syrup",
+      "slug": "barley-malt-syrup",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Hordeum vulgare",
+      "commonNames": [
+        "Barley Malt Syrup",
+        "Malted Barley Nectar",
+        "Malt Extract"
+      ],
+      "description": "Thick, dark, unrefined grain sweetener produced by naturally sprouting (malting) whole barley grains, slowly cooking, and evaporating the resulting enzyme-rich wort.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 313,
+        "carbohydrates_g": 77,
+        "fiber_g": 1.5,
+        "protein_g": 4.2,
+        "fat_g": 0.2,
+        "sugars_g": 43,
+        "vitaminC_mg": 0,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [
+        "Contains 4.2g of natural plant proteins and amino acids, alongside complex B-vitamins synthesized during barley sprouting.",
+        "Rich in slow-metabolizing complex maltose sugars that provide sustained nourishment for intestinal cells and sourdough cultures.",
+        "Imparts an unmistakable rich roasted caramel and toasted nutty malt depth to artisanal breads and brewing."
+      ],
+      "cautions": [
+        "CONTAINS GLUTEN: Derived directly from sprouted barley; strictly prohibited for celiac disease and gluten sensitivity.",
+        "Dense viscosity requires warming the jar in warm water for effortless pouring."
+      ],
+      "servingSuggestions": "Essential ingredient for authentic New York bagels, pumpernickel, artisanal sourdough loaves, and roasted root glazes.",
+      "selectionTips": "Look for 100% pure sprouted barley malt syrup with no added corn syrup or artificial colorings.",
+      "storageTips": "Store in a cool pantry; wipe the jar rim after pouring to prevent cap sticking.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/barley-malt-syrup.webp",
+        "hero": "/sweeteners/images/barley-malt-syrup.webp"
+      },
+      "seo": {
+        "title": "Sprouted Organic Barley Malt Syrup nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Sprouted Organic Barley Malt Syrup.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/barley-malt-syrup.webp"
+    },
+    {
+      "id": "sweetener-mishri",
+      "name": "Ayurvedic Thread Mishri (Rock Sugar)",
+      "slug": "mishri",
+      "category": "Sweeteners & Sugars",
+      "botanicalName": "Saccharum officinarum (Unrefined Crystallized)",
+      "commonNames": [
+        "Dhaga Mishri",
+        "Ayurvedic Rock Sugar",
+        "Khanda Sharkara",
+        "Thread Rock Candy"
+      ],
+      "description": "Traditional unrefined, non-bleached crystallized cane sugar slowly grown over genuine cotton threads, revered in classical Ayurveda for its cooling (Sheeta) digestive properties.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 385,
+        "carbohydrates_g": 99.5,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 99.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 30
+      },
+      "healthBenefits": [
+        "Classified in classical Charaka Samhita as a natural 'Sheeta Virya' (cooling energy) tonic that calms aggravated Pitta and burning stomach sensations.",
+        "Traditional synergistic vehicle (Anupana) for herbal remedies: enhances bio-absorption of black pepper, amla, and triphala.",
+        "Acts as a gentle instant soothing agent for dry throat irritation, hoarseness, and mouth ulcers."
+      ],
+      "cautions": [
+        "Ensure you purchase genuine 'Dhaga Mishri' (with cotton thread embedded in crystals); avoid machine-cut uniform chemical sugar cubes.",
+        "Pure sucrose source; individuals with diabetes should monitor intake strictly."
+      ],
+      "servingSuggestions": "Chew with fennel seeds (saunf) after heavy meals for digestive enzymatic stimulation, or crush with black pepper and ghee for cough relief.",
+      "selectionTips": "Genuine Dhaga Mishri features irregular transparent translucent geometric crystals with visible natural white cotton thread inside.",
+      "storageTips": "Store whole crystals in an airtight glass jar away from moisture.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/mishri.webp",
+        "hero": "/sweeteners/images/mishri.webp"
+      },
+      "seo": {
+        "title": "Ayurvedic Thread Mishri (Rock Sugar) nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Ayurvedic Thread Mishri (Rock Sugar).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/mishri.webp"
     }
   ]
 }

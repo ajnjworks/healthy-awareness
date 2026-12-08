@@ -3,36 +3,56 @@
     {
       "id": "all",
       "name": "All Beverages",
-      "image": "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=500&q=80"
+      "image": "/beverages/images/water.webp"
     },
     {
-      "id": "Pure Hydration",
-      "name": "Pure Hydration",
-      "image": "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=500&q=80"
+      "id": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "name": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "image": "/beverages/images/mosambi-juice.webp"
     },
     {
-      "id": "Brewed Infusions",
-      "name": "Brewed Infusions",
-      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=500&q=80"
+      "id": "Tropical, Berry & Exotic Wellness Nectars",
+      "name": "Tropical, Berry & Exotic Wellness Nectars",
+      "image": "/beverages/images/pomegranate-juice.webp"
     },
     {
-      "id": "Fruit Beverages",
-      "name": "Fruit Beverages",
-      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=80"
+      "id": "ABC & Functional Blends",
+      "name": "ABC & Functional Blends",
+      "image": "/beverages/images/abc-juice.webp"
+    },
+    {
+      "id": "Green Juices & Therapeutic Botanical Shots",
+      "name": "Green Juices & Therapeutic Botanical Shots",
+      "image": "/beverages/images/green-detox-juice.webp"
+    },
+    {
+      "id": "Pure Hydration & Natural Electrolytes",
+      "name": "Pure Hydration & Natural Electrolytes",
+      "image": "/beverages/images/coconut-water.webp"
+    },
+    {
+      "id": "Antioxidant Teas & Botanical Infusions",
+      "name": "Antioxidant Teas & Botanical Infusions",
+      "image": "/beverages/images/green-tea.webp"
+    },
+    {
+      "id": "Cultured Probiotic Tonics & Functional Brews",
+      "name": "Cultured Probiotic Tonics & Functional Brews",
+      "image": "/beverages/images/kombucha.webp"
     }
   ],
   "beveragesList": [
     {
       "id": "water",
-      "name": "Water",
-      "score": 9.4,
-      "subtitle": "Plain water with no meaningful calories.",
-      "category": "Pure Hydration",
+      "name": "Pure Drinking Water",
+      "score": 9.9,
+      "subtitle": "Zero-calorie hydration with hot vs cold temperature guidelines.",
+      "category": "Pure Hydration & Natural Electrolytes",
       "originClimate": "Cultivated & Prepared Globally",
-      "badge": "Hydration",
+      "badge": "Hot & Cold Guide",
       "badgeType": "popular",
       "views": "16.6k views",
-      "image": "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=500&q=80",
+      "image": "/beverages/images/water.webp",
       "benefits": [
         "skin",
         "digestion"
@@ -43,27 +63,29 @@
           "icon": "Zap"
         },
         {
-          "label": "Hydrating",
-          "icon": "Droplets"
+          "label": "Warm: Agni",
+          "icon": "Flame"
         },
         {
-          "label": "Pure",
-          "icon": "Sparkles"
+          "label": "Cool: Sports",
+          "icon": "Droplets"
         }
-      ]
+      ],
+      "calories_kcal": 0,
+      "calories": 0
     },
     {
       "id": "brewed-tea",
       "name": "Tea, Brewed",
       "score": 9.2,
       "subtitle": "Brewed tea without added milk or sugar.",
-      "category": "Brewed Infusions",
+      "category": "Antioxidant Teas & Botanical Infusions",
       "botanicalName": "Camellia sinensis",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Hydration",
       "badgeType": "popular",
       "views": "17.7k views",
-      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=500&q=80",
+      "image": "/beverages/images/brewed-tea.webp",
       "benefits": [
         "skin",
         "digestion"
@@ -81,20 +103,22 @@
           "label": "Pure",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 1,
+      "calories": 1
     },
     {
       "id": "brewed-coffee",
       "name": "Coffee, Brewed",
       "score": 9.1,
       "subtitle": "Brewed coffee without milk or sugar.",
-      "category": "Brewed Infusions",
+      "category": "Cultured Probiotic Tonics & Functional Brews",
       "botanicalName": "Coffea arabica",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Hydration",
       "badgeType": "popular",
       "views": "12.7k views",
-      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=80",
+      "image": "/beverages/images/brewed-coffee.webp",
       "benefits": [
         "skin",
         "digestion"
@@ -112,20 +136,22 @@
           "label": "Pure",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 1,
+      "calories": 1
     },
     {
       "id": "coconut-water",
       "name": "Coconut Water",
       "score": 9.8,
       "subtitle": "Liquid from young green coconuts.",
-      "category": "Pure Hydration",
+      "category": "Pure Hydration & Natural Electrolytes",
       "botanicalName": "Cocos nucifera",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Hydration",
       "badgeType": "popular",
       "views": "12.6k views",
-      "image": "https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=500&q=80",
+      "image": "/beverages/images/coconut-water.webp",
       "benefits": [
         "skin",
         "digestion"
@@ -143,20 +169,22 @@
           "label": "Vit C: 2.5mg",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 19,
+      "calories": 19
     },
     {
       "id": "orange-juice",
       "name": "Orange Juice, Unsweetened",
       "score": 9.4,
       "subtitle": "Juice from oranges without added sugar.",
-      "category": "Fruit Beverages",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
       "botanicalName": "Citrus sinensis",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Hydration",
       "badgeType": "popular",
       "views": "14.5k views",
-      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=80",
+      "image": "/beverages/images/orange-juice.webp",
       "benefits": [
         "skin",
         "digestion"
@@ -174,7 +202,3435 @@
           "label": "Vit C: 50mg",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "abc-juice",
+      "name": "ABC Miracle Juice (Apple, Beetroot & Carrot)",
+      "score": 9.9,
+      "subtitle": "The world-famous 'miracle detox elixir' harmonizing crisp apples, earthy red beetroots, an...",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Global Fresh Press",
+      "badge": "Miracle Detox & Hemoglobin",
+      "badgeType": "trending",
+      "views": "3600 views",
+      "image": "/beverages/images/abc-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 280mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "ash-gourd-juice",
+      "name": "Ash Gourd Juice (Safed Petha)",
+      "score": 9.8,
+      "subtitle": "Venerated in yogic science and Ayurveda as the highest positive-pranic beverage; 96% alkal...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Tropical & Subtropical Asia",
+      "badge": "Ayurvedic Pranic Gut Cleanser",
+      "badgeType": "popular",
+      "views": "2775 views",
+      "image": "/beverages/images/ash-gourd-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 13 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 13.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 190mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 13,
+      "calories": 13
+    },
+    {
+      "id": "carrot-ginger-juice",
+      "name": "Carrot Ginger Glow Juice",
+      "score": 9.7,
+      "subtitle": "Radiant golden-orange pressed elixir uniting sweet carotene-dense carrots with fiery fresh...",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Temperate & Tropical Roots",
+      "badge": "Provitamin A & Anti-Inflammatory",
+      "badgeType": "popular",
+      "views": "2430 views",
+      "image": "/beverages/images/carrot-ginger-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 9.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 320mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "pomegranate-juice",
+      "name": "Pure Pomegranate Juice",
+      "score": 9.9,
+      "subtitle": "Pure ruby cold-pressed nectar extracted from fresh pomegranate arils; boasts 3x the polyph...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Mediterranean & Central Asia",
+      "badge": "Punicalagin Cardiac Defense",
+      "badgeType": "trending",
+      "views": "3225 views",
+      "image": "/beverages/images/pomegranate-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 54 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 10.2mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 214mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 54,
+      "calories": 54
+    },
+    {
+      "id": "beetroot-juice",
+      "name": "Pure Beetroot Juice",
+      "score": 9.8,
+      "subtitle": "High-potency botanical stamina tonic loaded with dietary inorganic nitrates (NO3-); conver...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Temperate European & Asian Roots",
+      "badge": "Dietary Nitrates & Athletic VO2 Max",
+      "badgeType": "trending",
+      "views": "2910 views",
+      "image": "/beverages/images/beetroot-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 325mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "tart-cherry-juice",
+      "name": "Montmorency Tart Cherry Juice",
+      "score": 9.7,
+      "subtitle": "Tart crimson elixir extracted from heirloom Montmorency cherries; nature's richest dietary...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Temperate North America & Eastern Europe",
+      "badge": "Natural Melatonin & Muscle Recovery",
+      "badgeType": "trending",
+      "views": "2550 views",
+      "image": "/beverages/images/tart-cherry-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 52 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 10.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 173mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 52,
+      "calories": 52
+    },
+    {
+      "id": "watermelon-mint-juice",
+      "name": "Watermelon Mint Hydrator",
+      "score": 9.8,
+      "subtitle": "Ultra-refreshing cold-pressed summer hydrator pairing ripe seedless watermelon with garden...",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Tropical & Warm Temperate",
+      "badge": "L-Citrulline & Cellular Rehydration",
+      "badgeType": "popular",
+      "views": "3150 views",
+      "image": "/beverages/images/watermelon-mint-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 30 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 8.1mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 112mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "pineapple-turmeric-juice",
+      "name": "Pineapple Turmeric Elixir",
+      "score": 9.7,
+      "subtitle": "Zesty tropical wellness elixir combining fresh pineapple juice (rich in the core enzyme br...",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Tropical Americas & South Asia",
+      "badge": "Bromelain Enzyme & Joint Comfort",
+      "badgeType": "trending",
+      "views": "2340 views",
+      "image": "/beverages/images/pineapple-turmeric-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 50 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.4mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 115mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 50,
+      "calories": 50
+    },
+    {
+      "id": "pure-cranberry-juice",
+      "name": "Pure Cranberry Juice (Unsweetened)",
+      "score": 9.6,
+      "subtitle": "Intensely tart, 100% pure unsweetened juice pressed from whole red cranberries; packed wit...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Temperate Bogs of North America",
+      "badge": "Type-A PACs & Urinary Tract Health",
+      "badgeType": "popular",
+      "views": "2220 views",
+      "image": "/beverages/images/pure-cranberry-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 13.3mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "green-detox-juice",
+      "name": "Green Detox Cleanser",
+      "score": 9.9,
+      "subtitle": "The quintessential alkalizing green elixir blending crisp cucumber, tender baby spinach, m...",
+      "category": "Green Juices & Therapeutic Botanical Shots",
+      "originClimate": "Global Cold-Press Standard",
+      "badge": "Living Chlorophyll & Alkaline Reset",
+      "badgeType": "trending",
+      "views": "3900 views",
+      "image": "/beverages/images/green-detox-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 24 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 22.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 290mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
+      "id": "celery-juice",
+      "name": "Pure Cold-Pressed Celery Juice",
+      "score": 9.8,
+      "subtitle": "100% pure cold-pressed celery juice with zero added water or lemon; famed for unique organ...",
+      "category": "Green Juices & Therapeutic Botanical Shots",
+      "originClimate": "Temperate Mediterranean & European Marshes",
+      "badge": "Organic Sodium Cluster Salts & Gut HCl",
+      "badgeType": "trending",
+      "views": "3450 views",
+      "image": "/beverages/images/celery-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 16 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 260mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 16,
+      "calories": 16
+    },
+    {
+      "id": "amla-juice",
+      "name": "Fresh Amla Juice",
+      "score": 9.9,
+      "subtitle": "Ancient Ayurvedic nectar renowned as 'Amrita' (immortality nectar); contains an astonishin...",
+      "category": "Green Juices & Therapeutic Botanical Shots",
+      "originClimate": "Indian Subcontinent Forests",
+      "badge": "600mg Natural Vitamin C & Collagen",
+      "badgeType": "popular",
+      "views": "3075 views",
+      "image": "/beverages/images/amla-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 44 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 600.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 298mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 44,
+      "calories": 44
+    },
+    {
+      "id": "wheatgrass-shot",
+      "name": "Fresh Wheatgrass Juice Shot",
+      "score": 9.8,
+      "subtitle": "Potent 2-ounce shot cold-pressed from freshly harvested young 7-day wheatgrass shoots; con...",
+      "category": "Green Juices & Therapeutic Botanical Shots",
+      "originClimate": "Fresh Indoor/Outdoor Grass Flats",
+      "badge": "70% Living Chlorophyll & SOD Enzyme",
+      "badgeType": "trending",
+      "views": "2520 views",
+      "image": "/beverages/images/wheatgrass-shot.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 20 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 15.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 147mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 20,
+      "calories": 20
+    },
+    {
+      "id": "karela-juice",
+      "name": "Karela (Bitter Gourd) Juice",
+      "score": 9.7,
+      "subtitle": "Venerated across Ayurveda as nature's most potent glucose regulator; contains polypeptide-...",
+      "category": "Green Juices & Therapeutic Botanical Shots",
+      "originClimate": "Tropical Asia & Africa",
+      "badge": "Polypeptide-P & Glucose Regulation",
+      "badgeType": "popular",
+      "views": "2610 views",
+      "image": "/beverages/images/karela-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 17 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 33.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 296mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 17,
+      "calories": 17
+    },
+    {
+      "id": "aloe-vera-juice",
+      "name": "Pure Aloe Vera Inner Leaf Juice",
+      "score": 9.8,
+      "subtitle": "Cold-stabilized juice prepared exclusively from pure inner-leaf gel fillets; rich in heali...",
+      "category": "Green Juices & Therapeutic Botanical Shots",
+      "originClimate": "Arid North Africa & Mediterranean",
+      "badge": "Acemannan Mucosal Repair",
+      "badgeType": "popular",
+      "views": "2730 views",
+      "image": "/beverages/images/aloe-vera-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 15 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 130mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 15,
+      "calories": 15
+    },
+    {
+      "id": "lemon-water",
+      "name": "Warm Lemon Water",
+      "score": 9.8,
+      "subtitle": "The quintessential morning ritual; freshly squeezed lemon in lukewarm water creates an alk...",
+      "category": "Pure Hydration & Natural Electrolytes",
+      "originClimate": "Mediterranean & Subtropical",
+      "badge": "Alkalizing Hydration & Citric Acid",
+      "badgeType": "popular",
+      "views": "3750 views",
+      "image": "/beverages/images/lemon-water.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 9 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.6mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 9,
+      "calories": 9
+    },
+    {
+      "id": "electrolyte-water",
+      "name": "Mineral Electrolyte Water",
+      "score": 9.7,
+      "subtitle": "Physiologically calibrated hydration formula pairing purified water with bioavailable sodi...",
+      "category": "Pure Hydration & Natural Electrolytes",
+      "originClimate": "Himalayan & Deep Sea Minerals",
+      "badge": "Cellular Sodium & Potassium Balance",
+      "badgeType": "trending",
+      "views": "2400 views",
+      "image": "/beverages/images/electrolyte-water.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 2 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 250mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 2,
+      "calories": 2
+    },
+    {
+      "id": "cucumber-mint-water",
+      "name": "Cucumber Mint Spa Water",
+      "score": 9.6,
+      "subtitle": "Crisp luxury spa infusion of thinly sliced English cucumbers, bruised garden spearmint lea...",
+      "category": "Pure Hydration & Natural Electrolytes",
+      "originClimate": "Temperate & Mediterranean",
+      "badge": "Silica & Cellular Cooling",
+      "badgeType": "popular",
+      "views": "2100 views",
+      "image": "/beverages/images/cucumber-mint-water.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 8 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 110mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 8,
+      "calories": 8
+    },
+    {
+      "id": "green-tea",
+      "name": "Green Tea",
+      "score": 9.9,
+      "subtitle": "Steamed unfermented tea leaves rich in epigallocatechin gallate (EGCG) and L-theanine; pro...",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "originClimate": "East Asia (Japan & China)",
+      "badge": "EGCG & L-Theanine Focus",
+      "badgeType": "popular",
+      "views": "4125 views",
+      "image": "/beverages/images/green-tea.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 2 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 6.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 2,
+      "calories": 2
+    },
+    {
+      "id": "matcha-tea",
+      "name": "Ceremonial Grade Matcha",
+      "score": 9.9,
+      "subtitle": "Shade-grown, granite-stone-ground tencha tea leaves; consuming the entire suspended leaf d...",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "originClimate": "Uji & Shizuoka, Japan",
+      "badge": "137x EGCG & Whole-Leaf Nutrition",
+      "badgeType": "trending",
+      "views": "3900 views",
+      "image": "/beverages/images/matcha-tea.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 6 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 6,
+      "calories": 6
+    },
+    {
+      "id": "hibiscus-tea",
+      "name": "Hibiscus Ruby Tea",
+      "score": 9.8,
+      "subtitle": "Tart, cranberry-like ruby infusion brewed from dried fleshy calyces of the roselle flower;...",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "originClimate": "North Africa, Central America & Caribbean",
+      "badge": "Blood Pressure & Crimson Anthocyanins",
+      "badgeType": "trending",
+      "views": "2925 views",
+      "image": "/beverages/images/hibiscus-tea.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 2 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.4mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 2,
+      "calories": 2
+    },
+    {
+      "id": "chamomile-tea",
+      "name": "Chamomile Blossom Tea",
+      "score": 9.8,
+      "subtitle": "Gentle floral golden tea steeped from whole daisy-like chamomile blossoms; rich in the fla...",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "originClimate": "Mediterranean & Eastern Europe",
+      "badge": "Apigenin & Restorative REM Sleep",
+      "badgeType": "popular",
+      "views": "3270 views",
+      "image": "/beverages/images/chamomile-tea.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 2 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 2,
+      "calories": 2
+    },
+    {
+      "id": "peppermint-tea",
+      "name": "Peppermint Leaf Tea",
+      "score": 9.7,
+      "subtitle": "Vibrant aromatic herbal infusion loaded with menthol and menthone essential oils; acts as ...",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "originClimate": "Europe & Middle East",
+      "badge": "Menthol Volatile Oils & Antispasmodic",
+      "badgeType": "popular",
+      "views": "2880 views",
+      "image": "/beverages/images/peppermint-tea.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 2 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 2,
+      "calories": 2
+    },
+    {
+      "id": "ginger-turmeric-tea",
+      "name": "Golden Ginger Turmeric Root Tea",
+      "score": 9.8,
+      "subtitle": "Potent Ayurvedic root decoction pairing freshly crushed ginger root with raw turmeric and ...",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "originClimate": "Indian Subcontinent & Southeast Asia",
+      "badge": "Curcumin & Gingerol Synergy",
+      "badgeType": "popular",
+      "views": "3150 views",
+      "image": "/beverages/images/ginger-turmeric-tea.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 6 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 6,
+      "calories": 6
+    },
+    {
+      "id": "kombucha",
+      "name": "Raw Live Kombucha",
+      "score": 9.7,
+      "subtitle": "Naturally effervescent, tangy probiotic beverage crafted by fermenting sweet black or gree...",
+      "category": "Cultured Probiotic Tonics & Functional Brews",
+      "originClimate": "Ancient Manchuria & Northeast Asia",
+      "badge": "Glucuronic Acid & Live Probiotics",
+      "badgeType": "trending",
+      "views": "3375 views",
+      "image": "/beverages/images/kombucha.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 30 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "buttermilk-chaas",
+      "name": "Traditional Spiced Buttermilk (Chaas)",
+      "score": 9.9,
+      "subtitle": "The crowned jewel of Ayurvedic digestive drinks; freshly churned probiotic curd diluted wi...",
+      "category": "Cultured Probiotic Tonics & Functional Brews",
+      "originClimate": "Indian Subcontinent (All Regions)",
+      "badge": "Lactic Cultures & Ayurvedic Gut Coolant",
+      "badgeType": "popular",
+      "views": "4200 views",
+      "image": "/beverages/images/buttermilk-chaas.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 40 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 150mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "apple-cider-vinegar-tonic",
+      "name": "Raw Apple Cider Vinegar Tonic",
+      "score": 9.7,
+      "subtitle": "Functional morning tonic prepared with raw, unfiltered apple cider vinegar containing 'the...",
+      "category": "Cultured Probiotic Tonics & Functional Brews",
+      "originClimate": "Traditional European & American Orchards",
+      "badge": "5% Acetic Acid & Glucose Blunting",
+      "badgeType": "trending",
+      "views": "3060 views",
+      "image": "/beverages/images/apple-cider-vinegar-tonic.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 4 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 4,
+      "calories": 4
+    },
+    {
+      "id": "golden-milk-turmeric-latte",
+      "name": "Ayurvedic Golden Milk (Haldi Doodh)",
+      "score": 9.9,
+      "subtitle": "Timeless Ayurvedic bedtime elixir combining steamed plant milk (or grass-fed milk) with go...",
+      "category": "Cultured Probiotic Tonics & Functional Brews",
+      "originClimate": "Ancient Ayurvedic India",
+      "badge": "Curcumin & Restorative Deep Sleep",
+      "badgeType": "popular",
+      "views": "3675 views",
+      "image": "/beverages/images/golden-milk-turmeric-latte.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 85 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 210mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 85,
+      "calories": 85
+    },
+    {
+      "id": "mosambi-juice",
+      "name": "Fresh Mosambi Juice (Sweet Lime)",
+      "score": 9.9,
+      "subtitle": "The quintessential street-side and convalescent tonic of India; sweet lime juice has mild ...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Indian Subcontinent & Mediterranean",
+      "badge": "Gentle Alkaline Citrus & Convalescence",
+      "badgeType": "popular",
+      "views": "4050 views",
+      "image": "/beverages/images/mosambi-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 50.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 210mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "watermelon-juice",
+      "name": "Pure Fresh Watermelon Juice",
+      "score": 9.8,
+      "subtitle": "100% pure cold-pressed ruby watermelon nectar; delivers 92% biologically structured cellul...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Tropical & Warm Subtropical",
+      "badge": "92% Cellular Hydration & Lycopene",
+      "badgeType": "popular",
+      "views": "3675 views",
+      "image": "/beverages/images/watermelon-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 30 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 8.1mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 112mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "fresh-lemon-juice",
+      "name": "Fresh Lemon Juice & Nimbu Pani (Shikanji)",
+      "score": 9.9,
+      "subtitle": "The timeless, cooling street elixir of the Indian subcontinent; freshly squeezed lemon and...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Indian Subcontinent & Mediterranean",
+      "badge": "Classic Desi Electrolyte Hydrator",
+      "badgeType": "popular",
+      "views": "4350 views",
+      "image": "/beverages/images/fresh-lemon-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 22 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 38.7mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 138mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 22,
+      "calories": 22
+    },
+    {
+      "id": "apple-juice",
+      "name": "Pure Cold-Pressed Apple Juice",
+      "score": 9.6,
+      "subtitle": "Unfiltered cloudy juice cold-pressed from crisp heirloom apples; rich in natural pectin, q...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Temperate Mountain Orchards (Himachal, Kashmir, Washington)",
+      "badge": "Quercetin & Polyphenol Orchard Press",
+      "badgeType": "popular",
+      "views": "2700 views",
+      "image": "/beverages/images/apple-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 101mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "mango-juice",
+      "name": "Pure Fresh Mango Juice (Aam Ras)",
+      "score": 9.9,
+      "subtitle": "100% pure unsweetened nectar extracted from vine-ripened Alphonso, Kesar, or Dasheri mango...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Tropical South Asia",
+      "badge": "King of Fruits & Beta-Carotene",
+      "badgeType": "trending",
+      "views": "4425 views",
+      "image": "/beverages/images/mango-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 60 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.4mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 168mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 60,
+      "calories": 60
+    },
+    {
+      "id": "pure-pineapple-juice",
+      "name": "Pure Cold-Pressed Pineapple Juice",
+      "score": 9.7,
+      "subtitle": "100% pure cold-pressed golden pineapple juice; packed with active bromelain enzyme, high v...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Tropical Americas & Coastal India",
+      "badge": "Pure Bromelain Digestive Enzyme",
+      "badgeType": "popular",
+      "views": "2625 views",
+      "image": "/beverages/images/pure-pineapple-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 50 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 47.8mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 109mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 50,
+      "calories": 50
+    },
+    {
+      "id": "grape-juice",
+      "name": "Pure Concord Red Grape Juice",
+      "score": 9.7,
+      "subtitle": "Deep midnight-purple nectar cold-pressed from whole dark Concord grapes; rich in resveratr...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Mediterranean & North American Vineyards",
+      "badge": "Resveratrol & Endothelial Protection",
+      "badgeType": "trending",
+      "views": "2475 views",
+      "image": "/beverages/images/grape-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 60 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 132mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 60,
+      "calories": 60
+    },
+    {
+      "id": "guava-juice",
+      "name": "Fresh Pink Guava Juice",
+      "score": 9.8,
+      "subtitle": "Thick, fragrant coral-pink nectar cold-pressed from ripe pink guavas; contains an astonish...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Tropical Americas & South Asia",
+      "badge": "4x Vitamin C of Oranges & Pectin",
+      "badgeType": "popular",
+      "views": "3150 views",
+      "image": "/beverages/images/guava-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 51 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 180.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 284mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 51,
+      "calories": 51
+    },
+    {
+      "id": "grapefruit-juice",
+      "name": "Fresh Pink Grapefruit Juice",
+      "score": 9.6,
+      "subtitle": "Zesty, bitter-sweet ruby citrus juice freshly squeezed from ripe pink grapefruits; rich in...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Subtropical Caribbean & Americas",
+      "badge": "Naringin & Metabolic Insulin Sensitivity",
+      "badgeType": "trending",
+      "views": "2250 views",
+      "image": "/beverages/images/grapefruit-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 39 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 38.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 162mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 39,
+      "calories": 39
+    },
+    {
+      "id": "calamansi-juice",
+      "name": "Calamansi (Philippine Lime) Juice",
+      "score": 9.7,
+      "subtitle": "Prized golden micro-citrus of the Philippines; intensely aromatic with a complex mandarin-...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Southeast Asia & Philippines",
+      "badge": "Citroflavonoids & Alkaline Immunity",
+      "badgeType": "popular",
+      "views": "2070 views",
+      "image": "/beverages/images/calamansi-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 25 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 45.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 130mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "fresh-tomato-juice",
+      "name": "Pure Cold-Pressed Tomato Juice",
+      "score": 9.7,
+      "subtitle": "Savory, ruby-red cold-pressed juice extracted from sun-ripened vine tomatoes; dense in bio...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Mesoamerica & Global Temperate",
+      "badge": "Lycopene Shield & Potassium Balance",
+      "badgeType": "popular",
+      "views": "2400 views",
+      "image": "/beverages/images/fresh-tomato-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 17 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 13.7mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 229mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 17,
+      "calories": 17
+    },
+    {
+      "id": "blueberry-juice",
+      "name": "Pure Wild Blueberry Juice",
+      "score": 9.9,
+      "subtitle": "Deep indigo-violet nectar cold-pressed from whole wild lowbush blueberries; loaded with ma...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Subarctic & Boreal North America",
+      "badge": "Anthocyanin Neuro-Protection",
+      "badgeType": "trending",
+      "views": "3600 views",
+      "image": "/beverages/images/blueberry-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 57 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 7.2mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Pure",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 57,
+      "calories": 57
+    },
+    {
+      "id": "strawberry-juice",
+      "name": "Fresh Cold-Pressed Strawberry Juice",
+      "score": 9.7,
+      "subtitle": "Fragrant, jewel-toned ruby juice cold-pressed from whole ripe strawberries; exceptionally ...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Temperate & Subtropical Hills",
+      "badge": "Ellagic Acid & Folate Radiance",
+      "badgeType": "popular",
+      "views": "2850 views",
+      "image": "/beverages/images/strawberry-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 32 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 58.8mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 153mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 32,
+      "calories": 32
+    },
+    {
+      "id": "prune-juice",
+      "name": "Pure Prune Juice",
+      "score": 9.6,
+      "subtitle": "Rich, amber-brown water extract of dried French d'Agen plums; famous worldwide for natural...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Mediterranean & California Valleys",
+      "badge": "Natural Sorbitol & Gentle Bowel Motility",
+      "badgeType": "popular",
+      "views": "2550 views",
+      "image": "/beverages/images/prune-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 71 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Hydrating",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 276mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 71,
+      "calories": 71
+    },
+    {
+      "id": "peach-nectar-juice",
+      "name": "Fresh Peach & Apricot Nectar",
+      "score": 9.6,
+      "subtitle": "Velvety, aromatic golden-coral nectar prepared from ripe peaches and apricots; loaded with...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Temperate Mountain Valleys",
+      "badge": "Lutein & Beta-Carotene Skin Defense",
+      "badgeType": "popular",
+      "views": "2325 views",
+      "image": "/beverages/images/peach-nectar-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 45 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 6.6mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 190mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "lychee-juice",
+      "name": "Fresh Lychee (Litchi) Juice",
+      "score": 9.7,
+      "subtitle": "Exquisite, floral translucent nectar cold-pressed from peeled fresh lychees; delivers high...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Subtropical South China & Northern India (Bihar)",
+      "badge": "Oligonol Polyphenols & Copper",
+      "badgeType": "popular",
+      "views": "2775 views",
+      "image": "/beverages/images/lychee-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 66 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 71.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 171mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 66,
+      "calories": 66
+    },
+    {
+      "id": "papaya-juice",
+      "name": "Fresh Papaya Juice",
+      "score": 9.8,
+      "subtitle": "Golden-orange tropical elixir cold-pressed from ripe sweet papayas; loaded with proteolyti...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Mesoamerica & Tropical Global",
+      "badge": "Papain Enzyme & Liver Cleanser",
+      "badgeType": "popular",
+      "views": "3225 views",
+      "image": "/beverages/images/papaya-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 60.9mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 182mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "passionfruit-juice",
+      "name": "Pure Passion Fruit Juice",
+      "score": 9.8,
+      "subtitle": "Incomparably fragrant, tart tropical nectar extracted from golden-yellow pulp; rich in nat...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Tropical South America (Brazil, Colombia)",
+      "badge": "Passiflorine & Vitamin A Vitality",
+      "badgeType": "trending",
+      "views": "2475 views",
+      "image": "/beverages/images/passionfruit-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 51 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 30.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 278mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 51,
+      "calories": 51
+    },
+    {
+      "id": "dragon-fruit-juice",
+      "name": "Red Dragon Fruit Juice (Pitaya)",
+      "score": 9.8,
+      "subtitle": "Hypnotic, electric-magenta juice pressed from deep red-fleshed pitaya; packed with betacya...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Central America & Southeast Asia",
+      "badge": "Betacyanin Antioxidants & Prebiotics",
+      "badgeType": "trending",
+      "views": "3150 views",
+      "image": "/beverages/images/dragon-fruit-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 50 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 9.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 190mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 50,
+      "calories": 50
+    },
+    {
+      "id": "kiwi-juice",
+      "name": "Fresh Green Kiwi Juice",
+      "score": 9.8,
+      "subtitle": "Zesty emerald nectar cold-pressed from ripe green kiwifruits; contains double the vitamin ...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "East Asia & New Zealand",
+      "badge": "Actinidin Enzyme & Double Vitamin C",
+      "badgeType": "popular",
+      "views": "2670 views",
+      "image": "/beverages/images/kiwi-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 92.7mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 237mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "jamun-juice",
+      "name": "Jamun (Black Plum) Juice",
+      "score": 9.9,
+      "subtitle": "Intensely astringent, deep purple nectar pressed from ripe Indian black plums; celebrated ...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Indian Subcontinent & Southeast Asia",
+      "badge": "Jamboline & Ayurvedic Diabetes Care",
+      "badgeType": "trending",
+      "views": "3975 views",
+      "image": "/beverages/images/jamun-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 30 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 160mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "bael-juice",
+      "name": "Bael (Wood Apple) Juice",
+      "score": 9.9,
+      "subtitle": "Sacred Ayurvedic summer cooler prepared from the aromatic fibrous pulp of the hard-shelled...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Indian Subcontinent Dry Deciduous Forests",
+      "badge": "Marmelosin Gut Healer & Pitta Pacifier",
+      "badgeType": "popular",
+      "views": "3600 views",
+      "image": "/beverages/images/bael-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 62 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 15.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 240mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 62,
+      "calories": 62
+    },
+    {
+      "id": "sugarcane-juice",
+      "name": "Raw Sugarcane Juice (Ganna with Ginger & Lemon)",
+      "score": 9.9,
+      "subtitle": "100% raw unrefined grass juice freshly crushed through heavy steel rollers with fresh ging...",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Tropical South & Southeast Asia",
+      "badge": "Raw Natural Electrolytes & Liver Rejuvenator",
+      "badgeType": "popular",
+      "views": "4650 views",
+      "image": "/beverages/images/sugarcane-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 74 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 8.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 140mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 74,
+      "calories": 74
+    },
+    {
+      "id": "carrot-juice",
+      "name": "Pure Cold-Pressed Carrot Juice",
+      "score": 9.8,
+      "subtitle": "100% pure cold-pressed juice extracted from sweet, crisp orange and red carrots; concentra...",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Temperate & Subtropical Global Roots",
+      "badge": "Provitamin A & Macular Defense",
+      "badgeType": "popular",
+      "views": "3900 views",
+      "image": "/beverages/images/carrot-juice.webp",
+      "benefits": [
+        "skin",
+        "immunity",
+        "eyes"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 40 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Beta-Carotene",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Potassium: 292mg",
+          "icon": "Droplets"
+        }
+      ],
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "palm-nectar",
+      "name": "Fresh Palm Nectar (Pathaneer / Padaneer / Neera)",
+      "score": 9.5,
+      "subtitle": "Pure, unfermented sweet morning sap tapped from the palmyra palm, rich in natural minerals, low GI sugars & vitamin C",
+      "category": "Pure Hydration & Natural Electrolytes",
+      "botanicalName": "Borassus flabellifer",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 12mg",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "Natural Prebiotics",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/beverages/images/palm-nectar.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Instant Hydration"
+        },
+        {
+          "id": "digestion",
+          "name": "Gut Health"
+        },
+        {
+          "id": "heart",
+          "name": "Electrolyte Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 ml raw unfermented sap",
+        "calories_kcal": 48,
+        "carbohydrates_g": 12.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.3,
+        "fat_g": 0.0,
+        "sugars_g": 11.2,
+        "potassium_mg": 160,
+        "vitaminC_mg": 12.0
+      },
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "mandarin-tangerine-juice",
+      "name": "Mandarin / Tangerine Juice",
+      "score": 9.4,
+      "subtitle": "Sweet aromatic cold-pressed mandarin juice packed with vitamin C, hesperidin, and synephrine-free citrus flavonoids.",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Southeast Asia, Nagpur & Mediterranean Groves",
+      "badge": "Nobiletin Flavonoid Rich",
+      "badgeType": "popular",
+      "views": "2.1k views",
+      "image": "/beverages/images/mandarin-tangerine-juice.webp",
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 31.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 178mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "lime-juice",
+      "name": "Fresh Lime Juice (Kagzi Nimbu)",
+      "score": 9.6,
+      "subtitle": "Ultra-low-calorie alkalizing citrus extract high in natural citric acid, limonoids, and vitamin C.",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Indian Subcontinent & Tropical Tropics",
+      "badge": "Citrate Kidney Shield",
+      "badgeType": "popular",
+      "views": "3.4k views",
+      "image": "/beverages/images/lime-juice.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 25 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 30.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 117mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "yuzu-juice",
+      "name": "Japanese Yuzu Citrus Juice",
+      "score": 9.3,
+      "subtitle": "Fragrant aromatic East Asian citrus juice rich in hesperidin, naringin, and mood-calming volatile oils.",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "East Asia (Japan & Korea)",
+      "badge": "Rare Aromatic Limonoids",
+      "badgeType": "trending",
+      "views": "1.6k views",
+      "image": "/beverages/images/yuzu-juice.webp",
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 21 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 40.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 150mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 21,
+      "calories": 21
+    },
+    {
+      "id": "aam-panna",
+      "name": "Aam Panna (Raw Mango Juice)",
+      "score": 9.7,
+      "subtitle": "Traditional roasted raw green mango drink spiced with roasted cumin, mint, and black salt for intense summer cooling.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Indian Subcontinent",
+      "badge": "Heatstroke Electrolyte Shield",
+      "badgeType": "popular",
+      "views": "4.2k views",
+      "image": "/beverages/images/aam-panna.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 38 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 135mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 38,
+      "calories": 38
+    },
+    {
+      "id": "mangosteen-juice",
+      "name": "Mangosteen Juice",
+      "score": 9.5,
+      "subtitle": "Velvety tropical juice containing potent xanthone antioxidants that calm systemic inflammatory pathways.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Maritime Southeast Asia & Southern India",
+      "badge": "Alpha-Mangostin Xanthones",
+      "badgeType": "trending",
+      "views": "1.9k views",
+      "image": "/beverages/images/mangosteen-juice.webp",
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 49 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 4.8mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 95mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 49,
+      "calories": 49
+    },
+    {
+      "id": "starfruit-juice",
+      "name": "Starfruit (Carambola) Juice",
+      "score": 8.9,
+      "subtitle": "Crisp low-calorie tropical juice bursting with vitamin C, gallic acid, and refreshing hydration.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Southeast Asia & Tropical India",
+      "badge": "Light Crisp Hydration",
+      "badgeType": "popular",
+      "views": "1.2k views",
+      "image": "/beverages/images/starfruit-juice.webp",
+      "benefits": [
+        "immunity",
+        "weight",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 29 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 34.4mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 133mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 29,
+      "calories": 29
+    },
+    {
+      "id": "soursop-juice",
+      "name": "Soursop (Graviola) Juice",
+      "score": 9.2,
+      "subtitle": "Creamy pineapple-strawberry flavored tropical juice rich in vitamin C, potassium, and soothing plant phytonutrients.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Tropical Americas & South India",
+      "badge": "Creamy Botanical Defense",
+      "badgeType": "trending",
+      "views": "2.4k views",
+      "image": "/beverages/images/soursop-juice.webp",
+      "benefits": [
+        "immunity",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 56 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 20.6mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 230mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 56,
+      "calories": 56
+    },
+    {
+      "id": "acai-berry-juice",
+      "name": "Açaí Berry Juice",
+      "score": 9.7,
+      "subtitle": "Deep violet Amazonian super-berry juice loaded with anthocyanins, healthy omega-9 lipids, and ultra-low natural sugar.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Amazon Rainforest Basin (Brazil)",
+      "badge": "ORAC Anthocyanin Giant",
+      "badgeType": "trending",
+      "views": "3.1k views",
+      "image": "/beverages/images/acai-berry-juice.webp",
+      "benefits": [
+        "brain",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 62 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 2.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 105mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 62,
+      "calories": 62
+    },
+    {
+      "id": "raspberry-juice",
+      "name": "Raspberry Juice",
+      "score": 9.5,
+      "subtitle": "Vibrant ruby berry juice exceptionally low in sugar yet packed with ellagic acid, quercetin, and vitamin C.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Temperate Europe, Himalayas & North America",
+      "badge": "Ellagic Acid & Ketone Polyphenols",
+      "badgeType": "popular",
+      "views": "2.2k views",
+      "image": "/beverages/images/raspberry-juice.webp",
+      "benefits": [
+        "skin",
+        "weight",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 44 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 26.2mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 151mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 44,
+      "calories": 44
+    },
+    {
+      "id": "blackberry-juice",
+      "name": "Blackberry Juice",
+      "score": 9.5,
+      "subtitle": "Inky dark purple cold-pressed blackberry juice supplying vitamin K, manganese, and neuroprotective anthocyanins.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "North America, Europe & Cool Hills",
+      "badge": "Brain & Gut Anthocyanins",
+      "badgeType": "popular",
+      "views": "1.9k views",
+      "image": "/beverages/images/blackberry-juice.webp",
+      "benefits": [
+        "brain",
+        "skin",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 21.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 162mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "blackcurrant-juice",
+      "name": "Blackcurrant Juice",
+      "score": 9.6,
+      "subtitle": "Tangy deep violet European berry juice delivering ultra-high vitamin C and eye-microcirculation anthocyanins.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Northern Europe & Cool Temperate Zones",
+      "badge": "3x Orange Vitamin C Density",
+      "badgeType": "popular",
+      "views": "2.0k views",
+      "image": "/beverages/images/blackcurrant-juice.webp",
+      "benefits": [
+        "immunity",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 140.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 265mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "red-currant-juice",
+      "name": "Red Currant Juice",
+      "score": 9.1,
+      "subtitle": "Brightruby tangy berry press abundant in potassium, vitamin C, and natural organic malic-citric acids.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Western Europe & Temperate Highlands",
+      "badge": "Crisp Electrolyte Polyphenols",
+      "badgeType": "organic",
+      "views": "1.1k views",
+      "image": "/beverages/images/red-currant-juice.webp",
+      "benefits": [
+        "immunity",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 41.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 240mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "mulberry-juice",
+      "name": "Mulberry (Shahtoot) Juice",
+      "score": 9.3,
+      "subtitle": "Sweet earthy purple shahtoot berry juice supplying natural iron, resveratrol, and blood-nourishing anthocyanins.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Persia, Himalayas & North India",
+      "badge": "Resveratrol & Iron Rich",
+      "badgeType": "popular",
+      "views": "2.3k views",
+      "image": "/beverages/images/mulberry-juice.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.4mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 194mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "goji-berry-juice",
+      "name": "Goji Berry (Wolfberry) Juice",
+      "score": 9.4,
+      "subtitle": "Ruby-orange tonic packed with macular zeaxanthin carotenoids and adaptogenic LBP polysaccharides.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Ningxia & Himalayan Foothills",
+      "badge": "Zeaxanthin Vision Shield",
+      "badgeType": "trending",
+      "views": "1.7k views",
+      "image": "/beverages/images/goji-berry-juice.webp",
+      "benefits": [
+        "skin",
+        "immunity",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 52 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 198mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 52,
+      "calories": 52
+    },
+    {
+      "id": "pear-juice",
+      "name": "Pear Juice",
+      "score": 9.2,
+      "subtitle": "Gentle, low-acid cloudy pear press containing natural sorbitol and pectin to soothe sensitive digestion.",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Himalayan Valleys, Kashmir & Temperate Orchards",
+      "badge": "Hypoallergenic Gut Gentle",
+      "badgeType": "popular",
+      "views": "2.0k views",
+      "image": "/beverages/images/pear-juice.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 4.2mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 116mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "peach-juice",
+      "name": "Peach Juice",
+      "score": 9.3,
+      "subtitle": "Fragrant stone-fruit juice pressed from sun-ripened peaches delivering beta-carotene, potassium, and chlorogenic acid.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Northwest China, Himachal & Temperate Orchards",
+      "badge": "Skin Lutein & Vitamin A",
+      "badgeType": "popular",
+      "views": "1.8k views",
+      "image": "/beverages/images/peach-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 6.6mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 175mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "nectarine-juice",
+      "name": "Nectarine Juice",
+      "score": 9.3,
+      "subtitle": "Crisp-sweet smooth-skin stone-fruit juice rich in niacin (vitamin B3), beta-carotene, and potassium.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "East Asia & Mediterranean Climates",
+      "badge": "Niacin & Beta-Carotene",
+      "badgeType": "organic",
+      "views": "1.3k views",
+      "image": "/beverages/images/nectarine-juice.webp",
+      "benefits": [
+        "skin",
+        "heart",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 44 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 9.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 201mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 44,
+      "calories": 44
+    },
+    {
+      "id": "apricot-juice",
+      "name": "Apricot Juice",
+      "score": 9.3,
+      "subtitle": "Velvety amber Himalayan & orchard apricot press rich in pro-vitamin A, lutein, and potassium.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Central Asia, Ladakh & Caucasus",
+      "badge": "Beta-Carotene & Potassium",
+      "badgeType": "popular",
+      "views": "1.9k views",
+      "image": "/beverages/images/apricot-juice.webp",
+      "benefits": [
+        "skin",
+        "heart",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 10.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 259mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "plum-juice",
+      "name": "Plum Juice (Aloo Bukhara)",
+      "score": 9.2,
+      "subtitle": "Tart-sweet crimson plum juice rich in anthocyanins, neochlorogenic acid, and gentle bone-friendly boron.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Himachal Hills, Europe & Temperate Orchards",
+      "badge": "Neochlorogenic Gut Flow",
+      "badgeType": "popular",
+      "views": "1.6k views",
+      "image": "/beverages/images/plum-juice.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 9.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 157mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "cantaloupe-juice",
+      "name": "Cantaloupe (Muskmelon) Juice",
+      "score": 9.4,
+      "subtitle": "Sweet aromatic summer Kharbuja juice bursting with pro-vitamin A, vitamin C, and natural cellular water.",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "Persia, India & Mediterranean",
+      "badge": "Beta-Carotene & Adenosine",
+      "badgeType": "popular",
+      "views": "2.5k views",
+      "image": "/beverages/images/cantaloupe-juice.webp",
+      "benefits": [
+        "skin",
+        "heart",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 34 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.7mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 267mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 34,
+      "calories": 34
+    },
+    {
+      "id": "honeydew-juice",
+      "name": "Honeydew Melon Juice",
+      "score": 9.3,
+      "subtitle": "Cool pale-emerald melon cooler packed with vitamin C, potassium, and thirst-quenching water.",
+      "category": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "originClimate": "France, Algeria & North India (Sarda)",
+      "badge": "Potassium & B6 Hydrator",
+      "badgeType": "popular",
+      "views": "1.7k views",
+      "image": "/beverages/images/honeydew-juice.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 36 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 228mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 36,
+      "calories": 36
+    },
+    {
+      "id": "kokum-juice",
+      "name": "Kokum Juice (Garcinia indica)",
+      "score": 9.6,
+      "subtitle": "Deep ruby coastal Indian summer cooler rich in garcinol, hydroxycitric acid (HCA), and gastric-soothing anthocyanins.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Western Ghats (Konkan, Goa & Coastal Maharashtra)",
+      "badge": "Garcinol & HCA Metabolic Shield",
+      "badgeType": "popular",
+      "views": "3.0k views",
+      "image": "/beverages/images/kokum-juice.webp",
+      "benefits": [
+        "digestion",
+        "weight",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 24 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 12.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 145mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
+      "id": "falsa-juice",
+      "name": "Falsa (Indian Sherbet Berry) Juice",
+      "score": 9.3,
+      "subtitle": "Ephemeral ruby-purple North Indian summer berry cooler brimming with iron, potassium, and thirst-quenching anthocyanins.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Indian Subcontinent (Punjab, UP, Rajasthan)",
+      "badge": "Summer Cooling Anthocyanins",
+      "badgeType": "trending",
+      "views": "2.4k views",
+      "image": "/beverages/images/falsa-juice.webp",
+      "benefits": [
+        "heart",
+        "immunity",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 45 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 22.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 290mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "custard-apple-juice",
+      "name": "Custard Apple (Sitaphal) Juice",
+      "score": 9.1,
+      "subtitle": "Naturally sweet creamy seed-strained Sitaphal pulp nectar packed with vitamin B6, magnesium, and potassium.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Tropical Americas & Deccan India",
+      "badge": "Vitamin B6 & Magnesium",
+      "badgeType": "popular",
+      "views": "2.6k views",
+      "image": "/beverages/images/custard-apple-juice.webp",
+      "benefits": [
+        "energy",
+        "brain",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 86 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 32.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 247mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 86,
+      "calories": 86
+    },
+    {
+      "id": "tamarind-juice",
+      "name": "Tamarind (Imli) Juice",
+      "score": 9.1,
+      "subtitle": "Tangy-earthy mineral-rich tamarind cooler containing tartaric acid, magnesium, and polyphenols for digestion.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Tropical Africa & Indian Subcontinent",
+      "badge": "Tartaric Acid & Magnesium",
+      "badgeType": "popular",
+      "views": "2.0k views",
+      "image": "/beverages/images/tamarind-juice.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 52 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 2.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 156mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 52,
+      "calories": 52
+    },
+    {
+      "id": "fig-juice",
+      "name": "Fig (Anjeer) Juice",
+      "score": 9.2,
+      "subtitle": "Honeyed botanical Anjeer nectar delivering plant-based calcium, potassium, prebiotic fiber, and natural iron.",
+      "category": "Tropical, Berry & Exotic Wellness Nectars",
+      "originClimate": "Mediterranean Basin & Western Asia",
+      "badge": "Prebiotic Calcium & Iron",
+      "badgeType": "popular",
+      "views": "1.9k views",
+      "image": "/beverages/images/fig-juice.webp",
+      "benefits": [
+        "digestion",
+        "energy",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 68 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 2.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 212mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 68,
+      "calories": 68
+    },
+    {
+      "id": "abcd-juice",
+      "name": "ABCD Juice (Apple, Beetroot, Carrot, Dates)",
+      "score": 9.7,
+      "subtitle": "Classic ABC miracle trio enriched with 1–2 pitted Medjool/Kimiya dates for natural iron, potassium, and sustained athletic stamina.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Clinical & Ayurvedic Hydration",
+      "badge": "Hemoglobin & Iron Boost",
+      "badgeType": "popular",
+      "views": "4.8k views",
+      "image": "/beverages/images/abcd-juice.webp",
+      "benefits": [
+        "energy",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 64 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 12.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 265mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 64,
+      "calories": 64
+    },
+    {
+      "id": "abcg-juice",
+      "name": "ABCG Juice (Apple, Beetroot, Carrot, Ginger)",
+      "score": 9.8,
+      "subtitle": "The classic ABC skin-and-blood elixir elevated with pungent fresh ginger root to ignite digestion and cut earthy heaviness.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Holistic & Ayurvedic Juice Bars",
+      "badge": "Warming Bioactive Gingerols",
+      "badgeType": "popular",
+      "views": "5.1k views",
+      "image": "/beverages/images/abcg-juice.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 15.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 225mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "abcl-juice",
+      "name": "ABCL Juice (Apple, Beetroot, Carrot, Lemon)",
+      "score": 9.8,
+      "subtitle": "Classic ABC juice finished with fresh squeezed lemon to boost vitamin C iron absorption and brighten flavor.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Clinical Functional Juice Bars",
+      "badge": "Enhanced Iron Absorption",
+      "badgeType": "popular",
+      "views": "4.3k views",
+      "image": "/beverages/images/abcl-juice.webp",
+      "benefits": [
+        "immunity",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 41 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 26.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 220mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 41,
+      "calories": 41
+    },
+    {
+      "id": "abcp-juice",
+      "name": "ABCP Juice (Apple, Beetroot, Carrot, Pomegranate)",
+      "score": 9.8,
+      "subtitle": "Powerhouse ruby quartet uniting classic ABC nutrition with punicalagin-rich pomegranate arils for arterial and blood health.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Wellness Clinics & Modern Kitchens",
+      "badge": "Punicalagin + Nitrate Duo",
+      "badgeType": "trending",
+      "views": "3.9k views",
+      "image": "/beverages/images/abcp-juice.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 240mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "abc-amla-juice",
+      "name": "ABC + Amla Juice (Apple, Beetroot, Carrot, Indian Gooseberry)",
+      "score": 9.9,
+      "subtitle": "The ultimate hair, skin, and immunity tonic fusing classic ABC juice with vitamin-C-dense wild Amla (Indian Gooseberry).",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Indian Holistic & Ayurvedic Nutrition",
+      "badge": "Extreme Vitamin C Collagen Blend",
+      "badgeType": "popular",
+      "views": "5.4k views",
+      "image": "/beverages/images/abc-amla-juice.webp",
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 95.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 235mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "carrot-orange-ginger-juice",
+      "name": "Carrot + Orange + Ginger Juice",
+      "score": 9.7,
+      "subtitle": "Vibrant golden sunrise press uniting sweet beta-carotene carrots, vitamin-C oranges, and warming anti-inflammatory ginger.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Global Cold-Pressed Juice Culture",
+      "badge": "Beta-Carotene & Vitamin C Synergy",
+      "badgeType": "popular",
+      "views": "4.1k views",
+      "image": "/beverages/images/carrot-orange-ginger-juice.webp",
+      "benefits": [
+        "immunity",
+        "skin",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 44 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 38.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 230mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 44,
+      "calories": 44
+    },
+    {
+      "id": "carrot-apple-celery-juice",
+      "name": "Carrot + Apple + Celery Juice",
+      "score": 9.6,
+      "subtitle": "Crisp subtly sweet alkaline blend mixing cellular celery salts, orchard apple polyphenols, and soothing carrot beta-carotene.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Global Wellness Juicing",
+      "badge": "Apigenin & Carotenoid Balance",
+      "badgeType": "popular",
+      "views": "2.9k views",
+      "image": "/beverages/images/carrot-apple-celery-juice.webp",
+      "benefits": [
+        "heart",
+        "digestion",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 36 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 11.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 245mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 36,
+      "calories": 36
+    },
+    {
+      "id": "carrot-tomato-beetroot-juice",
+      "name": "Carrot + Tomato + Beetroot Juice",
+      "score": 9.6,
+      "subtitle": "Low-sugar savoury-sweet red vegetable trinity loading lycopene, betalains, nitrates, and beta-carotene in one glass.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Indian & European Savoury Juice Tradition",
+      "badge": "Lycopene + Betalain Heart Shield",
+      "badgeType": "popular",
+      "views": "2.8k views",
+      "image": "/beverages/images/carrot-tomato-beetroot-juice.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 29 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 16.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 260mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 29,
+      "calories": 29
+    },
+    {
+      "id": "beetroot-pomegranate-lemon-juice",
+      "name": "Beetroot + Pomegranate + Lemon Juice",
+      "score": 9.8,
+      "subtitle": "Deep ruby endothelial performance elixir pairing vasodilating beetroot nitrates with antioxidant pomegranate & bright lemon.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Clinical Cardiology & Sports Nutrition",
+      "badge": "Max Nitric Oxide & Iron Lift",
+      "badgeType": "trending",
+      "views": "3.7k views",
+      "image": "/beverages/images/beetroot-pomegranate-lemon-juice.webp",
+      "benefits": [
+        "heart",
+        "energy",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 24.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 255mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "beetroot-carrot-cucumber-juice",
+      "name": "Beetroot + Carrot + Cucumber Juice",
+      "score": 9.5,
+      "subtitle": "Light, fruit-free vegetable hydrator combining cooling silica-rich cucumber with blood-building beetroot and carrot.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Functional Naturopathic Juice Therapy",
+      "badge": "Cooling Nitrate & Silica Press",
+      "badgeType": "popular",
+      "views": "2.6k views",
+      "image": "/beverages/images/beetroot-carrot-cucumber-juice.webp",
+      "benefits": [
+        "skin",
+        "weight",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 28 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 9.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 215mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 28,
+      "calories": 28
+    },
+    {
+      "id": "green-abc-juice",
+      "name": "Green ABC (Green Apple, Spinach, Cucumber, Celery)",
+      "score": 9.7,
+      "subtitle": "Refreshing emerald green answer to ABC juice—uniting crisp Granny Smith apple, baby spinach, cucumber, and celery.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Clean-Eating Movement",
+      "badge": "Chlorophyll & Nitrate Cleanse",
+      "badgeType": "popular",
+      "views": "4.6k views",
+      "image": "/beverages/images/green-abc-juice.webp",
+      "benefits": [
+        "digestion",
+        "weight",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 24 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 238mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
+      "id": "cucumber-mint-lemon-ginger-juice",
+      "name": "Cucumber + Mint + Lemon + Ginger Juice",
+      "score": 9.6,
+      "subtitle": "Ultra-light 15 kcal cooling press uniting hydrating cucumber, digestive mint, vitamin-C lemon, and thermogenic ginger.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Global Spa & Detox Bars",
+      "badge": "Zero-Crash Cooling Detox",
+      "badgeType": "popular",
+      "views": "3.5k views",
+      "image": "/beverages/images/cucumber-mint-lemon-ginger-juice.webp",
+      "benefits": [
+        "weight",
+        "digestion",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 15 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 155mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 15,
+      "calories": 15
+    },
+    {
+      "id": "lauki-mint-amla-juice",
+      "name": "Bottle Gourd (Lauki) + Mint + Amla Juice",
+      "score": 9.8,
+      "subtitle": "Iconic Indian morning wellness press combining cooling Lauki gourd, crisp mint, and vitamin-C-rich Amla for heart and metabolic calm.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Classical Indian Naturopathy & Ayurveda",
+      "badge": "Heart & Cholesterol Cooler",
+      "badgeType": "popular",
+      "views": "5.6k views",
+      "image": "/beverages/images/lauki-mint-amla-juice.webp",
+      "benefits": [
+        "heart",
+        "weight",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 16 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 42.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 165mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 16,
+      "calories": 16
+    },
+    {
+      "id": "ash-gourd-lemon-ginger-juice",
+      "name": "Ash Gourd (White Pumpkin) + Lemon + Ginger Juice",
+      "score": 9.8,
+      "subtitle": "Refreshing Satvic morning detox press pairing ultra-cooling Safed Petha (ash gourd) with bright lemon and digestive ginger.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Ayurveda & Yogic Satvic Kitchens",
+      "badge": "Pranic Alkaline Gut Healer",
+      "badgeType": "popular",
+      "views": "4.9k views",
+      "image": "/beverages/images/ash-gourd-lemon-ginger-juice.webp",
+      "benefits": [
+        "digestion",
+        "brain",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 14 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 22.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 125mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 14,
+      "calories": 14
+    },
+    {
+      "id": "spinach-pineapple-green-apple-juice",
+      "name": "Spinach + Pineapple + Green Apple Juice",
+      "score": 9.6,
+      "subtitle": "Beginner-friendly emerald juice balancing mineral-rich baby spinach with bromelain pineapple and tart green apple.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Cold-Pressed Juice Bars",
+      "badge": "Bromelain + Chlorophyll Fusion",
+      "badgeType": "popular",
+      "views": "3.2k views",
+      "image": "/beverages/images/spinach-pineapple-green-apple-juice.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 39 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 29.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 225mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 39,
+      "calories": 39
+    },
+    {
+      "id": "kale-cucumber-green-apple-lemon-juice",
+      "name": "Kale + Cucumber + Green Apple + Lemon Juice",
+      "score": 9.7,
+      "subtitle": "Crisp low-oxalate cruciferous green juice loaded with kale sulforaphane, vitamin K, cucumber hydration, and bright lemon.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Organic Cold-Pressed Detox Clinics",
+      "badge": "Sulforaphane & Vitamin K1",
+      "badgeType": "trending",
+      "views": "3.8k views",
+      "image": "/beverages/images/kale-cucumber-green-apple-lemon-juice.webp",
+      "benefits": [
+        "immunity",
+        "weight",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 26 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 34.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 240mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 26,
+      "calories": 26
+    },
+    {
+      "id": "pineapple-cucumber-mint-juice",
+      "name": "Pineapple + Cucumber + Mint Juice",
+      "score": 9.6,
+      "subtitle": "Light tropical-cool fusion cutting pineapple's richness with crisp cucumber hydration and cooling garden mint.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Tropical Spa & Summer Hospitality",
+      "badge": "Enzyme & Water-Weight Relief",
+      "badgeType": "popular",
+      "views": "3.3k views",
+      "image": "/beverages/images/pineapple-cucumber-mint-juice.webp",
+      "benefits": [
+        "digestion",
+        "skin",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 31 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 26.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 138mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 31,
+      "calories": 31
+    },
+    {
+      "id": "watermelon-beetroot-lime-juice",
+      "name": "Watermelon + Beetroot + Lime Juice",
+      "score": 9.7,
+      "subtitle": "Synergistic pre-workout vasodilator fusing watermelon's L-citrulline with beetroot nitrates and sharp Kagzi lime.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Sports Science Hydration",
+      "badge": "Citrulline + Nitrate Performance",
+      "badgeType": "trending",
+      "views": "3.6k views",
+      "image": "/beverages/images/watermelon-beetroot-lime-juice.webp",
+      "benefits": [
+        "energy",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 33 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 175mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 33,
+      "calories": 33
+    },
+    {
+      "id": "pomegranate-orange-ginger-juice",
+      "name": "Pomegranate + Orange + Ginger Juice",
+      "score": 9.7,
+      "subtitle": "Tangy-sweet ruby citrus blend fusing pomegranate tannins, vitamin-C oranges, and warming ginger root.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Mediterranean & Indian Juice Bars",
+      "badge": "Heart & Immunity Quartet",
+      "badgeType": "popular",
+      "views": "3.0k views",
+      "image": "/beverages/images/pomegranate-orange-ginger-juice.webp",
+      "benefits": [
+        "heart",
+        "immunity",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 49 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 210mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 49,
+      "calories": 49
+    },
+    {
+      "id": "orange-turmeric-pepper-lemon-juice",
+      "name": "Orange + Turmeric + Black Pepper + Lemon Juice",
+      "score": 9.8,
+      "subtitle": "Bright golden anti-inflammatory tonic uniting fresh raw turmeric root, bioavailability-boosting black pepper, and zesty citrus.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Functional & Ayurvedic Shots",
+      "badge": "Piperine-Activated Curcumin",
+      "badgeType": "trending",
+      "views": "4.4k views",
+      "image": "/beverages/images/orange-turmeric-pepper-lemon-juice.webp",
+      "benefits": [
+        "immunity",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 46.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 190mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "amla-ginger-honey-mint-juice",
+      "name": "Amla + Ginger + Honey + Mint Juice",
+      "score": 9.8,
+      "subtitle": "Classic Indian morning elixir pairing sour vitamin-C Amla and fiery ginger with soothing raw wild honey and cooling mint.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Traditional Indian Home Remedies",
+      "badge": "Raw Honey + Amla Rasayana",
+      "badgeType": "popular",
+      "views": "4.5k views",
+      "image": "/beverages/images/amla-ginger-honey-mint-juice.webp",
+      "benefits": [
+        "immunity",
+        "digestion",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 34 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 115.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 132mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 34,
+      "calories": 34
+    },
+    {
+      "id": "tomato-carrot-celery-lemon-juice",
+      "name": "Tomato + Carrot + Celery + Lemon Juice",
+      "score": 9.5,
+      "subtitle": "Savory low-sodium cold-pressed garden blend combining lycopene tomatoes, carrots, electrolyte celery, and crisp lemon.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Savoury Cold-Pressed Juicing",
+      "badge": "Ultra-Low-Sugar Savory Blend",
+      "badgeType": "popular",
+      "views": "2.7k views",
+      "image": "/beverages/images/tomato-carrot-celery-lemon-juice.webp",
+      "benefits": [
+        "heart",
+        "weight",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 22 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 24.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 265mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 22,
+      "calories": 22
+    },
+    {
+      "id": "nannari-juice",
+      "name": "Nannari Sherbet Juice (Indian Sarsaparilla Root)",
+      "score": 9.6,
+      "subtitle": "Traditional South Indian cooling root elixir brewed from fragrant Hemidesmus indicus root with fresh lemon and sabja seeds for instant body heat relief.",
+      "category": "Pure Hydration & Natural Electrolytes",
+      "originClimate": "South India (Tamil Nadu, Kerala, Andhra & Western Ghats)",
+      "badge": "Hemidesmus Cooling Tonic",
+      "badgeType": "popular",
+      "views": "4.3k views",
+      "image": "/beverages/images/nannari-juice.webp",
+      "benefits": [
+        "digestion",
+        "skin",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 18 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 6.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 95mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 18,
+      "calories": 18
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "all",
+      "name": "All Beverages",
+      "image": "/beverages/images/water.webp"
+    },
+    {
+      "id": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "name": "Cold-Pressed Fresh Fruit & Citrus Juices",
+      "image": "/beverages/images/mosambi-juice.webp"
+    },
+    {
+      "id": "Tropical, Berry & Exotic Wellness Nectars",
+      "name": "Tropical, Berry & Exotic Wellness Nectars",
+      "image": "/beverages/images/pomegranate-juice.webp"
+    },
+    {
+      "id": "ABC & Functional Blends",
+      "name": "ABC & Functional Blends",
+      "image": "/beverages/images/abc-juice.webp"
+    },
+    {
+      "id": "Green Juices & Therapeutic Botanical Shots",
+      "name": "Green Juices & Therapeutic Botanical Shots",
+      "image": "/beverages/images/green-detox-juice.webp"
+    },
+    {
+      "id": "Pure Hydration & Natural Electrolytes",
+      "name": "Pure Hydration & Natural Electrolytes",
+      "image": "/beverages/images/coconut-water.webp"
+    },
+    {
+      "id": "Antioxidant Teas & Botanical Infusions",
+      "name": "Antioxidant Teas & Botanical Infusions",
+      "image": "/beverages/images/green-tea.webp"
+    },
+    {
+      "id": "Cultured Probiotic Tonics & Functional Brews",
+      "name": "Cultured Probiotic Tonics & Functional Brews",
+      "image": "/beverages/images/kombucha.webp"
     }
   ]
 }

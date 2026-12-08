@@ -3,22 +3,32 @@
     {
       "id": "all",
       "name": "All Eggs",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80"
+      "image": "/eggs/images/chicken-egg.webp"
     },
     {
       "id": "Whole Poultry Eggs",
       "name": "Whole Poultry Eggs",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80"
+      "image": "/eggs/images/chicken-egg.webp"
     },
     {
       "id": "Egg Whites & Yolks",
       "name": "Egg Whites & Yolks",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80"
+      "image": "/eggs/images/chicken-egg-white.webp"
     },
     {
       "id": "Heritage & Free-Range",
       "name": "Heritage & Free-Range",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80"
+      "image": "/eggs/images/country-chicken-egg.webp"
+    },
+    {
+      "id": "Artisanal & Cured Delicacies",
+      "name": "Artisanal & Cured Delicacies",
+      "image": "/eggs/images/century-egg.webp"
+    },
+    {
+      "id": "Prepared & Culinary Eggs",
+      "name": "Prepared & Culinary Eggs",
+      "image": "/eggs/images/ramen-egg.webp"
     }
   ],
   "eggsList": [
@@ -32,7 +42,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "16.4k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/chicken-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -51,7 +61,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "chicken-egg-white",
@@ -63,7 +75,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "11.6k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/chicken-egg-white.webp",
       "benefits": [
         "brain",
         "eye",
@@ -82,7 +94,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 52,
+      "calories": 52
     },
     {
       "id": "chicken-egg-yolk",
@@ -94,7 +108,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "17.6k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/chicken-egg-yolk.webp",
       "benefits": [
         "brain",
         "eye",
@@ -113,7 +127,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 322,
+      "calories": 322
     },
     {
       "id": "duck-egg",
@@ -125,7 +141,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "17.5k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/duck-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -144,7 +160,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "quail-egg",
@@ -156,7 +174,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "12.1k views",
-      "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/quail-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -175,7 +193,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "goose-egg",
@@ -187,7 +207,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "11.0k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/goose-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -206,7 +226,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "turkey-egg",
@@ -218,7 +240,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "11.7k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/turkey-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -237,7 +259,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "pigeon-egg",
@@ -249,7 +273,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "13.6k views",
-      "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/pigeon-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -268,7 +292,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "country-chicken-egg",
@@ -280,7 +306,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "16.8k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/country-chicken-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -299,7 +325,9 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     },
     {
       "id": "desi-chicken-egg",
@@ -311,7 +339,7 @@
       "badge": "Gold Standard",
       "badgeType": "organic",
       "views": "12.6k views",
-      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=80",
+      "image": "/eggs/images/desi-chicken-egg.webp",
       "benefits": [
         "brain",
         "eye",
@@ -330,7 +358,669 @@
           "label": "Lutein: Eye",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 143,
+      "calories": 143
+    },
+    {
+      "id": "kadaknath-egg",
+      "name": "Kadaknath Chicken Egg",
+      "score": 9.6,
+      "subtitle": "Cream-shelled egg from India's fabled black chicken; lower in cholesterol and rich in amino acids and trace minerals.",
+      "category": "Heritage & Free-Range",
+      "originClimate": "Heritage Forest Pastures",
+      "badge": "Low-Cholesterol Nutrient",
+      "badgeType": "top-rated",
+      "views": "17.4k views",
+      "image": "/eggs/images/kadaknath-egg.webp",
+      "benefits": [
+        "brain",
+        "muscle",
+        "blood"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: Very",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 138",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 138,
+      "calories": 138
+    },
+    {
+      "id": "guinea-fowl-egg",
+      "name": "Guinea Fowl Egg",
+      "score": 9.3,
+      "subtitle": "Pointed, speckled egg with a hard shell safeguarding an exceptionally rich, velvety yolk loaded with vitamins A & D.",
+      "category": "Whole Poultry Eggs",
+      "originClimate": "Woodlands & Farmsteads",
+      "badge": "Thick-Shelled Rich Yolk",
+      "badgeType": "popular",
+      "views": "12.8k views",
+      "image": "/eggs/images/guinea-fowl-egg.webp",
+      "benefits": [
+        "eye",
+        "immunity",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 158",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 158,
+      "calories": 158
+    },
+    {
+      "id": "ostrich-egg",
+      "name": "Ostrich Egg",
+      "score": 9.5,
+      "subtitle": "The colossal giant of the avian kingdom (equals ~24 chicken eggs), delivering sweet, fluffy culinary volume and magnesium.",
+      "category": "Heritage & Free-Range",
+      "originClimate": "Open Savannas & Ranches",
+      "badge": "Giant Avian Wonder",
+      "badgeType": "top-rated",
+      "views": "28.1k views",
+      "image": "/eggs/images/ostrich-egg.webp",
+      "benefits": [
+        "muscle",
+        "bone",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 140",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 140,
+      "calories": 140
+    },
+    {
+      "id": "emu-egg",
+      "name": "Emu Egg",
+      "score": 9.6,
+      "subtitle": "Breathtaking dark-teal pebbled egg containing an enormous golden yolk packed with monounsaturated lipids and selenium.",
+      "category": "Heritage & Free-Range",
+      "originClimate": "Pastures & Open Bushland",
+      "badge": "Emerald Shell & Selenium",
+      "badgeType": "top-rated",
+      "views": "24.6k views",
+      "image": "/eggs/images/emu-egg.webp",
+      "benefits": [
+        "brain",
+        "heart",
+        "cellular"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 150",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 150,
+      "calories": 150
+    },
+    {
+      "id": "pheasant-egg",
+      "name": "Pheasant Egg",
+      "score": 9.3,
+      "subtitle": "Smooth olive-green jewel with delicate flavor and a large creamy yolk, treasured in European spring fine dining.",
+      "category": "Whole Poultry Eggs",
+      "originClimate": "Woodland Reserves",
+      "badge": "Gourmet Silky Yolk",
+      "badgeType": "popular",
+      "views": "11.5k views",
+      "image": "/eggs/images/pheasant-egg.webp",
+      "benefits": [
+        "eye",
+        "brain",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 152",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 152,
+      "calories": 152
+    },
+    {
+      "id": "bantam-egg",
+      "name": "Bantam Egg",
+      "score": 9.2,
+      "subtitle": "Petite heritage eggs packing an exceptionally high yolk ratio for intense golden color and concentrated micronutrients.",
+      "category": "Heritage & Free-Range",
+      "originClimate": "Cottage Farmsteads",
+      "badge": "High Yolk-to-White Ratio",
+      "badgeType": "popular",
+      "views": "13.2k views",
+      "image": "/eggs/images/bantam-egg.webp",
+      "benefits": [
+        "brain",
+        "eye",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: Very",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 148",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 148,
+      "calories": 148
+    },
+    {
+      "id": "omega3-egg",
+      "name": "Omega-3 Enriched Egg",
+      "score": 9.7,
+      "subtitle": "Farm-fresh eggs from hens fed cold-pressed flaxseed, marine algae, and kelp, delivering five times more Omega-3.",
+      "category": "Whole Poultry Eggs",
+      "originClimate": "Enriched Pasture Aviary",
+      "badge": "5x Marine Fatty Acids",
+      "badgeType": "essential",
+      "views": "21.9k views",
+      "image": "/eggs/images/omega3-egg.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "eye"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 143",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 143,
+      "calories": 143
+    },
+    {
+      "id": "pasture-raised-egg",
+      "name": "Pasture-Raised Organic Egg",
+      "score": 9.8,
+      "subtitle": "Vibrant deep-amber yolks from hens foraging freely outdoors under natural sunlight with superior Vitamin D3.",
+      "category": "Heritage & Free-Range",
+      "originClimate": "Open Sunlit Pastures",
+      "badge": "Golden Amber Lutein",
+      "badgeType": "top-rated",
+      "views": "25.7k views",
+      "image": "/eggs/images/pasture-raised-egg.webp",
+      "benefits": [
+        "eye",
+        "brain",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: Very",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 145",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 145,
+      "calories": 145
+    },
+    {
+      "id": "free-range-brown-egg",
+      "name": "Free-Range Brown Egg",
+      "score": 9.1,
+      "subtitle": "Hearty, thick brown-shelled eggs from free-roaming hens, offering dependable everyday culinary performance.",
+      "category": "Whole Poultry Eggs",
+      "originClimate": "Pasture & Meadow",
+      "badge": "Classic Breakfast Staple",
+      "badgeType": "popular",
+      "views": "19.3k views",
+      "image": "/eggs/images/free-range-brown-egg.webp",
+      "benefits": [
+        "muscle",
+        "energy",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 143",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 143,
+      "calories": 143
+    },
+    {
+      "id": "liquid-egg-white",
+      "name": "Pasteurized Liquid Egg Whites",
+      "score": 9.6,
+      "subtitle": "Zero-fat, zero-cholesterol pure liquid egg albumen, safely pasteurized for athletic shakes and lean scrambles.",
+      "category": "Egg Whites & Yolks",
+      "originClimate": "Dairy & Athletic Protein",
+      "badge": "100% Bioavailable Lean Protein",
+      "badgeType": "essential",
+      "views": "23.4k views",
+      "image": "/eggs/images/liquid-egg-white.webp",
+      "benefits": [
+        "muscle",
+        "weight",
+        "cellular"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 11g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: Moderate",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 52",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 52,
+      "calories": 52
+    },
+    {
+      "id": "egg-powder",
+      "name": "Whole Egg Powder",
+      "score": 9.0,
+      "subtitle": "Dehydrated pure whole egg powder; shelf-stable powerhouse delivering 48g protein per 100g with zero refrigeration.",
+      "category": "Egg Whites & Yolks",
+      "originClimate": "Spray-Dried Clean Nutrition",
+      "badge": "Shelf-Stable Protein Hub",
+      "badgeType": "popular",
+      "views": "14.6k views",
+      "image": "/eggs/images/egg-powder.webp",
+      "benefits": [
+        "energy",
+        "muscle",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 48g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: Very",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 592",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 592,
+      "calories": 592
+    },
+    {
+      "id": "century-egg",
+      "name": "Century Egg (Pidan)",
+      "score": 9.3,
+      "subtitle": "Traditional Chinese alkaline-cured duck egg featuring amber jelly white and a creamy dark-green umami yolk.",
+      "category": "Artisanal & Cured Delicacies",
+      "originClimate": "Traditional Chinese Fermentation",
+      "badge": "Artisanal Alkaline Umami",
+      "badgeType": "top-rated",
+      "views": "20.1k views",
+      "image": "/eggs/images/century-egg.webp",
+      "benefits": [
+        "gut",
+        "blood",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 14g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 175",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 175,
+      "calories": 175
+    },
+    {
+      "id": "salted-duck-egg",
+      "name": "Salted Duck Egg",
+      "score": 9.4,
+      "subtitle": "Brine-cured duck egg famous for its firm savory white and luxurious, glistening, bright orange-red oily yolk.",
+      "category": "Artisanal & Cured Delicacies",
+      "originClimate": "Coastal Brine Cellars",
+      "badge": "Golden Oily Yolk Umami",
+      "badgeType": "top-rated",
+      "views": "22.5k views",
+      "image": "/eggs/images/salted-duck-egg.webp",
+      "benefits": [
+        "brain",
+        "eye",
+        "flavor"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: Very",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 185",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 185,
+      "calories": 185
+    },
+    {
+      "id": "tea-egg",
+      "name": "Chinese Marble Tea Egg",
+      "score": 9.3,
+      "subtitle": "Hard-boiled eggs shell-cracked and simmered in black tea, star anise, and soy sauce to form an aromatic marble spiderweb.",
+      "category": "Artisanal & Cured Delicacies",
+      "originClimate": "Traditional Chinese Tea Houses",
+      "badge": "Antioxidant Spiced Marble",
+      "badgeType": "popular",
+      "views": "18.3k views",
+      "image": "/eggs/images/tea-egg.webp",
+      "benefits": [
+        "immunity",
+        "brain",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 146",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 146,
+      "calories": 146
+    },
+    {
+      "id": "balut",
+      "name": "Balut (Fertilized Duck Egg)",
+      "score": 9.2,
+      "subtitle": "Steamed fertilized duck egg incubated for 14-18 days; traditional nutrient powerhouse exceptionally rich in calcium.",
+      "category": "Artisanal & Cured Delicacies",
+      "originClimate": "Southeast Asian Traditional Cuisine",
+      "badge": "Calcium & Phosphorus Tonic",
+      "badgeType": "essential",
+      "views": "26.7k views",
+      "image": "/eggs/images/balut.webp",
+      "benefits": [
+        "bone",
+        "energy",
+        "blood"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 188",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 188,
+      "calories": 188
+    },
+    {
+      "id": "smoked-egg",
+      "name": "Smoked Egg",
+      "score": 9.2,
+      "subtitle": "Peeled hard-boiled eggs cold-smoked over aromatic beechwood embers, creating a golden-brown skin and creamy center.",
+      "category": "Artisanal & Cured Delicacies",
+      "originClimate": "Artisanal Smokehouse",
+      "badge": "Wood-Smoked Savory Bite",
+      "badgeType": "popular",
+      "views": "15.8k views",
+      "image": "/eggs/images/smoked-egg.webp",
+      "benefits": [
+        "flavor",
+        "muscle",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 152",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 152,
+      "calories": 152
+    },
+    {
+      "id": "onsen-tamago",
+      "name": "Onsen Tamago (Hot Spring Egg)",
+      "score": 9.5,
+      "subtitle": "Geothermally slow-cooked whole egg with a unique velvety custard white and soft, creamy firm yolk.",
+      "category": "Prepared & Culinary Eggs",
+      "originClimate": "Japanese Geothermal Springs",
+      "badge": "Silky Custard Texture",
+      "badgeType": "top-rated",
+      "views": "22.8k views",
+      "image": "/eggs/images/onsen-tamago.webp",
+      "benefits": [
+        "brain",
+        "gut",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 143",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 143,
+      "calories": 143
+    },
+    {
+      "id": "ramen-egg",
+      "name": "Ajitsuke Tamago (Ramen Egg)",
+      "score": 9.6,
+      "subtitle": "Soft-boiled egg with a gooey, jammy custard center, marinated in sweet soy, mirin, and dashi broth.",
+      "category": "Prepared & Culinary Eggs",
+      "originClimate": "Tokyo Ramen Kitchens",
+      "badge": "Jammy Yolk Umami",
+      "badgeType": "top-rated",
+      "views": "27.3k views",
+      "image": "/eggs/images/ramen-egg.webp",
+      "benefits": [
+        "brain",
+        "energy",
+        "flavor"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 150",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 150,
+      "calories": 150
+    },
+    {
+      "id": "hard-boiled-egg",
+      "name": "Hard-Boiled Egg",
+      "score": 9.4,
+      "subtitle": "The universal on-the-go fitness benchmark; whole egg simmered until whites and yolk are fully set and sliceable.",
+      "category": "Prepared & Culinary Eggs",
+      "originClimate": "Universal Kitchen Benchmark",
+      "badge": "Portable Pure Nutrition",
+      "badgeType": "essential",
+      "views": "31.2k views",
+      "image": "/eggs/images/hard-boiled-egg.webp",
+      "benefits": [
+        "muscle",
+        "satiety",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 155",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 155,
+      "calories": 155
+    },
+    {
+      "id": "poached-egg",
+      "name": "Poached Egg",
+      "score": 9.4,
+      "subtitle": "Simmered gently out of the shell; delicate tender white enclosing a warm, golden, liquid molten yolk.",
+      "category": "Prepared & Culinary Eggs",
+      "originClimate": "Classic Breakfast Gastronomy",
+      "badge": "Delicate Golden Flow",
+      "badgeType": "popular",
+      "views": "24.9k views",
+      "image": "/eggs/images/poached-egg.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Choline: High",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Calories: 143",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 143,
+      "calories": 143
     }
   ]
 }

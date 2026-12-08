@@ -24,7 +24,7 @@ export const QuickFactsBanner: React.FC = () => {
   return (
     <section className="pt-2">
       {/* Outer Single Combined Banner Container */}
-      <div className="bg-emerald-50/80 dark:bg-emerald-950/40 rounded-3xl p-5 sm:p-6 border border-emerald-200/80 dark:border-emerald-800/60 shadow-xs">
+      <div className="bg-emerald-50/90 dark:bg-emerald-950/40 rounded-3xl p-5 sm:p-6 border border-emerald-200/90 dark:border-emerald-800/60 shadow-sm">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           {/* Left Column: Did You Know Callout */}
           <div className="lg:col-span-5 flex items-center gap-4 lg:border-r border-emerald-200/70 dark:border-emerald-800/60 lg:pr-6">

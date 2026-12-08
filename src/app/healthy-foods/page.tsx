@@ -7,25 +7,32 @@ import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
+import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
+
+const CATEGORY_SORT_OPTIONS: SortOption[] = [
+  { value: 'popular', label: 'Popular' },
+  { value: 'items', label: 'Most Items' },
+  { value: 'name', label: 'Name: A to Z' },
+  { value: 'name-desc', label: 'Name: Z to A' },
+];
 import { FRUITS_LIST } from '../../data/fruitsData';
 import { VEGETABLES_LIST } from '../../data/vegetablesData';
+import { GREENS_LIST } from '../../data/greensData';
 import { GROCERIES_LIST } from '../../data/groceriesData';
 import { NUTS_SEEDS_LIST } from '../../data/nutsSeedsData';
 import { FISHES_LIST } from '../../data/fishesData';
 import { MEATS_LIST } from '../../data/meatsData';
 import { EGGS_LIST } from '../../data/eggsData';
 import { SWEETENERS_LIST } from '../../data/sweetenersData';
-import { BAKERY_LIST } from '../../data/bakeryData';
 import { BEVERAGES_LIST } from '../../data/beveragesData';
 import { COOKINGOILS_LIST } from '../../data/cookingOilsData';
 import { GRAINSCEREALS_LIST } from '../../data/grainsCerealsData';
-import { BREAKFAST_LIST } from '../../data/breakfastData';
 import { DAIRY_LIST } from '../../data/dairyData';
 import { SEEDS_LIST } from '../../data/seedsData';
 import { PULSES_LIST } from '../../data/pulsesData';
 import { MILLETS_LIST } from '../../data/milletsData';
-import { SNACKS_LIST } from '../../data/snacksData';
 import { SPICES_LIST } from '../../data/spicesData';
+import { SPROUTS_LIST } from '../../data/sproutsData';
 import {
   Apple,
   Salad,
@@ -90,36 +97,35 @@ export default function CategoryDesignPage() {
   const totalFoodsCount =
     FRUITS_LIST.length +
     VEGETABLES_LIST.length +
+    GREENS_LIST.length +
     GROCERIES_LIST.length +
     NUTS_SEEDS_LIST.length +
     FISHES_LIST.length +
     MEATS_LIST.length +
     EGGS_LIST.length +
     SWEETENERS_LIST.length +
-    BAKERY_LIST.length +
     BEVERAGES_LIST.length +
     COOKINGOILS_LIST.length +
     GRAINSCEREALS_LIST.length +
-    BREAKFAST_LIST.length +
     DAIRY_LIST.length +
     SEEDS_LIST.length +
     PULSES_LIST.length +
     MILLETS_LIST.length +
-    SNACKS_LIST.length +
-    SPICES_LIST.length;
+    SPICES_LIST.length +
+    SPROUTS_LIST.length;
 
   const sidebarCategories = [
     { id: 'all', name: 'All Categories', count: totalFoodsCount, icon: <Layers className="w-4 h-4 text-emerald-600" /> },
     { id: 'fruits', name: 'Fruits', count: FRUITS_LIST.length, icon: <Apple className="w-4 h-4 text-amber-500" /> },
     { id: 'vegetables', name: 'Vegetables', count: VEGETABLES_LIST.length, icon: <Salad className="w-4 h-4 text-emerald-500" /> },
+    { id: 'greens', name: 'Spinach & Greens', count: GREENS_LIST.length, icon: <Leaf className="w-4 h-4 text-emerald-600" /> },
+    { id: 'sprouts', name: 'Sprouts & Microgreens', count: SPROUTS_LIST.length, icon: <Sprout className="w-4 h-4 text-emerald-500" /> },
     { id: 'spices', name: 'Spices & Herbs', count: SPICES_LIST.length, icon: <Sparkles className="w-4 h-4 text-purple-500" /> },
     { id: 'millets', name: 'Ancient Millets', count: MILLETS_LIST.length, icon: <Wheat className="w-4 h-4 text-amber-600" /> },
     { id: 'pulses', name: 'Pulses, Dals & Legumes', count: PULSES_LIST.length, icon: <Sprout className="w-4 h-4 text-emerald-600" /> },
     { id: 'grains-cereals', name: 'Grains & Cereals', count: GRAINSCEREALS_LIST.length, icon: <Wheat className="w-4 h-4 text-yellow-600" /> },
-    { id: 'breakfast', name: 'Breakfast Foods', count: BREAKFAST_LIST.length, icon: <Coffee className="w-4 h-4 text-orange-500" /> },
     { id: 'dairy', name: 'Milk & Dairy', count: DAIRY_LIST.length, icon: <Milk className="w-4 h-4 text-sky-500" /> },
     { id: 'seeds', name: 'Nutrient Seeds', count: SEEDS_LIST.length, icon: <Sprout className="w-4 h-4 text-teal-600" /> },
-    { id: 'snacks', name: 'Snacks & Packaged Foods', count: SNACKS_LIST.length, icon: <Cookie className="w-4 h-4 text-amber-500" /> },
     { id: 'groceries', name: 'Groceries & Pantry', count: GROCERIES_LIST.length, icon: <ShoppingBag className="w-4 h-4 text-orange-600" /> },
     { id: 'nuts-seeds', name: 'Nuts & Seeds', count: NUTS_SEEDS_LIST.length, icon: <Nut className="w-4 h-4 text-amber-700" /> },
     { id: 'fishes', name: 'Fishes & Seafood', count: FISHES_LIST.length, icon: <Fish className="w-4 h-4 text-sky-500" /> },
@@ -127,7 +133,6 @@ export default function CategoryDesignPage() {
     { id: 'eggs', name: 'Eggs', count: EGGS_LIST.length, icon: <Egg className="w-4 h-4 text-yellow-500" /> },
     { id: 'cooking-oils', name: 'Cooking Oils & Fats', count: COOKINGOILS_LIST.length, icon: <Flame className="w-4 h-4 text-amber-500" /> },
     { id: 'beverages', name: 'Beverages & Drinks', count: BEVERAGES_LIST.length, icon: <CupSoda className="w-4 h-4 text-cyan-500" /> },
-    { id: 'bakery', name: 'Bakery & Breads', count: BAKERY_LIST.length, icon: <Cookie className="w-4 h-4 text-amber-600" /> },
     { id: 'sweeteners', name: 'Sweeteners & Sugars', count: SWEETENERS_LIST.length, icon: <Sparkles className="w-4 h-4 text-purple-500" /> },
   ];
 
@@ -137,25 +142,34 @@ export default function CategoryDesignPage() {
       name: 'Fruits',
       count: FRUITS_LIST.length,
       description: 'Natural sweetness packed with vitamins, minerals and antioxidants.',
-      image: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/fruits.webp',
       link: '/healthy-foods/fruits',
       icon: <Apple className="w-4 h-4 text-amber-500" />,
     },
     {
       id: 'vegetables',
-      name: 'Vegetables & Greens',
+      name: 'Vegetables',
       count: VEGETABLES_LIST.length,
-      description: 'Nutrient-rich leafy greens, cruciferous, root veggies and gourds for vibrant health.',
-      image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80',
+      description: 'Crisp roots, gourds, alliums, cruciferous and pods for daily culinary nutrition.',
+      image: '/images/categories/vegetables.webp',
       link: '/healthy-foods/vegetables',
       icon: <Salad className="w-4 h-4 text-emerald-500" />,
+    },
+    {
+      id: 'greens',
+      name: 'Spinach & Greens',
+      count: GREENS_LIST.length,
+      description: 'Iron-rich spinach, traditional amaranth, moringa leaves, methi and fresh culinary greens.',
+      image: '/images/categories/greens.webp',
+      link: '/healthy-foods/greens',
+      icon: <Leaf className="w-4 h-4 text-emerald-600" />,
     },
     {
       id: 'millets',
       name: 'Ancient Millets',
       count: MILLETS_LIST.length,
-      description: 'Calcium-rich ragi, iron-loaded bajra, gluten-free jowar, barnyard, foxtail and kodo millets.',
-      image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80',
+      description: 'Siridhanya positive healers, sprouted malts, ancient African fonio and climate-resilient supergrains.',
+      image: '/images/categories/millets.webp',
       link: '/healthy-foods/millets',
       icon: <Wheat className="w-4 h-4 text-amber-600" />,
     },
@@ -163,26 +177,18 @@ export default function CategoryDesignPage() {
       id: 'pulses',
       name: 'Pulses, Dals & Legumes',
       count: PULSES_LIST.length,
-      description: 'High-protein toor, moong, masoor, chana dal, rajma kidney beans, chickpeas and whole soybeans.',
-      image: 'https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=400&q=80',
+      description: '30 protein-rich whole sprouting grams, traditional split dals, heritage lentils, Kashmiri rajma, and Mediterranean beans.',
+      image: '/images/categories/pulses.webp',
       link: '/healthy-foods/pulses',
       icon: <Sprout className="w-4 h-4 text-emerald-600" />,
     },
-    {
-      id: 'breakfast',
-      name: 'Breakfast Foods',
-      count: BREAKFAST_LIST.length,
-      description: 'Steamed fermented idlis, golden dosas, vegetable poha, savoury upma and ven pongal.',
-      image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80',
-      link: '/healthy-foods/breakfast',
-      icon: <Coffee className="w-4 h-4 text-orange-500" />,
-    },
+
     {
       id: 'dairy',
       name: 'Milk & Dairy',
       count: DAIRY_LIST.length,
       description: 'Fresh paneer, probiotic dahi curd, light buttermilk, whole milk, Greek yogurt and cheeses.',
-      image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/dairy.webp',
       link: '/healthy-foods/dairy',
       icon: <Milk className="w-4 h-4 text-sky-500" />,
     },
@@ -191,16 +197,25 @@ export default function CategoryDesignPage() {
       name: 'Nutrient-Dense Seeds',
       count: SEEDS_LIST.length,
       description: 'Raw chia, flax, pumpkin, sesame and sunflower seeds loaded with omega-3s, zinc and fiber.',
-      image: 'https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/seeds.webp',
       link: '/healthy-foods/seeds',
       icon: <Sprout className="w-4 h-4 text-teal-600" />,
+    },
+    {
+      id: 'sprouts',
+      name: 'Sprouts & Microgreens',
+      count: SPROUTS_LIST.length,
+      description: 'Living enzyme powerhouses: broccoli sulforaphane, green moong, sprouted chickpeas, and tender sunflower shoots.',
+      image: '/images/categories/sprouts.webp',
+      link: '/healthy-foods/sprouts',
+      icon: <Sprout className="w-4 h-4 text-emerald-500" />,
     },
     {
       id: 'grains-cereals',
       name: 'Grains & Cereals',
       count: GRAINSCEREALS_LIST.length,
-      description: 'Wholesome staple rices, whole wheat atta, oats, dalia, barley and traditional flattened rice.',
-      image: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=400&q=80',
+      description: 'Ancestral heritage wheats, complete pseudocereals, ancient heirloom rices and wholesome beta-glucan oats.',
+      image: '/images/categories/grains-cereals.webp',
       link: '/healthy-foods/grains-cereals',
       icon: <Wheat className="w-4 h-4 text-yellow-600" />,
     },
@@ -209,7 +224,7 @@ export default function CategoryDesignPage() {
       name: 'Groceries & Pantry',
       count: GROCERIES_LIST.length,
       description: 'Ancient grains, millets, protein pulses, pure flours, cold-pressed oils and healing spices.',
-      image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/groceries.webp',
       link: '/healthy-foods/groceries',
       icon: <ShoppingBag className="w-4 h-4 text-orange-600" />,
     },
@@ -218,7 +233,7 @@ export default function CategoryDesignPage() {
       name: 'Dry Fruits, Nuts & Seeds',
       count: NUTS_SEEDS_LIST.length,
       description: 'Powerhouses of heart-healthy omega fats, plant protein, fiber and neuro-protective minerals.',
-      image: 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/nuts-seeds.webp',
       link: '/healthy-foods/nuts-seeds',
       icon: <Nut className="w-4 h-4 text-amber-700" />,
     },
@@ -227,7 +242,7 @@ export default function CategoryDesignPage() {
       name: 'Fishes & Seafood',
       count: FISHES_LIST.length,
       description: 'Cold-water fatty fish, coastal varieties, crustaceans, mollusks and omega-3 rich roe.',
-      image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/fishes.webp',
       link: '/healthy-foods/fishes',
       icon: <Fish className="w-4 h-4 text-sky-500" />,
     },
@@ -236,7 +251,7 @@ export default function CategoryDesignPage() {
       name: 'Meats & Poultry',
       count: MEATS_LIST.length,
       description: 'Lean poultry, pasture-raised meats, prime steak cuts and bioavailable organ meats.',
-      image: 'https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/meats.webp',
       link: '/healthy-foods/meats',
       icon: <Utensils className="w-4 h-4 text-rose-500" />,
     },
@@ -245,7 +260,7 @@ export default function CategoryDesignPage() {
       name: 'Eggs & Specialty Varieties',
       count: EGGS_LIST.length,
       description: 'The gold standard of protein! Whole poultry eggs, egg whites, golden yolks and heritage eggs.',
-      image: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/eggs.webp',
       link: '/healthy-foods/eggs',
       icon: <Egg className="w-4 h-4 text-yellow-500" />,
     },
@@ -254,7 +269,7 @@ export default function CategoryDesignPage() {
       name: 'Cooking Oils & Healthy Fats',
       count: COOKINGOILS_LIST.length,
       description: 'Extra virgin olive oil, cold-pressed groundnut, mustard, sesame and coconut oils.',
-      image: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/cooking-oils.webp',
       link: '/healthy-foods/cooking-oils',
       icon: <Flame className="w-4 h-4 text-amber-500" />,
     },
@@ -262,26 +277,18 @@ export default function CategoryDesignPage() {
       id: 'beverages',
       name: 'Beverages & Hydration',
       count: BEVERAGES_LIST.length,
-      description: 'Fresh coconut water, antioxidant brewed teas, black coffee and 100% natural juices.',
-      image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=400&q=80',
+      description: '57 fresh cold-pressed fruit juices (Mosambi, Carrot, Watermelon, ABC), green cleansers, and herbal teas.',
+      image: '/images/categories/beverages.webp',
       link: '/healthy-foods/beverages',
       icon: <CupSoda className="w-4 h-4 text-cyan-500" />,
     },
-    {
-      id: 'bakery',
-      name: 'Bakery & Whole Grain Breads',
-      count: BAKERY_LIST.length,
-      description: 'Whole wheat bread, stone-ground chapatis, multigrain loaves, artisan dinner pav and rolls.',
-      image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80',
-      link: '/healthy-foods/bakery',
-      icon: <Cookie className="w-4 h-4 text-amber-600" />,
-    },
+
     {
       id: 'sweeteners',
       name: 'Sweeteners & Traditional Sugars',
       count: SWEETENERS_LIST.length,
-      description: 'Raw honey, traditional mineral-rich jaggery, coconut blossom sugar and table sucrose.',
-      image: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80',
+      description: 'Raw therapeutic honeys, unrefined maple & date sugars, zero-calorie botanicals and prebiotic syrups.',
+      image: '/images/categories/sweeteners.webp',
       link: '/healthy-foods/sweeteners',
       icon: <Sparkles className="w-4 h-4 text-purple-500" />,
     },
@@ -290,19 +297,11 @@ export default function CategoryDesignPage() {
       name: 'Spices & Herbs',
       count: SPICES_LIST.length,
       description: 'Curcumin-rich turmeric, cumin, black pepper, cinnamon, ginger and therapeutic garlic.',
-      image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=400&q=80',
+      image: '/images/categories/spices.webp',
       link: '/healthy-foods/spices',
       icon: <Sparkles className="w-4 h-4 text-purple-500" />,
     },
-    {
-      id: 'snacks',
-      name: 'Snacks & Packaged Foods',
-      count: SNACKS_LIST.length,
-      description: 'Crunchy roasted makhana, roasted chana, air-popped popcorn, potato crisps and tea biscuits.',
-      image: 'https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=400&q=80',
-      link: '/healthy-foods/snacks',
-      icon: <Cookie className="w-4 h-4 text-amber-500" />,
-    },
+
   ];
 
   // Filter main categories by search query and sidebar category selection
@@ -322,6 +321,9 @@ export default function CategoryDesignPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     if (sortBy === 'items' || sortBy === 'articles') {
       return b.count - a.count;
     }
@@ -329,7 +331,7 @@ export default function CategoryDesignPage() {
   });
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Top Navbar */}
       <Navbar
         darkMode={darkMode}
@@ -339,7 +341,7 @@ export default function CategoryDesignPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb Navigation */}
         <Breadcrumb items={[{ label: 'Healthy Foods' }]} />
 
@@ -354,8 +356,7 @@ export default function CategoryDesignPage() {
                 src="/images/hero-banner.png"
                 alt="Healthy Food Bowl"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src =
-                    'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80';
+                  (e.target as HTMLImageElement).src = '/vegetables/images/carrot.webp';
                 }}
                 className="w-full h-full object-contain transform hover:scale-105 transition-transform duration-700"
               />
@@ -378,20 +379,14 @@ export default function CategoryDesignPage() {
           </div>
 
           {/* Sort Dropdown (Desktop / Tablet) */}
-          <div className="hidden sm:flex items-center justify-end gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
-            <span>Sort by:</span>
-            <div className="relative inline-block">
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
-                className="appearance-none bg-white dark:bg-slate-900 pl-3 pr-8 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-xs"
-              >
-                <option value="popular">Popular</option>
-                <option value="items">Most Items</option>
-                <option value="name">Name A-Z</option>
-              </select>
-              <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-            </div>
+          <div className="hidden sm:flex items-center justify-end">
+            <SortDropdown
+              value={sortBy}
+              onChange={setSortBy}
+              options={CATEGORY_SORT_OPTIONS}
+              label="Sort by:"
+              ariaLabel="Sort categories"
+            />
           </div>
         </div>
 
@@ -399,7 +394,7 @@ export default function CategoryDesignPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Sidebar (Browse Categories) */}
           <div className="lg:col-span-3 space-y-6">
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-3 sm:space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-3 sm:space-y-4">
               <div className="flex items-center justify-between">
                 <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                   Browse Categories
@@ -472,7 +467,7 @@ export default function CategoryDesignPage() {
 
               {/* Fresh Greens Decorative Corner Image */}
               <img
-                src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80"
+                src="/vegetables/images/spinach.webp"
                 alt="Fresh Greens"
                 className="absolute -bottom-4 -right-4 w-24 h-24 sm:w-32 sm:h-32 object-cover rounded-full pointer-events-none opacity-90 transition-transform duration-500"
               />
@@ -492,22 +487,17 @@ export default function CategoryDesignPage() {
               </div>
 
               {/* Mobile Sort Dropdown (placed below Browse Categories, directly above the cards) */}
-              <div className="flex sm:hidden items-center justify-between bg-white dark:bg-slate-900 px-3.5 py-2 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xs">
+              <div className="flex sm:hidden items-center justify-between bg-white dark:bg-slate-900 px-3.5 py-2.5 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
                 <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
                   Sort by:
                 </span>
-                <div className="relative inline-block">
-                  <select
-                    value={sortBy}
-                    onChange={(e) => setSortBy(e.target.value)}
-                    className="appearance-none bg-slate-50 dark:bg-slate-800 pl-3 pr-8 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-xs"
-                  >
-                    <option value="popular">Popular</option>
-                    <option value="items">Most Items</option>
-                    <option value="name">Name A-Z</option>
-                  </select>
-                  <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-                </div>
+                <SortDropdown
+                  value={sortBy}
+                  onChange={setSortBy}
+                  options={CATEGORY_SORT_OPTIONS}
+                  label=""
+                  ariaLabel="Sort categories"
+                />
               </div>
             </div>
 
@@ -517,18 +507,17 @@ export default function CategoryDesignPage() {
                 <div
                   key={cat.id}
                   onClick={() => router.push(cat.link)}
-                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
+                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
                 >
-                  {/* Food Image (Wide horizontal layout matching design) */}
-                  <div className="w-full aspect-16/10 bg-white dark:bg-slate-900 rounded-2xl flex items-center justify-center overflow-hidden shrink-0">
+                  {/* Food Image (Clean square layout with breathing room) */}
+                  <div className="w-full aspect-square bg-slate-50 dark:bg-slate-800/60 rounded-2xl flex items-center justify-center overflow-hidden p-3 shrink-0">
                     <img
                       src={cat.image}
                       alt={cat.name}
                       onError={(e) => {
-                        (e.target as HTMLImageElement).src =
-                          'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80';
+                        (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                       }}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl"
+                      className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-2xl"
                     />
                   </div>
 
@@ -580,7 +569,7 @@ export default function CategoryDesignPage() {
         </div>
 
         {/* 4 Feature Highlights Ribbon above footer */}
-        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-100 dark:border-slate-800 shadow-xs grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div className="flex items-start gap-3">
             <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 shrink-0">
               <Leaf className="w-5 h-5" />

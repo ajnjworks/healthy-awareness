@@ -21,28 +21,36 @@ import { ChevronDown, Sparkles } from 'lucide-react';
 
 const GRAINSCEREALS_SEASONAL_PICKS: SeasonalPickItem[] = [
   {
-    id: 'oats',
-    name: 'Rolled Oats',
-    tag: 'Beta-Glucan Soluble Fibre',
-    description: 'Whole oat groats providing cholesterol-regulating beta-glucan soluble fibre and steady morning fuel',
-    image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=300&q=80',
+    id: 'quinoa',
+    name: 'Tricolor Quinoa',
+    tag: 'Complete Protein',
+    description: 'Ancient Incan pseudocereal packing all 9 essential amino acids and anti-inflammatory quercetin',
+    image: '/grains-cereals/images/quinoa.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
-    id: 'brown-rice',
-    name: 'Whole Grain Brown Rice',
-    tag: 'Bran & Germ Intact',
-    description: 'Nutrient-dense unpolished rice keeping its protective bran layer, rich in fiber and trace minerals',
-    image: 'https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?auto=format&fit=crop&w=300&q=80',
-    tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
+    id: 'emmer-wheat',
+    name: 'Khapli Wheat (Emmer)',
+    tag: 'Low Gluten Index',
+    description: 'Ancestral therapeutic wheat loaded with beta-glucans and slow-release diabetic carbohydrates',
+    image: '/grains-cereals/images/emmer-wheat.webp',
+    tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
   {
-    id: 'barley',
-    name: 'Pearl Barley',
-    tag: 'Digestive Fiber Champion',
-    description: 'Ancient sustaining grain with over 17g fibre per 100g, supporting gut microbiome and sustained stamina',
-    image: 'https://images.unsplash.com/photo-1543257580-7269da773bf5?auto=format&fit=crop&w=300&q=80',
-    tagBg: 'bg-stone-200/60 text-stone-800 dark:bg-stone-900/80 dark:text-stone-300',
+    id: 'black-rice',
+    name: 'Forbidden Black Rice',
+    tag: 'Anthocyanin Superfood',
+    description: 'Deep purple-black Manipur heirloom grain with higher antioxidant density than fresh blueberries',
+    image: '/grains-cereals/images/black-rice.webp',
+    tagBg: 'bg-purple-200/60 text-purple-800 dark:bg-purple-900/80 dark:text-purple-300',
+  },
+  {
+    id: 'steel-cut-oats',
+    name: 'Steel-Cut Oats',
+    tag: 'Soluble Beta-Glucan',
+    description: 'Coarse pinhead cut groats delivering the lowest glycemic response and verified cardiac cholesterol support',
+    image: '/grains-cereals/images/steel-cut-oats.webp',
+    tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
 ];
 
@@ -55,23 +63,11 @@ export default function GrainsCerealsListingPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [isLoading, setIsLoading] = useState(true);
-
-  // Initial Flipkart / Amazon style skeleton ghost loading
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 280);
-    return () => clearTimeout(timer);
-  }, []);
+  const [isLoading, setIsLoading] = useState(false);
 
   const handleSelectSubCat = (catId: string) => {
     if (catId === selectedSubCat) return;
-    setIsLoading(true);
     setSelectedSubCat(catId);
-    setTimeout(() => {
-      setIsLoading(false);
-    }, 200);
   };
 
   const handleNavClick = (navItem: string) => {
@@ -121,13 +117,17 @@ export default function GrainsCerealsListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
-  const { visibleCount, sentinelRef, hasMore, resetCount } = useInfiniteScroll(
+  const { visibleCount, sentinelRef, isLoadingMore,
+    hasMore, resetCount } = useInfiniteScroll(
     sortedAndFilteredItems.length,
     {
-      initialCount: 8,
+      initialCount: 24,
       batchSize: 8,
     }
   );
@@ -137,7 +137,7 @@ export default function GrainsCerealsListingPage() {
   }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -145,7 +145,7 @@ export default function GrainsCerealsListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Grains & Cereals' }]} />
 
         <FoodListingBanner
@@ -219,6 +219,7 @@ export default function GrainsCerealsListingPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={sortedAndFilteredItems.length}
               viewMode={viewMode}
               itemTypeLabel="grains & cereals"

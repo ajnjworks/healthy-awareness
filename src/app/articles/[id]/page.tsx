@@ -2,14 +2,58 @@ import ArticleDetailClient from './ArticleDetailClient';
 import articlesRaw from '../../../data/articlesData.json';
 import { GUIDE_ARTICLES } from '../../../data/articleGuidesData';
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   const articleList = (articlesRaw.articleList || []) as Array<{ id?: string; slug?: string }>;
   const idsFromList = articleList
     .map((a) => a.slug || a.id)
     .filter(Boolean) as string[];
 
+  const popularIds = ((articlesRaw.popularSidebar || []) as Array<{ id?: string }>).map((p) => p.id).filter(Boolean) as string[];
+
   const guideIds = Object.keys(GUIDE_ARTICLES);
-  const allIds = Array.from(new Set(['superfoods-for-immune-system', 'how-to-eat-fruits', ...idsFromList, ...guideIds]));
+
+  // Comprehensive list of all article slugs referenced across navigation, category guides, and sidebar
+  const categoryGuideSlugs = [
+    'how-to-eat-fruits',
+    'vegetable-cooking-guide',
+    'nuts-soaking-intake-guide',
+    'healthy-eggs-guide',
+    'healthy-seafood-guide',
+    'healthy-meats-guide',
+    'plant-protein-guide',
+    'ancient-millets-guide',
+    'staple-grains-cereals-guide',
+    'healing-spices-guide',
+    'pantry-storage-guide',
+    'clean-eating-schedule',
+    'calcium-rich-foods',
+    'foods-that-support-healthy-heart',
+    'herbal-teas-immunity',
+    '12-nuts-seeds',
+    'diabetes-management-foods',
+    '10-superfoods',
+    'healthy-heart-foods',
+    'high-fiber-weight-loss',
+    'sleep-health-weight',
+    'antioxidant-foods-aging',
+    'morning-drinks',
+    'omega-3-benefits',
+    'superfoods-for-immune-system',
+  ];
+
+  const allIds = Array.from(
+    new Set([
+      '[id]',
+      '%5Bid%5D',
+      ...idsFromList,
+      ...popularIds,
+      ...guideIds,
+      ...categoryGuideSlugs,
+    ])
+  );
+
   return allIds.map((id) => ({ id }));
 }
 

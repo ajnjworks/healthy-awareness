@@ -52,6 +52,7 @@ export default function SpicesListingPage() {
   const [activeNav, setActiveNav] = useState('Foods');
   const [selectedSubCat, setSelectedSubCat] = useState('all');
   const [selectedBenefits, setSelectedBenefits] = useState<string[]>([]);
+  const [selectedCalories, setSelectedCalories] = useState<string[]>([]);
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
@@ -93,8 +94,17 @@ export default function SpicesListingPage() {
     );
   };
 
+  const handleToggleCalorie = (calorieId: string) => {
+    setSelectedCalories((prev) =>
+      prev.includes(calorieId)
+        ? prev.filter((id) => id !== calorieId)
+        : [...prev, calorieId]
+    );
+  };
+
   const handleClearAll = () => {
     setSelectedBenefits([]);
+    setSelectedCalories([]);
     setSelectedSubCat('all');
     setSearchQuery('');
   };
@@ -111,6 +121,18 @@ export default function SpicesListingPage() {
     if (!matchesFoodSearch(item, searchQuery)) {
       return false;
     }
+
+    if (selectedCalories.length > 0) {
+      const kcal = (item as any).calories_kcal ?? item.nutritionDetails?.calories_kcal ?? 250;
+      const matchesCalorie = selectedCalories.some((cId) => {
+        if (cId === 'low') return kcal < 100;
+        if (cId === 'medium') return kcal >= 100 && kcal <= 350;
+        if (cId === 'high') return kcal > 350;
+        return false;
+      });
+      if (!matchesCalorie) return false;
+    }
+
     return true;
   });
 
@@ -121,23 +143,27 @@ export default function SpicesListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
-  const { visibleCount, sentinelRef, hasMore, resetCount } = useInfiniteScroll(
+  const { visibleCount, sentinelRef, isLoadingMore,
+    hasMore, resetCount } = useInfiniteScroll(
     sortedAndFilteredItems.length,
     {
-      initialCount: 8,
+      initialCount: 24,
       batchSize: 8,
     }
   );
 
   useEffect(() => {
     resetCount();
-  }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
+  }, [selectedSubCat, selectedBenefits, selectedCalories, searchQuery, sortBy, resetCount]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -145,7 +171,7 @@ export default function SpicesListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Spices & Herbs' }]} />
 
         <FoodListingBanner
@@ -219,6 +245,7 @@ export default function SpicesListingPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={sortedAndFilteredItems.length}
               viewMode={viewMode}
               itemTypeLabel="spices & herbs"
@@ -230,6 +257,8 @@ export default function SpicesListingPage() {
               filterTitle="Filter Spices"
               selectedBenefits={selectedBenefits}
               onToggleBenefit={handleToggleBenefit}
+              selectedCalories={selectedCalories}
+              onToggleCalorie={handleToggleCalorie}
               onClearAll={handleClearAll}
               seasonalPicks={SPICES_SEASONAL_PICKS}
             />

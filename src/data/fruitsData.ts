@@ -58,10 +58,14 @@ export interface FruitProduct {
   category: string;
   botanicalName?: string;
   originClimate?: string;
-  nutrients: Array<{ label: string; icon: string }>;
+  nutrients: Array<{ label: string; icon?: string; value?: string; [key: string]: any }>;
   image: string;
   benefits?: Array<{ id: string; name: string }>;
   nutritionDetails?: NutritionInfo;
+  badge?: string;
+  badgeType?: string;
+  tags?: string[];
+  [key: string]: any;
 }
 
 export interface FruitSubCategory {
@@ -70,35 +74,8 @@ export interface FruitSubCategory {
   image: string;
 }
 
-const withBasePath = (image: string) => {
-  if (!image || !image.startsWith('/') || image.startsWith('/healthy-awareness/')) {
-    return image;
-  }
-  return `/healthy-awareness${image}`;
-};
-
-export const FRUITS_CATALOG: FruitCatalogRecord[] = (
-  fruitsCatalogRaw.records as FruitCatalogRecord[]
-).map((record) => ({
-  ...record,
-  images: {
-    ...record.images,
-    thumbnail: withBasePath(record.images.thumbnail),
-    hero: withBasePath(record.images.hero),
-  },
-}));
+export const FRUITS_CATALOG: FruitCatalogRecord[] = fruitsCatalogRaw.records as FruitCatalogRecord[];
 export const FRUITS_DATASET_META = fruitsCatalogRaw.dataset;
 
-export const FRUIT_SUB_CATEGORIES: FruitSubCategory[] = (
-  fruitsRaw.subCategories as FruitSubCategory[]
-).map((category) => ({
-  ...category,
-  image: withBasePath(category.image),
-}));
-
-export const FRUITS_LIST: FruitProduct[] = (
-  fruitsRaw.fruitsList as FruitProduct[]
-).map((fruit) => ({
-  ...fruit,
-  image: withBasePath(fruit.image),
-}));
+export const FRUIT_SUB_CATEGORIES: FruitSubCategory[] = fruitsRaw.subCategories as FruitSubCategory[];
+export const FRUITS_LIST: FruitProduct[] = fruitsRaw.fruitsList as FruitProduct[];

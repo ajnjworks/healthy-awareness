@@ -38,7 +38,7 @@ export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
   };
 
   return (
-    <section id="faqs" className="scroll-mt-24 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+    <section id="faqs" className="scroll-mt-24 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
       <div className="flex items-center gap-2.5">
         <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-300">
           <HelpCircle className="w-5 h-5" />

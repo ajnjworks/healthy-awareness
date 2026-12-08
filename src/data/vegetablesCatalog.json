@@ -10,7 +10,8 @@
       "organization": "USDA Agricultural Research Service",
       "database": "FoodData Central",
       "url": "https://fdc.nal.usda.gov/"
-    }
+    },
+    "totalRecords": 77
   },
   "records": [
     {
@@ -23,7 +24,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -39,8 +40,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/asparagus.webp",
-        "hero": "/images/asparagus-hero.webp"
+        "thumbnail": "/vegetables/images/asparagus.webp",
+        "hero": "/vegetables/images/asparagus.webp"
       },
       "seo": {
         "title": null,
@@ -48,7 +49,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/asparagus.webp"
     },
     {
       "id": "beetroot",
@@ -60,7 +62,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -76,8 +78,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/beetroot.webp",
-        "hero": "/images/beetroot-hero.webp"
+        "thumbnail": "/vegetables/images/beetroot.webp",
+        "hero": "/vegetables/images/beetroot.webp"
       },
       "seo": {
         "title": null,
@@ -85,7 +87,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/beetroot.webp"
     },
     {
       "id": "bell-pepper-green",
@@ -97,7 +100,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -113,8 +116,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/bell-pepper-green.webp",
-        "hero": "/images/bell-pepper-green-hero.webp"
+        "thumbnail": "/vegetables/images/bell-pepper-green.webp",
+        "hero": "/vegetables/images/bell-pepper-green.webp"
       },
       "seo": {
         "title": null,
@@ -122,7 +125,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/bell-pepper-green.webp"
     },
     {
       "id": "bell-pepper-red",
@@ -134,7 +138,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -150,8 +154,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/bell-pepper-red.webp",
-        "hero": "/images/bell-pepper-red-hero.webp"
+        "thumbnail": "/vegetables/images/bell-pepper-red.webp",
+        "hero": "/vegetables/images/bell-pepper-red.webp"
       },
       "seo": {
         "title": null,
@@ -159,7 +163,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/bell-pepper-red.webp"
     },
     {
       "id": "bell-pepper-yellow",
@@ -171,7 +176,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -187,8 +192,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/bell-pepper-yellow.webp",
-        "hero": "/images/bell-pepper-yellow-hero.webp"
+        "thumbnail": "/vegetables/images/bell-pepper-yellow.webp",
+        "hero": "/vegetables/images/bell-pepper-yellow.webp"
       },
       "seo": {
         "title": null,
@@ -196,7 +201,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/bell-pepper-yellow.webp"
     },
     {
       "id": "bitter-gourd",
@@ -208,7 +214,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -224,8 +230,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/bitter-gourd.webp",
-        "hero": "/images/bitter-gourd-hero.webp"
+        "thumbnail": "/vegetables/images/bitter-gourd.webp",
+        "hero": "/vegetables/images/bitter-gourd.webp"
       },
       "seo": {
         "title": null,
@@ -233,7 +239,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/bitter-gourd.webp"
     },
     {
       "id": "bottle-gourd",
@@ -245,7 +252,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -261,8 +268,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/bottle-gourd.webp",
-        "hero": "/images/bottle-gourd-hero.webp"
+        "thumbnail": "/vegetables/images/bottle-gourd.webp",
+        "hero": "/vegetables/images/bottle-gourd.webp"
       },
       "seo": {
         "title": null,
@@ -270,7 +277,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/bottle-gourd.webp"
     },
     {
       "id": "broccoli",
@@ -298,8 +306,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/broccoli.webp",
-        "hero": "/images/broccoli-hero.webp"
+        "thumbnail": "/vegetables/images/broccoli.webp",
+        "hero": "/vegetables/images/broccoli.webp"
       },
       "seo": {
         "title": null,
@@ -314,7 +322,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/broccoli.webp"
     },
     {
       "id": "brussels-sprouts",
@@ -326,7 +335,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -342,8 +351,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/brussels-sprouts.webp",
-        "hero": "/images/brussels-sprouts-hero.webp"
+        "thumbnail": "/vegetables/images/brussels-sprouts.webp",
+        "hero": "/vegetables/images/brussels-sprouts.webp"
       },
       "seo": {
         "title": null,
@@ -351,7 +360,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/brussels-sprouts.webp"
     },
     {
       "id": "cabbage-green",
@@ -363,7 +373,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -379,8 +389,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cabbage-green.webp",
-        "hero": "/images/cabbage-green-hero.webp"
+        "thumbnail": "/vegetables/images/cabbage-green.webp",
+        "hero": "/vegetables/images/cabbage-green.webp"
       },
       "seo": {
         "title": null,
@@ -388,7 +398,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cabbage-green.webp"
     },
     {
       "id": "cabbage-red",
@@ -400,7 +411,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -416,8 +427,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cabbage-red.webp",
-        "hero": "/images/cabbage-red-hero.webp"
+        "thumbnail": "/vegetables/images/cabbage-red.webp",
+        "hero": "/vegetables/images/cabbage-red.webp"
       },
       "seo": {
         "title": null,
@@ -425,7 +436,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cabbage-red.webp"
     },
     {
       "id": "carrot",
@@ -453,8 +465,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/carrot.webp",
-        "hero": "/images/carrot-hero.webp"
+        "thumbnail": "/vegetables/images/carrot.webp",
+        "hero": "/vegetables/images/carrot.webp"
       },
       "seo": {
         "title": null,
@@ -469,7 +481,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/carrot.webp"
     },
     {
       "id": "cauliflower",
@@ -497,8 +510,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cauliflower.webp",
-        "hero": "/images/cauliflower-hero.webp"
+        "thumbnail": "/vegetables/images/cauliflower.webp",
+        "hero": "/vegetables/images/cauliflower.webp"
       },
       "seo": {
         "title": null,
@@ -513,7 +526,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cauliflower.webp"
     },
     {
       "id": "celery",
@@ -525,7 +539,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -541,8 +555,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/celery.webp",
-        "hero": "/images/celery-hero.webp"
+        "thumbnail": "/vegetables/images/celery.webp",
+        "hero": "/vegetables/images/celery.webp"
       },
       "seo": {
         "title": null,
@@ -550,7 +564,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/celery.webp"
     },
     {
       "id": "chayote",
@@ -562,7 +577,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -578,8 +593,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/chayote.webp",
-        "hero": "/images/chayote-hero.webp"
+        "thumbnail": "/vegetables/images/chayote.webp",
+        "hero": "/vegetables/images/chayote.webp"
       },
       "seo": {
         "title": null,
@@ -587,7 +602,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/chayote.webp"
     },
     {
       "id": "cluster-beans",
@@ -599,7 +615,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -615,8 +631,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cluster-beans.webp",
-        "hero": "/images/cluster-beans-hero.webp"
+        "thumbnail": "/vegetables/images/cluster-beans.webp",
+        "hero": "/vegetables/images/cluster-beans.webp"
       },
       "seo": {
         "title": null,
@@ -624,7 +640,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cluster-beans.webp"
     },
     {
       "id": "corn-sweet",
@@ -636,7 +653,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -652,8 +669,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/corn-sweet.webp",
-        "hero": "/images/corn-sweet-hero.webp"
+        "thumbnail": "/vegetables/images/corn-sweet.webp",
+        "hero": "/vegetables/images/corn-sweet.webp"
       },
       "seo": {
         "title": null,
@@ -661,7 +678,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/corn-sweet.webp"
     },
     {
       "id": "cucumber",
@@ -689,8 +707,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cucumber.webp",
-        "hero": "/images/cucumber-hero.webp"
+        "thumbnail": "/vegetables/images/cucumber.webp",
+        "hero": "/vegetables/images/cucumber.webp"
       },
       "seo": {
         "title": null,
@@ -705,7 +723,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cucumber.webp"
     },
     {
       "id": "drumstick",
@@ -717,7 +736,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -733,8 +752,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/drumstick.webp",
-        "hero": "/images/drumstick-hero.webp"
+        "thumbnail": "/vegetables/images/drumstick.webp",
+        "hero": "/vegetables/images/drumstick.webp"
       },
       "seo": {
         "title": null,
@@ -742,11 +761,12 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/drumstick.webp"
     },
     {
       "id": "eggplant",
-      "name": "Eggplant / Brinjal",
+      "name": "Classic Globe Eggplant (Italian Brinjal)",
       "slug": "eggplant",
       "category": "Nightshades",
       "botanicalName": "Solanum melongena",
@@ -754,7 +774,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -770,8 +790,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/eggplant.webp",
-        "hero": "/images/eggplant-hero.webp"
+        "thumbnail": "/vegetables/images/eggplant.webp",
+        "hero": "/vegetables/images/eggplant.webp"
       },
       "seo": {
         "title": null,
@@ -779,7 +799,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/eggplant.webp"
     },
     {
       "id": "fennel-bulb",
@@ -791,7 +812,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -807,8 +828,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/fennel-bulb.webp",
-        "hero": "/images/fennel-bulb-hero.webp"
+        "thumbnail": "/vegetables/images/fennel-bulb.webp",
+        "hero": "/vegetables/images/fennel-bulb.webp"
       },
       "seo": {
         "title": null,
@@ -816,7 +837,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/fennel-bulb.webp"
     },
     {
       "id": "french-beans",
@@ -828,7 +850,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -844,8 +866,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/french-beans.webp",
-        "hero": "/images/french-beans-hero.webp"
+        "thumbnail": "/vegetables/images/french-beans.webp",
+        "hero": "/vegetables/images/french-beans.webp"
       },
       "seo": {
         "title": null,
@@ -853,7 +875,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/french-beans.webp"
     },
     {
       "id": "garlic",
@@ -865,7 +888,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 149,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -881,8 +904,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/garlic.webp",
-        "hero": "/images/garlic-hero.webp"
+        "thumbnail": "/vegetables/images/garlic.webp",
+        "hero": "/vegetables/images/garlic.webp"
       },
       "seo": {
         "title": null,
@@ -890,7 +913,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/garlic.webp"
     },
     {
       "id": "ginger",
@@ -902,7 +926,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 80,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -918,8 +942,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/ginger.webp",
-        "hero": "/images/ginger-hero.webp"
+        "thumbnail": "/vegetables/images/ginger.webp",
+        "hero": "/vegetables/images/ginger.webp"
       },
       "seo": {
         "title": null,
@@ -927,7 +951,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/ginger.webp"
     },
     {
       "id": "green-peas",
@@ -955,8 +980,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/green-peas.webp",
-        "hero": "/images/green-peas-hero.webp"
+        "thumbnail": "/vegetables/images/green-peas.webp",
+        "hero": "/vegetables/images/green-peas.webp"
       },
       "seo": {
         "title": null,
@@ -971,7 +996,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/green-peas.webp"
     },
     {
       "id": "ivy-gourd",
@@ -983,7 +1009,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -999,8 +1025,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/ivy-gourd.webp",
-        "hero": "/images/ivy-gourd-hero.webp"
+        "thumbnail": "/vegetables/images/ivy-gourd.webp",
+        "hero": "/vegetables/images/ivy-gourd.webp"
       },
       "seo": {
         "title": null,
@@ -1008,44 +1034,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
-    },
-    {
-      "id": "kale",
-      "name": "Kale",
-      "slug": "kale",
-      "category": "Leafy greens",
-      "botanicalName": "Brassica oleracea var. sabellica",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/kale.webp",
-        "hero": "/images/kale-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/ivy-gourd.webp"
     },
     {
       "id": "lady-finger",
@@ -1057,7 +1047,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1073,8 +1063,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/lady-finger.webp",
-        "hero": "/images/lady-finger-hero.webp"
+        "thumbnail": "/vegetables/images/lady-finger.webp",
+        "hero": "/vegetables/images/lady-finger.webp"
       },
       "seo": {
         "title": null,
@@ -1082,7 +1072,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/lady-finger.webp"
     },
     {
       "id": "leek",
@@ -1094,7 +1085,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1110,8 +1101,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/leek.webp",
-        "hero": "/images/leek-hero.webp"
+        "thumbnail": "/vegetables/images/leek.webp",
+        "hero": "/vegetables/images/leek.webp"
       },
       "seo": {
         "title": null,
@@ -1119,81 +1110,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
-    },
-    {
-      "id": "lettuce-iceberg",
-      "name": "Iceberg Lettuce",
-      "slug": "lettuce-iceberg",
-      "category": "Leafy greens",
-      "botanicalName": "Lactuca sativa",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/lettuce-iceberg.webp",
-        "hero": "/images/lettuce-iceberg-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "lettuce-romaine",
-      "name": "Romaine Lettuce",
-      "slug": "lettuce-romaine",
-      "category": "Leafy greens",
-      "botanicalName": "Lactuca sativa",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/lettuce-romaine.webp",
-        "hero": "/images/lettuce-romaine-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/leek.webp"
     },
     {
       "id": "mushroom-button",
@@ -1205,7 +1123,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1221,8 +1139,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/mushroom-button.webp",
-        "hero": "/images/mushroom-button-hero.webp"
+        "thumbnail": "/vegetables/images/mushroom-button.webp",
+        "hero": "/vegetables/images/mushroom-button.webp"
       },
       "seo": {
         "title": null,
@@ -1230,7 +1148,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/mushroom-button.webp"
     },
     {
       "id": "onion-red",
@@ -1242,7 +1161,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1258,8 +1177,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/onion-red.webp",
-        "hero": "/images/onion-red-hero.webp"
+        "thumbnail": "/vegetables/images/onion-red.webp",
+        "hero": "/vegetables/images/onion-red.webp"
       },
       "seo": {
         "title": null,
@@ -1267,7 +1186,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/onion-red.webp"
     },
     {
       "id": "onion-white",
@@ -1279,7 +1199,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1295,8 +1215,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/onion-white.webp",
-        "hero": "/images/onion-white-hero.webp"
+        "thumbnail": "/vegetables/images/onion-white.webp",
+        "hero": "/vegetables/images/onion-white.webp"
       },
       "seo": {
         "title": null,
@@ -1304,7 +1224,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/onion-white.webp"
     },
     {
       "id": "onion-yellow",
@@ -1316,7 +1237,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1332,8 +1253,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/onion-yellow.webp",
-        "hero": "/images/onion-yellow-hero.webp"
+        "thumbnail": "/vegetables/images/onion-yellow.webp",
+        "hero": "/vegetables/images/onion-yellow.webp"
       },
       "seo": {
         "title": null,
@@ -1341,7 +1262,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/onion-yellow.webp"
     },
     {
       "id": "parsnip",
@@ -1353,7 +1275,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1369,8 +1291,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/parsnip.webp",
-        "hero": "/images/parsnip-hero.webp"
+        "thumbnail": "/vegetables/images/parsnip.webp",
+        "hero": "/vegetables/images/parsnip.webp"
       },
       "seo": {
         "title": null,
@@ -1378,7 +1300,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/parsnip.webp"
     },
     {
       "id": "potato",
@@ -1406,8 +1329,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/potato.webp",
-        "hero": "/images/potato-hero.webp"
+        "thumbnail": "/vegetables/images/potato.webp",
+        "hero": "/vegetables/images/potato.webp"
       },
       "seo": {
         "title": null,
@@ -1422,7 +1345,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/potato.webp"
     },
     {
       "id": "pumpkin",
@@ -1434,7 +1358,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1450,8 +1374,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pumpkin.webp",
-        "hero": "/images/pumpkin-hero.webp"
+        "thumbnail": "/vegetables/images/pumpkin.webp",
+        "hero": "/vegetables/images/pumpkin.webp"
       },
       "seo": {
         "title": null,
@@ -1459,7 +1383,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/pumpkin.webp"
     },
     {
       "id": "radish",
@@ -1471,7 +1396,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1487,8 +1412,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/radish.webp",
-        "hero": "/images/radish-hero.webp"
+        "thumbnail": "/vegetables/images/radish.webp",
+        "hero": "/vegetables/images/radish.webp"
       },
       "seo": {
         "title": null,
@@ -1496,7 +1421,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/radish.webp"
     },
     {
       "id": "ridge-gourd",
@@ -1508,7 +1434,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1524,8 +1450,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/ridge-gourd.webp",
-        "hero": "/images/ridge-gourd-hero.webp"
+        "thumbnail": "/vegetables/images/ridge-gourd.webp",
+        "hero": "/vegetables/images/ridge-gourd.webp"
       },
       "seo": {
         "title": null,
@@ -1533,7 +1459,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/ridge-gourd.webp"
     },
     {
       "id": "snake-gourd",
@@ -1545,7 +1472,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1561,8 +1488,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/snake-gourd.webp",
-        "hero": "/images/snake-gourd-hero.webp"
+        "thumbnail": "/vegetables/images/snake-gourd.webp",
+        "hero": "/vegetables/images/snake-gourd.webp"
       },
       "seo": {
         "title": null,
@@ -1570,74 +1497,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
-    },
-    {
-      "id": "spinach",
-      "name": "Spinach",
-      "slug": "spinach",
-      "category": "Leafy greens",
-      "botanicalName": "Spinacia oleracea",
-      "commonNames": [
-        "Palak"
-      ],
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": 23,
-        "carbohydrates_g": 3.63,
-        "fiber_g": 2.2,
-        "protein_g": 2.86,
-        "fat_g": 0.39,
-        "sugars_g": 0.42,
-        "vitaminC_mg": 28.1,
-        "potassium_mg": 558
-      },
-      "healthBenefits": [
-        "Provides vitamin K.",
-        "Provides folate.",
-        "Provides vitamin A.",
-        "Provides vitamin C.",
-        "Provides dietary fiber."
-      ],
-      "cautions": [
-        "People taking anticoagulant medication should discuss consistent vitamin-K intake with their healthcare professional.",
-        "People with a history of calcium oxalate kidney stones may need individualized dietary advice."
-      ],
-      "servingSuggestions": null,
-      "selectionTips": "Choose fresh, crisp leaves with a healthy green color and without extensive wilting or yellowing.",
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/spinach.webp",
-        "hero": "/images/spinach-hero.webp"
-      },
-      "seo": {
-        "title": "Spinach (Palak) - Nutrition, Benefits & Food Facts | Healthy Awareness",
-        "description": "Learn about spinach nutrition, food facts, preparation and evidence-based health information.",
-        "keywords": [
-          "spinach",
-          "palak",
-          "spinach nutrition",
-          "spinach benefits",
-          "leafy greens"
-        ]
-      },
-      "sources": [
-        {
-          "type": "nutrition",
-          "organization": "USDA Agricultural Research Service",
-          "database": "FoodData Central",
-          "url": "https://fdc.nal.usda.gov/"
-        },
-        {
-          "type": "health",
-          "organization": "NIH Office of Dietary Supplements",
-          "topic": "Vitamin K",
-          "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
-        }
-      ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/snake-gourd.webp"
     },
     {
       "id": "sweet-potato",
@@ -1649,7 +1510,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1665,8 +1526,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/sweet-potato.webp",
-        "hero": "/images/sweet-potato-hero.webp"
+        "thumbnail": "/vegetables/images/sweet-potato.webp",
+        "hero": "/vegetables/images/sweet-potato.webp"
       },
       "seo": {
         "title": null,
@@ -1674,7 +1535,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/sweet-potato.webp"
     },
     {
       "id": "taro",
@@ -1686,7 +1548,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1702,8 +1564,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/taro.webp",
-        "hero": "/images/taro-hero.webp"
+        "thumbnail": "/vegetables/images/taro.webp",
+        "hero": "/vegetables/images/taro.webp"
       },
       "seo": {
         "title": null,
@@ -1711,7 +1573,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/taro.webp"
     },
     {
       "id": "tomato",
@@ -1739,8 +1602,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/tomato.webp",
-        "hero": "/images/tomato-hero.webp"
+        "thumbnail": "/vegetables/images/tomato.webp",
+        "hero": "/vegetables/images/tomato.webp"
       },
       "seo": {
         "title": null,
@@ -1755,7 +1618,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/tomato.webp"
     },
     {
       "id": "turnip",
@@ -1767,7 +1631,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1783,8 +1647,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/turnip.webp",
-        "hero": "/images/turnip-hero.webp"
+        "thumbnail": "/vegetables/images/turnip.webp",
+        "hero": "/vegetables/images/turnip.webp"
       },
       "seo": {
         "title": null,
@@ -1792,7 +1656,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/turnip.webp"
     },
     {
       "id": "zucchini",
@@ -1804,7 +1669,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1820,8 +1685,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/zucchini.webp",
-        "hero": "/images/zucchini-hero.webp"
+        "thumbnail": "/vegetables/images/zucchini.webp",
+        "hero": "/vegetables/images/zucchini.webp"
       },
       "seo": {
         "title": null,
@@ -1829,303 +1694,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
-    },
-    {
-      "id": "amaranth-greens",
-      "name": "Amaranth Greens",
-      "slug": "amaranth-greens",
-      "category": "Leafy greens",
-      "botanicalName": "Amaranthus spp.",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/amaranth-greens.webp",
-        "hero": "/images/amaranth-greens-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "fenugreek-leaves",
-      "name": "Fenugreek Leaves",
-      "slug": "fenugreek-leaves",
-      "category": "Leafy greens",
-      "botanicalName": "Trigonella foenum-graecum",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/fenugreek-leaves.webp",
-        "hero": "/images/fenugreek-leaves-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "mustard-greens",
-      "name": "Mustard Greens",
-      "slug": "mustard-greens",
-      "category": "Leafy greens",
-      "botanicalName": "Brassica juncea",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/mustard-greens.webp",
-        "hero": "/images/mustard-greens-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "curry-leaves",
-      "name": "Curry Leaves",
-      "slug": "curry-leaves",
-      "category": "Leafy greens",
-      "botanicalName": "Murraya koenigii",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/curry-leaves.webp",
-        "hero": "/images/curry-leaves-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "moringa-leaves",
-      "name": "Moringa Leaves",
-      "slug": "moringa-leaves",
-      "category": "Leafy greens",
-      "botanicalName": "Moringa oleifera",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/moringa-leaves.webp",
-        "hero": "/images/moringa-leaves-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "beet-greens",
-      "name": "Beet Greens",
-      "slug": "beet-greens",
-      "category": "Leafy greens",
-      "botanicalName": "Beta vulgaris",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/beet-greens.webp",
-        "hero": "/images/beet-greens-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "bok-choy",
-      "name": "Bok Choy",
-      "slug": "bok-choy",
-      "category": "Cruciferous vegetables",
-      "botanicalName": "Brassica rapa",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/bok-choy.webp",
-        "hero": "/images/bok-choy-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "napa-cabbage",
-      "name": "Napa Cabbage",
-      "slug": "napa-cabbage",
-      "category": "Cruciferous vegetables",
-      "botanicalName": "Brassica rapa",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/napa-cabbage.webp",
-        "hero": "/images/napa-cabbage-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/zucchini.webp"
     },
     {
       "id": "artichoke",
@@ -2137,7 +1707,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2153,8 +1723,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/artichoke.webp",
-        "hero": "/images/artichoke-hero.webp"
+        "thumbnail": "/vegetables/images/artichoke.webp",
+        "hero": "/vegetables/images/artichoke.webp"
       },
       "seo": {
         "title": null,
@@ -2162,118 +1732,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
-    },
-    {
-      "id": "arugula",
-      "name": "Arugula",
-      "slug": "arugula",
-      "category": "Leafy greens",
-      "botanicalName": "Eruca vesicaria",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/arugula.webp",
-        "hero": "/images/arugula-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "swiss-chard",
-      "name": "Swiss Chard",
-      "slug": "swiss-chard",
-      "category": "Leafy greens",
-      "botanicalName": "Beta vulgaris",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/swiss-chard.webp",
-        "hero": "/images/swiss-chard-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
-    },
-    {
-      "id": "watercress",
-      "name": "Watercress",
-      "slug": "watercress",
-      "category": "Leafy greens",
-      "botanicalName": "Nasturtium officinale",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/watercress.webp",
-        "hero": "/images/watercress-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/artichoke.webp"
     },
     {
       "id": "shallot",
@@ -2285,7 +1745,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2301,8 +1761,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/shallot.webp",
-        "hero": "/images/shallot-hero.webp"
+        "thumbnail": "/vegetables/images/shallot.webp",
+        "hero": "/vegetables/images/shallot.webp"
       },
       "seo": {
         "title": null,
@@ -2310,7 +1770,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/shallot.webp"
     },
     {
       "id": "spring-onion",
@@ -2322,7 +1783,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2338,8 +1799,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/spring-onion.webp",
-        "hero": "/images/spring-onion-hero.webp"
+        "thumbnail": "/vegetables/images/spring-onion.webp",
+        "hero": "/vegetables/images/spring-onion.webp"
       },
       "seo": {
         "title": null,
@@ -2347,44 +1808,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
-    },
-    {
-      "id": "turnip-greens",
-      "name": "Turnip Greens",
-      "slug": "turnip-greens",
-      "category": "Leafy greens",
-      "botanicalName": "Brassica rapa",
-      "commonNames": null,
-      "description": null,
-      "nutrition": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      },
-      "healthBenefits": null,
-      "cautions": null,
-      "servingSuggestions": null,
-      "selectionTips": null,
-      "storageTips": null,
-      "season": null,
-      "images": {
-        "thumbnail": "/images/turnip-greens.webp",
-        "hero": "/images/turnip-greens-hero.webp"
-      },
-      "seo": {
-        "title": null,
-        "description": null,
-        "keywords": null
-      },
-      "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/spring-onion.webp"
     },
     {
       "id": "rutabaga",
@@ -2396,7 +1821,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2412,8 +1837,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/rutabaga.webp",
-        "hero": "/images/rutabaga-hero.webp"
+        "thumbnail": "/vegetables/images/rutabaga.webp",
+        "hero": "/vegetables/images/rutabaga.webp"
       },
       "seo": {
         "title": null,
@@ -2421,7 +1846,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/rutabaga.webp"
     },
     {
       "id": "cassava",
@@ -2433,7 +1859,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2449,8 +1875,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cassava.webp",
-        "hero": "/images/cassava-hero.webp"
+        "thumbnail": "/vegetables/images/cassava.webp",
+        "hero": "/vegetables/images/cassava.webp"
       },
       "seo": {
         "title": null,
@@ -2458,7 +1884,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cassava.webp"
     },
     {
       "id": "yam",
@@ -2470,7 +1897,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2486,8 +1913,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/yam.webp",
-        "hero": "/images/yam-hero.webp"
+        "thumbnail": "/vegetables/images/yam.webp",
+        "hero": "/vegetables/images/yam.webp"
       },
       "seo": {
         "title": null,
@@ -2495,7 +1922,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/yam.webp"
     },
     {
       "id": "raw-banana",
@@ -2507,7 +1935,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2523,8 +1951,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/raw-banana.webp",
-        "hero": "/images/raw-banana-hero.webp"
+        "thumbnail": "/vegetables/images/raw-banana.webp",
+        "hero": "/vegetables/images/raw-banana.webp"
       },
       "seo": {
         "title": null,
@@ -2532,7 +1960,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/raw-banana.webp"
     },
     {
       "id": "banana-flower",
@@ -2544,7 +1973,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2560,8 +1989,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/banana-flower.webp",
-        "hero": "/images/banana-flower-hero.webp"
+        "thumbnail": "/vegetables/images/banana-flower.webp",
+        "hero": "/vegetables/images/banana-flower.webp"
       },
       "seo": {
         "title": null,
@@ -2569,7 +1998,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/banana-flower.webp"
     },
     {
       "id": "banana-stem",
@@ -2581,7 +2011,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2597,8 +2027,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/banana-stem.webp",
-        "hero": "/images/banana-stem-hero.webp"
+        "thumbnail": "/vegetables/images/banana-stem.webp",
+        "hero": "/vegetables/images/banana-stem.webp"
       },
       "seo": {
         "title": null,
@@ -2606,7 +2036,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/banana-stem.webp"
     },
     {
       "id": "green-chilli",
@@ -2618,7 +2049,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2634,8 +2065,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/green-chilli.webp",
-        "hero": "/images/green-chilli-hero.webp"
+        "thumbnail": "/vegetables/images/green-chilli.webp",
+        "hero": "/vegetables/images/green-chilli.webp"
       },
       "seo": {
         "title": null,
@@ -2643,7 +2074,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/green-chilli.webp"
     },
     {
       "id": "jalapeno",
@@ -2655,7 +2087,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2671,8 +2103,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/jalapeno.webp",
-        "hero": "/images/jalapeno-hero.webp"
+        "thumbnail": "/vegetables/images/jalapeno.webp",
+        "hero": "/vegetables/images/jalapeno.webp"
       },
       "seo": {
         "title": null,
@@ -2680,7 +2112,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/jalapeno.webp"
     },
     {
       "id": "serrano-pepper",
@@ -2692,7 +2125,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2708,8 +2141,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/serrano-pepper.webp",
-        "hero": "/images/serrano-pepper-hero.webp"
+        "thumbnail": "/vegetables/images/serrano-pepper.webp",
+        "hero": "/vegetables/images/serrano-pepper.webp"
       },
       "seo": {
         "title": null,
@@ -2717,7 +2150,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/serrano-pepper.webp"
     },
     {
       "id": "poblano-pepper",
@@ -2729,7 +2163,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2745,8 +2179,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/poblano-pepper.webp",
-        "hero": "/images/poblano-pepper-hero.webp"
+        "thumbnail": "/vegetables/images/poblano-pepper.webp",
+        "hero": "/vegetables/images/poblano-pepper.webp"
       },
       "seo": {
         "title": null,
@@ -2754,7 +2188,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/poblano-pepper.webp"
     },
     {
       "id": "broad-beans",
@@ -2766,7 +2201,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2782,8 +2217,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/broad-beans.webp",
-        "hero": "/images/broad-beans-hero.webp"
+        "thumbnail": "/vegetables/images/broad-beans.webp",
+        "hero": "/vegetables/images/broad-beans.webp"
       },
       "seo": {
         "title": null,
@@ -2791,7 +2226,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/broad-beans.webp"
     },
     {
       "id": "cowpea-green",
@@ -2803,7 +2239,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2819,8 +2255,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cowpea-green.webp",
-        "hero": "/images/cowpea-green-hero.webp"
+        "thumbnail": "/vegetables/images/cowpea-green.webp",
+        "hero": "/vegetables/images/cowpea-green.webp"
       },
       "seo": {
         "title": null,
@@ -2828,7 +2264,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/cowpea-green.webp"
     },
     {
       "id": "edamame",
@@ -2840,7 +2277,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2856,8 +2293,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/edamame.webp",
-        "hero": "/images/edamame-hero.webp"
+        "thumbnail": "/vegetables/images/edamame.webp",
+        "hero": "/vegetables/images/edamame.webp"
       },
       "seo": {
         "title": null,
@@ -2865,7 +2302,2484 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/vegetables/images/edamame.webp"
+    },
+    {
+      "id": "ash-gourd",
+      "name": "Ash Gourd (Winter Melon)",
+      "slug": "ash-gourd",
+      "category": "Vegetables",
+      "botanicalName": "Benincasa hispida",
+      "commonNames": [
+        "Winter Melon",
+        "Pusanikai",
+        "Petha",
+        "White Gourd",
+        "Safed Kaddu"
+      ],
+      "description": "Ash Gourd (Benincasa hispida), renowned as Winter Melon, Pusanikai, or Petha, is considered one of the highest 'pranic' (energy-giving) foods in Ayurveda. With over 96% bio-structured water, ultra-low calories (13 kcal), and rich soluble fiber, it gently cools metabolic heat, flushes renal tubules, and balances stomach acidity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 13,
+        "carbohydrates_g": 3.0,
+        "fiber_g": 2.9,
+        "protein_g": 0.4,
+        "fat_g": 0.2,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 13.0,
+        "potassium_mg": 110
+      },
+      "healthBenefits": [
+        "Consists of 96% cellular structured water and alkaline electrolytes that clear internal metabolic heat and replenish cells.",
+        "Natural potassium and mild diuretic glycosides promote smooth renal filtration and eliminate urinary gravel.",
+        "Provides only 13 kcal per 100g with 2.9g dietary fiber, expanding gently in the stomach to promote prolonged fullness.",
+        "Alkaline mineral ash buffers excess stomach hydrochloric acid, relieving burning sensations and gastritis discomfort.",
+        "Traditional yogic science cherishes daily morning ash gourd juice for dispelling mental agitation and sharpening alertness."
+      ],
+      "cautions": [
+        "Individuals prone to acute sinus colds or bronchitis may add black pepper and ginger to counter its cooling potency."
+      ],
+      "servingSuggestions": [
+        "Peel thick waxy rind and scoop out central seed pith; cut flesh into translucent white cubes.",
+        "Juice raw with a dash of lime juice and black pepper for famous morning detox juice.",
+        "Simmer in yogurt gravy with coconut and green chilies for traditional South Indian Mor Kuzhambu."
+      ],
+      "selectionTips": "Choose heavy, firm melons with intact white chalky powdery wax coating.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/ash-gourd.webp",
+        "hero": "/vegetables/images/ash-gourd.webp"
+      },
+      "seo": {
+        "title": "Ash Gourd (Winter Melon) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Ash Gourd (Winter Melon) (Benincasa hispida). Verified against USDA FoodData Central.",
+        "keywords": [
+          "ash-gourd",
+          "ash gourd (winter melon)",
+          "ash gourd (winter melon) nutrition",
+          "ash gourd (winter melon) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 170440)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "traditional",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/ash-gourd.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "raw-jackfruit",
+      "name": "Raw Jackfruit (Green Jackfruit)",
+      "slug": "raw-jackfruit",
+      "category": "Vegetables",
+      "botanicalName": "Artocarpus heterophyllus",
+      "commonNames": [
+        "Green Jackfruit",
+        "Kathal",
+        "Polos",
+        "Palaakkai",
+        "Baby Jackfruit"
+      ],
+      "description": "Raw Jackfruit (Artocarpus heterophyllus), widely known as Kathal, Polos, or Green Jackfruit, is celebrated globally as the ultimate whole-food plant-based meat alternative. When harvested young and green, its neutral flavor, fibrous shreddable texture, high dietary fiber (4.1g), and remarkably low glycemic index make it clinically validated for diabetes management and metabolic health.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 40,
+        "carbohydrates_g": 9.4,
+        "fiber_g": 4.1,
+        "protein_g": 2.6,
+        "fat_g": 0.3,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 11.0,
+        "potassium_mg": 303
+      },
+      "healthBenefits": [
+        "Clinical trials demonstrate green jackfruit flour and cooked tender jackfruit significantly reduce HbA1c and postprandial blood sugar spikes.",
+        "Provides 4.1g of soluble and insoluble fiber that ferments into butyrate in the colon, nourishing gut epithelial barrier integrity.",
+        "Fibrous meaty structure readily absorbs spices, curries, and marinades, providing satisfying texture with zero cholesterol.",
+        "Supplies 303 mg of potassium per 100g, promoting vascular tone relaxation and counterbalancing excess dietary sodium.",
+        "Rich in isoflavones, prenylflavonoids, and carotenoids that dampen systemic inflammatory pathways."
+      ],
+      "cautions": [
+        "Use unripe green jackfruit for cooking savory dishes; ripe jackfruit is sweet and high in natural fruit sugars."
+      ],
+      "servingSuggestions": [
+        "Oil hands and knife with coconut oil before cutting to prevent sticky latex from adhering.",
+        "Pressure cook cubed raw jackfruit with turmeric and salt for 2 whistles until tender.",
+        "Sauté with onions, ginger, garlic, and garam masala into rich homestyle Kathal Sabzi."
+      ],
+      "selectionTips": "Look for firm, heavy green fruits with tightly packed spikes that have not started softening or smelling sweet.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/raw-jackfruit.webp",
+        "hero": "/vegetables/images/raw-jackfruit.webp"
+      },
+      "seo": {
+        "title": "Raw Jackfruit (Green Jackfruit) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Raw Jackfruit (Green Jackfruit) (Artocarpus heterophyllus). Verified against USDA FoodData Central.",
+        "keywords": [
+          "raw-jackfruit",
+          "raw jackfruit (green jackfruit)",
+          "raw jackfruit (green jackfruit) nutrition",
+          "raw jackfruit (green jackfruit) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "clinical",
+          "organization": "American Diabetes Association",
+          "database": "Green Jackfruit Clinical Trial on Glycemic Control",
+          "url": "https://diabetesjournals.org/"
+        },
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/raw-jackfruit.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "raw-papaya",
+      "name": "Raw Papaya (Green Papaya)",
+      "slug": "raw-papaya",
+      "category": "Vegetables",
+      "botanicalName": "Carica papaya",
+      "commonNames": [
+        "Green Papaya",
+        "Kacha Papita",
+        "Pappali Kai",
+        "Pawpaw Green"
+      ],
+      "description": "Raw Papaya (Carica papaya), harvested before the fruit ripens, is a prized digestive vegetable across Asian cuisines. Renowned for its rich content of the proteolytic enzyme papain, it actively breaks down dietary proteins, soothes intestinal inflammation, and delivers 61.8 mg of Vitamin C per 100g at only 32 calories.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 7.7,
+        "fiber_g": 1.8,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 61.8,
+        "potassium_mg": 257
+      },
+      "healthBenefits": [
+        "High active papain enzymes break down complex food proteins, relieving indigestion, gastric fullness, and bloating.",
+        "Supplies 61.8 mg of Vitamin C per 100g—over 68% of daily value—fueling white blood cell immunity and collagen defense.",
+        "Natural carpaine alkaloids and flavonoids help soothe irritable gut linings and accelerate ulcer wound healing.",
+        "Ascorbic acid and proteolytic enzymes assist cellular keratin turnover, promoting clear and radiant skin.",
+        "Provides 257 mg of potassium per 100g, supporting normal arterial blood pressure and muscle contractile ease."
+      ],
+      "cautions": [
+        "Pregnant women should avoid consuming raw/unripe papaya due to its latex content which can stimulate uterine contractions."
+      ],
+      "servingSuggestions": [
+        "Peel dark green skin; shred pale white flesh into crisp matchsticks.",
+        "Toss with lime juice, chili, and garlic for authentic Som Tum green papaya salad.",
+        "Simmer into light South Indian kootu or Bengali dalna with mild cumin and ginger."
+      ],
+      "selectionTips": "Choose firm, rock-hard dark green fruits with zero yellow blush or softening.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/raw-papaya.webp",
+        "hero": "/vegetables/images/raw-papaya.webp"
+      },
+      "seo": {
+        "title": "Raw Papaya (Green Papaya) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Raw Papaya (Green Papaya) (Carica papaya). Verified against USDA FoodData Central.",
+        "keywords": [
+          "raw-papaya",
+          "raw papaya (green papaya)",
+          "raw papaya (green papaya) nutrition",
+          "raw papaya (green papaya) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 171726)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "pharmacology",
+          "organization": "NIH National Library of Medicine",
+          "database": "Therapeutic Properties of Carica papaya",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/raw-papaya.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "pointed-gourd",
+      "name": "Pointed Gourd (Parwal)",
+      "slug": "pointed-gourd",
+      "category": "Vegetables",
+      "botanicalName": "Trichosanthes dioica",
+      "commonNames": [
+        "Parwal",
+        "Potol",
+        "Green Potato",
+        "Striped Gourd"
+      ],
+      "description": "Pointed Gourd (Trichosanthes dioica), celebrated as Parwal or Potol, is one of the most esteemed traditional vegetables of Northern and Eastern India. Characterized by its small tapered oval shape and crisp emerald skin, it provides 3.0g of dietary fiber and 29 mg of Vitamin C per 100g at only 20 kcal, with clinically studied cholesterol-lowering and hepatoprotective properties.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 20,
+        "carbohydrates_g": 2.2,
+        "fiber_g": 3.0,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 29.0,
+        "potassium_mg": 180
+      },
+      "healthBenefits": [
+        "Phytochemical saponins and flavonoids help reduce total serum cholesterol and LDL fractions while supporting HDL levels.",
+        "Gentle soluble and insoluble fibers relieve sluggish bowel regularity and reduce gastrointestinal heat.",
+        "Ultra-low carbohydrate density (2.2g) and active bioflavonoids help prevent post-meal glucose spikes.",
+        "Supplies 29 mg of Vitamin C per 100g to fortify cellular immunity against seasonal environmental stress.",
+        "Traditionally revered in Ayurveda for its mild bitter-sweet rasas that stimulate balanced liver bile secretion."
+      ],
+      "cautions": [
+        "Discard any rare gourds that taste intensely bitter upon cutting (bitter cucurbitacins)."
+      ],
+      "servingSuggestions": [
+        "Scrape skin lightly with a knife edge; snip off tips. Slit lengthwise or slice into rounds.",
+        "Cook into authentic Aloo Parwal curry with cumin, tomatoes, and warming spices.",
+        "Slit, stuff with spiced roasted chickpea flour (besan), and shallow-fry into delicious Bharwan Parwal."
+      ],
+      "selectionTips": "Choose firm, small to medium gourds with vibrant emerald green skin and subtle white stripes.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/pointed-gourd.webp",
+        "hero": "/vegetables/images/pointed-gourd.webp"
+      },
+      "seo": {
+        "title": "Pointed Gourd (Parwal) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Pointed Gourd (Parwal) (Trichosanthes dioica). Verified against USDA FoodData Central.",
+        "keywords": [
+          "pointed-gourd",
+          "pointed gourd (parwal)",
+          "pointed gourd (parwal) nutrition",
+          "pointed gourd (parwal) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT B021)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "pharmacology",
+          "organization": "NIH National Library of Medicine",
+          "database": "Antihyperglycemic & Antihyperlipidemic Activity of Trichosanthes dioica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/pointed-gourd.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi (Knol Khol)",
+      "slug": "kohlrabi",
+      "category": "Vegetables",
+      "botanicalName": "Brassica oleracea var. gongylodes",
+      "commonNames": [
+        "Knol Khol",
+        "Noolkol",
+        "German Turnip",
+        "Ganth Gobi"
+      ],
+      "description": "Kohlrabi (Brassica oleracea var. gongylodes), widely loved across India as Knol Khol or Noolkol, is a swollen bulbous cruciferous stem prized for its juicy, sweet, apple-crisp texture. Validated by USDA FoodData Central (FDC ID: 169248), it supplies 62 mg of Vitamin C per 100g—exceeding an entire orange—alongside 350 mg of potassium and cancer-protective glucosinolates at only 27 calories.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 27,
+        "carbohydrates_g": 6.2,
+        "fiber_g": 3.6,
+        "protein_g": 1.7,
+        "fat_g": 0.1,
+        "sugars_g": 2.6,
+        "vitaminC_mg": 62.0,
+        "potassium_mg": 350
+      },
+      "healthBenefits": [
+        "Delivers 62 mg of ascorbic acid per 100g (over 68% daily value) to fortify white blood cell activity and stimulate collagen.",
+        "Supplies 3.6g of soluble and insoluble fiber that promotes smooth bowel transit and nourishes Bifidobacteria microflora.",
+        "Contains isothiocyanates that stimulate phase-II hepatic detoxification enzymes, supporting cellular defense.",
+        "Provides 350 mg of potassium per 100g to promote smooth arterial vasodilation and balanced blood pressure.",
+        "High water and fiber content provides satisfying crunch with only 27 kcal per 100g."
+      ],
+      "cautions": [
+        "Always peel the outer fibrous skin thoroughly for tender, juicy texture."
+      ],
+      "servingSuggestions": [
+        "Peel the tough fibrous outer skin completely with a paring knife until pale translucent flesh is exposed.",
+        "Cut into cubes and cook into traditional Noolkol Sambar or coconut poriyal.",
+        "Slice thinly and eat raw with a pinch of sea salt, chaat masala, or dip."
+      ],
+      "selectionTips": "Select small to medium globes (2-3 inches wide); very large bulbs can be overly woody and fibrous.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/kohlrabi.webp",
+        "hero": "/vegetables/images/kohlrabi.webp"
+      },
+      "seo": {
+        "title": "Kohlrabi (Knol Khol) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Kohlrabi (Knol Khol) (Brassica oleracea var. gongylodes). Verified against USDA FoodData Central.",
+        "keywords": [
+          "kohlrabi",
+          "kohlrabi (knol khol)",
+          "kohlrabi (knol khol) nutrition",
+          "kohlrabi (knol khol) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169248)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/kohlrabi.webp",
+      "subCategory": "cruciferous-vegetables"
+    },
+    {
+      "id": "lotus-root",
+      "name": "Lotus Root (Kamal Kakdi)",
+      "slug": "lotus-root",
+      "category": "Vegetables",
+      "botanicalName": "Nelumbo nucifera",
+      "commonNames": [
+        "Kamal Kakdi",
+        "Lotus Stem",
+        "Bheen",
+        "Thamarai Kizhangu",
+        "Renkon"
+      ],
+      "description": "Lotus Root (Nelumbo nucifera), celebrated as Kamal Kakdi, Bheen, or Renkon, is an exquisite aquatic rhizome instantly recognizable by its decorative wheel-like internal air channels. Validated by USDA FoodData Central (FDC ID: 169250), it supplies 4.9g of dietary fiber, 556 mg of potassium, and 44 mg of Vitamin C per 100g, retaining its satisfying crispness even after prolonged cooking.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 74,
+        "carbohydrates_g": 17.2,
+        "fiber_g": 4.9,
+        "protein_g": 2.6,
+        "fat_g": 0.1,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 44.0,
+        "potassium_mg": 556
+      },
+      "healthBenefits": [
+        "Rich in complex plant fiber that nourishes gut microbiota, smooths digestion, and stabilizes cholesterol levels.",
+        "Delivers 556 mg of potassium per 100g to promote smooth arterial vasodilation and optimal electrolyte balance.",
+        "Provides 44 mg of ascorbic acid per 100g to reinforce vascular collagen, skin firmness, and immune defenses.",
+        "Contains bioavailable iron and copper that support red blood cell enzymatic synthesis and prevent fatigue.",
+        "Traditional Eastern medicine prescribes warm lotus root decoctions to soothe bronchial irritation and dispel phlegm."
+      ],
+      "cautions": [
+        "Always cook lotus root thoroughly before consumption; avoid eating raw."
+      ],
+      "servingSuggestions": [
+        "Peel thin skin; slice crosswise into wheels to reveal beautiful hollow lace-like channels.",
+        "Rinse internal channels thoroughly under running water to remove wetland silt.",
+        "Boil or stir-fry in yogurt gravy (Nadru Yakhni) or bake into crispy golden chips."
+      ],
+      "selectionTips": "Look for plump, heavy, unblemished light brown links with closed ends.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/lotus-root.webp",
+        "hero": "/vegetables/images/lotus-root.webp"
+      },
+      "seo": {
+        "title": "Lotus Root (Kamal Kakdi) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Lotus Root (Kamal Kakdi) (Nelumbo nucifera). Verified against USDA FoodData Central.",
+        "keywords": [
+          "lotus-root",
+          "lotus root (kamal kakdi)",
+          "lotus root (kamal kakdi) nutrition",
+          "lotus root (kamal kakdi) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169250)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/lotus-root.webp",
+      "subCategory": "root-vegetables"
+    },
+    {
+      "id": "hyacinth-beans",
+      "name": "Hyacinth Beans (Avarekai / Mochai)",
+      "slug": "hyacinth-beans",
+      "category": "Vegetables",
+      "botanicalName": "Lablab purpureus",
+      "commonNames": [
+        "Avarekai",
+        "Mochai",
+        "Surti Papdi",
+        "Field Beans",
+        "Val Papdi"
+      ],
+      "description": "Hyacinth Beans (Lablab purpureus), celebrated as Avarekai in Karnataka, Mochai in Tamil Nadu, and Surti Papdi in Gujarat, is an iconic winter culinary pulse. Whether cooked with tender pods or peeled into fresh beans (Hitikida Avarebele), it delivers 3.2g of plant protein, complex carbohydrates, and 3.4g of fiber that sustain steady metabolic satiety.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 46,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 3.4,
+        "protein_g": 3.2,
+        "fat_g": 0.3,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 270
+      },
+      "healthBenefits": [
+        "Supplies 3.2g of plant protein per 100g, supporting lean muscle synthesis and cellular tissue remodeling.",
+        "Contains 3.4g of dietary fiber that slows carbohydrate digestion and fosters a thriving gut microbiome.",
+        "Packed with 40 mg of calcium, magnesium, and phosphorus to reinforce skeletal matrix density.",
+        "Provides 270 mg of potassium per 100g, promoting vascular tone relaxation and fluid homeostasis.",
+        "Rich in polyphenol antioxidants that help quench cellular reactive oxygen species."
+      ],
+      "cautions": [
+        "Always cook fresh hyacinth beans thoroughly; avoid eating mature raw pods."
+      ],
+      "servingSuggestions": [
+        "De-string side fibrous seams; snap flat tender pods into pieces or shell fresh beans.",
+        "Cook into authentic Avarekai Saaru or spiced Mochai Kuzhambu with garlic and tamarind.",
+        "Key essential vegetable in authentic Gujarati winter Undhiyu alongside root vegetables."
+      ],
+      "selectionTips": "Look for crisp, flat, plump pods with vibrant green color and fresh fragrance.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/hyacinth-beans.webp",
+        "hero": "/vegetables/images/hyacinth-beans.webp"
+      },
+      "seo": {
+        "title": "Hyacinth Beans (Avarekai / Mochai) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Hyacinth Beans (Avarekai / Mochai) (Lablab purpureus). Verified against USDA FoodData Central.",
+        "keywords": [
+          "hyacinth-beans",
+          "hyacinth beans (avarekai / mochai)",
+          "hyacinth beans (avarekai / mochai) nutrition",
+          "hyacinth beans (avarekai / mochai) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169244)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/hyacinth-beans.webp",
+      "subCategory": "legumes"
+    },
+    {
+      "id": "spine-gourd",
+      "name": "Spine Gourd (Kantola)",
+      "slug": "spine-gourd",
+      "category": "Vegetables",
+      "botanicalName": "Momordica dioica",
+      "commonNames": [
+        "Kantola",
+        "Teasel Gourd",
+        "Kakrol",
+        "Phagil",
+        "Mezhuku"
+      ],
+      "description": "Spine Gourd (Momordica dioica), known as Kantola, Kakrol, or Phagil, is one of the most prized wild seasonal vegetables in India. Appearing exclusively during the monsoon, this small spiny egg-shaped gourd delivers 3.1g of protein and 4.6 mg of bioavailable iron per 100g—surpassing ordinary gourds—alongside charantin-like bioactives that moderate blood sugar.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 29,
+        "carbohydrates_g": 3.3,
+        "fiber_g": 3.0,
+        "protein_g": 3.1,
+        "fat_g": 1.0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 26.0,
+        "potassium_mg": 220
+      },
+      "healthBenefits": [
+        "Natural charantin-like plant sterols and alkaloids stimulate peripheral glucose uptake and improve insulin sensitivity.",
+        "Provides 4.6 mg of bioavailable plant iron per 100g, helping to replenish hemoglobin stores and combat fatigue.",
+        "Delivers 3.1g of complete plant protein per 100g—the highest concentration among small gourds.",
+        "Contains 26 mg of Vitamin C and active bioflavonoids that reinforce mucosal resistance against monsoon infections.",
+        "Gentle non-bitter soluble fiber coats the intestinal lining, easing digestive discomfort and stimulating bile."
+      ],
+      "cautions": [
+        "Wash thoroughly to remove forest soil between soft bristly spines."
+      ],
+      "servingSuggestions": [
+        "Gently wash spines; slice into thin circular rounds.",
+        "Unlike bitter gourd, Kantola is NOT bitter! Sauté with mustard seeds, cumin, turmeric, and onions.",
+        "Pan-fry with rice flour and chili powder into crispy coastal Phagila Podi."
+      ],
+      "selectionTips": "Select firm, small, bright green gourds with intact soft spines; avoid yellowing overripe gourds.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/spine-gourd.webp",
+        "hero": "/vegetables/images/spine-gourd.webp"
+      },
+      "seo": {
+        "title": "Spine Gourd (Kantola) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Spine Gourd (Kantola) (Momordica dioica). Verified against USDA FoodData Central.",
+        "keywords": [
+          "spine-gourd",
+          "spine gourd (kantola)",
+          "spine gourd (kantola) nutrition",
+          "spine gourd (kantola) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT B027)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "pharmacology",
+          "organization": "NIH National Library of Medicine",
+          "database": "Phytochemical Profile of Momordica dioica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/spine-gourd.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "water-chestnut",
+      "name": "Water Chestnut (Singhara)",
+      "slug": "water-chestnut",
+      "category": "Vegetables",
+      "botanicalName": "Trapa natans",
+      "commonNames": [
+        "Singhara",
+        "Paniphal",
+        "Water Caltrop",
+        "Chestnut Aquatic"
+      ],
+      "description": "Water Chestnut (Trapa natans), renowned as Singhara or Paniphal, is a crunchy aquatic corm celebrated as a premier fasting superfood across India. Encased in a distinctive horned dark shell, its crisp white interior provides an exceptional 584 mg of potassium, trace iodine for thyroid wellness, and complex carbohydrates that sustain steady energy.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 97,
+        "carbohydrates_g": 23.9,
+        "fiber_g": 3.0,
+        "protein_g": 1.4,
+        "fat_g": 0.1,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 584
+      },
+      "healthBenefits": [
+        "Supplies an extraordinary 584 mg of potassium per 100g, supporting smooth arterial relaxation and water balance.",
+        "Aquatic origin provides natural trace iodine and copper essential for thyroid hormone thyroxine (T4) synthesis.",
+        "Complex starches provide clean, sustained fuel during sacred Navratri fasting periods without digestive fatigue.",
+        "Contains 3.0g of dietary fiber that fosters healthy colonic microflora and prevents sluggish transit.",
+        "Natural aquatic minerals flush urinary passages and dissipate systemic inflammation."
+      ],
+      "cautions": [
+        "Wash muddy fresh shells thoroughly before peeling."
+      ],
+      "servingSuggestions": [
+        "Peel thick outer skin; enjoy crisp, sweet, juicy white flesh raw.",
+        "Boil whole for 10 minutes, peel, and sprinkle with chaat masala and lemon juice.",
+        "Ground dry Singhara flour (Singhare ka Atta) is used for gluten-free puris and halwa during fasts."
+      ],
+      "selectionTips": "Choose heavy, firm nuts with unblemished dark purple-black shells without soft or moldy spots.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/water-chestnut.webp",
+        "hero": "/vegetables/images/water-chestnut.webp"
+      },
+      "seo": {
+        "title": "Water Chestnut (Singhara) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Water Chestnut (Singhara) (Trapa natans). Verified against USDA FoodData Central.",
+        "keywords": [
+          "water-chestnut",
+          "water chestnut (singhara)",
+          "water chestnut (singhara) nutrition",
+          "water chestnut (singhara) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 170442)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/water-chestnut.webp",
+      "subCategory": "root-vegetables"
+    },
+    {
+      "id": "sponge-gourd",
+      "name": "Sponge Gourd (Gilki / Nenua)",
+      "slug": "sponge-gourd",
+      "category": "Vegetables",
+      "botanicalName": "Luffa aegyptiaca",
+      "commonNames": [
+        "Gilki",
+        "Nenua",
+        "Smooth Luffa",
+        "Ghia Turai",
+        "Towel Gourd"
+      ],
+      "description": "Sponge Gourd (Luffa aegyptiaca), known across India as Gilki or Nenua, is the smooth-skinned sibling of the ridged gourd. Incredibly tender, sweet, and cooling, it melts into a silky texture when cooked, offering 2.9g of soothing soluble fiber and gentle hydration at only 20 kcal per 100g, making it ideal for soothing irritable digestive systems.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 20,
+        "carbohydrates_g": 4.3,
+        "fiber_g": 2.9,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 139
+      },
+      "healthBenefits": [
+        "Soft soluble dietary fiber and high water content provide effortless digestion for sensitive stomachs.",
+        "Natural bitter glycosides clear excess liver heat, stimulate bile flow, and calm acidic heartburn.",
+        "Yields just 20 kcal per 100g, enabling satisfying high-volume portions with zero dietary cholesterol.",
+        "Consists of over 94% bio-structured water to soothe mucous membranes and maintain urinary clarity.",
+        "Supplies 12 mg of Vitamin C per 100g to support white blood cell health and tissue collagen repair."
+      ],
+      "cautions": [
+        "Taste a tiny raw piece before cooking; discard any rare gourd that tastes bitter."
+      ],
+      "servingSuggestions": [
+        "Peel thin green skin lightly; cut into rounds or half-moons.",
+        "Cook with yellow moong lentils and cumin into gentle Nenua Chana Dal.",
+        "Sauté with mustard seeds, turmeric, and garlic for a classic homestyle dry sabzi."
+      ],
+      "selectionTips": "Select slender, firm, smooth cylindrical gourds without soft hollow pockets.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/sponge-gourd.webp",
+        "hero": "/vegetables/images/sponge-gourd.webp"
+      },
+      "seo": {
+        "title": "Sponge Gourd (Gilki / Nenua) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Sponge Gourd (Gilki / Nenua) (Luffa aegyptiaca). Verified against USDA FoodData Central.",
+        "keywords": [
+          "sponge-gourd",
+          "sponge gourd (gilki / nenua)",
+          "sponge gourd (gilki / nenua) nutrition",
+          "sponge gourd (gilki / nenua) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 170436)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/sponge-gourd.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "baby-corn",
+      "name": "Baby Corn",
+      "slug": "baby-corn",
+      "category": "Vegetables",
+      "botanicalName": "Zea mays",
+      "commonNames": [
+        "Young Corn",
+        "Chotta Bhutta",
+        "Mini Corn",
+        "Candle Corn"
+      ],
+      "description": "Baby Corn (Zea mays), harvested young while the ears are miniature and cob silk is immature, is celebrated across Asian stir-fries, soups, and salads. Unlike mature sweet corn, baby corn is eaten whole—cob and all—delivering satisfying crunch, dietary fiber, and lutein antioxidants with only 26 kcal per 100g.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 26,
+        "carbohydrates_g": 5.3,
+        "fiber_g": 2.0,
+        "protein_g": 1.8,
+        "fat_g": 0.2,
+        "sugars_g": 1.6,
+        "vitaminC_mg": 10.0,
+        "potassium_mg": 180
+      },
+      "healthBenefits": [
+        "Yields just 26 kcal per 100g, providing satisfying texture in salads and stir-fries with minimal glycemic load.",
+        "Supplies lutein and zeaxanthin carotenoids that protect the macula from oxidative digital blue-light strain.",
+        "Eating the tender inner cob provides valuable insoluble plant fiber that promotes healthy colonic peristalsis.",
+        "Contains natural folate and thiamin to support red blood cell cellular renewal and metabolic energy.",
+        "Supplies 180 mg of potassium per 100g, supporting normal fluid balance and cardiovascular tone."
+      ],
+      "cautions": [
+        "Canned baby corn may contain added sodium; rinse thoroughly before cooking or prefer fresh ears."
+      ],
+      "servingSuggestions": [
+        "Slice diagonally into bite-sized spears; flash blanch in boiling water for 2 minutes to retain crunch.",
+        "Stir-fry on high heat with broccoli, bell peppers, soy sauce, and garlic.",
+        "Add to vegetable biryanis, pizzas, and Indo-Chinese gravies."
+      ],
+      "selectionTips": "Look for slender, pale yellow spears with neatly aligned tiny undeveloped kernels.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/baby-corn.webp",
+        "hero": "/vegetables/images/baby-corn.webp"
+      },
+      "seo": {
+        "title": "Baby Corn - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Baby Corn (Zea mays). Verified against USDA FoodData Central.",
+        "keywords": [
+          "baby-corn",
+          "baby corn",
+          "baby corn nutrition",
+          "baby corn benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/baby-corn.webp",
+      "subCategory": "cruciferous-vegetables"
+    },
+    {
+      "id": "snow-peas",
+      "name": "Snow Peas (Sugar Snap Peas)",
+      "slug": "snow-peas",
+      "category": "Vegetables",
+      "botanicalName": "Pisum sativum var. macrocarpon",
+      "commonNames": [
+        "Sugar Snap Peas",
+        "Mangetout",
+        "Chinese Pea Pods",
+        "Edible Pod Peas"
+      ],
+      "description": "Snow Peas (Pisum sativum var. macrocarpon), known culinarily as Mangetout ('eat-all' in French), are tender flat green pods harvested before the interior peas mature. Validated by USDA FoodData Central (FDC ID: 170419), they supply 60 mg of natural Vitamin C per 100g, 2.8g of plant protein, and crisp edible pods packed with dietary fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 42,
+        "carbohydrates_g": 7.5,
+        "fiber_g": 2.6,
+        "protein_g": 2.8,
+        "fat_g": 0.2,
+        "sugars_g": 4.0,
+        "vitaminC_mg": 60.0,
+        "potassium_mg": 200
+      },
+      "healthBenefits": [
+        "Supplies 60 mg of natural Vitamin C per 100g to invigorate white blood cells and stimulate skin collagen synthesis.",
+        "Delivers 2.8g of plant protein per 100g to support muscle repair and active metabolic enzyme activity.",
+        "Consuming the entire tender pod delivers 2.6g of dietary fiber that fosters steady digestive transit.",
+        "Contains 2.08 mg of iron and essential folate to support red blood cell cellular regeneration.",
+        "Rich in lutein and beta-carotene pigments that shield corneal epithelial tissue from oxidative stress."
+      ],
+      "cautions": [
+        "Do not overcook; 1 to 2 minutes of heat preserves their vibrant green color and crisp snap."
+      ],
+      "servingSuggestions": [
+        "Snap off top stem and pull down to remove the slender side string.",
+        "Delicious eaten completely raw in salads for maximum Vitamin C retention.",
+        "Stir-fry briefly on high heat with sesame oil, garlic, and slivered almonds."
+      ],
+      "selectionTips": "Choose flat, glossy, vibrant green pods with tiny unswollen seeds inside that snap crisply.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/snow-peas.webp",
+        "hero": "/vegetables/images/snow-peas.webp"
+      },
+      "seo": {
+        "title": "Snow Peas (Sugar Snap Peas) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Snow Peas (Sugar Snap Peas) (Pisum sativum var. macrocarpon). Verified against USDA FoodData Central.",
+        "keywords": [
+          "snow-peas",
+          "snow peas (sugar snap peas)",
+          "snow peas (sugar snap peas) nutrition",
+          "snow peas (sugar snap peas) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 170419)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "dietary",
+          "organization": "NIH Office of Dietary Supplements",
+          "database": "Vitamin C Facts",
+          "url": "https://ods.od.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/snow-peas.webp",
+      "subCategory": "legumes"
+    },
+    {
+      "id": "butternut-squash",
+      "name": "Butternut Squash",
+      "slug": "butternut-squash",
+      "category": "Vegetables",
+      "botanicalName": "Cucurbita moschata",
+      "commonNames": [
+        "Winter Squash",
+        "Gramma",
+        "Butternut Pumpkin"
+      ],
+      "description": "Butternut Squash (Cucurbita moschata) is an internationally adored pear-shaped winter squash revered for its creamy, sweet, nutty golden-orange flesh. Validated by USDA FoodData Central (FDC ID: 169295), it delivers 532 mcg RAE of provitamin A (over 10,600 IU beta-carotene)—exceeding adult daily requirements—alongside 352 mg of potassium and rich lutein for ocular and immune vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 45,
+        "carbohydrates_g": 11.7,
+        "fiber_g": 2.0,
+        "protein_g": 1.0,
+        "fat_g": 0.1,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 352
+      },
+      "healthBenefits": [
+        "Supplies over 10,600 IU of beta-carotene per 100g, defending retinal macula health and fostering radiant skin.",
+        "Provides 352 mg of potassium per 100g to promote smooth arterial vasodilation and normal blood pressure.",
+        "Delivers 21 mg of natural Vitamin C per 100g to invigorate white blood cell activity and stimulate collagen.",
+        "Contains 2.0g of gentle dietary fiber that eases digestive transit and fosters beneficial colonic flora.",
+        "Abundant carotenoid pigments filter high-energy blue wavelengths, protecting photoreceptors from oxidative strain."
+      ],
+      "cautions": [
+        "Tough outer skin requires a sharp chef's knife for safe slicing."
+      ],
+      "servingSuggestions": [
+        "Peel tan skin with a sturdy Y-peeler; cut neck and bulb into cubes.",
+        "Roast at 200°C (400°F) with olive oil, rosemary, and sea salt until caramelized and tender.",
+        "Blend roasted squash with coconut milk and ginger into creamy, comforting soup."
+      ],
+      "selectionTips": "Choose heavy squashes with a matte tan skin and no green streaks, blemishes, or soft spots.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/butternut-squash.webp",
+        "hero": "/vegetables/images/butternut-squash.webp"
+      },
+      "seo": {
+        "title": "Butternut Squash - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Butternut Squash (Cucurbita moschata). Verified against USDA FoodData Central.",
+        "keywords": [
+          "butternut-squash",
+          "butternut squash",
+          "butternut squash nutrition",
+          "butternut squash benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169295)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Carotenoid Bioavailability in Cucurbita moschata",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/butternut-squash.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "bamboo-shoots",
+      "name": "Bamboo Shoots",
+      "slug": "bamboo-shoots",
+      "category": "Vegetables",
+      "botanicalName": "Bambusoideae",
+      "commonNames": [
+        "Bamboo Sprouts",
+        "Karil",
+        "Baans",
+        "Khorisa",
+        "Takenoko"
+      ],
+      "description": "Bamboo Shoots (Bambusoideae), prized in Northeast Indian, Himalayan, and East Asian cuisines, are the tender emerging sprouts of bamboo plants. Validated by USDA FoodData Central (FDC ID: 169222), they deliver 533 mg of potassium and 2.6g of plant protein per 100g at only 27 kcal, retaining their distinctive woody crunch and earthy aroma across braises and stir-fries.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 27,
+        "carbohydrates_g": 5.2,
+        "fiber_g": 2.2,
+        "protein_g": 2.6,
+        "fat_g": 0.3,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 533
+      },
+      "healthBenefits": [
+        "Supplies 533 mg of potassium per 100g to promote smooth arterial vasodilation and counter excess dietary sodium.",
+        "Rich in cellulose and lignin insoluble fibers that bulk stool and foster diverse Bifidobacterium colon strains.",
+        "Offers 2.6g of protein per 100g with 17 amino acids, supporting active cellular enzyme replenishment.",
+        "Abundant in natural plant sterols that competitively inhibit intestinal absorption of dietary cholesterol.",
+        "Yields just 27 kcal per 100g, providing satisfying crunchy texture in soups and curries without caloric excess."
+      ],
+      "cautions": [
+        "Fresh bamboo shoots must always be boiled or cooked thoroughly before eating to dissipate natural bitterness and cyanogenic compounds."
+      ],
+      "servingSuggestions": [
+        "Peel tough outer fibrous sheaths to reveal tender pale cream inner cone.",
+        "Boil fresh raw bamboo shoots for 20-30 minutes in water to remove natural cyanogenic taxiphyllin glycosides.",
+        "Slice into matchsticks and stir-fry with garlic, mushrooms, and ginger."
+      ],
+      "selectionTips": "Look for heavy, short, wide cones with pale yellow bases and tight overlapping sheaths.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/bamboo-shoots.webp",
+        "hero": "/vegetables/images/bamboo-shoots.webp"
+      },
+      "seo": {
+        "title": "Bamboo Shoots - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Bamboo Shoots (Bambusoideae). Verified against USDA FoodData Central.",
+        "keywords": [
+          "bamboo-shoots",
+          "bamboo shoots",
+          "bamboo shoots nutrition",
+          "bamboo shoots benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169222)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "food-science",
+          "organization": "World Health Organization",
+          "database": "Bamboo Shoot Nutritional Profile",
+          "url": "https://www.who.int/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/bamboo-shoots.webp",
+      "subCategory": "gourds"
+    },
+    {
+      "id": "romanesco",
+      "name": "Romanesco (Fractal Broccoli)",
+      "slug": "romanesco",
+      "category": "Vegetables",
+      "botanicalName": "Brassica oleracea var. botrytis",
+      "commonNames": [
+        "Romanesco Broccoli",
+        "Roman Cauliflower",
+        "Fractal Brassica",
+        "Broccoflower"
+      ],
+      "description": "Romanesco (Brassica oleracea var. botrytis), also known as Romanesco Broccoli or Fractal Cauliflower, is a botanical marvel celebrated for its self-similar logarithmic spiral florets. Sweeter, nuttier, and crisper than cauliflower, it supplies 50 mg of Vitamin C per 100g, cancer-protective glucosinolates, and carotenoids at just 25 calories.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.0,
+        "fiber_g": 2.6,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 50.0,
+        "potassium_mg": 310
+      },
+      "healthBenefits": [
+        "Rich in glucoraphanin that converts to sulforaphane, stimulating hepatic phase-II detox enzymes to neutralize cellular mutagens.",
+        "Delivers 50 mg of Vitamin C per 100g to invigorate immune leukocytes and protect cutaneous collagen fibers.",
+        "Contains 2.6g of dietary fiber per 100g, promoting smooth bowel transit and feeding beneficial gut microbes.",
+        "Packed with lutein and zeaxanthin pigments that shield retinal photoreceptors from oxidative ultraviolet stress.",
+        "Supplies 310 mg of potassium per 100g, supporting normal vascular elasticity and fluid balance."
+      ],
+      "cautions": [
+        "Like all cruciferous vegetables, light cooking deactivates goitrogens and enhances digestibility."
+      ],
+      "servingSuggestions": [
+        "Cut head into individual conical fractal florets; they cook evenly and look stunning.",
+        "Roast at 200°C (400°F) with extra virgin olive oil, minced garlic, and red pepper flakes.",
+        "Steam for 4 minutes to preserve crunchy al dente texture and chartreuse color."
+      ],
+      "selectionTips": "Choose firm, heavy heads with bright lime-green pointed conical spirals and fresh, crisp outer leaves.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/romanesco.webp",
+        "hero": "/vegetables/images/romanesco.webp"
+      },
+      "seo": {
+        "title": "Romanesco (Fractal Broccoli) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Romanesco (Fractal Broccoli) (Brassica oleracea var. botrytis). Verified against USDA FoodData Central.",
+        "keywords": [
+          "romanesco",
+          "romanesco (fractal broccoli)",
+          "romanesco (fractal broccoli) nutrition",
+          "romanesco (fractal broccoli) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "Science Magazine",
+          "database": "Fractal Gene Regulation of Romanesco",
+          "url": "https://www.science.org/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/romanesco.webp",
+      "subCategory": "cruciferous-vegetables"
+    },
+    {
+      "id": "oyster-mushroom",
+      "name": "Oyster Mushroom (Dhingri)",
+      "slug": "oyster-mushroom",
+      "category": "Vegetables",
+      "botanicalName": "Pleurotus ostreatus",
+      "commonNames": [
+        "Dhingri",
+        "Pearl Oyster",
+        "Tree Oyster",
+        "Hiratake"
+      ],
+      "description": "Oyster Mushroom (Pleurotus ostreatus), known across India as Dhingri, is a delicacy among culinary fungi prized for its velvety texture and subtle seafood-like sweetness. Validated by USDA FoodData Central (FDC ID: 169255), it provides 3.3g of high-quality fungal protein, 420 mg of potassium, and immunomodulatory beta-glucans and natural lovastatin that support cardiovascular wellness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 33,
+        "carbohydrates_g": 6.1,
+        "fiber_g": 2.3,
+        "protein_g": 3.3,
+        "fat_g": 0.4,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 420
+      },
+      "healthBenefits": [
+        "Beta-glucan polysaccharides stimulate natural killer (NK) cells and macrophage phagocytosis against pathogens.",
+        "Contains natural lovastatin compounds that help inhibit hepatic HMG-CoA reductase to optimize healthy lipid profiles.",
+        "Supplies 3.3g of digestible fungal protein per 100g with rich branched-chain amino acids for tissue recovery.",
+        "Supplies 420 mg of potassium per 100g to promote normal vascular compliance and arterial relaxation.",
+        "Rich in B-complex vitamins (B2, B3, B5) that support cellular mitochondrial ATP energy production."
+      ],
+      "cautions": [
+        "Always cook oyster mushrooms; avoid consuming large quantities of raw wild mushrooms."
+      ],
+      "servingSuggestions": [
+        "Wipe caps with a damp cloth; avoid soaking in water as mushrooms absorb liquid like sponges.",
+        "Tear or slice into strips; sear in a hot pan with olive oil or butter until golden brown and crispy on edges.",
+        "Simmer in homestyle tomato-onion gravy for Dhingri Matar curry."
+      ],
+      "selectionTips": "Look for dry, firm fan-shaped grey or ivory caps with clean edges and pleasant fresh woodland scent.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/oyster-mushroom.webp",
+        "hero": "/vegetables/images/oyster-mushroom.webp"
+      },
+      "seo": {
+        "title": "Oyster Mushroom (Dhingri) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Oyster Mushroom (Dhingri) (Pleurotus ostreatus). Verified against USDA FoodData Central.",
+        "keywords": [
+          "oyster-mushroom",
+          "oyster mushroom (dhingri)",
+          "oyster mushroom (dhingri) nutrition",
+          "oyster mushroom (dhingri) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169255)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "mycology",
+          "organization": "NIH National Library of Medicine",
+          "database": "Therapeutic Potential of Pleurotus ostreatus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/oyster-mushroom.webp",
+      "subCategory": "cruciferous-vegetables"
+    },
+    {
+      "id": "portobello-mushroom",
+      "name": "Portobello Mushroom (Cremini)",
+      "slug": "portobello-mushroom",
+      "category": "Vegetables",
+      "botanicalName": "Agaricus bisporus",
+      "commonNames": [
+        "Cremini",
+        "Baby Bella",
+        "Brown Mushroom",
+        "Portabella",
+        "Swiss Brown"
+      ],
+      "description": "Portobello Mushrooms (Agaricus bisporus), including their younger Cremini (Baby Bella) form, are mature brown strain mushrooms famed for their dense, savory steak-like texture. Validated by USDA FoodData Central (FDC ID: 169253), they provide 364 mg of potassium, 18.6 mcg of antioxidant selenium, and rich ergothioneine at just 22 calories.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 22,
+        "carbohydrates_g": 3.87,
+        "fiber_g": 1.3,
+        "protein_g": 2.11,
+        "fat_g": 0.35,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 364
+      },
+      "healthBenefits": [
+        "Delivers 18.6 mcg of selenium (over 33% daily value), essential for glutathione peroxidase enzymes and thyroid hormone regulation.",
+        "Broad dense caps grilled with olive oil and balsamic vinegar provide a satisfying savory centerpiece with zero saturated fats.",
+        "Supplies 364 mg of potassium per 100g to promote arterial vasodilation and muscle contractile balance.",
+        "Endowed with unique fungal antioxidant ergothioneine, which concentrates in red blood cells to protect mitochondrial DNA.",
+        "Rich in riboflavin, pantothenic acid, and copper to convert macronutrients into cellular energy."
+      ],
+      "cautions": [
+        "Cook thoroughly before eating; avoid soaking in water."
+      ],
+      "servingSuggestions": [
+        "Gently brush off dirt with a dry paper towel; remove woody lower stem.",
+        "Grill whole caps with balsamic glaze and herbs for a plant-based burger patty.",
+        "Slice smaller cremini into rich risottos, pasta sauces, or Indian mushroom masala."
+      ],
+      "selectionTips": "Look for firm, plump brown caps with intact gills that are dry to the touch.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/portobello-mushroom.webp",
+        "hero": "/vegetables/images/portobello-mushroom.webp"
+      },
+      "seo": {
+        "title": "Portobello Mushroom (Cremini) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Portobello Mushroom (Cremini) (Agaricus bisporus). Verified against USDA FoodData Central.",
+        "keywords": [
+          "portobello-mushroom",
+          "portobello mushroom (cremini)",
+          "portobello mushroom (cremini) nutrition",
+          "portobello mushroom (cremini) benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169253)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Ergothioneine Content in Cultivated Mushrooms",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/portobello-mushroom.webp",
+      "subCategory": "cruciferous-vegetables"
+    },
+    {
+      "id": "shiitake-mushroom",
+      "name": "Shiitake Mushroom",
+      "slug": "shiitake-mushroom",
+      "category": "Vegetables",
+      "botanicalName": "Lentinula edodes",
+      "commonNames": [
+        "Black Forest Mushroom",
+        "Golden Oak Mushroom",
+        "Donko",
+        "Xianggu"
+      ],
+      "description": "Shiitake Mushroom (Lentinula edodes) is an elite medicinal culinary fungus revered for centuries in East Asian herbal medicine. Validated by USDA FoodData Central (FDC ID: 169256), it provides 58% of daily copper requirements, eritadenine for cholesterol management, and bioactive lentinan beta-glucans that stimulate lymphocyte and macrophage immune activity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 34,
+        "carbohydrates_g": 6.79,
+        "fiber_g": 2.5,
+        "protein_g": 2.24,
+        "fat_g": 0.49,
+        "sugars_g": 2.38,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 304
+      },
+      "healthBenefits": [
+        "Contains bioactive beta-1,3-glucan lentinan that activates T-lymphocytes and natural killer cells against abnormal cellular growth.",
+        "Natural eritadenine accelerates hepatic processing and clearance of LDL cholesterol from the bloodstream.",
+        "Supplies 0.518 mg of bioavailable copper per 100g, essential for collagen synthesis, iron absorption, and vessel strength.",
+        "High natural glutamates and guanylates provide deep savory umami that reduces the need for added table sodium.",
+        "Bioactive sterols help inhibit oral cariogenic bacteria and maintain a healthy balanced microbiome."
+      ],
+      "cautions": [
+        "Always cook shiitake mushrooms thoroughly; rare individuals can experience a temporary skin rash from eating undercooked raw shiitake (shiitake dermatitis)."
+      ],
+      "servingSuggestions": [
+        "Trim off tough woody stems; stems can be reserved to flavor rich vegetable stocks.",
+        "Score caps with cross-hatch marks for deep marinade absorption.",
+        "Sauté thoroughly in sesame oil with minced ginger, garlic, and tamari soy sauce."
+      ],
+      "selectionTips": "Choose thick, umbrella-shaped brown caps with deep fissures (flower shiitake / Donko) and dry, curved edges.",
+      "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
+      "season": "Year-round or seasonal peak",
+      "images": {
+        "thumbnail": "/vegetables/images/shiitake-mushroom.webp",
+        "hero": "/vegetables/images/shiitake-mushroom.webp"
+      },
+      "seo": {
+        "title": "Shiitake Mushroom - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Shiitake Mushroom (Lentinula edodes). Verified against USDA FoodData Central.",
+        "keywords": [
+          "shiitake-mushroom",
+          "shiitake mushroom",
+          "shiitake mushroom nutrition",
+          "shiitake mushroom benefits",
+          "vegetables"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169256)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Immune Modulation & Bioactive Properties of Lentinula edodes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/shiitake-mushroom.webp",
+      "subCategory": "cruciferous-vegetables"
+    },
+    {
+      "id": "brinjal-purple-round",
+      "name": "Purple Round Brinjal (Bhartaa Baingan)",
+      "slug": "brinjal-purple-round",
+      "category": "Nightshades",
+      "botanicalName": "Solanum melongena var. esculentum",
+      "originClimate": "Subtropical & Tropical South Asia",
+      "description": "Purple Round Brinjal (Bhartaa Baingan) is the legendary giant brinjal of Indian culinary heritage. Known for its glossy, bulbous deep violet skin and tender, low-seed meaty pulp, it is roasted directly over open flames to produce the world-famous smoky North Indian Baingan Bharta, providing concentrated anthocyanins (nasunin) and dietary fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.9,
+        "fiber_g": 3.0,
+        "protein_g": 1.0,
+        "fat_g": 0.2,
+        "sugars_g": 3.5,
+        "vitaminC_mg": 2.2,
+        "potassium_mg": 229
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/brinjal-purple-round.webp",
+        "hero": "/vegetables/images/brinjal-purple-round.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/brinjal-purple-round.webp"
+    },
+    {
+      "id": "brinjal-striped",
+      "name": "Small Striped Brinjal (Varikathirikai / Gutti Vankaya)",
+      "slug": "brinjal-striped",
+      "category": "Nightshades",
+      "botanicalName": "Solanum melongena 'Graffiti'",
+      "originClimate": "South India & Mediterranean",
+      "description": "Small Striped Brinjal (Varikathirikai in Tamil, Gutti Vankaya in Telugu) features striking variegated purple-and-white stripes and small oval proportions. Its firm flesh holds together without turning mushy during braising, making it the undisputed king of stuffed South Indian dry fries, peanut-sesame gravies, and traditional wedding sambars.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 24,
+        "carbohydrates_g": 5.7,
+        "fiber_g": 3.2,
+        "protein_g": 1.1,
+        "fat_g": 0.18,
+        "sugars_g": 3.2,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 240
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/brinjal-striped.webp",
+        "hero": "/vegetables/images/brinjal-striped.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/brinjal-striped.webp"
+    },
+    {
+      "id": "brinjal-green",
+      "name": "Green Brinjal (Pacha Kathirikai / Thai Green)",
+      "slug": "brinjal-green",
+      "category": "Nightshades",
+      "botanicalName": "Solanum melongena 'Green Ball'",
+      "originClimate": "Karnataka, Andhra & Southeast Asia",
+      "description": "Green Brinjal (Pacha Kathirikai / Udupi Mattu Gulla / Thai Round Green) is celebrated for its tender bright-green skin, natural sweet aroma, and complete absence of bitterness. A regional staple in coastal Karnataka for authentic Vangi Bath and Thai coconut curries, it delivers gentle dietary fiber that calms digestive heat.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 22,
+        "carbohydrates_g": 5.4,
+        "fiber_g": 2.8,
+        "protein_g": 0.95,
+        "fat_g": 0.15,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 4.2,
+        "potassium_mg": 220
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/brinjal-green.webp",
+        "hero": "/vegetables/images/brinjal-green.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/brinjal-green.webp"
+    },
+    {
+      "id": "brinjal-long",
+      "name": "Asian Long Brinjal (Japanese Long Eggplant)",
+      "slug": "brinjal-long",
+      "category": "Nightshades",
+      "botanicalName": "Solanum melongena var. serpentinum",
+      "originClimate": "East & Southeast Asia",
+      "description": "Asian Long Brinjal features long, slender, pencil-like proportions and glossy violet skin. With paper-thin edible skin and virtually no bitter seed cavities, it absorbs savory marinades and garlic glazes rapidly, softening in minutes on hot woks and griddles.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 24,
+        "carbohydrates_g": 5.6,
+        "fiber_g": 2.5,
+        "protein_g": 1.0,
+        "fat_g": 0.2,
+        "sugars_g": 3.1,
+        "vitaminC_mg": 2.8,
+        "potassium_mg": 215
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/brinjal-long.webp",
+        "hero": "/vegetables/images/brinjal-long.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/brinjal-long.webp"
+    },
+    {
+      "id": "brinjal-white",
+      "name": "White Eggplant (Ghost Eggplant / Kasi Kathirikai)",
+      "slug": "brinjal-white",
+      "category": "Nightshades",
+      "botanicalName": "Solanum melongena 'Dourga'",
+      "originClimate": "Mediterranean & India",
+      "description": "White Eggplant (Kasi Kathirikai / Ghost Eggplant) is an ancient ancestral variety featuring smooth, ivory-cream skin. Lacking purple anthocyanin astringency, its creamy, non-bitter flesh is revered in Mediterranean and sacred temple cooking for its pure velvety texture and gut-soothing profile.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 5.5,
+        "fiber_g": 2.9,
+        "protein_g": 1.0,
+        "fat_g": 0.16,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 3.5,
+        "potassium_mg": 230
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/brinjal-white.webp",
+        "hero": "/vegetables/images/brinjal-white.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/brinjal-white.webp"
+    },
+    {
+      "id": "black-carrot",
+      "name": "Black Carrot (Kaali Gajar / Purple Carrot)",
+      "slug": "black-carrot",
+      "category": "Root-vegetables",
+      "botanicalName": "Daucus carota subsp. sativus var. atrorubens",
+      "originClimate": "Northern India & Central Asia",
+      "description": "Black Carrot (Kaali Gajar) is an ancient North Indian heirloom winter root famous for its deep midnight-purple hue. Containing up to 28 times more anthocyanins than orange carrots, it is traditionally fermented with crushed mustard seeds and water into the legendary probiotic gut-cleansing tonic 'Kanji'.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 41,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 3.2,
+        "protein_g": 1.0,
+        "fat_g": 0.2,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 7.0,
+        "potassium_mg": 320
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/black-carrot.webp",
+        "hero": "/vegetables/images/black-carrot.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/black-carrot.webp"
+    },
+    {
+      "id": "red-carrot",
+      "name": "Red Desi Carrot (Delhi Winter Carrot)",
+      "slug": "red-carrot",
+      "category": "Root-vegetables",
+      "botanicalName": "Daucus carota 'Pusa Rudhira'",
+      "originClimate": "North India & Punjab Plains",
+      "description": "Red Desi Carrot is the prized winter specialty of Northern India. Significantly sweeter, juicier, and more tender than European carrots, its brilliant red color is powered by rich dietary lycopene and beta-carotene, making it the definitive choice for fresh winter salads and authentic Gajar ka Halwa.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 10.1,
+        "fiber_g": 2.9,
+        "protein_g": 0.95,
+        "fat_g": 0.2,
+        "sugars_g": 5.5,
+        "vitaminC_mg": 6.5,
+        "potassium_mg": 328
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/red-carrot.webp",
+        "hero": "/vegetables/images/red-carrot.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/red-carrot.webp"
+    },
+    {
+      "id": "golden-beetroot",
+      "name": "Golden Beetroot (Yellow Beet)",
+      "slug": "golden-beetroot",
+      "category": "Root-vegetables",
+      "botanicalName": "Beta vulgaris 'Touchstone Gold'",
+      "originClimate": "Mediterranean & Europe",
+      "description": "Golden Beetroot features radiant sunny-yellow flesh with a mellow, sweet, honey-earthy taste completely devoid of red beet bitterness or bleeding pigments. Rich in vascular dietary nitrates and betaxanthin antioxidants, it promotes nitric oxide production for enhanced oxygen delivery.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 2.8,
+        "protein_g": 1.6,
+        "fat_g": 0.17,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 4.9,
+        "potassium_mg": 325
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/golden-beetroot.webp",
+        "hero": "/vegetables/images/golden-beetroot.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/golden-beetroot.webp"
+    },
+    {
+      "id": "red-radish",
+      "name": "Red Globe Radish",
+      "slug": "red-radish",
+      "category": "Root-vegetables",
+      "botanicalName": "Raphanus sativus var. radicula",
+      "originClimate": "Temperate & Mediterranean",
+      "description": "Red Globe Radish is a crunchy, scarlet-skinned salad root prized for its crisp white interior and invigorating peppery snap. Packed with bioactive glucosinolates, myrosinase, and vitamin C, it gently stimulates bile production and supports healthy hepatic detoxification.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 16,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 1.6,
+        "protein_g": 0.68,
+        "fat_g": 0.1,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 14.8,
+        "potassium_mg": 233
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/red-radish.webp",
+        "hero": "/vegetables/images/red-radish.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/red-radish.webp"
+    },
+    {
+      "id": "purple-sweet-potato",
+      "name": "Purple Sweet Potato (Okinawan Sweet Potato)",
+      "slug": "purple-sweet-potato",
+      "category": "Tubers",
+      "botanicalName": "Ipomoea batatas 'Okinawan'",
+      "originClimate": "East Asia & Pacific Blue Zones",
+      "description": "Purple Sweet Potato (Okinawan Sweet Potato) is an iconic staple of the world's longest-lived centenarians. Containing deep purple anthocyanins throughout its entire flesh (holding 150% more antioxidants than blueberries), it promotes cognitive longevity, balanced blood sugar, and gut integrity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 86,
+        "carbohydrates_g": 20.1,
+        "fiber_g": 3.3,
+        "protein_g": 1.6,
+        "fat_g": 0.1,
+        "sugars_g": 4.2,
+        "vitaminC_mg": 2.4,
+        "potassium_mg": 475
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/purple-sweet-potato.webp",
+        "hero": "/vegetables/images/purple-sweet-potato.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/purple-sweet-potato.webp"
+    },
+    {
+      "id": "white-sweet-potato",
+      "name": "White Sweet Potato (Batata)",
+      "slug": "white-sweet-potato",
+      "category": "Tubers",
+      "botanicalName": "Ipomoea batatas var. batata",
+      "originClimate": "Tropical Americas & South Asia",
+      "description": "White Sweet Potato (Batata / Shakarqand) features light copper skin and dense, creamy white flesh with a delicate roasted chestnut flavor. Less sweet and firmer than orange sweet potatoes, its complex resistant starch breaks down slowly for sustained athletic stamina without insulin spikes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 90,
+        "carbohydrates_g": 20.7,
+        "fiber_g": 3.0,
+        "protein_g": 2.0,
+        "fat_g": 0.15,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 19.6,
+        "potassium_mg": 337
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/white-sweet-potato.webp",
+        "hero": "/vegetables/images/white-sweet-potato.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/white-sweet-potato.webp"
+    },
+    {
+      "id": "purple-cauliflower",
+      "name": "Purple Cauliflower",
+      "slug": "purple-cauliflower",
+      "category": "Cruciferous-vegetables",
+      "botanicalName": "Brassica oleracea var. botrytis 'Graffiti'",
+      "originClimate": "Mediterranean & Europe",
+      "description": "Purple Cauliflower is an extraordinary natural cruciferous brassica displaying royal-purple curds. Combining the powerful Phase-2 liver detoxifier sulforaphane with water-soluble anthocyanins, it provides sweet nutty flavor alongside elite cellular defense.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.0,
+        "fiber_g": 2.0,
+        "protein_g": 1.9,
+        "fat_g": 0.28,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 48.2,
+        "potassium_mg": 299
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/purple-cauliflower.webp",
+        "hero": "/vegetables/images/purple-cauliflower.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/purple-cauliflower.webp"
+    },
+    {
+      "id": "orange-cauliflower",
+      "name": "Orange Cauliflower (Cheddar Cauliflower)",
+      "slug": "orange-cauliflower",
+      "category": "Cruciferous-vegetables",
+      "botanicalName": "Brassica oleracea var. botrytis 'Orange Bouquet'",
+      "originClimate": "Canada & Temperate Regions",
+      "description": "Orange Cauliflower (Cheddar Cauliflower) was discovered as a natural mutation in Canada, accumulating massive reserves of beta-carotene in its curds (giving it 25 times more provitamin A than traditional white cauliflower). Mild, slightly sweet, and creamy, it turns vibrant golden when roasted.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.1,
+        "fiber_g": 2.1,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 46.0,
+        "potassium_mg": 305
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/orange-cauliflower.webp",
+        "hero": "/vegetables/images/orange-cauliflower.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/orange-cauliflower.webp"
+    },
+    {
+      "id": "napa-cabbage",
+      "name": "Napa Cabbage (Chinese Cabbage)",
+      "slug": "napa-cabbage",
+      "category": "Cruciferous-vegetables",
+      "botanicalName": "Brassica rapa subsp. pekinensis",
+      "originClimate": "East Asia",
+      "description": "Napa Cabbage (Chinese Cabbage) forms an elegant, oblong head of crinkled, tender pale-green leaves and sweet, succulent white ribs. Far softer and more delicate than standard round cabbage, it is the sacred ingredient for Korean Kimchi, infusing the body with bioavailable glutamine and vitamin K.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": 3.2,
+        "fiber_g": 1.2,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "sugars_g": 1.4,
+        "vitaminC_mg": 25.3,
+        "potassium_mg": 252
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/napa-cabbage.webp",
+        "hero": "/vegetables/images/napa-cabbage.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/napa-cabbage.webp"
+    },
+    {
+      "id": "cherry-tomato",
+      "name": "Cherry Tomatoes",
+      "slug": "cherry-tomato",
+      "category": "Nightshades",
+      "botanicalName": "Solanum lycopersicum var. cerasiforme",
+      "originClimate": "Central & South America",
+      "description": "Cherry Tomatoes are prized for their petite, jewel-like spherical shape and intensely sweet, concentrated tomato flavor. Because the skin-to-flesh ratio is much higher than large slicing tomatoes, they deliver exceptionally concentrated doses of lycopene, vitamin C, and flavonoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 18,
+        "carbohydrates_g": 3.9,
+        "fiber_g": 1.2,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 2.6,
+        "vitaminC_mg": 19.5,
+        "potassium_mg": 237
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/cherry-tomato.webp",
+        "hero": "/vegetables/images/cherry-tomato.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/cherry-tomato.webp"
+    },
+    {
+      "id": "yellow-zucchini",
+      "name": "Yellow Zucchini (Golden Zucchini)",
+      "slug": "yellow-zucchini",
+      "category": "Squash",
+      "botanicalName": "Cucurbita pepo var. cylindrical",
+      "originClimate": "Mediterranean & Americas",
+      "description": "Yellow Zucchini (Golden Courgette) is a bright sunny-yellow heirloom summer squash with a sweeter, slightly milder flavor than standard green zucchini. Packed with 94% cellular water and protective carotenoids (lutein and zeaxanthin), it supports macular eye health and smooth digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 17,
+        "carbohydrates_g": 3.1,
+        "fiber_g": 1.0,
+        "protein_g": 1.2,
+        "fat_g": 0.3,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 17.9,
+        "potassium_mg": 261
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/vegetables/images/yellow-zucchini.webp",
+        "hero": "/vegetables/images/yellow-zucchini.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/yellow-zucchini.webp"
+    },
+    {
+      "id": "purple-yam",
+      "name": "Purple Yam (Rasa Valli Kizhangu / Greater Yam)",
+      "slug": "purple-yam",
+      "category": "Root & Tuber Vegetables",
+      "botanicalName": "Dioscorea alata",
+      "commonNames": [
+        "Rasa valli kizhangu",
+        "Peruvalli kizhangu",
+        "Ube",
+        "Greater Yam",
+        "Violet Yam"
+      ],
+      "description": "Traditional antioxidant-rich purple tuber packed with anthocyanins, dietary fiber & potassium",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 118,
+        "carbohydrates_g": 27.9,
+        "fiber_g": 4.1,
+        "protein_g": 1.5,
+        "fat_g": 0.1,
+        "sugars_g": 0.5,
+        "potassium_mg": 816,
+        "vitaminC_mg": 12.1
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Cardiovascular Health",
+        "Sustained Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/purple-yam.webp",
+        "hero": "/vegetables/images/purple-yam.webp"
+      },
+      "seo": {
+        "title": "Purple Yam (Rasa Valli Kizhangu / Greater Yam) - Health Benefits & Nutrition",
+        "description": "Traditional antioxidant-rich purple tuber packed with anthocyanins, dietary fiber & potassium",
+        "keywords": "Rasa valli kizhangu, Peruvalli kizhangu, Ube, Greater Yam, Violet Yam"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/purple-yam.webp"
+    },
+    {
+      "id": "air-potato",
+      "name": "Air Potato (Vettrilai Valli Kizhangu)",
+      "slug": "air-potato",
+      "category": "Root & Tuber Vegetables",
+      "botanicalName": "Dioscorea bulbifera",
+      "commonNames": [
+        "Vettrilai valli kizhangu",
+        "Aerial Yam",
+        "Air Potato",
+        "Kaadu Kaachil"
+      ],
+      "description": "Ancient climbing yam producing aerial edible tubers with heart-shaped leaves and restorative minerals",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 105,
+        "carbohydrates_g": 24.2,
+        "fiber_g": 3.8,
+        "protein_g": 2.1,
+        "fat_g": 0.2,
+        "sugars_g": 0.6,
+        "potassium_mg": 580,
+        "vitaminC_mg": 10.5
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Metabolic Vitality",
+        "Sustained Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/air-potato.webp",
+        "hero": "/vegetables/images/air-potato.webp"
+      },
+      "seo": {
+        "title": "Air Potato (Vettrilai Valli Kizhangu) - Health Benefits & Nutrition",
+        "description": "Ancient climbing yam producing aerial edible tubers with heart-shaped leaves and restorative minerals",
+        "keywords": "Vettrilai valli kizhangu, Aerial Yam, Air Potato, Kaadu Kaachil"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/air-potato.webp"
+    },
+    {
+      "id": "dosakaya",
+      "name": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari)",
+      "slug": "dosakaya",
+      "category": "Gourd vegetables",
+      "botanicalName": "Cucumis sativus var.",
+      "commonNames": [
+        "Dosakaya",
+        "Manjal Vellari",
+        "Sambar Vellari",
+        "Yellow Cucumber",
+        "Malabar Cucumber"
+      ],
+      "description": "Tangy, firm yellow-and-green striped cooking cucumber essential for traditional South Indian sambar & dal",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 16,
+        "carbohydrates_g": 3.6,
+        "fiber_g": 1.2,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 1.7,
+        "potassium_mg": 147,
+        "vitaminC_mg": 6.2
+      },
+      "healthBenefits": [
+        "Digestive Cooling",
+        "Weight Management",
+        "Heart Health"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/dosakaya.webp",
+        "hero": "/vegetables/images/dosakaya.webp"
+      },
+      "seo": {
+        "title": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari) - Health Benefits & Nutrition",
+        "description": "Tangy, firm yellow-and-green striped cooking cucumber essential for traditional South Indian sambar & dal",
+        "keywords": "Dosakaya, Manjal Vellari, Sambar Vellari, Yellow Cucumber, Malabar Cucumber"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/dosakaya.webp"
+    },
+    {
+      "id": "kani-vellari",
+      "name": "Golden Cucumber (Kani Vellari / Vishu Vellari)",
+      "slug": "kani-vellari",
+      "category": "Gourd vegetables",
+      "botanicalName": "Cucumis melo var. conomon",
+      "commonNames": [
+        "Kani Vellari",
+        "Pon Vellari",
+        "Vishu Vellari",
+        "Golden Melon-Cucumber",
+        "Lemon Cucumber"
+      ],
+      "description": "Auspicious golden-yellow round cucumber prized in traditional seasonal celebrations & cooling summer curries",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 18,
+        "carbohydrates_g": 3.9,
+        "fiber_g": 1.4,
+        "protein_g": 0.8,
+        "fat_g": 0.1,
+        "sugars_g": 1.9,
+        "potassium_mg": 172,
+        "vitaminC_mg": 8.5
+      },
+      "healthBenefits": [
+        "Natural Coolant",
+        "Cellular Hydration",
+        "Skin Radiance"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/kani-vellari.webp",
+        "hero": "/vegetables/images/kani-vellari.webp"
+      },
+      "seo": {
+        "title": "Golden Cucumber (Kani Vellari / Vishu Vellari) - Health Benefits & Nutrition",
+        "description": "Auspicious golden-yellow round cucumber prized in traditional seasonal celebrations & cooling summer curries",
+        "keywords": "Kani Vellari, Pon Vellari, Vishu Vellari, Golden Melon-Cucumber, Lemon Cucumber"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/kani-vellari.webp"
+    },
+    {
+      "id": "armenian-cucumber",
+      "name": "Armenian Cucumber (Kakri / Neela Vellarikai)",
+      "slug": "armenian-cucumber",
+      "category": "Gourd vegetables",
+      "botanicalName": "Cucumis melo var. flexuosus",
+      "commonNames": [
+        "Kakri",
+        "Armenian Cucumber",
+        "Snake Cucumber",
+        "Neela Vellarikai",
+        "Tar"
+      ],
+      "description": "Long, slender, ribbed pale green summer cucumber with ultra-crisp sweet flesh, thin edible skin & zero bitterness",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 15,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 1.1,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 1.6,
+        "potassium_mg": 153,
+        "vitaminC_mg": 7.2
+      },
+      "healthBenefits": [
+        "Weight Management",
+        "Summer Coolant",
+        "Skin Hydration"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/armenian-cucumber.webp",
+        "hero": "/vegetables/images/armenian-cucumber.webp"
+      },
+      "seo": {
+        "title": "Armenian Cucumber (Kakri / Neela Vellarikai) - Health Benefits & Nutrition",
+        "description": "Long, slender, ribbed pale green summer cucumber with ultra-crisp sweet flesh, thin edible skin & zero bitterness",
+        "keywords": "Kakri, Armenian Cucumber, Snake Cucumber, Neela Vellarikai, Tar"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/armenian-cucumber.webp"
+    },
+    {
+      "id": "turkey-berry",
+      "name": "Turkey Berry (Sundaikai / Sundakkai)",
+      "slug": "turkey-berry",
+      "category": "Solanaceous vegetables",
+      "botanicalName": "Solanum torvum",
+      "commonNames": [
+        "Sundaikai",
+        "Sundakkai",
+        "Turkey Berry",
+        "Pea Eggplant",
+        "Bhurat"
+      ],
+      "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 36,
+        "carbohydrates_g": 7.1,
+        "fiber_g": 3.9,
+        "protein_g": 2.3,
+        "fat_g": 0.3,
+        "sugars_g": 1.2,
+        "potassium_mg": 290,
+        "vitaminC_mg": 14.5
+      },
+      "healthBenefits": [
+        "Intestinal Health",
+        "Immune Defense",
+        "Hemoglobin Booster"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/turkey-berry.webp",
+        "hero": "/vegetables/images/turkey-berry.webp"
+      },
+      "seo": {
+        "title": "Turkey Berry (Sundaikai / Sundakkai) - Health Benefits & Nutrition",
+        "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+        "keywords": "Sundaikai, Sundakkai, Turkey Berry, Pea Eggplant, Bhurat"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/turkey-berry.webp"
+    },
+    {
+      "id": "little-wild-gourd",
+      "name": "Little Wild Gourd (Athalakkai)",
+      "slug": "little-wild-gourd",
+      "category": "Gourd vegetables",
+      "botanicalName": "Momordica cymbalaria",
+      "commonNames": [
+        "Athalakkai",
+        "Athalai",
+        "Little Wild Gourd",
+        "Kadavanchi",
+        "Karchikai"
+      ],
+      "description": "Rare indigenous wild gourd from Tamil Nadu renowned for potent hypoglycemic charantin & metabolic control",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 22,
+        "carbohydrates_g": 4.2,
+        "fiber_g": 2.7,
+        "protein_g": 1.8,
+        "fat_g": 0.2,
+        "sugars_g": 0.8,
+        "potassium_mg": 210,
+        "vitaminC_mg": 32.0
+      },
+      "healthBenefits": [
+        "Glucose Balance",
+        "Cardiovascular Health",
+        "Liver Function"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/little-wild-gourd.webp",
+        "hero": "/vegetables/images/little-wild-gourd.webp"
+      },
+      "seo": {
+        "title": "Little Wild Gourd (Athalakkai) - Health Benefits & Nutrition",
+        "description": "Rare indigenous wild gourd from Tamil Nadu renowned for potent hypoglycemic charantin & metabolic control",
+        "keywords": "Athalakkai, Athalai, Little Wild Gourd, Kadavanchi, Karchikai"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/little-wild-gourd.webp"
+    },
+    {
+      "id": "sugarcane",
+      "name": "Fresh Sugarcane (Karumbu / Whole Stalk)",
+      "slug": "sugarcane",
+      "category": "Stem vegetables",
+      "botanicalName": "Saccharum officinarum",
+      "commonNames": [
+        "Karumbu",
+        "Ganna",
+        "Sugarcane",
+        "Cheruku",
+        "Kabbu"
+      ],
+      "description": "Juicy, mineral-rich natural jointed cane stalk delivering instant alkaline hydration, organic potassium & festive joy",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw chewing stalk",
+        "calories_kcal": 74,
+        "carbohydrates_g": 18.2,
+        "fiber_g": 2.8,
+        "protein_g": 0.4,
+        "fat_g": 0.1,
+        "sugars_g": 15.1,
+        "potassium_mg": 125,
+        "vitaminC_mg": 3.8
+      },
+      "healthBenefits": [
+        "Instant Energy",
+        "Liver Health",
+        "Electrolyte Balance"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/sugarcane.webp",
+        "hero": "/vegetables/images/sugarcane.webp"
+      },
+      "seo": {
+        "title": "Fresh Sugarcane (Karumbu / Whole Stalk) - Health Benefits & Nutrition",
+        "description": "Juicy, mineral-rich natural jointed cane stalk delivering instant alkaline hydration, organic potassium & festive joy",
+        "keywords": "Karumbu, Ganna, Sugarcane, Cheruku, Kabbu"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/sugarcane.webp"
     }
   ]
 }

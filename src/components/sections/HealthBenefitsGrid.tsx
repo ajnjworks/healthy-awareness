@@ -79,9 +79,9 @@ export const HealthBenefitsGrid: React.FC<HealthBenefitsGridProps> = ({ benefits
   return (
     <section id="benefits" className="space-y-4 pt-1 w-full min-w-0">
       <div className={`grid ${gridColsClass} gap-3.5 sm:gap-4 w-full min-w-0`}>
-        {benefits.map((benefit) => (
+        {benefits.map((benefit, idx) => (
           <div
-            key={benefit.id}
+            key={benefit.id ? `${benefit.id}-${idx}` : `benefit-${idx}`}
             className={`p-4 sm:p-5 rounded-3xl border transition-all duration-300 ${benefit.bgColor} ${benefit.borderColor} space-y-3 flex flex-col w-full min-w-0`}
           >
             {/* Top Icon & Title Header (Flexible and never overlaps) */}

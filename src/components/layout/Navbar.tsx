@@ -105,10 +105,17 @@ export const Navbar: React.FC<NavbarProps> = ({
     },
     {
       id: 'vegetables',
-      label: 'Vegetables & Greens',
-      subtitle: 'Greens, roots & fiber packed veggies',
+      label: 'Vegetables',
+      subtitle: 'Roots, gourds, alliums & crisp veggies',
       icon: <Salad className="w-4 h-4 text-emerald-500" />,
       path: '/healthy-foods/vegetables',
+    },
+    {
+      id: 'greens',
+      label: 'Spinach & Greens',
+      subtitle: 'Nutrient-rich spinach, moringa & herbal greens',
+      icon: <Leaf className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+      path: '/healthy-foods/greens',
     },
     {
       id: 'groceries',
@@ -167,13 +174,6 @@ export const Navbar: React.FC<NavbarProps> = ({
       path: '/healthy-foods/beverages',
     },
     {
-      id: 'bakery',
-      label: 'Bakery & Breads',
-      subtitle: 'Whole wheat bread, chapatis & pav',
-      icon: <Cookie className="w-4 h-4 text-amber-600" />,
-      path: '/healthy-foods/bakery',
-    },
-    {
       id: 'sweeteners',
       label: 'Sweeteners & Sugars',
       subtitle: 'Raw honey, organic jaggery & sugars',
@@ -193,13 +193,6 @@ export const Navbar: React.FC<NavbarProps> = ({
       subtitle: 'Toor, moong, rajma, chana & soybeans',
       icon: <Sprout className="w-4 h-4 text-emerald-600" />,
       path: '/healthy-foods/pulses',
-    },
-    {
-      id: 'breakfast',
-      label: 'Breakfast Foods',
-      subtitle: 'Steamed idli, dosa, upma, poha & pongal',
-      icon: <Coffee className="w-4 h-4 text-orange-500" />,
-      path: '/healthy-foods/breakfast',
     },
     {
       id: 'dairy',
@@ -223,11 +216,11 @@ export const Navbar: React.FC<NavbarProps> = ({
       path: '/healthy-foods/spices',
     },
     {
-      id: 'snacks',
-      label: 'Snacks & Packaged Foods',
-      subtitle: 'Roasted makhana, chana, popcorn & crisps',
-      icon: <Cookie className="w-4 h-4 text-amber-500" />,
-      path: '/healthy-foods/snacks',
+      id: 'sprouts',
+      label: 'Sprouts & Microgreens',
+      subtitle: 'Sulforaphane, live enzymes & shoot greens',
+      icon: <Sprout className="w-4 h-4 text-emerald-500" />,
+      path: '/healthy-foods/sprouts',
     },
   ];
 
@@ -255,9 +248,47 @@ export const Navbar: React.FC<NavbarProps> = ({
     },
   ];
 
+  const foodCategoryColumns = [
+    {
+      title: 'Produce & Living Greens',
+      badge: 'Living & Raw',
+      badgeColor: 'text-emerald-700 bg-emerald-50 dark:text-emerald-300 dark:bg-emerald-950/60',
+      ids: ['fruits', 'vegetables', 'greens', 'sprouts', 'beverages'],
+    },
+    {
+      title: 'Grains & Pulses',
+      badge: 'Complex Carbs',
+      badgeColor: 'text-amber-700 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/60',
+      ids: ['grains-cereals', 'millets', 'pulses', 'groceries'],
+    },
+    {
+      title: 'Proteins & Dairy',
+      badge: 'Nutrient-Dense',
+      badgeColor: 'text-sky-700 bg-sky-50 dark:text-sky-300 dark:bg-sky-950/60',
+      ids: ['fishes', 'meats', 'eggs', 'dairy'],
+    },
+    {
+      title: 'Nuts, Seeds & Spices',
+      badge: 'Healthy Fats & Spices',
+      badgeColor: 'text-purple-700 bg-purple-50 dark:text-purple-300 dark:bg-purple-950/60',
+      ids: ['nuts-seeds', 'seeds', 'spices', 'cooking-oils', 'sweeteners'],
+    },
+  ];
+
   return (
-    <header className="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 transition-colors">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/90 dark:border-slate-800 shadow-xs transition-colors">
+      {/* Dimmed backdrop overlay to clearly separate navigation from the page below */}
+      {(categoriesDropdownOpen || exploreDropdownOpen) && (
+        <div
+          className="fixed inset-x-0 bottom-0 top-16 lg:top-20 bg-slate-950/25 dark:bg-black/50 backdrop-blur-[2px] transition-opacity duration-200 pointer-events-auto"
+          onClick={() => {
+            setCategoriesDropdownOpen(false);
+            setExploreDropdownOpen(false);
+          }}
+        />
+      )}
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <div
@@ -303,7 +334,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 return (
                   <div
                     key={link.id}
-                    className="relative"
+                    className={isFoods ? "static" : "relative"}
                     onMouseEnter={() => handleMouseEnter(submenuType)}
                     onMouseLeave={() => handleMouseLeave(submenuType)}
                   >
@@ -325,32 +356,131 @@ export const Navbar: React.FC<NavbarProps> = ({
                       )}
                     </Link>
 
-                    {/* Submenu Dropdown Box with top-full pt-1.5 hover bridge */}
+                    {/* Submenu Dropdown: Fat Mega-Menu for Foods (Zero Scrollbar), Compact for Explore */}
                     {isOpen && (
-                      <div className="absolute left-0 top-full pt-1.5 w-72 max-h-[75vh] overflow-y-auto z-50 animate-in fade-in slide-in-from-top-2 duration-200 custom-scrollbar">
-                        <div className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-800 p-2">
-                          {items.map((sub) => (
-                            <Link
-                              key={sub.id}
-                              href={sub.path}
-                              onClick={() => {
-                                setIsOpen(false);
-                              }}
-                              className="w-full flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors text-left group cursor-pointer"
-                            >
-                              <div className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 group-hover:bg-emerald-50 dark:group-hover:bg-emerald-950/60 shrink-0">
-                                {sub.icon}
-                              </div>
-                              <div className="space-y-0.5">
-                                <div className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
-                                  {sub.label}
+                      <div
+                        className={
+                          isFoods
+                            ? 'absolute left-4 right-4 sm:left-6 sm:right-6 lg:left-8 lg:right-8 top-full pt-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150'
+                            : 'absolute left-0 top-full pt-2 w-72 z-50 animate-in fade-in slide-in-from-top-2 duration-150'
+                        }
+                      >
+                        <div className="bg-white dark:bg-slate-900 rounded-2xl shadow-2xl shadow-slate-900/25 dark:shadow-black/70 border border-slate-200/90 dark:border-slate-700/80 ring-1 ring-slate-950/5 dark:ring-white/10 p-4 overflow-hidden">
+                          {isFoods ? (
+                            <>
+                              {/* Fat Menu Top Header */}
+                              <div className="flex items-center justify-between px-1 pb-2.5 mb-3 border-b border-slate-100 dark:border-slate-800">
+                                <div className="flex items-center gap-2">
+                                  <span className="text-xs font-black uppercase tracking-wider text-slate-800 dark:text-white">
+                                    Healthy Food Categories
+                                  </span>
+                                  <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">
+                                    18 Categories
+                                  </span>
                                 </div>
-                                <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                                  {sub.subtitle}
+                                <Link
+                                  href="/healthy-foods"
+                                  onClick={() => setIsOpen(false)}
+                                  className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:underline flex items-center gap-1 group"
+                                >
+                                  <span>Browse All Categories</span>
+                                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                                </Link>
+                              </div>
+
+                              {/* Fat Menu 4-Column Grid: 5 items per column = 20 items (No Scrollbar) */}
+                              <div className="grid grid-cols-4 gap-3 lg:gap-5">
+                                {foodCategoryColumns.map((col, idx) => (
+                                  <div key={idx} className="space-y-1">
+                                    <div className="flex items-center justify-between pb-1.5 px-2 border-b border-slate-100 dark:border-slate-800/80 mb-1">
+                                      <span className="text-[11px] font-black uppercase tracking-wider text-slate-700 dark:text-slate-300">
+                                        {col.title}
+                                      </span>
+                                      <span className={`text-[9px] font-black px-1.5 py-0.5 rounded-md ${col.badgeColor}`}>
+                                        {col.badge}
+                                      </span>
+                                    </div>
+                                    <div className="space-y-0.5">
+                                      {col.ids.map((id) => {
+                                        const sub = categorySubmenu.find((c) => c.id === id);
+                                        if (!sub) return null;
+                                        return (
+                                          <Link
+                                            key={sub.id}
+                                            href={sub.path}
+                                            onClick={() => setIsOpen(false)}
+                                            className="flex items-center gap-2.5 px-2 py-1.5 rounded-xl hover:bg-emerald-50/80 dark:hover:bg-slate-800/80 transition-all text-left group cursor-pointer border border-transparent hover:border-emerald-100 dark:hover:border-slate-700/60"
+                                          >
+                                            <div className="p-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 group-hover:bg-white dark:group-hover:bg-slate-700 group-hover:shadow-xs transition-colors shrink-0">
+                                              {sub.icon}
+                                            </div>
+                                            <div className="min-w-0 flex-1">
+                                              <div className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors truncate">
+                                                {sub.label}
+                                              </div>
+                                              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400 truncate">
+                                                {sub.subtitle}
+                                              </div>
+                                            </div>
+                                          </Link>
+                                        );
+                                      })}
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+
+                              {/* Fat Menu Bottom Highlight Bar */}
+                              <div className="flex items-center justify-between px-3.5 py-2 bg-slate-50/90 dark:bg-slate-800/60 rounded-xl border border-slate-100 dark:border-slate-800/80 mt-3">
+                                <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
+                                  <Sparkles className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                                  <span>Explore <strong>671+</strong> whole foods verified with USDA & ICMR-NIN nutritional databases</span>
+                                </div>
+                                <div className="flex items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
+                                  <Link
+                                    href="/compare-foods"
+                                    onClick={() => setIsOpen(false)}
+                                    className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+                                  >
+                                    Compare Foods
+                                  </Link>
+                                  <span>•</span>
+                                  <Link
+                                    href="/seasonal-foods"
+                                    onClick={() => setIsOpen(false)}
+                                    className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+                                  >
+                                    Seasonal Produce
+                                  </Link>
                                 </div>
                               </div>
-                            </Link>
-                          ))}
+                            </>
+                          ) : (
+                            <div className="space-y-1">
+                              {items.map((sub) => (
+                                <Link
+                                  key={sub.id}
+                                  href={sub.path}
+                                  onClick={() => {
+                                    setIsOpen(false);
+                                  }}
+                                  className="w-full flex items-start gap-3 p-2.5 rounded-xl hover:bg-emerald-50/70 dark:hover:bg-slate-800/80 transition-colors text-left group cursor-pointer border border-transparent hover:border-emerald-100 dark:hover:border-slate-700/60"
+                                >
+                                  <div className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 group-hover:bg-white dark:group-hover:bg-slate-700 group-hover:shadow-xs shrink-0 transition-colors">
+                                    {sub.icon}
+                                  </div>
+                                  <div className="space-y-0.5 min-w-0 flex-1">
+                                    <div className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
+                                      {sub.label}
+                                    </div>
+                                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+                                      {sub.subtitle}
+                                    </div>
+                                  </div>
+                                </Link>
+                              ))}
+                            </div>
+                          )}
                         </div>
                       </div>
                     )}

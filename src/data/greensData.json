@@ -1,0 +1,1478 @@
+{
+  "subCategories": [
+    {
+      "id": "all",
+      "name": "All Greens",
+      "image": "/vegetables/images/spinach.webp"
+    },
+    {
+      "id": "traditional-keeraigal",
+      "name": "Traditional Greens",
+      "image": "/vegetables/images/amaranth-greens.webp"
+    },
+    {
+      "id": "salad-greens",
+      "name": "Salad & Culinary Greens",
+      "image": "/vegetables/images/lettuce-romaine.webp"
+    },
+    {
+      "id": "asian-greens",
+      "name": "Asian & Micro Greens",
+      "image": "/vegetables/images/bok-choy.webp"
+    }
+  ],
+  "greensList": [
+    {
+      "id": "kale",
+      "name": "Kale",
+      "score": 9.4,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica oleracea var. sabellica",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/kale.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "lettuce-iceberg",
+      "name": "Iceberg Lettuce",
+      "score": 9.3,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Lactuca sativa",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/lettuce-iceberg.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "lettuce-romaine",
+      "name": "Romaine Lettuce",
+      "score": 8.9,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Lactuca sativa",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/lettuce-romaine.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "spinach",
+      "name": "Palak (Spinach)",
+      "score": 9.8,
+      "subtitle": "World-renowned leafy superfood rich in Vitamin K, folate & bioavailable iron",
+      "category": "Spinach & Greens",
+      "botanicalName": "Spinacia oleracea",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Cal: 23 kcal",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Vit K: 483 mcg",
+          "icon": "Shield"
+        }
+      ],
+      "image": "/vegetables/images/spinach.webp",
+      "benefits": [
+        {
+          "id": "bone-density",
+          "name": "Bone Matrix & Vitamin K"
+        },
+        {
+          "id": "iron-energy",
+          "name": "Bioavailable Plant Iron"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 3.63,
+        "fiber_g": 2.2,
+        "protein_g": 2.86,
+        "fat_g": 0.39,
+        "sugars_g": 0.42,
+        "vitaminC_mg": 28.1,
+        "potassium_mg": 558
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "amaranth-greens",
+      "name": "Amaranth Greens",
+      "score": 9.8,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Amaranthus spp.",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/amaranth-greens.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "fenugreek-leaves",
+      "name": "Fenugreek Leaves",
+      "score": 9.4,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Trigonella foenum-graecum",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/fenugreek-leaves.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "mustard-greens",
+      "name": "Mustard Greens",
+      "score": 9,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica juncea",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/mustard-greens.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "curry-leaves",
+      "name": "Curry Leaves",
+      "score": 9.7,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Murraya koenigii",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/spices/images/curry-leaves.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 108,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 108,
+      "calories": 108
+    },
+    {
+      "id": "moringa-leaves",
+      "name": "Moringa Leaves",
+      "score": 9.3,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Moringa oleifera",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/moringa-leaves.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "beet-greens",
+      "name": "Beet Greens",
+      "score": 8.9,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Beta vulgaris",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/beet-greens.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "asian-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "bok-choy",
+      "name": "Bok Choy",
+      "score": 9.6,
+      "subtitle": "Nutritious cruciferous vegetables supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica rapa",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/bok-choy.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "asian-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "napa-cabbage",
+      "name": "Napa Cabbage",
+      "score": 9.2,
+      "subtitle": "Nutritious cruciferous vegetables supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica rapa",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/napa-cabbage.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "asian-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula",
+      "score": 9.5,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Eruca vesicaria",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/arugula.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "swiss-chard",
+      "name": "Swiss Chard",
+      "score": 9.1,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Beta vulgaris",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/swiss-chard.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "watercress",
+      "name": "Watercress",
+      "score": 9.8,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Nasturtium officinale",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/watercress.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "turnip-greens",
+      "name": "Turnip Greens",
+      "score": 9.7,
+      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica rapa",
+      "originClimate": "Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Rich in Micronutrients",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Dietary Fiber",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/turnip-greens.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "subCategory": "asian-greens",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "ponnanganni-keerai",
+      "name": "Ponnanganni Keerai",
+      "score": 9.6,
+      "subtitle": "Ancient Siddha vision herb rich in provitamin A carotenoids, iron & natural cooling bioactives",
+      "category": "Spinach & Greens",
+      "botanicalName": "Alternanthera sessilis",
+      "originClimate": "Tropical & Subtropical Wetlands",
+      "nutrients": [
+        {
+          "label": "Iron: 16.7 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 510 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/ponnanganni-keerai.webp",
+      "benefits": [
+        {
+          "id": "vision",
+          "name": "Nourishes Retinal Vision & Eye Health"
+        },
+        {
+          "id": "iron",
+          "name": "Potent Hematinic Iron Restoration"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 73,
+        "carbohydrates_g": 11.6,
+        "fiber_g": 2.5,
+        "protein_g": 5.0,
+        "fat_g": 0.7,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 17.0,
+        "potassium_mg": 480
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 73,
+      "calories": 73
+    },
+    {
+      "id": "manathakkali-keerai",
+      "name": "Manathakkali Keerai",
+      "score": 9.7,
+      "subtitle": "Renowned gastroprotective green providing rapid relief for mouth ulcers, gastritis & liver congestion",
+      "category": "Spinach & Greens",
+      "botanicalName": "Solanum nigrum",
+      "originClimate": "Tropical & Subtropical Lowlands",
+      "nutrients": [
+        {
+          "label": "Iron: 20.5 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 410 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/manathakkali-keerai.webp",
+      "benefits": [
+        {
+          "id": "ulcer",
+          "name": "Rapid Gastric & Mouth Ulcer Healing"
+        },
+        {
+          "id": "iron",
+          "name": "Tremendous Iron & Hemoglobin Surge"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 68,
+        "carbohydrates_g": 8.9,
+        "fiber_g": 2.1,
+        "protein_g": 5.9,
+        "fat_g": 1.0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 11.0,
+        "potassium_mg": 520
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 68,
+      "calories": 68
+    },
+    {
+      "id": "pulicha-keerai",
+      "name": "Pulicha Keerai (Gongura)",
+      "score": 9.5,
+      "subtitle": "Vibrant tangy green packed with organic acids, anthocyanins & bioavailable iron",
+      "category": "Spinach & Greens",
+      "botanicalName": "Hibiscus sabdariffa",
+      "originClimate": "Warm Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Potassium: 380 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 172 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/pulicha-keerai.webp",
+      "benefits": [
+        {
+          "id": "iron-absorption",
+          "name": "Enhanced Non-Heme Iron Bioavailability"
+        },
+        {
+          "id": "blood-pressure",
+          "name": "Cardiovascular & Endothelial Regulation"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 49,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 1.6,
+        "protein_g": 3.3,
+        "fat_g": 0.3,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 20.0,
+        "potassium_mg": 380
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 49,
+      "calories": 49
+    },
+    {
+      "id": "paruppu-keerai",
+      "name": "Paruppu Keerai (Purslane)",
+      "score": 9.6,
+      "subtitle": "Nature's richest plant source of alpha-linolenic acid (ALA) omega-3 and cellular antioxidants",
+      "category": "Spinach & Greens",
+      "botanicalName": "Portulaca oleracea",
+      "originClimate": "Warm Temperate, Arid & Tropical",
+      "nutrients": [
+        {
+          "label": "Potassium: 494 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Omega-3 ALA: 400 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/paruppu-keerai.webp",
+      "benefits": [
+        {
+          "id": "omega-3",
+          "name": "Richest Terrestrial Plant Omega-3 Source"
+        },
+        {
+          "id": "antioxidant",
+          "name": "Potent Betalain & Glutathione Shield"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 20,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 0.9,
+        "protein_g": 2.03,
+        "fat_g": 0.36,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 494
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 20,
+      "calories": 20
+    },
+    {
+      "id": "siru-keerai",
+      "name": "Siru Keerai",
+      "score": 9.4,
+      "subtitle": "Delicate, easily digestible wild amaranth providing 18.7 mg iron and 60 mg Vitamin C per 100g",
+      "category": "Spinach & Greens",
+      "botanicalName": "Amaranthus viridis",
+      "originClimate": "Warm Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Iron: 18.7 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 330 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/siru-keerai.webp",
+      "benefits": [
+        {
+          "id": "iron",
+          "name": "High Bioavailable Iron Density"
+        },
+        {
+          "id": "vitamin-c",
+          "name": "Rich Vitamin C Synergy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 6.5,
+        "fiber_g": 1.8,
+        "protein_g": 4.0,
+        "fat_g": 0.5,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 60.0,
+        "potassium_mg": 420
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "agathi-keerai",
+      "name": "Agathi Keerai",
+      "score": 9.8,
+      "subtitle": "Unmatched botanical supergreen delivering 1,130 mg calcium, 8.4 g protein and 169 mg Vitamin C",
+      "category": "Spinach & Greens",
+      "botanicalName": "Sesbania grandiflora",
+      "originClimate": "Humid Tropical Lowlands",
+      "nutrients": [
+        {
+          "label": "Calcium: 1,130 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Protein: 8.4 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/agathi-keerai.webp",
+      "benefits": [
+        {
+          "id": "calcium",
+          "name": "Supreme Plant Calcium Concentration"
+        },
+        {
+          "id": "protein",
+          "name": "Highest Leafy Plant Protein Density"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 93,
+        "carbohydrates_g": 11.8,
+        "fiber_g": 2.2,
+        "protein_g": 8.4,
+        "fat_g": 1.4,
+        "sugars_g": 1.4,
+        "vitaminC_mg": 169.0,
+        "potassium_mg": 510
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 93,
+      "calories": 93
+    },
+    {
+      "id": "vallarai-keerai",
+      "name": "Vallarai Keerai (Gotu Kola)",
+      "score": 9.9,
+      "subtitle": "World-renowned nootropic superherb boosting memory, cerebral blood flow & delivering 31.4 mg iron",
+      "category": "Spinach & Greens",
+      "botanicalName": "Centella asiatica",
+      "originClimate": "Wet Tropical & Subtropical Marshlands",
+      "nutrients": [
+        {
+          "label": "Iron: 31.4 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 224 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/vallarai-keerai.webp",
+      "benefits": [
+        {
+          "id": "cognition",
+          "name": "Stimulates BDNF & Memory Recall"
+        },
+        {
+          "id": "iron",
+          "name": "Extraordinary Iron Load (31.4 mg)"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 37,
+        "carbohydrates_g": 6.7,
+        "fiber_g": 1.9,
+        "protein_g": 2.4,
+        "fat_g": 0.2,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 7.0,
+        "potassium_mg": 390
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 37,
+      "calories": 37
+    },
+    {
+      "id": "mudakathan-keerai",
+      "name": "Mudakathan Keerai",
+      "score": 9.6,
+      "subtitle": "Legendary Siddha joint-care botanical alleviating arthritis, stiffness & musculoskeletal discomfort",
+      "category": "Spinach & Greens",
+      "botanicalName": "Cardiospermum halicacabum",
+      "originClimate": "Tropical Plains & Semi-Arid Scrublands",
+      "nutrients": [
+        {
+          "label": "Protein: 4.7 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vit C: 40.0 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/mudakathan-keerai.webp",
+      "benefits": [
+        {
+          "id": "joint-mobility",
+          "name": "Relieves Arthritic Stiffness & Pain"
+        },
+        {
+          "id": "anti-inflammatory",
+          "name": "Potent Flavonoid COX-2 Suppression"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 61,
+        "carbohydrates_g": 9.3,
+        "fiber_g": 2.4,
+        "protein_g": 4.7,
+        "fat_g": 0.6,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 40.0,
+        "potassium_mg": 430
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 61,
+      "calories": 61
+    },
+    {
+      "id": "thoothuvalai-keerai",
+      "name": "Thoothuvalai Keerai",
+      "score": 9.6,
+      "subtitle": "Premier pulmonary herbal tonic dissolving chest congestion, stubborn coughs & boosting lung immunity",
+      "category": "Spinach & Greens",
+      "botanicalName": "Solanum trilobatum",
+      "originClimate": "Tropical Dry Evergreen Forests & Plains",
+      "nutrients": [
+        {
+          "label": "Protein: 4.2 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vit C: 32.0 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/thoothuvalai-keerai.webp",
+      "benefits": [
+        {
+          "id": "respiratory",
+          "name": "Dissolves Mucus & Chest Congestion"
+        },
+        {
+          "id": "cough-relief",
+          "name": "Natural Bronchodilation & Allergy Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 58,
+        "carbohydrates_g": 9.1,
+        "fiber_g": 2.3,
+        "protein_g": 4.2,
+        "fat_g": 0.5,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 32.0,
+        "potassium_mg": 395
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 58,
+      "calories": 58
+    },
+    {
+      "id": "karisalankanni-keerai",
+      "name": "Karisalankanni Keerai",
+      "score": 9.7,
+      "subtitle": "King of herbs for liver rejuvenation, hair follicle regeneration & deep biological cellular detox",
+      "category": "Spinach & Greens",
+      "botanicalName": "Eclipta prostrata",
+      "originClimate": "Tropical Riverbanks & Moist Lowlands",
+      "nutrients": [
+        {
+          "label": "Calcium: 290 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Iron: 6.3 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/karisalankanni-keerai.webp",
+      "benefits": [
+        {
+          "id": "hair-vitality",
+          "name": "Hair Follicle Regeneration & Melanin"
+        },
+        {
+          "id": "hepatoprotective",
+          "name": "Premier Hepatoprotective Liver Tonic"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 54,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 2.6,
+        "protein_g": 4.1,
+        "fat_g": 0.4,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 25.0,
+        "potassium_mg": 410
+      },
+      "subCategory": "traditional-keeraigal",
+      "calories_kcal": 54,
+      "calories": 54
+    },
+    {
+      "id": "malabar-spinach",
+      "name": "Malabar Spinach",
+      "score": 9.5,
+      "subtitle": "Succulent climbing green supplying 102 mg Vitamin C, gut-healing mucilage and bioavailable minerals",
+      "category": "Spinach & Greens",
+      "botanicalName": "Basella alba",
+      "originClimate": "Warm Tropical Rainforest Climates",
+      "nutrients": [
+        {
+          "label": "Vit C: 102 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 510 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/malabar-spinach.webp",
+      "benefits": [
+        {
+          "id": "vitamin-c",
+          "name": "Extraordinary Vitamin C Arsenal (102 mg)"
+        },
+        {
+          "id": "gut-mucilage",
+          "name": "Soothing Mucilage & Digestive Lining"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 19,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 1.0,
+        "protein_g": 1.88,
+        "fat_g": 0.34,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 102.0,
+        "potassium_mg": 510
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 19,
+      "calories": 19
+    },
+    {
+      "id": "coriander-leaves",
+      "name": "Coriander Leaves (Cilantro)",
+      "score": 9.6,
+      "subtitle": "Aromatic culinary powerhouse supporting heavy metal detox, digestive enzymes & providing 310 mcg Vitamin K",
+      "category": "Spinach & Greens",
+      "botanicalName": "Coriandrum sativum",
+      "originClimate": "Temperate & Mediterranean",
+      "nutrients": [
+        {
+          "label": "Potassium: 521 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vit K: 310 mcg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/coriander-leaves.webp",
+      "benefits": [
+        {
+          "id": "detox",
+          "name": "Natural Heavy Metal Chelation Support"
+        },
+        {
+          "id": "vitamin-k",
+          "name": "High Vitamin K Bone Matrix Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 3.67,
+        "fiber_g": 2.8,
+        "protein_g": 2.13,
+        "fat_g": 0.52,
+        "sugars_g": 0.87,
+        "vitaminC_mg": 27.0,
+        "potassium_mg": 521
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "mint-leaves",
+      "name": "Mint Leaves (Spearmint)",
+      "score": 9.7,
+      "subtitle": "Refreshing aromatic supergreen delivering 11.87 mg iron, 199 mg calcium and soothing carvone oils",
+      "category": "Spinach & Greens",
+      "botanicalName": "Mentha spicata",
+      "originClimate": "Temperate & Mediterranean Moist Soils",
+      "nutrients": [
+        {
+          "label": "Iron: 11.87 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 199 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/mint-leaves.webp",
+      "benefits": [
+        {
+          "id": "iron",
+          "name": "High Iron Hematinic Density (11.87 mg)"
+        },
+        {
+          "id": "digestion",
+          "name": "Gastrointestinal Spasm & Colic Relief"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 44,
+        "carbohydrates_g": 8.41,
+        "fiber_g": 6.8,
+        "protein_g": 3.29,
+        "fat_g": 0.73,
+        "sugars_g": 0.94,
+        "vitaminC_mg": 13.3,
+        "potassium_mg": 458
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 44,
+      "calories": 44
+    },
+    {
+      "id": "dill-leaves",
+      "name": "Dill Leaves (Dill Weed)",
+      "score": 9.5,
+      "subtitle": "Feathery aromatic culinary green packing 208 mg calcium, 85 mg Vitamin C and 738 mg potassium",
+      "category": "Spinach & Greens",
+      "botanicalName": "Anethum graveolens",
+      "originClimate": "Warm Temperate & Mediterranean",
+      "nutrients": [
+        {
+          "label": "Potassium: 738 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 208 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/dill-leaves.webp",
+      "benefits": [
+        {
+          "id": "calcium",
+          "name": "Dense Plant Calcium Matrix (208 mg)"
+        },
+        {
+          "id": "carminative",
+          "name": "Master Carminative Colic Relief"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 7.02,
+        "fiber_g": 2.1,
+        "protein_g": 3.46,
+        "fat_g": 1.12,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 85.0,
+        "potassium_mg": 738
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "collard-greens",
+      "name": "Collard Greens",
+      "score": 9.7,
+      "subtitle": "Cruciferous giant boasting the highest bile-acid binding capacity, 232 mg calcium and 437 mcg Vitamin K",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica oleracea var. acephala",
+      "originClimate": "Temperate & Warm Subtropical",
+      "nutrients": [
+        {
+          "label": "Calcium: 232 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vit K: 437 mcg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/collard-greens.webp",
+      "benefits": [
+        {
+          "id": "cholesterol",
+          "name": "Highest Bile-Acid Binding Cholesterol Clearance"
+        },
+        {
+          "id": "calcium",
+          "name": "Superior Low-Oxalate Bioavailable Calcium"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 5.42,
+        "fiber_g": 4.0,
+        "protein_g": 3.02,
+        "fat_g": 0.61,
+        "sugars_g": 0.46,
+        "vitaminC_mg": 35.3,
+        "potassium_mg": 213
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 32,
+      "calories": 32
+    },
+    {
+      "id": "water-spinach",
+      "name": "Water Spinach (Kangkong)",
+      "score": 9.4,
+      "subtitle": "Crisp hollow-stemmed aquatic supergreen providing 55 mg Vitamin C, cellular hydration and liver defense",
+      "category": "Spinach & Greens",
+      "botanicalName": "Ipomoea aquatica",
+      "originClimate": "Aquatic & Saturated Wetland Tropics",
+      "nutrients": [
+        {
+          "label": "Vit C: 55.0 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 312 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/water-spinach.webp",
+      "benefits": [
+        {
+          "id": "hydration",
+          "name": "Superior Intracellular Hydration"
+        },
+        {
+          "id": "vitamin-c",
+          "name": "Immune & White Blood Cell Arsenal (55 mg)"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 19,
+        "carbohydrates_g": 3.14,
+        "fiber_g": 2.1,
+        "protein_g": 2.6,
+        "fat_g": 0.2,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 55.0,
+        "potassium_mg": 312
+      },
+      "subCategory": "asian-greens",
+      "calories_kcal": 19,
+      "calories": 19
+    },
+    {
+      "id": "dandelion-greens",
+      "name": "Dandelion Greens",
+      "score": 9.6,
+      "subtitle": "Unrivaled liver-detox titan delivering 778 mcg Vitamin K, prebiotic inulin and gentle diuretic balance",
+      "category": "Spinach & Greens",
+      "botanicalName": "Taraxacum officinale",
+      "originClimate": "Temperate Meadows & Pastures",
+      "nutrients": [
+        {
+          "label": "Vit K: 778 mcg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Calcium: 187 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/dandelion-greens.webp",
+      "benefits": [
+        {
+          "id": "vitamin-k",
+          "name": "Supercharged Vitamin K Titan (778 mcg)"
+        },
+        {
+          "id": "liver-bile",
+          "name": "Invigorates Liver & Gallbladder Bile Flow"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 45,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 3.5,
+        "protein_g": 2.7,
+        "fat_g": 0.7,
+        "sugars_g": 0.71,
+        "vitaminC_mg": 35.0,
+        "potassium_mg": 397
+      },
+      "subCategory": "salad-greens",
+      "calories_kcal": 45,
+      "calories": 45
+    }
+  ]
+}

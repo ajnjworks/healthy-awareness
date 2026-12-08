@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams, useRouter, usePathname } from 'next/navigation';
 import { Navbar } from '../../../components/layout/Navbar';
 import { Footer } from '../../../components/layout/Footer';
 import { Breadcrumb } from '../../../components/common/Breadcrumb';
@@ -22,11 +22,13 @@ import productDetailsRaw from '../../../data/productDetailsData.json';
 import { ALMONDS_DATA } from '../../../data/foodsData';
 import { FoodItem } from '../../../types/food';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 const normalizeLocalImagePaths = (value: unknown): unknown => {
+  if (!BASE_PATH) return value;
   if (Array.isArray(value)) {
     return value.map(normalizeLocalImagePaths);
   }
-
   if (value && typeof value === 'object') {
     return Object.fromEntries(
       Object.entries(value as Record<string, unknown>).map(([key, nestedValue]) => {
@@ -34,15 +36,14 @@ const normalizeLocalImagePaths = (value: unknown): unknown => {
           key === 'image' &&
           typeof nestedValue === 'string' &&
           nestedValue.startsWith('/') &&
-          !nestedValue.startsWith('/healthy-awareness/')
+          !nestedValue.startsWith(`${BASE_PATH}/`)
         ) {
-          return [key, `/healthy-awareness${nestedValue}`];
+          return [key, `${BASE_PATH}${nestedValue}`];
         }
         return [key, normalizeLocalImagePaths(nestedValue)];
       })
     );
   }
-
   return value;
 };
 
@@ -83,20 +84,49 @@ export default function ProductDetailClient() {
   const safeRecipes = Array.isArray(normalizedDetailRecord?.recipes) ? normalizedDetailRecord.recipes : [];
   const safeSimilarFoods = Array.isArray(normalizedDetailRecord?.similarFoods) ? normalizedDetailRecord.similarFoods : [];
 
-  // Pass undefined so the component's own default parameter kicks in when data is missing/invalid
-  const safeHowToEat =
-    currentDetailRecord?.howToEat &&
-    typeof currentDetailRecord.howToEat === 'object' &&
-    Array.isArray(currentDetailRecord.howToEat.bullets)
-      ? currentDetailRecord.howToEat
-      : undefined;
+  // Normalize howToEat from data (which may have .bullets, .tips, or be a string)
+  const rawHowToEat = currentDetailRecord?.howToEat;
+  let normalizedBullets: string[] = [];
+  let normalizedDose: string | undefined = undefined;
 
-  const safeDidYouKnow =
-    currentDetailRecord?.didYouKnow &&
-    typeof currentDetailRecord.didYouKnow === 'object' &&
-    typeof currentDetailRecord.didYouKnow.fact === 'string'
-      ? currentDetailRecord.didYouKnow
-      : undefined;
+  if (rawHowToEat) {
+    if (typeof rawHowToEat === 'object') {
+      if (Array.isArray(rawHowToEat.bullets) && rawHowToEat.bullets.length > 0) {
+        normalizedBullets = rawHowToEat.bullets;
+      } else if (Array.isArray(rawHowToEat.tips) && rawHowToEat.tips.length > 0) {
+        normalizedBullets = rawHowToEat.tips;
+      }
+      normalizedDose = rawHowToEat.title || rawHowToEat.recommendedDose;
+    } else if (typeof rawHowToEat === 'string' && rawHowToEat.trim().length > 0) {
+      normalizedBullets = [
+        rawHowToEat.trim(),
+        'Incorporate into balanced meals alongside whole fresh foods.',
+        'Store in a cool, dry place to maintain maximum freshness.',
+      ];
+      normalizedDose = `Best culinary practices for ${foodData.name}.`;
+    }
+  }
+
+  const safeHowToEat = {
+    bullets: normalizedBullets,
+    recommendedDose: normalizedDose,
+    image: (typeof rawHowToEat === 'object' && rawHowToEat?.image) ? rawHowToEat.image : foodData.image,
+  };
+
+  const rawDidYouKnow = currentDetailRecord?.didYouKnow;
+  const botanicalName = (foodData as any).botanicalName || (currentDetailRecord as any)?.botanicalName;
+  const bestFor = (foodData as any).bestFor || (currentDetailRecord as any)?.bestFor;
+  const isCoconut = foodData.id?.includes('coconut') || foodData.name?.toLowerCase().includes('coconut');
+  const coconutBanner = 'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=800&q=80';
+
+  const safeDidYouKnow = {
+    fact:
+      rawDidYouKnow?.fact ||
+      (botanicalName
+        ? `${foodData.name} (${botanicalName}) is prized in healthy dietary traditions for its ${bestFor ? String(bestFor).toLowerCase() : 'nourishing profile'}, providing bioavailable nutrients and vitality.`
+        : `${foodData.name} is a wholesome staple in the ${foodData.category || 'healthy foods'} category, rich in essential nutrients that naturally support daily energy, digestive balance, and metabolic health.`),
+    image: rawDidYouKnow?.image || (isCoconut ? coconutBanner : foodData.image),
+  };
 
   // BestTimeSection accesses bestTime.morning / bestTime.evening without optional chaining
   const rawBestTime = (foodData as any).bestTime;
@@ -108,18 +138,46 @@ export default function ProductDetailClient() {
           evening: 'Can also be enjoyed as an evening snack in moderation.',
         };
 
-  // HealthScoreCard accesses score.breakdown.heart etc. without optional chaining
+  // HealthScoreCard accesses score.breakdown
   const rawHealthScore = (foodData as any).healthScore;
-  const safeHealthScore =
-    rawHealthScore &&
-    typeof rawHealthScore === 'object' &&
-    rawHealthScore.breakdown
-      ? rawHealthScore
-      : {
-          overall: 7.5,
-          ratingText: 'Good',
-          breakdown: { heart: 75, brain: 70, energy: 80, immunity: 75, skin: 70 },
-        };
+  const safeHealthScore = (() => {
+    if (typeof rawHealthScore === 'number') {
+      const overall = rawHealthScore > 10 ? rawHealthScore / 10 : rawHealthScore;
+      return {
+        overall,
+        ratingText: overall >= 9 ? 'Exceptional' : overall >= 8 ? 'Excellent' : 'Good',
+        breakdown: { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 },
+      };
+    }
+    if (rawHealthScore && typeof rawHealthScore === 'object') {
+      const overall =
+        typeof rawHealthScore.overall === 'number'
+          ? rawHealthScore.overall > 10
+            ? rawHealthScore.overall / 10
+            : rawHealthScore.overall
+          : typeof (foodData as any).score === 'number'
+          ? (foodData as any).score
+          : 8.5;
+      const breakdown =
+        rawHealthScore.breakdown && typeof rawHealthScore.breakdown === 'object'
+          ? rawHealthScore.breakdown
+          : { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 };
+      return {
+        overall,
+        ratingText:
+          rawHealthScore.ratingText ||
+          (overall >= 9 ? 'Exceptional' : overall >= 8 ? 'Excellent' : 'Good'),
+        breakdown,
+      };
+    }
+    const defaultScore =
+      typeof (foodData as any).score === 'number' ? (foodData as any).score : 8.5;
+    return {
+      overall: defaultScore,
+      ratingText: defaultScore >= 9 ? 'Exceptional' : defaultScore >= 8 ? 'Excellent' : 'Good',
+      breakdown: { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 },
+    };
+  })();
 
   const safeComparison = (foodData as any).comparison ?? {
     target: { name: '', nutrients: [] },
@@ -174,16 +232,28 @@ export default function ProductDetailClient() {
     if (c.includes('fish') || c.includes('seafood')) return { label: 'Fish & Seafood', path: '/healthy-foods/fishes' };
     if (c.includes('meat') || c.includes('poultry')) return { label: 'Meat & Poultry', path: '/healthy-foods/meats' };
     if (c.includes('egg')) return { label: 'Eggs', path: '/healthy-foods/eggs' };
+    if (c.includes('green') || c.includes('spinach') || c.includes('keerai') || c.includes('leaf')) return { label: 'Spinach & Greens', path: '/healthy-foods/greens' };
     if (c.includes('veg')) return { label: 'Vegetables', path: '/healthy-foods/vegetables' };
     if (c.includes('groc')) return { label: 'Groceries', path: '/healthy-foods/groceries' };
     if (c.includes('nut')) return { label: 'Nuts & Seeds', path: '/healthy-foods/nuts-seeds' };
     return { label: 'Fruits', path: '/healthy-foods/fruits' };
   };
 
-  const categoryInfo = getCategoryInfo(foodData.category);
+  const pathname = usePathname() || '';
+  const pathParts = pathname.split('/').filter(Boolean);
+  // Detect category from URL (e.g. /healthy-foods/groceries/cloves -> 'groceries')
+  const urlCategorySlug =
+    pathParts[0] === 'healthy-foods' && pathParts.length >= 3 ? pathParts[1] : undefined;
+
+  const categoryInfo = getCategoryInfo(urlCategorySlug || foodData.category);
+
+  // If the user arrived via a specific category page (e.g. groceries), update category display label
+  if (urlCategorySlug) {
+    foodData.category = categoryInfo.label;
+  }
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* SEO JSON-LD Structured Data for Product Detail Page */}
       <script
         type="application/ld+json"
@@ -271,6 +341,9 @@ export default function ProductDetailClient() {
           <HowToEatSection
             howToEat={safeHowToEat}
             didYouKnow={safeDidYouKnow}
+            category={foodData.category}
+            foodName={foodData.name}
+            foodImage={foodData.image}
           />
 
           {/* 6. Compare With & Popular Recipes Dual Grid (12 Columns: 50% / 50%) */}

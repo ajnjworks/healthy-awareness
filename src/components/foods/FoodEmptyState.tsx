@@ -15,7 +15,7 @@ export const FoodEmptyState: React.FC<FoodEmptyStateProps> = ({
   message,
 }) => {
   return (
-    <div className="bg-white dark:bg-slate-900 rounded-3xl p-8 sm:p-12 text-center border border-slate-100 dark:border-slate-800 shadow-xs space-y-4 w-full min-w-0">
+    <div className="bg-white dark:bg-slate-900 rounded-3xl p-8 sm:p-12 text-center border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4 w-full min-w-0">
       <div className="w-14 h-14 mx-auto rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
         <Search className="w-7 h-7" />
       </div>

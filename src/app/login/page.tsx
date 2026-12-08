@@ -61,7 +61,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fafaf7] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col justify-between font-sans transition-colors duration-300 relative overflow-hidden">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col justify-between font-sans transition-colors duration-300 relative overflow-hidden">
       {/* Top Navbar Header Row with Logo & Dark Mode */}
       <header className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between z-20">
         <Link href="/" className="flex items-center gap-2.5 group">
@@ -138,7 +138,7 @@ export default function LoginPage() {
 
           {/* RIGHT 6 COLS: Floating Admin Login Form Card */}
           <div className="lg:col-span-6 flex justify-center lg:justify-end">
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-100 dark:border-slate-800 shadow-xl max-w-md w-full relative z-10 space-y-6">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200/90 dark:border-slate-800 shadow-xl max-w-md w-full relative z-10 space-y-6">
               {/* User Avatar Circle Badge */}
               <div className="w-16 h-16 rounded-full bg-emerald-50 dark:bg-emerald-950/80 border border-emerald-100 dark:border-emerald-900 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto shadow-2xs">
                 <UserCheck className="w-8 h-8 stroke-[1.8]" />
@@ -297,7 +297,7 @@ export default function LoginPage() {
         </div>
 
         {/* Bottom Feature Cards Bar (4 Columns) */}
-        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-100 dark:border-slate-800 shadow-xs grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
           {/* Card 1 */}
           <div className="flex flex-col items-center text-center p-2 space-y-2">
             <div className="w-11 h-11 rounded-2xl bg-emerald-50 dark:bg-emerald-950/80 border border-emerald-100 dark:border-emerald-900 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">

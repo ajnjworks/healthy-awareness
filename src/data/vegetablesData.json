@@ -3,47 +3,42 @@
     {
       "id": "all",
       "name": "All Vegetables",
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=200&q=80"
-    },
-    {
-      "id": "leafy-greens",
-      "name": "Leafy Greens",
-      "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/asparagus.webp"
     },
     {
       "id": "cruciferous-vegetables",
       "name": "Cruciferous",
-      "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/broccoli.webp"
     },
     {
       "id": "root-vegetables",
       "name": "Root Vegetables",
-      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/beetroot.webp"
     },
     {
       "id": "gourds",
       "name": "Gourds & Squash",
-      "image": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/bitter-gourd.webp"
     },
     {
       "id": "peppers",
       "name": "Peppers",
-      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/bell-pepper-green.webp"
     },
     {
       "id": "alliums",
       "name": "Alliums",
-      "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/garlic.webp"
     },
     {
       "id": "tubers",
       "name": "Tubers & Roots",
-      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/ginger.webp"
     },
     {
       "id": "legumes",
       "name": "Legumes & Pods",
-      "image": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?auto=format&fit=crop&w=200&q=80"
+      "image": "/vegetables/images/cluster-beans.webp"
     }
   ],
   "vegetablesList": [
@@ -65,7 +60,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1515471209610-dae1c92d8777?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/asparagus.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -78,7 +73,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -86,7 +81,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "beetroot",
@@ -106,7 +103,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/beetroot.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -119,7 +116,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -127,7 +124,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "bell-pepper-green",
@@ -147,7 +146,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/bell-pepper-green.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -160,7 +159,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -168,7 +167,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "bell-pepper-red",
@@ -188,7 +189,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1525607551316-4a8e16d1f9ba?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/bell-pepper-red.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -201,7 +202,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -209,7 +210,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "bell-pepper-yellow",
@@ -229,7 +232,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/bell-pepper-yellow.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -242,7 +245,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -250,7 +253,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "bitter-gourd",
@@ -270,7 +275,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/bitter-gourd.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -283,7 +288,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -291,7 +296,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "bottle-gourd",
@@ -311,7 +318,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/bottle-gourd.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -324,7 +331,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -332,7 +339,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "broccoli",
@@ -352,7 +361,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/broccoli.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -373,7 +382,9 @@
         "sugars_g": 1.7,
         "vitaminC_mg": 89.2,
         "potassium_mg": 316
-      }
+      },
+      "calories_kcal": 34,
+      "calories": 34
     },
     {
       "id": "brussels-sprouts",
@@ -393,7 +404,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1438118907704-7718ee9a1917?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/brussels-sprouts.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -406,7 +417,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -414,7 +425,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "cabbage-green",
@@ -434,7 +447,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cabbage-green.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -447,7 +460,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -455,7 +468,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "cabbage-red",
@@ -475,7 +490,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cabbage-red.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -488,7 +503,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -496,7 +511,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "carrot",
@@ -516,7 +533,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/carrot.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -537,7 +554,9 @@
         "sugars_g": 4.74,
         "vitaminC_mg": 5.9,
         "potassium_mg": 320
-      }
+      },
+      "calories_kcal": 41,
+      "calories": 41
     },
     {
       "id": "cauliflower",
@@ -557,7 +576,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cauliflower.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -578,7 +597,9 @@
         "sugars_g": 1.91,
         "vitaminC_mg": 48.2,
         "potassium_mg": 299
-      }
+      },
+      "calories_kcal": 25,
+      "calories": 25
     },
     {
       "id": "celery",
@@ -598,7 +619,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/celery.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -611,7 +632,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -619,7 +640,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "chayote",
@@ -639,7 +662,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/chayote.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -652,7 +675,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -660,7 +683,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "cluster-beans",
@@ -680,7 +705,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cluster-beans.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -693,7 +718,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -701,7 +726,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "corn-sweet",
@@ -721,7 +748,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/corn-sweet.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -734,7 +761,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -742,7 +769,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "cucumber",
@@ -762,7 +791,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cucumber.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -783,7 +812,9 @@
         "sugars_g": 1.67,
         "vitaminC_mg": 2.8,
         "potassium_mg": 147
-      }
+      },
+      "calories_kcal": 15,
+      "calories": 15
     },
     {
       "id": "drumstick",
@@ -803,7 +834,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/drumstick.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -816,7 +847,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -824,13 +855,15 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "eggplant",
-      "name": "Eggplant / Brinjal",
+      "name": "Classic Globe Eggplant (Italian Brinjal)",
       "score": 8.9,
-      "subtitle": "Nutritious nightshades supporting overall wellness & daily vitality",
+      "subtitle": "Glossy dark purple teardrop eggplant ideal for baking, grilling & ratatouille",
       "category": "nightshades",
       "botanicalName": "Solanum melongena",
       "originClimate": "Temperate & Subtropical",
@@ -844,7 +877,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/eggplant.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -857,7 +890,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -865,7 +898,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "fennel-bulb",
@@ -885,7 +920,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1592417817098-8f3d69104a47?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/fennel-bulb.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -898,7 +933,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -906,7 +941,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "french-beans",
@@ -926,7 +963,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/french-beans.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -939,7 +976,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -947,7 +984,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "garlic",
@@ -967,7 +1006,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/garlic.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -980,7 +1019,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 149,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -988,7 +1027,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 149,
+      "calories": 149
     },
     {
       "id": "ginger",
@@ -1008,7 +1049,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1615485290176-ff63d39589d9?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/ginger.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1021,7 +1062,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 80,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1029,7 +1070,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 80,
+      "calories": 80
     },
     {
       "id": "green-peas",
@@ -1049,7 +1092,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/green-peas.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1070,7 +1113,9 @@
         "sugars_g": 5.67,
         "vitaminC_mg": 40,
         "potassium_mg": 244
-      }
+      },
+      "calories_kcal": 81,
+      "calories": 81
     },
     {
       "id": "ivy-gourd",
@@ -1090,7 +1135,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/ivy-gourd.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1103,7 +1148,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1111,48 +1156,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
-    },
-    {
-      "id": "kale",
-      "name": "Kale",
-      "score": 9.4,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Brassica oleracea var. sabellica",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1524179091875-bf99a9a6fa57?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "lady-finger",
@@ -1172,7 +1178,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1425543103986-22abb7d7e8d2?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/lady-finger.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1185,7 +1191,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1193,7 +1199,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "leek",
@@ -1213,7 +1221,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1580201092675-a0a6a6cafbb1?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/leek.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1226,7 +1234,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1234,89 +1242,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
-    },
-    {
-      "id": "lettuce-iceberg",
-      "name": "Iceberg Lettuce",
-      "score": 9.3,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Lactuca sativa",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "lettuce-romaine",
-      "name": "Romaine Lettuce",
-      "score": 8.9,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Lactuca sativa",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "mushroom-button",
@@ -1336,7 +1264,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/mushroom-button.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1349,7 +1277,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1357,7 +1285,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "onion-red",
@@ -1377,7 +1307,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/onion-red.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1390,7 +1320,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1398,7 +1328,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "onion-white",
@@ -1418,7 +1350,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1580201092675-a0a6a6cafbb1?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/onion-white.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1431,7 +1363,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1439,7 +1371,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "onion-yellow",
@@ -1459,7 +1393,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/onion-yellow.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1472,7 +1406,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1480,7 +1414,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "parsnip",
@@ -1500,7 +1436,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/parsnip.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1513,7 +1449,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1521,7 +1457,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "potato",
@@ -1541,7 +1479,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/potato.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1562,7 +1500,9 @@
         "sugars_g": 0.82,
         "vitaminC_mg": 19.7,
         "potassium_mg": 425
-      }
+      },
+      "calories_kcal": 77,
+      "calories": 77
     },
     {
       "id": "pumpkin",
@@ -1582,7 +1522,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1570586437263-ab629fccc818?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/pumpkin.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1595,7 +1535,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1603,7 +1543,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "radish",
@@ -1623,7 +1565,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1592417817098-8f3d69104a47?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/radish.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1636,7 +1578,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1644,7 +1586,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "ridge-gourd",
@@ -1664,7 +1608,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/ridge-gourd.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1677,7 +1621,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1685,7 +1629,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "snake-gourd",
@@ -1705,7 +1651,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/snake-gourd.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1718,7 +1664,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1726,60 +1672,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
-    },
-    {
-      "id": "spinach",
-      "name": "Spinach",
-      "score": 9.8,
-      "subtitle": "Iron & Vitamin K superfood essential for vitality & bone density",
-      "category": "leafy-greens",
-      "botanicalName": "Spinacia oleracea",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Cal: 23 kcal",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Vit C: 28.1mg",
-          "icon": "Sun"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "benefit-0",
-          "name": "Provides vitamin K"
-        },
-        {
-          "id": "benefit-1",
-          "name": "Provides folate"
-        },
-        {
-          "id": "benefit-2",
-          "name": "Provides vitamin A"
-        },
-        {
-          "id": "benefit-3",
-          "name": "Provides vitamin C"
-        },
-        {
-          "id": "benefit-4",
-          "name": "Provides dietary fiber"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": 23,
-        "carbohydrates_g": 3.63,
-        "fiber_g": 2.2,
-        "protein_g": 2.86,
-        "fat_g": 0.39,
-        "sugars_g": 0.42,
-        "vitaminC_mg": 28.1,
-        "potassium_mg": 558
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "sweet-potato",
@@ -1799,7 +1694,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/sweet-potato.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1812,7 +1707,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1820,7 +1715,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "taro",
@@ -1840,7 +1737,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/taro.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1853,7 +1750,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1861,7 +1758,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "tomato",
@@ -1881,7 +1780,7 @@
           "icon": "Sun"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/tomato.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1902,7 +1801,9 @@
         "sugars_g": 2.63,
         "vitaminC_mg": 13.7,
         "potassium_mg": 237
-      }
+      },
+      "calories_kcal": 18,
+      "calories": 18
     },
     {
       "id": "turnip",
@@ -1922,7 +1823,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1592417817098-8f3d69104a47?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/turnip.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1935,7 +1836,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1943,7 +1844,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "zucchini",
@@ -1963,7 +1866,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1590165482129-1b8b27698780?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/zucchini.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -1976,7 +1879,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1984,335 +1887,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
-    },
-    {
-      "id": "amaranth-greens",
-      "name": "Amaranth Greens",
-      "score": 9.8,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Amaranthus spp.",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "fenugreek-leaves",
-      "name": "Fenugreek Leaves",
-      "score": 9.4,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Trigonella foenum-graecum",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "mustard-greens",
-      "name": "Mustard Greens",
-      "score": 9,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Brassica juncea",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1524179091875-bf99a9a6fa57?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "curry-leaves",
-      "name": "Curry Leaves",
-      "score": 9.7,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Murraya koenigii",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "moringa-leaves",
-      "name": "Moringa Leaves",
-      "score": 9.3,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Moringa oleifera",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "beet-greens",
-      "name": "Beet Greens",
-      "score": 8.9,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Beta vulgaris",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "bok-choy",
-      "name": "Bok Choy",
-      "score": 9.6,
-      "subtitle": "Nutritious cruciferous vegetables supporting overall wellness & daily vitality",
-      "category": "cruciferous-vegetables",
-      "botanicalName": "Brassica rapa",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "napa-cabbage",
-      "name": "Napa Cabbage",
-      "score": 9.2,
-      "subtitle": "Nutritious cruciferous vegetables supporting overall wellness & daily vitality",
-      "category": "cruciferous-vegetables",
-      "botanicalName": "Brassica rapa",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "artichoke",
@@ -2332,7 +1909,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/artichoke.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2345,7 +1922,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2353,130 +1930,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
-    },
-    {
-      "id": "arugula",
-      "name": "Arugula",
-      "score": 9.5,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Eruca vesicaria",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "swiss-chard",
-      "name": "Swiss Chard",
-      "score": 9.1,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Beta vulgaris",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1524179091875-bf99a9a6fa57?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
-    },
-    {
-      "id": "watercress",
-      "name": "Watercress",
-      "score": 9.8,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Nasturtium officinale",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "shallot",
@@ -2496,7 +1952,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/shallot.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2509,7 +1965,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2517,7 +1973,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "spring-onion",
@@ -2537,7 +1995,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1580201092675-a0a6a6cafbb1?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/spring-onion.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2550,7 +2008,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2558,48 +2016,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
-    },
-    {
-      "id": "turnip-greens",
-      "name": "Turnip Greens",
-      "score": 9.7,
-      "subtitle": "Nutritious leafy greens supporting overall wellness & daily vitality",
-      "category": "leafy-greens",
-      "botanicalName": "Brassica rapa",
-      "originClimate": "Temperate & Subtropical",
-      "nutrients": [
-        {
-          "label": "Rich in Micronutrients",
-          "icon": "Leaf"
-        },
-        {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
-        }
-      ],
-      "image": "https://images.unsplash.com/photo-1524179091875-bf99a9a6fa57?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        {
-          "id": "immunity",
-          "name": "Immune Defense"
-        },
-        {
-          "id": "digestion",
-          "name": "Digestive Health"
-        }
-      ],
-      "nutritionDetails": {
-        "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "rutabaga",
@@ -2619,7 +2038,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/rutabaga.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2632,7 +2051,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2640,7 +2059,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "cassava",
@@ -2660,7 +2081,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cassava.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2673,7 +2094,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2681,7 +2102,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "yam",
@@ -2701,7 +2124,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/yam.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2714,7 +2137,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2722,7 +2145,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "raw-banana",
@@ -2742,7 +2167,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/raw-banana.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2755,7 +2180,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2763,7 +2188,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "banana-flower",
@@ -2783,7 +2210,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/banana-flower.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2796,7 +2223,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2804,7 +2231,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "banana-stem",
@@ -2824,7 +2253,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/banana-stem.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2837,7 +2266,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2845,7 +2274,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "green-chilli",
@@ -2865,7 +2296,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/green-chilli.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2878,7 +2309,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2886,7 +2317,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "jalapeno",
@@ -2906,7 +2339,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/jalapeno.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2919,7 +2352,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2927,7 +2360,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "serrano-pepper",
@@ -2947,7 +2382,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/serrano-pepper.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -2960,7 +2395,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2968,7 +2403,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "poblano-pepper",
@@ -2988,7 +2425,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/poblano-pepper.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -3001,7 +2438,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3009,7 +2446,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "broad-beans",
@@ -3029,7 +2468,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/broad-beans.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -3042,7 +2481,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3050,7 +2489,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "cowpea-green",
@@ -3070,7 +2511,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/cowpea-green.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -3083,7 +2524,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3091,7 +2532,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
     },
     {
       "id": "edamame",
@@ -3111,7 +2554,7 @@
           "icon": "Droplets"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=500&q=80",
+      "image": "/vegetables/images/edamame.webp",
       "benefits": [
         {
           "id": "immunity",
@@ -3124,7 +2567,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 30,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3132,7 +2575,2025 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "ash-gourd",
+      "name": "Ash Gourd (Winter Melon)",
+      "score": 9.6,
+      "subtitle": "High-prana cooling gourd delivering 96% structured water, kidney detox & gut calm",
+      "category": "Vegetables",
+      "botanicalName": "Benincasa hispida",
+      "originClimate": "Warm Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Water: 96.1%",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Fiber: 2.9 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/ash-gourd.webp",
+      "benefits": [
+        {
+          "id": "cooling-hydration",
+          "name": "Bio-Structured Cellular Hydration"
+        },
+        {
+          "id": "renal-detox",
+          "name": "Renal & Urinary Tract Cleansing"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 13,
+        "carbohydrates_g": 3.0,
+        "fiber_g": 2.9,
+        "protein_g": 0.4,
+        "fat_g": 0.2,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 13.0,
+        "potassium_mg": 110
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 13,
+      "calories": 13
+    },
+    {
+      "id": "raw-jackfruit",
+      "name": "Raw Jackfruit (Green Jackfruit)",
+      "score": 9.7,
+      "subtitle": "Premier plant-based meat alternative with low glycemic index & exceptional prebiotic fiber",
+      "category": "Vegetables",
+      "botanicalName": "Artocarpus heterophyllus",
+      "originClimate": "Tropical Rainforest & Humid Plains",
+      "nutrients": [
+        {
+          "label": "Fiber: 4.1 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Protein: 2.6 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/raw-jackfruit.webp",
+      "benefits": [
+        {
+          "id": "glycemic-control",
+          "name": "Low Glycemic Index & Glucose Regulation"
+        },
+        {
+          "id": "prebiotic-fiber",
+          "name": "Dense Prebiotic Resistant Starch"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 40,
+        "carbohydrates_g": 9.4,
+        "fiber_g": 4.1,
+        "protein_g": 2.6,
+        "fat_g": 0.3,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 11.0,
+        "potassium_mg": 303
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "raw-papaya",
+      "name": "Raw Papaya (Green Papaya)",
+      "score": 9.5,
+      "subtitle": "Digestive supergreen packed with proteolytic papain enzymes and 61.8 mg Vitamin C",
+      "category": "Vegetables",
+      "botanicalName": "Carica papaya",
+      "originClimate": "Warm Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Vit C: 61.8 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 257 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/raw-papaya.webp",
+      "benefits": [
+        {
+          "id": "papain-enzyme",
+          "name": "Master Proteolytic Digestion (Papain)"
+        },
+        {
+          "id": "vitamin-c",
+          "name": "Potent Vitamin C Load (61.8 mg)"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 7.7,
+        "fiber_g": 1.8,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 61.8,
+        "potassium_mg": 257
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 32,
+      "calories": 32
+    },
+    {
+      "id": "pointed-gourd",
+      "name": "Pointed Gourd (Parwal)",
+      "score": 9.4,
+      "subtitle": "Nutrient-dense summer staple packed with dietary fiber, vitamin C and cholesterol-balancing bioactives",
+      "category": "Vegetables",
+      "botanicalName": "Trichosanthes dioica",
+      "originClimate": "Warm Tropical & Subtropical Humid",
+      "nutrients": [
+        {
+          "label": "Fiber: 3.0 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vit C: 29.0 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/pointed-gourd.webp",
+      "benefits": [
+        {
+          "id": "lipid-balance",
+          "name": "Cholesterol & Lipid Regulation"
+        },
+        {
+          "id": "fiber-digestion",
+          "name": "Easy Gastrointestinal Transit"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 20,
+        "carbohydrates_g": 2.2,
+        "fiber_g": 3.0,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 29.0,
+        "potassium_mg": 180
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 20,
+      "calories": 20
+    },
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi (Knol Khol)",
+      "score": 9.5,
+      "subtitle": "Sweet, crunchy brassica bulb delivering 62 mg Vitamin C and 3.6 g prebiotic dietary fiber",
+      "category": "Vegetables",
+      "botanicalName": "Brassica oleracea var. gongylodes",
+      "originClimate": "Cool Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Vit C: 62.0 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Fiber: 3.6 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/kohlrabi.webp",
+      "benefits": [
+        {
+          "id": "vitamin-c",
+          "name": "Supercharged Vitamin C (62 mg)"
+        },
+        {
+          "id": "prebiotic-fiber",
+          "name": "Prebiotic Gut Colonization"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 27,
+        "carbohydrates_g": 6.2,
+        "fiber_g": 3.6,
+        "protein_g": 1.7,
+        "fat_g": 0.1,
+        "sugars_g": 2.6,
+        "vitaminC_mg": 62.0,
+        "potassium_mg": 350
+      },
+      "subCategory": "cruciferous-vegetables",
+      "calories_kcal": 27,
+      "calories": 27
+    },
+    {
+      "id": "lotus-root",
+      "name": "Lotus Root (Kamal Kakdi)",
+      "score": 9.6,
+      "subtitle": "Crunchy perforated rhizome delivering 4.9 g fiber, 556 mg potassium and 44 mg Vitamin C",
+      "category": "Vegetables",
+      "botanicalName": "Nelumbo nucifera",
+      "originClimate": "Aquatic Freshwater Wetlands",
+      "nutrients": [
+        {
+          "label": "Potassium: 556 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Fiber: 4.9 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/lotus-root.webp",
+      "benefits": [
+        {
+          "id": "dietary-fiber",
+          "name": "Dense Prebiotic Fiber (4.9 g)"
+        },
+        {
+          "id": "potassium-heart",
+          "name": "High Potassium Blood Pressure Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 74,
+        "carbohydrates_g": 17.2,
+        "fiber_g": 4.9,
+        "protein_g": 2.6,
+        "fat_g": 0.1,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 44.0,
+        "potassium_mg": 556
+      },
+      "subCategory": "root-vegetables",
+      "calories_kcal": 74,
+      "calories": 74
+    },
+    {
+      "id": "hyacinth-beans",
+      "name": "Hyacinth Beans (Avarekai / Mochai)",
+      "score": 9.4,
+      "subtitle": "Beloved winter pulse pod rich in 3.2 g plant protein, zinc and sustained dietary fiber",
+      "category": "Vegetables",
+      "botanicalName": "Lablab purpureus",
+      "originClimate": "Warm Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Protein: 3.2 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Fiber: 3.4 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/hyacinth-beans.webp",
+      "benefits": [
+        {
+          "id": "plant-protein",
+          "name": "Complete Plant-Protein Amino Acids"
+        },
+        {
+          "id": "gut-fiber",
+          "name": "Sustained Prebiotic Satiety"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 46,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 3.4,
+        "protein_g": 3.2,
+        "fat_g": 0.3,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 270
+      },
+      "subCategory": "legumes",
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "spine-gourd",
+      "name": "Spine Gourd (Kantola)",
+      "score": 9.6,
+      "subtitle": "Prized wild monsoon delicacy packing 3.1 g protein, 4.6 mg iron and anti-diabetic bioactives",
+      "category": "Vegetables",
+      "botanicalName": "Momordica dioica",
+      "originClimate": "Monsoon Tropical Forests & Plains",
+      "nutrients": [
+        {
+          "label": "Iron: 4.6 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Protein: 3.1 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/spine-gourd.webp",
+      "benefits": [
+        {
+          "id": "blood-sugar",
+          "name": "Anti-Diabetic Glycemic Balance"
+        },
+        {
+          "id": "iron-density",
+          "name": "High Iron Hematinic Density (4.6 mg)"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 29,
+        "carbohydrates_g": 3.3,
+        "fiber_g": 3.0,
+        "protein_g": 3.1,
+        "fat_g": 1.0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 26.0,
+        "potassium_mg": 220
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 29,
+      "calories": 29
+    },
+    {
+      "id": "water-chestnut",
+      "name": "Water Chestnut (Singhara)",
+      "score": 9.5,
+      "subtitle": "Crunchy aquatic winter delicacy providing 584 mg potassium, iodine and natural fasting nourishment",
+      "category": "Vegetables",
+      "botanicalName": "Trapa natans",
+      "originClimate": "Aquatic Freshwater Lakes & Ponds",
+      "nutrients": [
+        {
+          "label": "Potassium: 584 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Carbs: 23.9 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/water-chestnut.webp",
+      "benefits": [
+        {
+          "id": "potassium-titan",
+          "name": "High Potassium Blood Pressure Defense"
+        },
+        {
+          "id": "thyroid-support",
+          "name": "Trace Iodine & Thyroid Metabolism"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 97,
+        "carbohydrates_g": 23.9,
+        "fiber_g": 3.0,
+        "protein_g": 1.4,
+        "fat_g": 0.1,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 584
+      },
+      "subCategory": "root-vegetables",
+      "calories_kcal": 97,
+      "calories": 97
+    },
+    {
+      "id": "sponge-gourd",
+      "name": "Sponge Gourd (Gilki / Nenua)",
+      "score": 9.4,
+      "subtitle": "Ultra-tender, easily digestible smooth gourd providing gentle hydration and liver calm",
+      "category": "Vegetables",
+      "botanicalName": "Luffa aegyptiaca",
+      "originClimate": "Warm Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Fiber: 2.9 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vit C: 12.0 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/sponge-gourd.webp",
+      "benefits": [
+        {
+          "id": "convalescent-digestion",
+          "name": "Gentlest Convalescent Digestion"
+        },
+        {
+          "id": "liver-cooling",
+          "name": "Liver Cooling & Bilious Relief"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 20,
+        "carbohydrates_g": 4.3,
+        "fiber_g": 2.9,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 139
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 20,
+      "calories": 20
+    },
+    {
+      "id": "baby-corn",
+      "name": "Baby Corn",
+      "score": 9.3,
+      "subtitle": "Sweet tender miniature corn stalks offering crisp crunch, dietary fiber and low calories",
+      "category": "Vegetables",
+      "botanicalName": "Zea mays",
+      "originClimate": "Warm Temperate & Tropical",
+      "nutrients": [
+        {
+          "label": "Fiber: 2.0 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Protein: 1.8 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/baby-corn.webp",
+      "benefits": [
+        {
+          "id": "low-calorie-crunch",
+          "name": "Low-Calorie Crisp Volume"
+        },
+        {
+          "id": "eye-health",
+          "name": "Carotenoid Retinal Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 26,
+        "carbohydrates_g": 5.3,
+        "fiber_g": 2.0,
+        "protein_g": 1.8,
+        "fat_g": 0.2,
+        "sugars_g": 1.6,
+        "vitaminC_mg": 10.0,
+        "potassium_mg": 180
+      },
+      "subCategory": "cruciferous-vegetables",
+      "calories_kcal": 26,
+      "calories": 26
+    },
+    {
+      "id": "snow-peas",
+      "name": "Snow Peas (Sugar Snap Peas)",
+      "score": 9.5,
+      "subtitle": "Sweet crunchy edible pods providing 60 mg Vitamin C, plant protein and vibrant folate",
+      "category": "Vegetables",
+      "botanicalName": "Pisum sativum var. macrocarpon",
+      "originClimate": "Cool Temperate",
+      "nutrients": [
+        {
+          "label": "Vit C: 60.0 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Protein: 2.8 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/snow-peas.webp",
+      "benefits": [
+        {
+          "id": "vitamin-c",
+          "name": "High Vitamin C Arsenal (60 mg)"
+        },
+        {
+          "id": "plant-protein",
+          "name": "Plant Protein & Amino Acids"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 42,
+        "carbohydrates_g": 7.5,
+        "fiber_g": 2.6,
+        "protein_g": 2.8,
+        "fat_g": 0.2,
+        "sugars_g": 4.0,
+        "vitaminC_mg": 60.0,
+        "potassium_mg": 200
+      },
+      "subCategory": "legumes",
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "butternut-squash",
+      "name": "Butternut Squash",
+      "score": 9.7,
+      "subtitle": "Sweet nutty orange winter squash packed with 532 mcg provitamin A and 352 mg potassium",
+      "category": "Vegetables",
+      "botanicalName": "Cucurbita moschata",
+      "originClimate": "Warm Temperate & Subtropical",
+      "nutrients": [
+        {
+          "label": "Vit A: 532 mcg RAE",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 352 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/butternut-squash.webp",
+      "benefits": [
+        {
+          "id": "vitamin-a",
+          "name": "Extraordinary Provitamin A Density"
+        },
+        {
+          "id": "potassium",
+          "name": "Cardiovascular Electrolyte Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 45,
+        "carbohydrates_g": 11.7,
+        "fiber_g": 2.0,
+        "protein_g": 1.0,
+        "fat_g": 0.1,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 352
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "bamboo-shoots",
+      "name": "Bamboo Shoots",
+      "score": 9.4,
+      "subtitle": "Crisp fibrous forest shoots offering 533 mg potassium, low calories and gut microbiome support",
+      "category": "Vegetables",
+      "botanicalName": "Bambusoideae",
+      "originClimate": "Temperate & Tropical Forests",
+      "nutrients": [
+        {
+          "label": "Potassium: 533 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Protein: 2.6 g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/bamboo-shoots.webp",
+      "benefits": [
+        {
+          "id": "potassium-heart",
+          "name": "High Potassium Endothelial Support (533 mg)"
+        },
+        {
+          "id": "prebiotic-cellulose",
+          "name": "Prebiotic Fiber & Gut Motility"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 27,
+        "carbohydrates_g": 5.2,
+        "fiber_g": 2.2,
+        "protein_g": 2.6,
+        "fat_g": 0.3,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 533
+      },
+      "subCategory": "gourds",
+      "calories_kcal": 27,
+      "calories": 27
+    },
+    {
+      "id": "romanesco",
+      "name": "Romanesco (Fractal Broccoli)",
+      "score": 9.6,
+      "subtitle": "Stunning chartreuse fractal brassica delivering 50 mg Vitamin C, sulforaphane and nutty flavor",
+      "category": "Vegetables",
+      "botanicalName": "Brassica oleracea var. botrytis",
+      "originClimate": "Mediterranean & Temperate",
+      "nutrients": [
+        {
+          "label": "Vit C: 50.0 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 310 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/romanesco.webp",
+      "benefits": [
+        {
+          "id": "sulforaphane",
+          "name": "Phase-II Enzyme Activation (Glucoraphanin)"
+        },
+        {
+          "id": "vitamin-c",
+          "name": "Robust Vitamin C Defense (50 mg)"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.0,
+        "fiber_g": 2.6,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 50.0,
+        "potassium_mg": 310
+      },
+      "subCategory": "cruciferous-vegetables",
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "oyster-mushroom",
+      "name": "Oyster Mushroom (Dhingri)",
+      "score": 9.6,
+      "subtitle": "Velvety culinary mushroom delivering 3.3 g protein, beta-glucan fibers and natural lovastatin",
+      "category": "Vegetables",
+      "botanicalName": "Pleurotus ostreatus",
+      "originClimate": "Temperate Deciduous Woodlands",
+      "nutrients": [
+        {
+          "label": "Protein: 3.3 g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 420 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/oyster-mushroom.webp",
+      "benefits": [
+        {
+          "id": "beta-glucans",
+          "name": "Immune Activation (Beta-Glucans)"
+        },
+        {
+          "id": "cholesterol",
+          "name": "Natural Lovastatin Lipid Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 33,
+        "carbohydrates_g": 6.1,
+        "fiber_g": 2.3,
+        "protein_g": 3.3,
+        "fat_g": 0.4,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 420
+      },
+      "subCategory": "cruciferous-vegetables",
+      "calories_kcal": 33,
+      "calories": 33
+    },
+    {
+      "id": "portobello-mushroom",
+      "name": "Portobello Mushroom (Cremini)",
+      "score": 9.5,
+      "subtitle": "Dense, meaty brown culinary mushroom delivering rich umami, selenium and potassium",
+      "category": "Vegetables",
+      "botanicalName": "Agaricus bisporus",
+      "originClimate": "Temperate Grasslands",
+      "nutrients": [
+        {
+          "label": "Selenium: 18.6 mcg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 364 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/portobello-mushroom.webp",
+      "benefits": [
+        {
+          "id": "selenium-thyroid",
+          "name": "Antioxidant Selenium Powerhouse"
+        },
+        {
+          "id": "meaty-substitute",
+          "name": "Whole-Food Meaty Burger Alternative"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 22,
+        "carbohydrates_g": 3.87,
+        "fiber_g": 1.3,
+        "protein_g": 2.11,
+        "fat_g": 0.35,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 364
+      },
+      "subCategory": "cruciferous-vegetables",
+      "calories_kcal": 22,
+      "calories": 22
+    },
+    {
+      "id": "shiitake-mushroom",
+      "name": "Shiitake Mushroom",
+      "score": 9.8,
+      "subtitle": "World-renowned medicinal mushroom packed with lentinan beta-glucans, copper and deep umami",
+      "category": "Vegetables",
+      "botanicalName": "Lentinula edodes",
+      "originClimate": "Temperate Hardwood Forests",
+      "nutrients": [
+        {
+          "label": "Copper: 0.52 mg",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium: 304 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/shiitake-mushroom.webp",
+      "benefits": [
+        {
+          "id": "lentinan-immunity",
+          "name": "Lentinan Beta-Glucan Immune Defense"
+        },
+        {
+          "id": "eritadenine-heart",
+          "name": "Eritadenine Cholesterol Clearance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 34,
+        "carbohydrates_g": 6.79,
+        "fiber_g": 2.5,
+        "protein_g": 2.24,
+        "fat_g": 0.49,
+        "sugars_g": 2.38,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 304
+      },
+      "subCategory": "cruciferous-vegetables",
+      "calories_kcal": 34,
+      "calories": 34
+    },
+    {
+      "id": "brinjal-purple-round",
+      "name": "Purple Round Brinjal (Bhartaa Baingan)",
+      "score": 9.2,
+      "subtitle": "Large meaty low-seed violet brinjal celebrated for roasting & smoky Baingan Bharta",
+      "category": "nightshades",
+      "botanicalName": "Solanum melongena var. esculentum",
+      "originClimate": "Subtropical & Tropical South Asia",
+      "nutrients": [
+        {
+          "label": "Nasunin: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Chlorogenic Acid: Rich",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Fiber: 3.0g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/brinjal-purple-round.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Vascular Flexibility"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Cleanse"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Longevity"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.9,
+        "fiber_g": 3.0,
+        "protein_g": 1.0,
+        "fat_g": 0.2,
+        "sugars_g": 3.5,
+        "vitaminC_mg": 2.2,
+        "potassium_mg": 229
+      },
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "brinjal-striped",
+      "name": "Small Striped Brinjal (Varikathirikai / Gutti Vankaya)",
+      "score": 9.4,
+      "subtitle": "Firm purple-and-white striped tender brinjal, the gold standard for stuffed curries",
+      "category": "nightshades",
+      "botanicalName": "Solanum melongena 'Graffiti'",
+      "originClimate": "South India & Mediterranean",
+      "nutrients": [
+        {
+          "label": "Flavonoids: Dense",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 3.2g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 240mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/brinjal-striped.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Microbiome Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cholesterol Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 24,
+        "carbohydrates_g": 5.7,
+        "fiber_g": 3.2,
+        "protein_g": 1.1,
+        "fat_g": 0.18,
+        "sugars_g": 3.2,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 240
+      },
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
+      "id": "brinjal-green",
+      "name": "Green Brinjal (Pacha Kathirikai / Thai Green)",
+      "score": 9.1,
+      "subtitle": "Sweet, thin-skinned tender green brinjal essential for Vangi Bath & aromatic curries",
+      "category": "nightshades",
+      "botanicalName": "Solanum melongena 'Green Ball'",
+      "originClimate": "Karnataka, Andhra & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Solanine: Low",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 2.8g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 220mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/brinjal-green.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Cooling Digestion"
+        },
+        {
+          "id": "heart",
+          "name": "Electrolyte Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Metabolic Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 22,
+        "carbohydrates_g": 5.4,
+        "fiber_g": 2.8,
+        "protein_g": 0.95,
+        "fat_g": 0.15,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 4.2,
+        "potassium_mg": 220
+      },
+      "calories_kcal": 22,
+      "calories": 22
+    },
+    {
+      "id": "brinjal-long",
+      "name": "Asian Long Brinjal (Japanese Long Eggplant)",
+      "score": 9.0,
+      "subtitle": "Slender seedless purple brinjal with tender paper-thin skin, ideal for quick stir-fries",
+      "category": "nightshades",
+      "botanicalName": "Solanum melongena var. serpentinum",
+      "originClimate": "East & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Skin: Ultra-Thin",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Fiber: 2.5g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 215mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/brinjal-long.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Easy Digestion"
+        },
+        {
+          "id": "heart",
+          "name": "Blood Pressure Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Natural Hydration"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 24,
+        "carbohydrates_g": 5.6,
+        "fiber_g": 2.5,
+        "protein_g": 1.0,
+        "fat_g": 0.2,
+        "sugars_g": 3.1,
+        "vitaminC_mg": 2.8,
+        "potassium_mg": 215
+      },
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
+      "id": "brinjal-white",
+      "name": "White Eggplant (Ghost Eggplant / Kasi Kathirikai)",
+      "score": 9.3,
+      "subtitle": "Ivory-white heirloom eggplant with delicate velvety flesh and gentle, non-bitter sweetness",
+      "category": "nightshades",
+      "botanicalName": "Solanum melongena 'Dourga'",
+      "originClimate": "Mediterranean & India",
+      "nutrients": [
+        {
+          "label": "Acidity: Ultra-Low",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 2.9g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 230mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/brinjal-white.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Soothing Mucosa"
+        },
+        {
+          "id": "heart",
+          "name": "Fluid Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Gentle Nutrition"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 5.5,
+        "fiber_g": 2.9,
+        "protein_g": 1.0,
+        "fat_g": 0.16,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 3.5,
+        "potassium_mg": 230
+      },
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "black-carrot",
+      "name": "Black Carrot (Kaali Gajar / Purple Carrot)",
+      "score": 9.7,
+      "subtitle": "Anthocyanin-loaded deep purple winter carrot celebrated for fermented probiotic Kanji",
+      "category": "root-vegetables",
+      "botanicalName": "Daucus carota subsp. sativus var. atrorubens",
+      "originClimate": "Northern India & Central Asia",
+      "nutrients": [
+        {
+          "label": "Anthocyanins: 1750mg",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 3.2g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 320mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/black-carrot.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Super Antioxidant Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Probiotic Fermentation"
+        },
+        {
+          "id": "heart",
+          "name": "Arterial Integrity"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 41,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 3.2,
+        "protein_g": 1.0,
+        "fat_g": 0.2,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 7.0,
+        "potassium_mg": 320
+      },
+      "calories_kcal": 41,
+      "calories": 41
+    },
+    {
+      "id": "red-carrot",
+      "name": "Red Desi Carrot (Delhi Winter Carrot)",
+      "score": 9.5,
+      "subtitle": "Juicy sweet winter carrot rich in cardiovascular lycopene & natural sweetness for halwa",
+      "category": "root-vegetables",
+      "botanicalName": "Daucus carota 'Pusa Rudhira'",
+      "originClimate": "North India & Punjab Plains",
+      "nutrients": [
+        {
+          "label": "Lycopene: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Beta-Carotene: Rich",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.9g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/red-carrot.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Lycopene Heart Defense"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Vitality"
+        },
+        {
+          "id": "skin",
+          "name": "Provitamin Glow"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 10.1,
+        "fiber_g": 2.9,
+        "protein_g": 0.95,
+        "fat_g": 0.2,
+        "sugars_g": 5.5,
+        "vitaminC_mg": 6.5,
+        "potassium_mg": 328
+      },
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "golden-beetroot",
+      "name": "Golden Beetroot (Yellow Beet)",
+      "score": 9.4,
+      "subtitle": "Sunny golden-yellow sweet root rich in betaxanthins & dietary nitrates without staining",
+      "category": "root-vegetables",
+      "botanicalName": "Beta vulgaris 'Touchstone Gold'",
+      "originClimate": "Mediterranean & Europe",
+      "nutrients": [
+        {
+          "label": "Nitrates: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Betaxanthins: Rich",
+          "icon": "Sun"
+        },
+        {
+          "label": "Folate: 109mcg",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/vegetables/images/golden-beetroot.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Nitric Oxide Circulation"
+        },
+        {
+          "id": "digestion",
+          "name": "Liver & Bile Flow"
+        },
+        {
+          "id": "energy",
+          "name": "Athletic Stamina"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 2.8,
+        "protein_g": 1.6,
+        "fat_g": 0.17,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 4.9,
+        "potassium_mg": 325
+      },
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "red-radish",
+      "name": "Red Globe Radish",
+      "score": 9.2,
+      "subtitle": "Crisp peppery scarlet round radish packed with glucosinolates, sulfur & liver enzymes",
+      "category": "root-vegetables",
+      "botanicalName": "Raphanus sativus var. radicula",
+      "originClimate": "Temperate & Mediterranean",
+      "nutrients": [
+        {
+          "label": "Sulforaphane: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Vit C: 14.8mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 1.6g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/red-radish.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Liver Bile Stimulation"
+        },
+        {
+          "id": "immunity",
+          "name": "Sulfur Detoxification"
+        },
+        {
+          "id": "weight",
+          "name": "Ultra-Low Calorie"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 16,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 1.6,
+        "protein_g": 0.68,
+        "fat_g": 0.1,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 14.8,
+        "potassium_mg": 233
+      },
+      "calories_kcal": 16,
+      "calories": 16
+    },
+    {
+      "id": "purple-sweet-potato",
+      "name": "Purple Sweet Potato (Okinawan Sweet Potato)",
+      "score": 9.7,
+      "subtitle": "Vibrant violet-fleshed longevity superfood delivering intense brain-protective anthocyanins",
+      "category": "tubers",
+      "botanicalName": "Ipomoea batatas 'Okinawan'",
+      "originClimate": "East Asia & Pacific Blue Zones",
+      "nutrients": [
+        {
+          "label": "Anthocyanins: 150mg",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 3.3g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 475mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/purple-sweet-potato.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Blue-Zone Longevity"
+        },
+        {
+          "id": "heart",
+          "name": "Neuroprotective Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Prebiotic Fiber"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 86,
+        "carbohydrates_g": 20.1,
+        "fiber_g": 3.3,
+        "protein_g": 1.6,
+        "fat_g": 0.1,
+        "sugars_g": 4.2,
+        "vitaminC_mg": 2.4,
+        "potassium_mg": 475
+      },
+      "calories_kcal": 86,
+      "calories": 86
+    },
+    {
+      "id": "white-sweet-potato",
+      "name": "White Sweet Potato (Batata)",
+      "score": 9.1,
+      "subtitle": "Chestnut-flavored white-fleshed sweet tuber with low glycemic index & clean complex starch",
+      "category": "tubers",
+      "botanicalName": "Ipomoea batatas var. batata",
+      "originClimate": "Tropical Americas & South Asia",
+      "nutrients": [
+        {
+          "label": "Complex Starch: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 3.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 337mg",
+          "icon": "Shield"
+        }
+      ],
+      "image": "/vegetables/images/white-sweet-potato.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Clean Sustained Energy"
+        },
+        {
+          "id": "digestion",
+          "name": "Steady Digestion"
+        },
+        {
+          "id": "weight",
+          "name": "Low Glycemic Index"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 90,
+        "carbohydrates_g": 20.7,
+        "fiber_g": 3.0,
+        "protein_g": 2.0,
+        "fat_g": 0.15,
+        "sugars_g": 3.8,
+        "vitaminC_mg": 19.6,
+        "potassium_mg": 337
+      },
+      "calories_kcal": 90,
+      "calories": 90
+    },
+    {
+      "id": "purple-cauliflower",
+      "name": "Purple Cauliflower",
+      "score": 9.5,
+      "subtitle": "Stunning violet-curd cruciferous vegetable containing powerful anthocyanins & sulforaphane",
+      "category": "cruciferous-vegetables",
+      "botanicalName": "Brassica oleracea var. botrytis 'Graffiti'",
+      "originClimate": "Mediterranean & Europe",
+      "nutrients": [
+        {
+          "label": "Anthocyanins: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Vit C: 48.2mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Folate: 57mcg",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/vegetables/images/purple-cauliflower.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Phase-2 Liver Detox"
+        },
+        {
+          "id": "heart",
+          "name": "Vascular Elasticity"
+        },
+        {
+          "id": "skin",
+          "name": "Cellular UV Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.0,
+        "fiber_g": 2.0,
+        "protein_g": 1.9,
+        "fat_g": 0.28,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 48.2,
+        "potassium_mg": 299
+      },
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "orange-cauliflower",
+      "name": "Orange Cauliflower (Cheddar Cauliflower)",
+      "score": 9.4,
+      "subtitle": "Golden curd cauliflower providing 25 times more provitamin A beta-carotene than white heads",
+      "category": "cruciferous-vegetables",
+      "botanicalName": "Brassica oleracea var. botrytis 'Orange Bouquet'",
+      "originClimate": "Canada & Temperate Regions",
+      "nutrients": [
+        {
+          "label": "Beta-Carotene: 25x",
+          "icon": "Sun"
+        },
+        {
+          "label": "Vit C: 46mg",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 2.1g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/orange-cauliflower.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune & Eye Health"
+        },
+        {
+          "id": "skin",
+          "name": "Provitamin Dermal Glow"
+        },
+        {
+          "id": "digestion",
+          "name": "Sulforaphane Gut Barrier"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.1,
+        "fiber_g": 2.1,
+        "protein_g": 2.0,
+        "fat_g": 0.3,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 46.0,
+        "potassium_mg": 305
+      },
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "napa-cabbage",
+      "name": "Napa Cabbage (Chinese Cabbage)",
+      "score": 9.3,
+      "subtitle": "Tender crinkled sweet Asian cabbage, the traditional foundation of gut-healing probiotic kimchi",
+      "category": "cruciferous-vegetables",
+      "botanicalName": "Brassica rapa subsp. pekinensis",
+      "originClimate": "East Asia",
+      "nutrients": [
+        {
+          "label": "Vit K: 42.9mcg",
+          "icon": "Shield"
+        },
+        {
+          "label": "Vit C: 25.3mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Folate: 79mcg",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/vegetables/images/napa-cabbage.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Microbiome Probiotics"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Bone Matrix & Vit K"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": 3.2,
+        "fiber_g": 1.2,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "sugars_g": 1.4,
+        "vitaminC_mg": 25.3,
+        "potassium_mg": 252
+      },
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "cherry-tomato",
+      "name": "Cherry Tomatoes",
+      "score": 9.5,
+      "subtitle": "Sweet bite-sized cluster tomatoes bursting with concentrated lycopene, vitamin C & potassium",
+      "category": "nightshades",
+      "botanicalName": "Solanum lycopersicum var. cerasiforme",
+      "originClimate": "Central & South America",
+      "nutrients": [
+        {
+          "label": "Lycopene: Concentrated",
+          "icon": "Shield"
+        },
+        {
+          "label": "Vit C: 19.5mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Potassium: 237mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/cherry-tomato.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Arterial Lycopene Shield"
+        },
+        {
+          "id": "skin",
+          "name": "UV & Free Radical Defense"
+        },
+        {
+          "id": "immunity",
+          "name": "Vibrant Antioxidants"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 18,
+        "carbohydrates_g": 3.9,
+        "fiber_g": 1.2,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 2.6,
+        "vitaminC_mg": 19.5,
+        "potassium_mg": 237
+      },
+      "calories_kcal": 18,
+      "calories": 18
+    },
+    {
+      "id": "yellow-zucchini",
+      "name": "Yellow Zucchini (Golden Zucchini)",
+      "score": 9.2,
+      "subtitle": "Vibrant sunny-yellow summer squash packed with eye-protective lutein, zeaxanthin & hydration",
+      "category": "squash",
+      "botanicalName": "Cucurbita pepo var. cylindrical",
+      "originClimate": "Mediterranean & Americas",
+      "nutrients": [
+        {
+          "label": "Lutein: Rich",
+          "icon": "Sun"
+        },
+        {
+          "label": "Hydration: 94%",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 261mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/vegetables/images/yellow-zucchini.webp",
+      "benefits": [
+        {
+          "id": "eye",
+          "name": "Macular Lutein Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Hydrating Gentle Fiber"
+        },
+        {
+          "id": "weight",
+          "name": "Calorie-Free Satiety"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 17,
+        "carbohydrates_g": 3.1,
+        "fiber_g": 1.0,
+        "protein_g": 1.2,
+        "fat_g": 0.3,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 17.9,
+        "potassium_mg": 261
+      },
+      "calories_kcal": 17,
+      "calories": 17
+    },
+    {
+      "id": "purple-yam",
+      "name": "Purple Yam (Rasa Valli Kizhangu / Greater Yam)",
+      "score": 9.4,
+      "subtitle": "Traditional antioxidant-rich purple tuber packed with anthocyanins, dietary fiber & potassium",
+      "category": "root-tubers",
+      "botanicalName": "Dioscorea alata",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 118 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 4.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Anthocyanins",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/vegetables/images/purple-yam.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Health"
+        },
+        {
+          "id": "energy",
+          "name": "Sustained Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 118,
+        "carbohydrates_g": 27.9,
+        "fiber_g": 4.1,
+        "protein_g": 1.5,
+        "fat_g": 0.1,
+        "sugars_g": 0.5,
+        "potassium_mg": 816,
+        "vitaminC_mg": 12.1
+      },
+      "calories_kcal": 118,
+      "calories": 118
+    },
+    {
+      "id": "air-potato",
+      "name": "Air Potato (Vettrilai Valli Kizhangu)",
+      "score": 9.1,
+      "subtitle": "Ancient climbing yam producing aerial edible tubers with heart-shaped leaves and restorative minerals",
+      "category": "root-tubers",
+      "botanicalName": "Dioscorea bulbifera",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 105 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 3.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Bioactive Saponins",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "image": "/vegetables/images/air-potato.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "immunity",
+          "name": "Metabolic Vitality"
+        },
+        {
+          "id": "energy",
+          "name": "Sustained Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 105,
+        "carbohydrates_g": 24.2,
+        "fiber_g": 3.8,
+        "protein_g": 2.1,
+        "fat_g": 0.2,
+        "sugars_g": 0.6,
+        "potassium_mg": 580,
+        "vitaminC_mg": 10.5
+      },
+      "calories_kcal": 105,
+      "calories": 105
+    },
+    {
+      "id": "dosakaya",
+      "name": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari)",
+      "score": 8.9,
+      "subtitle": "Tangy, firm yellow-and-green striped cooking cucumber essential for traditional South Indian sambar & dal",
+      "category": "gourd-vegetables",
+      "botanicalName": "Cucumis sativus var.",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 16 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Water: 95%",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Hydration & Fiber",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/dosakaya.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Cooling"
+        },
+        {
+          "id": "weight",
+          "name": "Weight Management"
+        },
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 16,
+        "carbohydrates_g": 3.6,
+        "fiber_g": 1.2,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 1.7,
+        "potassium_mg": 147,
+        "vitaminC_mg": 6.2
+      },
+      "calories_kcal": 16,
+      "calories": 16
+    },
+    {
+      "id": "kani-vellari",
+      "name": "Golden Cucumber (Kani Vellari / Vishu Vellari)",
+      "score": 9.0,
+      "subtitle": "Auspicious golden-yellow round cucumber prized in traditional seasonal celebrations & cooling summer curries",
+      "category": "gourd-vegetables",
+      "botanicalName": "Cucumis melo var. conomon",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 18 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 8.5mg",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "Electrolytes",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/vegetables/images/kani-vellari.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Natural Coolant"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Hydration"
+        },
+        {
+          "id": "skin",
+          "name": "Skin Radiance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 18,
+        "carbohydrates_g": 3.9,
+        "fiber_g": 1.4,
+        "protein_g": 0.8,
+        "fat_g": 0.1,
+        "sugars_g": 1.9,
+        "potassium_mg": 172,
+        "vitaminC_mg": 8.5
+      },
+      "calories_kcal": 18,
+      "calories": 18
+    },
+    {
+      "id": "armenian-cucumber",
+      "name": "Armenian Cucumber (Kakri / Neela Vellarikai)",
+      "score": 8.8,
+      "subtitle": "Long, slender, ribbed pale green summer cucumber with ultra-crisp sweet flesh, thin edible skin & zero bitterness",
+      "category": "gourd-vegetables",
+      "botanicalName": "Cucumis melo var. flexuosus",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 15 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Water: 96%",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Ultra Crisp",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/vegetables/images/armenian-cucumber.webp",
+      "benefits": [
+        {
+          "id": "weight",
+          "name": "Weight Management"
+        },
+        {
+          "id": "digestion",
+          "name": "Summer Coolant"
+        },
+        {
+          "id": "skin",
+          "name": "Skin Hydration"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 15,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 1.1,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 1.6,
+        "potassium_mg": 153,
+        "vitaminC_mg": 7.2
+      },
+      "calories_kcal": 15,
+      "calories": 15
+    },
+    {
+      "id": "turkey-berry",
+      "name": "Turkey Berry (Sundaikai / Sundakkai)",
+      "score": 9.5,
+      "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+      "category": "solanaceous",
+      "botanicalName": "Solanum torvum",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 36 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Iron: 7.8mg",
+          "icon": "ShieldCheck"
+        },
+        {
+          "label": "Deworming Bitter",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/turkey-berry.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Intestinal Health"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "energy",
+          "name": "Hemoglobin Booster"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 36,
+        "carbohydrates_g": 7.1,
+        "fiber_g": 3.9,
+        "protein_g": 2.3,
+        "fat_g": 0.3,
+        "sugars_g": 1.2,
+        "potassium_mg": 290,
+        "vitaminC_mg": 14.5
+      },
+      "calories_kcal": 36,
+      "calories": 36
+    },
+    {
+      "id": "little-wild-gourd",
+      "name": "Little Wild Gourd (Athalakkai)",
+      "score": 9.6,
+      "subtitle": "Rare indigenous wild gourd from Tamil Nadu renowned for potent hypoglycemic charantin & metabolic control",
+      "category": "gourd-vegetables",
+      "botanicalName": "Momordica cymbalaria",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 22 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Charantin",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Fiber: 2.7g",
+          "icon": "Wheat"
+        }
+      ],
+      "image": "/vegetables/images/little-wild-gourd.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Glucose Balance"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Health"
+        },
+        {
+          "id": "digestion",
+          "name": "Liver Function"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 22,
+        "carbohydrates_g": 4.2,
+        "fiber_g": 2.7,
+        "protein_g": 1.8,
+        "fat_g": 0.2,
+        "sugars_g": 0.8,
+        "potassium_mg": 210,
+        "vitaminC_mg": 32.0
+      },
+      "calories_kcal": 22,
+      "calories": 22
+    },
+    {
+      "id": "sugarcane",
+      "name": "Fresh Sugarcane (Karumbu / Whole Stalk)",
+      "score": 8.7,
+      "subtitle": "Juicy, mineral-rich natural jointed cane stalk delivering instant alkaline hydration, organic potassium & festive joy",
+      "category": "stem-vegetables",
+      "botanicalName": "Saccharum officinarum",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 74 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Electrolytes",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Natural Iron",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "image": "/vegetables/images/sugarcane.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Instant Energy"
+        },
+        {
+          "id": "digestion",
+          "name": "Liver Health"
+        },
+        {
+          "id": "immunity",
+          "name": "Electrolyte Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw chewing stalk",
+        "calories_kcal": 74,
+        "carbohydrates_g": 18.2,
+        "fiber_g": 2.8,
+        "protein_g": 0.4,
+        "fat_g": 0.1,
+        "sugars_g": 15.1,
+        "potassium_mg": 125,
+        "vitaminC_mg": 3.8
+      },
+      "calories_kcal": 74,
+      "calories": 74
     }
   ]
 }

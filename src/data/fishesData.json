@@ -3,37 +3,37 @@
     {
       "id": "all",
       "name": "All Seafood",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/salmon.webp"
     },
     {
       "id": "Pelagic & Marine Fish",
       "name": "Pelagic & Marine Fish",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/salmon.webp"
     },
     {
       "id": "Freshwater & River Fish",
       "name": "Freshwater & River Fish",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/rohu.webp"
     },
     {
       "id": "Coastal & Regional Fish",
       "name": "Coastal & Regional Fish",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/hilsa.webp"
     },
     {
       "id": "Crustaceans",
       "name": "Crustaceans",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/crab.webp"
     },
     {
       "id": "Mollusks & Shellfish",
       "name": "Mollusks & Shellfish",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/scallop.webp"
     },
     {
       "id": "Roe & Caviar",
       "name": "Roe & Caviar",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80"
+      "image": "/fishes/images/fish-roe.webp"
     }
   ],
   "fishesList": [
@@ -47,7 +47,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.5k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/salmon.webp",
       "benefits": [
         "heart",
         "brain",
@@ -66,7 +66,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "tuna",
@@ -78,7 +80,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "17.2k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/tuna.webp",
       "benefits": [
         "heart",
         "brain",
@@ -97,7 +99,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "sardine",
@@ -109,7 +113,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.3k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/sardine.webp",
       "benefits": [
         "heart",
         "brain",
@@ -128,7 +132,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "anchovy",
@@ -140,7 +146,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.3k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/anchovy.webp",
       "benefits": [
         "heart",
         "brain",
@@ -159,7 +165,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mackerel",
@@ -171,7 +179,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.5k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/mackerel.webp",
       "benefits": [
         "heart",
         "brain",
@@ -190,7 +198,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "indian-mackerel",
@@ -202,7 +212,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.5k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/indian-mackerel.webp",
       "benefits": [
         "heart",
         "brain",
@@ -221,7 +231,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "pomfret",
@@ -233,7 +245,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/pomfret.webp",
       "benefits": [
         "heart",
         "brain",
@@ -252,7 +264,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "silver-pomfret",
@@ -264,7 +278,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.6k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/silver-pomfret.webp",
       "benefits": [
         "heart",
         "brain",
@@ -283,7 +297,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "black-pomfret",
@@ -295,7 +311,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.6k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/black-pomfret.webp",
       "benefits": [
         "heart",
         "brain",
@@ -314,7 +330,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "rohu",
@@ -326,7 +344,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.5k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/rohu.webp",
       "benefits": [
         "heart",
         "brain",
@@ -345,7 +363,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "catla",
@@ -357,7 +377,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.3k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/catla.webp",
       "benefits": [
         "heart",
         "brain",
@@ -376,7 +396,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mrigal",
@@ -388,7 +410,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.5k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/mrigal.webp",
       "benefits": [
         "heart",
         "brain",
@@ -407,7 +429,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "hilsa",
@@ -419,7 +443,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.8k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/hilsa.webp",
       "benefits": [
         "heart",
         "brain",
@@ -438,7 +462,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "pearl-spot",
@@ -450,7 +476,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/pearl-spot.webp",
       "benefits": [
         "heart",
         "brain",
@@ -469,7 +495,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "tilapia",
@@ -481,7 +509,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.0k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/tilapia.webp",
       "benefits": [
         "heart",
         "brain",
@@ -500,7 +528,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "asian-seabass",
@@ -512,7 +542,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.0k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/asian-seabass.webp",
       "benefits": [
         "heart",
         "brain",
@@ -531,7 +561,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "red-snapper",
@@ -543,7 +575,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "12.8k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/red-snapper.webp",
       "benefits": [
         "heart",
         "brain",
@@ -562,7 +594,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "grouper",
@@ -574,7 +608,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.8k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/grouper.webp",
       "benefits": [
         "heart",
         "brain",
@@ -593,7 +627,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "barramundi",
@@ -605,7 +641,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.0k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/barramundi.webp",
       "benefits": [
         "heart",
         "brain",
@@ -624,7 +660,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "cod",
@@ -636,7 +674,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.1k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/cod.webp",
       "benefits": [
         "heart",
         "brain",
@@ -655,7 +693,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "haddock",
@@ -667,7 +707,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.1k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/haddock.webp",
       "benefits": [
         "heart",
         "brain",
@@ -686,7 +726,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "hake",
@@ -698,7 +740,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.2k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/hake.webp",
       "benefits": [
         "heart",
         "brain",
@@ -717,7 +759,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "pollock",
@@ -729,7 +773,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "12.0k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/pollock.webp",
       "benefits": [
         "heart",
         "brain",
@@ -748,7 +792,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "trout",
@@ -760,7 +806,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.0k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/trout.webp",
       "benefits": [
         "heart",
         "brain",
@@ -779,7 +825,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "rainbow-trout",
@@ -791,7 +839,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "12.1k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/rainbow-trout.webp",
       "benefits": [
         "heart",
         "brain",
@@ -810,7 +858,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "carp",
@@ -822,7 +872,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "13.4k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/carp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -841,7 +891,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "common-carp",
@@ -853,7 +905,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.8k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/common-carp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -872,7 +924,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "grass-carp",
@@ -884,7 +938,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "12.7k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/grass-carp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -903,7 +957,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "milkfish",
@@ -915,7 +971,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.1k views",
-      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/milkfish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -934,7 +990,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mahi-mahi",
@@ -946,7 +1004,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "17.3k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/mahi-mahi.webp",
       "benefits": [
         "heart",
         "brain",
@@ -965,7 +1023,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "swordfish",
@@ -977,7 +1037,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/swordfish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -996,7 +1056,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "marlin",
@@ -1008,7 +1070,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "11.3k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/marlin.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1027,7 +1089,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "eel",
@@ -1039,7 +1103,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.5k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/eel.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1058,7 +1122,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "ribbonfish",
@@ -1070,7 +1136,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.2k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/ribbonfish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1089,7 +1155,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "indian-ribbonfish",
@@ -1101,7 +1169,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.7k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/indian-ribbonfish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1120,7 +1188,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "bombay-duck",
@@ -1132,7 +1202,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.0k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/bombay-duck.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1151,7 +1221,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "rawas",
@@ -1163,7 +1235,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "12.8k views",
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/rawas.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1182,7 +1254,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "bangda",
@@ -1194,7 +1268,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.1k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/bangda.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1213,7 +1287,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "vanjaram",
@@ -1225,7 +1301,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.2k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/vanjaram.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1244,7 +1320,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "king-fish",
@@ -1256,7 +1334,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.8k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/king-fish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1275,7 +1353,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "surmai",
@@ -1287,7 +1367,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "11.3k views",
-      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44a0eb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/surmai.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1306,7 +1386,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "kora-fish",
@@ -1318,7 +1400,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "16.7k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/kora-fish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1337,7 +1419,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "nethili",
@@ -1349,7 +1433,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "13.6k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/nethili.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1368,7 +1452,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mathi",
@@ -1380,7 +1466,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.3k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/mathi.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1399,7 +1485,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "parava-fish",
@@ -1411,7 +1499,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.4k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/parava-fish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1430,7 +1518,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "crab",
@@ -1442,7 +1532,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "12.3k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/crab.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1461,7 +1551,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "blue-crab",
@@ -1473,7 +1565,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "14.1k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/blue-crab.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1492,7 +1584,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mud-crab",
@@ -1504,7 +1598,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "10.0k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/mud-crab.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1523,7 +1617,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "king-crab",
@@ -1535,7 +1631,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "10.0k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/king-crab.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1554,7 +1650,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "lobster",
@@ -1566,7 +1664,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "15.0k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/lobster.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1585,7 +1683,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "rock-lobster",
@@ -1597,7 +1697,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "11.7k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/rock-lobster.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1616,7 +1716,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "prawn",
@@ -1628,7 +1730,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "15.3k views",
-      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/prawn.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1647,7 +1749,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "indian-white-shrimp",
@@ -1659,7 +1763,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "17.3k views",
-      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/indian-white-shrimp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1678,7 +1782,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "tiger-shrimp",
@@ -1690,7 +1796,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "14.4k views",
-      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/tiger-shrimp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1709,7 +1815,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "vannamei-shrimp",
@@ -1721,7 +1829,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "16.0k views",
-      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/vannamei-shrimp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1740,7 +1848,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "shrimp",
@@ -1752,7 +1862,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/shrimp.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1771,7 +1881,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "scallop",
@@ -1783,7 +1895,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "17.0k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/scallop.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1802,7 +1914,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "oyster",
@@ -1814,7 +1928,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "15.5k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/oyster.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1833,7 +1947,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mussel",
@@ -1845,7 +1961,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/mussel.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1864,7 +1980,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "clam",
@@ -1876,7 +1994,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "17.2k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/clam.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1895,7 +2013,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "squid",
@@ -1907,7 +2027,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "13.7k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/squid.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1926,7 +2046,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "cuttlefish",
@@ -1938,7 +2060,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "10.2k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/cuttlefish.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1957,7 +2079,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "octopus",
@@ -1969,7 +2093,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "14.0k views",
-      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/octopus.webp",
       "benefits": [
         "heart",
         "brain",
@@ -1988,7 +2112,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "fish-roe",
@@ -2000,7 +2126,7 @@
       "badge": "DHA Powerhouse",
       "badgeType": "organic",
       "views": "16.1k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/fish-roe.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2019,7 +2145,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "salmon-roe",
@@ -2031,7 +2159,7 @@
       "badge": "DHA Powerhouse",
       "badgeType": "organic",
       "views": "11.5k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/salmon-roe.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2050,7 +2178,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "tuna-roe",
@@ -2062,7 +2192,7 @@
       "badge": "DHA Powerhouse",
       "badgeType": "organic",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/tuna-roe.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2081,7 +2211,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "prawn-roe",
@@ -2093,7 +2225,7 @@
       "badge": "DHA Powerhouse",
       "badgeType": "organic",
       "views": "11.8k views",
-      "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/prawn-roe.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2112,7 +2244,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "crab-meat",
@@ -2124,7 +2258,7 @@
       "badge": "Zinc & Iodine",
       "badgeType": "organic",
       "views": "11.6k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/crab-meat.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2143,7 +2277,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "crab-roe",
@@ -2155,7 +2291,7 @@
       "badge": "DHA Powerhouse",
       "badgeType": "organic",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/crab-roe.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2174,7 +2310,9 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "snail",
@@ -2186,7 +2324,7 @@
       "badge": "Omega-3 Rich",
       "badgeType": "organic",
       "views": "12.7k views",
-      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=500&q=80",
+      "image": "/fishes/images/snail.webp",
       "benefits": [
         "heart",
         "brain",
@@ -2205,7 +2343,786 @@
           "label": "Vit D: Rich",
           "icon": "Sun"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
+    },
+    {
+      "id": "halibut",
+      "name": "Halibut",
+      "score": 9.6,
+      "subtitle": "King of flatfish delivering dense, sweet, snowy-white steaks rich in selenium and marine Omega-3s.",
+      "category": "Pelagic & Marine Fish",
+      "originClimate": "Cold Marine Waters",
+      "badge": "King of Flatfish",
+      "badgeType": "popular",
+      "views": "15.2k views",
+      "image": "/fishes/images/halibut.webp",
+      "benefits": [
+        "heart",
+        "muscle",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 23g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 111",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 111,
+      "calories": 111
+    },
+    {
+      "id": "sole",
+      "name": "Dover Sole",
+      "score": 9.3,
+      "subtitle": "Ultra-delicate, low-calorie white fish prized in haute cuisine for its tender butter-basting flake.",
+      "category": "Pelagic & Marine Fish",
+      "originClimate": "Temperate Coastal Waters",
+      "badge": "Delicate & Lean",
+      "badgeType": "organic",
+      "views": "11.8k views",
+      "image": "/fishes/images/sole.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 19g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 91",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 91,
+      "calories": 91
+    },
+    {
+      "id": "sea-bream",
+      "name": "Sea Bream",
+      "score": 9.4,
+      "subtitle": "Prized Mediterranean fish offering juicy, tender, white flaky flesh rich in healthy mono and polyunsaturated fats.",
+      "category": "Coastal & Regional Fish",
+      "originClimate": "Mediterranean & Coastal Waters",
+      "badge": "Mediterranean Pride",
+      "badgeType": "popular",
+      "views": "13.4k views",
+      "image": "/fishes/images/sea-bream.webp",
+      "benefits": [
+        "heart",
+        "muscle",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 125",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 125,
+      "calories": 125
+    },
+    {
+      "id": "branzino",
+      "name": "European Sea Bass (Branzino)",
+      "score": 9.5,
+      "subtitle": "World-famous silver-skinned culinary fish with mild, sweet, flaky white meat and anti-inflammatory Omega-3s.",
+      "category": "Pelagic & Marine Fish",
+      "originClimate": "Mediterranean & North Atlantic",
+      "badge": "Fine Dining Classic",
+      "badgeType": "top-rated",
+      "views": "16.1k views",
+      "image": "/fishes/images/branzino.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 124",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 124,
+      "calories": 124
+    },
+    {
+      "id": "herring",
+      "name": "Atlantic Herring",
+      "score": 9.7,
+      "subtitle": "Cold-water pelagic champion containing one of nature's highest concentrations of natural Omega-3s and Vitamin D.",
+      "category": "Pelagic & Marine Fish",
+      "originClimate": "Cold North Atlantic Waters",
+      "badge": "Omega-3 Powerhouse",
+      "badgeType": "essential",
+      "views": "17.9k views",
+      "image": "/fishes/images/herring.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 18g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Very High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 158",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 158,
+      "calories": 158
+    },
+    {
+      "id": "arctic-char",
+      "name": "Arctic Char",
+      "score": 9.5,
+      "subtitle": "Pristine glacial salmonid bridging the rich buttery complexity of wild salmon and rainbow trout.",
+      "category": "Freshwater & River Fish",
+      "originClimate": "Subarctic Cold Glacial Waters",
+      "badge": "Cold-Water Pure",
+      "badgeType": "top-rated",
+      "views": "12.7k views",
+      "image": "/fishes/images/arctic-char.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Very High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 154",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 154,
+      "calories": 154
+    },
+    {
+      "id": "murrel",
+      "name": "Murrel (Snakehead)",
+      "score": 9.6,
+      "subtitle": "Revered freshwater medicinal fish loaded with bioactive glycine, zinc and albumin for cellular wound repair.",
+      "category": "Freshwater & River Fish",
+      "originClimate": "Freshwater Rivers & Wetlands",
+      "badge": "Natural Healing Fish",
+      "badgeType": "essential",
+      "views": "18.3k views",
+      "image": "/fishes/images/murrel.webp",
+      "benefits": [
+        "muscle",
+        "immunity",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 22g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 110",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 110,
+      "calories": 110
+    },
+    {
+      "id": "ladyfish",
+      "name": "Ladyfish (Kane)",
+      "score": 9.4,
+      "subtitle": "Beloved coastal pride of Mangalore and Goa with slender silvery form and delicately sweet, tender white meat.",
+      "category": "Coastal & Regional Fish",
+      "originClimate": "Shallow Coastal Estuaries",
+      "badge": "Coastal Delicacy",
+      "badgeType": "popular",
+      "views": "14.9k views",
+      "image": "/fishes/images/ladyfish.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 95",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 95,
+      "calories": 95
+    },
+    {
+      "id": "barracuda",
+      "name": "Barracuda",
+      "score": 9.3,
+      "subtitle": "Firm, muscular predatory fish widely prized along tropical coasts for hearty steaks, tawa fries and curries.",
+      "category": "Coastal & Regional Fish",
+      "originClimate": "Warm Tropical Coastal Seas",
+      "badge": "Firm & Meaty",
+      "badgeType": "popular",
+      "views": "13.6k views",
+      "image": "/fishes/images/barracuda.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 22g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 105",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 105,
+      "calories": 105
+    },
+    {
+      "id": "trevally",
+      "name": "Trevally",
+      "score": 9.3,
+      "subtitle": "Meaty, firm-textured pelagic fish offering nutritious steak cuts high in phosphorus and lean amino acids.",
+      "category": "Coastal & Regional Fish",
+      "originClimate": "Indo-Pacific Coastal Reefs",
+      "badge": "Steak-Cut Protein",
+      "badgeType": "popular",
+      "views": "12.9k views",
+      "image": "/fishes/images/trevally.webp",
+      "benefits": [
+        "muscle",
+        "bone",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 23g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 112",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 112,
+      "calories": 112
+    },
+    {
+      "id": "basa",
+      "name": "Basa Fish",
+      "score": 9.1,
+      "subtitle": "Universally loved mild white fish fillet with boneless tenderness, low calories, and versatile culinary appeal.",
+      "category": "Freshwater & River Fish",
+      "originClimate": "Freshwater River Basins",
+      "badge": "Tender White Fillet",
+      "badgeType": "popular",
+      "views": "19.5k views",
+      "image": "/fishes/images/basa.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "weight"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 19g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 90",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 90,
+      "calories": 90
+    },
+    {
+      "id": "catfish",
+      "name": "Catfish (Singhi / Magur)",
+      "score": 9.4,
+      "subtitle": "Ancient therapeutic freshwater fish celebrated for rebuilding hemoglobin, red blood cells, and postpartum energy.",
+      "category": "Freshwater & River Fish",
+      "originClimate": "Freshwater Wetlands & Rivers",
+      "badge": "Iron & Vitality Restorer",
+      "badgeType": "essential",
+      "views": "16.8k views",
+      "image": "/fishes/images/catfish.webp",
+      "benefits": [
+        "blood",
+        "immunity",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 105",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 105,
+      "calories": 105
+    },
+    {
+      "id": "stingray",
+      "name": "Stingray (Skate)",
+      "score": 9.2,
+      "subtitle": "Cartilaginous coastal delicacy rich in natural collagen and chondroitin, traditionally favored for joint mobility.",
+      "category": "Coastal & Regional Fish",
+      "originClimate": "Warm Coastal Waters & Bays",
+      "badge": "Cartilage & Collagen",
+      "badgeType": "popular",
+      "views": "11.4k views",
+      "image": "/fishes/images/stingray.webp",
+      "benefits": [
+        "bone",
+        "joint",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 90",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 90,
+      "calories": 90
+    },
+    {
+      "id": "grey-mullet",
+      "name": "Grey Mullet",
+      "score": 9.3,
+      "subtitle": "Savory coastal estuarine fish known for succulent oily meat, rich flavor, and prized culinary roe pouches.",
+      "category": "Coastal & Regional Fish",
+      "originClimate": "Coastal Lagoons & Estuaries",
+      "badge": "Rich Coastal Flavor",
+      "badgeType": "popular",
+      "views": "13.1k views",
+      "image": "/fishes/images/grey-mullet.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 19g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 117",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 117,
+      "calories": 117
+    },
+    {
+      "id": "scampi",
+      "name": "Scampi (Giant Freshwater Prawn)",
+      "score": 9.5,
+      "subtitle": "Regal blue-clawed river prawn featuring enormous sweet succulent tail meat with lobster-like texture.",
+      "category": "Crustaceans",
+      "originClimate": "Freshwater Rivers & Estuaries",
+      "badge": "Sweet Lobster-Like Meat",
+      "badgeType": "top-rated",
+      "views": "17.4k views",
+      "image": "/fishes/images/scampi.webp",
+      "benefits": [
+        "muscle",
+        "immunity",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 106",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 106,
+      "calories": 106
+    },
+    {
+      "id": "crayfish",
+      "name": "Crayfish (Crawfish)",
+      "score": 9.2,
+      "subtitle": "Iconic freshwater miniature lobster celebrated in Louisiana boils, Scandinavian feasts, and rich French bisques.",
+      "category": "Crustaceans",
+      "originClimate": "Freshwater Streams & Bayous",
+      "badge": "Festive Crustacean",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/fishes/images/crayfish.webp",
+      "benefits": [
+        "muscle",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 17g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Moderate",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 82",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 82,
+      "calories": 82
+    },
+    {
+      "id": "abalone",
+      "name": "Abalone",
+      "score": 9.6,
+      "subtitle": "Precious marine gastropod mollusk with tender buttery umami flesh, regarded as an imperial symbol of longevity.",
+      "category": "Mollusks & Shellfish",
+      "originClimate": "Cold Coastal Rocky Reefs",
+      "badge": "Longevity Delicacy",
+      "badgeType": "top-rated",
+      "views": "15.7k views",
+      "image": "/fishes/images/abalone.webp",
+      "benefits": [
+        "immunity",
+        "joint",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 17g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 105",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 105,
+      "calories": 105
+    },
+    {
+      "id": "cockles",
+      "name": "Cockles (Blood Clams)",
+      "score": 9.3,
+      "subtitle": "Plump, savory bivalves containing authentic hemoglobin that delivers an exceptional concentration of dietary iron.",
+      "category": "Mollusks & Shellfish",
+      "originClimate": "Intertidal Mudflats & Estuaries",
+      "badge": "Heme Iron & Zinc",
+      "badgeType": "essential",
+      "views": "12.3k views",
+      "image": "/fishes/images/cockles.webp",
+      "benefits": [
+        "blood",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 14g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 79",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 79,
+      "calories": 79
+    },
+    {
+      "id": "caviar",
+      "name": "Black Caviar (Sturgeon Caviar)",
+      "score": 9.8,
+      "subtitle": "The world's most luxurious marine delicacy; glistening black pearls bursting with oceanic umami, choline and DHA.",
+      "category": "Roe & Caviar",
+      "originClimate": "Caspian & Black Sea Basins",
+      "badge": "Crown Jewel of Seafood",
+      "badgeType": "top-rated",
+      "views": "22.4k views",
+      "image": "/fishes/images/caviar.webp",
+      "benefits": [
+        "brain",
+        "heart",
+        "cellular"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 25g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Very High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 264",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 264,
+      "calories": 264
+    },
+    {
+      "id": "uni",
+      "name": "Sea Urchin (Uni)",
+      "score": 9.7,
+      "subtitle": "Golden custard-like marine delicacy offering sweet, creamy oceanic umami with rich zinc and essential fatty acids.",
+      "category": "Roe & Caviar",
+      "originClimate": "Cold Coastal Kelp Forests",
+      "badge": "Gourmet Umami Gold",
+      "badgeType": "top-rated",
+      "views": "18.6k views",
+      "image": "/fishes/images/uni.webp",
+      "benefits": [
+        "brain",
+        "immunity",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 14g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Very High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 120",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 120,
+      "calories": 120
+    },
+    {
+      "id": "tobiko",
+      "name": "Tobiko (Flying Fish Roe)",
+      "score": 9.4,
+      "subtitle": "Radiant, crunchy golden-orange roe beads delivering a signature popping bite and concentrated phospholipid nutrition.",
+      "category": "Roe & Caviar",
+      "originClimate": "Warm Tropical Ocean Currents",
+      "badge": "Crunchy Nutrient Beads",
+      "badgeType": "popular",
+      "views": "15.1k views",
+      "image": "/fishes/images/tobiko.webp",
+      "benefits": [
+        "brain",
+        "heart",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 22g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Very High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 140",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 140,
+      "calories": 140
+    },
+    {
+      "id": "bottarga",
+      "name": "Bottarga (Cured Mullet Roe)",
+      "score": 9.6,
+      "subtitle": "Sun-cured amber pouch of salted grey mullet roe, shaved like golden truffles over seafood and warm pastas.",
+      "category": "Roe & Caviar",
+      "originClimate": "Mediterranean & Coastal Lagoons",
+      "badge": "Artisanal Marine Gold",
+      "badgeType": "top-rated",
+      "views": "16.5k views",
+      "image": "/fishes/images/bottarga.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 35g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Omega-3: Very High",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Calories: 380",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 380,
+      "calories": 380
+    },
+    {
+      "id": "spiny-loach",
+      "name": "Spiny Loach Fish (Ayirai Meen / Common Loach)",
+      "score": 9.7,
+      "subtitle": "Prized freshwater riverbed fish celebrated in traditional Tamil fish curry for high calcium, phosphorus & deep stamina",
+      "category": "freshwater-fish",
+      "botanicalName": "Lepidocephalichthys thermalis",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 96 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 19.4g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Calcium: 280mg",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "image": "/fishes/images/spiny-loach.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        },
+        {
+          "id": "immunity",
+          "name": "Bone & Joint Density"
+        },
+        {
+          "id": "energy",
+          "name": "Muscle Stamina"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw whole fish",
+        "calories_kcal": 96,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 19.4,
+        "fat_g": 2.1,
+        "sugars_g": 0.0,
+        "potassium_mg": 320,
+        "vitaminC_mg": 0.0
+      },
+      "calories_kcal": 96,
+      "calories": 96
     }
   ]
 }

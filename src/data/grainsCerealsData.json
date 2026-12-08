@@ -3,22 +3,27 @@
     {
       "id": "all",
       "name": "All Grains & Cereals",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+      "image": "/grains-cereals/images/brown-rice.webp"
     },
     {
-      "id": "Rice & Flakes",
-      "name": "Rice & Flakes",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+      "id": "Complete Pseudocereals & Gluten-Free Grains",
+      "name": "Complete Pseudocereals & Gluten-Free Grains",
+      "image": "/grains-cereals/images/quinoa.webp"
     },
     {
-      "id": "Wheat & Flours",
-      "name": "Wheat & Flours",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+      "id": "Ancient Heritage Wheats",
+      "name": "Ancient Heritage Wheats",
+      "image": "/grains-cereals/images/emmer-wheat.webp"
     },
     {
-      "id": "Ancient Cereals",
-      "name": "Ancient Cereals",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+      "id": "Heirloom & Traditional Rices",
+      "name": "Heirloom & Traditional Rices",
+      "image": "/grains-cereals/images/black-rice.webp"
+    },
+    {
+      "id": "Wholesome Oats & Soluble Fiber Grains",
+      "name": "Wholesome Oats & Soluble Fiber Grains",
+      "image": "/grains-cereals/images/steel-cut-oats.webp"
     }
   ],
   "grainsCerealsList": [
@@ -27,13 +32,13 @@
       "name": "White Rice",
       "score": 8.9,
       "subtitle": "Milled rice is a widely consumed staple grain.",
-      "category": "Rice & Flakes",
+      "category": "Heirloom & Traditional Rices",
       "botanicalName": "Oryza sativa",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "13.3k views",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/white-rice.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -51,20 +56,22 @@
           "label": "Protein: 7.9g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 356,
+      "calories": 356
     },
     {
       "id": "brown-rice",
       "name": "Brown Rice",
       "score": 8.9,
       "subtitle": "Whole-grain rice retains more of the outer grain layers than milled white rice.",
-      "category": "Rice & Flakes",
+      "category": "Heirloom & Traditional Rices",
       "botanicalName": "Oryza sativa",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "16.5k views",
-      "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/brown-rice.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -82,20 +89,22 @@
           "label": "Protein: 9.2g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 354,
+      "calories": 354
     },
     {
       "id": "parboiled-rice",
       "name": "Parboiled Rice",
       "score": 9.1,
       "subtitle": "Rice partially processed in the husk before milling.",
-      "category": "Rice & Flakes",
+      "category": "Heirloom & Traditional Rices",
       "botanicalName": "Oryza sativa",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "14.2k views",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/parboiled-rice.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -113,20 +122,22 @@
           "label": "Protein: 7.8g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 352,
+      "calories": 352
     },
     {
       "id": "whole-wheat-flour",
       "name": "Whole Wheat Flour",
       "score": 9,
       "subtitle": "Whole wheat flour used for chapati, roti and other foods.",
-      "category": "Wheat & Flours",
+      "category": "Ancient Heritage Wheats",
       "botanicalName": "Triticum aestivum",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/whole-wheat-flour.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -144,20 +155,22 @@
           "label": "Protein: 13.7g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 340,
+      "calories": 340
     },
     {
       "id": "refined-wheat-flour",
       "name": "Refined Wheat Flour",
       "score": 9.6,
       "subtitle": "Finely milled refined wheat flour.",
-      "category": "Wheat & Flours",
+      "category": "Ancient Heritage Wheats",
       "botanicalName": "Triticum aestivum",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "10.3k views",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/refined-wheat-flour.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -175,20 +188,22 @@
           "label": "Protein: 10.3g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 364,
+      "calories": 364
     },
     {
       "id": "oats",
       "name": "Oats",
       "score": 9.1,
       "subtitle": "A whole-grain cereal commonly used for porridge and breakfast foods.",
-      "category": "Ancient Cereals",
+      "category": "Wholesome Oats & Soluble Fiber Grains",
       "botanicalName": "Avena sativa",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "11.5k views",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/oats.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -206,20 +221,22 @@
           "label": "Protein: 16.9g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 389,
+      "calories": 389
     },
     {
       "id": "barley",
       "name": "Barley",
       "score": 9.7,
       "subtitle": "A cereal grain used in soups, porridges and grain dishes.",
-      "category": "Ancient Cereals",
+      "category": "Wholesome Oats & Soluble Fiber Grains",
       "botanicalName": "Hordeum vulgare",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "11.2k views",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/barley.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -237,20 +254,22 @@
           "label": "Protein: 12.5g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 354,
+      "calories": 354
     },
     {
       "id": "maize",
       "name": "Maize",
       "score": 9.4,
       "subtitle": "A cereal grain used as whole kernels, flour and other forms.",
-      "category": "Ancient Cereals",
+      "category": "Complete Pseudocereals & Gluten-Free Grains",
       "botanicalName": "Zea mays",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "16.4k views",
-      "image": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/maize.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -268,20 +287,22 @@
           "label": "Protein: 9.4g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 365,
+      "calories": 365
     },
     {
       "id": "semolina-rava",
       "name": "Semolina",
       "score": 9.3,
       "subtitle": "Coarsely milled wheat semolina used in many Indian dishes.",
-      "category": "Wheat & Flours",
+      "category": "Ancient Heritage Wheats",
       "botanicalName": "Triticum durum",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "10.7k views",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/semolina-rava.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -299,20 +320,22 @@
           "label": "Protein: 12.7g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 360,
+      "calories": 360
     },
     {
       "id": "broken-wheat-dalia",
       "name": "Broken Wheat",
       "score": 9.5,
       "subtitle": "Cracked wheat used in porridges and savoury meals.",
-      "category": "Ancient Cereals",
+      "category": "Ancient Heritage Wheats",
       "botanicalName": "Triticum aestivum",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "13.6k views",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/broken-wheat-dalia.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -330,20 +353,22 @@
           "label": "Protein: 12.3g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 342,
+      "calories": 342
     },
     {
       "id": "poha",
       "name": "Flattened Rice",
       "score": 9.1,
       "subtitle": "Flattened rice that cooks quickly and is common in Indian breakfast dishes.",
-      "category": "Rice & Flakes",
+      "category": "Heirloom & Traditional Rices",
       "botanicalName": "Oryza sativa",
       "originClimate": "Cultivated & Prepared Globally",
       "badge": "Staple Grain",
       "badgeType": "popular",
       "views": "12.0k views",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/grains-cereals/images/poha.webp",
       "benefits": [
         "energy",
         "digestion"
@@ -361,7 +386,655 @@
           "label": "Protein: 7.4g",
           "icon": "Wheat"
         }
-      ]
+      ],
+      "calories_kcal": 346,
+      "calories": 346
+    },
+    {
+      "id": "quinoa",
+      "name": "Royal Tricolor Quinoa",
+      "score": 9.8,
+      "subtitle": "Ancient Andean pseudocereal revered as the 'mother grain', offering complete plant protein...",
+      "category": "Complete Pseudocereals & Gluten-Free Grains",
+      "botanicalName": "Chenopodium quinoa",
+      "originClimate": "Andean Highlands of Bolivia & Peru",
+      "badge": "Complete Protein",
+      "badgeType": "popular",
+      "views": "13.5k views",
+      "image": "/grains-cereals/images/quinoa.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 368 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 14.1g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Fiber: 7g",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 368,
+      "calories": 368
+    },
+    {
+      "id": "buckwheat",
+      "name": "Raw Buckwheat Groats",
+      "score": 9.6,
+      "subtitle": "Hearty, triangular pseudocereal related to rhubarb; naturally gluten-free and packed with ...",
+      "category": "Complete Pseudocereals & Gluten-Free Grains",
+      "botanicalName": "Fagopyrum esculentum",
+      "originClimate": "Inland Steppes of Central Asia & Eastern Europe",
+      "badge": "Rutin Bioflavonoid",
+      "badgeType": "popular",
+      "views": "15.1k views",
+      "image": "/grains-cereals/images/buckwheat.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 343 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Rutin: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 10g",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 343,
+      "calories": 343
+    },
+    {
+      "id": "amaranth-grain",
+      "name": "Popping Amaranth Grain",
+      "score": 9.7,
+      "subtitle": "Ancient micro-grain cherished by the Aztecs and in Ayurveda; contains twice the calcium of...",
+      "category": "Complete Pseudocereals & Gluten-Free Grains",
+      "botanicalName": "Amaranthus cruentus",
+      "originClimate": "Mesoamerican Highlands & Indian Subcontinent",
+      "badge": "Calcium & Lysine",
+      "badgeType": "popular",
+      "views": "15.0k views",
+      "image": "/grains-cereals/images/amaranth-grain.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calcium: 159mg",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Protein: 13.6g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Lysine Dense",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 371,
+      "calories": 371
+    },
+    {
+      "id": "teff-grain",
+      "name": "Whole Teff Grain",
+      "score": 9.7,
+      "subtitle": "The world's smallest whole grain, powering Ethiopian long-distance runners; loaded with no...",
+      "category": "Complete Pseudocereals & Gluten-Free Grains",
+      "botanicalName": "Eragrostis tef",
+      "originClimate": "Highland Plateaus of Ethiopia & Eritrea",
+      "badge": "High Iron Endurance",
+      "badgeType": "popular",
+      "views": "18.2k views",
+      "image": "/grains-cereals/images/teff-grain.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Iron: 7.6mg",
+          "icon": "Shield"
+        },
+        {
+          "label": "Protein: 13.3g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Resistant Starch",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 367,
+      "calories": 367
+    },
+    {
+      "id": "wild-rice",
+      "name": "Cultivated Wild Rice",
+      "score": 9.5,
+      "subtitle": "Botanically an aquatic marsh grass seed rather than true rice; features long, dark, glossy...",
+      "category": "Complete Pseudocereals & Gluten-Free Grains",
+      "botanicalName": "Zizania palustris",
+      "originClimate": "Freshwater Lakes & Shallow Rivers of North America",
+      "badge": "Aquatic Supergrain",
+      "badgeType": "popular",
+      "views": "19.1k views",
+      "image": "/grains-cereals/images/wild-rice.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 14.7g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Fat: 1.1g",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Anthocyanins",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 357,
+      "calories": 357
+    },
+    {
+      "id": "emmer-wheat",
+      "name": "Khapli Wheat (Emmer Farro)",
+      "score": 9.9,
+      "subtitle": "Sacred ancient hulled tetraploid wheat with a brittle rachis and low gluten index; renowne...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum dicoccum",
+      "originClimate": "Ancient Fertile Crescent & Deccan Plateau of India",
+      "badge": "Low Gluten Index",
+      "badgeType": "popular",
+      "views": "12.3k views",
+      "image": "/grains-cereals/images/emmer-wheat.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 42",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Protein: 14.5g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Fiber: 10.5g",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 340,
+      "calories": 340
+    },
+    {
+      "id": "einkorn-wheat",
+      "name": "Ancient Einkorn Wheat",
+      "score": 9.8,
+      "subtitle": "The oldest cultivated wheat known to humanity (over 10,000 years), possessing an intact 14...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum monococcum",
+      "originClimate": "Karacadag Mountains of Southeastern Anatolia",
+      "badge": "Oldest Diploid Grain",
+      "badgeType": "popular",
+      "views": "18.9k views",
+      "image": "/grains-cereals/images/einkorn-wheat.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 16.5g",
+          "icon": "Flame"
+        },
+        {
+          "label": "GI: 38",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Lutein Rich",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 357,
+      "calories": 357
+    },
+    {
+      "id": "spelt-grain",
+      "name": "Whole Spelt Berries",
+      "score": 9.5,
+      "subtitle": "Ancient hexaploid heritage grain celebrated since Roman times; enclosed in a tough protect...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum spelta",
+      "originClimate": "Central Europe & Southern Mediterranean",
+      "badge": "Water-Soluble Gluten",
+      "badgeType": "popular",
+      "views": "13.2k views",
+      "image": "/grains-cereals/images/spelt-grain.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 10.7g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Protein: 14.6g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Gentle Digestion",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 338,
+      "calories": 338
+    },
+    {
+      "id": "kamut-khorasan",
+      "name": "Kamut Khorasan Wheat",
+      "score": 9.6,
+      "subtitle": "Ancient giant grain twice the size of modern wheat berries, with a distinctive camel-hump ...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum turgidum",
+      "originClimate": "Mesopotamia & Khorasan Region of Central Asia",
+      "badge": "Selenium Powerhouse",
+      "badgeType": "popular",
+      "views": "13.6k views",
+      "image": "/grains-cereals/images/kamut-khorasan.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Selenium: 70% DV",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 11.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Protein: 14.7g",
+          "icon": "Flame"
+        }
+      ],
+      "calories_kcal": 337,
+      "calories": 337
+    },
+    {
+      "id": "farro",
+      "name": "Whole Farro Medio",
+      "score": 9.6,
+      "subtitle": "The foundational grain of ancient Roman legions, featuring plump, nutty kernels that maint...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum dicoccum",
+      "originClimate": "Mediterranean Basin & Tuscan Hills of Italy",
+      "badge": "Mediterranean Staple",
+      "badgeType": "popular",
+      "views": "11.5k views",
+      "image": "/grains-cereals/images/farro.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 10g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Protein: 14g",
+          "icon": "Flame"
+        },
+        {
+          "label": "B3 Niacin Rich",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 340,
+      "calories": 340
+    },
+    {
+      "id": "freekeh",
+      "name": "Roasted Green Wheat (Freekeh)",
+      "score": 9.8,
+      "subtitle": "Immature young durum wheat harvested while still green and moisture-rich, piled, dried, an...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum durum",
+      "originClimate": "Eastern Mediterranean & Levant",
+      "badge": "Prebiotic Smoky Grain",
+      "badgeType": "popular",
+      "views": "15.7k views",
+      "image": "/grains-cereals/images/freekeh.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 13g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "GI: 43",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Lutein & Zeaxanthin",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 352,
+      "calories": 352
+    },
+    {
+      "id": "bulgur-wheat",
+      "name": "Coarse Bulgur Wheat",
+      "score": 9.4,
+      "subtitle": "Ancient whole durum wheat grain that has been cleaned, parboiled, dried, and coarsely crac...",
+      "category": "Ancient Heritage Wheats",
+      "botanicalName": "Triticum durum",
+      "originClimate": "Middle East & Mediterranean Basin",
+      "badge": "Fiber Dense Quick Cook",
+      "badgeType": "popular",
+      "views": "16.3k views",
+      "image": "/grains-cereals/images/bulgur-wheat.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 12.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "GI: 46",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Manganese Rich",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 342,
+      "calories": 342
+    },
+    {
+      "id": "black-rice",
+      "name": "Forbidden Black Rice (Chak-Hao)",
+      "score": 9.9,
+      "subtitle": "Legendary heirloom whole grain rice once reserved exclusively for Chinese emperors; its de...",
+      "category": "Heirloom & Traditional Rices",
+      "botanicalName": "Oryza sativa",
+      "originClimate": "Manipur, Northeast India & East Asia",
+      "badge": "Anthocyanin Superfood",
+      "badgeType": "popular",
+      "views": "16.4k views",
+      "image": "/grains-cereals/images/black-rice.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 42",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Anthocyanins: Peak",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Protein: 8.5g",
+          "icon": "Flame"
+        }
+      ],
+      "calories_kcal": 356,
+      "calories": 356
+    },
+    {
+      "id": "red-rice",
+      "name": "Kerala Matta Red Rice",
+      "score": 9.6,
+      "subtitle": "Plump, reddish-gold heirloom rice parboiled with its nutritious red pericarp intact; deepl...",
+      "category": "Heirloom & Traditional Rices",
+      "botanicalName": "Oryza sativa",
+      "originClimate": "Palakkad Gap & Coastal Valleys of Kerala, India",
+      "badge": "Intact Red Pericarp",
+      "badgeType": "popular",
+      "views": "17.3k views",
+      "image": "/grains-cereals/images/red-rice.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 50",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Magnesium: Rich",
+          "icon": "Shield"
+        },
+        {
+          "label": "Fiber: 3.8g",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 360,
+      "calories": 360
+    },
+    {
+      "id": "bamboo-rice",
+      "name": "Ayurvedic Bamboo Rice",
+      "score": 9.7,
+      "subtitle": "Rare and sacred Ayurvedic grain harvested only when wild bamboo groves flower at the natur...",
+      "category": "Heirloom & Traditional Rices",
+      "botanicalName": "Bambusa arundinacea",
+      "originClimate": "Dense Wild Bamboo Jungles of Western Ghats, India",
+      "badge": "Ayurvedic Joint Restorative",
+      "badgeType": "popular",
+      "views": "18.5k views",
+      "image": "/grains-cereals/images/bamboo-rice.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 11.2g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Ayurvedic Vata",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Joint Support",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 348,
+      "calories": 348
+    },
+    {
+      "id": "kattuyanam-rice",
+      "name": "Traditional Kattuyanam Rice",
+      "score": 9.7,
+      "subtitle": "Towering ancient heritage red rice variety whose stalks grow so tall they can conceal an e...",
+      "category": "Heirloom & Traditional Rices",
+      "botanicalName": "Oryza sativa",
+      "originClimate": "Ancient Farmlands of Tamil Nadu, South India",
+      "badge": "Metabolic Shield",
+      "badgeType": "popular",
+      "views": "12.0k views",
+      "image": "/grains-cereals/images/kattuyanam-rice.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 45",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Metabolic Defense",
+          "icon": "Shield"
+        },
+        {
+          "label": "Antioxidant Red",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 355,
+      "calories": 355
+    },
+    {
+      "id": "steel-cut-oats",
+      "name": "Steel-Cut Pinhead Oats",
+      "score": 9.9,
+      "subtitle": "Whole oat groats that have been chopped into two or three pinhead-sized pieces using steel...",
+      "category": "Wholesome Oats & Soluble Fiber Grains",
+      "botanicalName": "Avena sativa",
+      "originClimate": "Temperate & Cool Maritime Climates of Ireland & Scotland",
+      "badge": "Lowest GI Oat",
+      "badgeType": "popular",
+      "views": "19.0k views",
+      "image": "/grains-cereals/images/steel-cut-oats.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 45",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Beta-Glucan: High",
+          "icon": "Heart"
+        },
+        {
+          "label": "Fiber: 10.6g",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 379,
+      "calories": 379
+    },
+    {
+      "id": "rolled-oats",
+      "name": "Old-Fashioned Rolled Oats",
+      "score": 9.8,
+      "subtitle": "Whole oat groats that are gently steamed to soften and then rolled into flat, wholesome fl...",
+      "category": "Wholesome Oats & Soluble Fiber Grains",
+      "botanicalName": "Avena sativa",
+      "originClimate": "Temperate Cereal Growing Belts Globally",
+      "badge": "Heart Health Beta-Glucan",
+      "badgeType": "popular",
+      "views": "12.9k views",
+      "image": "/grains-cereals/images/rolled-oats.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Beta-Glucan",
+          "icon": "Heart"
+        },
+        {
+          "label": "Protein: 13.2g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Fiber: 10.1g",
+          "icon": "Wheat"
+        }
+      ],
+      "calories_kcal": 379,
+      "calories": 379
+    },
+    {
+      "id": "hulled-barley",
+      "name": "Hulled Whole Barley (Pot Barley)",
+      "score": 9.9,
+      "subtitle": "The most nutritious and minimally processed form of barley, with only the inedible outer h...",
+      "category": "Wholesome Oats & Soluble Fiber Grains",
+      "botanicalName": "Hordeum vulgare",
+      "originClimate": "Fertile Crescent & Highland Steppes of Eurasia",
+      "badge": "Fiber Champion (17.3g)",
+      "badgeType": "popular",
+      "views": "11.5k views",
+      "image": "/grains-cereals/images/hulled-barley.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 17.3g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "GI: 28",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Butyrate Fuel",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 354,
+      "calories": 354
     }
   ]
 }

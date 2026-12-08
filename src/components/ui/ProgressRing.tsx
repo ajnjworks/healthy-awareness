@@ -19,7 +19,13 @@ export const ProgressRing: React.FC<ProgressRingProps> = ({
 }) => {
   const radius = (size - strokeWidth) / 2;
   const circumference = 2 * Math.PI * radius;
-  const strokeDashoffset = circumference - (percentage / 100) * circumference;
+  const parsedPct = typeof percentage === 'number'
+    ? percentage
+    : Number.parseFloat(String(percentage ?? 0));
+  const safePercentage = Number.isFinite(parsedPct)
+    ? Math.min(100, Math.max(0, parsedPct))
+    : 0;
+  const strokeDashoffset = circumference - (safePercentage / 100) * circumference;
 
   return (
     <div className="flex flex-col items-center group">
@@ -54,7 +60,7 @@ export const ProgressRing: React.FC<ProgressRingProps> = ({
             {amount}
           </span>
           <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-            {percentage}%
+            {safePercentage}%
           </span>
         </div>
       </div>

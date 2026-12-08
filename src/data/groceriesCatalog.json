@@ -20,14 +20,14 @@
       "category": "Grains",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Milled rice is a widely consumed staple grain.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 356,
+        "carbohydrates_g": 78.2,
+        "fiber_g": 1.5,
+        "protein_g": 7.9,
+        "fat_g": 0.6,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -39,8 +39,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/white-rice.webp",
-        "hero": "/images/white-rice-hero.webp"
+        "thumbnail": "/grains-cereals/images/white-rice.webp",
+        "hero": "/grains-cereals/images/white-rice.webp"
       },
       "seo": {
         "title": null,
@@ -48,7 +48,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/white-rice.webp"
     },
     {
       "id": "brown-rice",
@@ -57,14 +58,14 @@
       "category": "Grains",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Whole-grain rice retains more of the outer grain layers than milled white rice.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 354,
+        "carbohydrates_g": 74.8,
+        "fiber_g": 3.5,
+        "protein_g": 9.2,
+        "fat_g": 1.2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -76,8 +77,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/brown-rice.webp",
-        "hero": "/images/brown-rice-hero.webp"
+        "thumbnail": "/grains-cereals/images/brown-rice.webp",
+        "hero": "/grains-cereals/images/brown-rice.webp"
       },
       "seo": {
         "title": null,
@@ -85,7 +86,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/brown-rice.webp"
     },
     {
       "id": "red-rice",
@@ -94,14 +96,14 @@
       "category": "Grains",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Plump, reddish-gold heirloom rice parboiled with its nutritious red pericarp intact; deepl...",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 360,
+        "carbohydrates_g": 75.0,
+        "fiber_g": 3.2,
+        "protein_g": 8.5,
+        "fat_g": 1.5,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -113,8 +115,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/red-rice.webp",
-        "hero": "/images/red-rice-hero.webp"
+        "thumbnail": "/grains-cereals/images/red-rice.webp",
+        "hero": "/grains-cereals/images/red-rice.webp"
       },
       "seo": {
         "title": null,
@@ -122,7 +124,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/red-rice.webp"
     },
     {
       "id": "black-rice",
@@ -131,14 +134,14 @@
       "category": "Grains",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Legendary heirloom whole grain rice once reserved exclusively for Chinese emperors; its de...",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 356,
+        "carbohydrates_g": 73.0,
+        "fiber_g": 4.0,
+        "protein_g": 9.0,
+        "fat_g": 2.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -150,8 +153,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/black-rice.webp",
-        "hero": "/images/black-rice-hero.webp"
+        "thumbnail": "/grains-cereals/images/black-rice.webp",
+        "hero": "/grains-cereals/images/black-rice.webp"
       },
       "seo": {
         "title": null,
@@ -159,7 +162,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/black-rice.webp"
     },
     {
       "id": "basmati-rice",
@@ -168,27 +172,27 @@
       "category": "Grains",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Aged extra-long grain fragrant rice revered for its delicate floral aroma and fluffy non-sticky texture.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 356,
+        "carbohydrates_g": 78.0,
+        "protein_g": 8.5,
+        "fat_g": 0.6,
+        "fiber_g": 1.5
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Sustained Energy",
+        "Easy Digestion"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/basmati-rice.webp",
-        "hero": "/images/basmati-rice-hero.webp"
+        "thumbnail": "/groceries/images/basmati-rice.webp",
+        "hero": "/groceries/images/basmati-rice.webp"
       },
       "seo": {
         "title": null,
@@ -196,7 +200,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/basmati-rice.webp"
     },
     {
       "id": "parboiled-rice",
@@ -205,14 +210,14 @@
       "category": "Grains",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Rice partially processed in the husk before milling.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 352,
+        "carbohydrates_g": 76.0,
+        "fiber_g": 1.8,
+        "protein_g": 7.5,
+        "fat_g": 0.8,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -224,8 +229,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/parboiled-rice.webp",
-        "hero": "/images/parboiled-rice-hero.webp"
+        "thumbnail": "/grains-cereals/images/parboiled-rice.webp",
+        "hero": "/grains-cereals/images/parboiled-rice.webp"
       },
       "seo": {
         "title": null,
@@ -233,7 +238,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/parboiled-rice.webp"
     },
     {
       "id": "oats",
@@ -242,14 +248,14 @@
       "category": "Grains",
       "botanicalName": "Avena sativa",
       "commonNames": null,
-      "description": null,
+      "description": "A whole-grain cereal commonly used for porridge and breakfast foods.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 389,
+        "carbohydrates_g": 66.3,
+        "fiber_g": 10.6,
+        "protein_g": 16.9,
+        "fat_g": 6.9,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -261,8 +267,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/oats.webp",
-        "hero": "/images/oats-hero.webp"
+        "thumbnail": "/grains-cereals/images/oats.webp",
+        "hero": "/grains-cereals/images/oats.webp"
       },
       "seo": {
         "title": null,
@@ -270,7 +276,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/oats.webp"
     },
     {
       "id": "whole-wheat",
@@ -279,27 +286,27 @@
       "category": "Grains",
       "botanicalName": "Triticum aestivum",
       "commonNames": null,
-      "description": null,
+      "description": "Unrefined whole wheat kernels rich in bran fiber, germ nutrients, B vitamins, and trace minerals.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 340,
+        "carbohydrates_g": 72.0,
+        "protein_g": 13.2,
+        "fat_g": 2.5,
+        "fiber_g": 10.7
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Heart Health",
+        "High Fiber Digestion"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/whole-wheat.webp",
-        "hero": "/images/whole-wheat-hero.webp"
+        "thumbnail": "/groceries/images/whole-wheat.webp",
+        "hero": "/groceries/images/whole-wheat.webp"
       },
       "seo": {
         "title": null,
@@ -307,7 +314,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/whole-wheat.webp"
     },
     {
       "id": "barley",
@@ -316,14 +324,14 @@
       "category": "Grains",
       "botanicalName": "Hordeum vulgare",
       "commonNames": null,
-      "description": null,
+      "description": "A cereal grain used in soups, porridges and grain dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 354,
+        "carbohydrates_g": 73.5,
+        "fiber_g": 17.3,
+        "protein_g": 12.5,
+        "fat_g": 2.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -335,8 +343,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/barley.webp",
-        "hero": "/images/barley-hero.webp"
+        "thumbnail": "/grains-cereals/images/barley.webp",
+        "hero": "/grains-cereals/images/barley.webp"
       },
       "seo": {
         "title": null,
@@ -344,7 +352,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/barley.webp"
     },
     {
       "id": "pearl-millet",
@@ -353,14 +362,14 @@
       "category": "Millets",
       "botanicalName": "Cenchrus americanus",
       "commonNames": null,
-      "description": null,
+      "description": "A millet widely consumed in India.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 347,
+        "carbohydrates_g": 67.5,
+        "fiber_g": 11.5,
+        "protein_g": 11.0,
+        "fat_g": 5.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -372,8 +381,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pearl-millet.webp",
-        "hero": "/images/pearl-millet-hero.webp"
+        "thumbnail": "/millets/images/pearl-millet.webp",
+        "hero": "/millets/images/pearl-millet.webp"
       },
       "seo": {
         "title": null,
@@ -381,7 +390,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/pearl-millet.webp"
     },
     {
       "id": "finger-millet",
@@ -390,14 +400,14 @@
       "category": "Millets",
       "botanicalName": "Eleusine coracana",
       "commonNames": null,
-      "description": null,
+      "description": "A millet commonly used as flour, porridge and fermented foods.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 328,
+        "carbohydrates_g": 72.0,
+        "fiber_g": 11.2,
+        "protein_g": 7.3,
+        "fat_g": 1.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -409,8 +419,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/finger-millet.webp",
-        "hero": "/images/finger-millet-hero.webp"
+        "thumbnail": "/millets/images/finger-millet.webp",
+        "hero": "/millets/images/finger-millet.webp"
       },
       "seo": {
         "title": null,
@@ -418,7 +428,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/finger-millet.webp"
     },
     {
       "id": "foxtail-millet",
@@ -427,14 +438,14 @@
       "category": "Millets",
       "botanicalName": "Setaria italica",
       "commonNames": null,
-      "description": null,
+      "description": "Small millet used as a rice alternative and in traditional dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 351,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 6.7,
+        "protein_g": 12.3,
+        "fat_g": 4.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -446,8 +457,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/foxtail-millet.webp",
-        "hero": "/images/foxtail-millet-hero.webp"
+        "thumbnail": "/millets/images/foxtail-millet.webp",
+        "hero": "/millets/images/foxtail-millet.webp"
       },
       "seo": {
         "title": null,
@@ -455,7 +466,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/foxtail-millet.webp"
     },
     {
       "id": "little-millet",
@@ -464,14 +476,14 @@
       "category": "Millets",
       "botanicalName": "Panicum sumatrense",
       "commonNames": null,
-      "description": null,
+      "description": "Small millet commonly used as a rice alternative.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 329,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 7.7,
+        "protein_g": 10.1,
+        "fat_g": 4.7,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -483,8 +495,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/little-millet.webp",
-        "hero": "/images/little-millet-hero.webp"
+        "thumbnail": "/millets/images/little-millet.webp",
+        "hero": "/millets/images/little-millet.webp"
       },
       "seo": {
         "title": null,
@@ -492,7 +504,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/little-millet.webp"
     },
     {
       "id": "kodo-millet",
@@ -501,14 +514,14 @@
       "category": "Millets",
       "botanicalName": "Paspalum scrobiculatum",
       "commonNames": null,
-      "description": null,
+      "description": "Small millet used in traditional grain dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 353,
+        "carbohydrates_g": 66.6,
+        "fiber_g": 9.0,
+        "protein_g": 8.3,
+        "fat_g": 1.4,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -520,8 +533,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/kodo-millet.webp",
-        "hero": "/images/kodo-millet-hero.webp"
+        "thumbnail": "/millets/images/kodo-millet.webp",
+        "hero": "/millets/images/kodo-millet.webp"
       },
       "seo": {
         "title": null,
@@ -529,7 +542,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/kodo-millet.webp"
     },
     {
       "id": "proso-millet",
@@ -538,14 +552,14 @@
       "category": "Millets",
       "botanicalName": "Panicum miliaceum",
       "commonNames": null,
-      "description": null,
+      "description": "A small millet used as cooked grain or flour.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 378,
+        "carbohydrates_g": 70.4,
+        "fiber_g": 8.5,
+        "protein_g": 11.0,
+        "fat_g": 3.5,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -557,8 +571,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/proso-millet.webp",
-        "hero": "/images/proso-millet-hero.webp"
+        "thumbnail": "/millets/images/proso-millet.webp",
+        "hero": "/millets/images/proso-millet.webp"
       },
       "seo": {
         "title": null,
@@ -566,7 +580,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/proso-millet.webp"
     },
     {
       "id": "barnyard-millet",
@@ -575,14 +590,14 @@
       "category": "Millets",
       "botanicalName": "Echinochloa spp.",
       "commonNames": null,
-      "description": null,
+      "description": "Small millet commonly used in porridge and cooked grain dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 307,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 13.6,
+        "protein_g": 6.2,
+        "fat_g": 2.2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -594,8 +609,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/barnyard-millet.webp",
-        "hero": "/images/barnyard-millet-hero.webp"
+        "thumbnail": "/millets/images/barnyard-millet.webp",
+        "hero": "/millets/images/barnyard-millet.webp"
       },
       "seo": {
         "title": null,
@@ -603,7 +618,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/millets/images/barnyard-millet.webp"
     },
     {
       "id": "quinoa",
@@ -612,14 +628,14 @@
       "category": "Pseudocereals",
       "botanicalName": "Chenopodium quinoa",
       "commonNames": null,
-      "description": null,
+      "description": "Ancient Andean pseudocereal revered as the 'mother grain', offering complete plant protein...",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 368,
+        "carbohydrates_g": 64.2,
+        "fiber_g": 7.0,
+        "protein_g": 14.1,
+        "fat_g": 6.1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -631,8 +647,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/quinoa.webp",
-        "hero": "/images/quinoa-hero.webp"
+        "thumbnail": "/grains-cereals/images/quinoa.webp",
+        "hero": "/grains-cereals/images/quinoa.webp"
       },
       "seo": {
         "title": null,
@@ -640,7 +656,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/quinoa.webp"
     },
     {
       "id": "cornmeal",
@@ -649,27 +666,27 @@
       "category": "Grains",
       "botanicalName": "Zea mays",
       "commonNames": null,
-      "description": null,
+      "description": "Golden stone-ground maize meal packed with lutein, zeaxanthin, dietary fiber, and complex carbohydrates.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 362,
+        "carbohydrates_g": 77.0,
+        "protein_g": 8.1,
+        "fat_g": 3.6,
+        "fiber_g": 7.3
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Vision Support",
+        "Slow Energy Release"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cornmeal.webp",
-        "hero": "/images/cornmeal-hero.webp"
+        "thumbnail": "/groceries/images/cornmeal.webp",
+        "hero": "/groceries/images/cornmeal.webp"
       },
       "seo": {
         "title": null,
@@ -677,7 +694,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/cornmeal.webp"
     },
     {
       "id": "semolina",
@@ -686,27 +704,27 @@
       "category": "Wheat products",
       "botanicalName": "Triticum aestivum",
       "commonNames": null,
-      "description": null,
+      "description": "Purified coarse durum wheat middlings ideal for wholesome upma, halwa, and homemade durum pasta.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 360,
+        "carbohydrates_g": 73.0,
+        "protein_g": 12.7,
+        "fat_g": 1.1,
+        "fiber_g": 3.9
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Quick Recovery",
+        "Muscle Maintenance"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/semolina.webp",
-        "hero": "/images/semolina-hero.webp"
+        "thumbnail": "/groceries/images/semolina.webp",
+        "hero": "/groceries/images/semolina.webp"
       },
       "seo": {
         "title": null,
@@ -714,7 +732,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/semolina.webp"
     },
     {
       "id": "poha",
@@ -723,14 +742,14 @@
       "category": "Rice products",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Flattened rice that cooks quickly and is common in Indian breakfast dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 346,
+        "carbohydrates_g": 77.0,
+        "fiber_g": 2.8,
+        "protein_g": 6.6,
+        "fat_g": 1.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -742,8 +761,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/poha.webp",
-        "hero": "/images/poha-hero.webp"
+        "thumbnail": "/grains-cereals/images/poha.webp",
+        "hero": "/grains-cereals/images/poha.webp"
       },
       "seo": {
         "title": null,
@@ -751,7 +770,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/grains-cereals/images/poha.webp"
     },
     {
       "id": "toor-dal",
@@ -760,14 +780,14 @@
       "category": "Pulses",
       "botanicalName": "Cajanus cajan",
       "commonNames": null,
-      "description": null,
+      "description": "Split pigeon peas commonly used to make dal.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 335,
+        "carbohydrates_g": 62.8,
+        "fiber_g": 15.0,
+        "protein_g": 22.3,
+        "fat_g": 1.5,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -779,8 +799,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/toor-dal.webp",
-        "hero": "/images/toor-dal-hero.webp"
+        "thumbnail": "/pulses/images/toor-dal.webp",
+        "hero": "/pulses/images/toor-dal.webp"
       },
       "seo": {
         "title": null,
@@ -788,7 +808,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/toor-dal.webp"
     },
     {
       "id": "moong-dal",
@@ -797,14 +818,14 @@
       "category": "Pulses",
       "botanicalName": "Vigna radiata",
       "commonNames": null,
-      "description": null,
+      "description": "Split mung beans used in dals, soups and khichdi.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 347,
+        "carbohydrates_g": 62.6,
+        "fiber_g": 16.3,
+        "protein_g": 23.9,
+        "fat_g": 1.2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -816,8 +837,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/moong-dal.webp",
-        "hero": "/images/moong-dal-hero.webp"
+        "thumbnail": "/pulses/images/moong-dal.webp",
+        "hero": "/pulses/images/moong-dal.webp"
       },
       "seo": {
         "title": null,
@@ -825,7 +846,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/moong-dal.webp"
     },
     {
       "id": "urad-dal",
@@ -834,14 +856,14 @@
       "category": "Pulses",
       "botanicalName": "Vigna mungo",
       "commonNames": null,
-      "description": null,
+      "description": "Black gram used in dals and fermented foods.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 341,
+        "carbohydrates_g": 58.9,
+        "fiber_g": 18.3,
+        "protein_g": 24.0,
+        "fat_g": 1.4,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -853,8 +875,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/urad-dal.webp",
-        "hero": "/images/urad-dal-hero.webp"
+        "thumbnail": "/pulses/images/urad-dal.webp",
+        "hero": "/pulses/images/urad-dal.webp"
       },
       "seo": {
         "title": null,
@@ -862,7 +884,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/urad-dal.webp"
     },
     {
       "id": "masoor-dal",
@@ -871,14 +894,14 @@
       "category": "Pulses",
       "botanicalName": "Lens culinaris",
       "commonNames": null,
-      "description": null,
+      "description": "Lentils commonly used in soups and Indian dals.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 352,
+        "carbohydrates_g": 63.4,
+        "fiber_g": 10.7,
+        "protein_g": 24.6,
+        "fat_g": 1.1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -890,8 +913,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/masoor-dal.webp",
-        "hero": "/images/masoor-dal-hero.webp"
+        "thumbnail": "/pulses/images/masoor-dal.webp",
+        "hero": "/pulses/images/masoor-dal.webp"
       },
       "seo": {
         "title": null,
@@ -899,7 +922,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/masoor-dal.webp"
     },
     {
       "id": "chana-dal",
@@ -908,14 +932,14 @@
       "category": "Pulses",
       "botanicalName": "Cicer arietinum",
       "commonNames": null,
-      "description": null,
+      "description": "Split Bengal gram commonly used in dal and savoury dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 364,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 15.0,
+        "protein_g": 21.5,
+        "fat_g": 5.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -927,8 +951,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/chana-dal.webp",
-        "hero": "/images/chana-dal-hero.webp"
+        "thumbnail": "/pulses/images/chana-dal.webp",
+        "hero": "/pulses/images/chana-dal.webp"
       },
       "seo": {
         "title": null,
@@ -936,7 +960,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/chana-dal.webp"
     },
     {
       "id": "chickpeas",
@@ -945,14 +970,14 @@
       "category": "Legumes",
       "botanicalName": "Cicer arietinum",
       "commonNames": null,
-      "description": null,
+      "description": "Whole chickpeas used in curries, salads and hummus.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 378,
+        "carbohydrates_g": 63.0,
+        "fiber_g": 12.2,
+        "protein_g": 20.5,
+        "fat_g": 6.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -964,8 +989,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/chickpeas.webp",
-        "hero": "/images/chickpeas-hero.webp"
+        "thumbnail": "/pulses/images/chickpeas.webp",
+        "hero": "/pulses/images/chickpeas.webp"
       },
       "seo": {
         "title": null,
@@ -973,7 +998,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/chickpeas.webp"
     },
     {
       "id": "black-chickpeas",
@@ -982,27 +1008,28 @@
       "category": "Legumes",
       "botanicalName": "Cicer arietinum",
       "commonNames": null,
-      "description": null,
+      "description": "Heirloom brown chickpeas (Kala Chana) loaded with resistant starch, high plant protein, and bioavailable iron.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 360,
+        "carbohydrates_g": 61.0,
+        "protein_g": 20.5,
+        "fat_g": 5.3,
+        "fiber_g": 17.4
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Lean Muscle",
+        "Iron & Hemoglobin",
+        "Satiety"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/black-chickpeas.webp",
-        "hero": "/images/black-chickpeas-hero.webp"
+        "thumbnail": "/groceries/images/black-chickpeas.webp",
+        "hero": "/groceries/images/black-chickpeas.webp"
       },
       "seo": {
         "title": null,
@@ -1010,7 +1037,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/black-chickpeas.webp"
     },
     {
       "id": "rajma",
@@ -1019,14 +1047,14 @@
       "category": "Legumes",
       "botanicalName": "Phaseolus vulgaris",
       "commonNames": null,
-      "description": null,
+      "description": "Kidney beans commonly used in curries.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 333,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 24.9,
+        "protein_g": 23.6,
+        "fat_g": 0.8,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1038,8 +1066,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/rajma.webp",
-        "hero": "/images/rajma-hero.webp"
+        "thumbnail": "/pulses/images/rajma.webp",
+        "hero": "/pulses/images/rajma.webp"
       },
       "seo": {
         "title": null,
@@ -1047,7 +1075,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/rajma.webp"
     },
     {
       "id": "black-beans",
@@ -1056,14 +1085,14 @@
       "category": "Legumes",
       "botanicalName": "Phaseolus vulgaris",
       "commonNames": null,
-      "description": null,
+      "description": "Cornerstone of Latin American culinary longevity; rich in dark anthocyanin pigments, molyb...",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 341,
+        "carbohydrates_g": 62.4,
+        "fiber_g": 15.2,
+        "protein_g": 21.6,
+        "fat_g": 1.4,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1075,8 +1104,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/black-beans.webp",
-        "hero": "/images/black-beans-hero.webp"
+        "thumbnail": "/pulses/images/black-beans.webp",
+        "hero": "/pulses/images/black-beans.webp"
       },
       "seo": {
         "title": null,
@@ -1084,7 +1113,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/black-beans.webp"
     },
     {
       "id": "white-beans",
@@ -1093,27 +1123,27 @@
       "category": "Legumes",
       "botanicalName": "Phaseolus vulgaris",
       "commonNames": null,
-      "description": null,
+      "description": "Tender creamy navy and cannellini beans brimming with prebiotic soluble fiber, folate, and clean protein.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 337,
+        "carbohydrates_g": 60.0,
+        "protein_g": 22.3,
+        "fat_g": 1.5,
+        "fiber_g": 15.3
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Cholesterol Support",
+        "Gut Microbiome"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/white-beans.webp",
-        "hero": "/images/white-beans-hero.webp"
+        "thumbnail": "/groceries/images/white-beans.webp",
+        "hero": "/groceries/images/white-beans.webp"
       },
       "seo": {
         "title": null,
@@ -1121,7 +1151,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/white-beans.webp"
     },
     {
       "id": "soybeans",
@@ -1130,14 +1161,14 @@
       "category": "Legumes",
       "botanicalName": "Glycine max",
       "commonNames": null,
-      "description": null,
+      "description": "Protein-rich legume used whole or in soy foods.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 446,
+        "carbohydrates_g": 30.2,
+        "fiber_g": 9.3,
+        "protein_g": 36.5,
+        "fat_g": 19.9,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1149,8 +1180,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/soybeans.webp",
-        "hero": "/images/soybeans-hero.webp"
+        "thumbnail": "/pulses/images/soybeans.webp",
+        "hero": "/pulses/images/soybeans.webp"
       },
       "seo": {
         "title": null,
@@ -1158,7 +1189,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/soybeans.webp"
     },
     {
       "id": "wheat-flour",
@@ -1167,27 +1199,27 @@
       "category": "Flours",
       "botanicalName": "Triticum aestivum",
       "commonNames": null,
-      "description": null,
+      "description": "Stone-ground 100% whole grain chakki atta retaining the germ, endosperm, and fiber-rich wheat bran.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 340,
+        "carbohydrates_g": 72.0,
+        "protein_g": 12.0,
+        "fat_g": 1.9,
+        "fiber_g": 11.2
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Digestive Balance",
+        "Endurance Energy"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/wheat-flour.webp",
-        "hero": "/images/wheat-flour-hero.webp"
+        "thumbnail": "/groceries/images/wheat-flour.webp",
+        "hero": "/groceries/images/wheat-flour.webp"
       },
       "seo": {
         "title": null,
@@ -1195,7 +1227,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/wheat-flour.webp"
     },
     {
       "id": "maida",
@@ -1204,27 +1237,26 @@
       "category": "Flours",
       "botanicalName": "Triticum aestivum",
       "commonNames": null,
-      "description": null,
+      "description": "Refined wheat flour finely sifted from the inner endosperm, prized for smooth dough elasticity and texture.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 364,
+        "carbohydrates_g": 76.0,
+        "protein_g": 10.3,
+        "fat_g": 1.0,
+        "fiber_g": 2.7
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Fast Carb Energy"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/maida.webp",
-        "hero": "/images/maida-hero.webp"
+        "thumbnail": "/groceries/images/maida.webp",
+        "hero": "/groceries/images/maida.webp"
       },
       "seo": {
         "title": null,
@@ -1232,7 +1264,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/maida.webp"
     },
     {
       "id": "ragi-flour",
@@ -1241,27 +1274,27 @@
       "category": "Flours",
       "botanicalName": "Eleusine coracana",
       "commonNames": null,
-      "description": null,
+      "description": "Nutrient-powerhouse finger millet flour containing 344mg calcium per 100g, polyphenols, and slow-burning carbs.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 328,
+        "carbohydrates_g": 72.0,
+        "protein_g": 7.3,
+        "fat_g": 1.3,
+        "fiber_g": 11.5
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Dense Bone Calcium",
+        "Low Glycemic"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/ragi-flour.webp",
-        "hero": "/images/ragi-flour-hero.webp"
+        "thumbnail": "/groceries/images/ragi-flour.webp",
+        "hero": "/groceries/images/ragi-flour.webp"
       },
       "seo": {
         "title": null,
@@ -1269,7 +1302,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/ragi-flour.webp"
     },
     {
       "id": "besan",
@@ -1278,27 +1312,27 @@
       "category": "Flours",
       "botanicalName": "Cicer arietinum",
       "commonNames": null,
-      "description": null,
+      "description": "Nutty, golden gram flour stone-ground from split Bengal gram, naturally gluten-free and packed with protein.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 387,
+        "carbohydrates_g": 58.0,
+        "protein_g": 22.4,
+        "fat_g": 6.7,
+        "fiber_g": 10.8
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Plant Protein",
+        "Blood Sugar Balance"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/besan.webp",
-        "hero": "/images/besan-hero.webp"
+        "thumbnail": "/groceries/images/besan.webp",
+        "hero": "/groceries/images/besan.webp"
       },
       "seo": {
         "title": null,
@@ -1306,7 +1340,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/besan.webp"
     },
     {
       "id": "rice-flour",
@@ -1315,27 +1350,27 @@
       "category": "Flours",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Silky white flour milled from finely ground rice grains, ideal for crisp dosas, idiyappam, and gluten-free baking.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 366,
+        "carbohydrates_g": 80.0,
+        "protein_g": 6.0,
+        "fat_g": 1.4,
+        "fiber_g": 2.4
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Gentle on Stomach",
+        "Light Carb Energy"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/rice-flour.webp",
-        "hero": "/images/rice-flour-hero.webp"
+        "thumbnail": "/groceries/images/rice-flour.webp",
+        "hero": "/groceries/images/rice-flour.webp"
       },
       "seo": {
         "title": null,
@@ -1343,7 +1378,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/rice-flour.webp"
     },
     {
       "id": "oat-flour",
@@ -1352,27 +1388,27 @@
       "category": "Flours",
       "botanicalName": "Avena sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Wholesome oat flour milled from whole rolled groats, exceptionally rich in heart-healthy beta-glucan soluble fiber.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 389,
+        "carbohydrates_g": 66.0,
+        "protein_g": 16.9,
+        "fat_g": 6.9,
+        "fiber_g": 10.6
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Cholesterol Control",
+        "Long Lasting Fullness"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/oat-flour.webp",
-        "hero": "/images/oat-flour-hero.webp"
+        "thumbnail": "/groceries/images/oat-flour.webp",
+        "hero": "/groceries/images/oat-flour.webp"
       },
       "seo": {
         "title": null,
@@ -1380,7 +1416,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/oat-flour.webp"
     },
     {
       "id": "groundnut-oil",
@@ -1389,14 +1426,14 @@
       "category": "Cooking oils",
       "botanicalName": "Arachis hypogaea",
       "commonNames": null,
-      "description": null,
+      "description": "Vegetable oil pressed from peanuts.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1408,8 +1445,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/groundnut-oil.webp",
-        "hero": "/images/groundnut-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/groundnut-oil.webp",
+        "hero": "/cooking-oils/images/groundnut-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1417,7 +1454,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/groundnut-oil.webp"
     },
     {
       "id": "sunflower-oil",
@@ -1426,14 +1464,14 @@
       "category": "Cooking oils",
       "botanicalName": "Helianthus annuus",
       "commonNames": null,
-      "description": null,
+      "description": "Vegetable oil commonly used for cooking.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1445,8 +1483,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/sunflower-oil.webp",
-        "hero": "/images/sunflower-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/sunflower-oil.webp",
+        "hero": "/cooking-oils/images/sunflower-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1454,7 +1492,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/sunflower-oil.webp"
     },
     {
       "id": "mustard-oil",
@@ -1463,14 +1502,14 @@
       "category": "Cooking oils",
       "botanicalName": "Brassica juncea",
       "commonNames": null,
-      "description": null,
+      "description": "Pungent vegetable oil used in Indian cooking.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1482,8 +1521,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/mustard-oil.webp",
-        "hero": "/images/mustard-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/mustard-oil.webp",
+        "hero": "/cooking-oils/images/mustard-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1491,7 +1530,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/mustard-oil.webp"
     },
     {
       "id": "sesame-oil",
@@ -1500,14 +1540,14 @@
       "category": "Cooking oils",
       "botanicalName": "Sesamum indicum",
       "commonNames": null,
-      "description": null,
+      "description": "Oil made from sesame seeds; common in South Indian cooking.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1519,8 +1559,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/sesame-oil.webp",
-        "hero": "/images/sesame-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/sesame-oil.webp",
+        "hero": "/cooking-oils/images/sesame-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1528,7 +1568,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/sesame-oil.webp"
     },
     {
       "id": "coconut-oil",
@@ -1537,14 +1578,14 @@
       "category": "Cooking oils",
       "botanicalName": "Cocos nucifera",
       "commonNames": null,
-      "description": null,
+      "description": "Oil extracted from coconut.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 892,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1556,8 +1597,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/coconut-oil.webp",
-        "hero": "/images/coconut-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/coconut-oil.webp",
+        "hero": "/cooking-oils/images/coconut-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1565,7 +1606,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/coconut-oil.webp"
     },
     {
       "id": "rice-bran-oil",
@@ -1574,14 +1616,14 @@
       "category": "Cooking oils",
       "botanicalName": "Oryza sativa",
       "commonNames": null,
-      "description": null,
+      "description": "Rich in gamma-oryzanol, tocotrienols, and plant squalene that naturally optimize cholesterol profiles.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1593,8 +1635,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/rice-bran-oil.webp",
-        "hero": "/images/rice-bran-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/rice-bran-oil.webp",
+        "hero": "/cooking-oils/images/rice-bran-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1602,7 +1644,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/rice-bran-oil.webp"
     },
     {
       "id": "olive-oil",
@@ -1611,14 +1654,14 @@
       "category": "Cooking oils",
       "botanicalName": "Olea europaea",
       "commonNames": null,
-      "description": null,
+      "description": "Oil obtained from olives; extra virgin oil is minimally refined.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1630,8 +1673,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/olive-oil.webp",
-        "hero": "/images/olive-oil-hero.webp"
+        "thumbnail": "/cooking-oils/images/olive-oil.webp",
+        "hero": "/cooking-oils/images/olive-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1639,7 +1682,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/olive-oil.webp"
     },
     {
       "id": "canola-oil",
@@ -1648,27 +1692,26 @@
       "category": "Cooking oils",
       "botanicalName": "Brassica napus",
       "commonNames": null,
-      "description": null,
+      "description": "Low-erucic acid rapeseed oil rich in monounsaturated oleic acid and an optimal 2:1 omega-6 to omega-3 ratio.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Cardiovascular Vitality"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/canola-oil.webp",
-        "hero": "/images/canola-oil-hero.webp"
+        "thumbnail": "/groceries/images/canola-oil.webp",
+        "hero": "/groceries/images/canola-oil.webp"
       },
       "seo": {
         "title": null,
@@ -1676,7 +1719,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/canola-oil.webp"
     },
     {
       "id": "ghee",
@@ -1685,27 +1729,27 @@
       "category": "Dairy fats",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Artisanal clarified butter fat simmered to perfection, loaded with butyrate, fat-soluble vitamins, and high smoke point.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 900,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Gut Lining & Butyrate",
+        "Fat-Soluble Vitamins"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/ghee.webp",
-        "hero": "/images/ghee-hero.webp"
+        "thumbnail": "/groceries/images/ghee.webp",
+        "hero": "/groceries/images/ghee.webp"
       },
       "seo": {
         "title": null,
@@ -1713,7 +1757,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/ghee.webp"
     },
     {
       "id": "butter",
@@ -1722,14 +1767,14 @@
       "category": "Dairy fats",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Classic creamery butter churned from fresh cream with a pinch of salt for baking, spreading, and pan-roasting.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.1,
+        "fiber_g": 0.0,
+        "protein_g": 0.9,
+        "fat_g": 81.1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1741,8 +1786,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/butter.webp",
-        "hero": "/images/butter-hero.webp"
+        "thumbnail": "/dairy/images/butter.webp",
+        "hero": "/dairy/images/butter.webp"
       },
       "seo": {
         "title": null,
@@ -1750,7 +1795,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/dairy/images/butter.webp"
     },
     {
       "id": "white-sugar",
@@ -1759,14 +1805,14 @@
       "category": "Sweeteners",
       "botanicalName": "Saccharum officinarum",
       "commonNames": null,
-      "description": null,
+      "description": "Refined sucrose used as a sweetener.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 387,
+        "carbohydrates_g": 100.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1778,8 +1824,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/white-sugar.webp",
-        "hero": "/images/white-sugar-hero.webp"
+        "thumbnail": "/sweeteners/images/white-sugar.webp",
+        "hero": "/sweeteners/images/white-sugar.webp"
       },
       "seo": {
         "title": null,
@@ -1787,7 +1833,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/white-sugar.webp"
     },
     {
       "id": "jaggery",
@@ -1796,14 +1843,14 @@
       "category": "Sweeteners",
       "botanicalName": "Saccharum officinarum",
       "commonNames": null,
-      "description": null,
+      "description": "Traditional concentrated cane or palm sweetener.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 383,
+        "carbohydrates_g": 95.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.4,
+        "fat_g": 0.1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1815,8 +1862,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/jaggery.webp",
-        "hero": "/images/jaggery-hero.webp"
+        "thumbnail": "/sweeteners/images/jaggery.webp",
+        "hero": "/sweeteners/images/jaggery.webp"
       },
       "seo": {
         "title": null,
@@ -1824,7 +1871,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/jaggery.webp"
     },
     {
       "id": "coconut-sugar",
@@ -1833,14 +1881,14 @@
       "category": "Sweeteners",
       "botanicalName": "Cocos nucifera",
       "commonNames": null,
-      "description": null,
+      "description": "Sugar made from coconut palm sap.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 375,
+        "carbohydrates_g": 93.4,
+        "fiber_g": 1.9,
+        "protein_g": 1.1,
+        "fat_g": 0.4,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1852,8 +1900,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/coconut-sugar.webp",
-        "hero": "/images/coconut-sugar-hero.webp"
+        "thumbnail": "/sweeteners/images/coconut-sugar.webp",
+        "hero": "/sweeteners/images/coconut-sugar.webp"
       },
       "seo": {
         "title": null,
@@ -1861,7 +1909,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/coconut-sugar.webp"
     },
     {
       "id": "honey",
@@ -1870,14 +1919,14 @@
       "category": "Sweeteners",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Sweet substance produced by bees from floral nectar.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 304,
+        "carbohydrates_g": 82.4,
+        "fiber_g": 0.2,
+        "protein_g": 0.3,
+        "fat_g": 0.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1889,8 +1938,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/honey.webp",
-        "hero": "/images/honey-hero.webp"
+        "thumbnail": "/sweeteners/images/honey.webp",
+        "hero": "/sweeteners/images/honey.webp"
       },
       "seo": {
         "title": null,
@@ -1898,7 +1947,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/sweeteners/images/honey.webp"
     },
     {
       "id": "rock-salt",
@@ -1907,27 +1957,27 @@
       "category": "Salt",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Raw, unrefined pink mineral halite crystal containing 84 trace minerals and gentle alkaline cellular hydration.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Electrolyte Balance",
+        "Digestive Fire"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/rock-salt.webp",
-        "hero": "/images/rock-salt-hero.webp"
+        "thumbnail": "/groceries/images/rock-salt.webp",
+        "hero": "/groceries/images/rock-salt.webp"
       },
       "seo": {
         "title": null,
@@ -1935,7 +1985,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/rock-salt.webp"
     },
     {
       "id": "sea-salt",
@@ -1944,27 +1995,26 @@
       "category": "Salt",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Clean solar-evaporated oceanic salt harvested naturally, retaining vital magnesium, potassium, and calcium trace ions.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Mineral Hydration"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/sea-salt.webp",
-        "hero": "/images/sea-salt-hero.webp"
+        "thumbnail": "/groceries/images/sea-salt.webp",
+        "hero": "/groceries/images/sea-salt.webp"
       },
       "seo": {
         "title": null,
@@ -1972,7 +2022,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/sea-salt.webp"
     },
     {
       "id": "iodized-salt",
@@ -1981,27 +2032,26 @@
       "category": "Salt",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Purified vacuum-evaporated table salt fortified with essential potassium iodate for optimal thyroid metabolism.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Thyroid Hormone Synthesis"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/iodized-salt.webp",
-        "hero": "/images/iodized-salt-hero.webp"
+        "thumbnail": "/groceries/images/iodized-salt.webp",
+        "hero": "/groceries/images/iodized-salt.webp"
       },
       "seo": {
         "title": null,
@@ -2009,7 +2059,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/iodized-salt.webp"
     },
     {
       "id": "turmeric",
@@ -2018,14 +2069,14 @@
       "category": "Spices",
       "botanicalName": "Curcuma longa",
       "commonNames": null,
-      "description": null,
+      "description": "A rhizome used fresh or dried as a spice.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 312,
+        "carbohydrates_g": 65.0,
+        "fiber_g": 22.7,
+        "protein_g": 7.8,
+        "fat_g": 9.9,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2037,8 +2088,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/turmeric.webp",
-        "hero": "/images/turmeric-hero.webp"
+        "thumbnail": "/spices/images/turmeric.webp",
+        "hero": "/spices/images/turmeric.webp"
       },
       "seo": {
         "title": null,
@@ -2046,7 +2097,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/turmeric.webp"
     },
     {
       "id": "black-pepper",
@@ -2055,14 +2107,14 @@
       "category": "Spices",
       "botanicalName": "Piper nigrum",
       "commonNames": null,
-      "description": null,
+      "description": "Dried peppercorn used whole or ground.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 251,
+        "carbohydrates_g": 64.0,
+        "fiber_g": 25.3,
+        "protein_g": 10.4,
+        "fat_g": 3.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2074,8 +2126,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/black-pepper.webp",
-        "hero": "/images/black-pepper-hero.webp"
+        "thumbnail": "/spices/images/black-pepper.webp",
+        "hero": "/spices/images/black-pepper.webp"
       },
       "seo": {
         "title": null,
@@ -2083,7 +2135,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/black-pepper.webp"
     },
     {
       "id": "cumin",
@@ -2092,14 +2145,14 @@
       "category": "Spices",
       "botanicalName": "Cuminum cyminum",
       "commonNames": null,
-      "description": null,
+      "description": "Aromatic seed used whole or ground.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 375,
+        "carbohydrates_g": 44.2,
+        "fiber_g": 10.5,
+        "protein_g": 17.8,
+        "fat_g": 22.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2111,8 +2164,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cumin.webp",
-        "hero": "/images/cumin-hero.webp"
+        "thumbnail": "/spices/images/cumin.webp",
+        "hero": "/spices/images/cumin.webp"
       },
       "seo": {
         "title": null,
@@ -2120,7 +2173,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/cumin.webp"
     },
     {
       "id": "coriander-seeds",
@@ -2129,14 +2183,14 @@
       "category": "Spices",
       "botanicalName": "Coriandrum sativum",
       "commonNames": null,
-      "description": null,
+      "description": "Dried seeds of the coriander plant.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 298,
+        "carbohydrates_g": 55.0,
+        "fiber_g": 41.9,
+        "protein_g": 12.4,
+        "fat_g": 17.8,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2148,8 +2202,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/coriander-seeds.webp",
-        "hero": "/images/coriander-seeds-hero.webp"
+        "thumbnail": "/spices/images/coriander-seeds.webp",
+        "hero": "/spices/images/coriander-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -2157,7 +2211,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/coriander-seeds.webp"
     },
     {
       "id": "cinnamon",
@@ -2166,14 +2221,14 @@
       "category": "Spices",
       "botanicalName": "Cinnamomum spp.",
       "commonNames": null,
-      "description": null,
+      "description": "Aromatic bark used in sweet and savoury dishes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 247,
+        "carbohydrates_g": 80.6,
+        "fiber_g": 53.1,
+        "protein_g": 4.0,
+        "fat_g": 1.2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2185,8 +2240,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cinnamon.webp",
-        "hero": "/images/cinnamon-hero.webp"
+        "thumbnail": "/spices/images/cinnamon.webp",
+        "hero": "/spices/images/cinnamon.webp"
       },
       "seo": {
         "title": null,
@@ -2194,7 +2249,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/cinnamon.webp"
     },
     {
       "id": "cardamom",
@@ -2203,27 +2259,27 @@
       "category": "Spices",
       "botanicalName": "Elettaria cardamomum",
       "commonNames": null,
-      "description": null,
+      "description": "Queen of Spices; emerald pods packed with cineole, terpinyl acetate, and mood-lifting carminative essential oils.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 311,
+        "carbohydrates_g": 68.0,
+        "protein_g": 10.8,
+        "fat_g": 6.7,
+        "fiber_g": 28.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Digestive Soothing",
+        "Oral Freshness"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cardamom.webp",
-        "hero": "/images/cardamom-hero.webp"
+        "thumbnail": "/groceries/images/cardamom.webp",
+        "hero": "/groceries/images/cardamom.webp"
       },
       "seo": {
         "title": null,
@@ -2231,7 +2287,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/cardamom.webp"
     },
     {
       "id": "cloves",
@@ -2240,14 +2297,14 @@
       "category": "Spices",
       "botanicalName": "Syzygium aromaticum",
       "commonNames": null,
-      "description": null,
+      "description": "Dried aromatic flower buds containing an extraordinarily high concentration of eugenol and antioxidant polyphenols.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 274,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 33.9,
+        "protein_g": 6.0,
+        "fat_g": 13.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2259,8 +2316,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cloves.webp",
-        "hero": "/images/cloves-hero.webp"
+        "thumbnail": "/spices/images/cloves.webp",
+        "hero": "/spices/images/cloves.webp"
       },
       "seo": {
         "title": null,
@@ -2268,7 +2325,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/cloves.webp"
     },
     {
       "id": "fenugreek-seeds",
@@ -2277,14 +2335,14 @@
       "category": "Spices",
       "botanicalName": "Trigonella foenum-graecum",
       "commonNames": null,
-      "description": null,
+      "description": "Golden amber rhombic seeds with a pleasant bitter-sweet maple note, renowned for glycemic and metabolic support.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 323,
+        "carbohydrates_g": 58.4,
+        "fiber_g": 24.6,
+        "protein_g": 23.0,
+        "fat_g": 6.4,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2296,8 +2354,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/fenugreek-seeds.webp",
-        "hero": "/images/fenugreek-seeds-hero.webp"
+        "thumbnail": "/spices/images/fenugreek-seeds.webp",
+        "hero": "/spices/images/fenugreek-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -2305,7 +2363,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/fenugreek-seeds.webp"
     },
     {
       "id": "mustard-seeds",
@@ -2314,14 +2373,14 @@
       "category": "Spices",
       "botanicalName": "Brassica spp.",
       "commonNames": null,
-      "description": null,
+      "description": "Small pungent round seeds that crackle in hot oil to release distinctive nutty, brassica aromatics and isothiocyanates.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 508,
+        "carbohydrates_g": 28.1,
+        "fiber_g": 12.2,
+        "protein_g": 26.1,
+        "fat_g": 36.2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2333,8 +2392,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/mustard-seeds.webp",
-        "hero": "/images/mustard-seeds-hero.webp"
+        "thumbnail": "/spices/images/mustard-seeds.webp",
+        "hero": "/spices/images/mustard-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -2342,7 +2401,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/mustard-seeds.webp"
     },
     {
       "id": "fennel-seeds",
@@ -2351,14 +2411,14 @@
       "category": "Spices",
       "botanicalName": "Foeniculum vulgare",
       "commonNames": null,
-      "description": null,
+      "description": "Sweet, aromatic licorice-tinged seeds widely chewed as an after-meal digestive refresher and culinary spice.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 345,
+        "carbohydrates_g": 52.3,
+        "fiber_g": 39.8,
+        "protein_g": 15.8,
+        "fat_g": 14.9,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2370,8 +2430,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/fennel-seeds.webp",
-        "hero": "/images/fennel-seeds-hero.webp"
+        "thumbnail": "/spices/images/fennel-seeds.webp",
+        "hero": "/spices/images/fennel-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -2379,7 +2439,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/fennel-seeds.webp"
     },
     {
       "id": "ajwain",
@@ -2388,14 +2449,14 @@
       "category": "Spices",
       "botanicalName": "Trachyspermum ammi",
       "commonNames": null,
-      "description": null,
+      "description": "Pungent, thyme-scented tiny seeds loaded with natural thymol, delivering rapid relief for gas, heaviness, and indigestion.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 305,
+        "carbohydrates_g": 43.0,
+        "fiber_g": 21.0,
+        "protein_g": 15.4,
+        "fat_g": 25.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2407,8 +2468,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/ajwain.webp",
-        "hero": "/images/ajwain-hero.webp"
+        "thumbnail": "/spices/images/ajwain.webp",
+        "hero": "/spices/images/ajwain.webp"
       },
       "seo": {
         "title": null,
@@ -2416,7 +2477,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/ajwain.webp"
     },
     {
       "id": "asafoetida",
@@ -2425,14 +2487,14 @@
       "category": "Spices",
       "botanicalName": "Ferula spp.",
       "commonNames": null,
-      "description": null,
+      "description": "Aromatic dried oleo-gum-resin that blooms in warm oil into a deeply savory, allium-like flavor, essential for digesting legumes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 297,
+        "carbohydrates_g": 67.8,
+        "fiber_g": 4.1,
+        "protein_g": 4.0,
+        "fat_g": 1.1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2444,8 +2506,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/asafoetida.webp",
-        "hero": "/images/asafoetida-hero.webp"
+        "thumbnail": "/spices/images/asafoetida.webp",
+        "hero": "/spices/images/asafoetida.webp"
       },
       "seo": {
         "title": null,
@@ -2453,7 +2515,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/asafoetida.webp"
     },
     {
       "id": "dry-red-chilli",
@@ -2462,27 +2525,27 @@
       "category": "Spices",
       "botanicalName": "Capsicum annuum",
       "commonNames": null,
-      "description": null,
+      "description": "Sun-cured whole dried chillies brimming with capsaicin, provitamin A carotenoids, and thermogenic vigor.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 324,
+        "carbohydrates_g": 57.0,
+        "protein_g": 13.4,
+        "fat_g": 14.3,
+        "fiber_g": 34.8
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Metabolic Boost",
+        "Circulation"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/dry-red-chilli.webp",
-        "hero": "/images/dry-red-chilli-hero.webp"
+        "thumbnail": "/groceries/images/dry-red-chilli.webp",
+        "hero": "/groceries/images/dry-red-chilli.webp"
       },
       "seo": {
         "title": null,
@@ -2490,7 +2553,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/dry-red-chilli.webp"
     },
     {
       "id": "bay-leaf",
@@ -2499,27 +2563,27 @@
       "category": "Spices",
       "botanicalName": "Cinnamomum tamala",
       "commonNames": null,
-      "description": null,
+      "description": "Dried noble laurel leaves infusing slow-cooked dishes with eugenol, eucalyptol, and natural digestive terpenes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 313,
+        "carbohydrates_g": 75.0,
+        "protein_g": 7.6,
+        "fat_g": 8.4,
+        "fiber_g": 26.3
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Anti-Inflammatory",
+        "Gastric Comfort"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/bay-leaf.webp",
-        "hero": "/images/bay-leaf-hero.webp"
+        "thumbnail": "/groceries/images/bay-leaf.webp",
+        "hero": "/groceries/images/bay-leaf.webp"
       },
       "seo": {
         "title": null,
@@ -2527,7 +2591,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/bay-leaf.webp"
     },
     {
       "id": "star-anise",
@@ -2536,14 +2601,14 @@
       "category": "Spices",
       "botanicalName": "Illicium verum",
       "commonNames": null,
-      "description": null,
+      "description": "Exquisite eight-pointed star pods rich in antiviral shikimic acid, lending deep sweet-spicy licorice complexity to broths and curries.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 337,
+        "carbohydrates_g": 50.0,
+        "fiber_g": 14.6,
+        "protein_g": 18.0,
+        "fat_g": 16.0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2555,8 +2620,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/star-anise.webp",
-        "hero": "/images/star-anise-hero.webp"
+        "thumbnail": "/spices/images/star-anise.webp",
+        "hero": "/spices/images/star-anise.webp"
       },
       "seo": {
         "title": null,
@@ -2564,7 +2629,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/star-anise.webp"
     },
     {
       "id": "nutmeg",
@@ -2573,14 +2639,14 @@
       "category": "Spices",
       "botanicalName": "Myristica fragrans",
       "commonNames": null,
-      "description": null,
+      "description": "Rich, warming seed kernel with woody sweet complexity, freshly grated into desserts, creamy sauces, and sleep-inducing milk.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 525,
+        "carbohydrates_g": 49.3,
+        "fiber_g": 20.8,
+        "protein_g": 5.8,
+        "fat_g": 36.3,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2592,8 +2658,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/nutmeg.webp",
-        "hero": "/images/nutmeg-hero.webp"
+        "thumbnail": "/spices/images/nutmeg.webp",
+        "hero": "/spices/images/nutmeg.webp"
       },
       "seo": {
         "title": null,
@@ -2601,7 +2667,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/nutmeg.webp"
     },
     {
       "id": "saffron",
@@ -2610,14 +2677,14 @@
       "category": "Spices",
       "botanicalName": "Crocus sativus",
       "commonNames": null,
-      "description": null,
+      "description": "The world's most prized spice; delicate crimson flower stigmas delivering radiant golden hues, floral aroma, and mood enhancement.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
+        "calories_kcal": 310,
+        "carbohydrates_g": 65.4,
+        "fiber_g": 3.9,
+        "protein_g": 11.4,
+        "fat_g": 5.9,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2629,8 +2696,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/saffron.webp",
-        "hero": "/images/saffron-hero.webp"
+        "thumbnail": "/spices/images/saffron.webp",
+        "hero": "/spices/images/saffron.webp"
       },
       "seo": {
         "title": null,
@@ -2638,7 +2705,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/spices/images/saffron.webp"
     },
     {
       "id": "tea",
@@ -2647,27 +2715,27 @@
       "category": "Beverages",
       "botanicalName": "Camellia sinensis",
       "commonNames": null,
-      "description": null,
+      "description": "Camellia sinensis whole leaf tea rich in epigallocatechin gallate (EGCG), theaflavins, and calming L-theanine.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 1,
+        "carbohydrates_g": 0.2,
+        "protein_g": 0.1,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Calm Alertness",
+        "Cellular Protection"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/tea.webp",
-        "hero": "/images/tea-hero.webp"
+        "thumbnail": "/groceries/images/tea.webp",
+        "hero": "/groceries/images/tea.webp"
       },
       "seo": {
         "title": null,
@@ -2675,7 +2743,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/tea.webp"
     },
     {
       "id": "coffee",
@@ -2684,27 +2753,27 @@
       "category": "Beverages",
       "botanicalName": "Coffea spp.",
       "commonNames": null,
-      "description": null,
+      "description": "Artisan-roasted coffee beans packed with chlorogenic acids, polyphenols, and invigorating natural caffeine.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 2,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.1,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Mental Focus",
+        "Thermogenic Vigor"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/coffee.webp",
-        "hero": "/images/coffee-hero.webp"
+        "thumbnail": "/groceries/images/coffee.webp",
+        "hero": "/groceries/images/coffee.webp"
       },
       "seo": {
         "title": null,
@@ -2712,7 +2781,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/coffee.webp"
     },
     {
       "id": "cocoa-powder",
@@ -2721,27 +2791,27 @@
       "category": "Baking",
       "botanicalName": "Theobroma cacao",
       "commonNames": null,
-      "description": null,
+      "description": "Pure non-alkalized raw cacao powder boasting extraordinary flavanol density, prebiotic fiber, and magnesium.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 228,
+        "carbohydrates_g": 58.0,
+        "protein_g": 19.6,
+        "fat_g": 13.7,
+        "fiber_g": 33.2
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Nitric Oxide & Heart",
+        "Endorphin Support"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cocoa-powder.webp",
-        "hero": "/images/cocoa-powder-hero.webp"
+        "thumbnail": "/groceries/images/cocoa-powder.webp",
+        "hero": "/groceries/images/cocoa-powder.webp"
       },
       "seo": {
         "title": null,
@@ -2749,7 +2819,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/cocoa-powder.webp"
     },
     {
       "id": "corn-starch",
@@ -2758,27 +2829,26 @@
       "category": "Pantry staples",
       "botanicalName": "Zea mays",
       "commonNames": null,
-      "description": null,
+      "description": "Pure silky corn endosperm starch essential for light, glossy culinary sauces, crisp batters, and baking structure.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 381,
+        "carbohydrates_g": 91.0,
+        "protein_g": 0.3,
+        "fat_g": 0.1,
+        "fiber_g": 0.9
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Pure Carbohydrate"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/corn-starch.webp",
-        "hero": "/images/corn-starch-hero.webp"
+        "thumbnail": "/groceries/images/corn-starch.webp",
+        "hero": "/groceries/images/corn-starch.webp"
       },
       "seo": {
         "title": null,
@@ -2786,7 +2856,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/corn-starch.webp"
     },
     {
       "id": "baking-soda",
@@ -2795,27 +2866,26 @@
       "category": "Baking",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Pure sodium bicarbonate mineral leavener that neutralizes acidity, lightens crumb texture, and supports kitchen wellness.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "pH Neutralizer"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/baking-soda.webp",
-        "hero": "/images/baking-soda-hero.webp"
+        "thumbnail": "/groceries/images/baking-soda.webp",
+        "hero": "/groceries/images/baking-soda.webp"
       },
       "seo": {
         "title": null,
@@ -2823,7 +2893,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/baking-soda.webp"
     },
     {
       "id": "baking-powder",
@@ -2832,27 +2903,26 @@
       "category": "Baking",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Double-acting balanced leavening blend engineered for tender crumb lift in pancakes, tea cakes, and quick breads.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 53,
+        "carbohydrates_g": 28.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Tender Leavening"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/baking-powder.webp",
-        "hero": "/images/baking-powder-hero.webp"
+        "thumbnail": "/groceries/images/baking-powder.webp",
+        "hero": "/groceries/images/baking-powder.webp"
       },
       "seo": {
         "title": null,
@@ -2860,7 +2930,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/baking-powder.webp"
     },
     {
       "id": "vinegar",
@@ -2869,27 +2940,27 @@
       "category": "Condiments",
       "botanicalName": null,
       "commonNames": null,
-      "description": null,
+      "description": "Naturally fermented culinary acetic acid solution that activates salivary enzymes and enhances flavour depth.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 18,
+        "carbohydrates_g": 0.9,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Enzyme Secretion",
+        "Glycemic Moderation"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/vinegar.webp",
-        "hero": "/images/vinegar-hero.webp"
+        "thumbnail": "/groceries/images/vinegar.webp",
+        "hero": "/groceries/images/vinegar.webp"
       },
       "seo": {
         "title": null,
@@ -2897,7 +2968,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/vinegar.webp"
     },
     {
       "id": "apple-cider-vinegar",
@@ -2906,27 +2978,27 @@
       "category": "Condiments",
       "botanicalName": "Malus domestica",
       "commonNames": null,
-      "description": null,
+      "description": "Raw unfiltered apple cider vinegar fermented with the probiotic mother culture, enzymes, and beneficial organic acids.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 22,
+        "carbohydrates_g": 0.9,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "fiber_g": 0.0
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Live Probiotic Culture",
+        "Metabolic Insulin Balance"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/apple-cider-vinegar.webp",
-        "hero": "/images/apple-cider-vinegar-hero.webp"
+        "thumbnail": "/groceries/images/apple-cider-vinegar.webp",
+        "hero": "/groceries/images/apple-cider-vinegar.webp"
       },
       "seo": {
         "title": null,
@@ -2934,7 +3006,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/apple-cider-vinegar.webp"
     },
     {
       "id": "soy-sauce",
@@ -2943,27 +3016,26 @@
       "category": "Condiments",
       "botanicalName": "Glycine max",
       "commonNames": null,
-      "description": null,
+      "description": "Naturally brewed dark umami seasoning crafted through prolonged micro-fermentation of whole soybeans and roasted wheat.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 53,
+        "carbohydrates_g": 4.9,
+        "protein_g": 8.1,
+        "fat_g": 0.6,
+        "fiber_g": 0.8
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Rich Umami Peptides"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/soy-sauce.webp",
-        "hero": "/images/soy-sauce-hero.webp"
+        "thumbnail": "/groceries/images/soy-sauce.webp",
+        "hero": "/groceries/images/soy-sauce.webp"
       },
       "seo": {
         "title": null,
@@ -2971,7 +3043,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/soy-sauce.webp"
     },
     {
       "id": "tomato-paste",
@@ -2980,27 +3053,27 @@
       "category": "Pantry staples",
       "botanicalName": "Solanum lycopersicum",
       "commonNames": null,
-      "description": null,
+      "description": "Concentrated reduction of sun-ripened tomatoes bursting with bioavailable antioxidant lycopene, vitamin C, and umami.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 82,
+        "carbohydrates_g": 18.9,
+        "protein_g": 4.3,
+        "fat_g": 0.5,
+        "fiber_g": 4.1
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Lycopene Vascular Defense",
+        "Skin Photoprotection"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/tomato-paste.webp",
-        "hero": "/images/tomato-paste-hero.webp"
+        "thumbnail": "/groceries/images/tomato-paste.webp",
+        "hero": "/groceries/images/tomato-paste.webp"
       },
       "seo": {
         "title": null,
@@ -3008,7 +3081,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/tomato-paste.webp"
     },
     {
       "id": "coconut-milk",
@@ -3017,27 +3091,27 @@
       "category": "Pantry staples",
       "botanicalName": "Cocos nucifera",
       "commonNames": null,
-      "description": null,
+      "description": "Thick luscious milk pressed from freshly grated mature coconut meat, naturally packed with energizing lauric acid MCTs.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 230,
+        "carbohydrates_g": 5.5,
+        "protein_g": 2.3,
+        "fat_g": 23.8,
+        "fiber_g": 2.2
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Fast MCT Energy",
+        "Lauric Acid Antimicrobial"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/coconut-milk.webp",
-        "hero": "/images/coconut-milk-hero.webp"
+        "thumbnail": "/groceries/images/coconut-milk.webp",
+        "hero": "/groceries/images/coconut-milk.webp"
       },
       "seo": {
         "title": null,
@@ -3045,7 +3119,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/coconut-milk.webp"
     },
     {
       "id": "tamarind-paste",
@@ -3054,27 +3129,27 @@
       "category": "Pantry staples",
       "botanicalName": "Tamarindus indica",
       "commonNames": null,
-      "description": null,
+      "description": "Pure sour pulp from mature tamarind pods loaded with tartaric acid, potassium, polyphenols, and digestive enzymes.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 239,
+        "carbohydrates_g": 62.5,
+        "protein_g": 2.8,
+        "fat_g": 0.6,
+        "fiber_g": 5.1
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Gentle Laxative & Gut",
+        "Potassium Heart Balance"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/tamarind-paste.webp",
-        "hero": "/images/tamarind-paste-hero.webp"
+        "thumbnail": "/groceries/images/tamarind-paste.webp",
+        "hero": "/groceries/images/tamarind-paste.webp"
       },
       "seo": {
         "title": null,
@@ -3082,7 +3157,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/tamarind-paste.webp"
     },
     {
       "id": "desiccated-coconut",
@@ -3091,27 +3167,27 @@
       "category": "Pantry staples",
       "botanicalName": "Cocos nucifera",
       "commonNames": null,
-      "description": null,
+      "description": "Gently dried, unsweetened pure coconut shreds retaining all natural aromatic oils, dietary fiber, and healthy fats.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 660,
+        "carbohydrates_g": 24.0,
+        "protein_g": 6.9,
+        "fat_g": 64.5,
+        "fiber_g": 16.3
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "Ketogenic MCT Energy",
+        "Rich Dietary Fiber"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/desiccated-coconut.webp",
-        "hero": "/images/desiccated-coconut-hero.webp"
+        "thumbnail": "/groceries/images/desiccated-coconut.webp",
+        "hero": "/groceries/images/desiccated-coconut.webp"
       },
       "seo": {
         "title": null,
@@ -3119,7 +3195,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/desiccated-coconut.webp"
     },
     {
       "id": "dry-coconut",
@@ -3128,27 +3205,27 @@
       "category": "Pantry staples",
       "botanicalName": "Cocos nucifera",
       "commonNames": null,
-      "description": null,
+      "description": "Sun-dried natural coconut copra halves loaded with concentrated medium-chain fats, copper, manganese, and fiber.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 654,
+        "carbohydrates_g": 25.0,
+        "protein_g": 7.1,
+        "fat_g": 65.0,
+        "fiber_g": 16.3
       },
-      "healthBenefits": null,
+      "healthBenefits": [
+        "MCT Brain Fuel",
+        "Mineral Density"
+      ],
       "cautions": null,
       "servingSuggestions": null,
       "selectionTips": null,
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/dry-coconut.webp",
-        "hero": "/images/dry-coconut-hero.webp"
+        "thumbnail": "/groceries/images/dry-coconut.webp",
+        "hero": "/groceries/images/dry-coconut.webp"
       },
       "seo": {
         "title": null,
@@ -3156,7 +3233,1597 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/groceries/images/dry-coconut.webp"
+    },
+    {
+      "id": "horse-gram",
+      "name": "Horse Gram (Kulthi / Kollu)",
+      "slug": "horse-gram",
+      "category": "Legumes",
+      "botanicalName": "Macrotyloma uniflorum",
+      "commonNames": [
+        "Kulthi",
+        "Kollu",
+        "Ulavalu",
+        "Hurali",
+        "Madras Bean"
+      ],
+      "description": "Ancient drought-hardy pulse famous in Siddha and Ayurveda for dissolving kidney stones, bo...",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 321,
+        "carbohydrates_g": 57.2,
+        "fiber_g": 16.3,
+        "protein_g": 22.0,
+        "fat_g": 0.5,
+        "sugars_g": 1.5,
+        "calcium_mg": 287,
+        "iron_mg": 7.1,
+        "potassium_mg": 780
+      },
+      "healthBenefits": [
+        "Dense Plant Protein",
+        "Renal & Metabolic Wellness"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome legumes staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Horse Gram free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/pulses/images/horse-gram.webp",
+        "hero": "/pulses/images/horse-gram.webp"
+      },
+      "seo": {
+        "title": "Horse Gram (Kulthi / Kollu) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Horse Gram (Kulthi / Kollu) (Macrotyloma uniflorum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "horse-gram",
+          "Kulthi",
+          "Kollu",
+          "Ulavalu",
+          "Hurali",
+          "Madras Bean",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/pulses/images/horse-gram.webp"
+    },
+    {
+      "id": "whole-green-moong",
+      "name": "Whole Green Moong (Sabut Moong)",
+      "slug": "whole-green-moong",
+      "category": "Pulses",
+      "botanicalName": "Vigna radiata",
+      "commonNames": [
+        "Sabut Moong",
+        "Mung Bean",
+        "Pachai Payaru",
+        "Pesalu",
+        "Hesaru Kalu"
+      ],
+      "description": "Ayurvedic gold standard for gut detoxification and lightness; whole green mung beans are p...",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 347,
+        "carbohydrates_g": 62.6,
+        "fiber_g": 16.3,
+        "protein_g": 23.9,
+        "fat_g": 1.2,
+        "sugars_g": 6.6,
+        "iron_mg": 6.7,
+        "potassium_mg": 1246,
+        "folate_mcg": 625
+      },
+      "healthBenefits": [
+        "Gentle on Digestion",
+        "Cellular Regeneration"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome pulses staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Whole Green Moong free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/pulses/images/whole-green-moong.webp",
+        "hero": "/pulses/images/whole-green-moong.webp"
+      },
+      "seo": {
+        "title": "Whole Green Moong (Sabut Moong) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Whole Green Moong (Sabut Moong) (Vigna radiata): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "whole-green-moong",
+          "Sabut Moong",
+          "Mung Bean",
+          "Pachai Payaru",
+          "Pesalu",
+          "Hesaru Kalu",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/pulses/images/whole-green-moong.webp"
+    },
+    {
+      "id": "lobia",
+      "name": "Cowpeas / Black-Eyed Peas (Lobia)",
+      "slug": "lobia",
+      "category": "Legumes",
+      "botanicalName": "Vigna unguiculata",
+      "commonNames": [
+        "Lobia",
+        "Chawli",
+        "Karamani",
+        "Alasande",
+        "Black-Eyed Peas"
+      ],
+      "description": "Classic ivory legume with black eye delivering rich soluble fiber & lean protein",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 336,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 10.6,
+        "protein_g": 23.5,
+        "fat_g": 1.3,
+        "sugars_g": 7.0,
+        "iron_mg": 8.3,
+        "potassium_mg": 1112,
+        "folate_mcg": 446
+      },
+      "healthBenefits": [
+        "Cardiovascular Health",
+        "Weight Management"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome legumes staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Cowpeas / Black-Eyed Peas free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/lobia.webp",
+        "hero": "/groceries/images/lobia.webp"
+      },
+      "seo": {
+        "title": "Cowpeas / Black-Eyed Peas (Lobia) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Cowpeas / Black-Eyed Peas (Lobia) (Vigna unguiculata): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "lobia",
+          "Lobia",
+          "Chawli",
+          "Karamani",
+          "Alasande",
+          "Black-Eyed Peas",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/lobia.webp"
+    },
+    {
+      "id": "moth-beans",
+      "name": "Moth Beans (Matki / Turkish Gram)",
+      "slug": "moth-beans",
+      "category": "Legumes",
+      "botanicalName": "Vigna aconitifolia",
+      "commonNames": [
+        "Matki",
+        "Moth",
+        "Turkish Gram",
+        "Dew Bean"
+      ],
+      "description": "Drought-hardy small brown pulse packed with zinc, amino acids & dietary fiber",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 343,
+        "carbohydrates_g": 61.5,
+        "fiber_g": 15.5,
+        "protein_g": 23.0,
+        "fat_g": 1.6,
+        "sugars_g": 4.5,
+        "zinc_mg": 3.7,
+        "magnesium_mg": 381,
+        "potassium_mg": 1191
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Enzyme Power"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome legumes staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Moth Beans free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/moth-beans.webp",
+        "hero": "/groceries/images/moth-beans.webp"
+      },
+      "seo": {
+        "title": "Moth Beans (Matki / Turkish Gram) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Moth Beans (Matki / Turkish Gram) (Vigna aconitifolia): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "moth-beans",
+          "Matki",
+          "Moth",
+          "Turkish Gram",
+          "Dew Bean",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/moth-beans.webp"
+    },
+    {
+      "id": "dry-green-peas",
+      "name": "Dry Green Peas (Vatana / Sukha Matar)",
+      "slug": "dry-green-peas",
+      "category": "Legumes",
+      "botanicalName": "Pisum sativum",
+      "commonNames": [
+        "Sukha Matar",
+        "Vatana",
+        "Green Split Peas",
+        "Dry Peas"
+      ],
+      "description": "Classic round dry pulse staple loaded with prebiotic resistant starch & minerals",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 341,
+        "carbohydrates_g": 60.2,
+        "fiber_g": 16.6,
+        "protein_g": 24.5,
+        "fat_g": 1.2,
+        "sugars_g": 8.0,
+        "potassium_mg": 981,
+        "iron_mg": 4.4,
+        "folate_mcg": 274
+      },
+      "healthBenefits": [
+        "Prebiotic Gut Colonization",
+        "Cholesterol Binding"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome legumes staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Dry Green Peas free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/dry-green-peas.webp",
+        "hero": "/groceries/images/dry-green-peas.webp"
+      },
+      "seo": {
+        "title": "Dry Green Peas (Vatana / Sukha Matar) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Dry Green Peas (Vatana / Sukha Matar) (Pisum sativum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "dry-green-peas",
+          "Sukha Matar",
+          "Vatana",
+          "Green Split Peas",
+          "Dry Peas",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/dry-green-peas.webp"
+    },
+    {
+      "id": "jowar-flour",
+      "name": "Jowar Flour (Sorghum Flour)",
+      "slug": "jowar-flour",
+      "category": "Flours",
+      "botanicalName": "Sorghum bicolor",
+      "commonNames": [
+        "Jowar Atta",
+        "Sorghum Flour",
+        "Cholam Flour",
+        "Jola Hittu"
+      ],
+      "description": "Premier gluten-free ancient grain flour supporting glycemic balance & cardiac tone",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 359,
+        "carbohydrates_g": 72.0,
+        "fiber_g": 9.7,
+        "protein_g": 10.4,
+        "fat_g": 3.1,
+        "sugars_g": 2.5,
+        "iron_mg": 4.1,
+        "calcium_mg": 25,
+        "magnesium_mg": 133
+      },
+      "healthBenefits": [
+        "Low Glycemic Index",
+        "100% Gluten-Free"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome flours staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Jowar Flour free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/jowar-flour.webp",
+        "hero": "/groceries/images/jowar-flour.webp"
+      },
+      "seo": {
+        "title": "Jowar Flour (Sorghum Flour) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Jowar Flour (Sorghum Flour) (Sorghum bicolor): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "jowar-flour",
+          "Jowar Atta",
+          "Sorghum Flour",
+          "Cholam Flour",
+          "Jola Hittu",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/jowar-flour.webp"
+    },
+    {
+      "id": "bajra-flour",
+      "name": "Bajra Flour (Pearl Millet Flour)",
+      "slug": "bajra-flour",
+      "category": "Flours",
+      "botanicalName": "Pennisetum glaucum",
+      "commonNames": [
+        "Bajra Atta",
+        "Pearl Millet Flour",
+        "Kambu Flour",
+        "Sajjey Hittu"
+      ],
+      "description": "Wholesome pearl millet flour prized for centuries in rustic Indian flatbreads, rich in iron, zinc, and sustained warmth.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 361,
+        "carbohydrates_g": 67.0,
+        "protein_g": 11.6,
+        "fat_g": 5.0,
+        "fiber_g": 11.5
+      },
+      "healthBenefits": [
+        "Iron Rich Hemoglobin",
+        "Winter Sustained Energy"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome flours staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Bajra Flour free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/bajra-flour.webp",
+        "hero": "/groceries/images/bajra-flour.webp"
+      },
+      "seo": {
+        "title": "Bajra Flour (Pearl Millet Flour) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Bajra Flour (Pearl Millet Flour) (Pennisetum glaucum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "bajra-flour",
+          "Bajra Atta",
+          "Pearl Millet Flour",
+          "Kambu Flour",
+          "Sajjey Hittu",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/bajra-flour.webp"
+    },
+    {
+      "id": "buckwheat-flour",
+      "name": "Buckwheat Flour (Kuttu Ka Atta)",
+      "slug": "buckwheat-flour",
+      "category": "Flours",
+      "botanicalName": "Fagopyrum esculentum",
+      "commonNames": [
+        "Kuttu Ka Atta",
+        "Buckwheat Flour",
+        "Kotthu"
+      ],
+      "description": "Pseudocereal superfood flour rich in rutin bioflavonoids & low-glycemic fiber",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 335,
+        "carbohydrates_g": 70.6,
+        "fiber_g": 10.0,
+        "protein_g": 12.6,
+        "fat_g": 3.1,
+        "sugars_g": 2.6,
+        "magnesium_mg": 231,
+        "phosphorus_mg": 347,
+        "potassium_mg": 577
+      },
+      "healthBenefits": [
+        "Endothelial Health",
+        "Slow Carb Assimilation"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome flours staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Buckwheat Flour free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/buckwheat-flour.webp",
+        "hero": "/groceries/images/buckwheat-flour.webp"
+      },
+      "seo": {
+        "title": "Buckwheat Flour (Kuttu Ka Atta) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Buckwheat Flour (Kuttu Ka Atta) (Fagopyrum esculentum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "buckwheat-flour",
+          "Kuttu Ka Atta",
+          "Buckwheat Flour",
+          "Kotthu",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/buckwheat-flour.webp"
+    },
+    {
+      "id": "water-chestnut-flour",
+      "name": "Water Chestnut Flour (Singhara Atta)",
+      "slug": "water-chestnut-flour",
+      "category": "Flours",
+      "botanicalName": "Trapa natans",
+      "commonNames": [
+        "Singhara Atta",
+        "Singhare Ka Atta",
+        "Water Chestnut Flour"
+      ],
+      "description": "Naturally gluten-free alkaline flour high in potassium, antioxidants & digestible carbs",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 350,
+        "carbohydrates_g": 78.0,
+        "fiber_g": 7.5,
+        "protein_g": 8.0,
+        "fat_g": 0.8,
+        "sugars_g": 3.0,
+        "potassium_mg": 584,
+        "calcium_mg": 32,
+        "iodine_trace": true
+      },
+      "healthBenefits": [
+        "Fluid Balance",
+        "Gentle on Stomach"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome flours staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Water Chestnut Flour free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/water-chestnut-flour.webp",
+        "hero": "/groceries/images/water-chestnut-flour.webp"
+      },
+      "seo": {
+        "title": "Water Chestnut Flour (Singhara Atta) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Water Chestnut Flour (Singhara Atta) (Trapa natans): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "water-chestnut-flour",
+          "Singhara Atta",
+          "Singhare Ka Atta",
+          "Water Chestnut Flour",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/water-chestnut-flour.webp"
+    },
+    {
+      "id": "maize-flour",
+      "name": "Maize Flour / Makki Ka Atta (Corn Flour)",
+      "slug": "maize-flour",
+      "category": "Flours",
+      "botanicalName": "Zea mays",
+      "commonNames": [
+        "Makki Ka Atta",
+        "Yellow Cornmeal",
+        "Makka Flour"
+      ],
+      "description": "Golden stone-ground corn flour packed with carotenoids, lutein & dietary fiber",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 361,
+        "carbohydrates_g": 76.9,
+        "fiber_g": 7.3,
+        "protein_g": 6.9,
+        "fat_g": 3.9,
+        "sugars_g": 1.8,
+        "iron_mg": 2.4,
+        "potassium_mg": 315,
+        "lutein_mcg": 1350
+      },
+      "healthBenefits": [
+        "Ocular Macular Support",
+        "Wholesome Warmth"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome flours staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Maize Flour / Makki Ka Atta free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/maize-flour.webp",
+        "hero": "/groceries/images/maize-flour.webp"
+      },
+      "seo": {
+        "title": "Maize Flour / Makki Ka Atta (Corn Flour) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Maize Flour / Makki Ka Atta (Corn Flour) (Zea mays): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "maize-flour",
+          "Makki Ka Atta",
+          "Yellow Cornmeal",
+          "Makka Flour",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/maize-flour.webp"
+    },
+    {
+      "id": "makhana",
+      "name": "Fox Nuts / Makhana (Lotus Seeds)",
+      "slug": "makhana",
+      "category": "Pantry staples",
+      "botanicalName": "Euryale ferox",
+      "commonNames": [
+        "Makhana",
+        "Phool Makhana",
+        "Fox Nuts",
+        "Gorgon Nuts"
+      ],
+      "description": "Low-sodium puffed superfood seed rich in plant protein, calcium & anti-aging kaempferol",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 347,
+        "carbohydrates_g": 76.9,
+        "fiber_g": 14.5,
+        "protein_g": 9.7,
+        "fat_g": 0.1,
+        "sugars_g": 0.5,
+        "calcium_mg": 60,
+        "magnesium_mg": 67,
+        "potassium_mg": 500
+      },
+      "healthBenefits": [
+        "Kaempferol Antioxidants",
+        "Kidney Fluid Balance"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome pantry staples staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Fox Nuts / Makhana free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/makhana.webp",
+        "hero": "/groceries/images/makhana.webp"
+      },
+      "seo": {
+        "title": "Fox Nuts / Makhana (Lotus Seeds) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Fox Nuts / Makhana (Lotus Seeds) (Euryale ferox): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "makhana",
+          "Makhana",
+          "Phool Makhana",
+          "Fox Nuts",
+          "Gorgon Nuts",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/makhana.webp"
+    },
+    {
+      "id": "dalia",
+      "name": "Broken Wheat / Dalia (Bulgur Wheat)",
+      "slug": "dalia",
+      "category": "Grains",
+      "botanicalName": "Triticum aestivum",
+      "commonNames": [
+        "Dalia",
+        "Cracked Wheat",
+        "Bulgur",
+        "Lapsi",
+        "Godhumai Rava"
+      ],
+      "description": "Coarsely cracked whole wheat delivering high prebiotic fiber & sustained morning satiety",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 342,
+        "carbohydrates_g": 73.0,
+        "fiber_g": 10.0,
+        "protein_g": 12.0,
+        "fat_g": 1.5,
+        "sugars_g": 1.0,
+        "iron_mg": 3.6,
+        "magnesium_mg": 120,
+        "potassium_mg": 360
+      },
+      "healthBenefits": [
+        "Intestinal Regularity",
+        "Steady Blood Sugar"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome grains staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Broken Wheat / Dalia free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/dalia.webp",
+        "hero": "/groceries/images/dalia.webp"
+      },
+      "seo": {
+        "title": "Broken Wheat / Dalia (Bulgur Wheat) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Broken Wheat / Dalia (Bulgur Wheat) (Triticum aestivum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "dalia",
+          "Dalia",
+          "Cracked Wheat",
+          "Bulgur",
+          "Lapsi",
+          "Godhumai Rava",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/dalia.webp"
+    },
+    {
+      "id": "sabudana",
+      "name": "Sago / Tapioca Pearls (Sabudana)",
+      "slug": "sabudana",
+      "category": "Pantry staples",
+      "botanicalName": "Manihot esculenta",
+      "commonNames": [
+        "Sabudana",
+        "Sago",
+        "Tapioca Pearls",
+        "Javvarisi",
+        "Saggubiyyam"
+      ],
+      "description": "Clean, gentle carbohydrate pearls offering quick non-irritating digestive energy",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 358,
+        "carbohydrates_g": 88.0,
+        "fiber_g": 0.9,
+        "protein_g": 0.2,
+        "fat_g": 0.2,
+        "sugars_g": 0.1,
+        "calcium_mg": 20,
+        "iron_mg": 1.5,
+        "potassium_mg": 11
+      },
+      "healthBenefits": [
+        "Rapid Energy Refuel",
+        "Digestive Soothing"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome pantry staples staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Sago / Tapioca Pearls free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/sabudana.webp",
+        "hero": "/groceries/images/sabudana.webp"
+      },
+      "seo": {
+        "title": "Sago / Tapioca Pearls (Sabudana) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Sago / Tapioca Pearls (Sabudana) (Manihot esculenta): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "sabudana",
+          "Sabudana",
+          "Sago",
+          "Tapioca Pearls",
+          "Javvarisi",
+          "Saggubiyyam",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/sabudana.webp"
+    },
+    {
+      "id": "puffed-rice",
+      "name": "Puffed Rice (Murmura / Kurmura)",
+      "slug": "puffed-rice",
+      "category": "Grains",
+      "botanicalName": "Oryza sativa",
+      "commonNames": [
+        "Murmura",
+        "Pori",
+        "Kurmura",
+        "Mudhi",
+        "Mamra"
+      ],
+      "description": "Ultra-light, airy puffed grain staple delivering quick digestion & negligible fat",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 383,
+        "carbohydrates_g": 89.0,
+        "fiber_g": 1.5,
+        "protein_g": 6.0,
+        "fat_g": 0.5,
+        "sugars_g": 0.2,
+        "iron_mg": 4.4,
+        "sodium_mg": 3,
+        "potassium_mg": 110
+      },
+      "healthBenefits": [
+        "Ultra-Light Volume",
+        "Easy Assimilation"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome grains staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Puffed Rice free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/puffed-rice.webp",
+        "hero": "/groceries/images/puffed-rice.webp"
+      },
+      "seo": {
+        "title": "Puffed Rice (Murmura / Kurmura) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Puffed Rice (Murmura / Kurmura) (Oryza sativa): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "puffed-rice",
+          "Murmura",
+          "Pori",
+          "Kurmura",
+          "Mudhi",
+          "Mamra",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/puffed-rice.webp"
+    },
+    {
+      "id": "vermicelli",
+      "name": "Vermicelli (Sevaiya / Semiya)",
+      "slug": "vermicelli",
+      "category": "Pantry staples",
+      "botanicalName": "Triticum durum",
+      "commonNames": [
+        "Semiya",
+        "Sevaiya",
+        "Shavige",
+        "Vermicelli",
+        "Sewai"
+      ],
+      "description": "Fine extruded semolina strands widely used for savory upma & festive kheer",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 360,
+        "carbohydrates_g": 78.0,
+        "fiber_g": 3.0,
+        "protein_g": 10.0,
+        "fat_g": 0.6,
+        "sugars_g": 2.0,
+        "iron_mg": 1.8,
+        "calcium_mg": 18,
+        "potassium_mg": 180
+      },
+      "healthBenefits": [
+        "Sustained Starch",
+        "Culinary Versatility"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome pantry staples staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Vermicelli free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/vermicelli.webp",
+        "hero": "/groceries/images/vermicelli.webp"
+      },
+      "seo": {
+        "title": "Vermicelli (Sevaiya / Semiya) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Vermicelli (Sevaiya / Semiya) (Triticum durum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "vermicelli",
+          "Semiya",
+          "Sevaiya",
+          "Shavige",
+          "Vermicelli",
+          "Sewai",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/vermicelli.webp"
+    },
+    {
+      "id": "kasuri-methi",
+      "name": "Kasuri Methi (Dried Fenugreek Leaves)",
+      "slug": "kasuri-methi",
+      "category": "Spices",
+      "botanicalName": "Trigonella foenum-graecum",
+      "commonNames": [
+        "Kasuri Methi",
+        "Dried Fenugreek",
+        "Kastoori Methi"
+      ],
+      "description": "Aromatic sun-dried fenugreek herb delivering distinct savory depth & digestive benefits",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 323,
+        "carbohydrates_g": 45.0,
+        "fiber_g": 28.0,
+        "protein_g": 24.0,
+        "fat_g": 4.0,
+        "sugars_g": 3.0,
+        "iron_mg": 18.5,
+        "calcium_mg": 395,
+        "potassium_mg": 770
+      },
+      "healthBenefits": [
+        "Insulin Sensitivity",
+        "Digestive Carminative"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome spices staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Kasuri Methi free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/kasuri-methi.webp",
+        "hero": "/groceries/images/kasuri-methi.webp"
+      },
+      "seo": {
+        "title": "Kasuri Methi (Dried Fenugreek Leaves) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Kasuri Methi (Dried Fenugreek Leaves) (Trigonella foenum-graecum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "kasuri-methi",
+          "Kasuri Methi",
+          "Dried Fenugreek",
+          "Kastoori Methi",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/kasuri-methi.webp"
+    },
+    {
+      "id": "kalonji",
+      "name": "Kalonji (Nigella Seeds / Black Onion Seeds)",
+      "slug": "kalonji",
+      "category": "Spices",
+      "botanicalName": "Nigella sativa",
+      "commonNames": [
+        "Kalonji",
+        "Nigella",
+        "Black Cumin",
+        "Black Seed",
+        "Kalo Jeere"
+      ],
+      "description": "Celebrated 'seed of blessing' containing active thymoquinone for cellular defense and metabolic balance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 375,
+        "carbohydrates_g": 44.0,
+        "fiber_g": 10.0,
+        "protein_g": 16.0,
+        "fat_g": 22.0,
+        "sugars_g": 2.0,
+        "iron_mg": 10.5,
+        "calcium_mg": 570,
+        "potassium_mg": 568
+      },
+      "healthBenefits": [
+        "Immune Modulation",
+        "Respiratory Clarity"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome spices staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Kalonji free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/seeds/images/kalonji.webp",
+        "hero": "/seeds/images/kalonji.webp"
+      },
+      "seo": {
+        "title": "Kalonji (Nigella Seeds / Black Onion Seeds) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Kalonji (Nigella Seeds / Black Onion Seeds) (Nigella sativa): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "kalonji",
+          "Kalonji",
+          "Nigella",
+          "Black Cumin",
+          "Black Seed",
+          "Kalo Jeere",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/seeds/images/kalonji.webp"
+    },
+    {
+      "id": "black-cardamom",
+      "name": "Black Cardamom (Badi Elaichi)",
+      "slug": "black-cardamom",
+      "category": "Spices",
+      "botanicalName": "Amomum subulatum",
+      "commonNames": [
+        "Badi Elaichi",
+        "Moti Elaichi",
+        "Black Cardamom",
+        "Hill Cardamom"
+      ],
+      "description": "Smoky, camphoraceous whole spice pod supporting respiratory clarity & gastric agni",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 311,
+        "carbohydrates_g": 68.0,
+        "fiber_g": 28.0,
+        "protein_g": 10.8,
+        "fat_g": 6.7,
+        "sugars_g": 0.5,
+        "calcium_mg": 383,
+        "iron_mg": 13.9,
+        "potassium_mg": 1119
+      },
+      "healthBenefits": [
+        "Gastric Digestive Fire",
+        "Bronchial Decongestant"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome spices staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Black Cardamom free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/black-cardamom.webp",
+        "hero": "/groceries/images/black-cardamom.webp"
+      },
+      "seo": {
+        "title": "Black Cardamom (Badi Elaichi) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Black Cardamom (Badi Elaichi) (Amomum subulatum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "black-cardamom",
+          "Badi Elaichi",
+          "Moti Elaichi",
+          "Black Cardamom",
+          "Hill Cardamom",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/black-cardamom.webp"
+    },
+    {
+      "id": "amchur",
+      "name": "Dry Mango Powder (Amchur)",
+      "slug": "amchur",
+      "category": "Spices",
+      "botanicalName": "Mangifera indica",
+      "commonNames": [
+        "Amchur",
+        "Amchoor",
+        "Dry Mango Powder",
+        "Mango Flour"
+      ],
+      "description": "Tart sun-dried green mango spice offering natural Vitamin C & enzymatic tang",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 305,
+        "carbohydrates_g": 75.0,
+        "fiber_g": 9.0,
+        "protein_g": 3.0,
+        "fat_g": 1.0,
+        "sugars_g": 18.0,
+        "vitaminC_mg": 45.0,
+        "iron_mg": 45.2,
+        "potassium_mg": 412
+      },
+      "healthBenefits": [
+        "Clean Fruit Acid",
+        "High Bioavailable Iron"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome spices staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Dry Mango Powder free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/amchur.webp",
+        "hero": "/groceries/images/amchur.webp"
+      },
+      "seo": {
+        "title": "Dry Mango Powder (Amchur) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Dry Mango Powder (Amchur) (Mangifera indica): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "amchur",
+          "Amchur",
+          "Amchoor",
+          "Dry Mango Powder",
+          "Mango Flour",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/amchur.webp"
+    },
+    {
+      "id": "dry-ginger-powder",
+      "name": "Dry Ginger Powder (Sonth / Saunth)",
+      "slug": "dry-ginger-powder",
+      "category": "Spices",
+      "botanicalName": "Zingiber officinale",
+      "commonNames": [
+        "Sonth",
+        "Saunth",
+        "Sunthi",
+        "Dry Ginger Powder",
+        "Chukku"
+      ],
+      "description": "Warming concentrated root powder high in gingerols & shogaols for digestive fire",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 335,
+        "carbohydrates_g": 72.0,
+        "fiber_g": 14.1,
+        "protein_g": 9.0,
+        "fat_g": 4.2,
+        "sugars_g": 3.4,
+        "potassium_mg": 1320,
+        "magnesium_mg": 184,
+        "iron_mg": 19.8
+      },
+      "healthBenefits": [
+        "Anti-Inflammatory Joints",
+        "Thermogenic Metabolism"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome spices staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Dry Ginger Powder free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/dry-ginger-powder.webp",
+        "hero": "/groceries/images/dry-ginger-powder.webp"
+      },
+      "seo": {
+        "title": "Dry Ginger Powder (Sonth / Saunth) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Dry Ginger Powder (Sonth / Saunth) (Zingiber officinale): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "dry-ginger-powder",
+          "Sonth",
+          "Saunth",
+          "Sunthi",
+          "Dry Ginger Powder",
+          "Chukku",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/dry-ginger-powder.webp"
+    },
+    {
+      "id": "black-salt",
+      "name": "Black Salt (Kala Namak)",
+      "slug": "black-salt",
+      "category": "Salt",
+      "botanicalName": "Volcanic Halite Mineral / Greigite",
+      "commonNames": [
+        "Kala Namak",
+        "Sulemani Namak",
+        "Black Salt",
+        "Bit Lobon"
+      ],
+      "description": "Traditional kiln-fired Ayurvedic rock salt known for carminative & digestive qualities",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "sugars_g": 0.0,
+        "sodium_mg": 36000,
+        "iron_mg": 28.0,
+        "potassium_mg": 120
+      },
+      "healthBenefits": [
+        "Anti-Flatulence",
+        "Heartburn Relief"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome salt staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Black Salt free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/black-salt.webp",
+        "hero": "/groceries/images/black-salt.webp"
+      },
+      "seo": {
+        "title": "Black Salt (Kala Namak) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Black Salt (Kala Namak) (Volcanic Halite Mineral / Greigite): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "black-salt",
+          "Kala Namak",
+          "Sulemani Namak",
+          "Black Salt",
+          "Bit Lobon",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/black-salt.webp"
+    },
+    {
+      "id": "pink-himalayan-salt",
+      "name": "Pink Himalayan Salt (Sendha Namak)",
+      "slug": "pink-himalayan-salt",
+      "category": "Salt",
+      "botanicalName": "Unrefined Halite Mineral",
+      "commonNames": [
+        "Sendha Namak",
+        "Pink Salt",
+        "Himalayan Rock Salt",
+        "Saindhava Lavana"
+      ],
+      "description": "Unrefined ancient rock salt rich in 84 trace minerals supporting cellular hydration",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "sugars_g": 0.0,
+        "sodium_mg": 37000,
+        "calcium_mg": 160,
+        "magnesium_mg": 100,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [
+        "Electrolyte Balance",
+        "PH Regulation"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome salt staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Pink Himalayan Salt free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/pink-himalayan-salt.webp",
+        "hero": "/groceries/images/pink-himalayan-salt.webp"
+      },
+      "seo": {
+        "title": "Pink Himalayan Salt (Sendha Namak) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Pink Himalayan Salt (Sendha Namak) (Unrefined Halite Mineral): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "pink-himalayan-salt",
+          "Sendha Namak",
+          "Pink Salt",
+          "Himalayan Rock Salt",
+          "Saindhava Lavana",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/pink-himalayan-salt.webp"
+    },
+    {
+      "id": "ginger-garlic-paste",
+      "name": "Ginger-Garlic Paste",
+      "slug": "ginger-garlic-paste",
+      "category": "Pantry staples",
+      "botanicalName": "Zingiber officinale & Allium sativum",
+      "commonNames": [
+        "Adrak Lehsun Paste",
+        "Ginger Garlic Paste",
+        "Inji Poondu Paste"
+      ],
+      "description": "Freshly crushed allium & rhizome base delivering allicin & gingerols to daily cooking",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 62,
+        "carbohydrates_g": 13.0,
+        "fiber_g": 2.0,
+        "protein_g": 2.5,
+        "fat_g": 0.5,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 380,
+        "allicin_active": true
+      },
+      "healthBenefits": [
+        "Natural Antimicrobial",
+        "Arterial Flexibility"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome pantry staples staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Ginger-Garlic Paste free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/ginger-garlic-paste.webp",
+        "hero": "/groceries/images/ginger-garlic-paste.webp"
+      },
+      "seo": {
+        "title": "Ginger-Garlic Paste - Health Benefits, Nutrition & Uses",
+        "description": "Explore Ginger-Garlic Paste (Zingiber officinale & Allium sativum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "ginger-garlic-paste",
+          "Adrak Lehsun Paste",
+          "Ginger Garlic Paste",
+          "Inji Poondu Paste",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/ginger-garlic-paste.webp"
+    },
+    {
+      "id": "sabja-seeds",
+      "name": "Sabja Seeds (Sweet Basil Seeds)",
+      "slug": "sabja-seeds",
+      "category": "Pantry staples",
+      "botanicalName": "Ocimum basilicum",
+      "commonNames": [
+        "Sabja",
+        "Falooda Seeds",
+        "Sweet Basil Seeds",
+        "Tukmaria"
+      ],
+      "description": "Gelatinous cooling mucilage seeds promoting gut fullness, acidity relief & hydration",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 440,
+        "carbohydrates_g": 42.0,
+        "fiber_g": 22.6,
+        "protein_g": 14.8,
+        "fat_g": 13.8,
+        "sugars_g": 0.5,
+        "calcium_mg": 244,
+        "iron_mg": 11.0,
+        "ala_omega3_g": 9.5
+      },
+      "healthBenefits": [
+        "Natural Cooling Gel",
+        "Satiety & Regularity"
+      ],
+      "cautions": "Store in an airtight container in a cool, dry place away from humidity.",
+      "servingSuggestions": [
+        "Culinary use as a wholesome pantry staples staple"
+      ],
+      "selectionTips": "Choose clean, unadulterated Sabja Seeds free from moisture or foreign matter.",
+      "storageTips": "Store in airtight food-grade glass or stainless steel containers.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/sabja-seeds.webp",
+        "hero": "/groceries/images/sabja-seeds.webp"
+      },
+      "seo": {
+        "title": "Sabja Seeds (Sweet Basil Seeds) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Sabja Seeds (Sweet Basil Seeds) (Ocimum basilicum): nutritional values, health benefits, calories, and culinary uses.",
+        "keywords": [
+          "sabja-seeds",
+          "Sabja",
+          "Falooda Seeds",
+          "Sweet Basil Seeds",
+          "Tukmaria",
+          "grocery",
+          "pantry",
+          "nutrition",
+          "healthy food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR-National Institute of Nutrition & USDA FoodData Central",
+          "database": "Indian Food Composition Tables (IFCT)",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/sabja-seeds.webp"
     }
   ]
 }

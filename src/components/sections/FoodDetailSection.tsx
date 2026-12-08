@@ -1,6 +1,8 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
+import Link from 'next/link';
+import { ArrowRight, Sparkles } from 'lucide-react';
 import { FoodSidebarNav } from './FoodSidebarNav';
 import { FoodHeaderCard } from './FoodHeaderCard';
 import { HealthBenefitsGrid } from './HealthBenefitsGrid';
@@ -10,21 +12,49 @@ import { HealthScoreCard } from './HealthScoreCard';
 import { FoodComparisonCard } from './FoodComparisonCard';
 import { RecipeSuggestionsSection } from './RecipeSuggestionsSection';
 import { QuickFactsBanner } from './QuickFactsBanner';
-import { ALMONDS_DATA } from '../../data/foodsData';
+import { getShowcaseFood, getCategoryMeta } from '../../utils/dynamicHomeData';
 
 interface FoodDetailSectionProps {
-  foodId: string;
+  foodId?: string | null;
   onSelectFood: (foodId: string) => void;
+  hideActions?: boolean;
 }
 
 export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   foodId,
   onSelectFood,
+  hideActions = true,
 }) => {
   const [activeSection, setActiveSection] = useState('overview');
 
-  // Currently rendering Almonds data as prototype showcase
-  const foodData = ALMONDS_DATA;
+  // Dynamically resolve showcase food record based on foodId
+  const foodData = useMemo(() => {
+    if (!foodId) return null;
+    return getShowcaseFood(foodId);
+  }, [foodId]);
+
+  if (!foodData) {
+    return (
+      <section className="py-8 sm:py-12 border-t border-slate-200/60 dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="h-16 rounded-2xl shimmer-box border border-slate-200/80 dark:border-slate-800" />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-3 hidden lg:block h-80 rounded-3xl shimmer-box border border-slate-200/80 dark:border-slate-800" />
+            <div className="lg:col-span-9 space-y-6">
+              <div className="h-80 rounded-3xl shimmer-box border border-slate-200/80 dark:border-slate-800" />
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="h-36 rounded-3xl shimmer-box" />
+                <div className="h-36 rounded-3xl shimmer-box" />
+                <div className="h-36 rounded-3xl shimmer-box" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  const categoryMeta = getCategoryMeta(foodData.category);
 
   const handleSectionClick = (sectionId: string) => {
     setActiveSection(sectionId);
@@ -37,6 +67,30 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   return (
     <section className="py-8 sm:py-12 border-t border-slate-200/60 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Top Spotlight Category Navigation Banner */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-emerald-50/80 via-white to-slate-50 dark:from-slate-900/90 dark:via-slate-900 dark:to-slate-800/80 border border-emerald-100/80 dark:border-slate-800 shadow-2xs mb-6">
+          <div className="flex items-center gap-2.5">
+            <div className="w-8 h-8 rounded-xl bg-emerald-600/10 dark:bg-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
+              <Sparkles className="w-4 h-4 fill-emerald-500" />
+            </div>
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                Featured Spotlight Food
+              </span>
+              <p className="text-sm font-extrabold text-slate-900 dark:text-white">
+                {foodData.name} <span className="font-medium text-slate-500 dark:text-slate-400">• {categoryMeta.name}</span>
+              </p>
+            </div>
+          </div>
+          <Link
+            href={`/healthy-foods/${categoryMeta.slug}`}
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 hover:border-emerald-500 transition-colors shadow-2xs group"
+          >
+            <span>View all {categoryMeta.name} ({categoryMeta.count} items)</span>
+            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+          </Link>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Sticky Sidebar Navigation */}
           <div className="lg:col-span-3 hidden lg:block">
@@ -50,7 +104,7 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
           <div className="lg:col-span-9 space-y-8">
             {/* Header & Overview */}
             <div id="overview" className="scroll-mt-24">
-              <FoodHeaderCard food={foodData} />
+              <FoodHeaderCard food={foodData} hideActions={hideActions} />
             </div>
 
             {/* Health Benefits Grid */}
@@ -93,6 +147,28 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
             <div className="lg:col-span-6 flex">
               <RecipeSuggestionsSection />
             </div>
+          </div>
+
+          {/* Category Discovery CTA Card */}
+          <div className="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-emerald-600 via-teal-600 to-emerald-800 text-white shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="space-y-1 text-center sm:text-left">
+              <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">
+                Explore More Whole Foods
+              </span>
+              <h4 className="text-lg sm:text-xl font-extrabold tracking-tight">
+                Looking for more in {categoryMeta.name}?
+              </h4>
+              <p className="text-xs sm:text-sm text-emerald-100 max-w-xl">
+                Explore our complete directory of {categoryMeta.count} verified {categoryMeta.name.toLowerCase()} with research-backed nutrition facts, health scores, and dietary recommendations.
+              </p>
+            </div>
+            <Link
+              href={`/healthy-foods/${categoryMeta.slug}`}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-emerald-800 font-bold text-xs sm:text-sm hover:bg-emerald-50 transition-colors shadow-sm shrink-0"
+            >
+              <span>Browse all {categoryMeta.name}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
 
           {/* Quick Facts Banner */}

@@ -53,7 +53,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/apple.webp"
     },
     {
       "id": "banana",
@@ -98,7 +99,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/banana.webp"
     },
     {
       "id": "mango",
@@ -143,7 +145,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/mango.webp"
     },
     {
       "id": "orange",
@@ -188,11 +191,12 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/orange.webp"
     },
     {
       "id": "grape",
-      "name": "Grapes",
+      "name": "Black Grapes (Concord / Bangalore Blue)",
       "slug": "grape",
       "category": "Berry",
       "botanicalName": "Vitis vinifera",
@@ -233,7 +237,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/grape.webp"
     },
     {
       "id": "watermelon",
@@ -278,7 +283,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/watermelon.webp"
     },
     {
       "id": "papaya",
@@ -323,7 +329,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/papaya.webp"
     },
     {
       "id": "pineapple",
@@ -368,7 +375,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/pineapple.webp"
     },
     {
       "id": "guava",
@@ -413,7 +421,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/guava.webp"
     },
     {
       "id": "pomegranate",
@@ -458,7 +467,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/pomegranate.webp"
     },
     {
       "id": "kiwi",
@@ -503,7 +513,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/kiwi.webp"
     },
     {
       "id": "strawberry",
@@ -548,7 +559,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/strawberry.webp"
     },
     {
       "id": "blueberry",
@@ -593,7 +605,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/blueberry.webp"
     },
     {
       "id": "raspberry",
@@ -638,7 +651,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/raspberry.webp"
     },
     {
       "id": "blackberry",
@@ -683,7 +697,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/blackberry.webp"
     },
     {
       "id": "cherry",
@@ -728,7 +743,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/cherry.webp"
     },
     {
       "id": "peach",
@@ -773,7 +789,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/peach.webp"
     },
     {
       "id": "plum",
@@ -818,7 +835,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/plum.webp"
     },
     {
       "id": "apricot",
@@ -830,7 +848,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -856,7 +874,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/apricot.webp"
     },
     {
       "id": "nectarine",
@@ -868,7 +887,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -894,7 +913,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/nectarine.webp"
     },
     {
       "id": "pear",
@@ -939,7 +959,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/pear.webp"
     },
     {
       "id": "dragon-fruit",
@@ -951,7 +972,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -977,7 +998,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/dragon-fruit.webp"
     },
     {
       "id": "passion-fruit",
@@ -989,7 +1011,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1015,7 +1037,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/passion-fruit.webp"
     },
     {
       "id": "lychee",
@@ -1027,7 +1050,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1053,7 +1076,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/lychee.webp"
     },
     {
       "id": "rambutan",
@@ -1065,7 +1089,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1091,7 +1115,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/rambutan.webp"
     },
     {
       "id": "longan",
@@ -1103,7 +1128,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1129,7 +1154,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/longan.webp"
     },
     {
       "id": "mangosteen",
@@ -1141,7 +1167,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1167,7 +1193,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/mangosteen.webp"
     },
     {
       "id": "jackfruit",
@@ -1179,7 +1206,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1205,7 +1232,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/jackfruit.webp"
     },
     {
       "id": "custard-apple",
@@ -1217,7 +1245,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1243,7 +1271,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/custard-apple.webp"
     },
     {
       "id": "soursop",
@@ -1255,7 +1284,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1281,7 +1310,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/soursop.webp"
     },
     {
       "id": "sapodilla",
@@ -1293,7 +1323,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1319,7 +1349,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/sapodilla.webp"
     },
     {
       "id": "star-fruit",
@@ -1331,7 +1362,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1357,7 +1388,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/star-fruit.webp"
     },
     {
       "id": "fig",
@@ -1402,7 +1434,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/fig.webp"
     },
     {
       "id": "date",
@@ -1447,7 +1480,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/date.webp"
     },
     {
       "id": "coconut",
@@ -1492,7 +1526,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/coconut.webp"
     },
     {
       "id": "avocado",
@@ -1537,7 +1572,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/avocado.webp"
     },
     {
       "id": "olive",
@@ -1549,7 +1585,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1575,7 +1611,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/olive.webp"
     },
     {
       "id": "lemon",
@@ -1620,7 +1657,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/lemon.webp"
     },
     {
       "id": "lime",
@@ -1665,7 +1703,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/lime.webp"
     },
     {
       "id": "grapefruit",
@@ -1710,7 +1749,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/grapefruit.webp"
     },
     {
       "id": "mandarin",
@@ -1755,7 +1795,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/mandarin.webp"
     },
     {
       "id": "tangerine",
@@ -1767,7 +1808,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1793,7 +1834,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/tangerine.webp"
     },
     {
       "id": "sweet-lime",
@@ -1805,7 +1847,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1831,7 +1873,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/sweet-lime.webp"
     },
     {
       "id": "pomelo",
@@ -1843,7 +1886,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1869,7 +1912,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/pomelo.webp"
     },
     {
       "id": "persimmon",
@@ -1914,7 +1958,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/persimmon.webp"
     },
     {
       "id": "mulberry",
@@ -1926,7 +1971,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1952,7 +1997,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/mulberry.webp"
     },
     {
       "id": "gooseberry",
@@ -1964,7 +2010,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1990,7 +2036,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/gooseberry.webp"
     },
     {
       "id": "blackcurrant",
@@ -2002,7 +2049,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2028,7 +2075,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/blackcurrant.webp"
     },
     {
       "id": "redcurrant",
@@ -2040,7 +2088,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2066,7 +2114,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/redcurrant.webp"
     },
     {
       "id": "cranberry",
@@ -2078,7 +2127,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2104,7 +2153,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/cranberry.webp"
     },
     {
       "id": "elderberry",
@@ -2116,7 +2166,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2142,7 +2192,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/elderberry.webp"
     },
     {
       "id": "quince",
@@ -2154,7 +2205,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2180,7 +2231,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/quince.webp"
     },
     {
       "id": "tamarind",
@@ -2192,7 +2244,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2218,7 +2270,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/tamarind.webp"
     },
     {
       "id": "wood-apple",
@@ -2230,7 +2283,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2256,7 +2309,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/wood-apple.webp"
     },
     {
       "id": "bael",
@@ -2268,7 +2322,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2294,7 +2348,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/bael.webp"
     },
     {
       "id": "amla",
@@ -2306,7 +2361,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2332,7 +2387,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/amla.webp"
     },
     {
       "id": "jamun",
@@ -2344,7 +2400,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2370,7 +2426,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/jamun.webp"
     },
     {
       "id": "ber",
@@ -2382,7 +2439,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2408,7 +2465,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/ber.webp"
     },
     {
       "id": "karonda",
@@ -2420,7 +2478,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2446,7 +2504,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/karonda.webp"
     },
     {
       "id": "chikoo",
@@ -2458,7 +2517,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2484,7 +2543,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/chikoo.webp"
     },
     {
       "id": "musk-melon",
@@ -2496,7 +2556,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2522,7 +2582,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/musk-melon.webp"
     },
     {
       "id": "cantaloupe",
@@ -2534,7 +2595,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2560,7 +2621,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/cantaloupe.webp"
     },
     {
       "id": "honeydew",
@@ -2572,7 +2634,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2589,8 +2651,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/fruits/images/honeydew.webp",
+        "hero": "/fruits/images/honeydew.webp"
       },
       "seo": {
         "title": null,
@@ -2598,7 +2660,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/honeydew.webp"
     },
     {
       "id": "plantain",
@@ -2610,7 +2673,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2627,8 +2690,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/fruits/images/plantain.webp",
+        "hero": "/fruits/images/plantain.webp"
       },
       "seo": {
         "title": null,
@@ -2636,7 +2699,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/plantain.webp"
     },
     {
       "id": "breadfruit",
@@ -2648,7 +2712,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2665,8 +2729,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/breadfruit.webp",
-        "hero": "/images/fruits/breadfruit-hero.webp"
+        "thumbnail": "/fruits/images/breadfruit.webp",
+        "hero": "/fruits/images/breadfruit.webp"
       },
       "seo": {
         "title": null,
@@ -2674,7 +2738,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/breadfruit.webp"
     },
     {
       "id": "feijoa",
@@ -2686,7 +2751,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2703,8 +2768,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/feijoa.webp",
-        "hero": "/images/fruits/feijoa-hero.webp"
+        "thumbnail": "/fruits/images/feijoa.webp",
+        "hero": "/fruits/images/feijoa.webp"
       },
       "seo": {
         "title": null,
@@ -2712,7 +2777,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/feijoa.webp"
     },
     {
       "id": "cape-gooseberry",
@@ -2724,7 +2790,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2741,8 +2807,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/cape-gooseberry.webp",
-        "hero": "/images/fruits/cape-gooseberry-hero.webp"
+        "thumbnail": "/fruits/images/cape-gooseberry.webp",
+        "hero": "/fruits/images/cape-gooseberry.webp"
       },
       "seo": {
         "title": null,
@@ -2750,7 +2816,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/cape-gooseberry.webp"
     },
     {
       "id": "dragon-fruit-yellow",
@@ -2762,7 +2829,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2779,8 +2846,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/dragon-fruit-yellow.webp",
-        "hero": "/images/fruits/dragon-fruit-yellow-hero.webp"
+        "thumbnail": "/fruits/images/dragon-fruit-yellow.webp",
+        "hero": "/fruits/images/dragon-fruit-yellow.webp"
       },
       "seo": {
         "title": null,
@@ -2788,7 +2855,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/dragon-fruit-yellow.webp"
     },
     {
       "id": "durian",
@@ -2800,7 +2868,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2817,8 +2885,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/durian.webp",
-        "hero": "/images/fruits/durian-hero.webp"
+        "thumbnail": "/fruits/images/durian.webp",
+        "hero": "/fruits/images/durian.webp"
       },
       "seo": {
         "title": null,
@@ -2826,7 +2894,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/durian.webp"
     },
     {
       "id": "salak",
@@ -2838,7 +2907,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2855,8 +2924,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/salak.webp",
-        "hero": "/images/fruits/salak-hero.webp"
+        "thumbnail": "/fruits/images/salak.webp",
+        "hero": "/fruits/images/salak.webp"
       },
       "seo": {
         "title": null,
@@ -2864,7 +2933,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/salak.webp"
     },
     {
       "id": "bilberry",
@@ -2876,7 +2946,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2893,8 +2963,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/bilberry.webp",
-        "hero": "/images/fruits/bilberry-hero.webp"
+        "thumbnail": "/fruits/images/bilberry.webp",
+        "hero": "/fruits/images/bilberry.webp"
       },
       "seo": {
         "title": null,
@@ -2902,7 +2972,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/bilberry.webp"
     },
     {
       "id": "boysenberry",
@@ -2914,7 +2985,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2931,8 +3002,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/boysenberry.webp",
-        "hero": "/images/fruits/boysenberry-hero.webp"
+        "thumbnail": "/fruits/images/boysenberry.webp",
+        "hero": "/fruits/images/boysenberry.webp"
       },
       "seo": {
         "title": null,
@@ -2940,7 +3011,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/boysenberry.webp"
     },
     {
       "id": "loganberry",
@@ -2952,7 +3024,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2969,8 +3041,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/loganberry.webp",
-        "hero": "/images/fruits/loganberry-hero.webp"
+        "thumbnail": "/fruits/images/loganberry.webp",
+        "hero": "/fruits/images/loganberry.webp"
       },
       "seo": {
         "title": null,
@@ -2978,7 +3050,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/loganberry.webp"
     },
     {
       "id": "cloudberry",
@@ -2990,7 +3063,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3007,8 +3080,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/cloudberry.webp",
-        "hero": "/images/fruits/cloudberry-hero.webp"
+        "thumbnail": "/fruits/images/cloudberry.webp",
+        "hero": "/fruits/images/cloudberry.webp"
       },
       "seo": {
         "title": null,
@@ -3016,7 +3089,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/cloudberry.webp"
     },
     {
       "id": "goji-berry",
@@ -3028,7 +3102,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3045,8 +3119,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/goji-berry.webp",
-        "hero": "/images/fruits/goji-berry-hero.webp"
+        "thumbnail": "/fruits/images/goji-berry.webp",
+        "hero": "/fruits/images/goji-berry.webp"
       },
       "seo": {
         "title": null,
@@ -3054,7 +3128,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/goji-berry.webp"
     },
     {
       "id": "aronia",
@@ -3066,7 +3141,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3083,8 +3158,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/aronia.webp",
-        "hero": "/images/fruits/aronia-hero.webp"
+        "thumbnail": "/fruits/images/aronia.webp",
+        "hero": "/fruits/images/aronia.webp"
       },
       "seo": {
         "title": null,
@@ -3092,7 +3167,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/aronia.webp"
     },
     {
       "id": "kiwano",
@@ -3104,7 +3180,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 50,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -3121,8 +3197,8 @@
       "season": null,
       "commonNames": null,
       "images": {
-        "thumbnail": "/images/fruits/kiwano.webp",
-        "hero": "/images/fruits/kiwano-hero.webp"
+        "thumbnail": "/fruits/images/kiwano.webp",
+        "hero": "/fruits/images/kiwano.webp"
       },
       "seo": {
         "title": null,
@@ -3130,7 +3206,2156 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fruits/images/kiwano.webp"
+    },
+    {
+      "id": "ice-apple",
+      "name": "Ice Apple (Nungu / Tadgola)",
+      "slug": "ice-apple",
+      "category": "Tropical",
+      "botanicalName": "Borassus flabellifer",
+      "originClimate": "Tropical South & Southeast Asia",
+      "description": "Translucent hydrating super-fruit rich in cooling electrolytes",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 10.2,
+        "fiber_g": 1.1,
+        "protein_g": 0.8,
+        "fat_g": 0.1,
+        "sugars_g": 8.5,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 180,
+        "calcium_mg": 27
+      },
+      "healthBenefits": [
+        "Profound Cellular Hydration",
+        "Ayurvedic Cooling Power",
+        "Liver & Detoxification Support",
+        "Soothes Prickly Heat & Skin",
+        "Gentle Natural Glucose"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Nungu Rose Milk Elixir",
+        "Ice Apple & Mint Quencher"
+      ],
+      "selectionTips": "Select firm, richly colored Ice Apple with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Nungu",
+        "Tadgola",
+        "Nongu",
+        "Palmyra Palm Fruit",
+        "Taal"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/ice-apple.webp",
+        "hero": "/fruits/images/ice-apple.webp"
+      },
+      "seo": {
+        "title": "Ice Apple (Nungu / Tadgola) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Ice Apple (Nungu / Tadgola) (Borassus flabellifer): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "ice-apple",
+          "Nungu",
+          "Tadgola",
+          "Nongu",
+          "Palmyra Palm Fruit",
+          "Taal",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/ice-apple.webp"
+    },
+    {
+      "id": "water-apple",
+      "name": "Water Apple (Rose Apple / Jamrul)",
+      "slug": "water-apple",
+      "category": "Tropical",
+      "botanicalName": "Syzygium aqueum",
+      "originClimate": "Tropical Southeast Asia & India",
+      "description": "Crisp bell-shaped hydrating fruit rich in Vitamin C & bioflavonoids",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.7,
+        "fiber_g": 1.9,
+        "protein_g": 0.6,
+        "fat_g": 0.3,
+        "sugars_g": 4.5,
+        "vitaminC_mg": 22.3,
+        "potassium_mg": 123,
+        "calcium_mg": 29
+      },
+      "healthBenefits": [
+        "Ultra-Low-Calorie Hydration",
+        "High Vitamin C Immunity",
+        "Blood Sugar Regulation",
+        "Digestive Cleanse",
+        "Dermal Radiance"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Crisp Water Apple Slaw"
+      ],
+      "selectionTips": "Select firm, richly colored Water Apple with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Jamrul",
+        "Chamba",
+        "Bell Fruit",
+        "Water Cherry",
+        "Jambu Air"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/water-apple.webp",
+        "hero": "/fruits/images/water-apple.webp"
+      },
+      "seo": {
+        "title": "Water Apple (Rose Apple / Jamrul) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Water Apple (Rose Apple / Jamrul) (Syzygium aqueum): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "water-apple",
+          "Jamrul",
+          "Chamba",
+          "Bell Fruit",
+          "Water Cherry",
+          "Jambu Air",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/water-apple.webp"
+    },
+    {
+      "id": "kokum",
+      "name": "Kokum",
+      "slug": "kokum",
+      "category": "Tropical",
+      "botanicalName": "Garcinia indica",
+      "originClimate": "Western Ghats, India",
+      "description": "Coastal cooling super-fruit rich in garcinol & hydroxycitric acid",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 60,
+        "carbohydrates_g": 14.3,
+        "fiber_g": 2.3,
+        "protein_g": 0.5,
+        "fat_g": 0.1,
+        "sugars_g": 9.2,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 165
+      },
+      "healthBenefits": [
+        "Natural Acidity & Heartburn Buffer",
+        "Potent Garcinol Anti-Inflammatory",
+        "Metabolic & Lipid Support (HCA)",
+        "Superior Sunstroke Protection",
+        "Hepatic Cleansing"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Traditional Solkadhi"
+      ],
+      "selectionTips": "Select firm, richly colored Kokum with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Bhirand",
+        "Ratamba",
+        "Punarpuli",
+        "Murugalu",
+        "Mangosteen cousin"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/kokum.webp",
+        "hero": "/fruits/images/kokum.webp"
+      },
+      "seo": {
+        "title": "Kokum - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Kokum (Garcinia indica): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "kokum",
+          "Bhirand",
+          "Ratamba",
+          "Punarpuli",
+          "Murugalu",
+          "Mangosteen cousin",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/kokum.webp"
+    },
+    {
+      "id": "phalsa",
+      "name": "Phalsa (Falsa)",
+      "slug": "phalsa",
+      "category": "Berry",
+      "botanicalName": "Grewia asiatica",
+      "originClimate": "Subtropical & Tropical India",
+      "description": "Tangy purple summer berry rich in bioavailable iron & antioxidants",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 72,
+        "carbohydrates_g": 14.7,
+        "fiber_g": 5.5,
+        "protein_g": 1.3,
+        "fat_g": 0.4,
+        "sugars_g": 10.1,
+        "vitaminC_mg": 22.0,
+        "potassium_mg": 350,
+        "iron_mg": 3.1,
+        "calcium_mg": 129
+      },
+      "healthBenefits": [
+        "Bioavailable Iron for Hemoglobin",
+        "Anthocyanin Free-Radical Defense",
+        "Cardiovascular Potassium",
+        "Dense Prebiotic Fiber",
+        "Throat & Respiratory Ease"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Kala Namak Phalsa Sherbat"
+      ],
+      "selectionTips": "Select firm, richly colored Phalsa with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Falsa",
+        "Indian Sherbet Berry",
+        "Shukri"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/phalsa.webp",
+        "hero": "/fruits/images/phalsa.webp"
+      },
+      "seo": {
+        "title": "Phalsa (Falsa) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Phalsa (Falsa) (Grewia asiatica): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "phalsa",
+          "Falsa",
+          "Indian Sherbet Berry",
+          "Shukri",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/phalsa.webp"
+    },
+    {
+      "id": "star-gooseberry",
+      "name": "Star Gooseberry (Aranelli)",
+      "slug": "star-gooseberry",
+      "category": "Tropical",
+      "botanicalName": "Phyllanthus acidus",
+      "originClimate": "Tropical Asia",
+      "description": "Ribbed sour tree berry delivering intense Vitamin C & digestive zest",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 28,
+        "carbohydrates_g": 6.4,
+        "fiber_g": 1.8,
+        "protein_g": 0.7,
+        "fat_g": 0.5,
+        "sugars_g": 3.1,
+        "vitaminC_mg": 31.5,
+        "potassium_mg": 140,
+        "calcium_mg": 18
+      },
+      "healthBenefits": [
+        "Robust Vitamin C Surge",
+        "Salivary & Gastric Ignition",
+        "Hepatic Tonic",
+        "Collagen Synthesis Support",
+        "Alkalizing Post-Digestive Effect"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Traditional Aranelli Quick Pickle"
+      ],
+      "selectionTips": "Select firm, richly colored Star Gooseberry with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Aranelli",
+        "Harfarauri",
+        "Otaheite Gooseberry",
+        "Chalmeri",
+        "Star Berry"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/star-gooseberry.webp",
+        "hero": "/fruits/images/star-gooseberry.webp"
+      },
+      "seo": {
+        "title": "Star Gooseberry (Aranelli) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Star Gooseberry (Aranelli) (Phyllanthus acidus): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "star-gooseberry",
+          "Aranelli",
+          "Harfarauri",
+          "Otaheite Gooseberry",
+          "Chalmeri",
+          "Star Berry",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/star-gooseberry.webp"
+    },
+    {
+      "id": "lasora",
+      "name": "Lasora (Gunda / Indian Cherry)",
+      "slug": "lasora",
+      "category": "Drupe",
+      "botanicalName": "Cordia myxa",
+      "originClimate": "Subtropical India & Middle East",
+      "description": "Traditional mucilage-dense drupe supporting respiratory & gut health",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 48,
+        "carbohydrates_g": 10.5,
+        "fiber_g": 2.4,
+        "protein_g": 1.5,
+        "fat_g": 0.2,
+        "sugars_g": 7.2,
+        "vitaminC_mg": 14.0,
+        "potassium_mg": 195,
+        "calcium_mg": 42
+      },
+      "healthBenefits": [
+        "Natural Soothing Demulcent",
+        "Bronchial Health & Cough Relief",
+        "Anti-Inflammatory Terpenoids",
+        "Ulcer Healing Support",
+        "Bone-Supporting Minerals"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Gujarati Stuffed Gunda Sambhariya"
+      ],
+      "selectionTips": "Select firm, richly colored Lasora with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Gunda",
+        "Lasura",
+        "Indian Cherry",
+        "Sebastan Plum",
+        "Glue Berry"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/lasora.webp",
+        "hero": "/fruits/images/lasora.webp"
+      },
+      "seo": {
+        "title": "Lasora (Gunda / Indian Cherry) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Lasora (Gunda / Indian Cherry) (Cordia myxa): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "lasora",
+          "Gunda",
+          "Lasura",
+          "Indian Cherry",
+          "Sebastan Plum",
+          "Glue Berry",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/lasora.webp"
+    },
+    {
+      "id": "kodampuli",
+      "name": "Malabar Tamarind (Kodampuli)",
+      "slug": "kodampuli",
+      "category": "Tropical",
+      "botanicalName": "Garcinia cambogia",
+      "originClimate": "Western Ghats & Coastal Southern India",
+      "description": "Sun-dried souring fruit loaded with hydroxycitric acid (HCA) for metabolic balance",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 55,
+        "carbohydrates_g": 12.8,
+        "fiber_g": 3.1,
+        "protein_g": 0.8,
+        "fat_g": 0.2,
+        "sugars_g": 8.0,
+        "vitaminC_mg": 10.5,
+        "potassium_mg": 175,
+        "calcium_mg": 32
+      },
+      "healthBenefits": [
+        "Active Hydroxycitric Acid (HCA)",
+        "Natural Appetite Satiety",
+        "Intestinal Antimicrobial Barrier",
+        "Gastric Mucosa Protection",
+        "Authentic Clean Tartness"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Traditional Kerala Kodampuli Curry"
+      ],
+      "selectionTips": "Select firm, richly colored Malabar Tamarind with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Kudampuli",
+        "Fish Tamarind",
+        "Gambooge",
+        "Goraka",
+        "Malabar Tamarind"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/kodampuli.webp",
+        "hero": "/fruits/images/kodampuli.webp"
+      },
+      "seo": {
+        "title": "Malabar Tamarind (Kodampuli) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Malabar Tamarind (Kodampuli) (Garcinia cambogia): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "kodampuli",
+          "Kudampuli",
+          "Fish Tamarind",
+          "Gambooge",
+          "Goraka",
+          "Malabar Tamarind",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/kodampuli.webp"
+    },
+    {
+      "id": "asian-pear",
+      "name": "Asian Pear (Nashi Pear)",
+      "slug": "asian-pear",
+      "category": "Pome",
+      "botanicalName": "Pyrus pyrifolia",
+      "originClimate": "Temperate East Asia",
+      "description": "Crisp round water pear delivering refreshing crunch & soluble fiber",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 42,
+        "carbohydrates_g": 10.65,
+        "fiber_g": 3.6,
+        "protein_g": 0.5,
+        "fat_g": 0.23,
+        "sugars_g": 7.05,
+        "vitaminC_mg": 3.8,
+        "potassium_mg": 121,
+        "calcium_mg": 4
+      },
+      "healthBenefits": [
+        "Soluble & Insoluble Fiber Balance",
+        "Traditional Lung Moistener",
+        "Crisp Cellular Moisture",
+        "Trace Boron for Bone Strength",
+        "Low-Sodium Vascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Crisp Asian Pear & Walnut Salad"
+      ],
+      "selectionTips": "Select firm, richly colored Asian Pear with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Nashi Pear",
+        "Japanese Pear",
+        "Korean Pear",
+        "Apple Pear",
+        "Sand Pear"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/asian-pear.webp",
+        "hero": "/fruits/images/asian-pear.webp"
+      },
+      "seo": {
+        "title": "Asian Pear (Nashi Pear) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Asian Pear (Nashi Pear) (Pyrus pyrifolia): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "asian-pear",
+          "Nashi Pear",
+          "Japanese Pear",
+          "Korean Pear",
+          "Apple Pear",
+          "Sand Pear",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/asian-pear.webp"
+    },
+    {
+      "id": "kumquat",
+      "name": "Kumquat",
+      "slug": "kumquat",
+      "category": "Citrus",
+      "botanicalName": "Fortunella japonica",
+      "originClimate": "Subtropical & East Asia",
+      "description": "Whole-eaten miniature citrus offering flavonoid-rich sweet peels & tart juice",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 71,
+        "carbohydrates_g": 15.9,
+        "fiber_g": 6.5,
+        "protein_g": 1.88,
+        "fat_g": 0.86,
+        "sugars_g": 9.36,
+        "vitaminC_mg": 43.9,
+        "potassium_mg": 186,
+        "calcium_mg": 62
+      },
+      "healthBenefits": [
+        "Nutrient-Dense Edible Peel",
+        "Unrivaled Citrus Fiber",
+        "Robust Vitamin C Surge",
+        "Plant Calcium Concentration",
+        "Essential Oil Antimicrobial Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Kumquat & Spinach Salad"
+      ],
+      "selectionTips": "Select firm, richly colored Kumquat with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Cumquat",
+        "Marumi Kumquat",
+        "Golden Orange"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/kumquat.webp",
+        "hero": "/fruits/images/kumquat.webp"
+      },
+      "seo": {
+        "title": "Kumquat - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Kumquat (Fortunella japonica): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "kumquat",
+          "Cumquat",
+          "Marumi Kumquat",
+          "Golden Orange",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/kumquat.webp"
+    },
+    {
+      "id": "blood-orange",
+      "name": "Blood Orange",
+      "slug": "blood-orange",
+      "category": "Citrus",
+      "botanicalName": "Citrus sinensis [blood]",
+      "originClimate": "Mediterranean & Subtropical",
+      "description": "Deep crimson citrus loaded with potent anthocyanins & Vitamin C",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 50,
+        "carbohydrates_g": 11.75,
+        "fiber_g": 2.4,
+        "protein_g": 0.9,
+        "fat_g": 0.12,
+        "sugars_g": 9.35,
+        "vitaminC_mg": 53.2,
+        "potassium_mg": 181,
+        "calcium_mg": 40
+      },
+      "healthBenefits": [
+        "Anthocyanin Pigment Protection",
+        "Supercharged Vitamin C Shield",
+        "Endothelial Flexibility & Tone",
+        "UV Damage Neutralization",
+        "Potassium-Rich Rehydration"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Sicilian Blood Orange & Fennel Salad"
+      ],
+      "selectionTips": "Select firm, richly colored Blood Orange with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Moro Orange",
+        "Tarocco",
+        "Sanguinello",
+        "Crimson Orange"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/blood-orange.webp",
+        "hero": "/fruits/images/blood-orange.webp"
+      },
+      "seo": {
+        "title": "Blood Orange - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Blood Orange (Citrus sinensis [blood]): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "blood-orange",
+          "Moro Orange",
+          "Tarocco",
+          "Sanguinello",
+          "Crimson Orange",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/blood-orange.webp"
+    },
+    {
+      "id": "cherimoya",
+      "name": "Cherimoya",
+      "slug": "cherimoya",
+      "category": "Tropical",
+      "botanicalName": "Annona cherimola",
+      "originClimate": "Andean Highlands & Subtropics",
+      "description": "Velvety custard fruit delivering B-complex vitamins & digestive potassium",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 75,
+        "carbohydrates_g": 17.71,
+        "fiber_g": 3.0,
+        "protein_g": 1.57,
+        "fat_g": 0.68,
+        "sugars_g": 12.87,
+        "vitaminC_mg": 12.6,
+        "potassium_mg": 287,
+        "magnesium_mg": 17
+      },
+      "healthBenefits": [
+        "Vitamin B6 Neurotransmitter Support",
+        "Electrolyte & Heart Balance",
+        "Lutein Carotenoid Eye Shield",
+        "Creamy Soluble Pectin",
+        "Annonaceous Acetogenins"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Chilled Cherimoya Lime Parfait"
+      ],
+      "selectionTips": "Select firm, richly colored Cherimoya with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Chirimoya",
+        "Custard Apple of the Andes",
+        "Ice Cream Fruit"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/cherimoya.webp",
+        "hero": "/fruits/images/cherimoya.webp"
+      },
+      "seo": {
+        "title": "Cherimoya - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Cherimoya (Annona cherimola): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "cherimoya",
+          "Chirimoya",
+          "Custard Apple of the Andes",
+          "Ice Cream Fruit",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/cherimoya.webp"
+    },
+    {
+      "id": "lingonberry",
+      "name": "Lingonberry (Cowberry)",
+      "slug": "lingonberry",
+      "category": "Berry",
+      "botanicalName": "Vaccinium vitis-idaea",
+      "originClimate": "Boreal & Subarctic Northern Hemisphere",
+      "description": "Wild Nordic tart super-berry packed with quercetin & polyphenols",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 54,
+        "carbohydrates_g": 11.5,
+        "fiber_g": 3.7,
+        "protein_g": 0.75,
+        "fat_g": 0.54,
+        "sugars_g": 5.74,
+        "vitaminC_mg": 11.0,
+        "potassium_mg": 80
+      },
+      "healthBenefits": [
+        "A-Type Proanthocyanidins for UTI Prevention",
+        "Blunts Post-Meal Blood Sugar Spikes",
+        "Gut Barrier & Microbiome Integrity",
+        "Dense Quercetin Anti-Inflammatory",
+        "Natural Benzoic Acid Shield"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Traditional Wild Lingonberry Compote"
+      ],
+      "selectionTips": "Select firm, richly colored Lingonberry with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Cowberry",
+        "Foxberry",
+        "Mountain Cranberry",
+        "Partridgeberry"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/lingonberry.webp",
+        "hero": "/fruits/images/lingonberry.webp"
+      },
+      "seo": {
+        "title": "Lingonberry (Cowberry) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Lingonberry (Cowberry) (Vaccinium vitis-idaea): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "lingonberry",
+          "Cowberry",
+          "Foxberry",
+          "Mountain Cranberry",
+          "Partridgeberry",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/lingonberry.webp"
+    },
+    {
+      "id": "black-sapote",
+      "name": "Black Sapote (Chocolate Pudding Fruit)",
+      "slug": "black-sapote",
+      "category": "Tropical",
+      "botanicalName": "Diospyros nigra",
+      "originClimate": "Tropical Mesoamerica & Australia",
+      "description": "Rich dessert-like persimmon relative with dark chocolate-custard pulp & high Vitamin C",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 65,
+        "carbohydrates_g": 15.2,
+        "fiber_g": 3.4,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 11.0,
+        "vitaminC_mg": 130.0,
+        "potassium_mg": 220,
+        "calcium_mg": 22
+      },
+      "healthBenefits": [
+        "Extraordinary Vitamin C Payload",
+        "Guilt-Free Chocolate Custard",
+        "Carotenoids for Eye Vitality",
+        "Gentle Intestinal Cleansing",
+        "Gradual Glycemic Release"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Guilt-Free Black Sapote Chocolate Mousse"
+      ],
+      "selectionTips": "Select firm, richly colored Black Sapote with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Chocolate Pudding Fruit",
+        "Black Persimmon",
+        "Zapote Negro"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/black-sapote.webp",
+        "hero": "/fruits/images/black-sapote.webp"
+      },
+      "seo": {
+        "title": "Black Sapote (Chocolate Pudding Fruit) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Black Sapote (Chocolate Pudding Fruit) (Diospyros nigra): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "black-sapote",
+          "Chocolate Pudding Fruit",
+          "Black Persimmon",
+          "Zapote Negro",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/black-sapote.webp"
+    },
+    {
+      "id": "mamey-sapote",
+      "name": "Mamey Sapote",
+      "slug": "mamey-sapote",
+      "category": "Tropical",
+      "botanicalName": "Pouteria sapota",
+      "originClimate": "Tropical Central America & Caribbean",
+      "description": "Creamy salmon-orange fruit abundant in provitamin A carotenoids & dietary fiber",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 124,
+        "carbohydrates_g": 32.1,
+        "fiber_g": 5.4,
+        "protein_g": 1.45,
+        "fat_g": 0.46,
+        "sugars_g": 20.14,
+        "vitaminC_mg": 23.0,
+        "potassium_mg": 454,
+        "vitaminB6_mg": 0.72
+      },
+      "healthBenefits": [
+        "Dense Provitamin A Carotenoids",
+        "Potassium-Driven Athletic Endurance",
+        "High Vitamin B6 for Cognitive Focus",
+        "Satiating Fiber Matrix",
+        "Deep Dermal Elasticity"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Classic Cuban Batido de Mamey"
+      ],
+      "selectionTips": "Select firm, richly colored Mamey Sapote with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Zapote Mamey",
+        "Marmalade Plum",
+        "Mamey Colorado"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/mamey-sapote.webp",
+        "hero": "/fruits/images/mamey-sapote.webp"
+      },
+      "seo": {
+        "title": "Mamey Sapote - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Mamey Sapote (Pouteria sapota): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "mamey-sapote",
+          "Zapote Mamey",
+          "Marmalade Plum",
+          "Mamey Colorado",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/mamey-sapote.webp"
+    },
+    {
+      "id": "miracle-fruit",
+      "name": "Miracle Fruit (Miracle Berry)",
+      "slug": "miracle-fruit",
+      "category": "Berry",
+      "botanicalName": "Synsepalum dulcificum",
+      "originClimate": "Tropical West Africa",
+      "description": "Exotic red berry containing miraculin to naturally transform taste perception",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 38,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 2.1,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 18.0,
+        "potassium_mg": 110
+      },
+      "healthBenefits": [
+        "Miraculin Taste Transformation",
+        "Natural Sugar Elimination",
+        "Chemotherapy Dysgeusia Support",
+        "Flavonoid Cellular Defense",
+        "Natural Vitamin C Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": [
+        "Zero-Sugar Miracle Lemonade"
+      ],
+      "selectionTips": "Select firm, richly colored Miracle Fruit with smooth undamaged skin.",
+      "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
+      "season": "Seasonal availability across peak harvest periods",
+      "commonNames": [
+        "Miracle Berry",
+        "Miraculous Berry",
+        "Sweet Berry",
+        "Asaa"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/miracle-fruit.webp",
+        "hero": "/fruits/images/miracle-fruit.webp"
+      },
+      "seo": {
+        "title": "Miracle Fruit (Miracle Berry) - Health Benefits, Nutrition & Profile",
+        "description": "Learn about Miracle Fruit (Miracle Berry) (Synsepalum dulcificum): nutritional values, health benefits, calories, vitamins, and culinary uses.",
+        "keywords": [
+          "miracle-fruit",
+          "Miracle Berry",
+          "Miraculous Berry",
+          "Sweet Berry",
+          "Asaa",
+          "fruit",
+          "nutrition",
+          "healthy living"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "U.S. Department of Agriculture & ICMR-NIN",
+          "database": "FoodData Central / Indian Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/miracle-fruit.webp"
+    },
+    {
+      "id": "red-banana",
+      "name": "Red Banana (Sevvazhai / Dacca Red)",
+      "slug": "red-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa acuminata 'Red Dacca'",
+      "originClimate": "Tropical",
+      "description": "Red Banana (Musa acuminata 'Red Dacca'), famously known in South India as Sevvazhai, features a magnificent dark crimson-purplish peel and creamy pink-hued flesh. Renowned for containing 3 to 5 times more beta-carotene and lutein than yellow bananas, it delivers superior cellular eye protection and bioavailable potassium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 90,
+        "carbohydrates_g": 22.8,
+        "fiber_g": 3.0,
+        "protein_g": 1.3,
+        "fat_g": 0.3,
+        "sugars_g": 12.0,
+        "vitaminC_mg": 9.8,
+        "potassium_mg": 358
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/red-banana.webp",
+        "hero": "/fruits/images/red-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/red-banana.webp"
+    },
+    {
+      "id": "nendran-banana",
+      "name": "Nendran Banana (Kerala Plantain)",
+      "slug": "nendran-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa paradisiaca 'Nendran'",
+      "originClimate": "Tropical",
+      "description": "Nendran Banana is the crown jewel of Kerala horticulture. Large, angular, and rich golden-yellow when ripe, Nendran is prized for its high resistant starch and dense potassium. Traditionally steamed as an easily digestible energy meal or sun-dried into baby weaning powder, it fuels healthy muscular tone and gut microflora.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 112,
+        "carbohydrates_g": 27.5,
+        "fiber_g": 3.2,
+        "protein_g": 1.2,
+        "fat_g": 0.2,
+        "sugars_g": 14.0,
+        "vitaminC_mg": 12.0,
+        "potassium_mg": 420
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/nendran-banana.webp",
+        "hero": "/fruits/images/nendran-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/nendran-banana.webp"
+    },
+    {
+      "id": "yelakki-banana",
+      "name": "Yelakki Banana (Elakki / Baby Banana)",
+      "slug": "yelakki-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa acuminata 'Ney Poovan'",
+      "originClimate": "Tropical",
+      "description": "Yelakki (also known as Elakki or Champa) is a miniature banana celebrated for its cardamon-tinged fragrance and thin papery yellow skin. Naturally portion-controlled and exceptionally easy on the stomach, it provides quick, clean electrolyte rehydration for active individuals and children.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 88,
+        "carbohydrates_g": 22.5,
+        "fiber_g": 2.5,
+        "protein_g": 1.1,
+        "fat_g": 0.2,
+        "sugars_g": 13.5,
+        "vitaminC_mg": 8.5,
+        "potassium_mg": 360
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/yelakki-banana.webp",
+        "hero": "/fruits/images/yelakki-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/yelakki-banana.webp"
+    },
+    {
+      "id": "rasthali-banana",
+      "name": "Rasthali Banana (Silk Banana / Malbhog)",
+      "slug": "rasthali-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa acuminata 'Rasthali'",
+      "originClimate": "Tropical",
+      "description": "Rasthali (Silk Banana, known as Malbhog in North India) is celebrated for its exquisite silky texture and sweet aroma with hints of apple. In traditional Ayurvedic dietary principles, Rasthali is considered deeply cooling for Pitta dosha and restorative to gastrointestinal mucosa.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 92,
+        "carbohydrates_g": 23.2,
+        "fiber_g": 2.4,
+        "protein_g": 1.15,
+        "fat_g": 0.25,
+        "sugars_g": 14.2,
+        "vitaminC_mg": 8.0,
+        "potassium_mg": 350
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/rasthali-banana.webp",
+        "hero": "/fruits/images/rasthali-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/rasthali-banana.webp"
+    },
+    {
+      "id": "poovan-banana",
+      "name": "Poovan Banana (Mysore Banana / Champa)",
+      "slug": "poovan-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa acuminata 'Poovan'",
+      "originClimate": "Tropical",
+      "description": "Poovan (Mysore Banana) is one of India's most widely consumed daily bananas. Featuring a distinct sub-acid, sweet-and-sour profile, its dense soluble pectin content makes it an exceptional prebiotic fruit for stimulating natural daily bowel regularity and digestive comfort.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 86,
+        "carbohydrates_g": 21.8,
+        "fiber_g": 2.8,
+        "protein_g": 1.05,
+        "fat_g": 0.2,
+        "sugars_g": 12.8,
+        "vitaminC_mg": 9.1,
+        "potassium_mg": 345
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/poovan-banana.webp",
+        "hero": "/fruits/images/poovan-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/poovan-banana.webp"
+    },
+    {
+      "id": "karpooravalli-banana",
+      "name": "Karpooravalli Banana (Ash Banana)",
+      "slug": "karpooravalli-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa acuminata 'Pisang Awak'",
+      "originClimate": "Tropical",
+      "description": "Karpooravalli is renowned as one of the sweetest bananas in the world. Distinguished by its subtle ash-colored bloom over thick yellow skin, this fruit has been prescribed for centuries in Siddha and Tamil traditional medicine for soothing dry coughs, calming throat irritation, and replenishing vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 95,
+        "carbohydrates_g": 24.0,
+        "fiber_g": 2.7,
+        "protein_g": 1.1,
+        "fat_g": 0.2,
+        "sugars_g": 15.0,
+        "vitaminC_mg": 10.2,
+        "potassium_mg": 365
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/karpooravalli-banana.webp",
+        "hero": "/fruits/images/karpooravalli-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/karpooravalli-banana.webp"
+    },
+    {
+      "id": "green-banana",
+      "name": "Raw Green Banana (Plantain / Vazhaikkai)",
+      "slug": "green-banana",
+      "category": "Tropical",
+      "botanicalName": "Musa paradisiaca (Unripe)",
+      "originClimate": "Tropical",
+      "description": "Raw Green Banana (Vazhaikkai / Cooking Plantain) is celebrated by functional nutritionists as nature's greatest prebiotic powerhouse. Nearly free of simple sugars, its carbohydrates consist of Type-2 Resistant Starch that travels undigested to the colon, where friendly bacteria ferment it into short-chain fatty acids (butyrate) for gut barrier repair.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 89,
+        "carbohydrates_g": 23.0,
+        "fiber_g": 4.0,
+        "protein_g": 1.1,
+        "fat_g": 0.2,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 14.0,
+        "potassium_mg": 400
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/green-banana.webp",
+        "hero": "/fruits/images/green-banana.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/green-banana.webp"
+    },
+    {
+      "id": "green-grape",
+      "name": "Green Grapes (Thompson Seedless)",
+      "slug": "green-grape",
+      "category": "Berries",
+      "botanicalName": "Vitis vinifera 'Thompson Seedless'",
+      "originClimate": "Mediterranean & California",
+      "description": "Green Grapes (Thompson Seedless / Sultana) feature crisp translucent pale-green skin and juicy sweet pulp. Celebrated for their rich catechin polyphenols, vitamin K, and hydrating potassium, green grapes promote cardiovascular fluid balance and cellular vitality without astringent dark tannins.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 69,
+        "carbohydrates_g": 18.1,
+        "fiber_g": 0.9,
+        "protein_g": 0.72,
+        "fat_g": 0.16,
+        "sugars_g": 15.5,
+        "vitaminC_mg": 3.2,
+        "potassium_mg": 191
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/green-grape.webp",
+        "hero": "/fruits/images/green-grape.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/green-grape.webp"
+    },
+    {
+      "id": "red-grape",
+      "name": "Red Grapes (Red Globe / Crimson)",
+      "slug": "red-grape",
+      "category": "Berries",
+      "botanicalName": "Vitis vinifera 'Crimson Seedless'",
+      "originClimate": "Mediterranean & South Asia",
+      "description": "Red Grapes are famed for their deep scarlet and crimson skins, which are among nature's concentrated sources of resveratrol and quercetin. These potent polyphenols actively support arterial dilation, protect blood vessels from oxidative stiffness, and promote healthy youthful skin.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 68,
+        "carbohydrates_g": 17.5,
+        "fiber_g": 1.1,
+        "protein_g": 0.7,
+        "fat_g": 0.2,
+        "sugars_g": 15.0,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 195
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/red-grape.webp",
+        "hero": "/fruits/images/red-grape.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/red-grape.webp"
+    },
+    {
+      "id": "green-apple",
+      "name": "Green Apple (Granny Smith)",
+      "slug": "green-apple",
+      "category": "Pome",
+      "botanicalName": "Malus domestica 'Granny Smith'",
+      "originClimate": "Australia & Temperate Zones",
+      "description": "Green Apple (Granny Smith) is distinguished by its vivid emerald skin and sharp, brisk tartness. Higher in dietary fiber and malic acid but substantially lower in sugar than red apples, Granny Smith feeds beneficial gut microflora (non-digestible fiber) and supports steady post-meal glycemic response.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 52,
+        "carbohydrates_g": 13.6,
+        "fiber_g": 2.8,
+        "protein_g": 0.4,
+        "fat_g": 0.2,
+        "sugars_g": 9.6,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 120
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/green-apple.webp",
+        "hero": "/fruits/images/green-apple.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/green-apple.webp"
+    },
+    {
+      "id": "golden-apple",
+      "name": "Golden Apple (Yellow Delicious)",
+      "slug": "golden-apple",
+      "category": "Pome",
+      "botanicalName": "Malus domestica 'Golden Delicious'",
+      "originClimate": "Temperate Climates",
+      "description": "Golden Apple is renowned for its silky golden-yellow skin and warm honey-like aroma. Mild in acidity and gentle on sensitive digestive tracts, it supplies soluble pectin, boron for bone health, and bioflavonoids that nourish cardiovascular capillaries.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 57,
+        "carbohydrates_g": 14.3,
+        "fiber_g": 2.4,
+        "protein_g": 0.3,
+        "fat_g": 0.15,
+        "sugars_g": 11.1,
+        "vitaminC_mg": 4.8,
+        "potassium_mg": 110
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/golden-apple.webp",
+        "hero": "/fruits/images/golden-apple.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/golden-apple.webp"
+    },
+    {
+      "id": "golden-kiwi",
+      "name": "Golden Kiwi (SunGold Kiwi)",
+      "slug": "golden-kiwi",
+      "category": "Berries",
+      "botanicalName": "Actinidia chinensis",
+      "originClimate": "New Zealand & East Asia",
+      "description": "Golden Kiwi (SunGold) features smooth, hairless bronze skin and brilliant sun-yellow flesh with tiny black seeds. Delivering nearly double the Vitamin C of standard green kiwis (over 160mg per 100g) alongside natural vitamin E, it is an athletic powerhouse for tissue recovery and immune defense.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 63,
+        "carbohydrates_g": 15.8,
+        "fiber_g": 1.4,
+        "protein_g": 1.0,
+        "fat_g": 0.3,
+        "sugars_g": 12.3,
+        "vitaminC_mg": 161.0,
+        "potassium_mg": 315
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/golden-kiwi.webp",
+        "hero": "/fruits/images/golden-kiwi.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/golden-kiwi.webp"
+    },
+    {
+      "id": "pink-guava",
+      "name": "Pink Guava (Ruby Guava)",
+      "slug": "pink-guava",
+      "category": "Tropical",
+      "botanicalName": "Psidium guajava 'Ruby Supreme'",
+      "originClimate": "Tropical Americas & South Asia",
+      "description": "Pink Guava is one of the most nutrient-concentrated super-fruits on Earth. Containing substantially more lycopene than tomatoes and over four times the Vitamin C of fresh oranges, its fragrant coral-pink pulp protects cellular DNA, supports prostate and breast health, and promotes smooth digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 68,
+        "carbohydrates_g": 14.3,
+        "fiber_g": 5.4,
+        "protein_g": 2.5,
+        "fat_g": 0.95,
+        "sugars_g": 8.9,
+        "vitaminC_mg": 228.0,
+        "potassium_mg": 417
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/pink-guava.webp",
+        "hero": "/fruits/images/pink-guava.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/pink-guava.webp"
+    },
+    {
+      "id": "red-dragon-fruit",
+      "name": "Red Dragon Fruit (Pitaya Roja)",
+      "slug": "red-dragon-fruit",
+      "category": "Tropical",
+      "botanicalName": "Hylocereus costaricensis",
+      "originClimate": "Central America & Southeast Asia",
+      "description": "Red Dragon Fruit (Pitaya Roja) features an electrifying deep purple-magenta flesh packed with natural betalain pigments (the same powerful antioxidants found in beets). Rich in plant-based iron and prebiotic oligosaccharides, it actively protects red blood cells and nourishes healthy colon bacteria.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 60,
+        "carbohydrates_g": 12.9,
+        "fiber_g": 3.1,
+        "protein_g": 1.2,
+        "fat_g": 0.6,
+        "sugars_g": 7.7,
+        "vitaminC_mg": 9.0,
+        "potassium_mg": 220
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/red-dragon-fruit.webp",
+        "hero": "/fruits/images/red-dragon-fruit.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/red-dragon-fruit.webp"
+    },
+    {
+      "id": "yellow-watermelon",
+      "name": "Yellow Watermelon",
+      "slug": "yellow-watermelon",
+      "category": "Melons",
+      "botanicalName": "Citrullus lanatus var. yellow",
+      "originClimate": "Africa & Mediterranean",
+      "description": "Yellow Watermelon is an ancient heritage variety with crisp, honey-sweet golden interior flesh. Free of lycopene, its golden glow is created by rich beta-carotene paired with high concentrations of L-citrulline, an amino acid that stimulates nitric oxide production for enhanced arterial blood flow.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": 7.6,
+        "fiber_g": 0.4,
+        "protein_g": 0.6,
+        "fat_g": 0.15,
+        "sugars_g": 6.2,
+        "vitaminC_mg": 8.1,
+        "potassium_mg": 112
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/yellow-watermelon.webp",
+        "hero": "/fruits/images/yellow-watermelon.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/yellow-watermelon.webp"
+    },
+    {
+      "id": "tart-cherry",
+      "name": "Tart Cherry (Montmorency)",
+      "slug": "tart-cherry",
+      "category": "Stone-fruits",
+      "botanicalName": "Prunus cerasus 'Montmorency'",
+      "originClimate": "Eastern Europe & North America",
+      "description": "Tart Cherry (Montmorency sour cherry) is one of the only natural food sources of bioavailable melatonin, which governs healthy sleep-wake circadian cycles. Extensively studied in clinical sports medicine, its potent anthocyanins accelerate muscle recovery and significantly reduce uric acid levels to support joints.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 50,
+        "carbohydrates_g": 12.2,
+        "fiber_g": 1.6,
+        "protein_g": 1.0,
+        "fat_g": 0.3,
+        "sugars_g": 8.5,
+        "vitaminC_mg": 10.0,
+        "potassium_mg": 173
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/tart-cherry.webp",
+        "hero": "/fruits/images/tart-cherry.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/tart-cherry.webp"
+    },
+    {
+      "id": "black-raspberry",
+      "name": "Black Raspberry",
+      "slug": "black-raspberry",
+      "category": "Berries",
+      "botanicalName": "Rubus occidentalis",
+      "originClimate": "North America",
+      "description": "Black Raspberry is completely distinct from blackberries and common red raspberries. Boasting an astounding ORAC antioxidant rating surpassing 19,000 units, its dense ellagic acid and anthocyanin concentrations make it one of the most researched therapeutic berries for cellular longevity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 55,
+        "carbohydrates_g": 12.5,
+        "fiber_g": 5.5,
+        "protein_g": 1.4,
+        "fat_g": 0.5,
+        "sugars_g": 5.0,
+        "vitaminC_mg": 26.0,
+        "potassium_mg": 160
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/black-raspberry.webp",
+        "hero": "/fruits/images/black-raspberry.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/black-raspberry.webp"
+    },
+    {
+      "id": "white-peach",
+      "name": "White Peach",
+      "slug": "white-peach",
+      "category": "Stone-fruits",
+      "botanicalName": "Prunus persica var. platycarpa",
+      "originClimate": "China & Mediterranean",
+      "description": "White Peach is treasured for its velvety blush-pink skin and porcelain-white flesh. With markedly lower natural acidity than yellow peaches, it tastes exceptionally sweet, floral, and smooth while offering gentle hydration and cellular polyphenols.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 39,
+        "carbohydrates_g": 9.5,
+        "fiber_g": 1.5,
+        "protein_g": 0.9,
+        "fat_g": 0.25,
+        "sugars_g": 8.4,
+        "vitaminC_mg": 6.6,
+        "potassium_mg": 190
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/white-peach.webp",
+        "hero": "/fruits/images/white-peach.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/white-peach.webp"
+    },
+    {
+      "id": "yellow-plum",
+      "name": "Yellow Plum (Mirabelle Plum)",
+      "slug": "yellow-plum",
+      "category": "Stone-fruits",
+      "botanicalName": "Prunus domestica subsp. syriaca",
+      "originClimate": "France & Western Asia",
+      "description": "Yellow Plum (Mirabelle Plum) is an esteemed dessert stone fruit with fragrant amber-golden skin and sweet, tender yellow flesh. Its natural sorbitol and dietary fiber provide gentle digestive regularity while supplying vitamin C and protective carotenoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 46,
+        "carbohydrates_g": 11.4,
+        "fiber_g": 1.4,
+        "protein_g": 0.7,
+        "fat_g": 0.28,
+        "sugars_g": 9.9,
+        "vitaminC_mg": 9.5,
+        "potassium_mg": 157
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/yellow-plum.webp",
+        "hero": "/fruits/images/yellow-plum.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/yellow-plum.webp"
+    },
+    {
+      "id": "green-fig",
+      "name": "Green Fig (Kadota / Calimyrna)",
+      "slug": "green-fig",
+      "category": "Tropical",
+      "botanicalName": "Ficus carica 'Kadota'",
+      "originClimate": "Mediterranean & Middle East",
+      "description": "Green Fig (Kadota) is an ancient Mediterranean fruit featuring light yellowish-green skin and a thick, luscious amber-pink honey center. One of the highest plant sources of bioavailable dietary calcium and magnesium, it nourishes bone matrix and digestive transit.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 74,
+        "carbohydrates_g": 19.2,
+        "fiber_g": 2.9,
+        "protein_g": 0.75,
+        "fat_g": 0.3,
+        "sugars_g": 16.3,
+        "vitaminC_mg": 2.0,
+        "potassium_mg": 232
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/green-fig.webp",
+        "hero": "/fruits/images/green-fig.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/green-fig.webp"
+    },
+    {
+      "id": "white-grapefruit",
+      "name": "White Grapefruit (Yellow Grapefruit)",
+      "slug": "white-grapefruit",
+      "category": "Citrus",
+      "botanicalName": "Citrus paradisi 'Duncan'",
+      "originClimate": "Caribbean & Florida",
+      "description": "White Grapefruit (Yellow Grapefruit) is the original heirloom citrus variety prized for its brisk, invigorating bitter-tart flavor. Its high concentration of the flavonoid naringin stimulates healthy hepatic metabolic pathways, aids bile secretion, and supports insulin sensitivity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 33,
+        "carbohydrates_g": 8.4,
+        "fiber_g": 1.6,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 7.3,
+        "vitaminC_mg": 34.0,
+        "potassium_mg": 148
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "commonNames": null,
+      "images": {
+        "thumbnail": "/fruits/images/white-grapefruit.webp",
+        "hero": "/fruits/images/white-grapefruit.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Agricultural Research Service",
+          "database": "Foundation Foods",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/white-grapefruit.webp"
+    },
+    {
+      "id": "toddy-palm-fruit",
+      "name": "Ripe Palmyra Fruit (Panampazham / Toddy Palm Fruit)",
+      "slug": "toddy-palm-fruit",
+      "category": "Tropical",
+      "botanicalName": "Borassus flabellifer",
+      "commonNames": [
+        "Panampazham",
+        "Palmyra Fruit",
+        "Toddy Palm Fruit",
+        "Tala Fruit",
+        "Taad Fruit"
+      ],
+      "description": "Aromatic golden-orange ripe fruit of the palmyra palm, rich in carotenoids, natural pectin & roasted delicacies",
+      "nutrition": {
+        "basis": "per 100 g edible portion, ripe pulp",
+        "calories_kcal": 84,
+        "carbohydrates_g": 20.8,
+        "fiber_g": 3.2,
+        "protein_g": 1.1,
+        "fat_g": 0.2,
+        "sugars_g": 14.5,
+        "potassium_mg": 280,
+        "vitaminC_mg": 16.4
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Cellular Radiance",
+        "Sustained Stamina"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fruits/images/toddy-palm-fruit.webp",
+        "hero": "/fruits/images/toddy-palm-fruit.webp"
+      },
+      "seo": {
+        "title": "Ripe Palmyra Fruit (Panampazham / Toddy Palm Fruit) - Health Benefits & Nutrition",
+        "description": "Aromatic golden-orange ripe fruit of the palmyra palm, rich in carotenoids, natural pectin & roasted delicacies",
+        "keywords": "Panampazham, Palmyra Fruit, Toddy Palm Fruit, Tala Fruit, Taad Fruit"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/fruits/images/toddy-palm-fruit.webp"
+    },
+    {
+      "id": "dwarf-date",
+      "name": "Dwarf Wild Date (Eechampazham / Ceylon Date)",
+      "slug": "dwarf-date",
+      "category": "Drupe",
+      "botanicalName": "Phoenix pusilla",
+      "commonNames": [
+        "Eechampazham",
+        "Siru Eecham",
+        "Dwarf Date",
+        "Ceylon Date",
+        "Wild Indian Date"
+      ],
+      "description": "Indigenous wild shrub date packed with bioavailable non-heme iron, natural fructose & protective polyphenols",
+      "nutrition": {
+        "basis": "per 100 g edible portion, ripe dried",
+        "calories_kcal": 265,
+        "carbohydrates_g": 68.4,
+        "fiber_g": 7.6,
+        "protein_g": 2.5,
+        "fat_g": 0.4,
+        "sugars_g": 58.2,
+        "potassium_mg": 648,
+        "vitaminC_mg": 1.8
+      },
+      "healthBenefits": [
+        "Natural Energy",
+        "Hemoglobin Booster",
+        "Digestive Regularity"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fruits/images/dwarf-date.webp",
+        "hero": "/fruits/images/dwarf-date.webp"
+      },
+      "seo": {
+        "title": "Dwarf Wild Date (Eechampazham / Ceylon Date) - Health Benefits & Nutrition",
+        "description": "Indigenous wild shrub date packed with bioavailable non-heme iron, natural fructose & protective polyphenols",
+        "keywords": "Eechampazham, Siru Eecham, Dwarf Date, Ceylon Date, Wild Indian Date"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/fruits/images/dwarf-date.webp"
+    },
+    {
+      "id": "tender-coconut-pulp",
+      "name": "Tender Coconut Pulp (Elaneer Vazhukkai / Coconut Malai)",
+      "slug": "tender-coconut-pulp",
+      "category": "Fruits",
+      "botanicalName": "Cocos nucifera",
+      "commonNames": [
+        "Elaneer Vazhukkai",
+        "Coconut Malai",
+        "Tender Coconut Meat",
+        "Jelly Coconut Pulp"
+      ],
+      "description": "Soft, translucent young coconut meat delivering soothing prebiotic dietary fiber and antimicrobial lauric acid",
+      "nutrition": {
+        "basis": "per 100 g edible fresh jelly pulp",
+        "calories_kcal": 142,
+        "carbohydrates_g": 7.2,
+        "fiber_g": 4.5,
+        "protein_g": 1.8,
+        "fat_g": 12.5,
+        "sugars_g": 3.8,
+        "potassium_mg": 356,
+        "vitaminC_mg": 2.8
+      },
+      "healthBenefits": [
+        "Cardiovascular Health",
+        "Gut Barrier Soothing",
+        "Cellular Hydration"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fruits/images/tender-coconut-pulp.webp",
+        "hero": "/fruits/images/tender-coconut-pulp.webp"
+      },
+      "seo": {
+        "title": "Tender Coconut Pulp (Elaneer Vazhukkai / Coconut Malai) - Health Benefits & Nutrition",
+        "description": "Soft, translucent young coconut meat delivering soothing prebiotic dietary fiber and antimicrobial lauric acid",
+        "keywords": "Elaneer Vazhukkai, Coconut Malai, Tender Coconut Meat, Jelly Coconut Pulp"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/fruits/images/tender-coconut-pulp.webp",
+      "originClimate": "Tropical & Subtropical"
     }
   ]
 }

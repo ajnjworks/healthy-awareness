@@ -120,7 +120,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
   }
 
   return (
-    <section id="compare" className="scroll-mt-24 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+    <section id="compare" className="scroll-mt-24 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
       {/* Header */}
       <div className="flex items-center justify-between">
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
@@ -143,14 +143,14 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
 
         {/* Target Food - Column 5 to 8 */}
         <div className="col-span-6 sm:col-span-4 flex flex-col items-center space-y-1">
-          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-emerald-500 shadow-xs">
+          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-emerald-500 shadow-xs bg-white dark:bg-slate-800 p-1 flex items-center justify-center">
             <img
               src={t.image}
               alt={t.name}
               onError={(e) => {
-                (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80';
+                (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
               }}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
           </div>
           <span className="text-sm font-extrabold text-slate-900 dark:text-white">{t.name}</span>
@@ -166,14 +166,14 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
 
         {/* Competitor Food - Column 9 to 12 */}
         <div className="col-span-6 sm:col-span-4 flex flex-col items-center space-y-1">
-          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-amber-400 shadow-xs">
+          <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-amber-400 shadow-xs bg-white dark:bg-slate-800 p-1 flex items-center justify-center">
             <img
               src={comp.image}
               alt={comp.name}
               onError={(e) => {
-                (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=300&q=80';
+                (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
               }}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
           </div>
           <span className="text-sm font-extrabold text-slate-900 dark:text-white">{comp.name}</span>

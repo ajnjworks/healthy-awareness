@@ -1,3 +1,4 @@
+// Ancient Millets Catalog - 24 Verified Items
 import rawData from './milletsData.json';
 import rawCatalog from './milletsCatalog.json';
 import { FruitCatalogRecord, FruitProduct, FruitSubCategory } from './fruitsData';

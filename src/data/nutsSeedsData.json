@@ -3,27 +3,27 @@
     {
       "id": "all",
       "name": "All Nuts & Seeds",
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=200&q=80"
+      "image": "/nuts-seeds/images/almonds.webp"
     },
     {
       "id": "tree-nuts",
       "name": "Tree Nuts",
-      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=200&q=80"
+      "image": "/nuts-seeds/images/almonds.webp"
     },
     {
       "id": "dried-fruits",
       "name": "Dried Fruits",
-      "image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=200&q=80"
+      "image": "/nuts-seeds/images/raisins.webp"
     },
     {
       "id": "seeds",
       "name": "Seeds",
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=200&q=80"
+      "image": "/nuts-seeds/images/pine-nuts.webp"
     },
     {
       "id": "legumes-nuts",
       "name": "Legume Nuts",
-      "image": "https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=200&q=80"
+      "image": "/nuts-seeds/images/peanuts.webp"
     }
   ],
   "nutsSeedsList": [
@@ -45,7 +45,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/almonds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -66,7 +66,9 @@
         "sugars_g": 4.35,
         "vitaminC_mg": 0,
         "potassium_mg": 733
-      }
+      },
+      "calories_kcal": 579,
+      "calories": 579
     },
     {
       "id": "walnuts",
@@ -86,7 +88,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/walnuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -107,7 +109,9 @@
         "sugars_g": 2.61,
         "vitaminC_mg": 1.3,
         "potassium_mg": 441
-      }
+      },
+      "calories_kcal": 654,
+      "calories": 654
     },
     {
       "id": "cashews",
@@ -127,7 +131,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1536591375315-1b83886562ea?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/cashews.webp",
       "benefits": [
         {
           "id": "heart",
@@ -148,7 +152,9 @@
         "sugars_g": 5.91,
         "vitaminC_mg": 0.5,
         "potassium_mg": 660
-      }
+      },
+      "calories_kcal": 553,
+      "calories": 553
     },
     {
       "id": "pistachios",
@@ -168,7 +174,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1528751014936-863e6e7a319c?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/pistachios.webp",
       "benefits": [
         {
           "id": "heart",
@@ -189,7 +195,9 @@
         "sugars_g": 7.66,
         "vitaminC_mg": 5.6,
         "potassium_mg": 1025
-      }
+      },
+      "calories_kcal": 560,
+      "calories": 560
     },
     {
       "id": "pecans",
@@ -209,7 +217,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/pecans.webp",
       "benefits": [
         {
           "id": "heart",
@@ -230,7 +238,9 @@
         "sugars_g": 3.97,
         "vitaminC_mg": 1.1,
         "potassium_mg": 410
-      }
+      },
+      "calories_kcal": 691,
+      "calories": 691
     },
     {
       "id": "hazelnuts",
@@ -250,7 +260,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/hazelnuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -271,7 +281,9 @@
         "sugars_g": 4.34,
         "vitaminC_mg": 6.3,
         "potassium_mg": 680
-      }
+      },
+      "calories_kcal": 628,
+      "calories": 628
     },
     {
       "id": "macadamia",
@@ -291,7 +303,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/macadamia.webp",
       "benefits": [
         {
           "id": "heart",
@@ -304,7 +316,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -312,7 +324,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "brazil-nuts",
@@ -332,7 +346,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/brazil-nuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -345,7 +359,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -353,7 +367,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "pine-nuts",
@@ -373,7 +389,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/pine-nuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -386,7 +402,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -394,7 +410,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "chestnuts",
@@ -414,7 +432,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/chestnuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -427,7 +445,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -435,7 +453,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "peanuts",
@@ -455,7 +475,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/peanuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -476,7 +496,9 @@
         "sugars_g": 3.97,
         "vitaminC_mg": 0,
         "potassium_mg": 332
-      }
+      },
+      "calories_kcal": 567,
+      "calories": 567
     },
     {
       "id": "raisins",
@@ -496,7 +518,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/raisins.webp",
       "benefits": [
         {
           "id": "heart",
@@ -517,7 +539,9 @@
         "sugars_g": 59.19,
         "vitaminC_mg": 2.3,
         "potassium_mg": 744
-      }
+      },
+      "calories_kcal": 299,
+      "calories": 299
     },
     {
       "id": "golden-raisins",
@@ -537,7 +561,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/golden-raisins.webp",
       "benefits": [
         {
           "id": "heart",
@@ -550,7 +574,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -558,7 +582,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "black-raisins",
@@ -578,7 +604,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/black-raisins.webp",
       "benefits": [
         {
           "id": "heart",
@@ -591,7 +617,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -599,7 +625,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "dates-dried",
@@ -619,7 +647,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/dates-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -632,7 +660,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -640,7 +668,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "figs-dried",
@@ -660,7 +690,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/figs-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -673,7 +703,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -681,7 +711,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "apricots-dried",
@@ -701,7 +733,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/apricots-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -714,7 +746,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -722,7 +754,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "prunes",
@@ -742,7 +776,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/prunes.webp",
       "benefits": [
         {
           "id": "heart",
@@ -755,7 +789,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -763,7 +797,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "cranberries-dried",
@@ -783,7 +819,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1605697669460-2646b9487c6d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/cranberries-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -796,7 +832,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -804,7 +840,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "mango-dried",
@@ -824,7 +862,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/mango-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -837,7 +875,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -845,7 +883,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "pineapple-dried",
@@ -865,7 +905,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/pineapple-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -878,7 +918,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -886,7 +926,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "banana-dried",
@@ -906,7 +948,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/banana-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -919,7 +961,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -927,7 +969,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "coconut-dried",
@@ -947,7 +991,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/coconut-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -960,7 +1004,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -968,7 +1012,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "goji-berries-dried",
@@ -988,7 +1034,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/goji-berries-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1001,7 +1047,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1009,7 +1055,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "mulberries-dried",
@@ -1029,7 +1077,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/mulberries-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1042,7 +1090,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1050,7 +1098,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "amla-dried",
@@ -1070,7 +1120,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/amla-dried.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1083,7 +1133,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1091,7 +1141,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "dates-medjool",
@@ -1111,7 +1163,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/dates-medjool.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1124,7 +1176,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1132,27 +1184,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "sunflower-seeds",
       "name": "Sunflower Seeds",
-      "score": 9,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.4,
+      "subtitle": "Edible sunflower kernels used as a snack and ingredient.",
       "category": "seeds",
       "botanicalName": "Helianthus annuus",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "584 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "20.8g"
+        },
+        {
+          "label": "Fiber",
+          "value": "8.6g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "51.5g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/sunflower-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1165,7 +1227,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 584,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1173,27 +1235,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 584,
+      "calories": 584
     },
     {
       "id": "pumpkin-seeds",
       "name": "Pumpkin Seeds",
-      "score": 9.3,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.8,
+      "subtitle": "Nutrient-dense seeds commonly eaten roasted or added to meals.",
       "category": "seeds",
       "botanicalName": "Cucurbita spp.",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "559 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "30.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "6g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "49.1g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/pumpkin-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1206,7 +1278,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 559,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1214,27 +1286,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 559,
+      "calories": 559
     },
     {
       "id": "sesame-seeds",
       "name": "Sesame Seeds",
-      "score": 9.6,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.5,
+      "subtitle": "Oil-rich seeds used in Indian cooking and sweets.",
       "category": "seeds",
       "botanicalName": "Sesamum indicum",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "573 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "17.7g"
+        },
+        {
+          "label": "Fiber",
+          "value": "11.8g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "49.7g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/sesame-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1247,7 +1329,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 573,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1255,27 +1337,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 573,
+      "calories": 573
     },
     {
       "id": "chia-seeds",
       "name": "Chia Seeds",
-      "score": 9,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 8.9,
+      "subtitle": "Small seeds rich in fibre and plant omega-3 fats.",
       "category": "seeds",
       "botanicalName": "Salvia hispanica",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "486 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "16.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "34.4g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "30.7g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/chia-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1288,7 +1380,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 486,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1296,27 +1388,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 486,
+      "calories": 486
     },
     {
       "id": "flax-seeds",
       "name": "Flax Seeds",
-      "score": 9.3,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 8.9,
+      "subtitle": "Seeds rich in fibre and alpha-linolenic acid.",
       "category": "seeds",
       "botanicalName": "Linum usitatissimum",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "534 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "18.3g"
+        },
+        {
+          "label": "Fiber",
+          "value": "27.3g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "42.2g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/flax-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1329,7 +1431,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 534,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1337,27 +1439,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 534,
+      "calories": 534
     },
     {
       "id": "hemp-seeds",
       "name": "Hemp Seeds",
-      "score": 9.6,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.4,
+      "subtitle": "Complete plant protein packed with balanced omega-3 and omega-6 fatty acids.",
       "category": "seeds",
       "botanicalName": "Cannabis sativa",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "553 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "31.6g"
+        },
+        {
+          "label": "Fiber",
+          "value": "4.0g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "48.8g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/hemp-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1370,7 +1482,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 553,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1378,27 +1490,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 553,
+      "calories": 553
     },
     {
       "id": "watermelon-seeds",
       "name": "Watermelon Seeds",
-      "score": 9,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.2,
+      "subtitle": "Dense plant protein, bioavailable zinc, and magnesium for heart and reproductive vitality.",
       "category": "seeds",
       "botanicalName": "Citrullus lanatus",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "557 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "28.3g"
+        },
+        {
+          "label": "Fiber",
+          "value": "5.0g"
+        },
+        {
+          "label": "Zinc",
+          "value": "10.2mg"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/watermelon-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1411,7 +1533,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 557,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1419,7 +1541,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 557,
+      "calories": 557
     },
     {
       "id": "melon-seeds",
@@ -1439,7 +1563,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/melon-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1452,7 +1576,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1460,27 +1584,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
     },
     {
       "id": "basil-seeds",
       "name": "Basil Seeds",
-      "score": 9.6,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.4,
+      "subtitle": "Soluble prebiotic fiber, natural body coolant, and gut motility enhancer.",
       "category": "seeds",
       "botanicalName": "Ocimum basilicum",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "442 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Fiber",
+          "value": "40.0g"
+        },
+        {
+          "label": "Protein",
+          "value": "14.8g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "13.8g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/basil-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1493,7 +1627,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 442,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1501,27 +1635,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 442,
+      "calories": 442
     },
     {
       "id": "poppy-seeds",
       "name": "Poppy Seeds",
-      "score": 9,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "score": 9.3,
+      "subtitle": "Exceptional plant calcium (1,438mg/100g) and magnesium for nervous system relaxation and deep sleep.",
       "category": "seeds",
       "botanicalName": "Papaver somniferum",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "525 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Calcium",
+          "value": "1438mg"
+        },
+        {
+          "label": "Fiber",
+          "value": "19.5g"
+        },
+        {
+          "label": "Protein",
+          "value": "18.0g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/poppy-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1534,7 +1678,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 525,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1542,27 +1686,37 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 525,
+      "calories": 525
     },
     {
       "id": "lotus-seeds",
       "name": "Lotus Seeds",
       "score": 9.3,
-      "subtitle": "Nutrient-dense superfood packed with healthy fats, protein, and vitality",
+      "subtitle": "Low-glycemic, antioxidant-dense seed kernel supporting renal and digestive vitality.",
       "category": "seeds",
       "botanicalName": "Nelumbo nucifera",
       "originClimate": "Subtropical and Mediterranean",
       "nutrients": [
         {
-          "label": "Healthy Fats",
-          "icon": "HeartPulse"
+          "label": "Calories",
+          "value": "347 kcal"
         },
         {
-          "label": "Plant Protein",
-          "icon": "Milk"
+          "label": "Protein",
+          "value": "14.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "14.5g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "1.9g"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/seeds/images/lotus-seeds.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1575,7 +1729,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 347,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1583,7 +1737,9 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 347,
+      "calories": 347
     },
     {
       "id": "fox-nuts",
@@ -1603,7 +1759,7 @@
           "icon": "Milk"
         }
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80",
+      "image": "/nuts-seeds/images/fox-nuts.webp",
       "benefits": [
         {
           "id": "heart",
@@ -1616,7 +1772,7 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1624,7 +1780,1003 @@
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
-      }
+      },
+      "calories_kcal": 550,
+      "calories": 550
+    },
+    {
+      "id": "chironji",
+      "name": "Chironji Nuts",
+      "score": 9.1,
+      "subtitle": "Small almond-flavored kernel packed with protein and wholesome linoleic lipids",
+      "category": "tree-nuts",
+      "botanicalName": "Buchanania lanzan",
+      "originClimate": "Tropical Dry Deciduous Forests",
+      "nutrients": [
+        {
+          "label": "Cal: 656 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 19g",
+          "icon": "Milk"
+        }
+      ],
+      "image": "/nuts-seeds/images/chironji.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        },
+        {
+          "id": "skin",
+          "name": "Skin Radiance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 656,
+        "carbohydrates_g": 12.1,
+        "fiber_g": 3.8,
+        "protein_g": 19.0,
+        "fat_g": 59.1,
+        "sugars_g": 2.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 510
+      },
+      "calories_kcal": 656,
+      "calories": 656
+    },
+    {
+      "id": "pili-nuts",
+      "name": "Pili Nuts",
+      "score": 9.3,
+      "subtitle": "Buttery volcanic nut exceptionally rich in heart-healthy monounsaturated fats and magnesium",
+      "category": "tree-nuts",
+      "botanicalName": "Canarium ovatum",
+      "originClimate": "Tropical Volcanic Rain Forests",
+      "nutrients": [
+        {
+          "label": "Cal: 719 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Healthy Fats: 79.6g",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/nuts-seeds/images/pili-nuts.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        },
+        {
+          "id": "brain",
+          "name": "Brain Focus"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 719,
+        "carbohydrates_g": 3.98,
+        "fiber_g": 2.8,
+        "protein_g": 10.8,
+        "fat_g": 79.55,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0.6,
+        "potassium_mg": 507
+      },
+      "calories_kcal": 719,
+      "calories": 719
+    },
+    {
+      "id": "tiger-nuts",
+      "name": "Tiger Nuts",
+      "score": 9.4,
+      "subtitle": "Prebiotic tuberous nut bursting with resistant starch, digestive fiber, and natural sweetness",
+      "category": "tree-nuts",
+      "botanicalName": "Cyperus esculentus",
+      "originClimate": "Mediterranean and West African Basins",
+      "nutrients": [
+        {
+          "label": "Cal: 496 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Prebiotic Fiber: 33g",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/tiger-nuts.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Gut Microbiome"
+        },
+        {
+          "id": "weight",
+          "name": "Satiety Control"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 496,
+        "carbohydrates_g": 63.5,
+        "fiber_g": 33.0,
+        "protein_g": 4.6,
+        "fat_g": 24.9,
+        "sugars_g": 9.1,
+        "vitaminC_mg": 8.0,
+        "potassium_mg": 710
+      },
+      "calories_kcal": 496,
+      "calories": 496
+    },
+    {
+      "id": "baru-nuts",
+      "name": "Baru Nuts",
+      "score": 9.2,
+      "subtitle": "Savory Cerrado legume-nut loaded with superior plant protein, fiber, and antioxidant polyphenols",
+      "category": "tree-nuts",
+      "botanicalName": "Dipteryx alata",
+      "originClimate": "Brazilian Cerrado Savanna",
+      "nutrients": [
+        {
+          "label": "Cal: 520 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 24g",
+          "icon": "Milk"
+        }
+      ],
+      "image": "/nuts-seeds/images/baru-nuts.webp",
+      "benefits": [
+        {
+          "id": "muscle",
+          "name": "Muscle Recovery"
+        },
+        {
+          "id": "energy",
+          "name": "Antioxidant Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, roasted",
+        "calories_kcal": 520,
+        "carbohydrates_g": 26.0,
+        "fiber_g": 14.0,
+        "protein_g": 24.0,
+        "fat_g": 38.0,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 810
+      },
+      "calories_kcal": 520,
+      "calories": 520
+    },
+    {
+      "id": "sacha-inchi",
+      "name": "Sacha Inchi",
+      "score": 9.5,
+      "subtitle": "Amazonian seed-nut revered for exceptional plant-based omega-3 fatty acids and complete protein",
+      "category": "tree-nuts",
+      "botanicalName": "Plukenetia volubilis",
+      "originClimate": "Amazonian Rainforests",
+      "nutrients": [
+        {
+          "label": "Cal: 596 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Omega-3 ALA: 24g",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/nuts-seeds/images/sacha-inchi.webp",
+      "benefits": [
+        {
+          "id": "brain",
+          "name": "Brain Health"
+        },
+        {
+          "id": "heart",
+          "name": "Anti-Inflammatory"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, roasted",
+        "calories_kcal": 596,
+        "carbohydrates_g": 18.0,
+        "fiber_g": 16.0,
+        "protein_g": 29.0,
+        "fat_g": 49.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 1.2,
+        "potassium_mg": 560
+      },
+      "calories_kcal": 596,
+      "calories": 596
+    },
+    {
+      "id": "ginkgo-nuts",
+      "name": "Ginkgo Nuts",
+      "score": 8.9,
+      "subtitle": "Traditional Eastern delicacy rich in unique flavonoids, terpenoids, and steady cellular energy",
+      "category": "tree-nuts",
+      "botanicalName": "Ginkgo biloba",
+      "originClimate": "East Asian Temperate Forests",
+      "nutrients": [
+        {
+          "label": "Cal: 182 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 54mg",
+          "icon": "Sun"
+        }
+      ],
+      "image": "/nuts-seeds/images/ginkgo-nuts.webp",
+      "benefits": [
+        {
+          "id": "brain",
+          "name": "Cognitive Vitality"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Protection"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, boiled/cooked",
+        "calories_kcal": 182,
+        "carbohydrates_g": 37.6,
+        "fiber_g": 7.3,
+        "protein_g": 4.3,
+        "fat_g": 1.7,
+        "sugars_g": 6.2,
+        "vitaminC_mg": 54.0,
+        "potassium_mg": 510
+      },
+      "calories_kcal": 182,
+      "calories": 182
+    },
+    {
+      "id": "blueberries-dried",
+      "name": "Dried Blueberries",
+      "score": 9.2,
+      "subtitle": "Concentrated anthocyanin powerhouse supporting memory, cognitive acuity, and capillary resilience",
+      "category": "dried-fruits",
+      "botanicalName": "Vaccinium corymbosum",
+      "originClimate": "North American Temperate Zones",
+      "nutrients": [
+        {
+          "label": "Cal: 317 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 7.5g",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/blueberries-dried.webp",
+      "benefits": [
+        {
+          "id": "brain",
+          "name": "Brain Booster"
+        },
+        {
+          "id": "eye",
+          "name": "Eye Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 317,
+        "carbohydrates_g": 80.0,
+        "fiber_g": 7.5,
+        "protein_g": 2.5,
+        "fat_g": 1.0,
+        "sugars_g": 65.0,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 210
+      },
+      "calories_kcal": 317,
+      "calories": 317
+    },
+    {
+      "id": "tart-cherries-dried",
+      "name": "Dried Tart Cherries",
+      "score": 9.3,
+      "subtitle": "Natural source of phytomelatonin and potent anthocyanins for muscle recovery and restorative sleep",
+      "category": "dried-fruits",
+      "botanicalName": "Prunus cerasus",
+      "originClimate": "Temperate Lake & Valley Basins",
+      "nutrients": [
+        {
+          "label": "Cal: 333 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Anthocyanins: High",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/nuts-seeds/images/tart-cherries-dried.webp",
+      "benefits": [
+        {
+          "id": "sleep",
+          "name": "Restorative Sleep"
+        },
+        {
+          "id": "joint",
+          "name": "Joint Comfort"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 333,
+        "carbohydrates_g": 80.0,
+        "fiber_g": 6.7,
+        "protein_g": 1.7,
+        "fat_g": 0.8,
+        "sugars_g": 66.0,
+        "vitaminC_mg": 6.0,
+        "potassium_mg": 380
+      },
+      "calories_kcal": 333,
+      "calories": 333
+    },
+    {
+      "id": "blackcurrants-dried",
+      "name": "Dried Blackcurrants",
+      "score": 9.1,
+      "subtitle": "Dark, tangy dried berry packed with gamma-linolenic acid, polyphenols, and immune defenders",
+      "category": "dried-fruits",
+      "botanicalName": "Ribes nigrum",
+      "originClimate": "Northern European & Alpine Regions",
+      "nutrients": [
+        {
+          "label": "Cal: 283 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Potassium: 680mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/nuts-seeds/images/blackcurrants-dried.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immunity Shield"
+        },
+        {
+          "id": "vision",
+          "name": "Vision Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 283,
+        "carbohydrates_g": 71.0,
+        "fiber_g": 6.8,
+        "protein_g": 3.2,
+        "fat_g": 0.8,
+        "sugars_g": 58.0,
+        "vitaminC_mg": 40.0,
+        "potassium_mg": 680
+      },
+      "calories_kcal": 283,
+      "calories": 283
+    },
+    {
+      "id": "barberries-dried",
+      "name": "Dried Barberries",
+      "score": 9.4,
+      "subtitle": "Ruby-red Persian super-berry loaded with berberine, organic acids, and metabolic support",
+      "category": "dried-fruits",
+      "botanicalName": "Berberis vulgaris",
+      "originClimate": "Middle Eastern & Mediterranean Valleys",
+      "nutrients": [
+        {
+          "label": "Cal: 316 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Berberine: Bioactive",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/barberries-dried.webp",
+      "benefits": [
+        {
+          "id": "metabolic",
+          "name": "Metabolic Balance"
+        },
+        {
+          "id": "liver",
+          "name": "Liver Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 316,
+        "carbohydrates_g": 73.0,
+        "fiber_g": 7.4,
+        "protein_g": 3.8,
+        "fat_g": 1.2,
+        "sugars_g": 52.0,
+        "vitaminC_mg": 24.0,
+        "potassium_mg": 420
+      },
+      "calories_kcal": 316,
+      "calories": 316
+    },
+    {
+      "id": "papaya-dried",
+      "name": "Dried Papaya",
+      "score": 8.8,
+      "subtitle": "Tropical dried fruit delivering carotenoids, digestive enzymes, and vibrant sunshine energy",
+      "category": "dried-fruits",
+      "botanicalName": "Carica papaya",
+      "originClimate": "Tropical Americas & Coastal Belts",
+      "nutrients": [
+        {
+          "label": "Cal: 320 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carotenoids: High",
+          "icon": "Sun"
+        }
+      ],
+      "image": "/nuts-seeds/images/papaya-dried.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Comfort"
+        },
+        {
+          "id": "skin",
+          "name": "Skin Radiance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 320,
+        "carbohydrates_g": 81.0,
+        "fiber_g": 5.0,
+        "protein_g": 2.0,
+        "fat_g": 0.5,
+        "sugars_g": 68.0,
+        "vitaminC_mg": 15.0,
+        "potassium_mg": 320
+      },
+      "calories_kcal": 320,
+      "calories": 320
+    },
+    {
+      "id": "kiwi-dried",
+      "name": "Dried Kiwi Slices",
+      "score": 8.9,
+      "subtitle": "Tangy-sweet green fruit slices offering concentrated dietary fiber and actinidin digestive enzymes",
+      "category": "dried-fruits",
+      "botanicalName": "Actinidia deliciosa",
+      "originClimate": "Temperate & Subtropical Hills",
+      "nutrients": [
+        {
+          "label": "Cal: 325 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 6.0g",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/kiwi-dried.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Gut Function"
+        },
+        {
+          "id": "immunity",
+          "name": "Digestive Ease"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 325,
+        "carbohydrates_g": 78.0,
+        "fiber_g": 6.0,
+        "protein_g": 2.8,
+        "fat_g": 1.1,
+        "sugars_g": 60.0,
+        "vitaminC_mg": 18.0,
+        "potassium_mg": 490
+      },
+      "calories_kcal": 325,
+      "calories": 325
+    },
+    {
+      "id": "strawberries-dried",
+      "name": "Dried Strawberries",
+      "score": 9.0,
+      "subtitle": "Naturally sweet ruby berry slices rich in ellagic acid, vitamin C derivatives, and heart-friendly flavanols",
+      "category": "dried-fruits",
+      "botanicalName": "Fragaria × ananassa",
+      "originClimate": "Temperate Agricultural Valleys",
+      "nutrients": [
+        {
+          "label": "Cal: 330 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 7.0g",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/strawberries-dried.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        },
+        {
+          "id": "skin",
+          "name": "Skin Glow"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 330,
+        "carbohydrates_g": 80.0,
+        "fiber_g": 7.0,
+        "protein_g": 2.2,
+        "fat_g": 1.2,
+        "sugars_g": 62.0,
+        "vitaminC_mg": 22.0,
+        "potassium_mg": 350
+      },
+      "calories_kcal": 330,
+      "calories": 330
+    },
+    {
+      "id": "apple-dried",
+      "name": "Dried Apple Rings",
+      "score": 9.0,
+      "subtitle": "Chewy, naturally sweet apple rings containing soluble pectin fiber and quercetin antioxidants",
+      "category": "dried-fruits",
+      "botanicalName": "Malus domestica",
+      "originClimate": "Temperate Orchards",
+      "nutrients": [
+        {
+          "label": "Cal: 243 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Pectin Fiber: 8.7g",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/apple-dried.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cholesterol Balance"
+        },
+        {
+          "id": "digestion",
+          "name": "Gut Regularity"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 243,
+        "carbohydrates_g": 65.9,
+        "fiber_g": 8.7,
+        "protein_g": 0.9,
+        "fat_g": 0.3,
+        "sugars_g": 57.2,
+        "vitaminC_mg": 3.9,
+        "potassium_mg": 450
+      },
+      "calories_kcal": 243,
+      "calories": 243
+    },
+    {
+      "id": "peaches-dried",
+      "name": "Dried Peaches",
+      "score": 9.1,
+      "subtitle": "Golden dried stone fruit supplying provitamin A carotenoids, potassium, and gentle digestive fiber",
+      "category": "dried-fruits",
+      "botanicalName": "Prunus persica",
+      "originClimate": "Temperate & Mediterranean River Valleys",
+      "nutrients": [
+        {
+          "label": "Cal: 239 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Potassium: 996mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/nuts-seeds/images/peaches-dried.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Blood Pressure Support"
+        },
+        {
+          "id": "eye",
+          "name": "Vision Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 239,
+        "carbohydrates_g": 61.3,
+        "fiber_g": 8.2,
+        "protein_g": 3.6,
+        "fat_g": 0.8,
+        "sugars_g": 41.7,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 996
+      },
+      "calories_kcal": 239,
+      "calories": 239
+    },
+    {
+      "id": "dragon-fruit-dried",
+      "name": "Dried Dragon Fruit",
+      "score": 9.1,
+      "subtitle": "Vibrant dried pitaya speckled with crunchy prebiotic seeds, betalains, and iron",
+      "category": "dried-fruits",
+      "botanicalName": "Selenicereus undatus",
+      "originClimate": "Tropical & Subtropical Americas",
+      "nutrients": [
+        {
+          "label": "Cal: 300 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 9.0g",
+          "icon": "Activity"
+        }
+      ],
+      "image": "/nuts-seeds/images/dragon-fruit-dried.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Gut Flora"
+        },
+        {
+          "id": "energy",
+          "name": "Natural Vitality"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 300,
+        "carbohydrates_g": 72.0,
+        "fiber_g": 9.0,
+        "protein_g": 4.0,
+        "fat_g": 1.5,
+        "sugars_g": 54.0,
+        "vitaminC_mg": 8.0,
+        "potassium_mg": 510
+      },
+      "calories_kcal": 300,
+      "calories": 300
+    },
+    {
+      "id": "garden-cress-seeds",
+      "name": "Garden Cress Seeds",
+      "score": 9.6,
+      "subtitle": "Botanical iron champion (100mg/100g) and folate for red blood cells and maternal stamina.",
+      "category": "seeds",
+      "botanicalName": "Lepidium sativum",
+      "originClimate": "South Asian & Mediterranean Regions",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "454 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "8.0g"
+        },
+        {
+          "label": "Iron",
+          "value": "100mg"
+        }
+      ],
+      "image": "/seeds/images/garden-cress-seeds.webp",
+      "benefits": [
+        {
+          "id": "blood",
+          "name": "Iron & Hemoglobin"
+        },
+        {
+          "id": "bone",
+          "name": "Postpartum Vitality"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 454,
+        "carbohydrates_g": 33.0,
+        "fiber_g": 8.0,
+        "protein_g": 25.0,
+        "fat_g": 24.0,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 69.0,
+        "potassium_mg": 606
+      },
+      "calories_kcal": 454,
+      "calories": 454
+    },
+    {
+      "id": "apricot-kernels",
+      "name": "Sweet Apricot Kernels",
+      "score": 9.0,
+      "subtitle": "Nutritious edible kernel delivering plant protein, oleic fatty acids, and essential trace minerals.",
+      "category": "seeds",
+      "botanicalName": "Prunus armeniaca",
+      "originClimate": "Central Asian & Himalayan Foothills",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "604 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "8.0g"
+        },
+        {
+          "label": "Healthy Fats",
+          "value": "54.0g"
+        }
+      ],
+      "image": "/seeds/images/apricot-kernels.webp",
+      "benefits": [
+        {
+          "id": "cellular",
+          "name": "Cellular Health"
+        },
+        {
+          "id": "respiratory",
+          "name": "Respiratory Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 604,
+        "carbohydrates_g": 13.0,
+        "fiber_g": 8.0,
+        "protein_g": 25.0,
+        "fat_g": 54.0,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 599
+      },
+      "calories_kcal": 604,
+      "calories": 604
+    },
+    {
+      "id": "alfalfa-seeds",
+      "name": "Alfalfa Seeds",
+      "score": 9.3,
+      "subtitle": "Premier micro-sprouting seed bursting with chlorophyll precursors, saponins, and vitamin K.",
+      "category": "seeds",
+      "botanicalName": "Medicago sativa",
+      "originClimate": "Southwestern Asia & Mediterranean",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "385 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "35.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "25.0g"
+        },
+        {
+          "label": "Vitamin K",
+          "value": "High"
+        }
+      ],
+      "image": "/seeds/images/alfalfa-seeds.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cholesterol Management"
+        },
+        {
+          "id": "detox",
+          "name": "Cellular Detox"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, dry seeds",
+        "calories_kcal": 385,
+        "carbohydrates_g": 39.0,
+        "fiber_g": 25.0,
+        "protein_g": 35.0,
+        "fat_g": 2.6,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 8.2,
+        "potassium_mg": 790
+      },
+      "calories_kcal": 385,
+      "calories": 385
+    },
+    {
+      "id": "perilla-seeds",
+      "name": "Perilla Seeds",
+      "score": 9.5,
+      "subtitle": "Himalayan and East Asian seed with world-class plant-based ALA omega-3 and rosmarinic acid.",
+      "category": "seeds",
+      "botanicalName": "Perilla frutescens",
+      "originClimate": "Himalayan & East Asian Mountain Valleys",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "535 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "22.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "18.0g"
+        },
+        {
+          "label": "Omega-3 ALA",
+          "value": "26.0g"
+        }
+      ],
+      "image": "/seeds/images/perilla-seeds.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cardiovascular Tone"
+        },
+        {
+          "id": "respiratory",
+          "name": "Respiratory Wellness"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 535,
+        "carbohydrates_g": 20.0,
+        "fiber_g": 18.0,
+        "protein_g": 22.0,
+        "fat_g": 43.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 480
+      },
+      "calories_kcal": 535,
+      "calories": 535
+    },
+    {
+      "id": "black-dates",
+      "name": "Black Dates (Kimia / Mazafati)",
+      "score": 9.7,
+      "subtitle": "Ultra-soft, dark mahogany Persian Kimia dates prized for high potassium, gentle prebiotic fiber, iron, and slow caramel energy",
+      "category": "dried-fruits",
+      "botanicalName": "Phoenix dactylifera",
+      "originClimate": "Bam Region (Southern Iran) & Arid Oasis Belts",
+      "nutrients": [
+        {
+          "label": "Potassium: 696mg",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Fiber: 6.7g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Cal: 277 kcal",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/nuts-seeds/images/black-dates.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestion & Gut"
+        },
+        {
+          "id": "energy",
+          "name": "Natural Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 277,
+        "carbohydrates_g": 75.0,
+        "fiber_g": 6.7,
+        "protein_g": 1.8,
+        "fat_g": 0.2,
+        "sugars_g": 66.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 696
+      },
+      "calories_kcal": 277,
+      "calories": 277
+    },
+    {
+      "id": "ajwa-dates",
+      "name": "Ajwa Black Dates (Al-Madinah)",
+      "score": 9.8,
+      "subtitle": "Prized dark wrinkle-textured Al-Madinah oasis dates remarkably rich in polyphenolic flavonoids, magnesium, and heart-protective fiber",
+      "category": "dried-fruits",
+      "botanicalName": "Phoenix dactylifera",
+      "originClimate": "Al-Madinah Oasis Groves (Saudi Arabia)",
+      "nutrients": [
+        {
+          "label": "Potassium: 656mg",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Fiber: 7.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Cal: 282 kcal",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/nuts-seeds/images/ajwa-dates.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Heart Health"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestion & Gut"
+        },
+        {
+          "id": "energy",
+          "name": "Natural Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 282,
+        "carbohydrates_g": 74.8,
+        "fiber_g": 7.5,
+        "protein_g": 2.2,
+        "fat_g": 0.4,
+        "sugars_g": 63.0,
+        "vitaminC_mg": 0.4,
+        "potassium_mg": 656
+      },
+      "calories_kcal": 282,
+      "calories": 282
     }
   ]
 }

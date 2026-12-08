@@ -3,17 +3,27 @@
     {
       "id": "all",
       "name": "All Millets",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+      "image": "/millets/images/finger-millet.webp"
     },
     {
-      "id": "Major Millets",
-      "name": "Major Millets",
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80"
+      "id": "Siridhanya & Positive Millets",
+      "name": "Siridhanya & Positive Millets",
+      "image": "/millets/images/browntop-millet.webp"
     },
     {
-      "id": "Minor & Ancient Millets",
-      "name": "Minor & Ancient Millets",
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80"
+      "id": "Major Ancient Staples",
+      "name": "Major Ancient Staples",
+      "image": "/millets/images/pearl-millet.webp"
+    },
+    {
+      "id": "Heritage African & Global Millets",
+      "name": "Heritage African & Global Millets",
+      "image": "/millets/images/white-fonio.webp"
+    },
+    {
+      "id": "Sprouted & Artisan Millet Flakes",
+      "name": "Sprouted & Artisan Millet Flakes",
+      "image": "/millets/images/sprouted-ragi.webp"
     }
   ],
   "milletsList": [
@@ -21,9 +31,9 @@
       "id": "pearl-millet",
       "name": "Pearl Millet",
       "subtitle": "A millet widely consumed in India.",
-      "category": "Major Millets",
+      "category": "Major Ancient Staples",
       "score": 9.5,
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/pearl-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -52,15 +62,17 @@
       "tags": [
         "Millets",
         "Major Millets"
-      ]
+      ],
+      "calories_kcal": 347,
+      "calories": 347
     },
     {
       "id": "finger-millet",
       "name": "Finger Millet",
       "subtitle": "A millet commonly used as flour, porridge and fermented foods.",
-      "category": "Major Millets",
+      "category": "Major Ancient Staples",
       "score": 9.8,
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/finger-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -89,15 +101,17 @@
       "tags": [
         "Millets",
         "Major Millets"
-      ]
+      ],
+      "calories_kcal": 328,
+      "calories": 328
     },
     {
       "id": "sorghum-jowar",
       "name": "Sorghum",
       "subtitle": "A gluten-free cereal grain commonly used as flour or cooked grain.",
-      "category": "Major Millets",
+      "category": "Major Ancient Staples",
       "score": 9,
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/sorghum-jowar.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -126,15 +140,17 @@
       "tags": [
         "Millets",
         "Major Millets"
-      ]
+      ],
+      "calories_kcal": 334,
+      "calories": 334
     },
     {
       "id": "foxtail-millet",
       "name": "Foxtail Millet",
       "subtitle": "Small millet used as a rice alternative and in traditional dishes.",
-      "category": "Minor & Ancient Millets",
+      "category": "Siridhanya & Positive Millets",
       "score": 9.1,
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/foxtail-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -163,15 +179,17 @@
       "tags": [
         "Millets",
         "Minor & Ancient Millets"
-      ]
+      ],
+      "calories_kcal": 351,
+      "calories": 351
     },
     {
       "id": "little-millet",
       "name": "Little Millet",
       "subtitle": "Small millet commonly used as a rice alternative.",
-      "category": "Minor & Ancient Millets",
+      "category": "Siridhanya & Positive Millets",
       "score": 9.8,
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/little-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -200,15 +218,17 @@
       "tags": [
         "Millets",
         "Minor & Ancient Millets"
-      ]
+      ],
+      "calories_kcal": 329,
+      "calories": 329
     },
     {
       "id": "kodo-millet",
       "name": "Kodo Millet",
       "subtitle": "Small millet used in traditional grain dishes.",
-      "category": "Minor & Ancient Millets",
+      "category": "Siridhanya & Positive Millets",
       "score": 9.2,
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/kodo-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -237,15 +257,17 @@
       "tags": [
         "Millets",
         "Minor & Ancient Millets"
-      ]
+      ],
+      "calories_kcal": 353,
+      "calories": 353
     },
     {
       "id": "barnyard-millet",
       "name": "Barnyard Millet",
       "subtitle": "Small millet commonly used in porridge and cooked grain dishes.",
-      "category": "Minor & Ancient Millets",
+      "category": "Siridhanya & Positive Millets",
       "score": 9.4,
-      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/barnyard-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -274,15 +296,17 @@
       "tags": [
         "Millets",
         "Minor & Ancient Millets"
-      ]
+      ],
+      "calories_kcal": 307,
+      "calories": 307
     },
     {
       "id": "proso-millet",
       "name": "Proso Millet",
       "subtitle": "A small millet used as cooked grain or flour.",
-      "category": "Minor & Ancient Millets",
+      "category": "Major Ancient Staples",
       "score": 9.5,
-      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80",
+      "image": "/millets/images/proso-millet.webp",
       "badge": "Ancient Grains",
       "badgeType": "popular",
       "benefits": [
@@ -311,7 +335,553 @@
       "tags": [
         "Millets",
         "Minor & Ancient Millets"
-      ]
+      ],
+      "calories_kcal": 378,
+      "calories": 378
+    },
+    {
+      "id": "browntop-millet",
+      "name": "Browntop Millet (Korale)",
+      "score": 9.9,
+      "subtitle": "The rarest and highest-fiber member of the five sacred Siridhanya (positive) millets, cont...",
+      "category": "Siridhanya & Positive Millets",
+      "botanicalName": "Urochloa ramosa",
+      "originClimate": "Semi-Arid Scrublands & Deccan Plateau of India",
+      "badge": "Highest Fiber Siridhanya",
+      "badgeType": "popular",
+      "views": "15.7k views",
+      "image": "/millets/images/browntop-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 12.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "GI: 38",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Siridhanya Positive",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 338,
+      "calories": 338
+    },
+    {
+      "id": "golden-foxtail-grain",
+      "name": "Native Unpolished Foxtail Grain",
+      "score": 9.7,
+      "subtitle": "Completely unpolished, whole golden grain of Setaria italica with its nutrient-dense golde...",
+      "category": "Siridhanya & Positive Millets",
+      "botanicalName": "Setaria italica",
+      "originClimate": "Ancient Farmlands of Indian Subcontinent & East Asia",
+      "badge": "Nerve Rejuvenator",
+      "badgeType": "popular",
+      "views": "15.0k views",
+      "image": "/millets/images/golden-foxtail-grain.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12.3g",
+          "icon": "Flame"
+        },
+        {
+          "label": "B1 Thiamine",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Unpolished Siridhanya",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 351,
+      "calories": 351
+    },
+    {
+      "id": "shama-millet",
+      "name": "Wild Jungle Barnyard (Sama)",
+      "score": 9.6,
+      "subtitle": "Ancient wild grass seed regarded as a holy fasting food during Navratri; naturally gluten-...",
+      "category": "Siridhanya & Positive Millets",
+      "botanicalName": "Echinochloa colona",
+      "originClimate": "Wetlands & Wild Tropical Basins of India",
+      "badge": "Sacred Fasting Grain",
+      "badgeType": "popular",
+      "views": "15.3k views",
+      "image": "/millets/images/shama-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 45",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Fiber: 9.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Gentle Digestion",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 307,
+      "calories": 307
+    },
+    {
+      "id": "red-sorghum",
+      "name": "Antioxidant Red Sorghum",
+      "score": 9.8,
+      "subtitle": "Ancestral deep-pigmented sorghum variety whose dark red-purple pericarp is saturated with ...",
+      "category": "Major Ancient Staples",
+      "botanicalName": "Sorghum bicolor var. rubrum",
+      "originClimate": "Arid African Savannas & Central India",
+      "badge": "Rare 3-Deoxyanthocyanidins",
+      "badgeType": "popular",
+      "views": "14.8k views",
+      "image": "/millets/images/red-sorghum.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "3-Deoxyanthocyanidins",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "GI: 50",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Colon Protection",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 329,
+      "calories": 329
+    },
+    {
+      "id": "sweet-sorghum-grain",
+      "name": "Heritage Sweet Sorghum Grain",
+      "score": 9.4,
+      "subtitle": "Heirloom sorghum cultivated both for its mineral-dense sweet stalks and its plump, nutty g...",
+      "category": "Major Ancient Staples",
+      "botanicalName": "Sorghum saccharatum",
+      "originClimate": "Subtropical & Tropical River Basins",
+      "badge": "Natural Sweet Kernel",
+      "badgeType": "popular",
+      "views": "18.7k views",
+      "image": "/millets/images/sweet-sorghum-grain.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Natural Sweetness",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Phytosterols",
+          "icon": "Heart"
+        },
+        {
+          "label": "Protein: 9.8g",
+          "icon": "Flame"
+        }
+      ],
+      "calories_kcal": 335,
+      "calories": 335
+    },
+    {
+      "id": "white-fonio",
+      "name": "Ancient White Fonio (Acha)",
+      "score": 9.9,
+      "subtitle": "Africa's oldest cultivated cereal grain (over 5,000 years), venerated by the Dogon people ...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Digitaria exilis",
+      "originClimate": "Sahel & West African Savannas (Guinea, Senegal, Mali)",
+      "badge": "Ultra-Low GI (35)",
+      "badgeType": "popular",
+      "views": "12.5k views",
+      "image": "/millets/images/white-fonio.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "GI: 35",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Methionine Rich",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Cooks in 3 Mins",
+          "icon": "Zap"
+        }
+      ],
+      "calories_kcal": 367,
+      "calories": 367
+    },
+    {
+      "id": "black-fonio",
+      "name": "Heritage Black Fonio (Iburu)",
+      "score": 9.8,
+      "subtitle": "A sacred, dark-pigmented sister variety of white fonio grown on rocky highland soils; priz...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Digitaria iburua",
+      "originClimate": "High Plateau Terraces of Nigeria, Togo & Benin",
+      "badge": "High Protein Fonio",
+      "badgeType": "popular",
+      "views": "14.7k views",
+      "image": "/millets/images/black-fonio.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 11.8g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Iron & Zinc",
+          "icon": "Shield"
+        },
+        {
+          "label": "GI: 35",
+          "icon": "TrendingDown"
+        }
+      ],
+      "calories_kcal": 360,
+      "calories": 360
+    },
+    {
+      "id": "job-tears-millet",
+      "name": "Job's Tears (Adlay / Coix Seed)",
+      "score": 9.7,
+      "subtitle": "Ancient tear-shaped cereal grain celebrated for thousands of years in Traditional Chinese ...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Coix lacryma-jobi",
+      "originClimate": "Tropical & Subtropical East Asia & Himalayan Foothills",
+      "badge": "Lymphatic Purifier",
+      "badgeType": "popular",
+      "views": "14.0k views",
+      "image": "/millets/images/job-tears-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 15.4g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Coixenolide",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Fluid Drainage",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 380,
+      "calories": 380
+    },
+    {
+      "id": "japanese-barnyard-millet",
+      "name": "Japanese Barnyard Millet (Hie)",
+      "score": 9.5,
+      "subtitle": "Ancient cold-hardy millet domesticated over 4,000 years ago in northern Japan; prized for ...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Echinochloa esculenta",
+      "originClimate": "Cool Highland Valleys of Japan, Korea & Northern China",
+      "badge": "Cold-Hardy Highland Grain",
+      "badgeType": "popular",
+      "views": "17.1k views",
+      "image": "/millets/images/japanese-barnyard-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 10.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "GI: 40",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "Low Carb Density",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 300,
+      "calories": 300
+    },
+    {
+      "id": "guinea-millet",
+      "name": "Ancient Guinea Millet",
+      "score": 9.3,
+      "subtitle": "Unique ancient wild grass domesticated exclusively in the rocky highlands of Guinea; an ex...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Brachiaria deflexa",
+      "originClimate": "Fouta Djallon Highlands of West Africa",
+      "badge": "Climate-Resilient Ancient Grain",
+      "badgeType": "popular",
+      "views": "15.1k views",
+      "image": "/millets/images/guinea-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Zinc: High",
+          "icon": "Shield"
+        },
+        {
+          "label": "Protein: 11g",
+          "icon": "Flame"
+        },
+        {
+          "label": "GI: 45",
+          "icon": "TrendingDown"
+        }
+      ],
+      "calories_kcal": 345,
+      "calories": 345
+    },
+    {
+      "id": "canary-seed-millet",
+      "name": "Silica-Free Canary Seed (Alpiste)",
+      "score": 9.7,
+      "subtitle": "Certified silica-free food-grade whole grain of Phalaris canariensis (human-consumption ce...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Phalaris canariensis",
+      "originClimate": "Mediterranean Basin & Canary Islands",
+      "badge": "Lipase Enzyme & 21% Protein",
+      "badgeType": "popular",
+      "views": "19.5k views",
+      "image": "/millets/images/canary-seed-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Lipase Enzyme",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Lipid Clearance",
+          "icon": "Heart"
+        }
+      ],
+      "calories_kcal": 380,
+      "calories": 380
+    },
+    {
+      "id": "broomcorn-millet",
+      "name": "Heirloom Broomcorn Proso",
+      "score": 9.4,
+      "subtitle": "Ancient golden grain with the lowest water requirement of any known cereal; distinguished ...",
+      "category": "Heritage African & Global Millets",
+      "botanicalName": "Panicum miliaceum",
+      "originClimate": "Eurasian Steppes & Ancient Northern China",
+      "badge": "Lecithin & Choline",
+      "badgeType": "popular",
+      "views": "19.0k views",
+      "image": "/millets/images/broomcorn-millet.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Lecithin Rich",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Protein: 11g",
+          "icon": "Flame"
+        },
+        {
+          "label": "B3 Niacin",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 378,
+      "calories": 378
+    },
+    {
+      "id": "sprouted-ragi",
+      "name": "Malted Sprouted Finger Millet",
+      "score": 9.9,
+      "subtitle": "Whole finger millet grains that have undergone traditional water steeping, germination (sp...",
+      "category": "Sprouted & Artisan Millet Flakes",
+      "botanicalName": "Eleusine coracana",
+      "originClimate": "Traditional Indian Ayurvedic Malting",
+      "badge": "Calcium & Iron Powerhouse",
+      "badgeType": "popular",
+      "views": "13.2k views",
+      "image": "/millets/images/sprouted-ragi.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calcium: 344mg",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Bioactive Iron",
+          "icon": "Shield"
+        },
+        {
+          "label": "Enzyme Activated",
+          "icon": "Zap"
+        }
+      ],
+      "calories_kcal": 336,
+      "calories": 336
+    },
+    {
+      "id": "sprouted-bajra",
+      "name": "Malted Sprouted Pearl Millet",
+      "score": 9.7,
+      "subtitle": "Whole pearl millet germinated until vibrant rootlets emerge, followed by slow roasting; th...",
+      "category": "Sprouted & Artisan Millet Flakes",
+      "botanicalName": "Pennisetum glaucum",
+      "originClimate": "Arid Rajasthan & Gujarat Traditional Sprouting",
+      "badge": "Activated Zinc Stamina",
+      "badgeType": "popular",
+      "views": "15.8k views",
+      "image": "/millets/images/sprouted-bajra.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12.8g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Activated Zinc",
+          "icon": "Shield"
+        },
+        {
+          "label": "Internal Warmth",
+          "icon": "Zap"
+        }
+      ],
+      "calories_kcal": 361,
+      "calories": 361
+    },
+    {
+      "id": "jowar-flakes",
+      "name": "Whole Sorghum Flakes (Jowar Poha)",
+      "score": 9.6,
+      "subtitle": "Whole white sorghum grains that have been conditioned with steam, flattened between heavy ...",
+      "category": "Sprouted & Artisan Millet Flakes",
+      "botanicalName": "Sorghum bicolor",
+      "originClimate": "Deccan Plateau & Western India",
+      "badge": "Gluten-Free Poha",
+      "badgeType": "popular",
+      "views": "13.2k views",
+      "image": "/millets/images/jowar-flakes.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 10.4g",
+          "icon": "Flame"
+        },
+        {
+          "label": "GI: 48",
+          "icon": "TrendingDown"
+        },
+        {
+          "label": "100% Gluten Free",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 349,
+      "calories": 349
+    },
+    {
+      "id": "bajra-flakes",
+      "name": "Pearl Millet Flakes (Bajra Poha)",
+      "score": 9.5,
+      "subtitle": "Whole pearl millet grains steamed and rolled into hearty, rustic greyish-green flakes; ric...",
+      "category": "Sprouted & Artisan Millet Flakes",
+      "botanicalName": "Pennisetum glaucum",
+      "originClimate": "Western & Southern India",
+      "badge": "Iron Dense Breakfast",
+      "badgeType": "popular",
+      "views": "14.6k views",
+      "image": "/millets/images/bajra-flakes.webp",
+      "benefits": [
+        "energy",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Fiber: 8.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Protein: 11.2g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Iron Rich",
+          "icon": "Shield"
+        }
+      ],
+      "calories_kcal": 360,
+      "calories": 360
     }
   ]
 }

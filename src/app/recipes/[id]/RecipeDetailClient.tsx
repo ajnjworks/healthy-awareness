@@ -1,0 +1,475 @@
+'use client';
+
+import React, { useState } from 'react';
+import Link from 'next/link';
+import { useParams, useRouter } from 'next/navigation';
+import { useTheme } from '@/utils/useTheme';
+import { Navbar } from '@/components/layout/Navbar';
+import { Footer } from '@/components/layout/Footer';
+import { Breadcrumb } from '@/components/common/Breadcrumb';
+import { getRecipeById } from '@/utils/recipeHelper';
+import {
+  Clock,
+  Flame,
+  Users,
+  ChefHat,
+  Heart,
+  Share2,
+  Check,
+  CheckCircle2,
+  ArrowRight,
+  ArrowLeft,
+  Utensils,
+  Sparkles,
+  Lightbulb,
+  ShieldCheck,
+  ExternalLink,
+} from 'lucide-react';
+
+export default function RecipeDetailClient() {
+  const params = useParams();
+  const router = useRouter();
+  const { darkMode, toggleDarkMode } = useTheme();
+  const [activeNav, setActiveNav] = useState('Healthy Recipes');
+
+  const rawId = (params?.id as string) || '';
+  const recipe = getRecipeById(rawId);
+
+  // Interactive Checklist states
+  const [checkedIngredients, setCheckedIngredients] = useState<Record<number, boolean>>({});
+  const [completedSteps, setCompletedSteps] = useState<Record<number, boolean>>({});
+  const [isSaved, setIsSaved] = useState(false);
+  const [copied, setCopied] = useState(false);
+
+  const toggleIngredient = (idx: number) => {
+    setCheckedIngredients((prev) => ({ ...prev, [idx]: !prev[idx] }));
+  };
+
+  const toggleStep = (idx: number) => {
+    setCompletedSteps((prev) => ({ ...prev, [idx]: !prev[idx] }));
+  };
+
+  const handleShare = () => {
+    if (typeof window !== 'undefined') {
+      navigator.clipboard.writeText(window.location.href);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    }
+  };
+
+  if (!recipe) {
+    return (
+      <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col">
+        <Navbar
+          darkMode={darkMode}
+          onToggleDarkMode={toggleDarkMode}
+          activeNav={activeNav}
+          onNavClick={(item) => {
+            setActiveNav(item);
+            if (item === 'Home') router.push('/');
+            else if (item === 'Healthy Foods') router.push('/healthy-foods');
+            else if (item === 'Healthy Recipes') router.push('/recipes');
+          }}
+        />
+        <main className="flex-1 max-w-4xl mx-auto px-4 py-16 text-center space-y-6 flex flex-col items-center justify-center">
+          <div className="p-4 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600">
+            <Utensils className="w-10 h-10" />
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+            Recipe Not Found
+          </h1>
+          <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md">
+            We couldn't find the recipe you're looking for. It may have been relocated or updated.
+          </p>
+          <Link
+            href="/recipes"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-emerald-600 text-white font-bold text-sm shadow-md hover:bg-emerald-700 transition-colors"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            Browse All Recipes
+          </Link>
+        </main>
+        <Footer />
+      </div>
+    );
+  }
+
+  const breadcrumbItems = [
+    { label: 'Healthy Recipes', path: '/recipes' },
+    { label: recipe.title },
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+      {/* Sticky Header Navbar */}
+      <Navbar
+        darkMode={darkMode}
+        onToggleDarkMode={toggleDarkMode}
+        activeNav={activeNav}
+        onNavClick={(item) => {
+          setActiveNav(item);
+          if (item === 'Home') router.push('/');
+          else if (item === 'Healthy Foods') router.push('/healthy-foods');
+          else if (item === 'Healthy Recipes') router.push('/recipes');
+        }}
+      />
+
+      {/* Main Container */}
+      <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+        {/* Breadcrumb Navigation */}
+        <Breadcrumb items={breadcrumbItems} />
+
+        {/* Hero Section */}
+        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            {/* Left: Recipe Hero Image */}
+            <div className="lg:col-span-5 relative">
+              <div className="relative h-64 sm:h-80 w-full rounded-2xl overflow-hidden shadow-md bg-slate-100 dark:bg-slate-800">
+                <img
+                  src={recipe.image}
+                  alt={recipe.title}
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src =
+                      'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=800&q=80';
+                  }}
+                  className="w-full h-full object-cover"
+                />
+                <span className={`absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold shadow-sm border ${recipe.badgeColor}`}>
+                  {recipe.category}
+                </span>
+                <span className="absolute bottom-3 left-3 px-2.5 py-1 rounded-xl text-xs font-extrabold bg-slate-900/85 text-white backdrop-blur-xs flex items-center gap-1">
+                  <ChefHat className="w-3.5 h-3.5 text-emerald-400" />
+                  {recipe.difficulty}
+                </span>
+              </div>
+            </div>
+
+            {/* Right: Recipe Title, Description, Stats & Actions */}
+            <div className="lg:col-span-7 space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold border border-emerald-200 dark:border-emerald-800">
+                  <Sparkles className="w-3.5 h-3.5 text-emerald-500" />
+                  {recipe.tag}
+                </span>
+
+                {/* Save and Share Buttons */}
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => setIsSaved(!isSaved)}
+                    className={`p-2.5 rounded-xl border transition-all cursor-pointer flex items-center gap-1.5 text-xs font-bold ${
+                      isSaved
+                        ? 'bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800 text-red-600'
+                        : 'bg-slate-50 dark:bg-slate-800/80 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-red-300'
+                    }`}
+                    title="Save recipe"
+                  >
+                    <Heart className={`w-4 h-4 ${isSaved ? 'fill-red-500 text-red-500' : ''}`} />
+                    <span>{isSaved ? 'Saved' : 'Save'}</span>
+                  </button>
+
+                  <button
+                    onClick={handleShare}
+                    className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 hover:border-emerald-300 transition-all cursor-pointer flex items-center gap-1.5 text-xs font-bold"
+                    title="Share recipe"
+                  >
+                    {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Share2 className="w-4 h-4" />}
+                    <span>{copied ? 'Copied!' : 'Share'}</span>
+                  </button>
+                </div>
+              </div>
+
+              {/* Title */}
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                {recipe.title}
+              </h1>
+
+              {/* Description */}
+              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                {recipe.description}
+              </p>
+
+              {/* Quick Meta Stats Row */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                <div className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/60 flex items-center gap-3">
+                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400">
+                    <Clock className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Prep Time</span>
+                    <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.prepTime}</span>
+                  </div>
+                </div>
+
+                <div className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/60 flex items-center gap-3">
+                  <div className="p-2 rounded-xl bg-blue-100 dark:bg-blue-950/80 text-blue-600 dark:text-blue-400">
+                    <Utensils className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Cook Time</span>
+                    <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.cookTime}</span>
+                  </div>
+                </div>
+
+                <div className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/60 flex items-center gap-3">
+                  <div className="p-2 rounded-xl bg-purple-100 dark:bg-purple-950/80 text-purple-600 dark:text-purple-400">
+                    <Users className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Servings</span>
+                    <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.servings}</span>
+                  </div>
+                </div>
+
+                <div className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/60 flex items-center gap-3">
+                  <div className="p-2 rounded-xl bg-amber-100 dark:bg-amber-950/80 text-amber-600 dark:text-amber-400">
+                    <Flame className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Calories</span>
+                    <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.calories}</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Featuring Food Card Banner with Direct Food Link */}
+              {recipe.foodName && recipe.foodUrl && (
+                <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-200/80 dark:border-emerald-800/80 flex items-center justify-between gap-4">
+                  <div className="flex items-center gap-3">
+                    {recipe.foodImage && (
+                      <div className="w-10 h-10 rounded-xl overflow-hidden bg-white dark:bg-slate-800 p-0.5 border border-emerald-200 dark:border-emerald-800 shrink-0">
+                        <img
+                          src={recipe.foodImage}
+                          alt={recipe.foodName}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                    )}
+                    <div>
+                      <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
+                        Featuring Wholesome Food
+                      </span>
+                      <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
+                        {recipe.foodName}
+                      </h4>
+                    </div>
+                  </div>
+                  <Link
+                    href={recipe.foodUrl}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors shrink-0"
+                  >
+                    <span>View Nutrition</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </Link>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+
+        {/* Content Columns: Ingredients + Instructions */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          {/* Left Column (5 cols): Ingredients & Nutrition Highlights */}
+          <div className="lg:col-span-5 space-y-6">
+            {/* Ingredients Checklist Card */}
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">
+                    <Utensils className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
+                      Ingredients
+                    </h3>
+                    <p className="text-[11px] text-slate-500 font-medium">
+                      Check items as you prep
+                    </p>
+                  </div>
+                </div>
+                <span className="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                  {recipe.servings}
+                </span>
+              </div>
+
+              {/* Interactive Ingredients List */}
+              <ul className="space-y-2.5 pt-1">
+                {recipe.ingredients.map((item, idx) => {
+                  const isChecked = !!checkedIngredients[idx];
+                  return (
+                    <li
+                      key={idx}
+                      onClick={() => toggleIngredient(idx)}
+                      className={`p-3 rounded-xl border transition-all cursor-pointer flex items-start gap-3 select-none ${
+                        isChecked
+                          ? 'bg-emerald-50/60 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800/80 text-emerald-800 dark:text-emerald-300'
+                          : 'bg-slate-50/70 dark:bg-slate-800/40 border-slate-100 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-slate-300'
+                      }`}
+                    >
+                      <div
+                        className={`w-5 h-5 rounded-lg border flex items-center justify-center shrink-0 mt-0.5 transition-colors ${
+                          isChecked
+                            ? 'bg-emerald-600 border-emerald-600 text-white'
+                            : 'border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800'
+                        }`}
+                      >
+                        {isChecked && <Check className="w-3.5 h-3.5 stroke-[3]" />}
+                      </div>
+                      <span className={`text-xs font-semibold leading-relaxed ${isChecked ? 'line-through opacity-75' : ''}`}>
+                        {item}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            {/* Nutrition Highlights Card */}
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
+              <div className="flex items-center gap-2.5">
+                <div className="p-2 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300">
+                  <ShieldCheck className="w-4 h-4" />
+                </div>
+                <div>
+                  <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
+                    Estimated Nutrition
+                  </h3>
+                  <p className="text-[11px] text-slate-500 font-medium">
+                    Per serving breakdown
+                  </p>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 gap-3 pt-1">
+                {recipe.nutritionHighlights.map((n, i) => (
+                  <div
+                    key={i}
+                    className={`p-3.5 rounded-2xl border border-slate-100 dark:border-slate-800/80 ${n.color}`}
+                  >
+                    <span className="block text-[11px] font-bold opacity-80 uppercase tracking-wider">
+                      {n.label}
+                    </span>
+                    <span className="text-base sm:text-lg font-black tracking-tight">
+                      {n.value} <span className="text-xs font-semibold">{n.unit}</span>
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <p className="text-[10px] text-slate-400 font-medium leading-relaxed italic">
+                *Nutritional values are calculated based on wholesome standard culinary portions and may vary depending on exact ingredient sourcing.
+              </p>
+            </div>
+          </div>
+
+          {/* Right Column (7 cols): Cooking Method & Pro Tips */}
+          <div className="lg:col-span-7 space-y-6">
+            {/* Step-by-Step Instructions */}
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-5">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">
+                    <ChefHat className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                      Step-by-Step Instructions
+                    </h3>
+                    <p className="text-[11px] text-slate-500 font-medium">
+                      Follow along for the perfect healthy preparation
+                    </p>
+                  </div>
+                </div>
+                <span className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
+                  {Object.values(completedSteps).filter(Boolean).length} of {recipe.instructions.length} done
+                </span>
+              </div>
+
+              <div className="space-y-4 pt-1">
+                {recipe.instructions.map((step, idx) => {
+                  const isDone = !!completedSteps[idx];
+                  return (
+                    <div
+                      key={idx}
+                      onClick={() => toggleStep(idx)}
+                      className={`p-4 rounded-2xl border transition-all cursor-pointer flex gap-4 ${
+                        isDone
+                          ? 'bg-emerald-50/40 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800/80'
+                          : 'bg-slate-50/60 dark:bg-slate-800/30 border-slate-100 dark:border-slate-700/60 hover:border-emerald-200'
+                      }`}
+                    >
+                      {/* Step Number Badge */}
+                      <div
+                        className={`w-8 h-8 rounded-xl font-black text-xs flex items-center justify-center shrink-0 transition-colors ${
+                          isDone
+                            ? 'bg-emerald-600 text-white'
+                            : 'bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800'
+                        }`}
+                      >
+                        {isDone ? <Check className="w-4 h-4 stroke-[3]" /> : step.stepNumber}
+                      </div>
+
+                      {/* Step Content */}
+                      <div className="space-y-1 flex-1">
+                        <h4 className={`text-sm font-extrabold text-slate-900 dark:text-white ${isDone ? 'line-through opacity-75' : ''}`}>
+                          {step.title}
+                        </h4>
+                        <p className={`text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed ${isDone ? 'line-through opacity-65' : ''}`}>
+                          {step.instruction}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Chef's Pro Tips */}
+            <div className="bg-amber-50/70 dark:bg-amber-950/30 rounded-3xl p-6 border border-amber-200/80 dark:border-amber-900/50 shadow-xs space-y-3.5">
+              <div className="flex items-center gap-2.5">
+                <div className="p-2 rounded-xl bg-amber-100 dark:bg-amber-900/60 text-amber-700 dark:text-amber-300">
+                  <Lightbulb className="w-5 h-5 fill-amber-400" />
+                </div>
+                <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
+                  Chef&apos;s Nutrition &amp; Culinary Tips
+                </h3>
+              </div>
+
+              <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium">
+                {recipe.chefTips.map((tip, idx) => (
+                  <li key={idx} className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+                    <span>{tip}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Navigation CTA Bar */}
+            <div className="p-5 rounded-3xl bg-slate-100/80 dark:bg-slate-900 border border-slate-200/60 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+              <Link
+                href="/recipes"
+                className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+              >
+                <ArrowLeft className="w-4 h-4" />
+                <span>Explore More Healthy Recipes</span>
+              </Link>
+
+              {recipe.foodUrl && (
+                <Link
+                  href={recipe.foodUrl}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors"
+                >
+                  <span>Learn More About {recipe.foodName}</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              )}
+            </div>
+          </div>
+        </div>
+      </main>
+
+      {/* Footer */}
+      <Footer />
+    </div>
+  );
+}

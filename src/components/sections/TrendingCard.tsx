@@ -9,6 +9,8 @@ interface TrendingCardProps {
   badgeType: any;
   views: string;
   image: string;
+  category?: string;
+  categorySlug?: string;
   onClick: (id: string) => void;
 }
 
@@ -19,12 +21,14 @@ export const TrendingCard: React.FC<TrendingCardProps> = ({
   badgeType,
   views,
   image,
+  category,
+  categorySlug,
   onClick,
 }) => {
   return (
     <div
       onClick={() => onClick(id)}
-      className="group relative rounded-2xl overflow-hidden shadow-xs hover:shadow-lg transition-all duration-300 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 cursor-pointer h-48 sm:h-52 flex flex-col justify-end p-3"
+      className="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 cursor-pointer h-48 sm:h-52 flex flex-col justify-end p-3"
     >
       {/* Background Image */}
       <img
@@ -39,10 +43,15 @@ export const TrendingCard: React.FC<TrendingCardProps> = ({
 
       {/* Overlay Content */}
       <div className="relative z-10 space-y-1">
-        <h3 className="text-sm sm:text-base font-extrabold text-white tracking-tight leading-tight drop-shadow-xs">
+        {category && (
+          <span className="inline-block max-w-full truncate text-[9.5px] font-bold text-white/95 uppercase tracking-wider bg-slate-900/75 border border-white/15 backdrop-blur-xs px-2 py-0.5 rounded-md">
+            {category}
+          </span>
+        )}
+        <h3 className="text-sm sm:text-base font-extrabold text-white tracking-tight leading-tight drop-shadow-xs line-clamp-1">
           {name}
         </h3>
-        <p className="text-[11px] font-medium text-slate-300">
+        <p className="text-[11px] font-medium text-slate-300 line-clamp-1">
           {badge}
         </p>
         <div className="flex items-center gap-1 text-[10px] sm:text-[11px] font-semibold text-amber-400 pt-0.5">

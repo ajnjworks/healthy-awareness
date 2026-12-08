@@ -9,6 +9,13 @@ import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
+import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
+
+const ARTICLE_SORT_OPTIONS: SortOption[] = [
+  { value: 'newest', label: 'Newest First' },
+  { value: 'popular', label: 'Most Popular' },
+  { value: 'oldest', label: 'Oldest First' },
+];
 import {
   Clock,
   Calendar,
@@ -89,7 +96,7 @@ export default function ArticleListPage() {
   });
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
@@ -113,7 +120,7 @@ export default function ArticleListPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Health Articles' }]} />
 
@@ -164,18 +171,13 @@ export default function ArticleListPage() {
 
           {/* Sort Dropdown */}
           <div className="flex items-center justify-end shrink-0">
-            <div className="relative">
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
-                className="appearance-none bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 text-xs font-extrabold py-2 pl-3.5 pr-8 rounded-xl shadow-xs focus:outline-none cursor-pointer"
-              >
-                <option value="newest">Newest First</option>
-                <option value="popular">Most Popular</option>
-                <option value="oldest">Oldest First</option>
-              </select>
-              <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-            </div>
+            <SortDropdown
+              value={sortBy}
+              onChange={setSortBy}
+              options={ARTICLE_SORT_OPTIONS}
+              label="Sort by:"
+              ariaLabel="Sort articles"
+            />
           </div>
         </div>
 
@@ -189,7 +191,7 @@ export default function ArticleListPage() {
                 <div
                   key={art.id}
                   onClick={() => router.push(`/articles/${art.id}`)}
-                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
+                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
                 >
                   {/* Top Image Container with Optional Featured Badge */}
                   <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
@@ -286,7 +288,7 @@ export default function ArticleListPage() {
           {/* Right Sidebar Column (4 Cols) */}
           <div className="lg:col-span-4 space-y-6">
             {/* Card 1: Browse by Category */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                 Browse by Category
               </h3>
@@ -328,7 +330,7 @@ export default function ArticleListPage() {
             </div>
 
             {/* Card 2: Popular Articles */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                 Popular Articles
               </h3>
@@ -370,7 +372,7 @@ export default function ArticleListPage() {
             </div>
 
             {/* Card 3: Stay Healthy, Stay Informed! */}
-            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-100 dark:border-slate-800 shadow-xs space-y-3">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600">
                   <Mail className="w-4 h-4" />
@@ -413,7 +415,7 @@ export default function ArticleListPage() {
         </div>
 
         {/* 4. BOTTOM FEATURE HIGHLIGHTS RIBBON (4 Pillars) */}
-        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-100 dark:border-slate-800 shadow-xs grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div className="flex items-start gap-3">
             <div className="p-2.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 shrink-0">
               <CheckCircle2 className="w-5 h-5" />

@@ -21,11 +21,11 @@ import { Sparkles } from 'lucide-react';
 
 const VEG_SEASONAL_PICKS: SeasonalPickItem[] = [
   {
-    id: 'spinach',
-    name: 'Spinach (Palak)',
-    tag: 'Iron & Vitamin K',
-    description: 'Supreme leafy green supporting bone density & immunity',
-    image: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=300&q=80',
+    id: 'bitter-gourd',
+    name: 'Bitter Gourd (Karela)',
+    tag: 'Blood Sugar Balance',
+    description: 'Traditional gourd supporting insulin sensitivity and metabolism',
+    image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=300&q=80',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -171,6 +171,9 @@ export default function VegetablesListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0; // 'popular'
   });
 
@@ -182,7 +185,7 @@ export default function VegetablesListingPage() {
     isLoadingMore,
     hasMore,
   } = useInfiniteScroll(sortedAndFilteredItems.length, {
-    initialCount: 8,
+    initialCount: 24,
     batchSize: 8,
     rootMargin: '300px',
   });
@@ -192,7 +195,7 @@ export default function VegetablesListingPage() {
   }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -200,8 +203,8 @@ export default function VegetablesListingPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'ItemList',
-            name: 'Healthy Foods - Vegetables & Greens',
-            description: 'Fresh, nutrient-dense vegetables, greens, roots and pods supporting daily vitality.',
+            name: 'Healthy Foods - Vegetables',
+            description: 'Fresh, nutrient-dense vegetables, roots and gourds supporting daily vitality.',
             numberOfItems: sortedAndFilteredItems.length,
             itemListElement: sortedAndFilteredItems.map((item, idx) => ({
               '@type': 'ListItem',
@@ -223,14 +226,14 @@ export default function VegetablesListingPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb Navigation */}
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Vegetables' }]} />
 
         {/* 1. Hero Banner */}
         <FoodListingBanner
-          categoryTitle="Vegetables & Greens"
-          categoryDescription="Fresh, crisp and bursting with vital nutrients! Packed with iron, calcium, antioxidants and gut-friendly fiber for sustained vitality."
+          categoryTitle="Vegetables"
+          categoryDescription="Fresh, crisp and bursting with vital nutrients! Packed with vitamins, minerals, antioxidants and gut-friendly fiber for sustained vitality."
           itemCountText={`${VEGETABLES_LIST.length} Vegetables Available`}
         />
 
@@ -302,6 +305,7 @@ export default function VegetablesListingPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={sortedAndFilteredItems.length}
               viewMode={viewMode}
               itemTypeLabel="vegetables"

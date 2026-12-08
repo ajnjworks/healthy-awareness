@@ -3,37 +3,37 @@
     {
       "id": "all",
       "name": "All Meats & Poultry",
-      "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/chicken.webp"
     },
     {
       "id": "Poultry & Fowl",
       "name": "Poultry & Fowl",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/chicken.webp"
     },
     {
       "id": "Organ Meats & Cuts",
       "name": "Organ Meats & Cuts",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/chicken-liver.webp"
     },
     {
       "id": "Lamb, Mutton & Goat",
       "name": "Lamb, Mutton & Goat",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/goat-meat.webp"
     },
     {
       "id": "Red Meat & Beef",
       "name": "Red Meat & Beef",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/beef.webp"
     },
     {
       "id": "Pork Cuts",
       "name": "Pork Cuts",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/pork.webp"
     },
     {
       "id": "Game & Specialty Meat",
       "name": "Game & Specialty Meat",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80"
+      "image": "/meats/images/venison.webp"
     }
   ],
   "meatsList": [
@@ -47,7 +47,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "10.3k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -66,7 +66,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-breast",
@@ -78,7 +80,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "11.2k views",
-      "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-breast.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -97,38 +99,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
-    },
-    {
-      "id": "chicken-breast-skinless",
-      "name": "Chicken breast, skinless",
-      "score": 9.1,
-      "subtitle": "Prime bioavailable protein, heme iron, zinc & active vitamin B-complex.",
-      "category": "Poultry & Fowl",
-      "originClimate": "Farmstead & Pasture",
-      "badge": "Lean Protein",
-      "badgeType": "trending",
-      "views": "12.4k views",
-      "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=500&q=80",
-      "benefits": [
-        "muscle",
-        "energy",
-        "immunity"
       ],
-      "nutrients": [
-        {
-          "label": "Protein: 24g",
-          "icon": "Wheat"
-        },
-        {
-          "label": "Iron: Heme",
-          "icon": "Zap"
-        },
-        {
-          "label": "B12: Rich",
-          "icon": "Sparkles"
-        }
-      ]
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-thigh",
@@ -140,7 +113,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "16.8k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-thigh.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -159,7 +132,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-drumstick",
@@ -171,7 +146,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "11.0k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-drumstick.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -190,7 +165,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-wing",
@@ -202,7 +179,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "10.7k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-wing.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -221,7 +198,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-leg",
@@ -233,7 +212,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "13.1k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-leg.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -252,7 +231,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-liver",
@@ -264,7 +245,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "12.4k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-liver.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -283,7 +264,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "chicken-gizzard",
@@ -295,7 +278,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "16.4k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-gizzard.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -314,7 +297,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-heart",
@@ -326,7 +311,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "16.1k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-heart.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -345,7 +330,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "turkey",
@@ -357,7 +344,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "12.5k views",
-      "image": "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/turkey.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -376,7 +363,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "turkey-breast",
@@ -388,7 +377,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "13.4k views",
-      "image": "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/turkey-breast.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -407,7 +396,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "turkey-thigh",
@@ -419,7 +410,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "16.3k views",
-      "image": "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/turkey-thigh.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -438,7 +429,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "duck",
@@ -450,7 +443,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "17.0k views",
-      "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/duck.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -469,7 +462,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "duck-breast",
@@ -481,7 +476,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "12.8k views",
-      "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/duck-breast.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -500,7 +495,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "duck-leg",
@@ -512,7 +509,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "14.3k views",
-      "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/duck-leg.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -531,7 +528,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "goat-meat",
@@ -543,7 +542,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/goat-meat.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -562,7 +561,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "mutton",
@@ -574,7 +575,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/mutton.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -593,7 +594,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "lamb",
@@ -605,7 +608,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.0k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/lamb.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -624,7 +627,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "lamb-leg",
@@ -636,7 +641,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "16.7k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/lamb-leg.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -655,7 +660,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "lamb-loin",
@@ -667,7 +674,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "11.4k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/lamb-loin.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -686,7 +693,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "lamb-shoulder",
@@ -698,7 +707,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "15.5k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/lamb-shoulder.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -717,7 +726,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "lamb-liver",
@@ -729,7 +740,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "10.3k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/lamb-liver.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -748,7 +759,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "beef",
@@ -760,7 +773,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.2k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -779,7 +792,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-tenderloin",
@@ -791,7 +806,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "13.2k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-tenderloin.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -810,7 +825,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-sirloin",
@@ -822,7 +839,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "13.8k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-sirloin.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -841,7 +858,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-ribeye",
@@ -853,7 +872,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.7k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-ribeye.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -872,7 +891,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-brisket",
@@ -884,7 +905,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "11.6k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-brisket.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -903,7 +924,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-chuck",
@@ -915,7 +938,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "17.2k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-chuck.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -934,7 +957,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-round",
@@ -946,7 +971,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "17.4k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-round.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -965,7 +990,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "ground-beef",
@@ -977,7 +1004,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.3k views",
-      "image": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/ground-beef.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -996,7 +1023,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-liver",
@@ -1008,7 +1037,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-liver.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1027,7 +1056,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "beef-heart",
@@ -1039,7 +1070,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "15.2k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-heart.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1058,7 +1089,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-kidney",
@@ -1070,7 +1103,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "16.2k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-kidney.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1089,7 +1122,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork",
@@ -1101,7 +1136,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "12.2k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1120,7 +1155,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-loin",
@@ -1132,7 +1169,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "17.8k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-loin.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1151,7 +1188,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-tenderloin",
@@ -1163,7 +1202,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "11.6k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-tenderloin.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1182,7 +1221,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-shoulder",
@@ -1194,7 +1235,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "13.0k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-shoulder.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1213,7 +1254,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-belly",
@@ -1225,7 +1268,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "13.1k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-belly.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1244,7 +1287,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-chop",
@@ -1256,7 +1301,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "12.7k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-chop.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1275,7 +1320,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "ground-pork",
@@ -1287,7 +1334,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "15.4k views",
-      "image": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/ground-pork.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1306,7 +1353,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-liver",
@@ -1318,7 +1367,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "15.0k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-liver.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1337,7 +1386,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "pork-heart",
@@ -1349,7 +1400,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "12.0k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-heart.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1368,7 +1419,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pork-kidney",
@@ -1380,7 +1433,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "15.0k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pork-kidney.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1399,7 +1452,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "venison",
@@ -1411,7 +1466,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.1k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/venison.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1430,7 +1485,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "rabbit",
@@ -1442,7 +1499,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "14.2k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/rabbit.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1461,7 +1518,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "quail-meat",
@@ -1473,7 +1532,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "10.3k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/quail-meat.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1492,7 +1551,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "pheasant",
@@ -1504,7 +1565,7 @@
       "badge": "Lean Protein",
       "badgeType": "trending",
       "views": "16.8k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/pheasant.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1523,7 +1584,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "bison",
@@ -1535,7 +1598,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "17.5k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/bison.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1554,7 +1617,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "buffalo-meat",
@@ -1566,7 +1631,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "13.3k views",
-      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/buffalo-meat.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1585,7 +1650,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-neck",
@@ -1597,7 +1664,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "13.0k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-neck.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1616,7 +1683,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "chicken-feet",
@@ -1628,7 +1697,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "17.1k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/chicken-feet.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1647,7 +1716,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "mutton-liver",
@@ -1659,7 +1730,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "15.2k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/mutton-liver.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1678,7 +1749,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     },
     {
       "id": "mutton-kidney",
@@ -1690,7 +1763,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "13.6k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/mutton-kidney.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1709,7 +1782,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "mutton-brain",
@@ -1721,7 +1796,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "11.8k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/mutton-brain.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1740,7 +1815,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "mutton-heart",
@@ -1752,7 +1829,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "16.7k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/mutton-heart.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1771,7 +1848,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "mutton-tongue",
@@ -1783,7 +1862,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "10.0k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/mutton-tongue.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1802,7 +1881,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "beef-tongue",
@@ -1814,7 +1895,7 @@
       "badge": "B12 Powerhouse",
       "badgeType": "trending",
       "views": "16.7k views",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/beef-tongue.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1833,7 +1914,9 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
     },
     {
       "id": "frog-legs",
@@ -1845,7 +1928,7 @@
       "badge": "Heme Iron Rich",
       "badgeType": "trending",
       "views": "16.3k views",
-      "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=500&q=80",
+      "image": "/meats/images/frog-legs.webp",
       "benefits": [
         "muscle",
         "energy",
@@ -1864,7 +1947,735 @@
           "label": "B12: Rich",
           "icon": "Sparkles"
         }
-      ]
+      ],
+      "calories_kcal": 165,
+      "calories": 165
+    },
+    {
+      "id": "kadaknath-chicken",
+      "name": "Kadaknath Chicken",
+      "score": 9.7,
+      "subtitle": "Prized Indian heritage black chicken with naturally dark meat, extraordinary protein (>25%) and under 1% fat.",
+      "category": "Poultry & Fowl",
+      "originClimate": "Heritage Tribal Woodlands",
+      "badge": "Iron & Melanin Rich",
+      "badgeType": "top-rated",
+      "views": "21.4k views",
+      "image": "/meats/images/kadaknath-chicken.webp",
+      "benefits": [
+        "blood",
+        "muscle",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 25g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Very",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 135",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 135,
+      "calories": 135
+    },
+    {
+      "id": "country-chicken",
+      "name": "Country Chicken (Nattu Kozhi)",
+      "score": 9.5,
+      "subtitle": "Traditional pasture-raised desi chicken delivering dense, lean muscle fiber and collagen-rich healing broth.",
+      "category": "Poultry & Fowl",
+      "originClimate": "Free-Range Pasture & Countryside",
+      "badge": "Pasture-Raised Desi",
+      "badgeType": "essential",
+      "views": "18.7k views",
+      "image": "/meats/images/country-chicken.webp",
+      "benefits": [
+        "immunity",
+        "muscle",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 23g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 145",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 145,
+      "calories": 145
+    },
+    {
+      "id": "goose",
+      "name": "Goose Meat",
+      "score": 9.3,
+      "subtitle": "Deeply savory dark waterfowl meat prized in European holidays and Cantonese roast barbecue for heart-healthy oleic fats.",
+      "category": "Poultry & Fowl",
+      "originClimate": "Waterfowl Pastures & Farmsteads",
+      "badge": "Monounsaturated Rich",
+      "badgeType": "popular",
+      "views": "14.2k views",
+      "image": "/meats/images/goose.webp",
+      "benefits": [
+        "energy",
+        "blood",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 22g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 238",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 238,
+      "calories": 238
+    },
+    {
+      "id": "guinea-fowl",
+      "name": "Guinea Fowl",
+      "score": 9.4,
+      "subtitle": "Lean, succulent game bird with pheasant-like tenderness, low cholesterol, and refined culinary depth.",
+      "category": "Game & Specialty Meat",
+      "originClimate": "Open Woodlands & Grasslands",
+      "badge": "Ultra-Lean Game",
+      "badgeType": "popular",
+      "views": "12.8k views",
+      "image": "/meats/images/guinea-fowl.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 23g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 134",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 134,
+      "calories": 134
+    },
+    {
+      "id": "squab",
+      "name": "Squab (Pigeon Meat)",
+      "score": 9.5,
+      "subtitle": "Revered haute-cuisine delicacy delivering melt-in-mouth tender dark breast meat packed with concentrated heme iron.",
+      "category": "Game & Specialty Meat",
+      "originClimate": "Artisanal Dovecotes & Lofts",
+      "badge": "Gourmet Dark Meat",
+      "badgeType": "top-rated",
+      "views": "15.3k views",
+      "image": "/meats/images/squab.webp",
+      "benefits": [
+        "blood",
+        "muscle",
+        "cellular"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Very",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 142",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 142,
+      "calories": 142
+    },
+    {
+      "id": "turkey-drumstick",
+      "name": "Turkey Drumstick",
+      "score": 9.3,
+      "subtitle": "Generous dark-meat cut rich in collagen tendons, immune-protective zinc, and deep savory flavor.",
+      "category": "Poultry & Fowl",
+      "originClimate": "Free-Range Farmstead",
+      "badge": "Zinc & Myoglobin",
+      "badgeType": "popular",
+      "views": "16.5k views",
+      "image": "/meats/images/turkey-drumstick.webp",
+      "benefits": [
+        "muscle",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 149",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 149,
+      "calories": 149
+    },
+    {
+      "id": "mutton-chops",
+      "name": "Mutton Chops (Lamb Chops)",
+      "score": 9.6,
+      "subtitle": "Prime bone-in rib and loin chops delivering tender, juicy, succulently seared red meat for tandoori and grills.",
+      "category": "Lamb, Mutton & Goat",
+      "originClimate": "Open Meadow Pastures",
+      "badge": "Tender Bone-In Cut",
+      "badgeType": "top-rated",
+      "views": "24.1k views",
+      "image": "/meats/images/mutton-chops.webp",
+      "benefits": [
+        "muscle",
+        "blood",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 216",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 216,
+      "calories": 216
+    },
+    {
+      "id": "mutton-shank",
+      "name": "Mutton Shank (Nalli Mutton)",
+      "score": 9.7,
+      "subtitle": "The undisputed king of slow-cooked Rogan Josh and Nihari, featuring fall-off-the-bone meat and rich marrow bone.",
+      "category": "Lamb, Mutton & Goat",
+      "originClimate": "Pasture-Raised Highlands",
+      "badge": "Slow-Braised Marrow",
+      "badgeType": "essential",
+      "views": "25.8k views",
+      "image": "/meats/images/mutton-shank.webp",
+      "benefits": [
+        "joint",
+        "bone",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 23g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 185",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 185,
+      "calories": 185
+    },
+    {
+      "id": "mutton-ribs",
+      "name": "Mutton Ribs (Chaamp)",
+      "score": 9.3,
+      "subtitle": "Succulent rib cage cuts with rich marbling between bones, celebrated in traditional tandoori chaamp and biryanis.",
+      "category": "Lamb, Mutton & Goat",
+      "originClimate": "Pasture-Raised Livestock",
+      "badge": "Juicy Marbled Cut",
+      "badgeType": "popular",
+      "views": "17.2k views",
+      "image": "/meats/images/mutton-ribs.webp",
+      "benefits": [
+        "energy",
+        "muscle",
+        "cellular"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 19g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 245",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 245,
+      "calories": 245
+    },
+    {
+      "id": "keema",
+      "name": "Mutton Keema (Minced Meat)",
+      "score": 9.4,
+      "subtitle": "Finely minced fresh mutton, the versatile foundation of keema matar, seekh kebabs, koftas, and savory samosas.",
+      "category": "Lamb, Mutton & Goat",
+      "originClimate": "Butchery Cut & Pasture",
+      "badge": "High-Protein Mince",
+      "badgeType": "popular",
+      "views": "22.6k views",
+      "image": "/meats/images/keema.webp",
+      "benefits": [
+        "muscle",
+        "blood",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 22g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 210",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 210,
+      "calories": 210
+    },
+    {
+      "id": "bone-marrow",
+      "name": "Bone Marrow (Nalli)",
+      "score": 9.6,
+      "subtitle": "Silky, buttery marrow nestled inside long bones, revered as 'butter of the gods' for gut and joint restoration.",
+      "category": "Organ Meats & Cuts",
+      "originClimate": "Pasture-Fed Cattle & Sheep",
+      "badge": "Collagen & Glycine Gold",
+      "badgeType": "top-rated",
+      "views": "20.3k views",
+      "image": "/meats/images/bone-marrow.webp",
+      "benefits": [
+        "joint",
+        "gut",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 7g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Very",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 486",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 486,
+      "calories": 486
+    },
+    {
+      "id": "mutton-paya",
+      "name": "Mutton Paya (Goat Trotters)",
+      "score": 9.7,
+      "subtitle": "Legendary gelatinous trotters simmered overnight to produce nature's supreme collagen-rich restorative soup.",
+      "category": "Organ Meats & Cuts",
+      "originClimate": "Traditional Pasture Livestock",
+      "badge": "Joint & Cartilage Repair",
+      "badgeType": "essential",
+      "views": "26.4k views",
+      "image": "/meats/images/mutton-paya.webp",
+      "benefits": [
+        "joint",
+        "bone",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 24g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Moderate",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 160",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 160,
+      "calories": 160
+    },
+    {
+      "id": "mutton-tripe",
+      "name": "Mutton Tripe (Ojri / Boti)",
+      "score": 9.2,
+      "subtitle": "Traditional goat offal with uniquely textured stomach lining, celebrated for high protein, low fat, and dense minerals.",
+      "category": "Organ Meats & Cuts",
+      "originClimate": "Traditional Butchery Offal",
+      "badge": "Zinc & Mineral Dense",
+      "badgeType": "popular",
+      "views": "13.9k views",
+      "image": "/meats/images/mutton-tripe.webp",
+      "benefits": [
+        "gut",
+        "blood",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 17g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 98",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 98,
+      "calories": 98
+    },
+    {
+      "id": "veal",
+      "name": "Veal Cutlet",
+      "score": 9.5,
+      "subtitle": "Delicate, pale pink young bovine cut celebrated in European classics for tender texture and low saturated fat.",
+      "category": "Red Meat & Beef",
+      "originClimate": "Pasture & Dairy Farmsteads",
+      "badge": "Tender Lean Pink Cut",
+      "badgeType": "top-rated",
+      "views": "16.8k views",
+      "image": "/meats/images/veal.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 24g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 128",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 128,
+      "calories": 128
+    },
+    {
+      "id": "beef-short-ribs",
+      "name": "Beef Short Ribs",
+      "score": 9.4,
+      "subtitle": "Intensely marbled, bone-in cut beloved in Texas pit barbecues and Korean Galbi for tender, melting umami.",
+      "category": "Red Meat & Beef",
+      "originClimate": "Pasture-Raised Cattle",
+      "badge": "Marbled Braising Cut",
+      "badgeType": "popular",
+      "views": "21.9k views",
+      "image": "/meats/images/beef-short-ribs.webp",
+      "benefits": [
+        "muscle",
+        "joint",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 280",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 280,
+      "calories": 280
+    },
+    {
+      "id": "beef-oxtail",
+      "name": "Beef Oxtail",
+      "score": 9.6,
+      "subtitle": "Cross-cut tail segments with marrow bone core, renowned for yielding velvety, gelatin-rich braised gravies.",
+      "category": "Red Meat & Beef",
+      "originClimate": "Pasture-Fed Cattle",
+      "badge": "Rich Gelatinous Collagen",
+      "badgeType": "top-rated",
+      "views": "23.4k views",
+      "image": "/meats/images/beef-oxtail.webp",
+      "benefits": [
+        "joint",
+        "gut",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 23g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 262",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 262,
+      "calories": 262
+    },
+    {
+      "id": "beef-tripe",
+      "name": "Beef Tripe (Honeycomb Tripe)",
+      "score": 9.2,
+      "subtitle": "Distinctive geometric honeycomb offal celebrated in pho, menudo, and Roman trippa for pure lean collagen.",
+      "category": "Organ Meats & Cuts",
+      "originClimate": "Pasture-Fed Bovine Offal",
+      "badge": "Selenium & Collagen Offal",
+      "badgeType": "popular",
+      "views": "14.5k views",
+      "image": "/meats/images/beef-tripe.webp",
+      "benefits": [
+        "gut",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 12g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 85",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 85,
+      "calories": 85
+    },
+    {
+      "id": "pork-ribs",
+      "name": "Pork Ribs (Baby Back Ribs)",
+      "score": 9.3,
+      "subtitle": "Tender meat hugging curved rib bones, the worldwide gold standard for slow-smoked barbecue and glazed roasts.",
+      "category": "Pork Cuts",
+      "originClimate": "Farmstead & Pasture",
+      "badge": "Classic Barbecue Cut",
+      "badgeType": "popular",
+      "views": "20.8k views",
+      "image": "/meats/images/pork-ribs.webp",
+      "benefits": [
+        "muscle",
+        "energy",
+        "cellular"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 20g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Moderate",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 250",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 250,
+      "calories": 250
+    },
+    {
+      "id": "bacon",
+      "name": "Pork Bacon (Streaky Bacon)",
+      "score": 9.0,
+      "subtitle": "Cured and smoked pork belly cut into crispy rashers, delivering legendary savory richness to morning breakfasts and savories.",
+      "category": "Pork Cuts",
+      "originClimate": "Artisanal Smokehouse & Farm",
+      "badge": "Savory Crisp Slices",
+      "badgeType": "popular",
+      "views": "27.5k views",
+      "image": "/meats/images/bacon.webp",
+      "benefits": [
+        "energy",
+        "satiety",
+        "flavor"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 14g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Moderate",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 450",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 450,
+      "calories": 450
+    },
+    {
+      "id": "ham",
+      "name": "Ham (Prosciutto / Cured Leg)",
+      "score": 9.4,
+      "subtitle": "Whole dry-cured hind leg sliced paper-thin, embodying centuries of artisanal Mediterranean charcuterie craft.",
+      "category": "Pork Cuts",
+      "originClimate": "Artisanal Curing Cellars",
+      "badge": "Artisanal Charcuterie",
+      "badgeType": "top-rated",
+      "views": "21.2k views",
+      "image": "/meats/images/ham.webp",
+      "benefits": [
+        "muscle",
+        "energy",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Moderate",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 163",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 163,
+      "calories": 163
+    },
+    {
+      "id": "pork-sausage",
+      "name": "Pork Sausage (Bratwurst)",
+      "score": 9.1,
+      "subtitle": "Freshly seasoned minced pork stuffed into natural casings, seared on griddles for hearty rustic satisfaction.",
+      "category": "Pork Cuts",
+      "originClimate": "Traditional Farmstead Butchery",
+      "badge": "Seasoned Farmhouse Link",
+      "badgeType": "popular",
+      "views": "18.3k views",
+      "image": "/meats/images/pork-sausage.webp",
+      "benefits": [
+        "energy",
+        "muscle",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 15g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: Moderate",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 290",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 290,
+      "calories": 290
+    },
+    {
+      "id": "cornish-hen",
+      "name": "Cornish Game Hen",
+      "score": 9.4,
+      "subtitle": "Plump miniature heritage bird delivering tender, juicy white and dark meat in an elegant single-serving roast.",
+      "category": "Poultry & Fowl",
+      "originClimate": "Pasture-Raised Small Farm",
+      "badge": "Tender Individual Roast",
+      "badgeType": "popular",
+      "views": "15.9k views",
+      "image": "/meats/images/cornish-hen.webp",
+      "benefits": [
+        "muscle",
+        "energy",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Protein: 22g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: High",
+          "icon": "Zap"
+        },
+        {
+          "label": "Calories: 135",
+          "icon": "Sun"
+        }
+      ],
+      "calories_kcal": 135,
+      "calories": 135
     }
   ]
 }

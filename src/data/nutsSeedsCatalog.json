@@ -39,8 +39,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/almonds.webp",
-        "hero": "/images/almonds-hero.webp"
+        "thumbnail": "/nuts-seeds/images/almonds.webp",
+        "hero": "/nuts-seeds/images/almonds.webp"
       },
       "seo": {
         "title": null,
@@ -55,7 +55,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/almonds.webp"
     },
     {
       "id": "walnuts",
@@ -83,8 +84,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/walnuts.webp",
-        "hero": "/images/walnuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/walnuts.webp",
+        "hero": "/nuts-seeds/images/walnuts.webp"
       },
       "seo": {
         "title": null,
@@ -99,7 +100,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/walnuts.webp"
     },
     {
       "id": "cashews",
@@ -127,8 +129,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cashews.webp",
-        "hero": "/images/cashews-hero.webp"
+        "thumbnail": "/nuts-seeds/images/cashews.webp",
+        "hero": "/nuts-seeds/images/cashews.webp"
       },
       "seo": {
         "title": null,
@@ -143,7 +145,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/cashews.webp"
     },
     {
       "id": "pistachios",
@@ -171,8 +174,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pistachios.webp",
-        "hero": "/images/pistachios-hero.webp"
+        "thumbnail": "/nuts-seeds/images/pistachios.webp",
+        "hero": "/nuts-seeds/images/pistachios.webp"
       },
       "seo": {
         "title": null,
@@ -187,7 +190,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/pistachios.webp"
     },
     {
       "id": "pecans",
@@ -215,8 +219,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pecans.webp",
-        "hero": "/images/pecans-hero.webp"
+        "thumbnail": "/nuts-seeds/images/pecans.webp",
+        "hero": "/nuts-seeds/images/pecans.webp"
       },
       "seo": {
         "title": null,
@@ -231,7 +235,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/pecans.webp"
     },
     {
       "id": "hazelnuts",
@@ -259,8 +264,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/hazelnuts.webp",
-        "hero": "/images/hazelnuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/hazelnuts.webp",
+        "hero": "/nuts-seeds/images/hazelnuts.webp"
       },
       "seo": {
         "title": null,
@@ -275,7 +280,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/hazelnuts.webp"
     },
     {
       "id": "macadamia",
@@ -287,7 +293,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -303,8 +309,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/macadamia.webp",
-        "hero": "/images/macadamia-hero.webp"
+        "thumbnail": "/nuts-seeds/images/macadamia.webp",
+        "hero": "/nuts-seeds/images/macadamia.webp"
       },
       "seo": {
         "title": null,
@@ -312,7 +318,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/macadamia.webp"
     },
     {
       "id": "brazil-nuts",
@@ -324,7 +331,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -340,8 +347,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/brazil-nuts.webp",
-        "hero": "/images/brazil-nuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/brazil-nuts.webp",
+        "hero": "/nuts-seeds/images/brazil-nuts.webp"
       },
       "seo": {
         "title": null,
@@ -349,7 +356,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/brazil-nuts.webp"
     },
     {
       "id": "pine-nuts",
@@ -361,7 +369,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -377,8 +385,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pine-nuts.webp",
-        "hero": "/images/pine-nuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/pine-nuts.webp",
+        "hero": "/nuts-seeds/images/pine-nuts.webp"
       },
       "seo": {
         "title": null,
@@ -386,7 +394,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/pine-nuts.webp"
     },
     {
       "id": "chestnuts",
@@ -398,7 +407,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -414,8 +423,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/chestnuts.webp",
-        "hero": "/images/chestnuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/chestnuts.webp",
+        "hero": "/nuts-seeds/images/chestnuts.webp"
       },
       "seo": {
         "title": null,
@@ -423,7 +432,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/chestnuts.webp"
     },
     {
       "id": "peanuts",
@@ -451,8 +461,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/peanuts.webp",
-        "hero": "/images/peanuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/peanuts.webp",
+        "hero": "/nuts-seeds/images/peanuts.webp"
       },
       "seo": {
         "title": null,
@@ -467,7 +477,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/peanuts.webp"
     },
     {
       "id": "raisins",
@@ -495,8 +506,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/raisins.webp",
-        "hero": "/images/raisins-hero.webp"
+        "thumbnail": "/nuts-seeds/images/raisins.webp",
+        "hero": "/nuts-seeds/images/raisins.webp"
       },
       "seo": {
         "title": null,
@@ -511,7 +522,8 @@
           "url": "https://fdc.nal.usda.gov/"
         }
       ],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/raisins.webp"
     },
     {
       "id": "golden-raisins",
@@ -523,7 +535,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -539,8 +551,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/golden-raisins.webp",
-        "hero": "/images/golden-raisins-hero.webp"
+        "thumbnail": "/nuts-seeds/images/golden-raisins.webp",
+        "hero": "/nuts-seeds/images/golden-raisins.webp"
       },
       "seo": {
         "title": null,
@@ -548,7 +560,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/golden-raisins.webp"
     },
     {
       "id": "black-raisins",
@@ -560,7 +573,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -576,8 +589,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/black-raisins.webp",
-        "hero": "/images/black-raisins-hero.webp"
+        "thumbnail": "/nuts-seeds/images/black-raisins.webp",
+        "hero": "/nuts-seeds/images/black-raisins.webp"
       },
       "seo": {
         "title": null,
@@ -585,7 +598,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/black-raisins.webp"
     },
     {
       "id": "dates-dried",
@@ -597,7 +611,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -613,8 +627,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/dates-dried.webp",
-        "hero": "/images/dates-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/dates-dried.webp",
+        "hero": "/nuts-seeds/images/dates-dried.webp"
       },
       "seo": {
         "title": null,
@@ -622,7 +636,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/dates-dried.webp"
     },
     {
       "id": "figs-dried",
@@ -634,7 +649,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -650,8 +665,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/figs-dried.webp",
-        "hero": "/images/figs-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/figs-dried.webp",
+        "hero": "/nuts-seeds/images/figs-dried.webp"
       },
       "seo": {
         "title": null,
@@ -659,7 +674,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/figs-dried.webp"
     },
     {
       "id": "apricots-dried",
@@ -671,7 +687,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -687,8 +703,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/apricots-dried.webp",
-        "hero": "/images/apricots-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/apricots-dried.webp",
+        "hero": "/nuts-seeds/images/apricots-dried.webp"
       },
       "seo": {
         "title": null,
@@ -696,7 +712,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/apricots-dried.webp"
     },
     {
       "id": "prunes",
@@ -708,7 +725,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -724,8 +741,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/prunes.webp",
-        "hero": "/images/prunes-hero.webp"
+        "thumbnail": "/nuts-seeds/images/prunes.webp",
+        "hero": "/nuts-seeds/images/prunes.webp"
       },
       "seo": {
         "title": null,
@@ -733,7 +750,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/prunes.webp"
     },
     {
       "id": "cranberries-dried",
@@ -745,7 +763,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -761,8 +779,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/cranberries-dried.webp",
-        "hero": "/images/cranberries-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/cranberries-dried.webp",
+        "hero": "/nuts-seeds/images/cranberries-dried.webp"
       },
       "seo": {
         "title": null,
@@ -770,7 +788,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/cranberries-dried.webp"
     },
     {
       "id": "mango-dried",
@@ -782,7 +801,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -798,8 +817,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/mango-dried.webp",
-        "hero": "/images/mango-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/mango-dried.webp",
+        "hero": "/nuts-seeds/images/mango-dried.webp"
       },
       "seo": {
         "title": null,
@@ -807,7 +826,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/mango-dried.webp"
     },
     {
       "id": "pineapple-dried",
@@ -819,7 +839,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -835,8 +855,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pineapple-dried.webp",
-        "hero": "/images/pineapple-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/pineapple-dried.webp",
+        "hero": "/nuts-seeds/images/pineapple-dried.webp"
       },
       "seo": {
         "title": null,
@@ -844,7 +864,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/pineapple-dried.webp"
     },
     {
       "id": "banana-dried",
@@ -856,7 +877,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -872,8 +893,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/banana-dried.webp",
-        "hero": "/images/banana-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/banana-dried.webp",
+        "hero": "/nuts-seeds/images/banana-dried.webp"
       },
       "seo": {
         "title": null,
@@ -881,7 +902,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/banana-dried.webp"
     },
     {
       "id": "coconut-dried",
@@ -893,7 +915,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -909,8 +931,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/coconut-dried.webp",
-        "hero": "/images/coconut-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/coconut-dried.webp",
+        "hero": "/nuts-seeds/images/coconut-dried.webp"
       },
       "seo": {
         "title": null,
@@ -918,7 +940,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/coconut-dried.webp"
     },
     {
       "id": "goji-berries-dried",
@@ -930,7 +953,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -946,8 +969,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/goji-berries-dried.webp",
-        "hero": "/images/goji-berries-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/goji-berries-dried.webp",
+        "hero": "/nuts-seeds/images/goji-berries-dried.webp"
       },
       "seo": {
         "title": null,
@@ -955,7 +978,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/goji-berries-dried.webp"
     },
     {
       "id": "mulberries-dried",
@@ -967,7 +991,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -983,8 +1007,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/mulberries-dried.webp",
-        "hero": "/images/mulberries-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/mulberries-dried.webp",
+        "hero": "/nuts-seeds/images/mulberries-dried.webp"
       },
       "seo": {
         "title": null,
@@ -992,7 +1016,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/mulberries-dried.webp"
     },
     {
       "id": "amla-dried",
@@ -1004,7 +1029,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1020,8 +1045,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/amla-dried.webp",
-        "hero": "/images/amla-dried-hero.webp"
+        "thumbnail": "/nuts-seeds/images/amla-dried.webp",
+        "hero": "/nuts-seeds/images/amla-dried.webp"
       },
       "seo": {
         "title": null,
@@ -1029,7 +1054,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/amla-dried.webp"
     },
     {
       "id": "dates-medjool",
@@ -1041,7 +1067,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1057,8 +1083,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/dates-medjool.webp",
-        "hero": "/images/dates-medjool-hero.webp"
+        "thumbnail": "/nuts-seeds/images/dates-medjool.webp",
+        "hero": "/nuts-seeds/images/dates-medjool.webp"
       },
       "seo": {
         "title": null,
@@ -1066,7 +1092,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/dates-medjool.webp"
     },
     {
       "id": "sunflower-seeds",
@@ -1078,7 +1105,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 584,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1094,8 +1121,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/sunflower-seeds.webp",
-        "hero": "/images/sunflower-seeds-hero.webp"
+        "thumbnail": "/seeds/images/sunflower-seeds.webp",
+        "hero": "/seeds/images/sunflower-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1103,7 +1130,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/sunflower-seeds.webp"
     },
     {
       "id": "pumpkin-seeds",
@@ -1115,7 +1143,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 559,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1131,8 +1159,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/pumpkin-seeds.webp",
-        "hero": "/images/pumpkin-seeds-hero.webp"
+        "thumbnail": "/seeds/images/pumpkin-seeds.webp",
+        "hero": "/seeds/images/pumpkin-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1140,7 +1168,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/pumpkin-seeds.webp"
     },
     {
       "id": "sesame-seeds",
@@ -1152,7 +1181,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 573,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1168,8 +1197,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/sesame-seeds.webp",
-        "hero": "/images/sesame-seeds-hero.webp"
+        "thumbnail": "/seeds/images/sesame-seeds.webp",
+        "hero": "/seeds/images/sesame-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1177,7 +1206,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/sesame-seeds.webp"
     },
     {
       "id": "chia-seeds",
@@ -1189,7 +1219,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 486,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1205,8 +1235,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/chia-seeds.webp",
-        "hero": "/images/chia-seeds-hero.webp"
+        "thumbnail": "/seeds/images/chia-seeds.webp",
+        "hero": "/seeds/images/chia-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1214,7 +1244,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/chia-seeds.webp"
     },
     {
       "id": "flax-seeds",
@@ -1226,7 +1257,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 534,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1242,8 +1273,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/flax-seeds.webp",
-        "hero": "/images/flax-seeds-hero.webp"
+        "thumbnail": "/seeds/images/flax-seeds.webp",
+        "hero": "/seeds/images/flax-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1251,7 +1282,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/flax-seeds.webp"
     },
     {
       "id": "hemp-seeds",
@@ -1263,7 +1295,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 553,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1279,8 +1311,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/hemp-seeds.webp",
-        "hero": "/images/hemp-seeds-hero.webp"
+        "thumbnail": "/seeds/images/hemp-seeds.webp",
+        "hero": "/seeds/images/hemp-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1288,7 +1320,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/hemp-seeds.webp"
     },
     {
       "id": "watermelon-seeds",
@@ -1300,7 +1333,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 557,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1316,8 +1349,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/watermelon-seeds.webp",
-        "hero": "/images/watermelon-seeds-hero.webp"
+        "thumbnail": "/seeds/images/watermelon-seeds.webp",
+        "hero": "/seeds/images/watermelon-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1325,7 +1358,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/watermelon-seeds.webp"
     },
     {
       "id": "melon-seeds",
@@ -1337,7 +1371,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1353,8 +1387,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/melon-seeds.webp",
-        "hero": "/images/melon-seeds-hero.webp"
+        "thumbnail": "/nuts-seeds/images/melon-seeds.webp",
+        "hero": "/nuts-seeds/images/melon-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1362,7 +1396,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/melon-seeds.webp"
     },
     {
       "id": "basil-seeds",
@@ -1374,7 +1409,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 442,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1390,8 +1425,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/basil-seeds.webp",
-        "hero": "/images/basil-seeds-hero.webp"
+        "thumbnail": "/seeds/images/basil-seeds.webp",
+        "hero": "/seeds/images/basil-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1399,7 +1434,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/basil-seeds.webp"
     },
     {
       "id": "poppy-seeds",
@@ -1411,7 +1447,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 525,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1427,8 +1463,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/poppy-seeds.webp",
-        "hero": "/images/poppy-seeds-hero.webp"
+        "thumbnail": "/seeds/images/poppy-seeds.webp",
+        "hero": "/seeds/images/poppy-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1436,7 +1472,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/poppy-seeds.webp"
     },
     {
       "id": "lotus-seeds",
@@ -1448,7 +1485,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 347,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1464,8 +1501,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/lotus-seeds.webp",
-        "hero": "/images/lotus-seeds-hero.webp"
+        "thumbnail": "/seeds/images/lotus-seeds.webp",
+        "hero": "/seeds/images/lotus-seeds.webp"
       },
       "seo": {
         "title": null,
@@ -1473,7 +1510,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/seeds/images/lotus-seeds.webp"
     },
     {
       "id": "fox-nuts",
@@ -1485,7 +1523,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 550,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1501,8 +1539,8 @@
       "storageTips": null,
       "season": null,
       "images": {
-        "thumbnail": "/images/fox-nuts.webp",
-        "hero": "/images/fox-nuts-hero.webp"
+        "thumbnail": "/nuts-seeds/images/fox-nuts.webp",
+        "hero": "/nuts-seeds/images/fox-nuts.webp"
       },
       "seo": {
         "title": null,
@@ -1510,7 +1548,1198 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/nuts-seeds/images/fox-nuts.webp"
+    },
+    {
+      "id": "chironji",
+      "name": "Chironji Nuts",
+      "slug": "chironji",
+      "category": "Tree nuts",
+      "botanicalName": "Buchanania lanzan",
+      "commonNames": null,
+      "description": "Chironji (Buchanania lanzan), also known as Charoli, is a prized Indian forest tree nut. Resembling tiny pearls, these delicate kernels boast a rich, almond-like flavor profile accompanied by dense concentrations of bioavailable protein, plant sterols, and healthy unsaturated lipids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 656,
+        "carbohydrates_g": 12.1,
+        "fiber_g": 3.8,
+        "protein_g": 19.0,
+        "fat_g": 59.1,
+        "sugars_g": 2.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 510
+      },
+      "healthBenefits": [
+        "Supplies linoleic essential fatty acids to nourish vascular elasticity and cellular membranes.",
+        "Contains plant-based protein and zinc to support skin radiance, tissue repair, and vitality."
+      ],
+      "cautions": [
+        "Store in an airtight container in a cool spot as rich natural oils can oxidize over time."
+      ],
+      "servingSuggestions": [
+        "Toast lightly in ghee or a dry skillet to release a delicate toasted almond and pine nut aroma.",
+        "Garnish traditional puddings, kheer, halwa, or warm spiced cereal bowls.",
+        "Blend into creamy nut pastes for rich aromatic gravies and holistic vitality drinks."
+      ],
+      "selectionTips": "Choose uniform pale golden-brown kernels free from moisture or rancid aroma.",
+      "storageTips": "Store in an airtight glass jar in a refrigerator crisper or cool pantry away from light.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/chironji.webp",
+        "hero": "/nuts-seeds/images/chironji.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/chironji.webp"
+    },
+    {
+      "id": "pili-nuts",
+      "name": "Pili Nuts",
+      "slug": "pili-nuts",
+      "category": "Tree nuts",
+      "botanicalName": "Canarium ovatum",
+      "commonNames": null,
+      "description": "Native to the nutrient-dense volcanic soils of the Philippines, Pili Nuts (Canarium ovatum) are celebrated as nature's creamiest nut. With an unmatched lipid profile dominated by heart-healthy monounsaturated fats and essential minerals like magnesium, they deliver clean, ketogenic vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 719,
+        "carbohydrates_g": 3.98,
+        "fiber_g": 2.8,
+        "protein_g": 10.8,
+        "fat_g": 79.55,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0.6,
+        "potassium_mg": 507
+      },
+      "healthBenefits": [
+        "Delivers the highest concentration of healthy monounsaturated fats of any tree nut for cardiovascular health.",
+        "Exceptionally high in elemental magnesium, supporting neurological relaxation, muscle recovery, and sleep."
+      ],
+      "cautions": [
+        "Calorically dense; best consumed in measured handfuls to align with daily macronutrient targets."
+      ],
+      "servingSuggestions": [
+        "Enjoy wild-harvested activated or sprouted pili nuts for peak bioavailability and melt-in-mouth texture.",
+        "Chop and fold into keto grain-free granolas, dark chocolate bark, or fresh garden salads.",
+        "Blend into ultra-rich dairy-free plant milk or velvety nut butter."
+      ],
+      "selectionTips": "Look for activated or wild-harvested pili nuts that have a crisp snap and pristine cream hue.",
+      "storageTips": "Refrigerate in a sealed container or freeze for extended shelf life.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/pili-nuts.webp",
+        "hero": "/nuts-seeds/images/pili-nuts.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/pili-nuts.webp"
+    },
+    {
+      "id": "tiger-nuts",
+      "name": "Tiger Nuts",
+      "slug": "tiger-nuts",
+      "category": "Tree nuts",
+      "botanicalName": "Cyperus esculentus",
+      "commonNames": null,
+      "description": "Tiger Nuts (Cyperus esculentus), also known as Chufa, are ancient root tubers consumed since Paleolithic times. Despite their common name, they are 100% nut-free and allergen-friendly, offering an unmatched 33% dietary fiber primarily composed of gut-healing resistant starch.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 496,
+        "carbohydrates_g": 63.5,
+        "fiber_g": 33.0,
+        "protein_g": 4.6,
+        "fat_g": 24.9,
+        "sugars_g": 9.1,
+        "vitaminC_mg": 8.0,
+        "potassium_mg": 710
+      },
+      "healthBenefits": [
+        "Packed with resistant starch prebiotic fiber that feeds beneficial bifidobacteria and fosters gut diversity.",
+        "Naturally allergen-free (a small tuber, not an actual tree nut), safe for nut-sensitive diets while promoting gut motility."
+      ],
+      "cautions": [
+        "Very high in dietary fiber; soak dried tubers thoroughly in water before chewing to ease digestion."
+      ],
+      "servingSuggestions": [
+        "Soak whole dried tiger nuts in water for 12 to 24 hours to rehydrate to a sweet, crisp, almond-like crunch.",
+        "Blend soaked tiger nuts with fresh water, cinnamon, and vanilla to craft traditional Valencian Horchata.",
+        "Use tiger nut flour as a gluten-free, prebiotic baking flour for cookies and wholesome breads."
+      ],
+      "selectionTips": "Opt for plump, wrinkled, sun-dried organic tubers with no dark spots or excess dust.",
+      "storageTips": "Store dried tubers in a breathable container in a cool, dark pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/tiger-nuts.webp",
+        "hero": "/nuts-seeds/images/tiger-nuts.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/tiger-nuts.webp"
+    },
+    {
+      "id": "baru-nuts",
+      "name": "Baru Nuts",
+      "slug": "baru-nuts",
+      "category": "Tree nuts",
+      "botanicalName": "Dipteryx alata",
+      "commonNames": null,
+      "description": "Baru Nuts (Dipteryx alata), also known as Barukas, are wild-harvested seeds from the indigenous Baru tree of Brazil's Cerrado savanna. Tasting like a hybrid of toasted peanut, coffee, and cocoa, they offer 24% complete protein and a superior antioxidant profile.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, roasted",
+        "calories_kcal": 520,
+        "carbohydrates_g": 26.0,
+        "fiber_g": 14.0,
+        "protein_g": 24.0,
+        "fat_g": 38.0,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 810
+      },
+      "healthBenefits": [
+        "Delivers an impressive 24% complete protein with fewer calories and less fat than traditional tree nuts.",
+        "Rich in dark antioxidant skin pigments, zinc, and iron that shield cells from oxidative stress."
+      ],
+      "cautions": [
+        "Must always be consumed roasted (never raw) to deactivate natural anti-nutritive protease inhibitors."
+      ],
+      "servingSuggestions": [
+        "Eat freshly roasted with their thin papery brown skins intact for maximum antioxidant bioflavonoids.",
+        "Toss into trail mixes with dried tart cherries and cacao nibs for an energizing mountain snack.",
+        "Crush and sprinkle over roasted sweet potatoes or stir-fried greens for crunchy savory texture."
+      ],
+      "selectionTips": "Select roasted baru nuts with intact dark brown skins and a clean peanut-cocoa fragrance.",
+      "storageTips": "Seal in an airtight container away from humidity and heat.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/baru-nuts.webp",
+        "hero": "/nuts-seeds/images/baru-nuts.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/baru-nuts.webp"
+    },
+    {
+      "id": "sacha-inchi",
+      "name": "Sacha Inchi",
+      "slug": "sacha-inchi",
+      "category": "Tree nuts",
+      "botanicalName": "Plukenetia volubilis",
+      "commonNames": null,
+      "description": "Sacha Inchi (Plukenetia volubilis), also known as the Inca Peanut or Mountain Peanut, is a perennial plant native to the Peruvian Amazon. Renowned among ancient Incan cultures, its star-shaped pods yield seeds containing world-class concentrations of plant-based omega-3 fatty acids and complete protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, roasted",
+        "calories_kcal": 596,
+        "carbohydrates_g": 18.0,
+        "fiber_g": 16.0,
+        "protein_g": 29.0,
+        "fat_g": 49.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 1.2,
+        "potassium_mg": 560
+      },
+      "healthBenefits": [
+        "Contains up to 48% polyunsaturated fats, predominantly alpha-linolenic acid (omega-3) for cardiovascular and brain wellness.",
+        "Supplies 29% easily digestible complete protein with all essential amino acids, promoting cellular regeneration."
+      ],
+      "cautions": [
+        "Must be eaten roasted, never raw, as heat neutralizes mild saponins and astringent compounds."
+      ],
+      "servingSuggestions": [
+        "Enjoy lightly salted roasted seeds directly as a savory, nutty, heart-healthy midday snack.",
+        "Blend sacha inchi protein powder into green smoothies for complete plant-derived amino acids.",
+        "Drizzle cold-pressed sacha inchi oil raw over warm quinoa bowls, salads, and steamed greens."
+      ],
+      "selectionTips": "Choose golden-brown roasted seeds with a mild nutty aroma and no lingering bitterness.",
+      "storageTips": "Refrigerate tightly sealed once opened to protect heat-sensitive omega-3 fatty acids.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/sacha-inchi.webp",
+        "hero": "/nuts-seeds/images/sacha-inchi.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/sacha-inchi.webp"
+    },
+    {
+      "id": "ginkgo-nuts",
+      "name": "Ginkgo Nuts",
+      "slug": "ginkgo-nuts",
+      "category": "Tree nuts",
+      "botanicalName": "Ginkgo biloba",
+      "commonNames": null,
+      "description": "Ginkgo Nuts (Ginkgo biloba), known as Bai Guo in Chinese cuisine and Ginnan in Japan, are the seeds of the ancient 'living fossil' Ginkgo tree. Boasting a soft, chewy texture and subtle sweet-bitter flavor, they have been cherished across East Asia for centuries to support respiration and cerebral circulation.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, boiled/cooked",
+        "calories_kcal": 182,
+        "carbohydrates_g": 37.6,
+        "fiber_g": 7.3,
+        "protein_g": 4.3,
+        "fat_g": 1.7,
+        "sugars_g": 6.2,
+        "vitaminC_mg": 54.0,
+        "potassium_mg": 510
+      },
+      "healthBenefits": [
+        "Rich in unique ginkgolides and bilobalides that support microvascular circulation and oxygenation to cerebral tissues.",
+        "Supplies impressive vitamin C and polyphenolic antioxidants while remaining naturally low in fats."
+      ],
+      "cautions": [
+        "Must always be cooked thoroughly before eating; limit adult intake to 8–10 nuts per day to avoid ginkgotoxin overload."
+      ],
+      "servingSuggestions": [
+        "Crack shells, boil or stir-fry until the kernels turn a bright jade-green translucent hue.",
+        "Skewer and lightly grill with sea salt for traditional Japanese yakitori Izakaya presentation.",
+        "Simmer gently in savory Asian rice porridges (congee), soups, or vegetarian braises."
+      ],
+      "selectionTips": "Look for heavy, ivory-white shells without cracks, mold, or rattling kernels.",
+      "storageTips": "Store fresh nuts in their hard shells in the refrigerator crisper; cooked nuts freeze well.",
+      "season": "Autumn harvest",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/ginkgo-nuts.webp",
+        "hero": "/nuts-seeds/images/ginkgo-nuts.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/ginkgo-nuts.webp"
+    },
+    {
+      "id": "blueberries-dried",
+      "name": "Dried Blueberries",
+      "slug": "blueberries-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Vaccinium corymbosum",
+      "commonNames": null,
+      "description": "Dried Blueberries (Vaccinium corymbosum) offer a concentrated burst of nature's most celebrated dark berry nutrients. Dehydration locks in their signature anthocyanin pigments, dietary fiber, and trace minerals, creating a chewy, deliciously tart-sweet superfood for cognitive health.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 317,
+        "carbohydrates_g": 80.0,
+        "fiber_g": 7.5,
+        "protein_g": 2.5,
+        "fat_g": 1.0,
+        "sugars_g": 65.0,
+        "vitaminC_mg": 3.0,
+        "potassium_mg": 210
+      },
+      "healthBenefits": [
+        "Concentrated levels of anthocyanin polyphenols cross the blood-brain barrier to reinforce neuron signaling.",
+        "Promotes retinal capillary microcirculation and shields eyes from prolonged screen fatigue."
+      ],
+      "cautions": [
+        "Check ingredient labels to select unsweetened or apple-juice-sweetened varieties free from excessive added refined sugars."
+      ],
+      "servingSuggestions": [
+        "Stir into warm oatmeal or overnight chia seed pudding to allow the berries to gently plump and sweeten naturally.",
+        "Fold into high-fiber whole grain muffins, sourdough loaves, or homemade protein energy bites.",
+        "Combine with raw walnuts and dark chocolate chunks for an optimal brain-boosting midday trail mix."
+      ],
+      "selectionTips": "Opt for plump, deeply purple-black unsweetened dried berries with minimal oil coating.",
+      "storageTips": "Store in a tightly sealed glass container in a cool pantry or refrigerator.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/blueberries-dried.webp",
+        "hero": "/nuts-seeds/images/blueberries-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/blueberries-dried.webp"
+    },
+    {
+      "id": "tart-cherries-dried",
+      "name": "Dried Tart Cherries",
+      "slug": "tart-cherries-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Prunus cerasus",
+      "commonNames": null,
+      "description": "Dried Tart Cherries (Prunus cerasus), commonly known as Montmorency cherries, are celebrated globally by athletes and wellness practitioners alike. Bursting with anti-inflammatory cyanidin-3-glucoside and natural sleep-inducing phytomelatonin, they accelerate recovery and calm the nervous system.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 333,
+        "carbohydrates_g": 80.0,
+        "fiber_g": 6.7,
+        "protein_g": 1.7,
+        "fat_g": 0.8,
+        "sugars_g": 66.0,
+        "vitaminC_mg": 6.0,
+        "potassium_mg": 380
+      },
+      "healthBenefits": [
+        "One of the few natural dietary sources of bioavailable phytomelatonin, helping regulate circadian sleep cycles.",
+        "Potent cyanidin anthocyanins inhibit inflammatory pathways (COX-1 & COX-2) to ease joint stiffness and DOMS."
+      ],
+      "cautions": [
+        "Naturally tart; choose unsweetened or low-sugar varieties to avoid unnecessary refined sugar spikes."
+      ],
+      "servingSuggestions": [
+        "Consume a small handful 60 to 90 minutes before bedtime alongside herbal chamomile tea to encourage deep sleep.",
+        "Toss with toasted almonds, pumpkin seeds, and dark leafy salad greens with a balsamic vinaigrette.",
+        "Blend into post-exercise recovery smoothies to reduce delayed-onset muscle soreness."
+      ],
+      "selectionTips": "Look for rich ruby-red Montmorency tart cherries with a pleasant tangy aroma and soft chew.",
+      "storageTips": "Seal in an airtight container away from light and ambient heat.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/tart-cherries-dried.webp",
+        "hero": "/nuts-seeds/images/tart-cherries-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/tart-cherries-dried.webp"
+    },
+    {
+      "id": "blackcurrants-dried",
+      "name": "Dried Blackcurrants",
+      "slug": "blackcurrants-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Ribes nigrum",
+      "commonNames": null,
+      "description": "Dried Blackcurrants (Ribes nigrum) are beloved across European herbal traditions for their potent antioxidant profile. With four times the vitamin C potential of fresh oranges and rich stores of eye-protective anthocyanins, these tart dried jewels provide dynamic daily immune support.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 283,
+        "carbohydrates_g": 71.0,
+        "fiber_g": 6.8,
+        "protein_g": 3.2,
+        "fat_g": 0.8,
+        "sugars_g": 58.0,
+        "vitaminC_mg": 40.0,
+        "potassium_mg": 680
+      },
+      "healthBenefits": [
+        "Supplies robust levels of delphinidin and cyanidin glycosides, which improve ocular dark adaptation and eye comfort.",
+        "High potassium and organic acids promote cellular fluid balance, clear complexion, and natural immune resistance."
+      ],
+      "cautions": [
+        "Pleasantly sour and astringent; enjoy alongside sweet dates or nuts if you prefer a milder flavor."
+      ],
+      "servingSuggestions": [
+        "Steep a spoonful in boiling water with a cinnamon stick to brew an aromatic, immune-strengthening berry tea.",
+        "Fold into traditional sourdough fruit loaves, scones, or rustic Scottish morning porridge.",
+        "Mix with raw cashews and golden raisins for a balanced, sweet-and-sour trail mix."
+      ],
+      "selectionTips": "Look for glossy, deeply black-purple berries that feel pliant and intensely fragrant.",
+      "storageTips": "Keep in an airtight jar in a cool, moisture-free location.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/blackcurrants-dried.webp",
+        "hero": "/nuts-seeds/images/blackcurrants-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/blackcurrants-dried.webp"
+    },
+    {
+      "id": "barberries-dried",
+      "name": "Dried Barberries",
+      "slug": "barberries-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Berberis vulgaris",
+      "commonNames": null,
+      "description": "Dried Barberries (Berberis vulgaris), known culturally as Zereshk, are a cornerstone of Persian cuisine and traditional herbal medicine. Celebrated for their jewel-like ruby appearance and electric tartness, they are uniquely endowed with berberine, supporting cellular metabolism and digestive vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 316,
+        "carbohydrates_g": 73.0,
+        "fiber_g": 7.4,
+        "protein_g": 3.8,
+        "fat_g": 1.2,
+        "sugars_g": 52.0,
+        "vitaminC_mg": 24.0,
+        "potassium_mg": 420
+      },
+      "healthBenefits": [
+        "Naturally abundant in berberine, a potent bioactive alkaloid that supports healthy blood glucose and lipid metabolism.",
+        "Abundant in tart malic and citric acids, aiding digestive enzyme secretion and bile flow for efficient liver function."
+      ],
+      "cautions": [
+        "Pregnant women should avoid large medicinal quantities of barberries due to mild uterine stimulation properties."
+      ],
+      "servingSuggestions": [
+        "Rinse briefly and sauté for 1 minute in ghee or olive oil with a pinch of saffron to crown Persian saffron rice (Zereshk Polo).",
+        "Sprinkle raw over avocado toast, grain salads, or creamy hummus for a tart, citrusy punch.",
+        "Simmer into tangy chutneys and fruit compotes to accompany lean proteins."
+      ],
+      "selectionTips": "Choose vibrant bright ruby-red berries that are clean, dry, and distinctly tart without bitterness.",
+      "storageTips": "Refrigerate in an airtight glass container to preserve brilliant ruby color and freshness.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/barberries-dried.webp",
+        "hero": "/nuts-seeds/images/barberries-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/barberries-dried.webp"
+    },
+    {
+      "id": "papaya-dried",
+      "name": "Dried Papaya",
+      "slug": "papaya-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Carica papaya",
+      "commonNames": null,
+      "description": "Dried Papaya (Carica papaya) captures the essence of sun-ripened tropical fruit in a dense, chewy format. Rich in protective carotenoids, trace minerals, and natural papain enzymes, it provides soothing digestive support alongside steady plant-based energy.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 320,
+        "carbohydrates_g": 81.0,
+        "fiber_g": 5.0,
+        "protein_g": 2.0,
+        "fat_g": 0.5,
+        "sugars_g": 68.0,
+        "vitaminC_mg": 15.0,
+        "potassium_mg": 320
+      },
+      "healthBenefits": [
+        "Supplies natural proteolytic papain enzymes and dietary fiber that support smooth, comfortable digestion.",
+        "Loaded with beta-carotene and lycopene, promoting skin elasticity, cellular renewal, and UV defense."
+      ],
+      "cautions": [
+        "Opt for unsweetened, non-crystallized dried papaya without artificial orange dyes or sulfur dioxide."
+      ],
+      "servingSuggestions": [
+        "Snack on naturally dried spears directly for chewy, tropical sweetness without refined confectionery.",
+        "Dice and blend into homemade tropical muesli with coconut flakes, macadamias, and pumpkin seeds.",
+        "Soak in hot water to create a soothing digestive fruit infusion after rich dinners."
+      ],
+      "selectionTips": "Select naturally dried, unsweetened papaya spears with a warm amber tone rather than neon orange.",
+      "storageTips": "Store in a cool, dry place; keep tightly sealed to prevent moisture loss.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/papaya-dried.webp",
+        "hero": "/nuts-seeds/images/papaya-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/papaya-dried.webp"
+    },
+    {
+      "id": "kiwi-dried",
+      "name": "Dried Kiwi Slices",
+      "slug": "kiwi-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Actinidia deliciosa",
+      "commonNames": null,
+      "description": "Dried Kiwi Slices (Actinidia deliciosa) deliver an irresistible blend of sweet-and-sour flavor with every bite. Complete with their tiny crunch-filled seeds, these dried rounds concentrate the natural digestive enzymes, pectin fibers, and antioxidant vitamins of fresh kiwi fruit.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 325,
+        "carbohydrates_g": 78.0,
+        "fiber_g": 6.0,
+        "protein_g": 2.8,
+        "fat_g": 1.1,
+        "sugars_g": 60.0,
+        "vitaminC_mg": 18.0,
+        "potassium_mg": 490
+      },
+      "healthBenefits": [
+        "Retains actinidin, a unique cysteine protease that assists in protein breakdown and promotes gastrointestinal motility.",
+        "Supplies dense dietary fiber and vitamin C metabolites, fostering a thriving gut microbiome."
+      ],
+      "cautions": [
+        "Individuals with known kiwi or latex-fruit allergies should avoid dried kiwi products."
+      ],
+      "servingSuggestions": [
+        "Enjoy chewy dried wheels straight from the bag for a tangy, mouthwatering citrus-like afternoon snack.",
+        "Chop and fold into homemade seed granolas or nutty cereal blends for bright emerald color.",
+        "Garnish yogurt cups or chia puddings for an eye-catching tropical presentation."
+      ],
+      "selectionTips": "Choose slices that retain their vibrant green flesh and distinctive dark black edible seeds.",
+      "storageTips": "Store sealed in an airtight bag in a cool, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/kiwi-dried.webp",
+        "hero": "/nuts-seeds/images/kiwi-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/kiwi-dried.webp"
+    },
+    {
+      "id": "strawberries-dried",
+      "name": "Dried Strawberries",
+      "slug": "strawberries-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Fragaria × ananassa",
+      "commonNames": null,
+      "description": "Dried Strawberries (Fragaria × ananassa) concentrate the fragrant, nostalgic sweetness of farm-fresh summer berries. Naturally rich in ellagitannins, dietary fiber, and vitamin C metabolites, they bring delightful chewiness and cellular antioxidant defense to daily wellness bowls.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 330,
+        "carbohydrates_g": 80.0,
+        "fiber_g": 7.0,
+        "protein_g": 2.2,
+        "fat_g": 1.2,
+        "sugars_g": 62.0,
+        "vitaminC_mg": 22.0,
+        "potassium_mg": 350
+      },
+      "healthBenefits": [
+        "Concentrated ellagic acid and anthocyanins provide powerful protection against lipid peroxidation and vascular stress.",
+        "Promotes natural collagen synthesis and microvascular resilience for vibrant skin and gum health."
+      ],
+      "cautions": [
+        "Select unsweetened or freeze-dried varieties rather than candied fruit laden with refined glucose syrups."
+      ],
+      "servingSuggestions": [
+        "Crush into organic yogurt bowls or blend into berry-packed morning smoothies.",
+        "Incorporate into homemade artisanal dark chocolate bark with roasted almonds and sea salt flakes.",
+        "Toss with spinach leaves, walnuts, and balsamic dressing for a gourmet seasonal salad."
+      ],
+      "selectionTips": "Look for vibrant red slices that smell intensely of fresh ripe summer strawberries without added coloring.",
+      "storageTips": "Keep in an airtight jar in a cool pantry or refrigerator.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/strawberries-dried.webp",
+        "hero": "/nuts-seeds/images/strawberries-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/strawberries-dried.webp"
+    },
+    {
+      "id": "apple-dried",
+      "name": "Dried Apple Rings",
+      "slug": "apple-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Malus domestica",
+      "commonNames": null,
+      "description": "Dried Apple Rings (Malus domestica) provide a satisfyingly chewy, naturally sweet alternative to processed snacks. Retaining dense concentrations of soluble pectin fiber and apple polyphenols like quercetin, they promote balanced cholesterol levels and healthy digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 243,
+        "carbohydrates_g": 65.9,
+        "fiber_g": 8.7,
+        "protein_g": 0.9,
+        "fat_g": 0.3,
+        "sugars_g": 57.2,
+        "vitaminC_mg": 3.9,
+        "potassium_mg": 450
+      },
+      "healthBenefits": [
+        "Supplies dense soluble apple pectin that binds to dietary cholesterol and supports healthy arterial elasticity.",
+        "Packed with quercetin flavonoids that stabilize mast cells, calm systemic inflammation, and protect lung vitality."
+      ],
+      "cautions": [
+        "Select unsulfured rings (naturally golden-tan) to avoid sulfur-sensitivity headaches or respiratory irritation."
+      ],
+      "servingSuggestions": [
+        "Dust lightly with Ceylon cinnamon and enjoy as a wholesome, low-fat crunchy snack.",
+        "Chop and simmer with rolled oats, raisins, and nutmeg for a warm, fragrant apple pie morning bowl.",
+        "Pair with sharp aged cheese or natural almond butter for blood-sugar-steady afternoon satiety."
+      ],
+      "selectionTips": "Opt for unsulfured apple rings with a warm golden hue and clean cinnamon-apple aroma.",
+      "storageTips": "Store in an airtight container in a cool, dry pantry to retain pliant chew.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/apple-dried.webp",
+        "hero": "/nuts-seeds/images/apple-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/apple-dried.webp"
+    },
+    {
+      "id": "peaches-dried",
+      "name": "Dried Peaches",
+      "slug": "peaches-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Prunus persica",
+      "commonNames": null,
+      "description": "Dried Peaches (Prunus persica) are among the most aromatic and nutrient-dense dried stone fruits. Providing almost 1,000 mg of potassium per 100g alongside abundant provitamin A carotenoids and dietary fiber, they nourish cardiovascular wellness, vision, and digestive ease.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 239,
+        "carbohydrates_g": 61.3,
+        "fiber_g": 8.2,
+        "protein_g": 3.6,
+        "fat_g": 0.8,
+        "sugars_g": 41.7,
+        "vitaminC_mg": 5.0,
+        "potassium_mg": 996
+      },
+      "healthBenefits": [
+        "Delivers nearly 1,000mg of elemental potassium per 100g, actively counterbalancing sodium and supporting healthy blood pressure.",
+        "High in lutein, zeaxanthin, and beta-carotene, protecting delicate eye tissues from oxidative light stress."
+      ],
+      "cautions": [
+        "Select unsulfured sun-dried peaches for purest natural flavor without chemical preservatives."
+      ],
+      "servingSuggestions": [
+        "Enjoy tender, fragrant peach halves directly as an energizing whole-fruit trail treat.",
+        "Dice into warm grain salads alongside wild rice, toasted pecans, and tender baby spinach.",
+        "Simmer gently with ginger and star anise for a warm fruit compote over natural yogurt."
+      ],
+      "selectionTips": "Look for fleshy, pliable dried halves with a deep amber-orange hue and intense peach perfume.",
+      "storageTips": "Store in an airtight jar in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/peaches-dried.webp",
+        "hero": "/nuts-seeds/images/peaches-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/peaches-dried.webp"
+    },
+    {
+      "id": "dragon-fruit-dried",
+      "name": "Dried Dragon Fruit",
+      "slug": "dragon-fruit-dried",
+      "category": "Dried fruits",
+      "botanicalName": "Selenicereus undatus",
+      "commonNames": null,
+      "description": "Dried Dragon Fruit (Selenicereus undatus), also known as Pitaya, is an exotic super-fruit known for its striking visual appearance. Dehydrated slices concentrate its prebiotic oligosaccharides, plant iron, and hundreds of tiny crunchy seeds, promoting gut regularities and cellular defense.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dried",
+        "calories_kcal": 300,
+        "carbohydrates_g": 72.0,
+        "fiber_g": 9.0,
+        "protein_g": 4.0,
+        "fat_g": 1.5,
+        "sugars_g": 54.0,
+        "vitaminC_mg": 8.0,
+        "potassium_mg": 510
+      },
+      "healthBenefits": [
+        "Loaded with tiny edible black seeds rich in omega-3 and omega-6 fatty acids that support gut motility.",
+        "Red-fleshed varieties supply potent betalain antioxidants that scavenge free radicals and support cellular integrity."
+      ],
+      "cautions": [
+        "Store away from humidity; dried dragon fruit slices can become sticky if exposed to open air."
+      ],
+      "servingSuggestions": [
+        "Snack on striking magenta or white dried discs directly for subtle melon-berry sweetness with seed crunch.",
+        "Garnish smoothie bowls or tropical mocktails with a whole slice for an artistic, nutrient-dense touch.",
+        "Chop and combine with dried coconut chips, goji berries, and cashews for a colorful exotic trail mix."
+      ],
+      "selectionTips": "Look for crisp-chewy slices with clear seed distribution and vibrant, naturally vivid color.",
+      "storageTips": "Seal tightly in an airtight glass container in a cool, moisture-free pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/dragon-fruit-dried.webp",
+        "hero": "/nuts-seeds/images/dragon-fruit-dried.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/dragon-fruit-dried.webp"
+    },
+    {
+      "id": "garden-cress-seeds",
+      "name": "Garden Cress Seeds",
+      "slug": "garden-cress-seeds",
+      "category": "Seeds",
+      "botanicalName": "Lepidium sativum",
+      "commonNames": null,
+      "description": "Garden Cress Seeds (Lepidium sativum), widely celebrated in Ayurvedic medicine as Halim or Aliv, are renowned as one of nature's most concentrated natural iron reservoirs. Endowed with dense plant protein, essential fatty acids, and folate, they support healthy red blood cell counts and stamina.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 454,
+        "carbohydrates_g": 33.0,
+        "fiber_g": 8.0,
+        "protein_g": 25.0,
+        "fat_g": 24.0,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 69.0,
+        "potassium_mg": 606
+      },
+      "healthBenefits": [
+        "Extraordinary botanical source of elemental iron (up to 100mg/100g) and folate, effectively supporting hemoglobin formation.",
+        "Cherished in traditional postpartum care (Aliv / Halim laddus) for naturally stimulating lactation and restoring maternal stamina."
+      ],
+      "cautions": [
+        "Pregnant women should avoid consuming garden cress seeds due to traditional mild uterine stimulating properties."
+      ],
+      "servingSuggestions": [
+        "Soak 1 teaspoon in warm water, milk, or fresh citrus juice for 30 minutes until a gelatinous mucilage forms.",
+        "Prepare traditional Aliv laddus with fresh grated coconut, jaggery, and ghee for sustained iron nourishment.",
+        "Sprinkle soaked seeds into morning warm lemon water to dramatically enhance non-heme iron absorption."
+      ],
+      "selectionTips": "Select small, uniform, reddish-brown teardrop seeds that are clean and free of grit.",
+      "storageTips": "Store in a cool, moisture-tight glass container in a dark cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/garden-cress-seeds.webp",
+        "hero": "/seeds/images/garden-cress-seeds.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/seeds/images/garden-cress-seeds.webp"
+    },
+    {
+      "id": "apricot-kernels",
+      "name": "Sweet Apricot Kernels",
+      "slug": "apricot-kernels",
+      "category": "Seeds",
+      "botanicalName": "Prunus armeniaca",
+      "commonNames": null,
+      "description": "Sweet Apricot Kernels (Prunus armeniaca) are the nutrient-dense inner seeds nestled within sweet apricot pits. Highly prized across Himalayan valleys such as Hunza and Ladakh, these almond-resembling kernels offer an abundance of protein, monounsaturated lipids, and essential trace minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 604,
+        "carbohydrates_g": 13.0,
+        "fiber_g": 8.0,
+        "protein_g": 25.0,
+        "fat_g": 54.0,
+        "sugars_g": 3.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 599
+      },
+      "healthBenefits": [
+        "Supplies dense concentrations of monounsaturated oleic acid and plant protein to nourish lean muscle mass.",
+        "Rich in dietary iron, magnesium, and vitamin E isomers that promote cellular resilience and respiratory tone."
+      ],
+      "cautions": [
+        "Ensure you choose culinary Sweet apricot kernels; bitter apricot kernels contain amygdalin and must be consumed strictly within regulated safety limits."
+      ],
+      "servingSuggestions": [
+        "Enjoy like almonds: lightly dry roasted or raw in measured daily portions.",
+        "Chop and fold into morning trail mixes, muesli, or whole-grain breakfast porridge.",
+        "Grind finely into marzipan-style almond pastry dough or nut-based crusts."
+      ],
+      "selectionTips": "Ensure the packaging clearly certifies 'Sweet Edible Apricot Kernels' with a clean, pleasant almond aroma.",
+      "storageTips": "Store in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/apricot-kernels.webp",
+        "hero": "/seeds/images/apricot-kernels.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/seeds/images/apricot-kernels.webp"
+    },
+    {
+      "id": "alfalfa-seeds",
+      "name": "Alfalfa Seeds",
+      "slug": "alfalfa-seeds",
+      "category": "Seeds",
+      "botanicalName": "Medicago sativa",
+      "commonNames": null,
+      "description": "Alfalfa Seeds (Medicago sativa), revered by ancient Arabian horsemen as the 'Father of All Foods', are nature's premier micro-sprouting powerhouse. Boasting 35% protein in seed form and transforming into living chlorophyll-rich micro-greens upon sprouting, they nourish cellular vigor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, dry seeds",
+        "calories_kcal": 385,
+        "carbohydrates_g": 39.0,
+        "fiber_g": 25.0,
+        "protein_g": 35.0,
+        "fat_g": 2.6,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 8.2,
+        "potassium_mg": 790
+      },
+      "healthBenefits": [
+        "Plant saponins present in alfalfa bind tightly to bile acids, assisting natural cholesterol excretion.",
+        "Once sprouted, develops dense chlorophyll, vitamin K, and enzymes that support cellular alkalinity and detox pathways."
+      ],
+      "cautions": [
+        "Individuals with systemic autoimmune conditions (such as lupus) should consult their physician before consuming large amounts of alfalfa sprouts due to L-canavanine."
+      ],
+      "servingSuggestions": [
+        "Sprout in a glass mason jar with a mesh lid over 4 to 6 days until vibrant green micro-shoots appear.",
+        "Pile crisp fresh sprouts generously into avocado sandwiches, veggie wraps, and fresh salads.",
+        "Steep whole dry seeds in boiling water to brew a cleansing herbal tea."
+      ],
+      "selectionTips": "Choose certified high-germination rate organic sprouting seeds tested for purity.",
+      "storageTips": "Store dry seeds in a cool, dark, moisture-free pantry; sprouted greens keep 5–7 days in the fridge.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/alfalfa-seeds.webp",
+        "hero": "/seeds/images/alfalfa-seeds.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/seeds/images/alfalfa-seeds.webp"
+    },
+    {
+      "id": "perilla-seeds",
+      "name": "Perilla Seeds",
+      "slug": "perilla-seeds",
+      "category": "Seeds",
+      "botanicalName": "Perilla frutescens",
+      "commonNames": null,
+      "description": "Perilla Seeds (Perilla frutescens), celebrated in Uttarakhand as Bhanjira and in Korea as Deulkkae, are an alpine nutritional marvel. Boasting an omega-3 content that rivals flax and chia alongside natural rosmarinic acid, they provide extraordinary anti-inflammatory and cardiovascular benefits.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 535,
+        "carbohydrates_g": 20.0,
+        "fiber_g": 18.0,
+        "protein_g": 22.0,
+        "fat_g": 43.0,
+        "sugars_g": 1.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 480
+      },
+      "healthBenefits": [
+        "Unrivaled plant seed source of alpha-linolenic acid (ALA), with omega-3 constituting up to 60% of its total lipid matrix.",
+        "Contains potent rosmarinic acid and luteolin, polyphenols that soothe allergic airway responses and support joint ease."
+      ],
+      "cautions": [
+        "Store in an airtight container away from high heat to preserve fragile polyunsaturated omega-3 bonds."
+      ],
+      "servingSuggestions": [
+        "Toast lightly in a dry pan until fragrant and crush coarsely into Korean-style perilla seed powder (Deulkkaegaru).",
+        "Stir roasted perilla powder into creamy mushroom soups, vegetable stews, and hot noodle broths.",
+        "Drizzle unrefined cold-pressed perilla oil over steamed greens, brown rice, and sea vegetables."
+      ],
+      "selectionTips": "Look for plump, grayish-brown seeds that release a clean, minty-earthy aroma when lightly crushed.",
+      "storageTips": "Refrigerate in an airtight glass jar after opening.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/perilla-seeds.webp",
+        "hero": "/seeds/images/perilla-seeds.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/seeds/images/perilla-seeds.webp"
+    },
+    {
+      "id": "black-dates",
+      "name": "Black Dates (Kimia / Mazafati)",
+      "slug": "black-dates",
+      "category": "Dried fruits",
+      "botanicalName": "Phoenix dactylifera",
+      "commonNames": [
+        "Kimia Dates",
+        "Mazafati Dates",
+        "Kala Khajoor",
+        "Persian Black Dates"
+      ],
+      "description": "Soft, luscious jet-black to dark-mahogany Kimia / Mazafati dates (Phoenix dactylifera) harvested across southern Iran's Bam groves; rich in electrolytes, soluble fiber, trace iron, copper, and soothing phenolic antioxidants without added cane sugar.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 277,
+        "carbohydrates_g": 75.0,
+        "fiber_g": 6.7,
+        "protein_g": 1.8,
+        "fat_g": 0.2,
+        "sugars_g": 66.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 696
+      },
+      "healthBenefits": [
+        "Dense Potassium & Copper Electrolytes: Supplies 696mg potassium per 100g alongside copper and magnesium supporting muscle contraction and blood pressure balance.",
+        "Trace Plant Iron & Smooth Bowel Fiber: Traditional Indian & Persian nutrition pairs 2–3 soaked black dates daily to nourish hemoglobin and ease constipation.",
+        "Protective Skin Anthocyanins & Beta-Carotene: Dark mahogany skin concentrates flavonoids that resist lipid oxidation better than pale refined sweeteners."
+      ],
+      "cautions": [
+        "Very sticky natural sugars (~66.5g per 100g)—keep to 2–4 dates per serving, especially if managing diabetes or blood triglycerides.",
+        "Store soft Kimia/Mazafati dates refrigerated to prevent wild yeast fermentation."
+      ],
+      "servingSuggestions": [
+        "Enjoy 2–3 deseeded chilled black dates first thing in the morning or blended into ABCD Juice / almond milk.",
+        "Stuff each pitted black date with a walnut half or soaked almond for balanced lipid-buffered energy."
+      ],
+      "selectionTips": "Choose plump, moist, glossy dark-black dates with thin unsplit skins and zero dry white sugar crystallization.",
+      "storageTips": "Keep refrigerated at 2°C–6°C in a sealed container to maintain moist, melt-in-the-mouth Bam freshness.",
+      "season": "Autumn Harvest (Available Fresh Chilled Year-round)",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/black-dates.webp",
+        "hero": "/nuts-seeds/images/black-dates.webp"
+      },
+      "seo": {
+        "title": "Black Dates (Kimia / Mazafati) nutrition, benefits and health information",
+        "description": "Verified nutrition, calories, electrolytes, benefits and storage guide for Black Dates (Kimia / Mazafati).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)"
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/black-dates.webp"
+    },
+    {
+      "id": "ajwa-dates",
+      "name": "Ajwa Black Dates (Al-Madinah)",
+      "slug": "ajwa-dates",
+      "category": "Dried fruits",
+      "botanicalName": "Phoenix dactylifera",
+      "commonNames": [
+        "Ajwa Khajoor",
+        "Medina Black Dates",
+        "Prophetic Soft Black Dates"
+      ],
+      "description": "Authentic jet-black, subtly fruity Al-Madinah Ajwa dates (Phoenix dactylifera); less cloyingly sugary than Medjool yet exceptionally rich in caffeic acid, quercetin, rutin, selenium, and soluble dietary fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 282,
+        "carbohydrates_g": 74.8,
+        "fiber_g": 7.5,
+        "protein_g": 2.2,
+        "fat_g": 0.4,
+        "sugars_g": 63.0,
+        "vitaminC_mg": 0.4,
+        "potassium_mg": 656
+      },
+      "healthBenefits": [
+        "Distinctive Flavonoid & Phenolic Load: Ajwa pulp and dark skin contain uniquely elevated quercetin, luteolin, and apigenin protecting vascular endothelium.",
+        "Lower Free-Sugar, Higher Fiber Balance: Around 7.5g fiber per 100g gives firmer bite and gentler glycemic impact than syrup-soft varieties.",
+        "Calcium, Magnesium & Trace Selenium: Supports bone mineralization, nerve calm, and postpartum/athletic endurance."
+      ],
+      "cautions": [
+        "Despite gentler sweetness than caramel dates, Ajwa dates remain carbohydrate-dense—moderate portion size to 3–5 pieces daily under diabetes supervision."
+      ],
+      "servingSuggestions": [
+        "Enjoy 3 pitted Ajwa dates with morning herbal tea or black coffee without added sugar.",
+        "Finely chop into warm millet porridge or soak overnight in warm milk."
+      ],
+      "selectionTips": "Look for matte jet-black, rounded-oval dates with characteristic fine light-brown golden striations/lines across the skin.",
+      "storageTips": "Store in an airtight glass jar away from heat, or refrigerate below 10°C for long-term aroma retention.",
+      "season": "Autumn Harvest (Year-round)",
+      "images": {
+        "thumbnail": "/nuts-seeds/images/ajwa-dates.webp",
+        "hero": "/nuts-seeds/images/ajwa-dates.webp"
+      },
+      "seo": {
+        "title": "Ajwa Black Dates (Al-Madinah) nutrition, benefits and health information",
+        "description": "Verified nutrition, calories, electrolytes, benefits and storage guide for Ajwa Black Dates (Al-Madinah).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)"
+      ],
+      "published": true,
+      "image": "/nuts-seeds/images/ajwa-dates.webp"
     }
   ]
 }

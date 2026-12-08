@@ -23,7 +23,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -33,8 +33,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/salmon.webp",
-        "hero": "/images/salmon-hero.webp"
+        "thumbnail": "/fishes/images/salmon.webp",
+        "hero": "/fishes/images/salmon.webp"
       },
       "seo": {
         "title": null,
@@ -42,7 +42,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/salmon.webp"
     },
     {
       "id": "tuna",
@@ -54,7 +55,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -64,8 +65,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/tuna.webp",
-        "hero": "/images/tuna-hero.webp"
+        "thumbnail": "/fishes/images/tuna.webp",
+        "hero": "/fishes/images/tuna.webp"
       },
       "seo": {
         "title": null,
@@ -73,7 +74,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/tuna.webp"
     },
     {
       "id": "sardine",
@@ -85,7 +87,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -95,8 +97,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/sardine.webp",
-        "hero": "/images/sardine-hero.webp"
+        "thumbnail": "/fishes/images/sardine.webp",
+        "hero": "/fishes/images/sardine.webp"
       },
       "seo": {
         "title": null,
@@ -104,7 +106,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/sardine.webp"
     },
     {
       "id": "anchovy",
@@ -116,7 +119,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -126,8 +129,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/anchovy.webp",
-        "hero": "/images/anchovy-hero.webp"
+        "thumbnail": "/fishes/images/anchovy.webp",
+        "hero": "/fishes/images/anchovy.webp"
       },
       "seo": {
         "title": null,
@@ -135,7 +138,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/anchovy.webp"
     },
     {
       "id": "mackerel",
@@ -147,7 +151,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -157,8 +161,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/mackerel.webp",
-        "hero": "/images/mackerel-hero.webp"
+        "thumbnail": "/fishes/images/mackerel.webp",
+        "hero": "/fishes/images/mackerel.webp"
       },
       "seo": {
         "title": null,
@@ -166,7 +170,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/mackerel.webp"
     },
     {
       "id": "indian_mackerel",
@@ -188,8 +193,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/indian-mackerel.webp",
-        "hero": "/images/indian-mackerel-hero.webp"
+        "thumbnail": "/fishes/images/indian-mackerel.webp",
+        "hero": "/fishes/images/indian-mackerel.webp"
       },
       "seo": {
         "title": null,
@@ -197,7 +202,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/indian-mackerel.webp"
     },
     {
       "id": "pomfret",
@@ -209,7 +215,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -219,8 +225,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/pomfret.webp",
-        "hero": "/images/pomfret-hero.webp"
+        "thumbnail": "/fishes/images/pomfret.webp",
+        "hero": "/fishes/images/pomfret.webp"
       },
       "seo": {
         "title": null,
@@ -228,7 +234,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/pomfret.webp"
     },
     {
       "id": "silver_pomfret",
@@ -250,8 +257,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/silver-pomfret.webp",
-        "hero": "/images/silver-pomfret-hero.webp"
+        "thumbnail": "/fishes/images/silver-pomfret.webp",
+        "hero": "/fishes/images/silver-pomfret.webp"
       },
       "seo": {
         "title": null,
@@ -259,7 +266,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/silver-pomfret.webp"
     },
     {
       "id": "black_pomfret",
@@ -281,8 +289,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/black-pomfret.webp",
-        "hero": "/images/black-pomfret-hero.webp"
+        "thumbnail": "/fishes/images/black-pomfret.webp",
+        "hero": "/fishes/images/black-pomfret.webp"
       },
       "seo": {
         "title": null,
@@ -290,7 +298,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/black-pomfret.webp"
     },
     {
       "id": "rohu",
@@ -302,7 +311,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -312,8 +321,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/rohu.webp",
-        "hero": "/images/rohu-hero.webp"
+        "thumbnail": "/fishes/images/rohu.webp",
+        "hero": "/fishes/images/rohu.webp"
       },
       "seo": {
         "title": null,
@@ -321,7 +330,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/rohu.webp"
     },
     {
       "id": "catla",
@@ -333,7 +343,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -343,8 +353,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/catla.webp",
-        "hero": "/images/catla-hero.webp"
+        "thumbnail": "/fishes/images/catla.webp",
+        "hero": "/fishes/images/catla.webp"
       },
       "seo": {
         "title": null,
@@ -352,7 +362,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/catla.webp"
     },
     {
       "id": "mrigal",
@@ -364,7 +375,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -374,8 +385,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/mrigal.webp",
-        "hero": "/images/mrigal-hero.webp"
+        "thumbnail": "/fishes/images/mrigal.webp",
+        "hero": "/fishes/images/mrigal.webp"
       },
       "seo": {
         "title": null,
@@ -383,7 +394,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/mrigal.webp"
     },
     {
       "id": "hilsa",
@@ -395,7 +407,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -405,8 +417,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/hilsa.webp",
-        "hero": "/images/hilsa-hero.webp"
+        "thumbnail": "/fishes/images/hilsa.webp",
+        "hero": "/fishes/images/hilsa.webp"
       },
       "seo": {
         "title": null,
@@ -414,7 +426,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/hilsa.webp"
     },
     {
       "id": "pearl_spot",
@@ -436,8 +449,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/pearl-spot.webp",
-        "hero": "/images/pearl-spot-hero.webp"
+        "thumbnail": "/fishes/images/pearl-spot.webp",
+        "hero": "/fishes/images/pearl-spot.webp"
       },
       "seo": {
         "title": null,
@@ -445,7 +458,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/pearl-spot.webp"
     },
     {
       "id": "tilapia",
@@ -457,7 +471,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -467,8 +481,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/tilapia.webp",
-        "hero": "/images/tilapia-hero.webp"
+        "thumbnail": "/fishes/images/tilapia.webp",
+        "hero": "/fishes/images/tilapia.webp"
       },
       "seo": {
         "title": null,
@@ -476,7 +490,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/tilapia.webp"
     },
     {
       "id": "asian_seabass",
@@ -498,8 +513,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/asian-seabass.webp",
-        "hero": "/images/asian-seabass-hero.webp"
+        "thumbnail": "/fishes/images/asian-seabass.webp",
+        "hero": "/fishes/images/asian-seabass.webp"
       },
       "seo": {
         "title": null,
@@ -507,7 +522,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/asian-seabass.webp"
     },
     {
       "id": "red_snapper",
@@ -529,8 +545,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/red-snapper.webp",
-        "hero": "/images/red-snapper-hero.webp"
+        "thumbnail": "/fishes/images/red-snapper.webp",
+        "hero": "/fishes/images/red-snapper.webp"
       },
       "seo": {
         "title": null,
@@ -538,7 +554,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/red-snapper.webp"
     },
     {
       "id": "grouper",
@@ -550,7 +567,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -560,8 +577,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/grouper.webp",
-        "hero": "/images/grouper-hero.webp"
+        "thumbnail": "/fishes/images/grouper.webp",
+        "hero": "/fishes/images/grouper.webp"
       },
       "seo": {
         "title": null,
@@ -569,7 +586,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/grouper.webp"
     },
     {
       "id": "barramundi",
@@ -581,7 +599,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -591,8 +609,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/barramundi.webp",
-        "hero": "/images/barramundi-hero.webp"
+        "thumbnail": "/fishes/images/barramundi.webp",
+        "hero": "/fishes/images/barramundi.webp"
       },
       "seo": {
         "title": null,
@@ -600,7 +618,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/barramundi.webp"
     },
     {
       "id": "cod",
@@ -612,7 +631,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -622,8 +641,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/cod.webp",
-        "hero": "/images/cod-hero.webp"
+        "thumbnail": "/fishes/images/cod.webp",
+        "hero": "/fishes/images/cod.webp"
       },
       "seo": {
         "title": null,
@@ -631,7 +650,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/cod.webp"
     },
     {
       "id": "haddock",
@@ -643,7 +663,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -653,8 +673,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/haddock.webp",
-        "hero": "/images/haddock-hero.webp"
+        "thumbnail": "/fishes/images/haddock.webp",
+        "hero": "/fishes/images/haddock.webp"
       },
       "seo": {
         "title": null,
@@ -662,7 +682,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/haddock.webp"
     },
     {
       "id": "hake",
@@ -674,7 +695,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -684,8 +705,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/hake.webp",
-        "hero": "/images/hake-hero.webp"
+        "thumbnail": "/fishes/images/hake.webp",
+        "hero": "/fishes/images/hake.webp"
       },
       "seo": {
         "title": null,
@@ -693,7 +714,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/hake.webp"
     },
     {
       "id": "pollock",
@@ -705,7 +727,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -715,8 +737,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/pollock.webp",
-        "hero": "/images/pollock-hero.webp"
+        "thumbnail": "/fishes/images/pollock.webp",
+        "hero": "/fishes/images/pollock.webp"
       },
       "seo": {
         "title": null,
@@ -724,7 +746,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/pollock.webp"
     },
     {
       "id": "trout",
@@ -736,7 +759,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -746,8 +769,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/trout.webp",
-        "hero": "/images/trout-hero.webp"
+        "thumbnail": "/fishes/images/trout.webp",
+        "hero": "/fishes/images/trout.webp"
       },
       "seo": {
         "title": null,
@@ -755,7 +778,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/trout.webp"
     },
     {
       "id": "rainbow_trout",
@@ -777,8 +801,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/rainbow-trout.webp",
-        "hero": "/images/rainbow-trout-hero.webp"
+        "thumbnail": "/fishes/images/rainbow-trout.webp",
+        "hero": "/fishes/images/rainbow-trout.webp"
       },
       "seo": {
         "title": null,
@@ -786,7 +810,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/rainbow-trout.webp"
     },
     {
       "id": "carp",
@@ -798,7 +823,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -808,8 +833,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/carp.webp",
-        "hero": "/images/carp-hero.webp"
+        "thumbnail": "/fishes/images/carp.webp",
+        "hero": "/fishes/images/carp.webp"
       },
       "seo": {
         "title": null,
@@ -817,7 +842,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/carp.webp"
     },
     {
       "id": "common_carp",
@@ -839,8 +865,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/common-carp.webp",
-        "hero": "/images/common-carp-hero.webp"
+        "thumbnail": "/fishes/images/common-carp.webp",
+        "hero": "/fishes/images/common-carp.webp"
       },
       "seo": {
         "title": null,
@@ -848,7 +874,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/common-carp.webp"
     },
     {
       "id": "grass_carp",
@@ -870,8 +897,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/grass-carp.webp",
-        "hero": "/images/grass-carp-hero.webp"
+        "thumbnail": "/fishes/images/grass-carp.webp",
+        "hero": "/fishes/images/grass-carp.webp"
       },
       "seo": {
         "title": null,
@@ -879,7 +906,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/grass-carp.webp"
     },
     {
       "id": "milkfish",
@@ -891,7 +919,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -901,8 +929,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/milkfish.webp",
-        "hero": "/images/milkfish-hero.webp"
+        "thumbnail": "/fishes/images/milkfish.webp",
+        "hero": "/fishes/images/milkfish.webp"
       },
       "seo": {
         "title": null,
@@ -910,7 +938,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/milkfish.webp"
     },
     {
       "id": "mahi_mahi",
@@ -932,8 +961,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/mahi-mahi.webp",
-        "hero": "/images/mahi-mahi-hero.webp"
+        "thumbnail": "/fishes/images/mahi-mahi.webp",
+        "hero": "/fishes/images/mahi-mahi.webp"
       },
       "seo": {
         "title": null,
@@ -941,7 +970,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/mahi-mahi.webp"
     },
     {
       "id": "swordfish",
@@ -953,7 +983,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -963,8 +993,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/swordfish.webp",
-        "hero": "/images/swordfish-hero.webp"
+        "thumbnail": "/fishes/images/swordfish.webp",
+        "hero": "/fishes/images/swordfish.webp"
       },
       "seo": {
         "title": null,
@@ -972,7 +1002,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/swordfish.webp"
     },
     {
       "id": "marlin",
@@ -984,7 +1015,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -994,8 +1025,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/marlin.webp",
-        "hero": "/images/marlin-hero.webp"
+        "thumbnail": "/fishes/images/marlin.webp",
+        "hero": "/fishes/images/marlin.webp"
       },
       "seo": {
         "title": null,
@@ -1003,7 +1034,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/marlin.webp"
     },
     {
       "id": "eel",
@@ -1015,7 +1047,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1025,8 +1057,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/eel.webp",
-        "hero": "/images/eel-hero.webp"
+        "thumbnail": "/fishes/images/eel.webp",
+        "hero": "/fishes/images/eel.webp"
       },
       "seo": {
         "title": null,
@@ -1034,7 +1066,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/eel.webp"
     },
     {
       "id": "ribbonfish",
@@ -1046,7 +1079,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1056,8 +1089,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/ribbonfish.webp",
-        "hero": "/images/ribbonfish-hero.webp"
+        "thumbnail": "/fishes/images/ribbonfish.webp",
+        "hero": "/fishes/images/ribbonfish.webp"
       },
       "seo": {
         "title": null,
@@ -1065,7 +1098,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/ribbonfish.webp"
     },
     {
       "id": "indian_ribbonfish",
@@ -1087,8 +1121,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/indian-ribbonfish.webp",
-        "hero": "/images/indian-ribbonfish-hero.webp"
+        "thumbnail": "/fishes/images/indian-ribbonfish.webp",
+        "hero": "/fishes/images/indian-ribbonfish.webp"
       },
       "seo": {
         "title": null,
@@ -1096,7 +1130,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/indian-ribbonfish.webp"
     },
     {
       "id": "bombay_duck",
@@ -1118,8 +1153,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/bombay-duck.webp",
-        "hero": "/images/bombay-duck-hero.webp"
+        "thumbnail": "/fishes/images/bombay-duck.webp",
+        "hero": "/fishes/images/bombay-duck.webp"
       },
       "seo": {
         "title": null,
@@ -1127,7 +1162,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/bombay-duck.webp"
     },
     {
       "id": "rawas",
@@ -1139,7 +1175,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1149,8 +1185,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/rawas.webp",
-        "hero": "/images/rawas-hero.webp"
+        "thumbnail": "/fishes/images/rawas.webp",
+        "hero": "/fishes/images/rawas.webp"
       },
       "seo": {
         "title": null,
@@ -1158,7 +1194,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/rawas.webp"
     },
     {
       "id": "bangda",
@@ -1170,7 +1207,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1180,8 +1217,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/bangda.webp",
-        "hero": "/images/bangda-hero.webp"
+        "thumbnail": "/fishes/images/bangda.webp",
+        "hero": "/fishes/images/bangda.webp"
       },
       "seo": {
         "title": null,
@@ -1189,7 +1226,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/bangda.webp"
     },
     {
       "id": "vanjaram",
@@ -1201,7 +1239,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1211,8 +1249,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/vanjaram.webp",
-        "hero": "/images/vanjaram-hero.webp"
+        "thumbnail": "/fishes/images/vanjaram.webp",
+        "hero": "/fishes/images/vanjaram.webp"
       },
       "seo": {
         "title": null,
@@ -1220,7 +1258,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/vanjaram.webp"
     },
     {
       "id": "king_fish",
@@ -1242,8 +1281,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/king-fish.webp",
-        "hero": "/images/king-fish-hero.webp"
+        "thumbnail": "/fishes/images/king-fish.webp",
+        "hero": "/fishes/images/king-fish.webp"
       },
       "seo": {
         "title": null,
@@ -1251,7 +1290,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/king-fish.webp"
     },
     {
       "id": "surmai",
@@ -1263,7 +1303,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1273,8 +1313,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/surmai.webp",
-        "hero": "/images/surmai-hero.webp"
+        "thumbnail": "/fishes/images/surmai.webp",
+        "hero": "/fishes/images/surmai.webp"
       },
       "seo": {
         "title": null,
@@ -1282,7 +1322,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/surmai.webp"
     },
     {
       "id": "kora_fish",
@@ -1304,8 +1345,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/kora-fish.webp",
-        "hero": "/images/kora-fish-hero.webp"
+        "thumbnail": "/fishes/images/kora-fish.webp",
+        "hero": "/fishes/images/kora-fish.webp"
       },
       "seo": {
         "title": null,
@@ -1313,7 +1354,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/kora-fish.webp"
     },
     {
       "id": "nethili",
@@ -1325,7 +1367,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1335,8 +1377,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/nethili.webp",
-        "hero": "/images/nethili-hero.webp"
+        "thumbnail": "/fishes/images/nethili.webp",
+        "hero": "/fishes/images/nethili.webp"
       },
       "seo": {
         "title": null,
@@ -1344,7 +1386,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/nethili.webp"
     },
     {
       "id": "mathi",
@@ -1356,7 +1399,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1366,8 +1409,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/mathi.webp",
-        "hero": "/images/mathi-hero.webp"
+        "thumbnail": "/fishes/images/mathi.webp",
+        "hero": "/fishes/images/mathi.webp"
       },
       "seo": {
         "title": null,
@@ -1375,7 +1418,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/mathi.webp"
     },
     {
       "id": "parava_fish",
@@ -1397,8 +1441,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/parava-fish.webp",
-        "hero": "/images/parava-fish-hero.webp"
+        "thumbnail": "/fishes/images/parava-fish.webp",
+        "hero": "/fishes/images/parava-fish.webp"
       },
       "seo": {
         "title": null,
@@ -1406,7 +1450,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/parava-fish.webp"
     },
     {
       "id": "crab",
@@ -1418,7 +1463,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1428,8 +1473,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/crab.webp",
-        "hero": "/images/crab-hero.webp"
+        "thumbnail": "/fishes/images/crab.webp",
+        "hero": "/fishes/images/crab.webp"
       },
       "seo": {
         "title": null,
@@ -1437,7 +1482,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/crab.webp"
     },
     {
       "id": "blue_crab",
@@ -1459,8 +1505,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/blue-crab.webp",
-        "hero": "/images/blue-crab-hero.webp"
+        "thumbnail": "/fishes/images/blue-crab.webp",
+        "hero": "/fishes/images/blue-crab.webp"
       },
       "seo": {
         "title": null,
@@ -1468,7 +1514,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/blue-crab.webp"
     },
     {
       "id": "mud_crab",
@@ -1490,8 +1537,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/mud-crab.webp",
-        "hero": "/images/mud-crab-hero.webp"
+        "thumbnail": "/fishes/images/mud-crab.webp",
+        "hero": "/fishes/images/mud-crab.webp"
       },
       "seo": {
         "title": null,
@@ -1499,7 +1546,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/mud-crab.webp"
     },
     {
       "id": "king_crab",
@@ -1521,8 +1569,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/king-crab.webp",
-        "hero": "/images/king-crab-hero.webp"
+        "thumbnail": "/fishes/images/king-crab.webp",
+        "hero": "/fishes/images/king-crab.webp"
       },
       "seo": {
         "title": null,
@@ -1530,7 +1578,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/king-crab.webp"
     },
     {
       "id": "lobster",
@@ -1542,7 +1591,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1552,8 +1601,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/lobster.webp",
-        "hero": "/images/lobster-hero.webp"
+        "thumbnail": "/fishes/images/lobster.webp",
+        "hero": "/fishes/images/lobster.webp"
       },
       "seo": {
         "title": null,
@@ -1561,7 +1610,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/lobster.webp"
     },
     {
       "id": "rock_lobster",
@@ -1583,8 +1633,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/rock-lobster.webp",
-        "hero": "/images/rock-lobster-hero.webp"
+        "thumbnail": "/fishes/images/rock-lobster.webp",
+        "hero": "/fishes/images/rock-lobster.webp"
       },
       "seo": {
         "title": null,
@@ -1592,7 +1642,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/rock-lobster.webp"
     },
     {
       "id": "prawn",
@@ -1604,7 +1655,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1614,8 +1665,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/prawn.webp",
-        "hero": "/images/prawn-hero.webp"
+        "thumbnail": "/fishes/images/prawn.webp",
+        "hero": "/fishes/images/prawn.webp"
       },
       "seo": {
         "title": null,
@@ -1623,7 +1674,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/prawn.webp"
     },
     {
       "id": "indian_white_shrimp",
@@ -1645,8 +1697,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/indian-white-shrimp.webp",
-        "hero": "/images/indian-white-shrimp-hero.webp"
+        "thumbnail": "/fishes/images/indian-white-shrimp.webp",
+        "hero": "/fishes/images/indian-white-shrimp.webp"
       },
       "seo": {
         "title": null,
@@ -1654,7 +1706,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/indian-white-shrimp.webp"
     },
     {
       "id": "tiger_shrimp",
@@ -1676,8 +1729,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/tiger-shrimp.webp",
-        "hero": "/images/tiger-shrimp-hero.webp"
+        "thumbnail": "/fishes/images/tiger-shrimp.webp",
+        "hero": "/fishes/images/tiger-shrimp.webp"
       },
       "seo": {
         "title": null,
@@ -1685,7 +1738,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/tiger-shrimp.webp"
     },
     {
       "id": "vannamei_shrimp",
@@ -1707,8 +1761,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/vannamei-shrimp.webp",
-        "hero": "/images/vannamei-shrimp-hero.webp"
+        "thumbnail": "/fishes/images/vannamei-shrimp.webp",
+        "hero": "/fishes/images/vannamei-shrimp.webp"
       },
       "seo": {
         "title": null,
@@ -1716,7 +1770,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/vannamei-shrimp.webp"
     },
     {
       "id": "shrimp",
@@ -1728,7 +1783,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1738,8 +1793,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/shrimp.webp",
-        "hero": "/images/shrimp-hero.webp"
+        "thumbnail": "/fishes/images/shrimp.webp",
+        "hero": "/fishes/images/shrimp.webp"
       },
       "seo": {
         "title": null,
@@ -1747,7 +1802,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/shrimp.webp"
     },
     {
       "id": "scallop",
@@ -1759,7 +1815,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1769,8 +1825,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/scallop.webp",
-        "hero": "/images/scallop-hero.webp"
+        "thumbnail": "/fishes/images/scallop.webp",
+        "hero": "/fishes/images/scallop.webp"
       },
       "seo": {
         "title": null,
@@ -1778,7 +1834,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/scallop.webp"
     },
     {
       "id": "oyster",
@@ -1790,7 +1847,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1800,8 +1857,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/oyster.webp",
-        "hero": "/images/oyster-hero.webp"
+        "thumbnail": "/fishes/images/oyster.webp",
+        "hero": "/fishes/images/oyster.webp"
       },
       "seo": {
         "title": null,
@@ -1809,7 +1866,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/oyster.webp"
     },
     {
       "id": "mussel",
@@ -1821,7 +1879,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1831,8 +1889,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/mussel.webp",
-        "hero": "/images/mussel-hero.webp"
+        "thumbnail": "/fishes/images/mussel.webp",
+        "hero": "/fishes/images/mussel.webp"
       },
       "seo": {
         "title": null,
@@ -1840,7 +1898,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/mussel.webp"
     },
     {
       "id": "clam",
@@ -1852,7 +1911,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1862,8 +1921,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/clam.webp",
-        "hero": "/images/clam-hero.webp"
+        "thumbnail": "/fishes/images/clam.webp",
+        "hero": "/fishes/images/clam.webp"
       },
       "seo": {
         "title": null,
@@ -1871,7 +1930,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/clam.webp"
     },
     {
       "id": "squid",
@@ -1883,7 +1943,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1893,8 +1953,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/squid.webp",
-        "hero": "/images/squid-hero.webp"
+        "thumbnail": "/fishes/images/squid.webp",
+        "hero": "/fishes/images/squid.webp"
       },
       "seo": {
         "title": null,
@@ -1902,7 +1962,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/squid.webp"
     },
     {
       "id": "cuttlefish",
@@ -1914,7 +1975,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1924,8 +1985,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/cuttlefish.webp",
-        "hero": "/images/cuttlefish-hero.webp"
+        "thumbnail": "/fishes/images/cuttlefish.webp",
+        "hero": "/fishes/images/cuttlefish.webp"
       },
       "seo": {
         "title": null,
@@ -1933,7 +1994,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/cuttlefish.webp"
     },
     {
       "id": "octopus",
@@ -1945,7 +2007,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -1955,8 +2017,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/octopus.webp",
-        "hero": "/images/octopus-hero.webp"
+        "thumbnail": "/fishes/images/octopus.webp",
+        "hero": "/fishes/images/octopus.webp"
       },
       "seo": {
         "title": null,
@@ -1964,7 +2026,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/octopus.webp"
     },
     {
       "id": "fish_roe",
@@ -1986,8 +2049,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/fish-roe.webp",
-        "hero": "/images/fish-roe-hero.webp"
+        "thumbnail": "/fishes/images/fish-roe.webp",
+        "hero": "/fishes/images/fish-roe.webp"
       },
       "seo": {
         "title": null,
@@ -1995,7 +2058,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/fish-roe.webp"
     },
     {
       "id": "salmon_roe",
@@ -2017,8 +2081,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/salmon-roe.webp",
-        "hero": "/images/salmon-roe-hero.webp"
+        "thumbnail": "/fishes/images/salmon-roe.webp",
+        "hero": "/fishes/images/salmon-roe.webp"
       },
       "seo": {
         "title": null,
@@ -2026,7 +2090,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/salmon-roe.webp"
     },
     {
       "id": "tuna_roe",
@@ -2048,8 +2113,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/tuna-roe.webp",
-        "hero": "/images/tuna-roe-hero.webp"
+        "thumbnail": "/fishes/images/tuna-roe.webp",
+        "hero": "/fishes/images/tuna-roe.webp"
       },
       "seo": {
         "title": null,
@@ -2057,7 +2122,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/tuna-roe.webp"
     },
     {
       "id": "prawn_roe",
@@ -2079,8 +2145,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/prawn-roe.webp",
-        "hero": "/images/prawn-roe-hero.webp"
+        "thumbnail": "/fishes/images/prawn-roe.webp",
+        "hero": "/fishes/images/prawn-roe.webp"
       },
       "seo": {
         "title": null,
@@ -2088,7 +2154,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/prawn-roe.webp"
     },
     {
       "id": "crab_meat",
@@ -2110,8 +2177,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/crab-meat.webp",
-        "hero": "/images/crab-meat-hero.webp"
+        "thumbnail": "/fishes/images/crab-meat.webp",
+        "hero": "/fishes/images/crab-meat.webp"
       },
       "seo": {
         "title": null,
@@ -2119,7 +2186,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/crab-meat.webp"
     },
     {
       "id": "crab_roe",
@@ -2141,8 +2209,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/crab-roe.webp",
-        "hero": "/images/crab-roe-hero.webp"
+        "thumbnail": "/fishes/images/crab-roe.webp",
+        "hero": "/fishes/images/crab-roe.webp"
       },
       "seo": {
         "title": null,
@@ -2150,7 +2218,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/crab-roe.webp"
     },
     {
       "id": "snail",
@@ -2162,7 +2231,7 @@
       "description": null,
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": null,
+        "calories_kcal": 135,
         "carbohydrates_g": null,
         "fiber_g": null,
         "protein_g": null,
@@ -2172,8 +2241,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/snail.webp",
-        "hero": "/images/snail-hero.webp"
+        "thumbnail": "/fishes/images/snail.webp",
+        "hero": "/fishes/images/snail.webp"
       },
       "seo": {
         "title": null,
@@ -2181,7 +2250,912 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/fishes/images/snail.webp"
+    },
+    {
+      "id": "halibut",
+      "name": "Halibut",
+      "slug": "halibut",
+      "category": "Fish & Seafood",
+      "botanicalName": "Hippoglossus hippoglossus",
+      "commonNames": [
+        "Atlantic Halibut",
+        "Pacific Halibut"
+      ],
+      "description": "Halibut is a premier deep-sea flatfish celebrated for its firm, meaty texture and mild, sweet flavor. Packed with high-biological value protein, it provides abundant selenium, niacin, and heart-protective Omega-3 fatty acids without excessive calories.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 111,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 23.0,
+        "fat_g": 2.3,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 435
+      },
+      "images": {
+        "thumbnail": "/fishes/images/halibut.webp",
+        "hero": "/fishes/images/halibut.webp"
+      },
+      "seo": {
+        "title": "Halibut Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Halibut.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/halibut.webp"
+    },
+    {
+      "id": "sole",
+      "name": "Dover Sole",
+      "slug": "sole",
+      "category": "Fish & Seafood",
+      "botanicalName": "Solea solea",
+      "commonNames": [
+        "Common Sole",
+        "Black Sole",
+        "Flounder"
+      ],
+      "description": "Dover Sole is the undisputed benchmark of fine-dining flatfish, featuring an exceptionally fine, delicate crumb and clean, sweet flavor. Naturally low in fat and virtually carbohydrate-free, it offers effortless digestibility and essential amino acids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 91,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 19.0,
+        "fat_g": 1.2,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 360
+      },
+      "images": {
+        "thumbnail": "/fishes/images/sole.webp",
+        "hero": "/fishes/images/sole.webp"
+      },
+      "seo": {
+        "title": "Dover Sole Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Dover Sole.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/sole.webp"
+    },
+    {
+      "id": "sea-bream",
+      "name": "Sea Bream",
+      "slug": "sea-bream",
+      "category": "Fish & Seafood",
+      "botanicalName": "Sparus aurata",
+      "commonNames": [
+        "Gilt-head Bream",
+        "Orata",
+        "Dorada"
+      ],
+      "description": "Sea Bream (Gilt-head bream / Orata) is renowned for its shimmering silver scales with a golden forehead arc. Its succulent white flesh offers an optimal balance of lean protein and marine lipids, supporting cardiovascular vitality and cellular regeneration.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 125,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 20.0,
+        "fat_g": 4.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 410
+      },
+      "images": {
+        "thumbnail": "/fishes/images/sea-bream.webp",
+        "hero": "/fishes/images/sea-bream.webp"
+      },
+      "seo": {
+        "title": "Sea Bream Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Sea Bream.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/sea-bream.webp"
+    },
+    {
+      "id": "branzino",
+      "name": "European Sea Bass (Branzino)",
+      "slug": "branzino",
+      "category": "Fish & Seafood",
+      "botanicalName": "Dicentrarchus labrax",
+      "commonNames": [
+        "Branzino",
+        "Loup de Mer",
+        "Mediterranean Sea Bass"
+      ],
+      "description": "Branzino is the darling of global coastal gastronomy, renowned for its crisp edible skin and delicately sweet, flaky white fillets. Abundant in essential Omega-3 fatty acids EPA and DHA, it sustains optimal brain focus, arterial health, and lean muscle tissue.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 124,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 21.0,
+        "fat_g": 3.5,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 420
+      },
+      "images": {
+        "thumbnail": "/fishes/images/branzino.webp",
+        "hero": "/fishes/images/branzino.webp"
+      },
+      "seo": {
+        "title": "European Sea Bass (Branzino) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for European Sea Bass (Branzino).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/branzino.webp"
+    },
+    {
+      "id": "herring",
+      "name": "Atlantic Herring",
+      "slug": "herring",
+      "category": "Fish & Seafood",
+      "botanicalName": "Clupea harengus",
+      "commonNames": [
+        "Sild",
+        "Matjes",
+        "Kippers"
+      ],
+      "description": "Atlantic Herring is a legendary oily fish that sustained coastal civilizations for millennia. Packing over 2,000 mg of active Omega-3 EPA/DHA per 100g along with natural Vitamin D and B12, it provides incomparable support for cardiovascular, cognitive, and bone density health.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 158,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 18.0,
+        "fat_g": 9.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 327
+      },
+      "images": {
+        "thumbnail": "/fishes/images/herring.webp",
+        "hero": "/fishes/images/herring.webp"
+      },
+      "seo": {
+        "title": "Atlantic Herring Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Atlantic Herring.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/herring.webp"
+    },
+    {
+      "id": "arctic-char",
+      "name": "Arctic Char",
+      "slug": "arctic-char",
+      "category": "Fish & Seafood",
+      "botanicalName": "Salvelinus alpinus",
+      "commonNames": [
+        "Alpine Char",
+        "Sea Char"
+      ],
+      "description": "Arctic Char inhabits the planet's northernmost glacial lakes and coastal fjords. Its radiant pink-coral flesh delivers exquisite silky texture, moderate oiliness without fishiness, and exceptional levels of astaxanthin and marine fatty acids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 154,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 20.0,
+        "fat_g": 8.1,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 375
+      },
+      "images": {
+        "thumbnail": "/fishes/images/arctic-char.webp",
+        "hero": "/fishes/images/arctic-char.webp"
+      },
+      "seo": {
+        "title": "Arctic Char Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Arctic Char.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/arctic-char.webp"
+    },
+    {
+      "id": "murrel",
+      "name": "Murrel (Snakehead)",
+      "slug": "murrel",
+      "category": "Fish & Seafood",
+      "botanicalName": "Channa striata",
+      "commonNames": [
+        "Viral Meen",
+        "Korameenu",
+        "Shol Fish"
+      ],
+      "description": "Murrel (Viral Meen / Korameenu) is an esteemed freshwater predatory fish across South and Southeast Asia. Clinically recognized for high albumin and essential amino acids, it has been prescribed for generations to speed post-operative healing and build physical resilience.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 110,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 22.0,
+        "fat_g": 2.1,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 420
+      },
+      "images": {
+        "thumbnail": "/fishes/images/murrel.webp",
+        "hero": "/fishes/images/murrel.webp"
+      },
+      "seo": {
+        "title": "Murrel (Snakehead) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Murrel (Snakehead).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/murrel.webp"
+    },
+    {
+      "id": "ladyfish",
+      "name": "Ladyfish (Kane)",
+      "slug": "ladyfish",
+      "category": "Fish & Seafood",
+      "botanicalName": "Sillago sihama",
+      "commonNames": [
+        "Kane",
+        "Poovan",
+        "Nogli",
+        "Silver Sillago"
+      ],
+      "description": "Ladyfish (Kane) is an iconic coastal delicacy prized in Konkan, Mangalorean, and Goan cuisines (famous Kane Rava Fry). Its slender, silvery body yields tender, sweet white meat that is remarkably low in fat and packed with phosphorus, selenium, and clean lean protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 95,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 20.0,
+        "fat_g": 1.5,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 390
+      },
+      "images": {
+        "thumbnail": "/fishes/images/ladyfish.webp",
+        "hero": "/fishes/images/ladyfish.webp"
+      },
+      "seo": {
+        "title": "Ladyfish (Kane) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Ladyfish (Kane).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/ladyfish.webp"
+    },
+    {
+      "id": "barracuda",
+      "name": "Barracuda",
+      "slug": "barracuda",
+      "category": "Fish & Seafood",
+      "botanicalName": "Sphyraena jello",
+      "commonNames": [
+        "Sheela Meen",
+        "Cheela",
+        "Goli"
+      ],
+      "description": "Barracuda (Sheela) is a swift predatory marine fish celebrated along the Indian Ocean coastline. Its firm, muscular meat holds together superbly during high-heat cooking, offering dense protein, essential B-complex vitamins, and metabolic zinc.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 105,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 22.0,
+        "fat_g": 1.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 410
+      },
+      "images": {
+        "thumbnail": "/fishes/images/barracuda.webp",
+        "hero": "/fishes/images/barracuda.webp"
+      },
+      "seo": {
+        "title": "Barracuda Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Barracuda.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/barracuda.webp"
+    },
+    {
+      "id": "trevally",
+      "name": "Trevally",
+      "slug": "trevally",
+      "category": "Fish & Seafood",
+      "botanicalName": "Carangoides malabaricus",
+      "commonNames": [
+        "Para Meen",
+        "Malabar Trevally",
+        "Kavaval"
+      ],
+      "description": "Trevally (Para Meen) is a prized coastal pelagic fish found throughout the tropical Indo-Pacific. Featuring dense, flavorful steaks, it is a staple of traditional coastal gravies and shallow tawa frying, delivering clean athletic protein and cellular minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 112,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 23.0,
+        "fat_g": 2.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 430
+      },
+      "images": {
+        "thumbnail": "/fishes/images/trevally.webp",
+        "hero": "/fishes/images/trevally.webp"
+      },
+      "seo": {
+        "title": "Trevally Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Trevally.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/trevally.webp"
+    },
+    {
+      "id": "basa",
+      "name": "Basa Fish",
+      "slug": "basa",
+      "category": "Fish & Seafood",
+      "botanicalName": "Pangasius bocourti",
+      "commonNames": [
+        "Pangasius",
+        "Basa Fillet",
+        "River Cobbler"
+      ],
+      "description": "Basa is a freshwater catfish native to Southeast Asian river deltas that has become a global dietary favorite. Known for its snow-white boneless fillets, mild flavor, and light flake, it offers an approachable, budget-friendly gateway to lean aquatic protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 90,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 19.0,
+        "fat_g": 1.5,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 350
+      },
+      "images": {
+        "thumbnail": "/fishes/images/basa.webp",
+        "hero": "/fishes/images/basa.webp"
+      },
+      "seo": {
+        "title": "Basa Fish Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Basa Fish.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/basa.webp"
+    },
+    {
+      "id": "catfish",
+      "name": "Catfish (Singhi / Magur)",
+      "slug": "catfish",
+      "category": "Fish & Seafood",
+      "botanicalName": "Clarias batrachus / Heteropneustes fossilis",
+      "commonNames": [
+        "Singhi",
+        "Magur",
+        "Walking Catfish"
+      ],
+      "description": "Catfish (Singhi and Magur) are revered in traditional Indian medicine and rural Bengal/Assam as therapeutic healing fish. Abundantly rich in bioavailable heme iron, calcium, and easily assimilated protein, they are the first choice for recovering from illness and rebuilding vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 105,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 21.0,
+        "fat_g": 2.3,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 380
+      },
+      "images": {
+        "thumbnail": "/fishes/images/catfish.webp",
+        "hero": "/fishes/images/catfish.webp"
+      },
+      "seo": {
+        "title": "Catfish (Singhi / Magur) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Catfish (Singhi / Magur).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/catfish.webp"
+    },
+    {
+      "id": "stingray",
+      "name": "Stingray (Skate)",
+      "slug": "stingray",
+      "category": "Fish & Seafood",
+      "botanicalName": "Himantura uarnak / Batoidea",
+      "commonNames": [
+        "Thirukkai",
+        "Skate Wing",
+        "Ray Fish"
+      ],
+      "description": "Stingray (Thirukkai) is a unique elasmobranch fish containing flexible cartilage instead of hard bones. Widely eaten in South Indian coastal towns as a spicy medicinal curry, it provides natural chondroitin, collagen, and mineral-dense lean protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 90,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 20.0,
+        "fat_g": 0.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 360
+      },
+      "images": {
+        "thumbnail": "/fishes/images/stingray.webp",
+        "hero": "/fishes/images/stingray.webp"
+      },
+      "seo": {
+        "title": "Stingray (Skate) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Stingray (Skate).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/stingray.webp"
+    },
+    {
+      "id": "grey-mullet",
+      "name": "Grey Mullet",
+      "slug": "grey-mullet",
+      "category": "Fish & Seafood",
+      "botanicalName": "Mugil cephalus",
+      "commonNames": [
+        "Madavai",
+        "Boi",
+        "Striped Mullet"
+      ],
+      "description": "Grey Mullet (Madavai) is a widespread coastal fish thriving in nutrient-rich estuaries and backwaters. Its moderately oily, sweet-savory flesh provides healthy monounsaturated fats and marine EPA/DHA, and its whole roe sac produces the world-renowned cured bottarga.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 117,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 19.0,
+        "fat_g": 3.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 395
+      },
+      "images": {
+        "thumbnail": "/fishes/images/grey-mullet.webp",
+        "hero": "/fishes/images/grey-mullet.webp"
+      },
+      "seo": {
+        "title": "Grey Mullet Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Grey Mullet.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/grey-mullet.webp"
+    },
+    {
+      "id": "scampi",
+      "name": "Scampi (Giant Freshwater Prawn)",
+      "slug": "scampi",
+      "category": "Fish & Seafood",
+      "botanicalName": "Macrobrachium rosenbergii",
+      "commonNames": [
+        "Giant River Prawn",
+        "Freshwater Scampi",
+        "Attu Konchu"
+      ],
+      "description": "Scampi (Giant River Prawn) is the undisputed emperor of freshwater crustaceans, easily distinguished by its striking blue claws and substantial size. Its firm, sweet meat offers a lobster-like culinary experience combined with rich dietary zinc, copper, and pure protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 106,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 21.0,
+        "fat_g": 1.7,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 320
+      },
+      "images": {
+        "thumbnail": "/fishes/images/scampi.webp",
+        "hero": "/fishes/images/scampi.webp"
+      },
+      "seo": {
+        "title": "Scampi (Giant Freshwater Prawn) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Scampi (Giant Freshwater Prawn).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/scampi.webp"
+    },
+    {
+      "id": "crayfish",
+      "name": "Crayfish (Crawfish)",
+      "slug": "crayfish",
+      "category": "Fish & Seafood",
+      "botanicalName": "Procambarus clarkii",
+      "commonNames": [
+        "Crawdad",
+        "Mudbug",
+        "Yabby",
+        "Freshwater Lobster"
+      ],
+      "description": "Crayfish (Crawfish / Yabby) are small freshwater crustaceans prized across North America, Europe, and Australia. Delivering sweet, tender tail meat alongside rich hepatopancreas butter, they supply bioavailable iron, selenium, and clean energy without excess saturated fat.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 82,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 17.0,
+        "fat_g": 1.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 310
+      },
+      "images": {
+        "thumbnail": "/fishes/images/crayfish.webp",
+        "hero": "/fishes/images/crayfish.webp"
+      },
+      "seo": {
+        "title": "Crayfish (Crawfish) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Crayfish (Crawfish).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/crayfish.webp"
+    },
+    {
+      "id": "abalone",
+      "name": "Abalone",
+      "slug": "abalone",
+      "category": "Fish & Seafood",
+      "botanicalName": "Haliotis",
+      "commonNames": [
+        "Ear Shell",
+        "Bao Yu",
+        "Muttonfish"
+      ],
+      "description": "Abalone is an elite marine gastropod enclosed in an iridescent mother-of-pearl shell. Revered in East Asian banquet culture as 'Bao Yu', its velvety, gently chewy texture delivers rich natural glutamates, glycosaminoglycans for joint health, and restorative trace minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 105,
+        "carbohydrates_g": 6.0,
+        "fiber_g": 0.0,
+        "protein_g": 17.0,
+        "fat_g": 0.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 2.0,
+        "potassium_mg": 280
+      },
+      "images": {
+        "thumbnail": "/fishes/images/abalone.webp",
+        "hero": "/fishes/images/abalone.webp"
+      },
+      "seo": {
+        "title": "Abalone Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Abalone.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/abalone.webp"
+    },
+    {
+      "id": "cockles",
+      "name": "Cockles (Blood Clams)",
+      "slug": "cockles",
+      "category": "Fish & Seafood",
+      "botanicalName": "Tegillarca granosa",
+      "commonNames": [
+        "Blood Cockles",
+        "Kerang",
+        "Matti"
+      ],
+      "description": "Cockles (Blood Clams) are ribbed bivalve mollusks that uniquely produce red hemoglobin liquid inside their shells. This makes them one of the most concentrated whole-food marine sources of heme iron and Vitamin B12, supporting robust red blood cell production and combating fatigue.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 79,
+        "carbohydrates_g": 4.7,
+        "fiber_g": 0.0,
+        "protein_g": 14.0,
+        "fat_g": 0.7,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 8.0,
+        "potassium_mg": 250
+      },
+      "images": {
+        "thumbnail": "/fishes/images/cockles.webp",
+        "hero": "/fishes/images/cockles.webp"
+      },
+      "seo": {
+        "title": "Cockles (Blood Clams) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Cockles (Blood Clams).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/cockles.webp"
+    },
+    {
+      "id": "caviar",
+      "name": "Black Caviar (Sturgeon Caviar)",
+      "slug": "caviar",
+      "category": "Fish & Seafood",
+      "botanicalName": "Acipenseridae roe",
+      "commonNames": [
+        "Beluga",
+        "Ossetra",
+        "Sevruga Caviar"
+      ],
+      "description": "Black Sturgeon Caviar represents the pinnacle of gourmet seafood luxury. Each glistening unpasteurized bead pops on the palate with silky, nutty, briny richness, delivering unmatched density of cellular phospholipids, neuroprotective choline, and DHA.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 264,
+        "carbohydrates_g": 4.0,
+        "fiber_g": 0.0,
+        "protein_g": 25.0,
+        "fat_g": 18.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 181
+      },
+      "images": {
+        "thumbnail": "/fishes/images/caviar.webp",
+        "hero": "/fishes/images/caviar.webp"
+      },
+      "seo": {
+        "title": "Black Caviar (Sturgeon Caviar) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Black Caviar (Sturgeon Caviar).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/caviar.webp"
+    },
+    {
+      "id": "uni",
+      "name": "Sea Urchin (Uni)",
+      "slug": "uni",
+      "category": "Fish & Seafood",
+      "botanicalName": "Echinoidea",
+      "commonNames": [
+        "Uni",
+        "Sea Hedgehog Gonads",
+        "Oursin"
+      ],
+      "description": "Uni (Sea Urchin) is hand-harvested from pristine rocky kelp forests. Prized worldwide in Japanese sushi gastronomy, its delicate golden lobes melt on the tongue like maritime custard, supplying bioavailable zinc, lutein, and marine polyunsaturated fats.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 120,
+        "carbohydrates_g": 4.8,
+        "fiber_g": 0.0,
+        "protein_g": 14.0,
+        "fat_g": 4.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 280
+      },
+      "images": {
+        "thumbnail": "/fishes/images/uni.webp",
+        "hero": "/fishes/images/uni.webp"
+      },
+      "seo": {
+        "title": "Sea Urchin (Uni) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Sea Urchin (Uni).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/uni.webp"
+    },
+    {
+      "id": "tobiko",
+      "name": "Tobiko (Flying Fish Roe)",
+      "slug": "tobiko",
+      "category": "Fish & Seafood",
+      "botanicalName": "Cheilopogon melanurus roe",
+      "commonNames": [
+        "Flying Fish Roe",
+        "Sushi Caviar"
+      ],
+      "description": "Tobiko is the tiny, jewel-like roe harvested from pelagic flying fish. Known for its distinct crispy crunch when bitten, it serves as an artistic sushi garnish while providing complete marine amino acids, protective carotenoids, and cardiovascular Omega-3s.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 140,
+        "carbohydrates_g": 2.5,
+        "fiber_g": 0.0,
+        "protein_g": 22.0,
+        "fat_g": 5.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 220
+      },
+      "images": {
+        "thumbnail": "/fishes/images/tobiko.webp",
+        "hero": "/fishes/images/tobiko.webp"
+      },
+      "seo": {
+        "title": "Tobiko (Flying Fish Roe) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Tobiko (Flying Fish Roe).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/tobiko.webp"
+    },
+    {
+      "id": "bottarga",
+      "name": "Bottarga (Cured Mullet Roe)",
+      "slug": "bottarga",
+      "category": "Fish & Seafood",
+      "botanicalName": "Mugil cephalus roe",
+      "commonNames": [
+        "Karasumi",
+        "Mediterranean Gold",
+        "Poutargue"
+      ],
+      "description": "Bottarga is an ancient artisanal seafood treasure crafted by salt-curing and air-drying the whole egg pouch of the grey mullet. Featuring a firm, beeswax-like golden amber slab, it is shaved paper-thin to impart an intense, intoxicating wave of savory marine umami and Omega-3 lipids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 380,
+        "carbohydrates_g": 1.2,
+        "fiber_g": 0.0,
+        "protein_g": 35.0,
+        "fat_g": 26.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 250
+      },
+      "images": {
+        "thumbnail": "/fishes/images/bottarga.webp",
+        "hero": "/fishes/images/bottarga.webp"
+      },
+      "seo": {
+        "title": "Bottarga (Cured Mullet Roe) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, marine omega-3 profile, selection tips and culinary guide for Bottarga (Cured Mullet Roe).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "FAO Fishery and Aquaculture Statistics"
+      ],
+      "published": true,
+      "image": "/fishes/images/bottarga.webp"
+    },
+    {
+      "id": "spiny-loach",
+      "name": "Spiny Loach Fish (Ayirai Meen / Common Loach)",
+      "slug": "spiny-loach",
+      "category": "Freshwater Fish",
+      "botanicalName": "Lepidocephalichthys thermalis",
+      "commonNames": [
+        "Ayirai Meen",
+        "Spiny Loach",
+        "Spotted Loach",
+        "Thermal Loach"
+      ],
+      "description": "Prized freshwater riverbed fish celebrated in traditional Tamil fish curry for high calcium, phosphorus & deep stamina",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw whole fish",
+        "calories_kcal": 96,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 19.4,
+        "fat_g": 2.1,
+        "sugars_g": 0.0,
+        "potassium_mg": 320,
+        "vitaminC_mg": 0.0
+      },
+      "healthBenefits": [
+        "Heart Health",
+        "Bone & Joint Density",
+        "Muscle Stamina"
+      ],
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/spiny-loach.webp",
+        "hero": "/fishes/images/spiny-loach.webp"
+      },
+      "seo": {
+        "title": "Spiny Loach Fish (Ayirai Meen / Common Loach) - Health Benefits & Nutrition",
+        "description": "Prized freshwater riverbed fish celebrated in traditional Tamil fish curry for high calcium, phosphorus & deep stamina",
+        "keywords": "Ayirai Meen, Spiny Loach, Spotted Loach, Thermal Loach"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/fishes/images/spiny-loach.webp"
     }
   ]
 }

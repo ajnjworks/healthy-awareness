@@ -52,8 +52,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/toor-dal.webp",
+        "hero": "/pulses/images/toor-dal.webp"
       },
       "seo": {
         "title": "Toor Dal nutrition, benefits and health information",
@@ -65,7 +65,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/toor-dal.webp"
     },
     {
       "id": "pulse-moong-dal",
@@ -106,8 +107,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/moong-dal.webp",
+        "hero": "/pulses/images/moong-dal.webp"
       },
       "seo": {
         "title": "Moong Dal nutrition, benefits and health information",
@@ -119,7 +120,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/moong-dal.webp"
     },
     {
       "id": "pulse-masoor-dal",
@@ -159,8 +161,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/masoor-dal.webp",
+        "hero": "/pulses/images/masoor-dal.webp"
       },
       "seo": {
         "title": "Masoor Dal nutrition, benefits and health information",
@@ -172,7 +174,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/masoor-dal.webp"
     },
     {
       "id": "pulse-chana-dal",
@@ -212,8 +215,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/chana-dal.webp",
+        "hero": "/pulses/images/chana-dal.webp"
       },
       "seo": {
         "title": "Chana Dal nutrition, benefits and health information",
@@ -225,7 +228,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/chana-dal.webp"
     },
     {
       "id": "pulse-chickpeas",
@@ -266,8 +270,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/chickpeas.webp",
+        "hero": "/pulses/images/chickpeas.webp"
       },
       "seo": {
         "title": "Chickpeas nutrition, benefits and health information",
@@ -279,7 +283,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/chickpeas.webp"
     },
     {
       "id": "pulse-black-chana",
@@ -320,8 +325,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/black-chana.webp",
+        "hero": "/pulses/images/black-chana.webp"
       },
       "seo": {
         "title": "Black Chickpeas nutrition, benefits and health information",
@@ -333,7 +338,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/black-chana.webp"
     },
     {
       "id": "pulse-rajma",
@@ -373,8 +379,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/rajma.webp",
+        "hero": "/pulses/images/rajma.webp"
       },
       "seo": {
         "title": "Kidney Beans nutrition, benefits and health information",
@@ -386,7 +392,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/rajma.webp"
     },
     {
       "id": "pulse-urad-dal",
@@ -427,8 +434,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/urad-dal.webp",
+        "hero": "/pulses/images/urad-dal.webp"
       },
       "seo": {
         "title": "Urad Dal nutrition, benefits and health information",
@@ -440,7 +447,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/urad-dal.webp"
     },
     {
       "id": "pulse-dry-peas",
@@ -480,8 +488,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/dried-peas.webp",
+        "hero": "/pulses/images/dried-peas.webp"
       },
       "seo": {
         "title": "Dried Peas nutrition, benefits and health information",
@@ -493,7 +501,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/dried-peas.webp"
     },
     {
       "id": "pulse-soybean",
@@ -535,8 +544,8 @@
       ],
       "season": "Year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/pulses/images/soybeans.webp",
+        "hero": "/pulses/images/soybeans.webp"
       },
       "seo": {
         "title": "Soybeans nutrition, benefits and health information",
@@ -548,7 +557,1240 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/pulses/images/soybeans.webp"
+    },
+    {
+      "id": "pulse-whole-green-moong",
+      "name": "Whole Green Moong",
+      "slug": "whole-green-moong",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna radiata",
+      "commonNames": [
+        "Sabut Moong",
+        "Green Gram",
+        "Mung Bean"
+      ],
+      "description": "Ayurvedic gold standard for gut detoxification and lightness; whole green mung beans are packed with vitexin, isovitexin, and high-bioavailability plant protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 347,
+        "carbohydrates_g": 62.6,
+        "fiber_g": 16.3,
+        "protein_g": 23.9,
+        "fat_g": 1.2,
+        "sugars_g": 6.6,
+        "vitaminC_mg": 4.8,
+        "potassium_mg": 1246
+      },
+      "healthBenefits": [
+        "Rich in vitexin and isovitexin flavonoids that neutralize free radicals and suppress cellular oxidative inflammation.",
+        "Unlike heavy beans, green moong is Tridoshic and causes minimal flatulence, making it ideal for restorative digestion.",
+        "Sprouts within 24 hours, increasing bioavailable vitamin C by 500% and multiplying active enzyme concentrations."
+      ],
+      "cautions": [
+        "When eating raw sprouts, rinse thoroughly under running water to ensure microbiological cleanliness.",
+        "Soak for 6-8 hours prior to boiling to soften the fibrous outer pericarp."
+      ],
+      "servingSuggestions": [
+        "Sprout for 24-36 hours and toss with lemon juice, cucumber, tomatoes, and chaat masala for a living raw salad.",
+        "Pressure cook whole with cumin, ginger, and turmeric to create a restorative whole green gram dal."
+      ],
+      "selectionTips": [
+        "Select uniform, plump olive-green seeds without black discoloration or insect boreholes.",
+        "Store in an airtight glass or steel jar in a cool, dry pantry away from direct moisture."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/whole-green-moong.webp",
+        "hero": "/pulses/images/whole-green-moong.webp"
+      },
+      "seo": {
+        "title": "Whole Green Moong nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Whole Green Moong.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/whole-green-moong.webp"
+    },
+    {
+      "id": "pulse-horse-gram",
+      "name": "Horse Gram",
+      "slug": "horse-gram",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Macrotyloma uniflorum",
+      "commonNames": [
+        "Kulthi",
+        "Kollu",
+        "Hurali",
+        "Madras Gram"
+      ],
+      "description": "Ancient drought-hardy pulse famous in Siddha and Ayurveda for dissolving kidney stones, boosting athletic stamina, and stimulating fat metabolism.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 321,
+        "carbohydrates_g": 57.2,
+        "fiber_g": 12.0,
+        "protein_g": 22.0,
+        "fat_g": 0.5,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 1.0,
+        "potassium_mg": 1100
+      },
+      "healthBenefits": [
+        "Contains bioactive phytochemicals and polyphenol extracts shown to inhibit calcium phosphate and oxalate crystallization.",
+        "Provides an impressive 8.4mg iron per 100g, supporting robust hemoglobin synthesis and cellular oxygen transport.",
+        "Traditional Ayurvedic warming pulse with high astringency that promotes lipid breakdown and metabolic thermogenesis."
+      ],
+      "cautions": [
+        "Has potent heating (Ushna) potency in Ayurveda; consume moderately in peak summer or during hyperacidity.",
+        "Requires overnight soaking (8-12 hours) and thorough pressure cooking due to its hard seed coat."
+      ],
+      "servingSuggestions": [
+        "Slow-simmer into traditional South Indian Kollu Rasam with black pepper, garlic, and tamarind.",
+        "Boil and sauté with mustard seeds, curry leaves, and grated coconut for a protein-dense sundal."
+      ],
+      "selectionTips": [
+        "Look for small, flattened, reddish-brown oval seeds with a smooth firm luster.",
+        "Keep in a moisture-proof container; stores exceptionally well up to a year."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/horse-gram.webp",
+        "hero": "/pulses/images/horse-gram.webp"
+      },
+      "seo": {
+        "title": "Horse Gram nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Horse Gram.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/horse-gram.webp"
+    },
+    {
+      "id": "pulse-moth-bean",
+      "name": "Moth Bean",
+      "slug": "moth-bean",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna aconitifolia",
+      "commonNames": [
+        "Matki",
+        "Turkish Gram",
+        "Dew Bean"
+      ],
+      "description": "Tiny, drought-defying legume celebrated across Maharashtra and Rajasthan; sprouts into tender sweet tendrils packed with zinc, magnesium, and restorative B-vitamins.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 343,
+        "carbohydrates_g": 61.5,
+        "fiber_g": 15.3,
+        "protein_g": 23.0,
+        "fat_g": 1.6,
+        "sugars_g": 4.2,
+        "vitaminC_mg": 2.1,
+        "potassium_mg": 1190
+      },
+      "healthBenefits": [
+        "Abundant zinc content supports mucosal immunity, testosterone production, and cellular wound healing.",
+        "Delivers over 15g dietary fiber per 100g, nourishing beneficial gut flora and promoting slow glycemic release.",
+        "Sprouts more quickly and evenly than larger beans, producing juicy, delicate shoots ideal for spicy gravies."
+      ],
+      "cautions": [
+        "Always inspect and rinse thoroughly before soaking to remove field soil common on small wild-harvested beans.",
+        "Raw unsprouted beans contain phytic acid; always soak or sprout before cooking."
+      ],
+      "servingSuggestions": [
+        "Sprout for 36 hours and simmer with onions, tomatoes, and goda masala for authentic Maharashtrian Matki Usal.",
+        "Steam lightly and combine with chopped cilantro, green chilies, and lime for a crunchy pre-workout snack."
+      ],
+      "selectionTips": [
+        "Choose small, uniform, oblong tan-brown beans with no weevil holes.",
+        "Store in a tightly capped tin in a dry cabinet."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/moth-bean.webp",
+        "hero": "/pulses/images/moth-bean.webp"
+      },
+      "seo": {
+        "title": "Moth Bean nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Moth Bean.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/moth-bean.webp"
+    },
+    {
+      "id": "pulse-cowpea-lobia",
+      "name": "Black-Eyed Peas (Lobia)",
+      "slug": "cowpea-lobia",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna unguiculata",
+      "commonNames": [
+        "Cowpea",
+        "Lobia",
+        "Chawli",
+        "Raungi",
+        "Black-Eyed Bean"
+      ],
+      "description": "Creamy ivory beans distinguished by a signature black eye; extraordinary source of folate (446mcg) and heart-protective soluble fiber that lowers LDL cholesterol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 336,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 10.6,
+        "protein_g": 23.5,
+        "fat_g": 1.3,
+        "sugars_g": 6.9,
+        "vitaminC_mg": 1.5,
+        "potassium_mg": 1112
+      },
+      "healthBenefits": [
+        "Supplies over 100% of the daily folate requirement per cooked cup, critical for DNA replication and cardiovascular health.",
+        "Viscous soluble fibers bind cholesterol-rich bile acids in the digestive tract, actively facilitating their elimination.",
+        "Unlike kidney beans or chickpeas, lobia requires only 1-2 hours of soaking and cooks tender in just 15 minutes."
+      ],
+      "cautions": [
+        "Can cause bloating if not properly rinsed after soaking; discard soaking water before boiling.",
+        "Overcooking quickly turns them mushy; monitor tenderness closely after 15 minutes of boiling."
+      ],
+      "servingSuggestions": [
+        "Simmer in a spiced onion-tomato gravy with ginger and garam masala for classic North Indian Lobia curry.",
+        "Toss cooked chilled black-eyed peas with diced bell peppers, olive oil, and parsley for a Mediterranean side dish."
+      ],
+      "selectionTips": [
+        "Select plump, unwrinkled ivory beans with distinct, deep-black central spots.",
+        "Keep stored in an airtight jar in a dark, dry space."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/cowpea-lobia.webp",
+        "hero": "/pulses/images/cowpea-lobia.webp"
+      },
+      "seo": {
+        "title": "Black-Eyed Peas (Lobia) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Black-Eyed Peas (Lobia).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/cowpea-lobia.webp"
+    },
+    {
+      "id": "pulse-whole-black-urad",
+      "name": "Whole Black Urad",
+      "slug": "whole-black-urad",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna mungo",
+      "commonNames": [
+        "Sabut Urad",
+        "Black Gram",
+        "Kali Dal",
+        "Maa Ki Dal"
+      ],
+      "description": "The regal pulse of North India; intact black beans rich in iron, calcium, and mucilaginous fiber that create the luxurious velvety emulsion of slow-cooked Dal Makhani.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 341,
+        "carbohydrates_g": 58.9,
+        "fiber_g": 18.3,
+        "protein_g": 25.2,
+        "fat_g": 1.6,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 983
+      },
+      "healthBenefits": [
+        "Provides 138mg calcium per 100g, working synergistically with phosphorus and magnesium to support skeletal bone matrix.",
+        "Natural viscous soluble fibers soothe the gastric mucosa and nourish protective Bifidobacteria colonies in the colon.",
+        "High non-heme iron content combats fatigue, boosts red blood cell production, and restores physical vitality."
+      ],
+      "cautions": [
+        "Extremely heavy and unctuous in digestion; always temper with hing (asafoetida), ginger, and cumin.",
+        "Requires prolonged soaking (at least 8 hours) to ensure uniform softening of the tough outer skin."
+      ],
+      "servingSuggestions": [
+        "Slow-cook overnight on low heat with rajma, butter, ginger, garlic, and tomato puree for authentic restaurant-style Dal Makhani.",
+        "Soak, grind, and ferment with rice to prepare protein-rich South Indian idlis and crispy dosas."
+      ],
+      "selectionTips": [
+        "Choose jet-black, plump, roundish seeds with a clean white hilum spot and no dull grey coating.",
+        "Store in an airtight container in a dry location."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/whole-black-urad.webp",
+        "hero": "/pulses/images/whole-black-urad.webp"
+      },
+      "seo": {
+        "title": "Whole Black Urad nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Whole Black Urad.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/whole-black-urad.webp"
+    },
+    {
+      "id": "pulse-green-chickpeas",
+      "name": "Fresh Green Chickpeas (Cholia)",
+      "slug": "green-chickpeas",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Cicer arietinum",
+      "commonNames": [
+        "Hara Chana",
+        "Cholia",
+        "Green Garbanzo",
+        "Fresh Chickpea"
+      ],
+      "description": "Seasonal winter delicacy harvested young when tender and emerald-green; packed with active chlorophyll, 40mg vitamin C, and a naturally sweet, nutty flavor profile.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 164,
+        "carbohydrates_g": 27.4,
+        "fiber_g": 7.6,
+        "protein_g": 8.9,
+        "fat_g": 2.6,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 40.0,
+        "potassium_mg": 429
+      },
+      "healthBenefits": [
+        "Abundant living plant chlorophyll promotes cellular detoxification and protects against oxidative DNA damage.",
+        "Unlike dried pulses, fresh green chickpeas contain 40mg vitamin C, dramatically enhancing plant iron absorption.",
+        "Provides all chickpea protein benefits with less than half the caloric density of dry garbanzo beans."
+      ],
+      "cautions": [
+        "Fresh pods have a short seasonal shelf life; consume within 3-4 days or freeze immediately.",
+        "Can cause mild gas if consumed raw in large quantities; light steaming enhances digestibility."
+      ],
+      "servingSuggestions": [
+        "Cook into fragrant winter Cholia Paneer or Cholia Aloo curry with fresh ginger, coriander, and garam masala.",
+        "Steam for 5 minutes and blend into vibrant bright-green artisanal hummus with tahini and lemon."
+      ],
+      "selectionTips": [
+        "Select plump, bright emerald-green pods or freshly shelled beans without yellowing or dark spots.",
+        "Refrigerate in a breathable cotton produce bag."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/green-chickpeas.webp",
+        "hero": "/pulses/images/green-chickpeas.webp"
+      },
+      "seo": {
+        "title": "Fresh Green Chickpeas (Cholia) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Fresh Green Chickpeas (Cholia).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/green-chickpeas.webp"
+    },
+    {
+      "id": "pulse-pigeon-pea-whole",
+      "name": "Whole Pigeon Peas",
+      "slug": "pigeon-pea-whole",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Cajanus cajan",
+      "commonNames": [
+        "Sabut Toor",
+        "Whole Arhar",
+        "Congo Pea",
+        "Ghandule"
+      ],
+      "description": "The whole, unsplit seed of the arhar crop; preserves its mineral-rich brown pericarp, delivering robust earthy flavor, resistant starch, and sustained metabolic fullness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 343,
+        "carbohydrates_g": 62.8,
+        "fiber_g": 15.0,
+        "protein_g": 21.7,
+        "fat_g": 1.5,
+        "sugars_g": 3.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1392
+      },
+      "healthBenefits": [
+        "Retains insoluble bran layers that accelerate gastrointestinal transit and support optimal bowel regularity.",
+        "Delivers nearly 1,400mg potassium per 100g, helping counterbalance dietary sodium and regulate blood pressure.",
+        "High resistant starch ensures gradual carbohydrate digestion, preventing postprandial glucose surges."
+      ],
+      "cautions": [
+        "Takes significantly longer to cook than split toor dal; soak for at least 6-8 hours before boiling.",
+        "Ensure pressure cooker has adequate water as whole pigeon peas expand substantially."
+      ],
+      "servingSuggestions": [
+        "Simmer whole with garlic, onions, coconut milk, and thyme for authentic Caribbean Arroz con Gandules.",
+        "Cook in a pressure cooker with rustic spices for traditional Gujarati or Maharashtrian village dal."
+      ],
+      "selectionTips": [
+        "Select clean, unbroken brown or mottled spherical seeds without dust or insect perforations.",
+        "Store in an airtight container away from warmth."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/pigeon-pea-whole.webp",
+        "hero": "/pulses/images/pigeon-pea-whole.webp"
+      },
+      "seo": {
+        "title": "Whole Pigeon Peas nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Whole Pigeon Peas.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/pigeon-pea-whole.webp"
+    },
+    {
+      "id": "pulse-split-green-moong",
+      "name": "Split Green Moong Dal (Chilka)",
+      "slug": "split-green-moong",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna radiata",
+      "commonNames": [
+        "Chilka Moong Dal",
+        "Split Mung with Skin",
+        "Hari Moong Dal"
+      ],
+      "description": "Green mung beans split with their nutrient-dense green skin intact; the premier pulse for Ayurvedic healing khichdi, pairing digestive ease with generous dietary fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 342,
+        "carbohydrates_g": 60.5,
+        "fiber_g": 16.0,
+        "protein_g": 24.0,
+        "fat_g": 1.2,
+        "sugars_g": 4.5,
+        "vitaminC_mg": 2.0,
+        "potassium_mg": 1210
+      },
+      "healthBenefits": [
+        "Splitting the bean makes it rapidly digestible while keeping the skin provides roughage to nourish the gut lining.",
+        "Green husk fragments deliver concentrated quercetin and lutein for ocular and vascular defense.",
+        "Cooks to a creamy consistency in just 15 minutes of boiling, requiring zero advance soaking."
+      ],
+      "cautions": [
+        "Cook until fully soft and creamy; partially cooked skin can feel gritty on the tongue.",
+        "Store away from humidity as split lentils absorb moisture rapidly."
+      ],
+      "servingSuggestions": [
+        "Combine 50:50 with brown basmati rice or millets and simmer with ghee, cumin, and ginger for restorative khichdi.",
+        "Boil with turmeric and finish with a sizzling tadka of mustard seeds, green chilies, and curry leaves."
+      ],
+      "selectionTips": [
+        "Look for clean split halves showing vibrant yellow interiors framed by olive-green rims.",
+        "Store in an airtight jar in a cool pantry."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/split-green-moong.webp",
+        "hero": "/pulses/images/split-green-moong.webp"
+      },
+      "seo": {
+        "title": "Split Green Moong Dal (Chilka) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Split Green Moong Dal (Chilka).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/split-green-moong.webp"
+    },
+    {
+      "id": "pulse-split-black-urad",
+      "name": "Split Black Urad Dal (Chilka)",
+      "slug": "split-black-urad",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna mungo",
+      "commonNames": [
+        "Chilka Urad",
+        "Split Black Gram",
+        "Kala Dal Chilka"
+      ],
+      "description": "Split black gram with dark husk fragments clinging to ivory cotyledons; delivers rustic earthy texture, high iron, and unbeatable crispness to fermented batters and tarka dals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 345,
+        "carbohydrates_g": 59.5,
+        "fiber_g": 17.5,
+        "protein_g": 24.5,
+        "fat_g": 1.5,
+        "sugars_g": 2.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 960
+      },
+      "healthBenefits": [
+        "Natural arabinogalactan polysaccharides trap air bubbles during grinding, creating buoyant, fluffy fermented batters.",
+        "Concentrated minerals in the husk support active oxygenation and sustained stamina.",
+        "Contains 17.5g total fiber per 100g, promoting stable blood glucose and prolonged satiety."
+      ],
+      "cautions": [
+        "High purine content; individuals with active gout or high uric acid should consume moderately.",
+        "Always include asafoetida (hing) in the seasoning to neutralize vata-aggravating heaviness."
+      ],
+      "servingSuggestions": [
+        "Soak for 2 hours, pressure cook with ginger, garlic, and green chilies, and temper with ghee and asafoetida.",
+        "Grind with chilies and spices to make savory fillings for traditional stuffed kachoris and bedmi puris."
+      ],
+      "selectionTips": [
+        "Choose clean split dal with an even proportion of black husk and ivory dal halves.",
+        "Keep in a moisture-free airtight tin."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/split-black-urad.webp",
+        "hero": "/pulses/images/split-black-urad.webp"
+      },
+      "seo": {
+        "title": "Split Black Urad Dal (Chilka) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Split Black Urad Dal (Chilka).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/split-black-urad.webp"
+    },
+    {
+      "id": "pulse-whole-masoor",
+      "name": "Whole Brown Masoor",
+      "slug": "whole-masoor",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Lens culinaris",
+      "commonNames": [
+        "Sabut Masoor",
+        "Brown Lentils",
+        "Whole Red Lentil",
+        "Continental Lentil"
+      ],
+      "description": "Unskinned brown lens-shaped seeds enclosing a salmon-coral interior; holds its shape remarkably during cooking, infusing curries and stews with rich polyphenols and nutty flavor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 352,
+        "carbohydrates_g": 63.4,
+        "fiber_g": 10.7,
+        "protein_g": 24.6,
+        "fat_g": 1.1,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 4.5,
+        "potassium_mg": 905
+      },
+      "healthBenefits": [
+        "Brown seed coats contain condensed tannins and catechins with verified anti-inflammatory and vascular benefits.",
+        "Unlike split masoor dal which dissolves into puree, whole masoor remains intact and firm for salads and hearty bowls.",
+        "Crucial micronutrients support cellular ATP energy generation and bone mineral architecture."
+      ],
+      "cautions": [
+        "Soak for 30-45 minutes before cooking to ensure even cooking throughout the dense seed.",
+        "Do not add acid (lemon or vinegar) until lentils are tender, as acid hardens the outer skin."
+      ],
+      "servingSuggestions": [
+        "Simmer with tomatoes, onions, garlic, and Kolhapuri masala to make fiery, protein-rich Akha Masoor.",
+        "Boil tender and mash with oats, walnuts, and herbs to form wholesome plant-based burger patties."
+      ],
+      "selectionTips": [
+        "Look for uniform, flat, brownish-khaki discs with smooth skins and no wrinkles.",
+        "Store in an airtight container in a cool, dark cupboard."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/whole-masoor.webp",
+        "hero": "/pulses/images/whole-masoor.webp"
+      },
+      "seo": {
+        "title": "Whole Brown Masoor nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Whole Brown Masoor.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/whole-masoor.webp"
+    },
+    {
+      "id": "pulse-french-green-lentils",
+      "name": "French Green Lentils (Puy Style)",
+      "slug": "french-green-lentils",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Lens culinaris puyensis",
+      "commonNames": [
+        "Puy Lentils",
+        "Lentilles du Puy",
+        "Green Lentils"
+      ],
+      "description": "The aristocrat of lentils; small dark speckled blue-green discs grown in mineral-rich volcanic soils, celebrated by chefs for their peppery taste and remarkable al dente firmness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 350,
+        "carbohydrates_g": 60.1,
+        "fiber_g": 15.6,
+        "protein_g": 25.0,
+        "fat_g": 1.1,
+        "sugars_g": 2.4,
+        "vitaminC_mg": 4.0,
+        "potassium_mg": 940
+      },
+      "healthBenefits": [
+        "Thick mineralized cell walls prevent the pulse from turning mushy, making it the supreme choice for elegant salads.",
+        "Enriched with magnesium, zinc, and iron absorbed from volcanic basalt soils during cultivation.",
+        "One of the lowest glycemic responses among legumes, ideal for steady diabetic blood sugar management."
+      ],
+      "cautions": [
+        "Requires no soaking; over-soaking can cause the delicate skins to slip off prematurely.",
+        "True AOC Puy lentils are costly; high quality non-certified French green lentils offer equal nutrition."
+      ],
+      "servingSuggestions": [
+        "Simmer for 20 minutes in aromatic broth with bay leaf and toss with Dijon vinaigrette, walnuts, and goat cheese.",
+        "Braise with mirepoix (onions, carrots, celery) and fresh herbs as a luxurious bed for roasted vegetables."
+      ],
+      "selectionTips": [
+        "Choose small, dark slate-green lentils with characteristic dark marbling or speckling.",
+        "Keep dry and sealed; retains quality for up to two years."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/french-green-lentils.webp",
+        "hero": "/pulses/images/french-green-lentils.webp"
+      },
+      "seo": {
+        "title": "French Green Lentils (Puy Style) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for French Green Lentils (Puy Style).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/french-green-lentils.webp"
+    },
+    {
+      "id": "pulse-beluga-black-lentils",
+      "name": "Black Beluga Lentils",
+      "slug": "beluga-black-lentils",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Lens culinaris",
+      "commonNames": [
+        "Beluga Lentils",
+        "Black Lentils",
+        "Caviar Lentils"
+      ],
+      "description": "Tiny, glistening jet-black pearls named for their uncanny resemblance to wild beluga caviar; packed with anthocyanin antioxidants and an astonishing 26% clean plant protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 348,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 15.0,
+        "protein_g": 26.0,
+        "fat_g": 1.2,
+        "sugars_g": 2.0,
+        "vitaminC_mg": 4.5,
+        "potassium_mg": 955
+      },
+      "healthBenefits": [
+        "The deep black pigment is powered by anthocyanins—the same protective compounds found in blackberries and wild blueberries.",
+        "One of the highest protein densities in the entire legume family, providing essential BCAAs for muscle repair.",
+        "Maintains a firm sphere with a satiny black sheen when cooked, elevating plate presentation."
+      ],
+      "cautions": [
+        "Cook in plenty of water and drain well; slight black pigment bleeds into the cooking broth.",
+        "Do not over-cook beyond 25 minutes to preserve the signature pop and sphere shape."
+      ],
+      "servingSuggestions": [
+        "Simmer for 20-25 minutes in vegetable stock and fold into roasted beet, arugula, and walnut salad.",
+        "Season lightly with shallots, lemon zest, and olive oil as a vegan caviar garnish on blinis or avocado toast."
+      ],
+      "selectionTips": [
+        "Look for tiny, uniform, gleaming pitch-black beads free of chipped fragments.",
+        "Store in an airtight glass jar in a dry, cool cabinet."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/beluga-black-lentils.webp",
+        "hero": "/pulses/images/beluga-black-lentils.webp"
+      },
+      "seo": {
+        "title": "Black Beluga Lentils nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Black Beluga Lentils.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/beluga-black-lentils.webp"
+    },
+    {
+      "id": "pulse-kashmiri-rajma",
+      "name": "Kashmiri Chitra Rajma",
+      "slug": "kashmiri-rajma",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Phaseolus vulgaris",
+      "commonNames": [
+        "Chitra Rajma",
+        "Himalayan Kidney Beans",
+        "Kashmiri Beans"
+      ],
+      "description": "Prized Himalayan kidney bean with beige speckles and crimson marbling; celebrated for its remarkably thin skin, delicate aroma, and melt-in-the-mouth buttery consistency.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 333,
+        "carbohydrates_g": 60.0,
+        "fiber_g": 24.5,
+        "protein_g": 23.0,
+        "fat_g": 0.8,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 4.5,
+        "potassium_mg": 1406
+      },
+      "healthBenefits": [
+        "Unlike thick-skinned lowland red rajma, Kashmiri chitra has a delicate pericarp that melts into a creamy sauce.",
+        "Delivers extraordinary dietary fiber per 100g, supporting optimal cholesterol metabolism and microbiome diversity.",
+        "Easier to digest than standard large dark red kidney beans, producing significantly less gastric gas."
+      ],
+      "cautions": [
+        "Always soak for 8 hours and boil vigorously for at least 10 minutes to eliminate natural phytohaemagglutinin.",
+        "Cook with a pinch of hing and ginger to aid assimilation."
+      ],
+      "servingSuggestions": [
+        "Slow-cook with Kashmiri dried ginger powder (sonth), fennel (saunf), and whole spices for genuine Kashmiri Rajma.",
+        "Serve hot over steamed fragrant Basmati rice with fresh radish raita and anardana chutney."
+      ],
+      "selectionTips": [
+        "Look for speckled, medium-sized kidney beans with distinct ivory and reddish-brown marbling.",
+        "Store in an airtight container away from warmth and sunlight."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/kashmiri-rajma.webp",
+        "hero": "/pulses/images/kashmiri-rajma.webp"
+      },
+      "seo": {
+        "title": "Kashmiri Chitra Rajma nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Kashmiri Chitra Rajma.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/kashmiri-rajma.webp"
+    },
+    {
+      "id": "pulse-adzuki-beans",
+      "name": "Red Adzuki Beans",
+      "slug": "adzuki-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vigna angularis",
+      "commonNames": [
+        "Azuki",
+        "Red Chori",
+        "Small Red Bean"
+      ],
+      "description": "Compact, polished burgundy beans featuring an ivory ridge; celebrated in East Asian Traditional Medicine and macrobiotics as an empowering kidney tonic with virtually zero fat.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 329,
+        "carbohydrates_g": 62.9,
+        "fiber_g": 12.7,
+        "protein_g": 19.9,
+        "fat_g": 0.5,
+        "sugars_g": 7.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1254
+      },
+      "healthBenefits": [
+        "Prized in Eastern medicine for gentle diuretic properties that alleviate water retention and tonify kidney meridian qi.",
+        "Virtually zero fat content makes it an ultra-clean source of slow-burning complex carbs and bioavailable protein.",
+        "Naturally sweet flavor enables its use in wholesome desserts and sweet porridge without heavy refined sugars."
+      ],
+      "cautions": [
+        "Soak for 4-6 hours to reduce cooking time and break down enzyme inhibitors.",
+        "Ensure they are fully soft before adding any sweeteners, as sugar stops further softening."
+      ],
+      "servingSuggestions": [
+        "Simmer with kombu seaweed, pumpkin (kabocha), and sea salt for a grounding macrobiotic healing stew.",
+        "Cook until very soft and lightly sweeten with date paste or jaggery to make traditional Japanese Anko paste."
+      ],
+      "selectionTips": [
+        "Select small, shiny, deep ruby-red beans with a clear white linear seam on one edge.",
+        "Store in a tightly capped jar in a dark cupboard."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/adzuki-beans.webp",
+        "hero": "/pulses/images/adzuki-beans.webp"
+      },
+      "seo": {
+        "title": "Red Adzuki Beans nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Red Adzuki Beans.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/adzuki-beans.webp"
+    },
+    {
+      "id": "pulse-black-beans",
+      "name": "Black Turtle Beans",
+      "slug": "black-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Phaseolus vulgaris",
+      "commonNames": [
+        "Black Beans",
+        "Frijoles Negros",
+        "Turtle Beans"
+      ],
+      "description": "Cornerstone of Latin American culinary longevity; rich in dark anthocyanin pigments, molybdenum, and resistant starch that fuels beneficial butyrate synthesis in the colon.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 341,
+        "carbohydrates_g": 62.4,
+        "fiber_g": 15.2,
+        "protein_g": 21.6,
+        "fat_g": 1.4,
+        "sugars_g": 2.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1483
+      },
+      "healthBenefits": [
+        "Black skin contains concentrated anthocyanin and quercetin flavonoids matching the antioxidant capacity of wild berries.",
+        "Resistant starches pass unabsorbed to the large intestine where microbes convert them to anti-inflammatory short-chain fatty acids.",
+        "Supplies almost one-third of daily potassium requirements, maintaining healthy vascular tone and cardiac rhythm."
+      ],
+      "cautions": [
+        "The inky black cooking broth is packed with nutrients—do not discard; use it as the savory soup base.",
+        "Soak for 6-8 hours to reduce oligosaccharide gas production."
+      ],
+      "servingSuggestions": [
+        "Simmer with sautéed bell peppers, onions, garlic, cumin, and oregano for classic Cuban Frijoles Negros.",
+        "Mash with sweet potato, oats, and chipotle peppers to create savory vegetarian burger patties."
+      ],
+      "selectionTips": [
+        "Choose small, oval, jet-black beans with a neat white eye and no wrinkled skins.",
+        "Keep in an airtight jar in a cool, moisture-free location."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/black-beans.webp",
+        "hero": "/pulses/images/black-beans.webp"
+      },
+      "seo": {
+        "title": "Black Turtle Beans nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Black Turtle Beans.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/black-beans.webp"
+    },
+    {
+      "id": "pulse-pinto-beans",
+      "name": "Pinto Beans",
+      "slug": "pinto-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Phaseolus vulgaris",
+      "commonNames": [
+        "Pinto Beans",
+        "Mottled Beans",
+        "Frijoles Pintos"
+      ],
+      "description": "Beloved speckled bean of Mexican cuisine; turns into a creamy pinkish-brown puree when simmered, providing an unrivaled reserve of the detoxifying mineral molybdenum.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 347,
+        "carbohydrates_g": 62.6,
+        "fiber_g": 15.5,
+        "protein_g": 21.4,
+        "fat_g": 1.2,
+        "sugars_g": 2.1,
+        "vitaminC_mg": 6.3,
+        "potassium_mg": 1393
+      },
+      "healthBenefits": [
+        "Exceptional dietary source of molybdenum, an essential trace cofactor for sulfite oxidase which detoxifies environmental sulfites.",
+        "Natural starch gelatinization yields a rich, velvety consistency without requiring excessive dairy or saturated fat.",
+        "Over 15g dietary fiber and balanced protein delay stomach emptying, maintaining healthy cholesterol profiles."
+      ],
+      "cautions": [
+        "Like all Phaseolus beans, never eat raw or undercooked; boil vigorously for at least 10 minutes.",
+        "Season with salt only after beans are tender to ensure creamy skins."
+      ],
+      "servingSuggestions": [
+        "Cook until tender, mash with garlic, cumin, and avocado oil, and serve as authentic refried beans.",
+        "Simmer with tomatoes, smoked paprika, and pinto broth for a hearty Southwestern bean chili."
+      ],
+      "selectionTips": [
+        "Select beige beans with prominent reddish-brown speckles; older beans fade to uniform brown.",
+        "Store in a cool, dark cabinet in a sealed container."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/pinto-beans.webp",
+        "hero": "/pulses/images/pinto-beans.webp"
+      },
+      "seo": {
+        "title": "Pinto Beans nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Pinto Beans.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/pinto-beans.webp"
+    },
+    {
+      "id": "pulse-cannellini-beans",
+      "name": "Cannellini Beans",
+      "slug": "cannellini-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Phaseolus vulgaris",
+      "commonNames": [
+        "White Kidney Beans",
+        "Italian White Beans",
+        "Fagioli Cannellini",
+        "Lupia Blanca"
+      ],
+      "description": "Classic large white kidney bean of Tuscany; renowned for its silky, nutty flesh, thin skin, and natural phaseolamin content that moderates alpha-amylase carbohydrate absorption.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 333,
+        "carbohydrates_g": 60.3,
+        "fiber_g": 15.2,
+        "protein_g": 23.4,
+        "fat_g": 0.9,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1390
+      },
+      "healthBenefits": [
+        "Contains natural phaseolamin, a bioactive protein that temporarily inhibits starch-digesting enzymes to blunt glucose absorption.",
+        "Tender skins break down effortlessly when simmered, naturally thickening broths without heavy cream or flour.",
+        "Provides over 23g plant protein per 100g with less than 1% fat, ideal for clean Mediterranean nutrition."
+      ],
+      "cautions": [
+        "Over-boiling can cause skins to burst; simmer gently once brought to a rolling boil.",
+        "Soak overnight for 8 hours to ensure even cooking through the large bean core."
+      ],
+      "servingSuggestions": [
+        "Simmer with kale, day-old sourdough, garlic, and extra virgin olive oil for traditional Tuscan Ribollita.",
+        "Puree with roasted garlic, lemon juice, rosemary, and olive oil for a creamy white bean dip."
+      ],
+      "selectionTips": [
+        "Choose large, plump, ivory-white kidney-shaped beans with no yellow discoloration.",
+        "Store in an airtight jar in a cool, dry place."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/cannellini-beans.webp",
+        "hero": "/pulses/images/cannellini-beans.webp"
+      },
+      "seo": {
+        "title": "Cannellini Beans nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Cannellini Beans.",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/cannellini-beans.webp"
+    },
+    {
+      "id": "pulse-navy-beans",
+      "name": "Navy Beans (Haricot)",
+      "slug": "navy-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Phaseolus vulgaris",
+      "commonNames": [
+        "Haricot Beans",
+        "Boston Beans",
+        "White Pea Beans",
+        "Yankee Beans"
+      ],
+      "description": "Historic staple of the US Navy and British breakfast baked beans; small oval white beans boasting the highest soluble fiber density among common legumes, actively sweeping arterial LDL.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 337,
+        "carbohydrates_g": 60.8,
+        "fiber_g": 15.3,
+        "protein_g": 22.3,
+        "fat_g": 1.5,
+        "sugars_g": 3.9,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1185
+      },
+      "healthBenefits": [
+        "High concentration of pectin and hemicellulose forms a gel in the small intestine, blocking cholesterol absorption.",
+        "Adopted by the 19th-century navy for its remarkable shelf life and dense, complete nutrient profile.",
+        "Partially dissolves during extended simmering to create a naturally velvety, soul-warming soup broth."
+      ],
+      "cautions": [
+        "Commercial canned baked beans often contain high added sugar and sodium; cook dry navy beans at home for full health benefits.",
+        "Soak for 8 hours to soften the dense seed structure."
+      ],
+      "servingSuggestions": [
+        "Bake slowly in an earthenware pot with molasses, mustard, onions, and apple cider vinegar for Boston baked beans.",
+        "Simmer with vegetables, herbs, and smoked paprika for classic comforting Navy Bean Soup."
+      ],
+      "selectionTips": [
+        "Select small, smooth, chalky-white oval beans free of wrinkles or cracks.",
+        "Store in an airtight container away from light and humidity."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/navy-beans.webp",
+        "hero": "/pulses/images/navy-beans.webp"
+      },
+      "seo": {
+        "title": "Navy Beans (Haricot) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Navy Beans (Haricot).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/navy-beans.webp"
+    },
+    {
+      "id": "pulse-fava-beans",
+      "name": "Fava Beans (Broad Beans)",
+      "slug": "fava-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Vicia faba",
+      "commonNames": [
+        "Broad Beans",
+        "Horse Bean",
+        "Windsor Bean",
+        "Bakla",
+        "Ful"
+      ],
+      "description": "One of the oldest cultivated crops in human history; celebrated across Egypt and the Mediterranean, famous for containing natural L-DOPA (precursor to dopamine) for cognitive vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 341,
+        "carbohydrates_g": 58.3,
+        "fiber_g": 25.0,
+        "protein_g": 26.1,
+        "fat_g": 1.5,
+        "sugars_g": 5.7,
+        "vitaminC_mg": 1.4,
+        "potassium_mg": 1062
+      },
+      "healthBenefits": [
+        "Contains significant concentrations of levodopa (L-DOPA), supporting neurological motor function and balanced mood.",
+        "Among the highest fiber contents of all legumes, delivering 25g fiber per 100g to optimize colon health.",
+        "High amino acid content rivals soybeans, fueling lean tissue maintenance and physical resilience."
+      ],
+      "cautions": [
+        "Individuals with G6PD enzyme deficiency must avoid fava beans entirely to prevent acute hemolytic anemia (favism).",
+        "Dried mature fava beans have a thick leathery seed coat; double-peeling yields the best culinary experience."
+      ],
+      "servingSuggestions": [
+        "Slow-simmer until creamy, mash with cumin, garlic, lemon juice, and olive oil for traditional Egyptian Ful Medames.",
+        "Peel the outer skin of cooked fava beans and toss with fresh mint, pecorino cheese, and extra virgin olive oil."
+      ],
+      "selectionTips": [
+        "Look for large, flat, greenish-tan or beige broad beans with intact outer skins.",
+        "Store in a cool, dry pantry in an airtight container."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/fava-beans.webp",
+        "hero": "/pulses/images/fava-beans.webp"
+      },
+      "seo": {
+        "title": "Fava Beans (Broad Beans) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Fava Beans (Broad Beans).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/fava-beans.webp"
+    },
+    {
+      "id": "pulse-lupin-beans",
+      "name": "Sweet Lupin Beans (Lupini)",
+      "slug": "lupin-beans",
+      "category": "Pulses, Dals & Legumes",
+      "botanicalName": "Lupinus albus",
+      "commonNames": [
+        "Lupini Beans",
+        "Sweet Lupin",
+        "Altramuces",
+        "Tremoços"
+      ],
+      "description": "The unrivaled king of plant protein; sweet lupin beans boast an astonishing 36-40% protein and virtually negligible digestible starch, making them the ultimate low-carb keto super-legume.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
+        "calories_kcal": 371,
+        "carbohydrates_g": 40.0,
+        "fiber_g": 18.9,
+        "protein_g": 36.2,
+        "fat_g": 9.7,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 1013
+      },
+      "healthBenefits": [
+        "Contains more protein per gram than beef or chicken, packed with essential BCAAs for muscle protein synthesis.",
+        "Carbohydrates consist almost entirely of non-starch prebiotic soluble fiber; produces a negligible glycemic spike (GI 15).",
+        "Contains gamma-conglutin protein fractions shown to positively influence glucose and lipid homeostasis."
+      ],
+      "cautions": [
+        "Persons with peanut allergies may cross-react to lupin; exercise caution before introducing.",
+        "Always purchase 'sweet' lupin varieties; traditional bitter lupins require extensive multi-day water debittering."
+      ],
+      "servingSuggestions": [
+        "Snack on brined lupini beans by popping the tender inner bean out of its translucent skin with your teeth.",
+        "Grind dehulled sweet lupin beans into low-carb, keto-friendly baking flour for breads, pastas, and pancakes."
+      ],
+      "selectionTips": [
+        "Select plump, flat, round golden-yellow beans with smooth, intact translucent skins.",
+        "Store dry beans in an airtight container; keep brined lupini in the refrigerator."
+      ],
+      "storageTips": [
+        "Store in an airtight jar in a cool, dry pantry away from direct moisture."
+      ],
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/lupin-beans.webp",
+        "hero": "/pulses/images/lupin-beans.webp"
+      },
+      "seo": {
+        "title": "Sweet Lupin Beans (Lupini) nutrition, benefits, protein & culinary uses",
+        "description": "Verified nutrition, plant protein concentration, dietary fiber, health benefits and cooking guide for Sweet Lupin Beans (Lupini).",
+        "keywords": null
+      },
+      "sources": [
+        "Indian Food Composition Tables (IFCT), ICMR-NIN, 2017",
+        "USDA FoodData Central, reference food composition data",
+        "FSSAI nutrition and pulse quality guidelines"
+      ],
+      "published": true,
+      "image": "/pulses/images/lupin-beans.webp"
     }
   ]
 }

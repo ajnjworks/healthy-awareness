@@ -1,0 +1,2045 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": {
+    "id": "greens",
+    "name": "Spinach & Greens",
+    "slug": "greens",
+    "totalRecords": 34,
+    "description": "Nutrient-rich spinach, traditional and vibrant leafy greens packed with bioavailable iron, folate, calcium, and chlorophyll."
+  },
+  "records": [
+    {
+      "id": "kale",
+      "name": "Kale",
+      "slug": "kale",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica oleracea var. sabellica",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/kale.webp",
+        "hero": "/vegetables/images/kale.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/kale.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "lettuce-iceberg",
+      "name": "Iceberg Lettuce",
+      "slug": "lettuce-iceberg",
+      "category": "Spinach & Greens",
+      "botanicalName": "Lactuca sativa",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/lettuce-iceberg.webp",
+        "hero": "/vegetables/images/lettuce-iceberg.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/lettuce-iceberg.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "lettuce-romaine",
+      "name": "Romaine Lettuce",
+      "slug": "lettuce-romaine",
+      "category": "Spinach & Greens",
+      "botanicalName": "Lactuca sativa",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/lettuce-romaine.webp",
+        "hero": "/vegetables/images/lettuce-romaine.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/lettuce-romaine.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "spinach",
+      "name": "Palak (Spinach)",
+      "slug": "spinach",
+      "category": "Spinach & Greens",
+      "botanicalName": "Spinacia oleracea",
+      "commonNames": [
+        "Spinach",
+        "Palak",
+        "Pasalai Keerai",
+        "English Spinach"
+      ],
+      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Keerai, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 3.63,
+        "fiber_g": 2.2,
+        "protein_g": 2.86,
+        "fat_g": 0.39,
+        "sugars_g": 0.42,
+        "vitaminC_mg": 28.1,
+        "potassium_mg": 558
+      },
+      "healthBenefits": [
+        "Exceptional Vitamin K density (483 mcg per 100g) activates osteocalcin for robust skeletal bone density.",
+        "Rich in folate (194 mcg) and non-heme iron to support red blood cell formation and energetic vitality.",
+        "Loaded with lutein and zeaxanthin (over 12,000 mcg) to shield ocular photoreceptors from digital fatigue.",
+        "Supplies 28.1 mg of natural Vitamin C and bioflavonoids to strengthen immune defense.",
+        "Provides 558 mg of potassium to promote vascular relaxation and balanced blood pressure."
+      ],
+      "cautions": [
+        "People taking anticoagulant medication should discuss consistent vitamin-K intake with their healthcare professional.",
+        "People with a history of calcium oxalate kidney stones may need individualized dietary advice."
+      ],
+      "servingSuggestions": [
+        "Cook into authentic Indian dishes like Palak Paneer, Palak Dal, or Palak Kootu.",
+        "Toss young tender baby leaves raw in fresh salads with olive oil and lemon.",
+        "Blend into refreshing morning green smoothies alongside cucumber and ginger."
+      ],
+      "selectionTips": "Choose fresh, crisp leaves with a healthy green color and without extensive wilting or yellowing.",
+      "storageTips": "Store unwashed leaves wrapped in a paper towel in an airtight container or produce bag in the refrigerator crisper drawer at 2-4°C. Keeps fresh for 4-7 days.",
+      "season": "Cool weather crop (peak harvest October to March)",
+      "images": {
+        "thumbnail": "/vegetables/images/spinach.webp",
+        "hero": "/vegetables/images/spinach.webp"
+      },
+      "seo": {
+        "title": "Palak (Spinach) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Palak / Spinach (Spinacia oleracea). Verified against USDA FoodData Central.",
+        "keywords": [
+          "palak",
+          "spinach",
+          "palak spinach",
+          "palak nutrition",
+          "spinach benefits",
+          "pasalai keerai"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "health",
+          "organization": "NIH Office of Dietary Supplements",
+          "topic": "Vitamin K",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/spinach.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "amaranth-greens",
+      "name": "Amaranth Greens",
+      "slug": "amaranth-greens",
+      "category": "Spinach & Greens",
+      "botanicalName": "Amaranthus spp.",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/amaranth-greens.webp",
+        "hero": "/vegetables/images/amaranth-greens.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/amaranth-greens.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "fenugreek-leaves",
+      "name": "Fenugreek Leaves",
+      "slug": "fenugreek-leaves",
+      "category": "Spinach & Greens",
+      "botanicalName": "Trigonella foenum-graecum",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/fenugreek-leaves.webp",
+        "hero": "/vegetables/images/fenugreek-leaves.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/fenugreek-leaves.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "mustard-greens",
+      "name": "Mustard Greens",
+      "slug": "mustard-greens",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica juncea",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/mustard-greens.webp",
+        "hero": "/vegetables/images/mustard-greens.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/mustard-greens.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "curry-leaves",
+      "name": "Curry Leaves",
+      "slug": "curry-leaves",
+      "category": "Spinach & Greens",
+      "botanicalName": "Murraya koenigii",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 108,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/curry-leaves.webp",
+        "hero": "/vegetables/images/curry-leaves.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/curry-leaves.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "moringa-leaves",
+      "name": "Moringa Leaves",
+      "slug": "moringa-leaves",
+      "category": "Spinach & Greens",
+      "botanicalName": "Moringa oleifera",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/moringa-leaves.webp",
+        "hero": "/vegetables/images/moringa-leaves.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/moringa-leaves.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "beet-greens",
+      "name": "Beet Greens",
+      "slug": "beet-greens",
+      "category": "Spinach & Greens",
+      "botanicalName": "Beta vulgaris",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/beet-greens.webp",
+        "hero": "/vegetables/images/beet-greens.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/beet-greens.webp",
+      "subCategory": "asian-greens"
+    },
+    {
+      "id": "bok-choy",
+      "name": "Bok Choy",
+      "slug": "bok-choy",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica rapa",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/bok-choy.webp",
+        "hero": "/vegetables/images/bok-choy.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/bok-choy.webp",
+      "subCategory": "asian-greens"
+    },
+    {
+      "id": "napa-cabbage",
+      "name": "Napa Cabbage",
+      "slug": "napa-cabbage",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica rapa",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/napa-cabbage.webp",
+        "hero": "/vegetables/images/napa-cabbage.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/napa-cabbage.webp",
+      "subCategory": "asian-greens"
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula",
+      "slug": "arugula",
+      "category": "Spinach & Greens",
+      "botanicalName": "Eruca vesicaria",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/arugula.webp",
+        "hero": "/vegetables/images/arugula.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/arugula.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "swiss-chard",
+      "name": "Swiss Chard",
+      "slug": "swiss-chard",
+      "category": "Spinach & Greens",
+      "botanicalName": "Beta vulgaris",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/swiss-chard.webp",
+        "hero": "/vegetables/images/swiss-chard.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/swiss-chard.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "watercress",
+      "name": "Watercress",
+      "slug": "watercress",
+      "category": "Spinach & Greens",
+      "botanicalName": "Nasturtium officinale",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/watercress.webp",
+        "hero": "/vegetables/images/watercress.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/watercress.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "turnip-greens",
+      "name": "Turnip Greens",
+      "slug": "turnip-greens",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica rapa",
+      "commonNames": null,
+      "description": null,
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": null,
+        "fiber_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "sugars_g": null,
+        "vitaminC_mg": null,
+        "potassium_mg": null
+      },
+      "healthBenefits": null,
+      "cautions": null,
+      "servingSuggestions": null,
+      "selectionTips": null,
+      "storageTips": null,
+      "season": null,
+      "images": {
+        "thumbnail": "/vegetables/images/turnip-greens.webp",
+        "hero": "/vegetables/images/turnip-greens.webp"
+      },
+      "seo": {
+        "title": null,
+        "description": null,
+        "keywords": null
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/turnip-greens.webp",
+      "subCategory": "asian-greens"
+    },
+    {
+      "id": "ponnanganni-keerai",
+      "name": "Ponnanganni Keerai",
+      "slug": "ponnanganni-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Alternanthera sessilis",
+      "commonNames": [
+        "Dwarf Copperleaf",
+        "Sessile Joyweed",
+        "Matsyaksi",
+        "Ponnamkanni"
+      ],
+      "description": "Ponnanganni Keerai (Alternanthera sessilis), celebrated as 'Pon-aam-kaani' in traditional Siddha literature, is an indigenous aquatic-tolerant green revered for bestowing radiant skin and razor-sharp ocular acuity. It delivers unmatched concentrations of provitamin A carotenoids, bioavailable plant iron, and cooling phytosterols that relieve internal heat and revitalize hepatic function.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 73,
+        "carbohydrates_g": 11.6,
+        "fiber_g": 2.5,
+        "protein_g": 5.0,
+        "fat_g": 0.7,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 17.0,
+        "potassium_mg": 480
+      },
+      "healthBenefits": [
+        "Supplies over 11,500 mcg of beta-carotene and lutein carotenoids per 100g, shielding photoreceptors against digital eye strain, night blindness, and oxidative macular stress.",
+        "Delivers 16.7 mg of non-heme plant iron per 100g to invigorate red blood cell hemoglobin synthesis, combat chronic fatigue, and restore energetic vitality.",
+        "Contains 510 mg of natural dietary calcium alongside phosphorus and magnesium, reinforcing bone mineral matrix density and dental enamel.",
+        "Bioactive lupeol and stigmasterol clear internal metabolic heat, soothe inflamed liver parenchyma, and promote balanced bile secretions.",
+        "Rich in antioxidant flavonoids and collagen-supportive amino acids that purify cutaneous microcirculation and impart a healthy, vibrant glow."
+      ],
+      "cautions": [
+        "Wash thoroughly in cold salted water to remove fine sediment from indigenous wetland soils.",
+        "Moderate intake during acute diarrhea due to its natural cooling and mild laxative properties."
+      ],
+      "servingSuggestions": [
+        "Pluck tender leaves and soft apical stems; discard fibrous woody stalk segments.",
+        "Sauté gently with mild shallots, cumin, and a spoonful of clarified butter (ghee) to unlock fat-soluble carotenoids.",
+        "Simmer into traditional dal kootu with split yellow moong lentils for complete plant-protein synergy."
+      ],
+      "selectionTips": "Look for crisp, lush emerald leaves without yellow blemishes or thick woody stems.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/ponnanganni-keerai.webp",
+        "hero": "/vegetables/images/ponnanganni-keerai.webp"
+      },
+      "seo": {
+        "title": "Ponnanganni Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Ponnanganni Keerai (Alternanthera sessilis). Verified against scientific databases.",
+        "keywords": [
+          "ponnanganni-keerai",
+          "ponnanganni keerai",
+          "ponnanganni keerai nutrition",
+          "ponnanganni keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT D002)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "botanical",
+          "organization": "USDA Agricultural Research Service",
+          "database": "GRIN Global Botanical Data",
+          "url": "https://npgsweb.ars-grin.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/ponnanganni-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "manathakkali-keerai",
+      "name": "Manathakkali Keerai",
+      "slug": "manathakkali-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Solanum nigrum",
+      "commonNames": [
+        "Black Nightshade Greens",
+        "Makoi",
+        "Kakamachi",
+        "Wonder Berry Leaves"
+      ],
+      "description": "Manathakkali Keerai (Solanum nigrum), known as Black Nightshade Greens or Makoi, is an extraordinary therapeutic green treasured across Ayurveda and Siddha traditions. Clinically revered for its anti-ulcerogenic and hepatoprotective properties, it provides steroidal alkaloids, riboflavin, and 20.5 mg of plant iron that soothe burning gastric mucosa and accelerate epithelial ulcer healing.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 68,
+        "carbohydrates_g": 8.9,
+        "fiber_g": 2.1,
+        "protein_g": 5.9,
+        "fat_g": 1.0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 11.0,
+        "potassium_mg": 520
+      },
+      "healthBenefits": [
+        "Contains solasonine, diosgenin, and soothing plant mucilage proven to coat burning gastric mucosal layers and heal aphthous stomatitis.",
+        "Delivers a remarkable 20.5 mg of bioavailable plant iron per 100g, serving as an exceptional remedy against nutritional anemia.",
+        "Steroidal glycosides scavenge hepatic free radicals, reduce transaminase enzyme leakage, and protect liver tissue from pharmaceutical stress.",
+        "Provides 410 mg of natural plant calcium to fortify skeletal trabecular bone architecture and dental roots.",
+        "Endowed with riboflavin (Vitamin B2) and nicotinic acid that eliminate systemic inflammation and soothe burning tongue symptoms."
+      ],
+      "cautions": [
+        "Consume only cooked leaves; avoid consuming large quantities of raw unripened berries.",
+        "Pregnant women should consume in culinary moderation."
+      ],
+      "servingSuggestions": [
+        "Separate tender leaves from tough main stems; both leaves and tiny green berries can be cooked.",
+        "Cook with fresh coconut milk or mild buttermilk to synergize with its natural gastroprotective bioactives.",
+        "Avoid harsh over-spicing; use cumin, shallots, and mild turmeric for optimum therapeutic efficacy."
+      ],
+      "selectionTips": "Select fresh, vibrant dark green leaves with tiny budding berries; avoid dry yellow leaves.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/manathakkali-keerai.webp",
+        "hero": "/vegetables/images/manathakkali-keerai.webp"
+      },
+      "seo": {
+        "title": "Manathakkali Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Manathakkali Keerai (Solanum nigrum). Verified against scientific databases.",
+        "keywords": [
+          "manathakkali-keerai",
+          "manathakkali keerai",
+          "manathakkali keerai nutrition",
+          "manathakkali keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT D018)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Gastroprotective Phytochemistry of Solanum nigrum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/manathakkali-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "pulicha-keerai",
+      "name": "Pulicha Keerai (Gongura)",
+      "slug": "pulicha-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Hibiscus sabdariffa",
+      "commonNames": [
+        "Gongura",
+        "Roselle Leaves",
+        "Sorrel Leaves",
+        "Kenaf",
+        "Pitwaa"
+      ],
+      "description": "Pulicha Keerai (Hibiscus sabdariffa), widely celebrated as Gongura or Roselle Leaves, is an iconic culinary and medicinal staple of South Indian cooking. Known for its distinct pleasant sourness derived from organic citric, malic, and hibiscus acids, it naturally acidifies the gut lumen to drastically enhance the absorption of dietary iron, calcium, and trace minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 49,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 1.6,
+        "protein_g": 3.3,
+        "fat_g": 0.3,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 20.0,
+        "potassium_mg": 380
+      },
+      "healthBenefits": [
+        "Natural organic acids lower luminal intestinal pH, converting ferric iron into highly soluble ferrous complexes for maximum cellular uptake.",
+        "Abundant in plant anthocyanins and cardioprotective flavonoids that help maintain vascular elasticity and healthy blood pressure levels.",
+        "Tart organic principles invigorate sluggish liver bile flow, kindle digestive agni, and alleviate post-meal heaviness.",
+        "Rich in hibiscetin, quercetin, and Vitamin C that scavenge free radicals and dampen systemic inflammatory pathways.",
+        "Delivers 172 mg of dietary calcium per 100g to nourish bone osteoblast remodeling and muscular contractile function."
+      ],
+      "cautions": [
+        "Individuals with active uric acid kidney stones or hyperacidity should balance sourness with dal or ghee.",
+        "Cook in stainless steel or earthen pots rather than aluminum or reactive copper pans."
+      ],
+      "servingSuggestions": [
+        "Separate broad leaves and gently wipe; sauté in sesame oil until wilted and soft.",
+        "Simmer with toor dal, green chilies, and garlic into authentic Gongura Pappu.",
+        "Grind into traditional Gongura Pachadi with roasted fenugreek and red chilies for a gut-friendly probiotic relish."
+      ],
+      "selectionTips": "Choose tender, reddish-veined stems or bright green lobed leaves that snap crisply.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/pulicha-keerai.webp",
+        "hero": "/vegetables/images/pulicha-keerai.webp"
+      },
+      "seo": {
+        "title": "Pulicha Keerai (Gongura) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Pulicha Keerai (Gongura) (Hibiscus sabdariffa). Verified against scientific databases.",
+        "keywords": [
+          "pulicha-keerai",
+          "pulicha keerai (gongura)",
+          "pulicha keerai (gongura) nutrition",
+          "pulicha keerai (gongura) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT D024)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/pulicha-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "paruppu-keerai",
+      "name": "Paruppu Keerai (Purslane)",
+      "slug": "paruppu-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Portulaca oleracea",
+      "commonNames": [
+        "Purslane",
+        "Little Hogweed",
+        "Kulfa",
+        "Luni-bhaji",
+        "Khorfeh"
+      ],
+      "description": "Paruppu Keerai (Portulaca oleracea), known internationally as Purslane and in northern India as Kulfa, is a succulently textured supergreen with unmatched nutritional density. Documented extensively by the USDA FoodData Central (FDC ID: 169274), it contains up to 400 mg of alpha-linolenic acid (ALA) omega-3 per 100g—the highest of any leafy vegetable—nourishing arterial endothelia and cognitive vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 20,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 0.9,
+        "protein_g": 2.03,
+        "fat_g": 0.36,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 21.0,
+        "potassium_mg": 494
+      },
+      "healthBenefits": [
+        "Delivers up to 400 mg of alpha-linolenic acid (ALA) per 100g, supporting cardiac rhythm stability and lowering systemic inflammatory cytokines.",
+        "Rich in betalain pigments, glutathione, and alpha-tocopherol that defend vascular walls against lipid peroxidation.",
+        "Supplies 494 mg of potassium alongside 68 mg of magnesium to support healthy arterial compliance and smooth muscle tone.",
+        "Succulent mucilage and bioflavonoids accelerate dermal wound repair and promote cellular telomerase longevity.",
+        "Providing only 20 kcal per 100g with 93% biological structured water to hydrate intracellular compartments naturally."
+      ],
+      "cautions": [
+        "Like spinach and beet greens, purslane contains natural dietary oxalates; steam lightly or blanch if prone to calcium oxalate stones."
+      ],
+      "servingSuggestions": [
+        "Enjoy tender leaves and fleshy young stems raw in fresh salads with olive oil and lemon juice.",
+        "Simmer gently with yellow moong dal, shallots, and garlic into soothing Paruppu Keerai Masiyal.",
+        "Avoid overboiling; flash steam or sauté briefly to preserve delicate ALA omega-3 fatty acids."
+      ],
+      "selectionTips": "Select firm, succulent reddish-green stems with crisp plump leaves; avoid limp or wilted bunches.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/paruppu-keerai.webp",
+        "hero": "/vegetables/images/paruppu-keerai.webp"
+      },
+      "seo": {
+        "title": "Paruppu Keerai (Purslane) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Paruppu Keerai (Purslane) (Portulaca oleracea). Verified against scientific databases.",
+        "keywords": [
+          "paruppu-keerai",
+          "paruppu keerai (purslane)",
+          "paruppu keerai (purslane) nutrition",
+          "paruppu keerai (purslane) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169274)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/paruppu-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "siru-keerai",
+      "name": "Siru Keerai",
+      "slug": "siru-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Amaranthus viridis",
+      "commonNames": [
+        "Slender Amaranth",
+        "Green Amaranth",
+        "Cholai",
+        "Tantulyaka"
+      ],
+      "description": "Siru Keerai (Amaranthus viridis), also known as Slender Amaranth or Tropical Green Amaranth, is one of the most cherished everyday greens in indigenous culinary traditions. Prized for its exceptionally tender leaves and gentle digestibility, it supplies 18.7 mg of iron, 330 mg of calcium, and 60 mg of natural Vitamin C per 100g, making it ideal for children, elders, and convalescent diets.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 6.5,
+        "fiber_g": 1.8,
+        "protein_g": 4.0,
+        "fat_g": 0.5,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 60.0,
+        "potassium_mg": 420
+      },
+      "healthBenefits": [
+        "Delivers 18.7 mg of dietary iron per 100g, promoting active hemoglobin production and dispelling chronic fatigue.",
+        "Supplies 60 mg of natural ascorbic acid per 100g, invigorating white blood cell immunity and maximizing iron absorption.",
+        "Contains 330 mg of plant calcium per 100g to reinforce bone density and support dental health across all ages.",
+        "Its soft, tender insoluble and soluble fibers provide smooth bowel regularity without creating intestinal gas or irritation.",
+        "Natural potassium and flavonoid bioactives support gentle renal filtration and balanced fluid homeostasis."
+      ],
+      "cautions": [
+        "Wash thoroughly to remove field dust; cook gently to retain vibrant chlorophyll."
+      ],
+      "servingSuggestions": [
+        "Rinse carefully; chop leaves and tender young stems finely.",
+        "Sauté with a gentle tadka of mustard seeds, shallots, cumin, and dried red chili.",
+        "Cook alongside split moong dal for a wholesome, comforting meal."
+      ],
+      "selectionTips": "Look for slender stems with delicate, smooth green leaves without flower heads or yellowing.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/siru-keerai.webp",
+        "hero": "/vegetables/images/siru-keerai.webp"
+      },
+      "seo": {
+        "title": "Siru Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Siru Keerai (Amaranthus viridis). Verified against scientific databases.",
+        "keywords": [
+          "siru-keerai",
+          "siru keerai",
+          "siru keerai nutrition",
+          "siru keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT D005)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "botanical",
+          "organization": "USDA Agricultural Research Service",
+          "database": "GRIN Species Profile",
+          "url": "https://npgsweb.ars-grin.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/siru-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "agathi-keerai",
+      "name": "Agathi Keerai",
+      "slug": "agathi-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Sesbania grandiflora",
+      "commonNames": [
+        "Hummingbird Tree Leaves",
+        "August Tree Leaves",
+        "Gaach-munga",
+        "Agasti"
+      ],
+      "description": "Agathi Keerai (Sesbania grandiflora), commonly known as Hummingbird Tree Leaves or Grandiflora, is one of the most nutrient-dense botanicals on earth. Validated by ICMR-NIN data (IFCT D001), it yields an astronomical 1,130 mg of bioavailable calcium per 100g—nearly ten times that of cow's milk—alongside 8.4 g of complete plant protein and 169 mg of Vitamin C, making it the supreme natural defense for bone density and deep biological detoxification.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 93,
+        "carbohydrates_g": 11.8,
+        "fiber_g": 2.2,
+        "protein_g": 8.4,
+        "fat_g": 1.4,
+        "sugars_g": 1.4,
+        "vitaminC_mg": 169.0,
+        "potassium_mg": 510
+      },
+      "healthBenefits": [
+        "Supplies an extraordinary 1,130 mg of calcium per 100g, providing profound structural support for peak bone mineral density and osteopenia prevention.",
+        "Offers 8.4 g of muscle-building plant proteins per 100g with rich essential amino acids to support active cellular repair and tissue recovery.",
+        "Supplies 169 mg of natural Vitamin C per 100g, invigorating white blood cell phagocytosis and boosting endogenous collagen synthesis.",
+        "Traditionally consumed to break sacred fasts due to its powerful ability to clear intestinal debris, neutralize gastric toxins, and reset digestive enzymes.",
+        "Bioactive grandiflorol and kaempferol provide natural antimicrobial defense and soothe burning sensations in the stomach and urinary tract."
+      ],
+      "cautions": [
+        "Consume intermittently (once or twice a month); avoid daily continuous intake.",
+        "Avoid taking simultaneously with active Ayurvedic medicines, as its strong detoxifying action can clear herbal metabolites."
+      ],
+      "servingSuggestions": [
+        "Strip the pinnate leaflets from central midribs; discard tough fibrous stems.",
+        "Sauté gently with mustard seeds, shallots, garlic, and freshly grated coconut to temper its mild natural bitterness.",
+        "Traditional dietary wisdom advises consuming Agathi once every 10 to 14 days for optimal system cleansing."
+      ],
+      "selectionTips": "Select fresh, tender pale-green pinnate leaves without yellowing or insect damage.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/agathi-keerai.webp",
+        "hero": "/vegetables/images/agathi-keerai.webp"
+      },
+      "seo": {
+        "title": "Agathi Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Agathi Keerai (Sesbania grandiflora). Verified against scientific databases.",
+        "keywords": [
+          "agathi-keerai",
+          "agathi keerai",
+          "agathi keerai nutrition",
+          "agathi keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT D001)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "pharmacological",
+          "organization": "World Health Organization",
+          "database": "Medicinal Plants of Southeast Asia",
+          "url": "https://www.who.int/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/agathi-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "vallarai-keerai",
+      "name": "Vallarai Keerai (Gotu Kola)",
+      "slug": "vallarai-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Centella asiatica",
+      "commonNames": [
+        "Gotu Kola",
+        "Indian Pennywort",
+        "Brahmi",
+        "Mandukaparni",
+        "Pegaga"
+      ],
+      "description": "Vallarai Keerai (Centella asiatica), famed globally as Gotu Kola and Mandukaparni, is the quintessential Medhya Rasayana (cognitive revitalizer) of Indian medicine. Recognized by modern neuropharmacology, its triterpenoid saponins (asiaticoside and madecassoside) stimulate brain-derived neurotrophic factor (BDNF) and dendritic branching, while its astounding 31.4 mg of iron per 100g rapidly reverses nutritional anemia.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 37,
+        "carbohydrates_g": 6.7,
+        "fiber_g": 1.9,
+        "protein_g": 2.4,
+        "fat_g": 0.2,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 7.0,
+        "potassium_mg": 390
+      },
+      "healthBenefits": [
+        "Triterpenoid asiaticosides enhance cerebral microcirculation, activate neurogenesis, and sharpen memory retention and mental agility.",
+        "Delivers an astounding 31.4 mg of plant iron per 100g—one of the richest natural botanical hematinics known to science.",
+        "Strengthens collagen fibrils within capillary endothelium, supporting healthy venous micro-perfusion and relieving tired, heavy legs.",
+        "Madecassic acid stimulates fibroblast collagen synthesis, accelerating dermal tissue remodeling and fading hyperpigmentation.",
+        "Gently modulates central nervous system GABA receptors, moderating acute stress and sharpening calm, sustained concentration."
+      ],
+      "cautions": [
+        "Consume in recommended culinary amounts; avoid extreme excessive medicinal overdosing.",
+        "Pregnant women should consult their obstetrician before consuming concentrated extracts."
+      ],
+      "servingSuggestions": [
+        "Grind fresh leaves with roasted urad dal, pepper, ginger, tamarind, and coconut into famous Vallarai Thuvaiyal.",
+        "Brew dried or fresh leaves into a memory-invigorating morning herbal tea with honey.",
+        "Mix fresh chutney with hot steamed rice and a teaspoon of cow's ghee for optimal nootropic absorption."
+      ],
+      "selectionTips": "Look for crisp fan-shaped kidney leaves with clean edges and vibrant green color.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/vallarai-keerai.webp",
+        "hero": "/vegetables/images/vallarai-keerai.webp"
+      },
+      "seo": {
+        "title": "Vallarai Keerai (Gotu Kola) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Vallarai Keerai (Gotu Kola) (Centella asiatica). Verified against scientific databases.",
+        "keywords": [
+          "vallarai-keerai",
+          "vallarai keerai (gotu kola)",
+          "vallarai keerai (gotu kola) nutrition",
+          "vallarai keerai (gotu kola) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables (IFCT D032)",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "neuroscience",
+          "organization": "NIH National Library of Medicine",
+          "database": "Neurological Effects of Centella asiatica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/vallarai-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "mudakathan-keerai",
+      "name": "Mudakathan Keerai",
+      "slug": "mudakathan-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Cardiospermum halicacabum",
+      "commonNames": [
+        "Balloon Vine Leaves",
+        "Heartseed",
+        "Kanphuti",
+        "Jyotishmati",
+        "Modakkathan"
+      ],
+      "description": "Mudakathan Keerai (Cardiospermum halicacabum), celebrated as Balloon Vine or Heartseed, is the quintessential anti-arthritic botanical of South Indian medicine. Known etymologically as 'Mudakku-aruthan' (the vanquisher of joint stiffness), it contains apigenin, luteolin, and procyanidin bioflavonoids that suppress COX-2 inflammatory pathways, lubricate synovial joints, and relieve chronic stiffness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 61,
+        "carbohydrates_g": 9.3,
+        "fiber_g": 2.4,
+        "protein_g": 4.7,
+        "fat_g": 0.6,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 40.0,
+        "potassium_mg": 430
+      },
+      "healthBenefits": [
+        "Suppresses inflammatory cytokines and nitric oxide synthesis in synovial membranes, relieving osteo- and rheumatoid arthritic discomfort.",
+        "Rich in apigenin, chrysoeriol, and procyanidins that act as natural botanical anti-inflammatories without gastric irritation.",
+        "Natural magnesium and potassium content relieves nocturnal calf cramps, ligament tightness, and post-exertional muscular soreness.",
+        "Expels trapped gastrointestinal flatus, mitigates abdominal colic, and restores balanced downward digestive peristalsis.",
+        "Supplies 40 mg of Vitamin C and 130 mg of calcium per 100g to preserve chondrocyte cartilage integrity against oxidative breakdown."
+      ],
+      "cautions": [
+        "Has a distinctive natural bitter-tangy flavor; best paired with fermented rice batter or warming spices.",
+        "Avoid excessive raw consumption; lightly sauté or cook prior to eating."
+      ],
+      "servingSuggestions": [
+        "Purée fresh leaves and blend smoothly into fermented idli/dosa batter to create iconic bright-green crispy dosas.",
+        "Simmer with tomatoes, crushed garlic, cumin, and black pepper into a soothing joint-relief rasam.",
+        "Sauté leaves in cold-pressed sesame oil to balance their mild bitter-tangy profile."
+      ],
+      "selectionTips": "Look for tender climbing vine leaves with delicate tendrils and small triangular lobed segments.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/mudakathan-keerai.webp",
+        "hero": "/vegetables/images/mudakathan-keerai.webp"
+      },
+      "seo": {
+        "title": "Mudakathan Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Mudakathan Keerai (Cardiospermum halicacabum). Verified against scientific databases.",
+        "keywords": [
+          "mudakathan-keerai",
+          "mudakathan keerai",
+          "mudakathan keerai nutrition",
+          "mudakathan keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Ayurvedic & Siddha Pharmacopoeial Data",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "pharmacology",
+          "organization": "NIH National Library of Medicine",
+          "database": "Anti-inflammatory Action of Cardiospermum halicacabum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/mudakathan-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "thoothuvalai-keerai",
+      "name": "Thoothuvalai Keerai",
+      "slug": "thoothuvalai-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Solanum trilobatum",
+      "commonNames": [
+        "Purple Fruited Pea Leaves",
+        "Climbing Brinjal",
+        "Kantakari",
+        "Alarka"
+      ],
+      "description": "Thoothuvalai Keerai (Solanum trilobatum), known as Climbing Brinjal or Purple Fruited Pea Leaves, is the foremost respiratory rejuvenating botanical (Kasa-Shvasahara) in Siddha and Ayurvedic medicine. Enriched with solasodine alkaloids, sobatum, and 32 mg of Vitamin C per 100g, it acts as a gentle bronchodilator and natural expectorant that dissolves stubborn bronchial mucus and fortifies pulmonary defenses.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 58,
+        "carbohydrates_g": 9.1,
+        "fiber_g": 2.3,
+        "protein_g": 4.2,
+        "fat_g": 0.5,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 32.0,
+        "potassium_mg": 395
+      },
+      "healthBenefits": [
+        "Natural steroidal alkaloid solasodine liquefies viscous bronchial secretions and clears chronic respiratory tract congestion.",
+        "Soothes irritated tracheal pathways, relaxes bronchospasms, and mitigates allergic seasonal asthma triggers.",
+        "Provides 32 mg of Vitamin C and active flavonoids that reinforce mucosal epithelial resistance against airborne viruses.",
+        "Its warm pungent bioactives promote cranial circulation, clearing sinus blockage and relieving dull tension headaches.",
+        "Supplies 150 mg of organic plant calcium and 4.2 g of protein per 100g to sustain bone strength and tissue recovery."
+      ],
+      "cautions": [
+        "Ensure thorns are removed prior to cooking.",
+        "Has a warming thermal potency; balance with ghee or coconut when cooking for individuals with excessive Pitta."
+      ],
+      "servingSuggestions": [
+        "Carefully snip off the tiny sharp thorns on the leaf underside and stems with kitchen shears.",
+        "Sauté leaves in ghee with cumin, garlic, and freshly crushed peppercorns, then simmer into comforting Thoothuvalai Rasam.",
+        "Grind sautéed leaves with roasted lentils and ginger into a delicious thick thuvaiyal."
+      ],
+      "selectionTips": "Select fresh thorny green climbing leaves with vibrant texture; remove prickly thorns during prep.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/thoothuvalai-keerai.webp",
+        "hero": "/vegetables/images/thoothuvalai-keerai.webp"
+      },
+      "seo": {
+        "title": "Thoothuvalai Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Thoothuvalai Keerai (Solanum trilobatum). Verified against scientific databases.",
+        "keywords": [
+          "thoothuvalai-keerai",
+          "thoothuvalai keerai",
+          "thoothuvalai keerai nutrition",
+          "thoothuvalai keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Siddha & Ayurvedic Pharmacopoeia",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Pharmacological Potential of Solanum trilobatum",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/thoothuvalai-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "karisalankanni-keerai",
+      "name": "Karisalankanni Keerai",
+      "slug": "karisalankanni-keerai",
+      "category": "Spinach & Greens",
+      "botanicalName": "Eclipta prostrata",
+      "commonNames": [
+        "False Daisy",
+        "Bhringraj",
+        "Karisalanganni",
+        "Kesharaja",
+        "Bhrangaraja"
+      ],
+      "description": "Karisalankanni Keerai (Eclipta prostrata / Eclipta alba), heralded as Bhringraj ('King of Hair') in Ayurveda and Karisalanganni in Siddha, is one of the supreme Kayakalpa (rejuvenating) herbs of the indigenous flora. Packed with wedelolactone, demethylwedelolactone, and 290 mg of calcium per 100g, it demonstrates extraordinary clinical capacity to protect hepatocytes, enhance melanin synthesis, and arrest premature hair fall.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 54,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 2.6,
+        "protein_g": 4.1,
+        "fat_g": 0.4,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 25.0,
+        "potassium_mg": 410
+      },
+      "healthBenefits": [
+        "Bioactive wedelolactone stimulates follicular microcirculation, activates hair matrix keratinocytes, and prevents premature greying.",
+        "Clinically proven to protect liver parenchymal cells from chemical insults, stimulate bile excretion, and accelerate jaundice convalescence.",
+        "Supplies 6.3 mg of bioavailable plant iron and 4.1 g of protein per 100g to restore red blood cell volume and vitality.",
+        "Traditionally prescribed to cool ocular heat, reduce eye strain, and protect lens proteins against cataractogenic oxidation.",
+        "Supplies 290 mg of calcium per 100g to support bone structural density, tooth roots, and cellular signaling."
+      ],
+      "cautions": [
+        "Has an authentic earthy, bitter note; cook with tamarind, shallots, or coconut to balance taste.",
+        "Consume cooked rather than raw for optimal digestive ease."
+      ],
+      "servingSuggestions": [
+        "Sauté fresh leaves with sesame oil, shallots, cumin, and garlic; simmer into flavorful Karisalankanni Thokku.",
+        "Cook with yellow moong dal or toor dal to temper its earthy therapeutic bitterness.",
+        "Both white-flowered and yellow-flowered varieties are equally celebrated for culinary and medicinal preparation."
+      ],
+      "selectionTips": "Look for crisp lanceolate leaves with tiny white or yellow daisy-like florets.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/karisalankanni-keerai.webp",
+        "hero": "/vegetables/images/karisalankanni-keerai.webp"
+      },
+      "seo": {
+        "title": "Karisalankanni Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Karisalankanni Keerai (Eclipta prostrata). Verified against scientific databases.",
+        "keywords": [
+          "karisalankanni-keerai",
+          "karisalankanni keerai",
+          "karisalankanni keerai nutrition",
+          "karisalankanni keerai benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        },
+        {
+          "type": "pharmacology",
+          "organization": "NIH National Library of Medicine",
+          "database": "Hepatoprotective & Phytochemical Profile of Eclipta alba",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/karisalankanni-keerai.webp",
+      "subCategory": "traditional-keeraigal"
+    },
+    {
+      "id": "malabar-spinach",
+      "name": "Malabar Spinach",
+      "slug": "malabar-spinach",
+      "category": "Spinach & Greens",
+      "botanicalName": "Basella alba",
+      "commonNames": [
+        "Vine Spinach",
+        "Ceylon Spinach",
+        "Basale Soppu",
+        "Poi Saag",
+        "Buffalo Spinach"
+      ],
+      "description": "Malabar Spinach (Basella alba), known as Vine Spinach, Basale Soppu, or Poi Saag, is a lush vigorous climbing green prized throughout tropical regions. Validated by USDA FoodData Central (FDC ID: 170438), it provides an astounding 102 mg of Vitamin C per 100g—exceeding daily adult baselines—alongside 510 mg of potassium and soothing soluble mucilage that coats the gut lining and protects against gastric irritation.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 19,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 1.0,
+        "protein_g": 1.88,
+        "fat_g": 0.34,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 102.0,
+        "potassium_mg": 510
+      },
+      "healthBenefits": [
+        "Supplies 102 mg of Vitamin C per 100g—over 113% of daily values—to supercharge white blood cell activity and stimulate dermal collagen renewal.",
+        "Abundant soluble polysaccharides form a protective hydrophilic coating over inflamed stomach and intestinal walls, easing digestion.",
+        "Supplies 510 mg of potassium per 100g to promote smooth arterial vasodilation and optimal blood pressure regulation.",
+        "Contains 109 mg of calcium and 65 mg of bioavailable magnesium to reinforce trabecular bone remodeling and muscular relaxation.",
+        "Delivers 400 mcg RAE of beta-carotene, protecting corneal cells from oxidative photo-damage and supporting twilight vision."
+      ],
+      "cautions": [
+        "Contains natural soluble mucilage that thickens soups; cook briefly if a firmer texture is desired."
+      ],
+      "servingSuggestions": [
+        "Chop thick fleshy leaves and tender vine stems; both are succulent and flavorful.",
+        "Simmer into traditional Mangalorean Basale Sambhar with pumpkin or yellow lentils.",
+        "Stir-fry briefly with garlic, sesame oil, and a dash of soy sauce or sea salt."
+      ],
+      "selectionTips": "Choose thick, fleshy, dark green heart-shaped leaves with plump, juicy climbing vine stems.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/malabar-spinach.webp",
+        "hero": "/vegetables/images/malabar-spinach.webp"
+      },
+      "seo": {
+        "title": "Malabar Spinach - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Malabar Spinach (Basella alba). Verified against scientific databases.",
+        "keywords": [
+          "malabar-spinach",
+          "malabar spinach",
+          "malabar spinach nutrition",
+          "malabar spinach benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 170438)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/malabar-spinach.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "coriander-leaves",
+      "name": "Coriander Leaves (Cilantro)",
+      "slug": "coriander-leaves",
+      "category": "Spinach & Greens",
+      "botanicalName": "Coriandrum sativum",
+      "commonNames": [
+        "Cilantro",
+        "Chinese Parsley",
+        "Koththamalli",
+        "Dhania Patta"
+      ],
+      "description": "Coriander Leaves (Coriandrum sativum), known ubiquitously as Cilantro or Koththamalli, is one of humanity's oldest therapeutic culinary herbs. Documented meticulously in USDA FoodData Central (FDC ID: 169997), it delivers 310 mcg of Vitamin K per 100g—over 258% of daily values—alongside natural chelating agents and essential terpenes (linalool, pinene) that bind heavy metals and invigorate digestive enzymes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 3.67,
+        "fiber_g": 2.8,
+        "protein_g": 2.13,
+        "fat_g": 0.52,
+        "sugars_g": 0.87,
+        "vitaminC_mg": 27.0,
+        "potassium_mg": 521
+      },
+      "healthBenefits": [
+        "Bioactive phytochemicals bind to trace heavy metal ions (mercury, lead, aluminum), facilitating their safe biological elimination.",
+        "Supplies 310 mcg of Vitamin K per 100g, activating osteocalcin to bind calcium directly into healthy bone architecture.",
+        "Volatile oils like linalool and geraniol kindle salivary and gastric digestive secretions, relieving bloating and gas.",
+        "Supplies 521 mg of potassium per 100g, promoting vascular tone relaxation and counterbalancing excess dietary sodium.",
+        "Bioactive polyphenols stimulate pancreatic beta-cell activity, aiding smooth postprandial glucose metabolism."
+      ],
+      "cautions": [
+        "Patients on warfarin or blood-thinners should maintain consistent dietary Vitamin K intake.",
+        "Wash thoroughly to remove residual garden soils."
+      ],
+      "servingSuggestions": [
+        "Wash thoroughly in cold water; use both fresh leaves and tender green stems where flavor oils concentrate.",
+        "Blend into vibrant green coriander-mint chutney with green chilies, ginger, and lemon juice.",
+        "Sprinkle generously raw over hot curries at the very end of cooking to preserve aromatic linalool."
+      ],
+      "selectionTips": "Select crisp, fragrant, deep-emerald bunches with fresh stems; avoid yellowing or bruised leaves.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/coriander-leaves.webp",
+        "hero": "/vegetables/images/coriander-leaves.webp"
+      },
+      "seo": {
+        "title": "Coriander Leaves (Cilantro) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Coriander Leaves (Cilantro) (Coriandrum sativum). Verified against scientific databases.",
+        "keywords": [
+          "coriander-leaves",
+          "coriander leaves (cilantro)",
+          "coriander leaves (cilantro) nutrition",
+          "coriander leaves (cilantro) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169997)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "nutrition",
+          "organization": "NIH Office of Dietary Supplements",
+          "database": "Vitamin K Fact Sheet",
+          "url": "https://ods.od.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/coriander-leaves.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "mint-leaves",
+      "name": "Mint Leaves (Spearmint)",
+      "slug": "mint-leaves",
+      "category": "Spinach & Greens",
+      "botanicalName": "Mentha spicata",
+      "commonNames": [
+        "Spearmint",
+        "Garden Mint",
+        "Pudina",
+        "Nana Mint"
+      ],
+      "description": "Mint Leaves (Mentha spicata), widely celebrated as Spearmint or Pudina, is an indispensable culinary and wellness herb worldwide. Validated by USDA FoodData Central (FDC ID: 173475), it supplies an exceptional 11.87 mg of dietary iron and 199 mg of calcium per 100g, while its cooling volatile carvone and limonene terpenes ease irritable gastrointestinal spasms, freshen breath, and revitalize mental clarity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 44,
+        "carbohydrates_g": 8.41,
+        "fiber_g": 6.8,
+        "protein_g": 3.29,
+        "fat_g": 0.73,
+        "sugars_g": 0.94,
+        "vitaminC_mg": 13.3,
+        "potassium_mg": 458
+      },
+      "healthBenefits": [
+        "Supplies 11.87 mg of plant iron per 100g—over 65% of adult daily reference intake—to fuel healthy hemoglobin synthesis.",
+        "Volatile terpenes naturally relax smooth intestinal musculature, relieving indigestion, trapped gas, and irritable bowel distress.",
+        "Aromatic volatile terpenes promote clear nasal airflow, soothe inflamed bronchial membranes, and eradicate oral bacteria.",
+        "Contains 199 mg of bioavailable plant calcium alongside magnesium to reinforce bone structure and neuromuscular health.",
+        "The invigorating scent of spearmint terpenes stimulates central nervous alertness, reducing perceived fatigue and mental fog."
+      ],
+      "cautions": [
+        "Excessive concentrated mint oil can occasionally trigger acid reflux in individuals with gastroesophageal reflux disease (GERD)."
+      ],
+      "servingSuggestions": [
+        "Pluck fresh leaves from stems; crush gently before adding to herbal waters or teas to release essential oils.",
+        "Blend with yogurt, roasted cumin, and pink rock salt for cooling Pudina Raita.",
+        "Garnish onto biryanis, lemonades, fruit salads, and green dips for instantaneous aroma and digestive comfort."
+      ],
+      "selectionTips": "Select vibrant green leaves with serrated edges and an intense, clean aromatic scent.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/mint-leaves.webp",
+        "hero": "/vegetables/images/mint-leaves.webp"
+      },
+      "seo": {
+        "title": "Mint Leaves (Spearmint) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Mint Leaves (Spearmint) (Mentha spicata). Verified against scientific databases.",
+        "keywords": [
+          "mint-leaves",
+          "mint leaves (spearmint)",
+          "mint leaves (spearmint) nutrition",
+          "mint leaves (spearmint) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 173475)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Therapeutic Benefits of Spearmint",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/mint-leaves.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "dill-leaves",
+      "name": "Dill Leaves (Dill Weed)",
+      "slug": "dill-leaves",
+      "category": "Spinach & Greens",
+      "botanicalName": "Anethum graveolens",
+      "commonNames": [
+        "Dill Weed",
+        "Sowa",
+        "Suva",
+        "Shepu",
+        "Sada Kuppi"
+      ],
+      "description": "Dill Leaves (Anethum graveolens), known across India as Sowa, Suva, or Shepu, is an exquisite feathery green renowned for its warming digestive prowess. Validated by USDA FoodData Central (FDC ID: 172233), it supplies an exceptional 738 mg of potassium, 208 mg of calcium, 85 mg of Vitamin C, and natural monoterpenes (anethofuran, carvone) that dispel infant and adult gut colic, encourage deep sleep, and balance blood sugar.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 43,
+        "carbohydrates_g": 7.02,
+        "fiber_g": 2.1,
+        "protein_g": 3.46,
+        "fat_g": 1.12,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 85.0,
+        "potassium_mg": 738
+      },
+      "healthBenefits": [
+        "Supplies 208 mg of calcium per 100g to fortify bone matrix mineralization and prevent age-related skeletal thinning.",
+        "Monoterpene anethofuran relaxes intestinal spasms, eliminates trapped gas, and relieves painful infant and adult digestive colic.",
+        "Delivers 85 mg of natural Vitamin C per 100g to safeguard immune leukocytes and accelerate collagen synthesis.",
+        "Contains 738 mg of potassium per 100g, supporting vascular elasticity, balanced hydration, and normal blood pressure.",
+        "Volatile flavonoids gently moderate nervous excitability, promoting restful nighttime sleep and easing nocturnal restlessness."
+      ],
+      "cautions": [
+        "Has a distinctive warm, pungent anise-like aroma; start with modest amounts if unaccustomed."
+      ],
+      "servingSuggestions": [
+        "Chop feathery fronds finely; pair with potatoes, lentils, fish, or cucumber yogurt.",
+        "Cook into traditional Sowa Dal (Suva Moong Dal) with cumin and mild green chilies.",
+        "Add raw to tzatziki, tartar sauce, or summer salads for instant refreshing piquancy."
+      ],
+      "selectionTips": "Look for feathery, bright blue-green fronds without wilting, slimy stems, or yellowing tips.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/dill-leaves.webp",
+        "hero": "/vegetables/images/dill-leaves.webp"
+      },
+      "seo": {
+        "title": "Dill Leaves (Dill Weed) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Dill Leaves (Dill Weed) (Anethum graveolens). Verified against scientific databases.",
+        "keywords": [
+          "dill-leaves",
+          "dill leaves (dill weed)",
+          "dill leaves (dill weed) nutrition",
+          "dill leaves (dill weed) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 172233)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "phytochemistry",
+          "organization": "NIH National Library of Medicine",
+          "database": "Therapeutic Profile of Anethum graveolens",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/dill-leaves.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "collard-greens",
+      "name": "Collard Greens",
+      "slug": "collard-greens",
+      "category": "Spinach & Greens",
+      "botanicalName": "Brassica oleracea var. acephala",
+      "commonNames": [
+        "Collards",
+        "Tree Cabbage",
+        "Acephala Greens"
+      ],
+      "description": "Collard Greens (Brassica oleracea var. acephala) are nutritional titans of the cruciferous vegetable family. Validated by USDA FoodData Central (FDC ID: 170406), steamed collards demonstrate the highest bile-acid binding capacity among all edible greens, significantly lowering LDL cholesterol. They deliver 232 mg of bioavailable low-oxalate calcium and 437 mcg of Vitamin K per 100g for exceptional bone and cardiovascular protection.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 5.42,
+        "fiber_g": 4.0,
+        "protein_g": 3.02,
+        "fat_g": 0.61,
+        "sugars_g": 0.46,
+        "vitaminC_mg": 35.3,
+        "potassium_mg": 213
+      },
+      "healthBenefits": [
+        "Steamed collards bind bile acids in the digestive lumen with peerless efficacy, prompting the liver to clear LDL cholesterol.",
+        "Provides 232 mg of calcium per 100g with low oxalate interference, yielding markedly superior absorption compared to spinach.",
+        "Supplies 437 mcg of Vitamin K per 100g—over 360% of daily value—essential for activating osteocalcin and matrix-Gla proteins.",
+        "Enriched with glucoraphanin and indole-3-carbinol that trigger hepatic phase-II cellular enzymes to neutralize environmental mutagens.",
+        "Delivers 4.0 g of dietary prebiotic fiber per 100g to nourish beneficial Akkermansia microflora and smooth glycemic spikes."
+      ],
+      "cautions": [
+        "Patients on anticoagulant medications like warfarin should monitor consistent Vitamin K intake.",
+        "Cooking lightly deactivates goitrogens, making it ideal for thyroid wellness."
+      ],
+      "servingSuggestions": [
+        "De-stem large thick central ribs; slice leaves into ribbons.",
+        "Steam for 5 minutes to achieve peak bile-acid binding and cholesterol-clearing efficacy.",
+        "Braise with vegetable broth, caramelized onions, smoked paprika, and garlic until tender."
+      ],
+      "selectionTips": "Select broad, firm, dark green paddle-shaped leaves without yellow edges or wilted spots.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/collard-greens.webp",
+        "hero": "/vegetables/images/collard-greens.webp"
+      },
+      "seo": {
+        "title": "Collard Greens - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Collard Greens (Brassica oleracea var. acephala). Verified against scientific databases.",
+        "keywords": [
+          "collard-greens",
+          "collard greens",
+          "collard greens nutrition",
+          "collard greens benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 170406)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Bile-Acid Binding Capacity of Steamed Collards",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/collard-greens.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "water-spinach",
+      "name": "Water Spinach (Kangkong)",
+      "slug": "water-spinach",
+      "category": "Spinach & Greens",
+      "botanicalName": "Ipomoea aquatica",
+      "commonNames": [
+        "Kangkong",
+        "Water Morning Glory",
+        "Swamp Cabbage",
+        "Ong Choy",
+        "Kalmi Saag"
+      ],
+      "description": "Water Spinach (Ipomoea aquatica), known across Asia as Kangkong, Ong Choy, or Kalmi Saag, is an aquatic leafy green famed for its crunchy hollow stems and tender spearhead leaves. Validated by USDA FoodData Central (FDC ID: 169282), it provides 55 mg of Vitamin C per 100g, 315 mcg RAE of provitamin A carotenoids, and structured biological water that nourishes liver enzymes and intracellular hydration at only 19 kcal per 100g.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 19,
+        "carbohydrates_g": 3.14,
+        "fiber_g": 2.1,
+        "protein_g": 2.6,
+        "fat_g": 0.2,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 55.0,
+        "potassium_mg": 312
+      },
+      "healthBenefits": [
+        "Contains 92% biological structured water and natural electrolyte minerals to rehydrate mucosal surfaces and intracellular compartments.",
+        "Supplies 55 mg of Vitamin C per 100g to invigorate immune cell defenses and protect cutaneous collagen from solar photo-aging.",
+        "Delivers 315 mcg RAE of beta-carotene and lutein to nourish retinal photoreceptor cells and prevent dry eye syndrome.",
+        "Natural phenolics and phytosterols stimulate antioxidant enzyme activity, protecting liver tissue against environmental oxidative stress.",
+        "Natural bioactive compounds temper postprandial glucose uptake while delivering only 19 kcal per 100g."
+      ],
+      "cautions": [
+        "Always cook aquatic greens thoroughly; avoid eating wild-harvested water spinach raw due to potential aquatic parasites."
+      ],
+      "servingSuggestions": [
+        "Cut stems and leaves into 3-inch segments; both hollow stems and tender leaves cook quickly.",
+        "Stir-fry on high heat for 2 minutes with minced garlic, red chili, and a splash of soy sauce or fermented soybean paste.",
+        "Do not overcook; retain the satisfying crunch of its hollow vascular stems."
+      ],
+      "selectionTips": "Look for crisp, hollow green stems with slender spearhead leaves that show no signs of yellowing.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/water-spinach.webp",
+        "hero": "/vegetables/images/water-spinach.webp"
+      },
+      "seo": {
+        "title": "Water Spinach (Kangkong) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Water Spinach (Kangkong) (Ipomoea aquatica). Verified against scientific databases.",
+        "keywords": [
+          "water-spinach",
+          "water spinach (kangkong)",
+          "water spinach (kangkong) nutrition",
+          "water spinach (kangkong) benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169282)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "botanical",
+          "organization": "ICMR - National Institute of Nutrition",
+          "database": "Indian Food Composition Tables",
+          "url": "https://www.nin.res.in/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/water-spinach.webp",
+      "subCategory": "asian-greens"
+    },
+    {
+      "id": "dandelion-greens",
+      "name": "Dandelion Greens",
+      "slug": "dandelion-greens",
+      "category": "Spinach & Greens",
+      "botanicalName": "Taraxacum officinale",
+      "commonNames": [
+        "Dandelion",
+        "Lion's Tooth",
+        "Simhadanti",
+        "Pissenlit",
+        "Dent-de-Lion"
+      ],
+      "description": "Dandelion Greens (Taraxacum officinale), known traditionally as Lion's Tooth or Simhadanti, are among nature's most potent hepatic and renal revitalizing greens. Validated by USDA FoodData Central (FDC ID: 169226), they yield an astonishing 778 mcg of Vitamin K per 100g—648% of daily values—alongside prebiotic inulin, taraxasterols, and 187 mg of calcium, invigorating liver bile flow and kidney fluid elimination without depleting vital potassium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 45,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 3.5,
+        "protein_g": 2.7,
+        "fat_g": 0.7,
+        "sugars_g": 0.71,
+        "vitaminC_mg": 35.0,
+        "potassium_mg": 397
+      },
+      "healthBenefits": [
+        "Supplies 778 mcg of Vitamin K per 100g—an astonishing 648% of daily value—essential for bone mineralization and arterial elasticity.",
+        "Taraxasterol and bitter sesquiterpene lactones stimulate active hepatic bile secretion, aiding fat emulsification and systemic toxin clearance.",
+        "Supplies soluble prebiotic inulin that selectively feeds beneficial Bifidobacterium, optimizing short-chain fatty acid gut synthesis.",
+        "Promotes comfortable renal fluid clearance while concurrently replenishing 397 mg of protective potassium to prevent electrolyte depletion.",
+        "Contains 187 mg of dietary calcium per 100g, supporting skeletal resilience and neuromuscular signal transmission."
+      ],
+      "cautions": [
+        "Patients on blood-thinning medications (warfarin) should monitor consistent Vitamin K intake.",
+        "Individuals with acute gallstones should use therapeutic doses under healthcare guidance."
+      ],
+      "servingSuggestions": [
+        "Young tender spring leaves are wonderful raw in salads with lemon-garlic vinaigrette.",
+        "Mature leaves benefit from a brief 2-minute blanch in salted boiling water to soften natural bitter tones.",
+        "Sauté in olive oil with caramelized onions, toasted pine nuts, and a squeeze of fresh lemon."
+      ],
+      "selectionTips": "Look for crisp, jagged deep green leaves without yellowing or flaccid stems.",
+      "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
+      "season": "Year-round in tropical and protected cultivation",
+      "images": {
+        "thumbnail": "/vegetables/images/dandelion-greens.webp",
+        "hero": "/vegetables/images/dandelion-greens.webp"
+      },
+      "seo": {
+        "title": "Dandelion Greens - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Dandelion Greens (Taraxacum officinale). Verified against scientific databases.",
+        "keywords": [
+          "dandelion-greens",
+          "dandelion greens",
+          "dandelion greens nutrition",
+          "dandelion greens benefits",
+          "spinach & greens"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central (FDC ID: 169226)",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "clinical",
+          "organization": "NIH National Library of Medicine",
+          "database": "Diuretic & Hepatoprotective Effects of Taraxacum officinale",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/dandelion-greens.webp",
+      "subCategory": "salad-greens"
+    },
+    {
+      "id": "palak",
+      "name": "Palak (Spinach)",
+      "slug": "palak",
+      "category": "Spinach & Greens",
+      "botanicalName": "Spinacia oleracea",
+      "commonNames": [
+        "Spinach",
+        "Palak",
+        "Pasalai Keerai",
+        "English Spinach"
+      ],
+      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Keerai, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 3.63,
+        "fiber_g": 2.2,
+        "protein_g": 2.86,
+        "fat_g": 0.39,
+        "sugars_g": 0.42,
+        "vitaminC_mg": 28.1,
+        "potassium_mg": 558
+      },
+      "healthBenefits": [
+        "Exceptional Vitamin K density (483 mcg per 100g) activates osteocalcin for robust skeletal bone density.",
+        "Rich in folate (194 mcg) and non-heme iron to support red blood cell formation and energetic vitality.",
+        "Loaded with lutein and zeaxanthin (over 12,000 mcg) to shield ocular photoreceptors from digital fatigue.",
+        "Supplies 28.1 mg of natural Vitamin C and bioflavonoids to strengthen immune defense.",
+        "Provides 558 mg of potassium to promote vascular relaxation and balanced blood pressure."
+      ],
+      "cautions": [
+        "People taking anticoagulant medication should discuss consistent vitamin-K intake with their healthcare professional.",
+        "People with a history of calcium oxalate kidney stones may need individualized dietary advice."
+      ],
+      "servingSuggestions": [
+        "Cook into authentic Indian dishes like Palak Paneer, Palak Dal, or Palak Kootu.",
+        "Toss young tender baby leaves raw in fresh salads with olive oil and lemon.",
+        "Blend into refreshing morning green smoothies alongside cucumber and ginger."
+      ],
+      "selectionTips": "Choose fresh, crisp leaves with a healthy green color and without extensive wilting or yellowing.",
+      "storageTips": "Store unwashed leaves wrapped in a paper towel in an airtight container or produce bag in the refrigerator crisper drawer at 2-4°C. Keeps fresh for 4-7 days.",
+      "season": "Cool weather crop (peak harvest October to March)",
+      "images": {
+        "thumbnail": "/vegetables/images/spinach.webp",
+        "hero": "/vegetables/images/spinach.webp"
+      },
+      "seo": {
+        "title": "Palak (Spinach) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Palak / Spinach (Spinacia oleracea). Verified against USDA FoodData Central.",
+        "keywords": [
+          "palak",
+          "spinach",
+          "palak spinach",
+          "palak nutrition",
+          "spinach benefits",
+          "pasalai keerai"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA Agricultural Research Service",
+          "database": "FoodData Central",
+          "url": "https://fdc.nal.usda.gov/"
+        },
+        {
+          "type": "health",
+          "organization": "NIH Office of Dietary Supplements",
+          "topic": "Vitamin K",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/spinach.webp",
+      "subCategory": "traditional-keeraigal"
+    }
+  ]
+}

@@ -294,6 +294,9 @@ export default function FruitsListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0; // 'popular' maintains default order
   });
 
@@ -305,7 +308,7 @@ export default function FruitsListingPage() {
     isLoadingMore,
     hasMore,
   } = useInfiniteScroll(sortedAndFilteredItems.length, {
-    initialCount: 8,
+    initialCount: 24,
     batchSize: 8,
     rootMargin: '300px',
   });
@@ -324,7 +327,7 @@ export default function FruitsListingPage() {
   ]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -354,7 +357,7 @@ export default function FruitsListingPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb Navigation */}
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Fruits' }]} />
 
@@ -432,6 +435,7 @@ export default function FruitsListingPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={sortedAndFilteredItems.length}
               viewMode={viewMode}
               itemTypeLabel="fruits"

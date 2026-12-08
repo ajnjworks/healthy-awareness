@@ -3,17 +3,27 @@
     {
       "id": "all",
       "name": "All Spices & Herbs",
-      "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=500&q=80"
+      "image": "/spices/images/turmeric.webp"
     },
     {
       "id": "Roots & Fresh Aromatics",
       "name": "Roots & Fresh Aromatics",
-      "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=500&q=80"
+      "image": "/spices/images/turmeric.webp"
     },
     {
       "id": "Aromatic Seeds & Barks",
       "name": "Aromatic Seeds & Barks",
-      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80"
+      "image": "/spices/images/cumin.webp"
+    },
+    {
+      "id": "Whole Spices & Pods",
+      "name": "Whole Spices & Pods",
+      "image": "/spices/images/green-cardamom.webp"
+    },
+    {
+      "id": "Culinary & Healing Herbs",
+      "name": "Culinary & Healing Herbs",
+      "image": "/spices/images/curry-leaves.webp"
     }
   ],
   "spicesList": [
@@ -23,7 +33,7 @@
       "subtitle": "A rhizome used fresh or dried as a spice.",
       "category": "Roots & Fresh Aromatics",
       "score": 9.3,
-      "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/turmeric.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -52,7 +62,9 @@
       "tags": [
         "Spices & Herbs",
         "Roots & Fresh Aromatics"
-      ]
+      ],
+      "calories_kcal": 312,
+      "calories": 312
     },
     {
       "id": "cumin",
@@ -60,7 +72,7 @@
       "subtitle": "Aromatic seed used whole or ground.",
       "category": "Aromatic Seeds & Barks",
       "score": 9.4,
-      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/cumin.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -89,7 +101,9 @@
       "tags": [
         "Spices & Herbs",
         "Aromatic Seeds & Barks"
-      ]
+      ],
+      "calories_kcal": 375,
+      "calories": 375
     },
     {
       "id": "coriander-seeds",
@@ -97,7 +111,7 @@
       "subtitle": "Dried seeds of the coriander plant.",
       "category": "Aromatic Seeds & Barks",
       "score": 9.4,
-      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/coriander-seeds.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -126,7 +140,9 @@
       "tags": [
         "Spices & Herbs",
         "Aromatic Seeds & Barks"
-      ]
+      ],
+      "calories_kcal": 298,
+      "calories": 298
     },
     {
       "id": "black-pepper",
@@ -134,7 +150,7 @@
       "subtitle": "Dried peppercorn used whole or ground.",
       "category": "Aromatic Seeds & Barks",
       "score": 9.5,
-      "image": "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/black-pepper.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -163,7 +179,9 @@
       "tags": [
         "Spices & Herbs",
         "Aromatic Seeds & Barks"
-      ]
+      ],
+      "calories_kcal": 251,
+      "calories": 251
     },
     {
       "id": "cinnamon",
@@ -171,7 +189,7 @@
       "subtitle": "Aromatic bark used in sweet and savoury dishes.",
       "category": "Aromatic Seeds & Barks",
       "score": 9.3,
-      "image": "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/cinnamon.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -200,7 +218,9 @@
       "tags": [
         "Spices & Herbs",
         "Aromatic Seeds & Barks"
-      ]
+      ],
+      "calories_kcal": 247,
+      "calories": 247
     },
     {
       "id": "ginger",
@@ -208,7 +228,7 @@
       "subtitle": "Fresh rhizome used for flavouring and cooking.",
       "category": "Roots & Fresh Aromatics",
       "score": 9.7,
-      "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/ginger.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -237,7 +257,9 @@
       "tags": [
         "Spices & Herbs",
         "Roots & Fresh Aromatics"
-      ]
+      ],
+      "calories_kcal": 80,
+      "calories": 80
     },
     {
       "id": "garlic",
@@ -245,7 +267,7 @@
       "subtitle": "Bulb used as a seasoning and ingredient.",
       "category": "Roots & Fresh Aromatics",
       "score": 9.7,
-      "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=500&q=80",
+      "image": "/spices/images/garlic.webp",
       "badge": "Bioactive Potency",
       "badgeType": "popular",
       "benefits": [
@@ -274,7 +296,989 @@
       "tags": [
         "Spices & Herbs",
         "Roots & Fresh Aromatics"
-      ]
+      ],
+      "calories_kcal": 149,
+      "calories": 149
+    },
+    {
+      "id": "green-cardamom",
+      "name": "Green Cardamom",
+      "subtitle": "Fragrant, sweet-pungent green pods essential for aromatic chai, biryanis, and traditional desserts.",
+      "category": "Whole Spices & Pods",
+      "score": 9.4,
+      "image": "/spices/images/green-cardamom.webp",
+      "badge": "Queen of Spices",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "311 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "28.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Terpinyl Acetate & Cineole"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 311,
+      "calories": 311
+    },
+    {
+      "id": "cloves",
+      "name": "Cloves",
+      "subtitle": "Dried aromatic flower buds containing an extraordinarily high concentration of eugenol and antioxidant polyphenols.",
+      "category": "Whole Spices & Pods",
+      "score": 9.5,
+      "image": "/spices/images/cloves.webp",
+      "badge": "Eugenol Powerhouse",
+      "badgeType": "top-rated",
+      "benefits": [
+        "immunity",
+        "inflammation",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "274 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "33.9g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Eugenol (70-90%)"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 274,
+      "calories": 274
+    },
+    {
+      "id": "mustard-seeds",
+      "name": "Mustard Seeds",
+      "subtitle": "Small pungent round seeds that crackle in hot oil to release distinctive nutty, brassica aromatics and isothiocyanates.",
+      "category": "Aromatic Seeds & Barks",
+      "score": 9.1,
+      "image": "/spices/images/mustard-seeds.webp",
+      "badge": "Pungent Tempering",
+      "badgeType": "essential",
+      "benefits": [
+        "metabolism",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "508 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "12.2g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Glucosinolates & Sinigrin"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 508,
+      "calories": 508
+    },
+    {
+      "id": "fennel-seeds",
+      "name": "Fennel Seeds",
+      "subtitle": "Sweet, aromatic licorice-tinged seeds widely chewed as an after-meal digestive refresher and culinary spice.",
+      "category": "Aromatic Seeds & Barks",
+      "score": 9.2,
+      "image": "/spices/images/fennel-seeds.webp",
+      "badge": "Digestive Cooling",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "gut",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "345 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "39.8g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Anethole & Fenchone"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 345,
+      "calories": 345
+    },
+    {
+      "id": "fenugreek-seeds",
+      "name": "Fenugreek Seeds",
+      "subtitle": "Golden amber rhombic seeds with a pleasant bitter-sweet maple note, renowned for glycemic and metabolic support.",
+      "category": "Aromatic Seeds & Barks",
+      "score": 9.3,
+      "image": "/spices/images/fenugreek-seeds.webp",
+      "badge": "Glycemic Control",
+      "badgeType": "essential",
+      "benefits": [
+        "sugar-control",
+        "digestion",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "323 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "24.6g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "4-Hydroxyisoleucine & Galactomannan"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 323,
+      "calories": 323
+    },
+    {
+      "id": "ajwain",
+      "name": "Ajwain (Carom Seeds)",
+      "subtitle": "Pungent, thyme-scented tiny seeds loaded with natural thymol, delivering rapid relief for gas, heaviness, and indigestion.",
+      "category": "Aromatic Seeds & Barks",
+      "score": 9.2,
+      "image": "/spices/images/ajwain.webp",
+      "badge": "Anti-Gas & Carminative",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "gut",
+        "respiratory"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "305 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "21.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Natural Thymol"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 305,
+      "calories": 305
+    },
+    {
+      "id": "asafoetida",
+      "name": "Asafoetida (Hing)",
+      "subtitle": "Aromatic dried oleo-gum-resin that blooms in warm oil into a deeply savory, allium-like flavor, essential for digesting legumes.",
+      "category": "Whole Spices & Pods",
+      "score": 9.0,
+      "image": "/spices/images/asafoetida.webp",
+      "badge": "Gut Gas Defense",
+      "badgeType": "essential",
+      "benefits": [
+        "digestion",
+        "gut",
+        "inflammation"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "297 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "4.1g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Ferulic Acid & Umbelliferone"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 297,
+      "calories": 297
+    },
+    {
+      "id": "star-anise",
+      "name": "Star Anise",
+      "subtitle": "Exquisite eight-pointed star pods rich in antiviral shikimic acid, lending deep sweet-spicy licorice complexity to broths and curries.",
+      "category": "Whole Spices & Pods",
+      "score": 9.3,
+      "image": "/spices/images/star-anise.webp",
+      "badge": "Antiviral Shikimic Acid",
+      "badgeType": "top-rated",
+      "benefits": [
+        "immunity",
+        "digestion",
+        "respiratory"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "337 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "14.6g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Shikimic Acid & Trans-Anethole"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 337,
+      "calories": 337
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg",
+      "subtitle": "Rich, warming seed kernel with woody sweet complexity, freshly grated into desserts, creamy sauces, and sleep-inducing milk.",
+      "category": "Whole Spices & Pods",
+      "score": 9.1,
+      "image": "/spices/images/nutmeg.webp",
+      "badge": "Calming Nerve Tonic",
+      "badgeType": "popular",
+      "benefits": [
+        "sleep",
+        "brain",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "525 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "20.8g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Myristicin & Elemicin"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 525,
+      "calories": 525
+    },
+    {
+      "id": "saffron",
+      "name": "Saffron",
+      "subtitle": "The world's most prized spice; delicate crimson flower stigmas delivering radiant golden hues, floral aroma, and mood enhancement.",
+      "category": "Whole Spices & Pods",
+      "score": 9.8,
+      "image": "/spices/images/saffron.webp",
+      "badge": "Gold Standard Antioxidant",
+      "badgeType": "top-rated",
+      "benefits": [
+        "brain",
+        "mood",
+        "skin",
+        "eye"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "310 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "3.9g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Crocin, Safranal & Picrocrocin"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 310,
+      "calories": 310
+    },
+    {
+      "id": "white-pepper",
+      "name": "White Pepper",
+      "subtitle": "Fully ripened peppercorns with the outer fruit skin removed, offering sharp, earthy, clean heat without black specks.",
+      "category": "Whole Spices & Pods",
+      "score": 9.0,
+      "image": "/spices/images/white-pepper.webp",
+      "badge": "Subtle Pungency",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "metabolism",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "296 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "26.2g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Piperine (White Peppercorn)"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 296,
+      "calories": 296
+    },
+    {
+      "id": "mace",
+      "name": "Mace (Javitri)",
+      "subtitle": "The beautiful, lacy orange-red aril surrounding the nutmeg seed, providing a lighter, more refined, floral-nutty flavor.",
+      "category": "Whole Spices & Pods",
+      "score": 9.2,
+      "image": "/spices/images/mace.webp",
+      "badge": "Delicate Aromatic Lacy Aril",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "brain",
+        "inflammation"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "475 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "20.2g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Macelignan & Myristicin"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 475,
+      "calories": 475
+    },
+    {
+      "id": "black-stone-flower",
+      "name": "Black Stone Flower (Kalpasi)",
+      "subtitle": "An edible wild lichen harvested from rock outcrops; blooms in warm oil to provide legendary Goda masala and Chettinad earthiness.",
+      "category": "Whole Spices & Pods",
+      "score": 9.1,
+      "image": "/spices/images/black-stone-flower.webp",
+      "badge": "Earthy Umami Secret",
+      "badgeType": "rare",
+      "benefits": [
+        "kidney",
+        "immunity",
+        "inflammation"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "280 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "30.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Atranorin & Usnic Acid"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 280,
+      "calories": 280
+    },
+    {
+      "id": "long-pepper",
+      "name": "Long Pepper (Pippali)",
+      "subtitle": "Ancient elongated catkin pepper with earthy sweetness and lingering sharp heat; the star rejuvenator of Ayurvedic rasayanas.",
+      "category": "Whole Spices & Pods",
+      "score": 9.3,
+      "image": "/spices/images/long-pepper.webp",
+      "badge": "Ayurvedic Lung Rejuvenator",
+      "badgeType": "top-rated",
+      "benefits": [
+        "respiratory",
+        "lungs",
+        "metabolism"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "255 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "28.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Piperine & Piperlongumine"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 255,
+      "calories": 255
+    },
+    {
+      "id": "poppy-seeds",
+      "name": "Poppy Seeds (Khus Khus)",
+      "subtitle": "Tiny ivory oilseeds ground to create rich, velvety gravies, traditional sweets, and soothing evening drinks.",
+      "category": "Aromatic Seeds & Barks",
+      "score": 9.2,
+      "image": "/spices/images/poppy-seeds.webp",
+      "badge": "Calcium & Calming Rich",
+      "badgeType": "popular",
+      "benefits": [
+        "bones",
+        "sleep",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "525 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "19.5g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Oleic Acid & Minerals (Calcium 1438mg)"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 525,
+      "calories": 525
+    },
+    {
+      "id": "sichuan-pepper",
+      "name": "Sichuan Pepper (Tirphal)",
+      "subtitle": "Aromatic citrus-berry husks producing a delightful electric tingling sensation on the tongue, celebrated in coastal fish curries.",
+      "category": "Whole Spices & Pods",
+      "score": 9.0,
+      "image": "/spices/images/sichuan-pepper.webp",
+      "badge": "Tingling Citrus Zing",
+      "badgeType": "popular",
+      "benefits": [
+        "digestion",
+        "circulation",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "295 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "32.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Hydroxy-Alpha-Sanshool"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 295,
+      "calories": 295
+    },
+    {
+      "id": "tulsi",
+      "name": "Tulsi (Holy Basil)",
+      "subtitle": "Revered Queen of Herbs and premier Ayurvedic adaptogen, celebrated for reducing stress, easing respiration, and boosting vitality.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.7,
+      "image": "/spices/images/tulsi.webp",
+      "badge": "Sacred Adaptogen",
+      "badgeType": "top-rated",
+      "benefits": [
+        "immunity",
+        "stress",
+        "respiratory",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "23 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.6g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Eugenol, Ursolic & Rosmarinic Acid"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "curry-leaves",
+      "name": "Curry Leaves",
+      "subtitle": "Emerald aromatic leaves that create the quintessential sizzle and fragrance of South Indian tempering.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.5,
+      "image": "/spices/images/curry-leaves.webp",
+      "badge": "Hair & Metabolic Tonic",
+      "badgeType": "essential",
+      "benefits": [
+        "hair",
+        "metabolism",
+        "antioxidant",
+        "liver"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "108 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "6.4g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Mahanimbine & Carbazole Alkaloids"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 108,
+      "calories": 108
+    },
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "subtitle": "Needle-leaved Mediterranean herb with an invigorating pine aroma, renowned for boosting cerebral circulation and culinary roasts.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.3,
+      "image": "/spices/images/rosemary.webp",
+      "badge": "Memory & Focus Herb",
+      "badgeType": "popular",
+      "benefits": [
+        "brain",
+        "memory",
+        "hair",
+        "antioxidant"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "131 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "14.1g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Carnosic & Rosmarinic Acid"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 131,
+      "calories": 131
+    },
+    {
+      "id": "oregano",
+      "name": "Oregano",
+      "subtitle": "Robust, pungent Mediterranean herb brimming with carvacrol, beloved on pizzas, pastas, and as natural immune defense.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.4,
+      "image": "/spices/images/oregano.webp",
+      "badge": "Broad-Spectrum Antimicrobial",
+      "badgeType": "top-rated",
+      "benefits": [
+        "immunity",
+        "gut",
+        "inflammation"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "265 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "42.5g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Carvacrol & Thymol"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 265,
+      "calories": 265
+    },
+    {
+      "id": "thyme",
+      "name": "Thyme",
+      "subtitle": "Delicate earthy herb with tiny leaves packing exceptional Vitamin C and antiseptic thymol to soothe respiratory tracts.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.2,
+      "image": "/spices/images/thyme.webp",
+      "badge": "Vitamin C & Chest Decongestant",
+      "badgeType": "popular",
+      "benefits": [
+        "respiratory",
+        "immunity",
+        "gut"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "101 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "14.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Thymol & Linalool"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 101,
+      "calories": 101
+    },
+    {
+      "id": "sweet-basil",
+      "name": "Sweet Basil",
+      "subtitle": "Glossy bright green leaves with sweet anise-clove fragrance; the undisputed culinary heart of Caprese salad and Genoese pesto.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.3,
+      "image": "/spices/images/sweet-basil.webp",
+      "badge": "Fresh Pesto Essential",
+      "badgeType": "popular",
+      "benefits": [
+        "inflammation",
+        "gut",
+        "antioxidant"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "23 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.6g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Linalool & Estragole"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "subtitle": "Velvety, silvery-green leaves with an unmistakable warm camphor aroma, prized for throat soothing, memory, and brown butter sauces.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.1,
+      "image": "/spices/images/sage.webp",
+      "badge": "Cognitive Clarity & Throat Soother",
+      "badgeType": "popular",
+      "benefits": [
+        "brain",
+        "throat",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "315 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "40.3g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Rosmarinic Acid & Carnosol"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 315,
+      "calories": 315
+    },
+    {
+      "id": "lemongrass",
+      "name": "Lemongrass",
+      "subtitle": "Crisp tropical grass stalks infused with intense citrus perfume; the uplifting aromatic soul of Tom Yum soups and herbal teas.",
+      "category": "Roots & Fresh Aromatics",
+      "score": 9.2,
+      "image": "/spices/images/lemongrass.webp",
+      "badge": "Citrus Detox & Digestion",
+      "badgeType": "popular",
+      "benefits": [
+        "detox",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "99 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "4.0g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Citral & Geraniol"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Roots & Fresh Aromatics"
+      ],
+      "calories_kcal": 99,
+      "calories": 99
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "subtitle": "Crisp, vibrant green culinary herb loaded with apigenin, Vitamin K, and natural chlorophyll that refreshes breath and cleanses the palate.",
+      "category": "Culinary & Healing Herbs",
+      "score": 9.4,
+      "image": "/spices/images/parsley.webp",
+      "badge": "Vitamin K & Chlorophyll Cleanser",
+      "badgeType": "top-rated",
+      "benefits": [
+        "kidney",
+        "bones",
+        "antioxidant",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "36 kcal"
+        },
+        {
+          "label": "Fiber",
+          "value": "3.3g"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High"
+        },
+        {
+          "label": "Bioactive",
+          "value": "Apigenin, Myristicin & Chlorophyll"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 36,
+      "calories": 36
     }
   ]
 }

@@ -52,8 +52,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/pearl-millet.webp",
+        "hero": "/millets/images/pearl-millet.webp"
       },
       "seo": {
         "title": "Pearl Millet nutrition, benefits and health information",
@@ -65,7 +65,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/pearl-millet.webp"
     },
     {
       "id": "millet-ragi",
@@ -107,8 +108,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/finger-millet.webp",
+        "hero": "/millets/images/finger-millet.webp"
       },
       "seo": {
         "title": "Finger Millet nutrition, benefits and health information",
@@ -120,7 +121,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/finger-millet.webp"
     },
     {
       "id": "millet-jowar",
@@ -162,8 +164,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/sorghum-jowar.webp",
+        "hero": "/millets/images/sorghum-jowar.webp"
       },
       "seo": {
         "title": "Sorghum nutrition, benefits and health information",
@@ -175,7 +177,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/sorghum-jowar.webp"
     },
     {
       "id": "millet-foxtail",
@@ -217,8 +220,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/foxtail-millet.webp",
+        "hero": "/millets/images/foxtail-millet.webp"
       },
       "seo": {
         "title": "Foxtail Millet nutrition, benefits and health information",
@@ -230,7 +233,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/foxtail-millet.webp"
     },
     {
       "id": "millet-little",
@@ -272,8 +276,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/little-millet.webp",
+        "hero": "/millets/images/little-millet.webp"
       },
       "seo": {
         "title": "Little Millet nutrition, benefits and health information",
@@ -285,7 +289,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/little-millet.webp"
     },
     {
       "id": "millet-kodo",
@@ -327,8 +332,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/kodo-millet.webp",
+        "hero": "/millets/images/kodo-millet.webp"
       },
       "seo": {
         "title": "Kodo Millet nutrition, benefits and health information",
@@ -340,7 +345,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/kodo-millet.webp"
     },
     {
       "id": "millet-barnyard",
@@ -382,8 +388,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/barnyard-millet.webp",
+        "hero": "/millets/images/barnyard-millet.webp"
       },
       "seo": {
         "title": "Barnyard Millet nutrition, benefits and health information",
@@ -395,7 +401,8 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/barnyard-millet.webp"
     },
     {
       "id": "millet-proso",
@@ -437,8 +444,8 @@
       ],
       "season": "Seasonal / year-round",
       "images": {
-        "thumbnail": null,
-        "hero": null
+        "thumbnail": "/millets/images/proso-millet.webp",
+        "hero": "/millets/images/proso-millet.webp"
       },
       "seo": {
         "title": "Proso Millet nutrition, benefits and health information",
@@ -450,7 +457,859 @@
         "USDA FoodData Central, reference food composition data",
         "FSSAI nutrition/guidance materials for Indian foods and millets"
       ],
-      "published": true
+      "published": true,
+      "image": "/millets/images/proso-millet.webp"
+    },
+    {
+      "id": "millet-browntop-millet",
+      "name": "Browntop Millet (Korale)",
+      "slug": "browntop-millet",
+      "category": "Millets",
+      "botanicalName": "Urochloa ramosa",
+      "commonNames": [
+        "Browntop Millet",
+        "Korale",
+        "Andu Korralu",
+        "Kula Samai",
+        "Kavalapullu"
+      ],
+      "description": "The rarest and highest-fiber member of the five sacred Siridhanya (positive) millets, containing an astounding 12.5% dietary fiber that acts as an internal biological broom for deep colon cleansing.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 338,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 12.5,
+        "protein_g": 11.5,
+        "fat_g": 4.2,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 310
+      },
+      "healthBenefits": [
+        "Contains 12.5g of dietary fiber per 100g, acting as an internal gastrointestinal broom that eliminates accumulated metabolic toxins.",
+        "Possesses a very low glycemic index (GI 38), preventing blood glucose spikes and reversing insulin resistance in clinical lifestyle protocols.",
+        "Rich in insoluble fiber and plant lignans that encourage robust peristalsis and help alleviate hemorrhoids, IBS, and chronic constipation."
+      ],
+      "cautions": [
+        "Extremely high fiber requires mandatory soaking for at least 6 to 8 hours before cooking to soften the outer bran.",
+        "Drink plenty of water throughout the day when consuming browntop millet to assist proper fiber transit."
+      ],
+      "servingSuggestions": "Soak overnight and cook 1:3 with water for fluffy rice, prepare nourishing diabetic khichdi, or grind into wholesome idli-dosa batter.",
+      "selectionTips": "Look for 100% unpolished, unbleached browntop millet displaying its natural greenish-grey to brown tint with intact pericarp.",
+      "storageTips": "Store in an airtight container in a cool, dry pantry for up to 1 year.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/browntop-millet.webp",
+        "hero": "/millets/images/browntop-millet.webp"
+      },
+      "seo": {
+        "title": "Browntop Millet (Korale) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Browntop Millet (Korale).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/browntop-millet.webp"
+    },
+    {
+      "id": "millet-golden-foxtail-grain",
+      "name": "Native Unpolished Foxtail Grain",
+      "slug": "golden-foxtail-grain",
+      "category": "Millets",
+      "botanicalName": "Setaria italica",
+      "commonNames": [
+        "Native Foxtail",
+        "Unpolished Kangni",
+        "Heirloom Thinai",
+        "Navane"
+      ],
+      "description": "Completely unpolished, whole golden grain of Setaria italica with its nutrient-dense golden bran intact; celebrated in Ayurveda and folk medicine for rejuvenating nerve pathways and cardiovascular health.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 351,
+        "carbohydrates_g": 60.1,
+        "fiber_g": 8,
+        "protein_g": 12.3,
+        "fat_g": 4.3,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 250
+      },
+      "healthBenefits": [
+        "Dense in vitamin B1 (thiamine), which fosters optimal acetylcholine synthesis and peripheral nervous system conduction.",
+        "High concentration of plant lecithin and magnesium assists in regulating blood pressure and cardiac rhythm stability.",
+        "Provides 12.3g of easy-to-digest plant protein and complex starches that maintain clean mental focus."
+      ],
+      "cautions": [
+        "Must be soaked for 4 to 6 hours before boiling to neutralize phytic acid and unleash bound micronutrients.",
+        "Avoid chemically polished white foxtail which has had its therapeutic yellow-golden bran stripped."
+      ],
+      "servingSuggestions": "Cook 1:2.5 in water for savory vegetable pulao, upma, or simmer with jaggery and cardamom for traditional Thinai Payasam.",
+      "selectionTips": "Confirm the grains are vibrant golden-yellow with visible brown specks, indicating zero mechanical polishing.",
+      "storageTips": "Keep in an airtight stainless steel or glass jar in a dry, ventilated cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/golden-foxtail-grain.webp",
+        "hero": "/millets/images/golden-foxtail-grain.webp"
+      },
+      "seo": {
+        "title": "Native Unpolished Foxtail Grain nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Native Unpolished Foxtail Grain.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/golden-foxtail-grain.webp"
+    },
+    {
+      "id": "millet-shama-millet",
+      "name": "Wild Jungle Barnyard (Sama)",
+      "slug": "shama-millet",
+      "category": "Millets",
+      "botanicalName": "Echinochloa colona",
+      "commonNames": [
+        "Sama",
+        "Samak",
+        "Moraiyo",
+        "Jungle Rice",
+        "Vrat ke Chawal"
+      ],
+      "description": "Ancient wild grass seed regarded as a holy fasting food during Navratri; naturally gluten-free, with the lowest carbohydrate content and fastest digestibility of all grains, exceptionally gentle on sensitive stomachs.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 307,
+        "carbohydrates_g": 65,
+        "fiber_g": 9.8,
+        "protein_g": 11.6,
+        "fat_g": 2.2,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [
+        "Lowest caloric and carbohydrate density among grains, making it a favorite for ketogenic grain protocols and weight management.",
+        "Gentle, non-irritating prebiotic fibers soothe inflamed gastrointestinal linings and facilitate smooth recovery from gastric illness.",
+        "Rich in bioavailable non-heme iron and phosphorus, providing clean stamina during spiritual fasting periods."
+      ],
+      "cautions": [
+        "Cooks rapidly (10-12 minutes); do not over-boil to prevent excessive mushiness.",
+        "Can dry out upon cooling; add a dash of ghee or cold-pressed oil to maintain moisture."
+      ],
+      "servingSuggestions": "Prepare traditional fasting Samak Khichdi with cumin, sendha namak, and chopped potatoes, or cook into fragrant savory Upma.",
+      "selectionTips": "Look for small, ivory-white, round unpolished wild seeds free from stones or dust.",
+      "storageTips": "Store in an airtight container in a cool, moisture-free location.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/shama-millet.webp",
+        "hero": "/millets/images/shama-millet.webp"
+      },
+      "seo": {
+        "title": "Wild Jungle Barnyard (Sama) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Wild Jungle Barnyard (Sama).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/shama-millet.webp"
+    },
+    {
+      "id": "millet-red-sorghum",
+      "name": "Antioxidant Red Sorghum",
+      "slug": "red-sorghum",
+      "category": "Millets",
+      "botanicalName": "Sorghum bicolor var. rubrum",
+      "commonNames": [
+        "Red Sorghum",
+        "Red Jowar",
+        "Purple Milo",
+        "Kempu Jola"
+      ],
+      "description": "Ancestral deep-pigmented sorghum variety whose dark red-purple pericarp is saturated with 3-deoxyanthocyanidins, rare and heat-stable antioxidants that specifically target colon health and cellular DNA integrity.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 329,
+        "carbohydrates_g": 72,
+        "fiber_g": 6.7,
+        "protein_g": 10.6,
+        "fat_g": 3.2,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 350
+      },
+      "healthBenefits": [
+        "One of the few plant sources of 3-deoxyanthocyanidins, rare polyphenols clinically documented to inhibit human colon cancer cell proliferation.",
+        "Naturally 100% gluten-free with a low glycemic response that blunts post-prandial blood sugar spikes.",
+        "Abundant in cellular magnesium, copper, and iron, reinforcing vascular tone and red blood cell synthesis."
+      ],
+      "cautions": [
+        "Coarser grain husk than white jowar; requires stone milling or longer soaking prior to whole-grain cooking.",
+        "Dough lacks gluten elasticity; mix with warm water for rolling flatbreads."
+      ],
+      "servingSuggestions": "Mill into wholesome red jowar flour for rustic gluten-free rotis (Bhakri), or crack into textured whole-grain porridge.",
+      "selectionTips": "Choose whole, unpolished dark ruby-red or burgundy grains with intact seed coats.",
+      "storageTips": "Keep in an airtight steel bin in a cool, dry cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/red-sorghum.webp",
+        "hero": "/millets/images/red-sorghum.webp"
+      },
+      "seo": {
+        "title": "Antioxidant Red Sorghum nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Antioxidant Red Sorghum.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/red-sorghum.webp"
+    },
+    {
+      "id": "millet-sweet-sorghum-grain",
+      "name": "Heritage Sweet Sorghum Grain",
+      "slug": "sweet-sorghum-grain",
+      "category": "Millets",
+      "botanicalName": "Sorghum saccharatum",
+      "commonNames": [
+        "Sweet Sorghum",
+        "Sugar Drip Milo",
+        "Mitha Jowar"
+      ],
+      "description": "Heirloom sorghum cultivated both for its mineral-dense sweet stalks and its plump, nutty grain kernels that carry a natural hint of sweet caramel flavor and slow-burning complex starches.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 335,
+        "carbohydrates_g": 74,
+        "fiber_g": 6.2,
+        "protein_g": 9.8,
+        "fat_g": 3,
+        "sugars_g": 2.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 340
+      },
+      "healthBenefits": [
+        "Carries subtle natural sweetness with zero added sugars, making it an enjoyable whole grain for children and families.",
+        "Packed with plant phytosterols that compete with dietary cholesterol absorption in the small intestine.",
+        "High concentration of potassium and phosphorus supports fluid balance and sustained athletic muscular endurance."
+      ],
+      "cautions": [
+        "Slightly higher natural sugar content than standard white jowar, though still low-glycemic overall.",
+        "Soak for 4 to 6 hours before boiling like rice."
+      ],
+      "servingSuggestions": "Pop like miniature popcorn for wholesome sweet snack bowls, or simmer into sweet breakfast grain bowls with milk and nuts.",
+      "selectionTips": "Look for clean, plump golden-tan grains with a subtle honey aroma.",
+      "storageTips": "Store in an airtight glass jar in a dark, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/sweet-sorghum-grain.webp",
+        "hero": "/millets/images/sweet-sorghum-grain.webp"
+      },
+      "seo": {
+        "title": "Heritage Sweet Sorghum Grain nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Heritage Sweet Sorghum Grain.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/sweet-sorghum-grain.webp"
+    },
+    {
+      "id": "millet-white-fonio",
+      "name": "Ancient White Fonio (Acha)",
+      "slug": "white-fonio",
+      "category": "Millets",
+      "botanicalName": "Digitaria exilis",
+      "commonNames": [
+        "White Fonio",
+        "Acha",
+        "Fundi",
+        "Hungry Rice",
+        "Popping Millet"
+      ],
+      "description": "Africa's oldest cultivated cereal grain (over 5,000 years), venerated by the Dogon people as the seed of the universe; features tiny, sand-like grains that cook in 3 minutes, an ultra-low GI (35), and rare sulfur amino acids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 367,
+        "carbohydrates_g": 75,
+        "fiber_g": 3.3,
+        "protein_g": 9,
+        "fat_g": 1.8,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 210
+      },
+      "healthBenefits": [
+        "Lowest glycemic index among global cereal grains (GI 35), offering the gentlest possible curve for diabetic blood sugar control.",
+        "Rich in methionine and cystine, essential sulfur-containing amino acids absent in wheat, rice, and corn that build keratin for hair, nails, and muscle tissue.",
+        "Incredibly easy to digest and naturally gluten-free, free from the anti-nutrients that trigger bloating."
+      ],
+      "cautions": [
+        "Extremely tiny grains; rinse using an ultra-fine mesh strainer to prevent loss.",
+        "Cooks remarkably fast (3 minutes); do not walk away from the stove during simmering."
+      ],
+      "servingSuggestions": "Steam like fine couscous, toss into fresh summer salads with herbs and lemon, or simmer in almond milk for a 3-minute morning porridge.",
+      "selectionTips": "Look for pre-washed, sand-free certified organic white fonio (Acha) from fair-trade West African cooperatives.",
+      "storageTips": "Keep in an airtight container in a dry cupboard for up to 2 years.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/white-fonio.webp",
+        "hero": "/millets/images/white-fonio.webp"
+      },
+      "seo": {
+        "title": "Ancient White Fonio (Acha) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Ancient White Fonio (Acha).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/white-fonio.webp"
+    },
+    {
+      "id": "millet-black-fonio",
+      "name": "Heritage Black Fonio (Iburu)",
+      "slug": "black-fonio",
+      "category": "Millets",
+      "botanicalName": "Digitaria iburua",
+      "commonNames": [
+        "Black Fonio",
+        "Iburu",
+        "Dark Fonio",
+        "Sahel Supergrain"
+      ],
+      "description": "A sacred, dark-pigmented sister variety of white fonio grown on rocky highland soils; prized for its higher protein density, concentrated iron, and deep nutty earthy notes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 360,
+        "carbohydrates_g": 73,
+        "fiber_g": 4.8,
+        "protein_g": 11.8,
+        "fat_g": 2.2,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 240
+      },
+      "healthBenefits": [
+        "Provides nearly 12g of plant protein per 100g, significantly outperforming white fonio in amino acid concentration.",
+        "Dense in bioavailable iron, magnesium, and zinc, helping prevent nutritional anemia in plant-based diets.",
+        "Maintains an ultra-low glycemic index (GI 35), fostering steady, prolonged metabolic energy."
+      ],
+      "cautions": [
+        "Extremely rare globally; ensure authentic procurement from dedicated heritage grain preservers.",
+        "Tiny grain size requires careful handling and fine-mesh rinsing."
+      ],
+      "servingSuggestions": "Prepare like quinoa or couscous, use as a nutritious bed for roasted vegetables, or bake into dark ancestral flatbreads.",
+      "selectionTips": "Select uniform, clean dark-brown to charcoal-tinted whole grains with zero grit.",
+      "storageTips": "Store in a tightly sealed glass jar away from moisture.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/black-fonio.webp",
+        "hero": "/millets/images/black-fonio.webp"
+      },
+      "seo": {
+        "title": "Heritage Black Fonio (Iburu) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Heritage Black Fonio (Iburu).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/black-fonio.webp"
+    },
+    {
+      "id": "millet-job-tears-millet",
+      "name": "Job's Tears (Adlay / Coix Seed)",
+      "slug": "job-tears-millet",
+      "category": "Millets",
+      "botanicalName": "Coix lacryma-jobi",
+      "commonNames": [
+        "Job's Tears",
+        "Adlay",
+        "Coix Seed",
+        "Chinese Pearl Barley",
+        "Hato Mugi"
+      ],
+      "description": "Ancient tear-shaped cereal grain celebrated for thousands of years in Traditional Chinese Medicine and Ayurveda; botanically distinct from true barley, completely gluten-free, and famous for eliminating fluid retention and purifying the skin.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 380,
+        "carbohydrates_g": 68,
+        "fiber_g": 4,
+        "protein_g": 15.4,
+        "fat_g": 6.5,
+        "sugars_g": 1.1,
+        "vitaminC_mg": 0,
+        "potassium_mg": 430
+      },
+      "healthBenefits": [
+        "Contains active coixenolide and coixol compounds that facilitate lymphatic drainage and reduce edema and fluid retention.",
+        "Celebrated across Asia for clearing skin blemishes, dark spots, and promoting radiant, hydrated dermal complexion.",
+        "Supplies an impressive 15.4g of dietary protein with a complete amino acid spectrum and anti-inflammatory properties."
+      ],
+      "cautions": [
+        "Contraindicated during early pregnancy in traditional herbal literature due to mild uterine-stimulating tendencies.",
+        "Hard whole seeds require soaking for 4 to 6 hours before cooking."
+      ],
+      "servingSuggestions": "Simmer in traditional herbal broths, brew into soothing Hato Mugi tea, or cook with brown rice for a chewy, toothsome grain bowl.",
+      "selectionTips": "Choose large, pearly ivory-white polished or semi-polished seeds with a clean furrow down one side.",
+      "storageTips": "Keep in an airtight jar in a cool pantry or refrigerator.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/job-tears-millet.webp",
+        "hero": "/millets/images/job-tears-millet.webp"
+      },
+      "seo": {
+        "title": "Job's Tears (Adlay / Coix Seed) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Job's Tears (Adlay / Coix Seed).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/job-tears-millet.webp"
+    },
+    {
+      "id": "millet-japanese-barnyard-millet",
+      "name": "Japanese Barnyard Millet (Hie)",
+      "slug": "japanese-barnyard-millet",
+      "category": "Millets",
+      "botanicalName": "Echinochloa esculenta",
+      "commonNames": [
+        "Hie Millet",
+        "Japanese Barnyard",
+        "Highland Millet",
+        "Cold-Hardy Barnyard"
+      ],
+      "description": "Ancient cold-hardy millet domesticated over 4,000 years ago in northern Japan; prized for its clean, light flavor, rich insoluble lignans, and outstanding digestive transit support in cold mountain climates.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 300,
+        "carbohydrates_g": 65.5,
+        "fiber_g": 10.1,
+        "protein_g": 11.2,
+        "fat_g": 3.9,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 290
+      },
+      "healthBenefits": [
+        "Packed with 10.1g of dietary fiber and resistant starch that generate high levels of protective colonic butyrate.",
+        "Low glycemic response and light carbohydrate density prevent post-meal sluggishness and support ketone production.",
+        "Contains rich plant lignans and magnesium that encourage healthy arterial relaxation."
+      ],
+      "cautions": [
+        "Absorbs liquid quickly; use a 1:3 water ratio for soft porridge or 1:2.5 for distinct grains.",
+        "Rinse well to remove natural dust before simmering."
+      ],
+      "servingSuggestions": "Blend with short-grain brown rice for authentic Japanese 'Zakkoku-mai' multi-grain rice, or cook into nourishing morning miso porridge.",
+      "selectionTips": "Look for small, clean, light-tan whole grains certified non-GMO.",
+      "storageTips": "Store in an airtight ceramic or glass container in a cool place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/japanese-barnyard-millet.webp",
+        "hero": "/millets/images/japanese-barnyard-millet.webp"
+      },
+      "seo": {
+        "title": "Japanese Barnyard Millet (Hie) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Japanese Barnyard Millet (Hie).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/japanese-barnyard-millet.webp"
+    },
+    {
+      "id": "millet-guinea-millet",
+      "name": "Ancient Guinea Millet",
+      "slug": "guinea-millet",
+      "category": "Millets",
+      "botanicalName": "Brachiaria deflexa",
+      "commonNames": [
+        "Guinea Millet",
+        "Fouta Millet",
+        "Animal Millet",
+        "Sahelian Highland Grain"
+      ],
+      "description": "Unique ancient wild grass domesticated exclusively in the rocky highlands of Guinea; an extraordinary climate-resilient supergrain with a low environmental footprint, high zinc, and slow-metabolizing starches.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 345,
+        "carbohydrates_g": 70,
+        "fiber_g": 7.5,
+        "protein_g": 11,
+        "fat_g": 3.5,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 300
+      },
+      "healthBenefits": [
+        "Dense in bioavailable zinc and cellular phosphorus, supporting enzymatic metabolic function and DNA repair.",
+        "Slow-digesting amylose starch structure provides smooth, prolonged glucose release without sharp insulin peaks.",
+        "High natural resilience to agricultural pests eliminates the need for chemical pesticides, ensuring pristine grain purity."
+      ],
+      "cautions": [
+        "Requires standard soaking (3 to 4 hours) prior to boiling to soften the outer fibrous husk.",
+        "Relatively rare outside of West African highland agricultural preservation zones."
+      ],
+      "servingSuggestions": "Simmer like couscous, toss with roasted root vegetables, or cook into hearty West African peanut and vegetable stews.",
+      "selectionTips": "Choose clean, light-brown unpolished grains with intact natural pericarp.",
+      "storageTips": "Store in an airtight jar in a cool, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/guinea-millet.webp",
+        "hero": "/millets/images/guinea-millet.webp"
+      },
+      "seo": {
+        "title": "Ancient Guinea Millet nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Ancient Guinea Millet.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/guinea-millet.webp"
+    },
+    {
+      "id": "millet-canary-seed-millet",
+      "name": "Silica-Free Canary Seed (Alpiste)",
+      "slug": "canary-seed-millet",
+      "category": "Millets",
+      "botanicalName": "Phalaris canariensis",
+      "commonNames": [
+        "Alpiste",
+        "Silica-Free Canary Seed",
+        "Canary Grass Grain",
+        "Lipase Seed"
+      ],
+      "description": "Certified silica-free food-grade whole grain of Phalaris canariensis (human-consumption certified); revered for its astonishing 21% plant protein and potent natural lipase digestive enzymes that aid lipid breakdown.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 380,
+        "carbohydrates_g": 55,
+        "fiber_g": 8.5,
+        "protein_g": 21,
+        "fat_g": 6,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 410
+      },
+      "healthBenefits": [
+        "Abundant in natural plant lipase enzymes that accelerate the enzymatic breakdown and vascular clearance of arterial lipids and triglycerides.",
+        "Supplies an extraordinary 21g of complete plant protein per 100g, far outstripping conventional cereal grains.",
+        "Traditional Mediterranean kidney tonic that promotes healthy fluid balance and uric acid elimination."
+      ],
+      "cautions": [
+        "CRITICAL: Must ONLY consume certified 'Silica-Fiber-Free' (glabrous) food-grade grain labeled for human consumption; never use pet-grade seed.",
+        "Best prepared as unheated steeped seed milk (Leche de Alpiste) to preserve heat-sensitive lipase enzymes."
+      ],
+      "servingSuggestions": "Soak 5 tablespoons overnight, rinse thoroughly, blend with 1 liter of fresh water, strain through a nut milk bag, and drink raw 'Alpiste milk' on an empty stomach.",
+      "selectionTips": "Verify the packaging explicitly states 'Human Grade Silica-Free Alpiste' certified by food safety authorities.",
+      "storageTips": "Store in an airtight glass jar in a cool, dark cupboard or refrigerator.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/canary-seed-millet.webp",
+        "hero": "/millets/images/canary-seed-millet.webp"
+      },
+      "seo": {
+        "title": "Silica-Free Canary Seed (Alpiste) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Silica-Free Canary Seed (Alpiste).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/canary-seed-millet.webp"
+    },
+    {
+      "id": "millet-broomcorn-millet",
+      "name": "Heirloom Broomcorn Proso",
+      "slug": "broomcorn-millet",
+      "category": "Millets",
+      "botanicalName": "Panicum miliaceum",
+      "commonNames": [
+        "Broomcorn Millet",
+        "Hog Millet",
+        "Golden Proso",
+        "Barri"
+      ],
+      "description": "Ancient golden grain with the lowest water requirement of any known cereal; distinguished by its rich yellow-golden kernel packed with lecithin, choline, and essential minerals for neurological function.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 378,
+        "carbohydrates_g": 72.8,
+        "fiber_g": 8.5,
+        "protein_g": 11,
+        "fat_g": 4.2,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 224
+      },
+      "healthBenefits": [
+        "Rich in dietary lecithin and choline, which support cellular membrane fluidity and brain neurotransmitter synthesis.",
+        "High concentration of vitamin B3 (niacin) and phosphorus promotes efficient energy metabolism and cellular ATP synthesis.",
+        "Gentle alkaline grain that balances gastric acidity and aids in post-workout glycogen replenishment."
+      ],
+      "cautions": [
+        "Cooks quickly; monitor simmering closely to avoid drying out.",
+        "Ensure purchase of unpolished grain to retain the nutrient-rich golden outer layer."
+      ],
+      "servingSuggestions": "Cook 1:2 in water for fluffy pilafs, blend into warming winter porridges, or grind into golden gluten-free pancake flour.",
+      "selectionTips": "Choose bright, spherical golden-yellow seeds with uniform size and zero broken fragments.",
+      "storageTips": "Store in a tightly capped container in a cool, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/broomcorn-millet.webp",
+        "hero": "/millets/images/broomcorn-millet.webp"
+      },
+      "seo": {
+        "title": "Heirloom Broomcorn Proso nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Heirloom Broomcorn Proso.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/broomcorn-millet.webp"
+    },
+    {
+      "id": "millet-sprouted-ragi",
+      "name": "Malted Sprouted Finger Millet",
+      "slug": "sprouted-ragi",
+      "category": "Millets",
+      "botanicalName": "Eleusine coracana",
+      "commonNames": [
+        "Sprouted Ragi",
+        "Ragi Malt",
+        "Malted Kezhvaragu",
+        "Sprouted Mandua"
+      ],
+      "description": "Whole finger millet grains that have undergone traditional water steeping, germination (sprouting), and gentle sun-drying; a biological transformation that multiplies bioavailable iron by 300% and unlocks 344mg of natural calcium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 336,
+        "carbohydrates_g": 72,
+        "fiber_g": 3.6,
+        "protein_g": 7.3,
+        "fat_g": 1.3,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 5,
+        "potassium_mg": 408
+      },
+      "healthBenefits": [
+        "Germination completely dismantles phytic acid, multiplying bioavailable iron and zinc for rapid hemoglobin recovery.",
+        "Contains a staggering 344mg of bioavailable plant calcium per 100g, building pediatric bone density and protecting against osteoporosis.",
+        "Natural enzymatic malting breaks complex starches into easily assimilable maltose, soothing sensitive digestive tracts."
+      ],
+      "cautions": [
+        "Natural malt aroma and earthy flavor; pair with warm milk, cardamom, and jaggery for maximum palatability.",
+        "Store in an airtight tin to protect newly activated enzymes from humidity."
+      ],
+      "servingSuggestions": "Whisk 2 tablespoons into warm milk or water with a pinch of cardamom and jaggery for traditional Ragi Malt, or fold into pancake batters.",
+      "selectionTips": "Look for 100% sprouted and roasted ragi flour certified organic with a light tan-brown color and sweet malt fragrance.",
+      "storageTips": "Store in an airtight container; refrigerate in hot humid climates to maintain peak freshness.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/sprouted-ragi.webp",
+        "hero": "/millets/images/sprouted-ragi.webp"
+      },
+      "seo": {
+        "title": "Malted Sprouted Finger Millet nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Malted Sprouted Finger Millet.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/sprouted-ragi.webp"
+    },
+    {
+      "id": "millet-sprouted-bajra",
+      "name": "Malted Sprouted Pearl Millet",
+      "slug": "sprouted-bajra",
+      "category": "Millets",
+      "botanicalName": "Pennisetum glaucum",
+      "commonNames": [
+        "Sprouted Bajra",
+        "Malted Bajra",
+        "Germinated Pearl Millet",
+        "Malted Kambu"
+      ],
+      "description": "Whole pearl millet germinated until vibrant rootlets emerge, followed by slow roasting; this ancient technique neutralizes bitter goitrogens and unlocks cellular zinc, magnesium, and bioavailable protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 361,
+        "carbohydrates_g": 67,
+        "fiber_g": 8,
+        "protein_g": 12.8,
+        "fat_g": 4.8,
+        "sugars_g": 0.9,
+        "vitaminC_mg": 4,
+        "potassium_mg": 320
+      },
+      "healthBenefits": [
+        "Sprouting activates phytase enzymes that degrade phytic acid, elevating bioavailable zinc and cellular phosphorus absorption.",
+        "Provides 12.8g of fortified plant protein and healthy fats that generate internal thermal warmth and sustained muscular energy.",
+        "Significantly reduces crude fiber coarseness, producing remarkably soft, pliable, and easy-to-digest flatbreads."
+      ],
+      "cautions": [
+        "Pearl millet has natural warming properties (Ushna Virya); enjoy with cooling curd or buttermilk during warmer seasons.",
+        "Use freshly milled sprouted flour within 2 to 3 months to prevent lipid oxidation."
+      ],
+      "servingSuggestions": "Knead into soft, golden sprouted Bajra rotis, simmer into traditional Rabdi with buttermilk, or blend into wholesome multigrain porridge.",
+      "selectionTips": "Confirm the product is made from sprouted grains, with a pleasant toasted nutty aroma and zero rancidity.",
+      "storageTips": "Store in an airtight steel canister in a cool, dry pantry.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/sprouted-bajra.webp",
+        "hero": "/millets/images/sprouted-bajra.webp"
+      },
+      "seo": {
+        "title": "Malted Sprouted Pearl Millet nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Malted Sprouted Pearl Millet.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/sprouted-bajra.webp"
+    },
+    {
+      "id": "millet-jowar-flakes",
+      "name": "Whole Sorghum Flakes (Jowar Poha)",
+      "slug": "jowar-flakes",
+      "category": "Millets",
+      "botanicalName": "Sorghum bicolor",
+      "commonNames": [
+        "Jowar Flakes",
+        "Sorghum Poha",
+        "Jola Avalakki",
+        "Jonnalu Atukulu"
+      ],
+      "description": "Whole white sorghum grains that have been conditioned with steam, flattened between heavy rollers, and gently roasted; provides a crisp, nutty, 100% gluten-free alternative to traditional rice poha.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 349,
+        "carbohydrates_g": 72.5,
+        "fiber_g": 7.5,
+        "protein_g": 10.4,
+        "fat_g": 1.9,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
+        "potassium_mg": 340
+      },
+      "healthBenefits": [
+        "100% gluten-free and low-glycemic, preventing the morning energy crash associated with refined white rice flakes.",
+        "Supplies 7.5g of dietary fiber and rich tannins that delay gastric starch breakdown and foster lasting satiety.",
+        "High in copper and magnesium, aiding in cellular collagen formation and arterial muscle relaxation."
+      ],
+      "cautions": [
+        "Flakes are sturdier than white rice poha; rinse quickly in water and let rest for 3 to 5 minutes to soften before tempering.",
+        "Do not soak in standing water to prevent sogginess."
+      ],
+      "servingSuggestions": "Tempered with mustard seeds, curry leaves, green chilies, and roasted peanuts for nutritious breakfast Poha, or baked into crunchy savory chivda snack mix.",
+      "selectionTips": "Look for whole, unbroken, thick-rolled creamy-white sorghum flakes free from powdery residue.",
+      "storageTips": "Store in an airtight container in a dry pantry; retains crispness for up to 9 months.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/jowar-flakes.webp",
+        "hero": "/millets/images/jowar-flakes.webp"
+      },
+      "seo": {
+        "title": "Whole Sorghum Flakes (Jowar Poha) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Whole Sorghum Flakes (Jowar Poha).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/jowar-flakes.webp"
+    },
+    {
+      "id": "millet-bajra-flakes",
+      "name": "Pearl Millet Flakes (Bajra Poha)",
+      "slug": "bajra-flakes",
+      "category": "Millets",
+      "botanicalName": "Pennisetum glaucum",
+      "commonNames": [
+        "Bajra Flakes",
+        "Pearl Millet Poha",
+        "Kambu Aval",
+        "Sajje Avalakki"
+      ],
+      "description": "Whole pearl millet grains steamed and rolled into hearty, rustic greyish-green flakes; rich in bioavailable non-heme iron, magnesium, and slow-burning complex starches.",
+      "nutrition": {
+        "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
+        "calories_kcal": 360,
+        "carbohydrates_g": 68,
+        "fiber_g": 8.5,
+        "protein_g": 11.2,
+        "fat_g": 3.8,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 310
+      },
+      "healthBenefits": [
+        "Dense in dietary iron and folic acid, supporting healthy hemoglobin levels and preventing nutritional fatigue.",
+        "Contains 8.5g of dietary fiber, promoting regular digestive transit and supporting steady fasting glucose levels.",
+        "Provides warming thermal energy, making it an ideal sustaining breakfast during monsoon and winter seasons."
+      ],
+      "cautions": [
+        "Firm flake texture requires a brief 2-minute rinse and resting period to hydrate fully before cooking.",
+        "Naturally earthy flavor; pairs deliciously with roasted peanuts, ginger, and a generous squeeze of fresh lemon juice."
+      ],
+      "servingSuggestions": "Prepare savory breakfast Bajra Poha with onions, mustard seeds, and peas, or toast lightly with nuts for an energizing midday trail mix.",
+      "selectionTips": "Select thick-rolled, whole greyish-green flakes with intact bran perimeters and a fresh earthy aroma.",
+      "storageTips": "Keep in an airtight container in a cool, dry place.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/millets/images/bajra-flakes.webp",
+        "hero": "/millets/images/bajra-flakes.webp"
+      },
+      "seo": {
+        "title": "Pearl Millet Flakes (Bajra Poha) nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, Siridhanya health benefits, and culinary uses for Pearl Millet Flakes (Bajra Poha).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/millets/images/bajra-flakes.webp"
     }
   ]
 }

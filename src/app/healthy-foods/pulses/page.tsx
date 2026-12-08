@@ -21,28 +21,36 @@ import { ChevronDown, Sparkles } from 'lucide-react';
 
 const PULSES_SEASONAL_PICKS: SeasonalPickItem[] = [
   {
-    id: 'chickpeas',
-    name: 'Kabuli Chickpeas',
-    tag: 'Plant Protein & Fiber',
-    description: 'Mediterranean & Indian superstar providing 20.5g complete plant protein and 12.2g gut-friendly dietary fiber',
-    image: 'https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&w=300&q=80',
+    id: 'whole-green-moong',
+    name: 'Whole Green Moong',
+    tag: 'Gut Detox & Easy Sprouting',
+    description: 'Ayurvedic gold standard pulse with 24g protein, vitexin bioflavonoids, and rapid 24-hr sproutability',
+    image: '/pulses/images/whole-green-moong.webp',
+    tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
+  },
+  {
+    id: 'horse-gram',
+    name: 'Horse Gram (Kulthi)',
+    tag: 'Iron & Lipid Metabolism',
+    description: 'Ancient drought-hardy pulse providing 8.4mg iron, kidney stone reduction, and metabolic fat oxidation',
+    image: '/pulses/images/horse-gram.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
-    id: 'rajma',
-    name: 'Red Kidney Beans (Rajma)',
-    tag: 'Highest Dietary Fiber',
-    description: 'Hearty legumes containing an extraordinary 24.9g fiber and 23.6g protein per 100g for lasting fullness',
-    image: 'https://images.unsplash.com/photo-1551462147-37885acc36f1?auto=format&fit=crop&w=300&q=80',
-    tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
+    id: 'black-beans',
+    name: 'Black Turtle Beans',
+    tag: 'Anthocyanins & Colon Butyrate',
+    description: 'Latin American super-bean loaded with berry-level anthocyanins and resistant starch that feeds colon butyrate bacteria',
+    image: '/pulses/images/black-beans.webp',
+    tagBg: 'bg-slate-200/60 text-slate-800 dark:bg-slate-800/80 dark:text-slate-200',
   },
   {
-    id: 'soybeans',
-    name: 'Whole Soybeans',
-    tag: 'Complete Amino Acids',
-    description: 'Protein powerhouse with over 36.5g complete protein per 100g and essential isoflavones for cardiovascular health',
-    image: 'https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=300&q=80',
-    tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
+    id: 'kashmiri-rajma',
+    name: 'Kashmiri Chitra Rajma',
+    tag: 'Melt-In-Mouth Mountain Bean',
+    description: 'Himalayan speckled kidney bean with ultra-thin tender skins, 24.5g dietary fiber, and luxurious buttery melt',
+    image: '/pulses/images/kashmiri-rajma.webp',
+    tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },
 ];
 
@@ -55,7 +63,7 @@ export default function PulsesListingPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(false);
 
   // Initial Flipkart / Amazon style skeleton ghost loading
   useEffect(() => {
@@ -123,13 +131,17 @@ export default function PulsesListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
-  const { visibleCount, sentinelRef, hasMore, resetCount } = useInfiniteScroll(
+  const { visibleCount, sentinelRef, isLoadingMore,
+    hasMore, resetCount } = useInfiniteScroll(
     sortedAndFilteredItems.length,
     {
-      initialCount: 8,
+      initialCount: 24,
       batchSize: 8,
     }
   );
@@ -139,7 +151,7 @@ export default function PulsesListingPage() {
   }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -147,12 +159,12 @@ export default function PulsesListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Pulses, Dals & Legumes' }]} />
 
         <FoodListingBanner
           categoryTitle="Pulses, Dals & Legumes"
-          categoryDescription="Verified nutrition, plant protein concentrations, prebiotic fiber values and cooking tips for toor, moong, masoor, chana dal, rajma and chickpeas."
+          categoryDescription="Verified nutrition, plant protein concentrations, prebiotic fiber values and cooking guides for 30 whole grams, split dals, heritage lentils, and Mediterranean beans."
           itemCountText={`${PULSES_LIST.length} Dals & Legumes Available`}
         />
 
@@ -221,6 +233,7 @@ export default function PulsesListingPage() {
             <InfiniteScrollSentinel
               sentinelRef={sentinelRef}
               hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
               totalItems={sortedAndFilteredItems.length}
               viewMode={viewMode}
               itemTypeLabel="dals & legumes"

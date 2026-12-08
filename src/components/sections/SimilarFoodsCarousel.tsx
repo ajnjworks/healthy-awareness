@@ -104,26 +104,26 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
           <div
             key={item.id}
             onClick={() => router.push(getFoodUrl(item.id))}
-            className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-300 w-full cursor-pointer text-center space-y-2"
+            className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-lg hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-1 transition-all duration-300 w-full cursor-pointer text-center space-y-2"
           >
-            <div className="relative w-full aspect-square rounded-2xl overflow-hidden bg-slate-50 dark:bg-slate-800">
+            <div className="relative w-full aspect-square rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700/60 p-2 flex items-center justify-center">
               <img
                 src={item.image}
                 alt={item.name}
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=300&q=80';
+                  (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
                 }}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-105 transition-transform duration-500"
               />
             </div>
 
             <div className="space-y-0.5">
-              <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 transition-colors truncate">
+              <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 transition-colors line-clamp-2 min-h-[2rem] leading-snug">
                 {item.name}
               </h4>
               <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-slate-600 dark:text-slate-300">
                 <Star className="w-3 h-3 text-amber-400 fill-amber-400" />
-                <span>{item.rating.toFixed(1)}</span>
+                <span>{(item.rating ?? 4.8).toFixed(1)}</span>
               </div>
             </div>
           </div>

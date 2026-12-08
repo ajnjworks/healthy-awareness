@@ -3,22 +3,32 @@
     {
       "id": "all",
       "name": "All Milk & Dairy",
-      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80"
+      "image": "/dairy/images/whole-milk.webp"
     },
     {
       "id": "Fresh Milk",
       "name": "Fresh Milk",
-      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80"
+      "image": "/dairy/images/whole-milk.webp"
     },
     {
       "id": "Cultured & Probiotic",
       "name": "Cultured & Probiotic",
-      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80"
+      "image": "/dairy/images/plain-curd.webp"
     },
     {
       "id": "Artisan Cheeses & Paneer",
       "name": "Artisan Cheeses & Paneer",
-      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=500&q=80"
+      "image": "/dairy/images/paneer.webp"
+    },
+    {
+      "id": "Traditional Creams & Butters",
+      "name": "Traditional Creams & Butters",
+      "image": "/dairy/images/white-butter.webp"
+    },
+    {
+      "id": "Milk Solids & Whey",
+      "name": "Milk Solids & Whey",
+      "image": "/dairy/images/khoya.webp"
     }
   ],
   "dairyList": [
@@ -28,7 +38,7 @@
       "subtitle": "Milk containing its naturally occurring milk fat.",
       "category": "Fresh Milk",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/whole-milk.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -57,7 +67,9 @@
       "tags": [
         "Milk & Dairy",
         "Fresh Milk"
-      ]
+      ],
+      "calories_kcal": 61,
+      "calories": 61
     },
     {
       "id": "low-fat-milk",
@@ -65,7 +77,7 @@
       "subtitle": "Milk with some milk fat removed.",
       "category": "Fresh Milk",
       "score": 9.5,
-      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/low-fat-milk.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -94,7 +106,9 @@
       "tags": [
         "Milk & Dairy",
         "Fresh Milk"
-      ]
+      ],
+      "calories_kcal": 50,
+      "calories": 50
     },
     {
       "id": "plain-curd",
@@ -102,7 +116,7 @@
       "subtitle": "Fermented milk product made using cultures.",
       "category": "Cultured & Probiotic",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/plain-curd.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -131,7 +145,9 @@
       "tags": [
         "Milk & Dairy",
         "Cultured & Probiotic"
-      ]
+      ],
+      "calories_kcal": 61,
+      "calories": 61
     },
     {
       "id": "buttermilk",
@@ -139,7 +155,7 @@
       "subtitle": "A diluted fermented dairy drink commonly consumed in India.",
       "category": "Cultured & Probiotic",
       "score": 8.9,
-      "image": "https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/buttermilk.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -168,7 +184,9 @@
       "tags": [
         "Milk & Dairy",
         "Cultured & Probiotic"
-      ]
+      ],
+      "calories_kcal": 40,
+      "calories": 40
     },
     {
       "id": "paneer",
@@ -176,7 +194,7 @@
       "subtitle": "Fresh acid-set cheese widely used in Indian cooking.",
       "category": "Artisan Cheeses & Paneer",
       "score": 9.7,
-      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/paneer.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -205,7 +223,9 @@
       "tags": [
         "Milk & Dairy",
         "Artisan Cheeses & Paneer"
-      ]
+      ],
+      "calories_kcal": 265,
+      "calories": 265
     },
     {
       "id": "cottage-cheese",
@@ -213,7 +233,7 @@
       "subtitle": "Fresh cheese made from milk curds.",
       "category": "Artisan Cheeses & Paneer",
       "score": 9.1,
-      "image": "https://images.unsplash.com/photo-1559561853-08451507cbe7?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/cottage-cheese.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -242,7 +262,9 @@
       "tags": [
         "Milk & Dairy",
         "Artisan Cheeses & Paneer"
-      ]
+      ],
+      "calories_kcal": 98,
+      "calories": 98
     },
     {
       "id": "cheddar-cheese",
@@ -250,7 +272,7 @@
       "subtitle": "Firm aged cheese with concentrated milk nutrients.",
       "category": "Artisan Cheeses & Paneer",
       "score": 9.1,
-      "image": "https://images.unsplash.com/photo-1618060932014-4deda4932554?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/cheddar-cheese.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -279,7 +301,9 @@
       "tags": [
         "Milk & Dairy",
         "Artisan Cheeses & Paneer"
-      ]
+      ],
+      "calories_kcal": 403,
+      "calories": 403
     },
     {
       "id": "plain-greek-yogurt",
@@ -287,7 +311,7 @@
       "subtitle": "Thick strained yogurt with concentrated protein.",
       "category": "Cultured & Probiotic",
       "score": 9.3,
-      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80",
+      "image": "/dairy/images/plain-greek-yogurt.webp",
       "badge": "Calcium & Protein",
       "badgeType": "popular",
       "benefits": [
@@ -316,7 +340,957 @@
       "tags": [
         "Milk & Dairy",
         "Cultured & Probiotic"
-      ]
+      ],
+      "calories_kcal": 59,
+      "calories": 59
+    },
+    {
+      "id": "a2-milk",
+      "name": "A2 Desi Cow Milk",
+      "subtitle": "Indigenous Indian hump-backed cow milk containing exclusively A2 beta-casein for anti-inflammatory gut comfort.",
+      "category": "Fresh Milk",
+      "score": 9.5,
+      "image": "/dairy/images/a2-milk.webp",
+      "badge": "Pure A2 Beta-Casein",
+      "badgeType": "top-rated",
+      "benefits": [
+        "bone",
+        "gut",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "65 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.4g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "3.6g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Fresh Milk"
+      ],
+      "calories_kcal": 65,
+      "calories": 65
+    },
+    {
+      "id": "buffalo-milk",
+      "name": "Buffalo Milk",
+      "subtitle": "Rich, luscious whole milk containing 7% butterfat, higher calcium and magnesium than standard bovine milk.",
+      "category": "Fresh Milk",
+      "score": 9.3,
+      "image": "/dairy/images/buffalo-milk.webp",
+      "badge": "High Calcium & Solids",
+      "badgeType": "essential",
+      "benefits": [
+        "bone",
+        "muscle",
+        "sleep"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "97 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.8g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "6.9g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Fresh Milk"
+      ],
+      "calories_kcal": 97,
+      "calories": 97
+    },
+    {
+      "id": "goat-milk",
+      "name": "Goat Milk",
+      "subtitle": "Naturally homogenized milk with small fat globules and high medium-chain triglycerides (MCTs).",
+      "category": "Fresh Milk",
+      "score": 9.2,
+      "image": "/dairy/images/goat-milk.webp",
+      "badge": "Easy-Digesting A2",
+      "badgeType": "popular",
+      "benefits": [
+        "gut",
+        "immunity",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "69 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.6g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "4.1g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Fresh Milk"
+      ],
+      "calories_kcal": 69,
+      "calories": 69
+    },
+    {
+      "id": "camel-milk",
+      "name": "Camel Milk",
+      "subtitle": "Desert superfood milk packed with natural lactoferrin, protective immunoglobulins and insulin-like peptides.",
+      "category": "Fresh Milk",
+      "score": 9.6,
+      "image": "/dairy/images/camel-milk.webp",
+      "badge": "Immunoglobulins & Lactoferrin",
+      "badgeType": "top-rated",
+      "benefits": [
+        "immunity",
+        "blood",
+        "gut"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "54 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.1g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "2.9g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Fresh Milk"
+      ],
+      "calories_kcal": 54,
+      "calories": 54
+    },
+    {
+      "id": "sheep-milk",
+      "name": "Sheep Milk (Ewe Milk)",
+      "subtitle": "Dense, concentrated milk boasting nearly double the protein, zinc, and calcium of cow milk.",
+      "category": "Fresh Milk",
+      "score": 9.4,
+      "image": "/dairy/images/sheep-milk.webp",
+      "badge": "Double Protein & Minerals",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "bone",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "108 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "6.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "7.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Fresh Milk"
+      ],
+      "calories_kcal": 108,
+      "calories": 108
+    },
+    {
+      "id": "skim-milk",
+      "name": "Skimmed Milk (Fat-Free)",
+      "subtitle": "Ultra-low-calorie fresh milk delivering pure bioavailable casein protein and calcium without dietary fat.",
+      "category": "Fresh Milk",
+      "score": 8.8,
+      "image": "/dairy/images/skim-milk.webp",
+      "badge": "Zero-Fat Calcium Hub",
+      "badgeType": "popular",
+      "benefits": [
+        "weight",
+        "bone",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "35 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.4g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "0.1g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Fresh Milk"
+      ],
+      "calories_kcal": 35,
+      "calories": 35
+    },
+    {
+      "id": "kefir",
+      "name": "Milk Kefir",
+      "subtitle": "Effervescent probiotic powerhouse cultured with symbiotic grains, delivering 50+ beneficial microbial strains.",
+      "category": "Cultured & Probiotic",
+      "score": 9.8,
+      "image": "/dairy/images/kefir.webp",
+      "badge": "50+ Probiotic Strains",
+      "badgeType": "top-rated",
+      "benefits": [
+        "gut",
+        "immunity",
+        "brain"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "64 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.5g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "3.5g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Cultured & Probiotic"
+      ],
+      "calories_kcal": 64,
+      "calories": 64
+    },
+    {
+      "id": "hung-curd",
+      "name": "Hung Curd (Chakka / Labneh)",
+      "subtitle": "Thick, velvety curd concentrated by gravity-draining whey, tripling the protein density of regular yogurt.",
+      "category": "Cultured & Probiotic",
+      "score": 9.4,
+      "image": "/dairy/images/hung-curd.webp",
+      "badge": "Concentrated Whey-Strained",
+      "badgeType": "essential",
+      "benefits": [
+        "muscle",
+        "gut",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "130 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "10.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "8.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Cultured & Probiotic"
+      ],
+      "calories_kcal": 130,
+      "calories": 130
+    },
+    {
+      "id": "skyr",
+      "name": "Skyr (Icelandic Strained Dairy)",
+      "subtitle": "Ancient Nordic strained dairy offering an ultra-thick, velvety consistency with near-zero fat and supreme protein.",
+      "category": "Cultured & Probiotic",
+      "score": 9.6,
+      "image": "/dairy/images/skyr.webp",
+      "badge": "11g Lean Protein / 100g",
+      "badgeType": "top-rated",
+      "benefits": [
+        "muscle",
+        "weight",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "65 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "11.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "0.2g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Cultured & Probiotic"
+      ],
+      "calories_kcal": 65,
+      "calories": 65
+    },
+    {
+      "id": "sour-cream",
+      "name": "Sour Cream (Crème Fraîche)",
+      "subtitle": "Velvety cultured heavy cream fermented with lactic acid bacteria for a rich, tangy culinary finish.",
+      "category": "Cultured & Probiotic",
+      "score": 9.0,
+      "image": "/dairy/images/sour-cream.webp",
+      "badge": "Lactic Acid Silkiness",
+      "badgeType": "popular",
+      "benefits": [
+        "gut",
+        "energy",
+        "flavor"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "193 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "2.4g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "19.4g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Cultured & Probiotic"
+      ],
+      "calories_kcal": 193,
+      "calories": 193
+    },
+    {
+      "id": "lassi",
+      "name": "Traditional Lassi",
+      "subtitle": "Hand-churned cultured dahi drink whisked with water, rock salt, and roasted cumin for cooling summer digestion.",
+      "category": "Cultured & Probiotic",
+      "score": 9.1,
+      "image": "/dairy/images/lassi.webp",
+      "badge": "Ayurvedic Digestive Tonic",
+      "badgeType": "popular",
+      "benefits": [
+        "gut",
+        "hydration",
+        "digestion"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "75 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.2g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "3.5g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Cultured & Probiotic"
+      ],
+      "calories_kcal": 75,
+      "calories": 75
+    },
+    {
+      "id": "white-butter",
+      "name": "Cultured White Butter (Makhan)",
+      "subtitle": "Freshly churned cultured dahi butter; unsalted, unbleached, rich in natural lecithin and fat-soluble vitamins.",
+      "category": "Traditional Creams & Butters",
+      "score": 9.4,
+      "image": "/dairy/images/white-butter.webp",
+      "badge": "Unsalted Fresh Lecithin",
+      "badgeType": "top-rated",
+      "benefits": [
+        "brain",
+        "energy",
+        "joint"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "717 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "0.8g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "81.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Traditional Creams & Butters"
+      ],
+      "calories_kcal": 717,
+      "calories": 717
+    },
+    {
+      "id": "malai",
+      "name": "Fresh Heavy Cream (Malai)",
+      "subtitle": "Thick, golden milk fat layer skimmed from boiled whole milk, supplying rich natural energy and culinary decadence.",
+      "category": "Traditional Creams & Butters",
+      "score": 9.1,
+      "image": "/dairy/images/malai.webp",
+      "badge": "Pure Dairy Lipid Energy",
+      "badgeType": "popular",
+      "benefits": [
+        "energy",
+        "skin",
+        "flavor"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "345 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "2.1g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "37.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Traditional Creams & Butters"
+      ],
+      "calories_kcal": 345,
+      "calories": 345
+    },
+    {
+      "id": "butter",
+      "name": "Table Butter (Salted)",
+      "subtitle": "Classic creamery butter churned from fresh cream with a pinch of salt for baking, spreading, and pan-roasting.",
+      "category": "Traditional Creams & Butters",
+      "score": 8.9,
+      "image": "/dairy/images/butter.webp",
+      "badge": "Classic Culinary Spread",
+      "badgeType": "popular",
+      "benefits": [
+        "energy",
+        "flavor",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "717 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "0.9g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "81.1g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Traditional Creams & Butters"
+      ],
+      "calories_kcal": 717,
+      "calories": 717
+    },
+    {
+      "id": "mozzarella",
+      "name": "Fresh Mozzarella",
+      "subtitle": "Delicate, porcelain-white Italian pulled-curd cheese with a juicy, milky core, lower sodium, and rich calcium.",
+      "category": "Artisan Cheeses & Paneer",
+      "score": 9.5,
+      "image": "/dairy/images/mozzarella.webp",
+      "badge": "Fresh Pulled Curd",
+      "badgeType": "top-rated",
+      "benefits": [
+        "muscle",
+        "bone",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "280 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "22.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "19.5g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Artisan Cheeses & Paneer"
+      ],
+      "calories_kcal": 280,
+      "calories": 280
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan Cheese (Parmigiano-Reggiano)",
+      "subtitle": "The undisputed King of Cheeses; aged 24+ months, lactose-free, bursting with crunchy calcium crystals and 38g protein.",
+      "category": "Artisan Cheeses & Paneer",
+      "score": 9.8,
+      "image": "/dairy/images/parmesan.webp",
+      "badge": "Naturally Lactose-Free Umami",
+      "badgeType": "top-rated",
+      "benefits": [
+        "bone",
+        "muscle",
+        "gut"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "431 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "38.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "29.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Artisan Cheeses & Paneer"
+      ],
+      "calories_kcal": 431,
+      "calories": 431
+    },
+    {
+      "id": "feta",
+      "name": "Feta Cheese",
+      "subtitle": "Tangy, crumbly Greek cheese aged in sea-salt brine, rich in conjugated linoleic acid (CLA) and B-vitamins.",
+      "category": "Artisan Cheeses & Paneer",
+      "score": 9.3,
+      "image": "/dairy/images/feta.webp",
+      "badge": "Brined Sheep & Goat Milk",
+      "badgeType": "popular",
+      "benefits": [
+        "bone",
+        "gut",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "264 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "14.2g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "21.3g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Artisan Cheeses & Paneer"
+      ],
+      "calories_kcal": 264,
+      "calories": 264
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta Cheese",
+      "subtitle": "Delicate, snowy-white sweet curd prepared by re-cooking whey, packing light, highly digestible whey proteins.",
+      "category": "Artisan Cheeses & Paneer",
+      "score": 9.4,
+      "image": "/dairy/images/ricotta.webp",
+      "badge": "Fast-Absorbing Whey Protein",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "weight",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "150 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "11.3g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "10.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Artisan Cheeses & Paneer"
+      ],
+      "calories_kcal": 150,
+      "calories": 150
+    },
+    {
+      "id": "gouda",
+      "name": "Gouda Cheese",
+      "subtitle": "Beloved semi-hard Dutch cheese with a sweet, nutty caramel profile; one of nature's highest sources of Vitamin K2.",
+      "category": "Artisan Cheeses & Paneer",
+      "score": 9.5,
+      "image": "/dairy/images/gouda.webp",
+      "badge": "Vitamin K2 Super-Source",
+      "badgeType": "top-rated",
+      "benefits": [
+        "bone",
+        "heart",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "356 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "25.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "27.4g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Artisan Cheeses & Paneer"
+      ],
+      "calories_kcal": 356,
+      "calories": 356
+    },
+    {
+      "id": "swiss-cheese",
+      "name": "Swiss Cheese (Emmental)",
+      "subtitle": "Famous holey Alpine cheese made with propionic bacteria; naturally low in sodium, lactose-free, and rich in calcium.",
+      "category": "Artisan Cheeses & Paneer",
+      "score": 9.4,
+      "image": "/dairy/images/swiss-cheese.webp",
+      "badge": "Low-Sodium & Lactose-Free",
+      "badgeType": "popular",
+      "benefits": [
+        "bone",
+        "heart",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "380 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "27.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "28.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Artisan Cheeses & Paneer"
+      ],
+      "calories_kcal": 380,
+      "calories": 380
+    },
+    {
+      "id": "khoya",
+      "name": "Khoya / Mawa (Dried Milk Solids)",
+      "subtitle": "Whole milk slow-reduced in an iron kadai until condensed into a rich, fudge-like caramelized solid block.",
+      "category": "Milk Solids & Whey",
+      "score": 9.2,
+      "image": "/dairy/images/khoya.webp",
+      "badge": "Slow-Reduced Caramelized Solids",
+      "badgeType": "essential",
+      "benefits": [
+        "energy",
+        "bone",
+        "muscle"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "380 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "15.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "25.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Milk Solids & Whey"
+      ],
+      "calories_kcal": 380,
+      "calories": 380
+    },
+    {
+      "id": "chenna",
+      "name": "Chenna (Soft Cow Milk Curd)",
+      "subtitle": "Soft, unpressed fresh curd made by lemon-coagulating cow milk; exceptionally tender, light, and easy to digest.",
+      "category": "Milk Solids & Whey",
+      "score": 9.5,
+      "image": "/dairy/images/chenna.webp",
+      "badge": "Gentle Digestion Protein",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "gut",
+        "bone"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "175 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "18.0g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "10.0g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Milk Solids & Whey"
+      ],
+      "calories_kcal": 175,
+      "calories": 175
+    },
+    {
+      "id": "whey",
+      "name": "Fresh Liquid Whey",
+      "subtitle": "The nutrient-dense liquid gold separated during paneer making; rich in electrolytes, branched-chain amino acids and minerals.",
+      "category": "Milk Solids & Whey",
+      "score": 9.6,
+      "image": "/dairy/images/whey.webp",
+      "badge": "Alpha-Lactalbumin Matrix",
+      "badgeType": "top-rated",
+      "benefits": [
+        "muscle",
+        "immunity",
+        "gut"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "27 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "0.9g"
+        },
+        {
+          "label": "Calcium",
+          "value": "Bioavailable"
+        },
+        {
+          "label": "Fat",
+          "value": "0.3g"
+        }
+      ],
+      "tags": [
+        "Milk & Dairy",
+        "Milk Solids & Whey"
+      ],
+      "calories_kcal": 27,
+      "calories": 27
+    },
+    {
+      "id": "colostrum-milk",
+      "name": "Colostrum Milk (Seem Paal / Ginnu / Beestings)",
+      "score": 9.8,
+      "subtitle": "Nature’s first immunity elixir packed with bioactive immunoglobulins (IgG), lactoferrin & peptides that repair the gut wall",
+      "category": "specialty-dairy",
+      "botanicalName": "Bos indicus (First Postpartum Milk)",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 130 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 14.8g",
+          "icon": "Flame"
+        },
+        {
+          "label": "Immunoglobulins (IgG)",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "image": "/dairy/images/colostrum-milk.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Gut Barrier Repair"
+        },
+        {
+          "id": "energy",
+          "name": "Cellular Regeneration"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g whole fresh colostrum",
+        "calories_kcal": 130,
+        "carbohydrates_g": 3.5,
+        "fiber_g": 0.0,
+        "protein_g": 14.8,
+        "fat_g": 6.2,
+        "sugars_g": 3.4,
+        "potassium_mg": 195,
+        "vitaminC_mg": 1.2
+      },
+      "calories_kcal": 130,
+      "calories": 130
     }
   ]
 }

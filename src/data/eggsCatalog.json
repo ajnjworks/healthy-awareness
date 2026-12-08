@@ -33,8 +33,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/chicken-egg.webp",
-        "hero": "/images/chicken-egg-hero.webp"
+        "thumbnail": "/eggs/images/chicken-egg.webp",
+        "hero": "/eggs/images/chicken-egg.webp"
       },
       "seo": {
         "title": null,
@@ -42,7 +42,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/chicken-egg.webp"
     },
     {
       "id": "chicken_egg_white",
@@ -64,8 +65,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/chicken-egg-white.webp",
-        "hero": "/images/chicken-egg-white-hero.webp"
+        "thumbnail": "/eggs/images/chicken-egg-white.webp",
+        "hero": "/eggs/images/chicken-egg-white.webp"
       },
       "seo": {
         "title": null,
@@ -73,7 +74,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/chicken-egg-white.webp"
     },
     {
       "id": "chicken_egg_yolk",
@@ -95,8 +97,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/chicken-egg-yolk.webp",
-        "hero": "/images/chicken-egg-yolk-hero.webp"
+        "thumbnail": "/eggs/images/chicken-egg-yolk.webp",
+        "hero": "/eggs/images/chicken-egg-yolk.webp"
       },
       "seo": {
         "title": null,
@@ -104,7 +106,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/chicken-egg-yolk.webp"
     },
     {
       "id": "duck_egg",
@@ -126,8 +129,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/duck-egg.webp",
-        "hero": "/images/duck-egg-hero.webp"
+        "thumbnail": "/eggs/images/duck-egg.webp",
+        "hero": "/eggs/images/duck-egg.webp"
       },
       "seo": {
         "title": null,
@@ -135,7 +138,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/duck-egg.webp"
     },
     {
       "id": "quail_egg",
@@ -157,8 +161,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/quail-egg.webp",
-        "hero": "/images/quail-egg-hero.webp"
+        "thumbnail": "/eggs/images/quail-egg.webp",
+        "hero": "/eggs/images/quail-egg.webp"
       },
       "seo": {
         "title": null,
@@ -166,7 +170,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/quail-egg.webp"
     },
     {
       "id": "goose_egg",
@@ -188,8 +193,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/goose-egg.webp",
-        "hero": "/images/goose-egg-hero.webp"
+        "thumbnail": "/eggs/images/goose-egg.webp",
+        "hero": "/eggs/images/goose-egg.webp"
       },
       "seo": {
         "title": null,
@@ -197,7 +202,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/goose-egg.webp"
     },
     {
       "id": "turkey_egg",
@@ -219,8 +225,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/turkey-egg.webp",
-        "hero": "/images/turkey-egg-hero.webp"
+        "thumbnail": "/eggs/images/turkey-egg.webp",
+        "hero": "/eggs/images/turkey-egg.webp"
       },
       "seo": {
         "title": null,
@@ -228,7 +234,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/turkey-egg.webp"
     },
     {
       "id": "pigeon_egg",
@@ -250,8 +257,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/pigeon-egg.webp",
-        "hero": "/images/pigeon-egg-hero.webp"
+        "thumbnail": "/eggs/images/pigeon-egg.webp",
+        "hero": "/eggs/images/pigeon-egg.webp"
       },
       "seo": {
         "title": null,
@@ -259,7 +266,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/pigeon-egg.webp"
     },
     {
       "id": "country_chicken_egg",
@@ -281,8 +289,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/country-chicken-egg.webp",
-        "hero": "/images/country-chicken-egg-hero.webp"
+        "thumbnail": "/eggs/images/country-chicken-egg.webp",
+        "hero": "/eggs/images/country-chicken-egg.webp"
       },
       "seo": {
         "title": null,
@@ -290,7 +298,8 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/country-chicken-egg.webp"
     },
     {
       "id": "desi_chicken_egg",
@@ -312,8 +321,8 @@
         "potassium_mg": null
       },
       "images": {
-        "thumbnail": "/images/desi-chicken-egg.webp",
-        "hero": "/images/desi-chicken-egg-hero.webp"
+        "thumbnail": "/eggs/images/desi-chicken-egg.webp",
+        "hero": "/eggs/images/desi-chicken-egg.webp"
       },
       "seo": {
         "title": null,
@@ -321,7 +330,775 @@
         "keywords": null
       },
       "sources": [],
-      "published": true
+      "published": true,
+      "image": "/eggs/images/desi-chicken-egg.webp"
+    },
+    {
+      "id": "kadaknath-egg",
+      "name": "Kadaknath Chicken Egg",
+      "slug": "kadaknath-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Kadaknath)",
+      "commonNames": [
+        "Black Chicken Egg",
+        "Kali Masi Egg"
+      ],
+      "description": "Kadaknath Chicken Eggs are laid by the celebrated Indian indigenous black-flesh breed. Featuring a delicate cream-colored shell, they deliver dense, nutritious yolks with significantly lower cholesterol and higher concentrations of protein, iron, and nicotinic acid than commercial broiler eggs.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 138,
+        "carbohydrates_g": 0.8,
+        "fiber_g": 0.0,
+        "protein_g": 13.8,
+        "fat_g": 8.8,
+        "sugars_g": 0.4,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 140
+      },
+      "images": {
+        "thumbnail": "/eggs/images/kadaknath-egg.webp",
+        "hero": "/eggs/images/kadaknath-egg.webp"
+      },
+      "seo": {
+        "title": "Kadaknath Chicken Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Kadaknath Chicken Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/kadaknath-egg.webp"
+    },
+    {
+      "id": "guinea-fowl-egg",
+      "name": "Guinea Fowl Egg",
+      "slug": "guinea-fowl-egg",
+      "category": "Eggs",
+      "botanicalName": "Numida meleagris",
+      "commonNames": [
+        "Teetar Egg",
+        "Pintade Egg"
+      ],
+      "description": "Guinea Fowl Eggs are distinctive small, pointed eggs with remarkably thick, speckled shells evolved to protect against ground predators. Their yolk-to-white ratio is much higher than chicken eggs, providing intense golden richness, fat-soluble vitamins, and lutein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 158,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0.0,
+        "protein_g": 13.0,
+        "fat_g": 11.2,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 130
+      },
+      "images": {
+        "thumbnail": "/eggs/images/guinea-fowl-egg.webp",
+        "hero": "/eggs/images/guinea-fowl-egg.webp"
+      },
+      "seo": {
+        "title": "Guinea Fowl Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Guinea Fowl Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/guinea-fowl-egg.webp"
+    },
+    {
+      "id": "ostrich-egg",
+      "name": "Ostrich Egg",
+      "slug": "ostrich-egg",
+      "category": "Eggs",
+      "botanicalName": "Struthio camelus",
+      "commonNames": [
+        "Giant Ostrich Egg"
+      ],
+      "description": "Ostrich Eggs are the largest single-celled food source on Earth, weighing up to 1.5 kg inside a heavy porcelain-like ivory shell. A single egg feeds an entire family gathering, producing light, extraordinarily fluffy scrambles naturally rich in magnesium, iron, and complete protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 140,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0.0,
+        "protein_g": 12.2,
+        "fat_g": 9.5,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 150
+      },
+      "images": {
+        "thumbnail": "/eggs/images/ostrich-egg.webp",
+        "hero": "/eggs/images/ostrich-egg.webp"
+      },
+      "seo": {
+        "title": "Ostrich Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Ostrich Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/ostrich-egg.webp"
+    },
+    {
+      "id": "emu-egg",
+      "name": "Emu Egg",
+      "slug": "emu-egg",
+      "category": "Eggs",
+      "botanicalName": "Dromaius novaehollandiae",
+      "commonNames": [
+        "Emerald Emu Egg",
+        "Australian Emu Egg"
+      ],
+      "description": "Emu Eggs are renowned for their mesmerizing, heavily textured deep-emerald to midnight-teal shells. Inside lies an enormous, silky yolk composing nearly 45% of the total volume, delivering an opulent, custard-like texture rich in selenium, oleic acid, and neurological choline.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 150,
+        "carbohydrates_g": 0.8,
+        "fiber_g": 0.0,
+        "protein_g": 13.2,
+        "fat_g": 10.5,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 160
+      },
+      "images": {
+        "thumbnail": "/eggs/images/emu-egg.webp",
+        "hero": "/eggs/images/emu-egg.webp"
+      },
+      "seo": {
+        "title": "Emu Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Emu Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/emu-egg.webp"
+    },
+    {
+      "id": "pheasant-egg",
+      "name": "Pheasant Egg",
+      "slug": "pheasant-egg",
+      "category": "Eggs",
+      "botanicalName": "Phasianus colchicus",
+      "commonNames": [
+        "Wild Pheasant Egg",
+        "Game Pheasant Egg"
+      ],
+      "description": "Pheasant Eggs feature smooth, unblemished shells in shades of soft olive-green, khaki, and brown. About half the size of chicken eggs, their generous yolk creates velvety soft-boils, gourmet salads, and delicate canapés loaded with carotenoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 152,
+        "carbohydrates_g": 0.6,
+        "fiber_g": 0.0,
+        "protein_g": 13.1,
+        "fat_g": 10.8,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 135
+      },
+      "images": {
+        "thumbnail": "/eggs/images/pheasant-egg.webp",
+        "hero": "/eggs/images/pheasant-egg.webp"
+      },
+      "seo": {
+        "title": "Pheasant Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Pheasant Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/pheasant-egg.webp"
+    },
+    {
+      "id": "bantam-egg",
+      "name": "Bantam Egg",
+      "slug": "bantam-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Bantam)",
+      "commonNames": [
+        "Miniature Hen Egg",
+        "Bantam Chicken Egg"
+      ],
+      "description": "Bantam Eggs are laid by miniature heritage hen breeds. Although only two-thirds the size of standard eggs, their large golden yolks supply a concentrated punch of choline, lutein, and healthy lipids, making them a baker's secret for rich custards and golden cakes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 148,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0.0,
+        "protein_g": 12.8,
+        "fat_g": 10.2,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 138
+      },
+      "images": {
+        "thumbnail": "/eggs/images/bantam-egg.webp",
+        "hero": "/eggs/images/bantam-egg.webp"
+      },
+      "seo": {
+        "title": "Bantam Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Bantam Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/bantam-egg.webp"
+    },
+    {
+      "id": "omega3-egg",
+      "name": "Omega-3 Enriched Egg",
+      "slug": "omega3-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus",
+      "commonNames": [
+        "Flax-Fed Egg",
+        "DHA-Fortified Egg"
+      ],
+      "description": "Omega-3 Enriched Eggs are laid by hens nurtured on specialized diets incorporating marine algae and golden flaxseed. The resulting yolks naturally integrate long-chain EPA, DHA, and ALA fatty acids alongside Vitamin E, supporting cardiovascular elasticity and cognitive sharpness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 143,
+        "carbohydrates_g": 0.6,
+        "fiber_g": 0.0,
+        "protein_g": 12.6,
+        "fat_g": 9.8,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 142
+      },
+      "images": {
+        "thumbnail": "/eggs/images/omega3-egg.webp",
+        "hero": "/eggs/images/omega3-egg.webp"
+      },
+      "seo": {
+        "title": "Omega-3 Enriched Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Omega-3 Enriched Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/omega3-egg.webp"
+    },
+    {
+      "id": "pasture-raised-egg",
+      "name": "Pasture-Raised Organic Egg",
+      "slug": "pasture-raised-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus",
+      "commonNames": [
+        "Foraged Egg",
+        "Sunlit Pasture Egg",
+        "Golden Yolk Egg"
+      ],
+      "description": "Pasture-Raised Organic Eggs are the pinnacle of ethical poultry farming. Hens enjoy year-round outdoor freedom, foraging for seeds, grasses, and insects under direct sunshine. The results are vibrant sunset-orange yolks packing 3 to 4 times more natural Vitamin D and eye-protecting lutein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 145,
+        "carbohydrates_g": 0.5,
+        "fiber_g": 0.0,
+        "protein_g": 13.0,
+        "fat_g": 9.9,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 145
+      },
+      "images": {
+        "thumbnail": "/eggs/images/pasture-raised-egg.webp",
+        "hero": "/eggs/images/pasture-raised-egg.webp"
+      },
+      "seo": {
+        "title": "Pasture-Raised Organic Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Pasture-Raised Organic Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/pasture-raised-egg.webp"
+    },
+    {
+      "id": "free-range-brown-egg",
+      "name": "Free-Range Brown Egg",
+      "slug": "free-range-brown-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus",
+      "commonNames": [
+        "Farmstead Brown Egg",
+        "Country Brown Egg"
+      ],
+      "description": "Free-Range Brown Eggs come from heritage red and brown hen varieties allowed to roam outdoor runs and pastures. With sturdy, thick shells and firm whites, they are the trusted global standard for morning omelettes, poaching, and daily protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 143,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0.0,
+        "protein_g": 12.6,
+        "fat_g": 9.5,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 138
+      },
+      "images": {
+        "thumbnail": "/eggs/images/free-range-brown-egg.webp",
+        "hero": "/eggs/images/free-range-brown-egg.webp"
+      },
+      "seo": {
+        "title": "Free-Range Brown Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Free-Range Brown Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/free-range-brown-egg.webp"
+    },
+    {
+      "id": "liquid-egg-white",
+      "name": "Pasteurized Liquid Egg Whites",
+      "slug": "liquid-egg-white",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Albumen)",
+      "commonNames": [
+        "Liquid Albumen",
+        "Carton Egg Whites",
+        "Pure Protein Whites"
+      ],
+      "description": "Pasteurized Liquid Egg Whites provide 100% pure egg albumen with zero yolk fat or dietary cholesterol. Gently pasteurized to eliminate pathogens while preserving full protein bioavailability, it is the athletic world's undisputed favorite for rapid lean muscle recovery.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 52,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0.0,
+        "protein_g": 11.0,
+        "fat_g": 0.2,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 163
+      },
+      "images": {
+        "thumbnail": "/eggs/images/liquid-egg-white.webp",
+        "hero": "/eggs/images/liquid-egg-white.webp"
+      },
+      "seo": {
+        "title": "Pasteurized Liquid Egg Whites Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Pasteurized Liquid Egg Whites.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/liquid-egg-white.webp"
+    },
+    {
+      "id": "egg-powder",
+      "name": "Whole Egg Powder",
+      "slug": "egg-powder",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Dehydrated)",
+      "commonNames": [
+        "Dried Whole Egg",
+        "Powdered Egg",
+        "Dehydrated Egg"
+      ],
+      "description": "Whole Egg Powder is crafted by pasteurizing and spray-drying fresh whole eggs into a fine, shelf-stable golden powder. Rehydrating instantly with water, it retains virtually all natural choline, protein, and lipid nutrition, making it indispensable for camping, expeditions, and baking.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 592,
+        "carbohydrates_g": 2.4,
+        "fiber_g": 0.0,
+        "protein_g": 48.0,
+        "fat_g": 43.0,
+        "sugars_g": 1.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 540
+      },
+      "images": {
+        "thumbnail": "/eggs/images/egg-powder.webp",
+        "hero": "/eggs/images/egg-powder.webp"
+      },
+      "seo": {
+        "title": "Whole Egg Powder Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Whole Egg Powder.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/egg-powder.webp"
+    },
+    {
+      "id": "century-egg",
+      "name": "Century Egg (Pidan)",
+      "slug": "century-egg",
+      "category": "Eggs",
+      "botanicalName": "Anas platyrhynchos (Alkaline Cured)",
+      "commonNames": [
+        "Thousand-Year Egg",
+        "Pidan",
+        "Preserved Duck Egg"
+      ],
+      "description": "Century Egg (Pidan) is an ancient Chinese culinary delicacy made by preserving duck or chicken eggs in a mixture of clay, wood ash, quicklime, and black tea for weeks. The white transforms into a translucent dark-amber jelly while the yolk becomes rich, creamy, and complex with deep savory umami.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 175,
+        "carbohydrates_g": 1.5,
+        "fiber_g": 0.0,
+        "protein_g": 14.2,
+        "fat_g": 12.0,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 190
+      },
+      "images": {
+        "thumbnail": "/eggs/images/century-egg.webp",
+        "hero": "/eggs/images/century-egg.webp"
+      },
+      "seo": {
+        "title": "Century Egg (Pidan) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Century Egg (Pidan).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/century-egg.webp"
+    },
+    {
+      "id": "salted-duck-egg",
+      "name": "Salted Duck Egg",
+      "slug": "salted-duck-egg",
+      "category": "Eggs",
+      "botanicalName": "Anas platyrhynchos (Brine Cured)",
+      "commonNames": [
+        "Brined Duck Egg",
+        "Salted Egg Yolk"
+      ],
+      "description": "Salted Duck Eggs are steeped in charcoal clay or saturated brine until salt permeates the shell, causing the yolk lipids to cure into a rich, glistening, sandy-textured orange-red sphere. Renowned across Asian cooking, the grated yolk imparts irresistible savory decadence to dishes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 185,
+        "carbohydrates_g": 1.0,
+        "fiber_g": 0.0,
+        "protein_g": 13.5,
+        "fat_g": 14.0,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 180
+      },
+      "images": {
+        "thumbnail": "/eggs/images/salted-duck-egg.webp",
+        "hero": "/eggs/images/salted-duck-egg.webp"
+      },
+      "seo": {
+        "title": "Salted Duck Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Salted Duck Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/salted-duck-egg.webp"
+    },
+    {
+      "id": "tea-egg",
+      "name": "Chinese Marble Tea Egg",
+      "slug": "tea-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Spiced Steep)",
+      "commonNames": [
+        "Marble Egg",
+        "Cha Ye Dan",
+        "Five-Spice Tea Egg"
+      ],
+      "description": "Chinese Tea Eggs (Cha Ye Dan) are gently boiled, cracked all over with a spoon, and slow-simmered in brewed black tea, soy sauce, cinnamon, star anise, and Sichuan pepper. The spices seep through the cracks, painting a gorgeous brown marble web on the white with intoxicating fragrance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 146,
+        "carbohydrates_g": 1.2,
+        "fiber_g": 0.0,
+        "protein_g": 12.8,
+        "fat_g": 9.7,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 155
+      },
+      "images": {
+        "thumbnail": "/eggs/images/tea-egg.webp",
+        "hero": "/eggs/images/tea-egg.webp"
+      },
+      "seo": {
+        "title": "Chinese Marble Tea Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Chinese Marble Tea Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/tea-egg.webp"
+    },
+    {
+      "id": "balut",
+      "name": "Balut (Fertilized Duck Egg)",
+      "slug": "balut",
+      "category": "Eggs",
+      "botanicalName": "Anas platyrhynchos (Incubated)",
+      "commonNames": [
+        "Hột Vịt Lộn",
+        "Fertilized Egg",
+        "Balut"
+      ],
+      "description": "Balut is an iconic street-food specialty across the Philippines and Vietnam. Fertilized duck eggs incubated for approximately two weeks are steamed whole and eaten warm with coarse salt, vinegar, and chili. It is revered locally as an energizing, calcium-dense tonic.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 188,
+        "carbohydrates_g": 1.0,
+        "fiber_g": 0.0,
+        "protein_g": 13.6,
+        "fat_g": 14.2,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 210
+      },
+      "images": {
+        "thumbnail": "/eggs/images/balut.webp",
+        "hero": "/eggs/images/balut.webp"
+      },
+      "seo": {
+        "title": "Balut (Fertilized Duck Egg) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Balut (Fertilized Duck Egg).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/balut.webp"
+    },
+    {
+      "id": "smoked-egg",
+      "name": "Smoked Egg",
+      "slug": "smoked-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Hardwood Smoked)",
+      "commonNames": [
+        "Beechwood Smoked Egg",
+        "Tea Smoked Egg"
+      ],
+      "description": "Smoked Eggs are gently hard-boiled, peeled, and slow-smoked over seasoned beechwood, hickory, or oolong tea embers. The smoke infuses the outer white with a glossy amber-tawny hue and deep woodsy aroma, while keeping the central yolk creamy and luscious.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 152,
+        "carbohydrates_g": 0.8,
+        "fiber_g": 0.0,
+        "protein_g": 13.0,
+        "fat_g": 10.4,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 145
+      },
+      "images": {
+        "thumbnail": "/eggs/images/smoked-egg.webp",
+        "hero": "/eggs/images/smoked-egg.webp"
+      },
+      "seo": {
+        "title": "Smoked Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Smoked Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/smoked-egg.webp"
+    },
+    {
+      "id": "onsen-tamago",
+      "name": "Onsen Tamago (Hot Spring Egg)",
+      "slug": "onsen-tamago",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Low-Temp Poached)",
+      "commonNames": [
+        "Japanese Hot Spring Egg",
+        "Custard Egg",
+        "Thermal Poached Egg"
+      ],
+      "description": "Onsen Tamago is traditionally cooked in natural Japanese volcanic hot springs where mineral waters hover around 65°C to 68°C. Because egg white proteins coagulate at higher temperatures than yolk, it yields a delightfully inverted texture: a silky milky white and a firm, creamy custard yolk.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 143,
+        "carbohydrates_g": 0.6,
+        "fiber_g": 0.0,
+        "protein_g": 12.6,
+        "fat_g": 9.8,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 140
+      },
+      "images": {
+        "thumbnail": "/eggs/images/onsen-tamago.webp",
+        "hero": "/eggs/images/onsen-tamago.webp"
+      },
+      "seo": {
+        "title": "Onsen Tamago (Hot Spring Egg) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Onsen Tamago (Hot Spring Egg).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/onsen-tamago.webp"
+    },
+    {
+      "id": "ramen-egg",
+      "name": "Ajitsuke Tamago (Ramen Egg)",
+      "slug": "ramen-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Soy-Mirin Marinated)",
+      "commonNames": [
+        "Ajitama",
+        "Soy Sauce Egg",
+        "Jammy Ramen Egg"
+      ],
+      "description": "Ajitsuke Tamago (Ajitama) is the quintessential crown jewel of Japanese ramen bowls. Soft-boiled for exactly 6 minutes to achieve a thick, jammy molten center, then steeped overnight in soy sauce, mirin, sake, and bonito dashi to infuse deep savory-sweet umami into the white.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 150,
+        "carbohydrates_g": 2.1,
+        "fiber_g": 0.0,
+        "protein_g": 12.9,
+        "fat_g": 9.9,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 165
+      },
+      "images": {
+        "thumbnail": "/eggs/images/ramen-egg.webp",
+        "hero": "/eggs/images/ramen-egg.webp"
+      },
+      "seo": {
+        "title": "Ajitsuke Tamago (Ramen Egg) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Ajitsuke Tamago (Ramen Egg).",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/ramen-egg.webp"
+    },
+    {
+      "id": "hard-boiled-egg",
+      "name": "Hard-Boiled Egg",
+      "slug": "hard-boiled-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Simmered Whole)",
+      "commonNames": [
+        "Boiled Egg",
+        "Portable Protein Egg"
+      ],
+      "description": "Hard-Boiled Eggs are the world's most accessible, portable whole-food protein snack. Gently boiled until both albumen and yolk are fully set, they provide a dense matrix of clean amino acids, lutein, and choline in an easy, grab-and-go natural package.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 155,
+        "carbohydrates_g": 1.1,
+        "fiber_g": 0.0,
+        "protein_g": 12.6,
+        "fat_g": 10.6,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 126
+      },
+      "images": {
+        "thumbnail": "/eggs/images/hard-boiled-egg.webp",
+        "hero": "/eggs/images/hard-boiled-egg.webp"
+      },
+      "seo": {
+        "title": "Hard-Boiled Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Hard-Boiled Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/hard-boiled-egg.webp"
+    },
+    {
+      "id": "poached-egg",
+      "name": "Poached Egg",
+      "slug": "poached-egg",
+      "category": "Eggs",
+      "botanicalName": "Gallus gallus domesticus (Water Poached)",
+      "commonNames": [
+        "Gentle Poached Egg",
+        "Benedict Egg"
+      ],
+      "description": "Poached Eggs are prepared by swirling a raw egg into gently simmering water without added oils or fats. The delicate white sets around the yolk like a pillowy cloud, releasing a warm, flowing golden ribbon of rich, unadulterated yolk when pierced with a fork.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw/prepared",
+        "calories_kcal": 143,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0.0,
+        "protein_g": 12.5,
+        "fat_g": 9.5,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 138
+      },
+      "images": {
+        "thumbnail": "/eggs/images/poached-egg.webp",
+        "hero": "/eggs/images/poached-egg.webp"
+      },
+      "seo": {
+        "title": "Poached Egg Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, choline content, bioavailable protein and culinary guide for Poached Egg.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "ICMR-NIN Indian Food Composition Tables"
+      ],
+      "published": true,
+      "image": "/eggs/images/poached-egg.webp"
     }
   ]
 }

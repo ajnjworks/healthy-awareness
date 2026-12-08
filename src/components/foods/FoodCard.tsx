@@ -2,25 +2,43 @@
 
 import React, { useState } from 'react';
 import { Heart, Droplets, Sun, Sparkles, Leaf, Zap, Milk, Wheat, HeartPulse } from 'lucide-react';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { FruitProduct } from '../../data/fruitsData';
 import { getFoodUrl } from '../../utils/foodUrl';
+
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const withBasePath = (src: string) =>
+  BASE_PATH && src && src.startsWith('/') && !src.startsWith(`${BASE_PATH}/`)
+    ? `${BASE_PATH}${src}`
+    : src;
 
 interface FoodCardProps {
   item: FruitProduct;
   onSelectItem?: (itemId: string) => void;
   viewMode?: 'grid' | 'list';
+  categoryContext?: string;
 }
 
-export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode = 'grid' }) => {
+export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode = 'grid', categoryContext }) => {
   const router = useRouter();
+  const pathname = usePathname();
   const [isFavorite, setIsFavorite] = useState(false);
+
+  // If user is on a category page e.g. /healthy-foods/groceries or /healthy-foods/spices,
+  // preserve that category in the detail page URL!
+  const pathParts = pathname ? pathname.split('/').filter(Boolean) : [];
+  const detectedCategory =
+    pathParts[0] === 'healthy-foods' && pathParts[1] && pathParts[1] !== item.id
+      ? pathParts[1]
+      : undefined;
+
+  const currentCategory = categoryContext || detectedCategory || item.category;
 
   const handleCardClick = () => {
     if (onSelectItem) {
       onSelectItem(item.id);
     } else {
-      router.push(getFoodUrl(item.id, item.category));
+      router.push(getFoodUrl(item.id, currentCategory));
     }
   };
 
@@ -54,30 +72,30 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
     return (
       <div
         onClick={handleCardClick}
-        className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden"
+        className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden"
       >
         {/* Left Thumbnail & Info */}
         <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1 w-full">
-          <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shimmer-box shrink-0">
+          <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-1.5 shrink-0 flex items-center justify-center">
             <img
-              src={item.image}
+              src={withBasePath(item.image)}
               alt={item.name}
               loading="lazy"
               decoding="async"
               onError={(e) => {
-                (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=500&q=80';
+                (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
               }}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 relative z-10"
+              className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-105 transition-transform duration-500 relative z-10"
             />
           </div>
 
           <div className="space-y-1 sm:space-y-1.5 min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-              <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors truncate">
+              <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2 leading-snug">
                 {item.name}
               </h3>
               <span className="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 text-[10px] sm:text-[11px] font-extrabold shrink-0">
-                {item.score.toFixed(1)} Rating
+                {(Number(item.score) || 8.5).toFixed(1)} Rating
               </span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed line-clamp-1 sm:line-clamp-2">
@@ -90,8 +108,12 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
                   key={idx}
                   className="flex items-center gap-1 sm:gap-1.5 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 text-[10px] sm:text-[11px] font-bold text-slate-700 dark:text-slate-300 shrink-0"
                 >
-                  {getNutrientIcon(nut.icon)}
-                  <span>{nut.label}</span>
+                  {getNutrientIcon(nut.icon || '')}
+                  <span>
+                    {nut.value
+                      ? (nut.label?.toLowerCase() === 'calories' ? nut.value : `${nut.label}: ${nut.value}`)
+                      : nut.label}
+                  </span>
                 </div>
               ))}
             </div>
@@ -120,19 +142,19 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
   return (
     <div
       onClick={handleCardClick}
-      className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-100 dark:border-slate-800 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
+      className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
     >
       {/* Top Image Container - Responsive Aspect Ratio */}
-      <div className="relative aspect-16/10 md:aspect-4/3 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shimmer-box shrink-0">
+      <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-2.5 sm:p-3 shrink-0 flex items-center justify-center">
         <img
-          src={item.image}
+          src={withBasePath(item.image)}
           alt={item.name}
           loading="lazy"
           decoding="async"
           onError={(e) => {
-            (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=500&q=80';
+            (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
           }}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 relative z-10"
+          className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-105 transition-transform duration-500 relative z-10"
         />
 
         {/* Favorite Button */}
@@ -153,13 +175,13 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
 
         {/* Rating Score Badge */}
         <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-xl bg-emerald-600 text-white font-extrabold text-xs shadow-xs flex items-center gap-1 z-20">
-          <span>{item.score.toFixed(1)}</span>
+          <span>{(Number(item.score) || 8.5).toFixed(1)}</span>
         </div>
       </div>
 
       {/* Content Details - Fixed Text Height for Horizontal Title Alignment */}
       <div className="flex-1 flex flex-col justify-start space-y-1 px-1 min-w-0">
-        <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors truncate leading-snug">
+        <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2 min-h-[2.5rem] sm:min-h-[2.75rem] leading-snug">
           {item.name}
         </h3>
         <p className="text-xs text-slate-500 dark:text-slate-400 font-medium line-clamp-2 leading-relaxed h-9">
@@ -174,8 +196,12 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
             key={idx}
             className="flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 text-[10px] sm:text-[11px] font-bold text-slate-700 dark:text-slate-300 shrink-0"
           >
-            {getNutrientIcon(nut.icon)}
-            <span>{nut.label}</span>
+            {getNutrientIcon(nut.icon || '')}
+            <span>
+              {nut.value
+                ? (nut.label?.toLowerCase() === 'calories' ? nut.value : `${nut.label}: ${nut.value}`)
+                : nut.label}
+            </span>
           </div>
         ))}
       </div>

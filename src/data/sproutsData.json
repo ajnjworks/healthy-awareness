@@ -1,0 +1,1066 @@
+{
+  "subCategories": [
+    {
+      "id": "all",
+      "name": "All Sprouts & Microgreens",
+      "image": "/sprouts/images/broccoli-sprouts.webp"
+    },
+    {
+      "id": "Legume & Pulse Sprouts",
+      "name": "Legume & Pulse Sprouts",
+      "image": "/sprouts/images/mung-bean-sprouts.webp"
+    },
+    {
+      "id": "Cruciferous Sulforaphane Sprouts",
+      "name": "Cruciferous Sulforaphane Sprouts",
+      "image": "/sprouts/images/broccoli-sprouts.webp"
+    },
+    {
+      "id": "Grain & Pseudocereal Sprouts",
+      "name": "Grain & Pseudocereal Sprouts",
+      "image": "/sprouts/images/quinoa-sprouts.webp"
+    },
+    {
+      "id": "Seed & Herbaceous Microgreens",
+      "name": "Seed & Herbaceous Microgreens",
+      "image": "/sprouts/images/sunflower-sprouts.webp"
+    }
+  ],
+  "sproutsList": [
+    {
+      "id": "mung-bean-sprouts",
+      "name": "Green Moong Sprouts",
+      "subtitle": "The gold standard of living sprouts; germinating whole green mung beans multiplies bioavai...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Indian Subcontinent (Tropical & Subtropical)",
+      "score": 9.9,
+      "image": "/sprouts/images/mung-bean-sprouts.webp",
+      "badge": "500% Vitamin C Surge & Light Agni",
+      "badgeType": "popular",
+      "views": "4340 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "30 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.8g"
+        },
+        {
+          "label": "Vit C",
+          "value": "13.2mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "chickpea-sprouts",
+      "name": "Sprouted Chickpeas",
+      "subtitle": "Crisp, sweet, and nutty sprouted chickpeas; germination softens the dense seed coat, boost...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Mediterranean & Middle East",
+      "score": 9.8,
+      "image": "/sprouts/images/chickpea-sprouts.webp",
+      "badge": "Bioavailable Iron & Plant Protein",
+      "badgeType": "popular",
+      "views": "3360 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "164 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "8.9g"
+        },
+        {
+          "label": "Fiber",
+          "value": "7.6g"
+        },
+        {
+          "label": "Vit C",
+          "value": "15.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 164,
+      "calories": 164
+    },
+    {
+      "id": "alfalfa-sprouts",
+      "name": "Alfalfa Sprouts",
+      "subtitle": "Delicate, thread-like tangled green sprouts with mild grassy crunch; packed with plant sap...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Central & South Asia",
+      "score": 9.7,
+      "image": "/sprouts/images/alfalfa-sprouts.webp",
+      "badge": "Saponins & Bone Vitamin K",
+      "badgeType": "popular",
+      "views": "2730 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "23 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "4.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.9g"
+        },
+        {
+          "label": "Vit C",
+          "value": "8.2mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "lentil-sprouts",
+      "name": "Sprouted Brown Lentils",
+      "subtitle": "Hearty whole brown and green lentils sprouted into crunchy, peppery morsels; pre-digests c...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Fertile Crescent & Mediterranean",
+      "score": 9.7,
+      "image": "/sprouts/images/lentil-sprouts.webp",
+      "badge": "Pre-Digested Protein & Folate",
+      "badgeType": "popular",
+      "views": "2520 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "106 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "9.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "3.1g"
+        },
+        {
+          "label": "Vit C",
+          "value": "16.5mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 106,
+      "calories": 106
+    },
+    {
+      "id": "moth-bean-sprouts",
+      "name": "Sprouted Moth Beans (Matki)",
+      "subtitle": "Beloved sprouting pulse of Maharashtra; small tan-brown beans that sprout rapidly into jui...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Arid India (Rajasthan, Maharashtra)",
+      "score": 9.8,
+      "image": "/sprouts/images/moth-bean-sprouts.webp",
+      "badge": "Zinc Powerhouse & Usal Super-Bean",
+      "badgeType": "popular",
+      "views": "3010 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "110 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "8.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "4.2g"
+        },
+        {
+          "label": "Vit C",
+          "value": "12.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 110,
+      "calories": 110
+    },
+    {
+      "id": "soybean-sprouts",
+      "name": "Sprouted Whole Soybeans (Kongnamul)",
+      "subtitle": "Classic yellow-capped, long-tailed sprouts central to Korean culinary longevity (*Kongnamu...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "East Asia (Korea, China, Japan)",
+      "score": 9.7,
+      "image": "/sprouts/images/soybean-sprouts.webp",
+      "badge": "Asparagine & Complete Amino Matrix",
+      "badgeType": "popular",
+      "views": "2450 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "122 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "13.1g"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.1g"
+        },
+        {
+          "label": "Vit C",
+          "value": "15.3mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 122,
+      "calories": 122
+    },
+    {
+      "id": "black-chana-sprouts",
+      "name": "Sprouted Black Chana (Kala Chana)",
+      "subtitle": "Legendary morning stamina food of Indian traditional akharas and athletes; dark brown chic...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Indian Subcontinent Drylands",
+      "score": 9.9,
+      "image": "/sprouts/images/black-chana-sprouts.webp",
+      "badge": "Wrestler Stamina & Iron Reserve",
+      "badgeType": "popular",
+      "views": "3920 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "155 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "9.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "8.2g"
+        },
+        {
+          "label": "Vit C",
+          "value": "16.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 155,
+      "calories": 155
+    },
+    {
+      "id": "clover-sprouts",
+      "name": "Red Clover Sprouts",
+      "subtitle": "Crisp, mild green micro-sprouts closely resembling alfalfa but with a cleaner, nuttier fin...",
+      "category": "Legume & Pulse Sprouts",
+      "originClimate": "Europe & Mediterranean",
+      "score": 9.6,
+      "image": "/sprouts/images/clover-sprouts.webp",
+      "badge": "Isoflavones & Arterial Elasticity",
+      "badgeType": "popular",
+      "views": "2240 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "23 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "4.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.9g"
+        },
+        {
+          "label": "Vit C",
+          "value": "8.2mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Legume & Pulse Sprouts"
+      ],
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "broccoli-sprouts",
+      "name": "Broccoli Sprouts",
+      "subtitle": "The undisputed king of cellular detoxification; 3-day-old broccoli sprouts contain 20 to 5...",
+      "category": "Cruciferous Sulforaphane Sprouts",
+      "originClimate": "Mediterranean & Global Indoor Cultivation",
+      "score": 9.9,
+      "image": "/sprouts/images/broccoli-sprouts.webp",
+      "badge": "The Sulforaphane King (50x Head)",
+      "badgeType": "trending",
+      "views": "4900 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "35 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "3.0g"
+        },
+        {
+          "label": "Vit C",
+          "value": "51.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Cruciferous Sulforaphane Sprouts"
+      ],
+      "calories_kcal": 35,
+      "calories": 35
+    },
+    {
+      "id": "radish-sprouts",
+      "name": "Radish Sprouts (Kaiware Daikon)",
+      "subtitle": "Fiery, peppery green sprouts central to Japanese sushi cuisine (*Kaiware*); rich in glucos...",
+      "category": "Cruciferous Sulforaphane Sprouts",
+      "originClimate": "East Asia (Japan)",
+      "score": 9.7,
+      "image": "/sprouts/images/radish-sprouts.webp",
+      "badge": "Sinigrin & Liver Bile Stimulator",
+      "badgeType": "popular",
+      "views": "2660 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "43 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.8g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.4g"
+        },
+        {
+          "label": "Vit C",
+          "value": "28.9mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Cruciferous Sulforaphane Sprouts"
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "mustard-sprouts",
+      "name": "Mustard Sprouts",
+      "subtitle": "Pungent, wasabi-like micro-sprouts packed with allyl isothiocyanate; provides an invigorat...",
+      "category": "Cruciferous Sulforaphane Sprouts",
+      "originClimate": "Himalayan Foothills & Central Asia",
+      "score": 9.6,
+      "image": "/sprouts/images/mustard-sprouts.webp",
+      "badge": "Allyl Isothiocyanate & Airway Clear",
+      "badgeType": "popular",
+      "views": "2310 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "32 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.0g"
+        },
+        {
+          "label": "Vit C",
+          "value": "35.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Cruciferous Sulforaphane Sprouts"
+      ],
+      "calories_kcal": 32,
+      "calories": 32
+    },
+    {
+      "id": "cabbage-sprouts",
+      "name": "Red Cabbage Sprouts",
+      "subtitle": "Visually stunning violet-red micro-sprouts with emerald leaves; contains 6 times more vita...",
+      "category": "Cruciferous Sulforaphane Sprouts",
+      "originClimate": "Mediterranean & Coastal Europe",
+      "score": 9.8,
+      "image": "/sprouts/images/cabbage-sprouts.webp",
+      "badge": "Anthocyanins & Gut Mucosal Glutamine",
+      "badgeType": "popular",
+      "views": "2940 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "31 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "2.2g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.1g"
+        },
+        {
+          "label": "Vit C",
+          "value": "60.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Cruciferous Sulforaphane Sprouts"
+      ],
+      "calories_kcal": 31,
+      "calories": 31
+    },
+    {
+      "id": "brussels-sprouts-microgreens",
+      "name": "Brussels Sprouts Microgreens",
+      "subtitle": "Tender, mildly sweet cruciferous microgreens harvested at 10-14 days; packed with concentr...",
+      "category": "Cruciferous Sulforaphane Sprouts",
+      "originClimate": "Northern & Western Europe (Belgium)",
+      "score": 9.7,
+      "image": "/sprouts/images/brussels-sprouts-microgreens.webp",
+      "badge": "Glucosinolates & Bone Vitamin K1",
+      "badgeType": "trending",
+      "views": "2100 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "38 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.4g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.8g"
+        },
+        {
+          "label": "Vit C",
+          "value": "85.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Cruciferous Sulforaphane Sprouts"
+      ],
+      "calories_kcal": 38,
+      "calories": 38
+    },
+    {
+      "id": "wheat-sprouts",
+      "name": "Sprouted Wheat Berries",
+      "subtitle": "Whole wheat berries sprouted until tiny white tails emerge; activates endogenous amylase e...",
+      "category": "Grain & Pseudocereal Sprouts",
+      "originClimate": "Fertile Crescent (Middle East)",
+      "score": 9.6,
+      "image": "/sprouts/images/wheat-sprouts.webp",
+      "badge": "Activated Amylase & Essene Bread Grain",
+      "badgeType": "popular",
+      "views": "2380 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "198 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "7.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "5.8g"
+        },
+        {
+          "label": "Vit C",
+          "value": "2.6mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Grain & Pseudocereal Sprouts"
+      ],
+      "calories_kcal": 198,
+      "calories": 198
+    },
+    {
+      "id": "barley-sprouts",
+      "name": "Sprouted Malted Barley",
+      "subtitle": "Ancient grain revered in Ayurveda as 'Yava'; sprouted barley unleashes powerful diastatic ...",
+      "category": "Grain & Pseudocereal Sprouts",
+      "originClimate": "Near East & Central Asia",
+      "score": 9.5,
+      "image": "/sprouts/images/barley-sprouts.webp",
+      "badge": "Diastatic Enzymes & Beta-Glucans",
+      "badgeType": "popular",
+      "views": "1960 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "180 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "6.8g"
+        },
+        {
+          "label": "Fiber",
+          "value": "6.5g"
+        },
+        {
+          "label": "Vit C",
+          "value": "3.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Grain & Pseudocereal Sprouts"
+      ],
+      "calories_kcal": 180,
+      "calories": 180
+    },
+    {
+      "id": "quinoa-sprouts",
+      "name": "Sprouted Quinoa",
+      "subtitle": "Lightning-fast sprouting Andean super-seed; germinates in just 12 to 24 hours, completely ...",
+      "category": "Grain & Pseudocereal Sprouts",
+      "originClimate": "Andean Highlands (Bolivia & Peru)",
+      "score": 9.8,
+      "image": "/sprouts/images/quinoa-sprouts.webp",
+      "badge": "Zero Saponins & Complete Amino Acids",
+      "badgeType": "trending",
+      "views": "2940 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "120 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "4.4g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.8g"
+        },
+        {
+          "label": "Vit C",
+          "value": "4.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Grain & Pseudocereal Sprouts"
+      ],
+      "calories_kcal": 120,
+      "calories": 120
+    },
+    {
+      "id": "buckwheat-sprouts",
+      "name": "Sprouted Buckwheat Groats",
+      "subtitle": "Gluten-free pseudocereal sprouted from raw triangular groats; highly concentrated in the b...",
+      "category": "Grain & Pseudocereal Sprouts",
+      "originClimate": "Central Asia & Siberian Steppes",
+      "score": 9.7,
+      "image": "/sprouts/images/buckwheat-sprouts.webp",
+      "badge": "Rutin Bioflavonoid & Capillary Tone",
+      "badgeType": "popular",
+      "views": "2590 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "140 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "5.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "3.5g"
+        },
+        {
+          "label": "Vit C",
+          "value": "5.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Grain & Pseudocereal Sprouts"
+      ],
+      "calories_kcal": 140,
+      "calories": 140
+    },
+    {
+      "id": "fenugreek-sprouts",
+      "name": "Sprouted Fenugreek (Methi)",
+      "subtitle": "Medicinal Ayurvedic bitter sprouts; germinating bitter methi seeds softens their harsh bit...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "Mediterranean & Indian Subcontinent",
+      "score": 9.8,
+      "image": "/sprouts/images/fenugreek-sprouts.webp",
+      "badge": "4-Hydroxyisoleucine Glucose Balancer",
+      "badgeType": "popular",
+      "views": "3220 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "85 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "7.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "6.0g"
+        },
+        {
+          "label": "Vit C",
+          "value": "12.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 85,
+      "calories": 85
+    },
+    {
+      "id": "sunflower-sprouts",
+      "name": "Sunflower Microgreens",
+      "subtitle": "Succulent, thick, nutty green shoots grown from black oil sunflower seeds; boasts 25% comp...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "North America & Global Temperate",
+      "score": 9.8,
+      "image": "/sprouts/images/sunflower-sprouts.webp",
+      "badge": "25% Complete Protein & Natural Lecithin",
+      "badgeType": "trending",
+      "views": "3500 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "55 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "4.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.5g"
+        },
+        {
+          "label": "Vit C",
+          "value": "16.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 55,
+      "calories": 55
+    },
+    {
+      "id": "pea-shoots",
+      "name": "Tender Pea Shoots (Microgreens)",
+      "subtitle": "Gorgeous curly green tendrils and tender leaves grown from speckled green field peas (*Dou...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "Mediterranean & East Asia",
+      "score": 9.9,
+      "image": "/sprouts/images/pea-shoots.webp",
+      "badge": "Sweet Tender Tendrils & Vitamins A/C/K",
+      "badgeType": "popular",
+      "views": "3850 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "31 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.0g"
+        },
+        {
+          "label": "Vit C",
+          "value": "38.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 31,
+      "calories": 31
+    },
+    {
+      "id": "chia-sprouts",
+      "name": "Chia Seed Microgreens",
+      "subtitle": "Tangy, delicate microgreens germinated from mucilaginous chia seeds; sprouting mobilizes a...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "Mesoamerican Highlands",
+      "score": 9.7,
+      "image": "/sprouts/images/chia-sprouts.webp",
+      "badge": "Mobilized ALA Omega-3 & Calcium",
+      "badgeType": "trending",
+      "views": "2240 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "45 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "3.0g"
+        },
+        {
+          "label": "Vit C",
+          "value": "10.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "flax-sprouts",
+      "name": "Sprouted Flaxseed",
+      "subtitle": "Nutrient-dense microgreens grown from golden or brown flaxseeds; unlocks the impenetrable ...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "Fertile Crescent & Mediterranean",
+      "score": 9.6,
+      "image": "/sprouts/images/flax-sprouts.webp",
+      "badge": "Unlocked Lignans (SDG) & Soluble Fiber",
+      "badgeType": "popular",
+      "views": "2170 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "65 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "3.8g"
+        },
+        {
+          "label": "Fiber",
+          "value": "4.0g"
+        },
+        {
+          "label": "Vit C",
+          "value": "6.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 65,
+      "calories": 65
+    },
+    {
+      "id": "onion-sprouts",
+      "name": "Onion Micro-Sprouts",
+      "subtitle": "Slender, dark green allium threads grown from black onion seeds; delivers a delicious, gen...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "Central & Southwest Asia",
+      "score": 9.7,
+      "image": "/sprouts/images/onion-sprouts.webp",
+      "badge": "Allicin Precursors & Sulfur Immunity",
+      "badgeType": "popular",
+      "views": "2380 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "38 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "2.0g"
+        },
+        {
+          "label": "Fiber",
+          "value": "2.2g"
+        },
+        {
+          "label": "Vit C",
+          "value": "20.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 38,
+      "calories": 38
+    },
+    {
+      "id": "watercress-microgreens",
+      "name": "Watercress Microgreens",
+      "subtitle": "The highest nutrient-density superfood on the CDC aggregate nutrient index; miniature wate...",
+      "category": "Seed & Herbaceous Microgreens",
+      "originClimate": "Clear Springs & Cold Streams of Europe and Asia",
+      "score": 9.9,
+      "image": "/sprouts/images/watercress-microgreens.webp",
+      "badge": "PEITC Cellular Shield & Thyroid Iodine",
+      "badgeType": "trending",
+      "views": "2940 views",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "18 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "2.8g"
+        },
+        {
+          "label": "Fiber",
+          "value": "1.2g"
+        },
+        {
+          "label": "Vit C",
+          "value": "54.0mg"
+        }
+      ],
+      "tags": [
+        "Sprouts & Microgreens",
+        "Seed & Herbaceous Microgreens"
+      ],
+      "calories_kcal": 18,
+      "calories": 18
+    },
+    {
+      "id": "palmyra-sprout",
+      "name": "Palmyra Sprout (Panangkilangu / Panam Kizhangu)",
+      "score": 9.4,
+      "subtitle": "Ancient seasonal winter sprout harvested beneath the palmyra palm, loaded with dense dietary fiber & natural iron",
+      "category": "tuber-sprouts",
+      "botanicalName": "Borassus flabellifer",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 87 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 5.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Iron: 3.2mg",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "image": "/sprouts/images/palmyra-sprout.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "weight",
+          "name": "Satiety & Weight"
+        },
+        {
+          "id": "energy",
+          "name": "Slow-Release Carbs"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, boiled",
+        "calories_kcal": 87,
+        "carbohydrates_g": 19.5,
+        "fiber_g": 5.6,
+        "protein_g": 2.4,
+        "fat_g": 0.3,
+        "sugars_g": 1.1,
+        "potassium_mg": 310,
+        "vitaminC_mg": 4.5
+      },
+      "calories_kcal": 87,
+      "calories": 87
+    }
+  ]
+}

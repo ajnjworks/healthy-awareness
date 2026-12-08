@@ -13,33 +13,43 @@ import { FoodCard } from '../../../components/foods/FoodCard';
 import { FoodFilterSidebar, SeasonalPickItem } from '../../../components/foods/FoodFilterSidebar';
 import { FoodListingControls, matchesFoodSearch } from '../../../components/foods/FoodListingControls';
 import { FoodEmptyState } from '../../../components/foods/FoodEmptyState';
+import { InfiniteScrollSentinel } from '../../../components/foods/InfiniteScrollSentinel';
+import { useInfiniteScroll } from '../../../utils/useInfiniteScroll';
 import { BEVERAGES_LIST, BEVERAGES_SUB_CATEGORIES } from '../../../data/beveragesData';
 import { ChevronDown, Sparkles } from 'lucide-react';
 
 const BEVERAGES_SEASONAL_PICKS: SeasonalPickItem[] = [
   {
-    id: 'coconut-water',
-    name: 'Tender Coconut Water',
-    tag: 'Electrolyte Balance',
-    description: 'Refreshing natural hydration rich in bioavailable potassium, magnesium and natural trace minerals',
-    image: 'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=300&q=80',
-    tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
+    id: 'mosambi-juice',
+    name: 'Fresh Mosambi Juice (Sweet Lime)',
+    tag: 'Gentle Alkaline Citrus',
+    description: 'Iconic street-side sweet lime press; low-acid, vitamin C-rich hydration that is exceptionally gentle on the stomach',
+    image: '/beverages/images/mosambi-juice.webp',
+    tagBg: 'bg-lime-200/60 text-lime-800 dark:bg-lime-900/80 dark:text-lime-300',
   },
   {
-    id: 'brewed-tea',
-    name: 'Brewed Tea',
-    tag: 'Catechins & Polyphenols',
-    description: 'Traditional infused Camellia sinensis offering clean plant antioxidants and calming hydration',
-    image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=300&q=80',
+    id: 'watermelon-juice',
+    name: 'Pure Fresh Watermelon Juice',
+    tag: '92% Structured Hydration',
+    description: '100% pure cold-pressed ruby melon nectar packed with natural L-citrulline and bioavailable lycopene for athletic recovery',
+    image: '/beverages/images/watermelon-juice.webp',
+    tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
+  },
+  {
+    id: 'abc-juice',
+    name: 'ABC Miracle Juice',
+    tag: 'Miracle Detox Drink',
+    description: 'Fresh apple, beetroot, and carrot press delivering betalains, beta-carotene, and natural iron for radiant skin and cellular vitality',
+    image: '/beverages/images/abc-juice.webp',
+    tagBg: 'bg-red-200/60 text-red-800 dark:bg-red-900/80 dark:text-red-300',
+  },
+  {
+    id: 'sugarcane-juice',
+    name: 'Raw Sugarcane Juice (Ganna)',
+    tag: 'Natural Electrolyte Energy',
+    description: 'Freshly crushed raw cane with ginger and lemon; packed with magnesium, calcium, and iron for rapid liver and stamina replenishment',
+    image: '/beverages/images/sugarcane-juice.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
-  },
-  {
-    id: 'orange-juice',
-    name: 'Pure Orange Juice',
-    tag: 'Vitamin C Boost',
-    description: 'Fresh citrus squeeze naturally bursting with antioxidant ascorbic acid and hesperidin',
-    image: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=300&q=80',
-    tagBg: 'bg-orange-200/60 text-orange-800 dark:bg-orange-900/80 dark:text-orange-300',
   },
 ];
 
@@ -52,10 +62,7 @@ export default function BeveragesListingPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [visibleCount, setVisibleCount] = useState(8);
 
-  
-  
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') {
@@ -79,17 +86,40 @@ export default function BeveragesListingPage() {
     setSelectedBenefits([]);
     setSelectedSubCat('all');
     setSearchQuery('');
-    setVisibleCount(8);
   };
 
   const handleSearchChange = (query: string) => {
     setSearchQuery(query);
-    setVisibleCount(8);
   };
 
   const filteredItems = BEVERAGES_LIST.filter((item: any) => {
     if (selectedSubCat !== 'all' && item.category !== selectedSubCat) {
       return false;
+    }
+
+    if (selectedBenefits.length > 0) {
+      const hasBenefit = selectedBenefits.some((bId) => {
+        if (Array.isArray(item.benefits)) {
+          if (
+            item.benefits.some((b: any) => {
+              const val = typeof b === 'string' ? b : b?.id || b?.name || '';
+              return val.toLowerCase().includes(bId.toLowerCase());
+            })
+          ) {
+            return true;
+          }
+        }
+        const lowerSub = (item.subtitle || '').toLowerCase();
+        const nutrientLabels = (item.nutrients || []).map((n: any) => (n.label || '').toLowerCase()).join(' ');
+        if (bId === 'heart' && (lowerSub.includes('heart') || nutrientLabels.includes('heart'))) return true;
+        if (bId === 'immunity' && (lowerSub.includes('immun') || lowerSub.includes('vit c') || nutrientLabels.includes('vit c'))) return true;
+        if (bId === 'digestion' && (lowerSub.includes('digest') || lowerSub.includes('fiber') || nutrientLabels.includes('digest'))) return true;
+        if (bId === 'skin' && (lowerSub.includes('skin') || lowerSub.includes('antioxidant'))) return true;
+        if (bId === 'brain' && (lowerSub.includes('brain') || nutrientLabels.includes('brain'))) return true;
+        if (bId === 'weight' && (lowerSub.includes('weight') || lowerSub.includes('fiber'))) return true;
+        return false;
+      });
+      if (!hasBenefit) return false;
     }
 
     if (!matchesFoodSearch(item, searchQuery)) {
@@ -105,11 +135,31 @@ export default function BeveragesListingPage() {
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }
+    if (sortBy === 'name-desc') {
+      return b.name.localeCompare(a.name);
+    }
     return 0;
   });
 
+  // Infinite Scroll / Lazy Load on Scroll
+  const {
+    visibleCount,
+    resetCount,
+    sentinelRef,
+    isLoadingMore,
+    hasMore,
+  } = useInfiniteScroll(sortedAndFilteredItems.length, {
+    initialCount: 24,
+    batchSize: 12,
+    rootMargin: '300px',
+  });
+
+  useEffect(() => {
+    resetCount();
+  }, [selectedSubCat, selectedBenefits, searchQuery, sortBy, resetCount]);
+
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       <Navbar
         darkMode={darkMode}
         onToggleDarkMode={handleToggleDarkMode}
@@ -117,12 +167,12 @@ export default function BeveragesListingPage() {
         onNavClick={handleNavClick}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb items={[{ label: 'Healthy Foods', path: '/healthy-foods' }, { label: 'Beverages' }]} />
 
         <FoodListingBanner
           categoryTitle="Beverages & Hydration"
-          categoryDescription="Verified calorie data, electrolyte levels, botanical details and health facts for natural hydration, teas, coffees and juices."
+          categoryDescription={`Verified calorie data, active bioactives, cold-pressed extraction benefits, and electrolyte hydration facts for ${BEVERAGES_LIST.length} fresh fruit juices, exotic wellness nectars, green cleansers, and herbal teas.`}
           itemCountText={`${BEVERAGES_LIST.length} Beverages Available`}
         />
 
@@ -174,6 +224,16 @@ export default function BeveragesListingPage() {
                 ))}
               </div>
             )}
+
+            {/* Infinite Scroll / Lazy Load on Scroll Sentinel */}
+            <InfiniteScrollSentinel
+              sentinelRef={sentinelRef}
+              hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
+              totalItems={sortedAndFilteredItems.length}
+              viewMode={viewMode}
+              itemTypeLabel="healthy beverages"
+            />
           </div>
 
           <div className="lg:col-span-3 space-y-6">

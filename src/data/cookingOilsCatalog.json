@@ -46,8 +46,8 @@
       "storageTips": "Keep tightly closed away from heat and light.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/cooking-oils/images/groundnut-oil.webp",
+        "hero": "/cooking-oils/images/groundnut-oil.webp"
       },
       "seo": {
         "title": "Groundnut Oil nutrition, benefits and health information",
@@ -58,7 +58,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/groundnut-oil.webp"
     },
     {
       "id": "oil-mustard",
@@ -94,8 +95,8 @@
       "storageTips": "Store tightly closed away from heat and sunlight.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/cooking-oils/images/mustard-oil.webp",
+        "hero": "/cooking-oils/images/mustard-oil.webp"
       },
       "seo": {
         "title": "Mustard Oil nutrition, benefits and health information",
@@ -106,7 +107,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/mustard-oil.webp"
     },
     {
       "id": "oil-sesame",
@@ -143,8 +145,8 @@
       "storageTips": "Store sealed away from heat and light.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/cooking-oils/images/sesame-oil.webp",
+        "hero": "/cooking-oils/images/sesame-oil.webp"
       },
       "seo": {
         "title": "Sesame Oil nutrition, benefits and health information",
@@ -155,7 +157,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/sesame-oil.webp"
     },
     {
       "id": "oil-coconut",
@@ -190,8 +193,8 @@
       "storageTips": "Keep tightly closed and away from excessive heat.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/cooking-oils/images/coconut-oil.webp",
+        "hero": "/cooking-oils/images/coconut-oil.webp"
       },
       "seo": {
         "title": "Coconut Oil nutrition, benefits and health information",
@@ -202,7 +205,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/coconut-oil.webp"
     },
     {
       "id": "oil-sunflower",
@@ -236,8 +240,8 @@
       "storageTips": "Store away from heat and light.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/cooking-oils/images/sunflower-oil.webp",
+        "hero": "/cooking-oils/images/sunflower-oil.webp"
       },
       "seo": {
         "title": "Sunflower Oil nutrition, benefits and health information",
@@ -248,7 +252,8 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/sunflower-oil.webp"
     },
     {
       "id": "oil-olive",
@@ -283,8 +288,8 @@
       "storageTips": "Keep tightly closed away from heat and light.",
       "season": "Year-round",
       "images": {
-        "thumbnail": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80",
-        "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80"
+        "thumbnail": "/cooking-oils/images/olive-oil.webp",
+        "hero": "/cooking-oils/images/olive-oil.webp"
       },
       "seo": {
         "title": "Olive Oil nutrition, benefits and health information",
@@ -295,7 +300,1003 @@
         "USDA FoodData Central",
         "Indian Food Composition Tables (ICMR-NIN), where applicable"
       ],
-      "published": true
+      "published": true,
+      "image": "/cooking-oils/images/olive-oil.webp"
+    },
+    {
+      "id": "oil-desi-cow-ghee",
+      "name": "Desi Cow A2 Ghee",
+      "slug": "desi-cow-ghee",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Bos indicus A2 Milk Fat",
+      "commonNames": [
+        "Bilona Ghee",
+        "A2 Desi Ghee",
+        "Clarified Butter"
+      ],
+      "description": "Artisanal A2 cultured curd bilona ghee packed with butyric acid, conjugated linoleic acid (CLA), and fat-soluble vitamins A, D, E, and K2.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, pure clarified butterfat",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 99.8,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 5
+      },
+      "healthBenefits": [
+        "Rich in short-chain butyric acid, the primary fuel source for colonic epithelial cells supporting gut microbiome integrity.",
+        "Features exceptionally high thermal stability (smoke point 250°C / 482°F) that prevents toxic lipid oxidation and acrolein formation."
+      ],
+      "cautions": [
+        "Use measured portions of 1 to 2 teaspoons per meal; calorically dense pure lipid matrix."
+      ],
+      "servingSuggestions": "Drizzle warm over steaming dal and rice, or use for high-heat sautéing and tadka.",
+      "selectionTips": "Choose golden, aromatic, bilona-churned A2 cow ghee with natural granular (danedar) texture.",
+      "storageTips": "Store in a clean, dry glass jar at room temperature away from moisture; no refrigeration needed.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/desi-cow-ghee.webp",
+        "hero": "/cooking-oils/images/desi-cow-ghee.webp"
+      },
+      "seo": {
+        "title": "Desi Cow A2 Ghee nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Desi Cow A2 Ghee.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/desi-cow-ghee.webp"
+    },
+    {
+      "id": "oil-white-butter",
+      "name": "Cultured White Butter",
+      "slug": "white-butter",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Cultured Curd Cream Lipids",
+      "commonNames": [
+        "Makhan",
+        "Makkhan",
+        "Safed Makhan"
+      ],
+      "description": "Cultured white butter freshly churned from fermented whole milk curd; free from added yellow dyes, preservatives, and table salt.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, fresh unsalted cultured butter",
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.8,
+        "fiber_g": 0.0,
+        "protein_g": 0.9,
+        "fat_g": 81.0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 24
+      },
+      "healthBenefits": [
+        "Contains natural lecithin and phospholipids from cultured cream that assist lipid metabolism and brain cell fluidity.",
+        "Naturally low in sodium and free of artificial yellow annatto dyes, providing easily emulsified short/medium-chain fats."
+      ],
+      "cautions": [
+        "Keep refrigerated as fresh cultured white butter contains water and milk solids that can sour if left warm."
+      ],
+      "servingSuggestions": "Crown piping-hot parathas, thalipeeth, or steamed corn flatbreads (makki ki roti).",
+      "selectionTips": "Look for ivory-white, softly sweet, fresh cultured butter with a delicate fermented cultured aroma.",
+      "storageTips": "Refrigerate below 4°C in a covered glass dish; consume fresh within 7 to 10 days.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/white-butter.webp",
+        "hero": "/cooking-oils/images/white-butter.webp"
+      },
+      "seo": {
+        "title": "Cultured White Butter nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cultured White Butter.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/white-butter.webp"
+    },
+    {
+      "id": "oil-grass-fed-butter",
+      "name": "Grass-Fed Pasture Butter",
+      "slug": "grass-fed-butter",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Pasture-Fed Bovine Lipids",
+      "commonNames": [
+        "Grass-Fed Butter",
+        "Pasture Butter",
+        "Yellow Butter"
+      ],
+      "description": "Churned from the sweet cream of cows grazed on live green pastures; intensely golden from natural beta-carotene and dense in menaquinone-4 (Vitamin K2).",
+      "nutrition": {
+        "basis": "per 100 g edible portion, pasture-raised unsalted butter",
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.1,
+        "fiber_g": 0.0,
+        "protein_g": 0.9,
+        "fat_g": 81.1,
+        "sugars_g": 0.1,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 24
+      },
+      "healthBenefits": [
+        "Rich in Vitamin K2 (MK-4), which directs calcium into bones and teeth while preventing vascular arterial calcification.",
+        "Supplies up to 500% more conjugated linoleic acid (CLA) and an optimal 1:1 omega-6 to omega-3 ratio compared to grain-fed butter."
+      ],
+      "cautions": [
+        "Contains milk solids; for high-heat frying above 177°C, use clarified butter (ghee) instead."
+      ],
+      "servingSuggestions": "Blend into morning keto coffee, spread on artisan sourdough, or melt over steamed vegetables.",
+      "selectionTips": "Look for deep natural buttercup-yellow color, indicating cows fed on chlorophyll-rich fast-growing green pasture.",
+      "storageTips": "Keep refrigerated in butter paper or an airtight container; freezes well for up to 9 months.",
+      "season": "Spring & Summer peak pasture",
+      "images": {
+        "thumbnail": "/cooking-oils/images/grass-fed-butter.webp",
+        "hero": "/cooking-oils/images/grass-fed-butter.webp"
+      },
+      "seo": {
+        "title": "Grass-Fed Pasture Butter nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Grass-Fed Pasture Butter.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/grass-fed-butter.webp"
+    },
+    {
+      "id": "oil-cacao-butter",
+      "name": "Pure Cacao Butter",
+      "slug": "cacao-butter",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Theobroma cacao",
+      "commonNames": [
+        "Cocoa Butter",
+        "Raw Cacao Butter"
+      ],
+      "description": "Cold-pressed pure fat extracted from whole raw cacao beans; solid at room temperature with a sublime dark chocolate aroma and neutral cholesterol impact.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, unrefined pure cacao butter",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Over 35% stearic acid, a unique saturated fat that the liver converts rapidly into oleic acid without raising LDL cholesterol.",
+        "Naturally shelf-stable with exceptional resistance to rancidity due to dense polyphenol and vitamin E isomers."
+      ],
+      "cautions": [
+        "Melts at human body temperature (34–36°C); store away from warm ovens and direct summer heat."
+      ],
+      "servingSuggestions": "Melt into homemade dark chocolate, keto fat bombs, hot chocolates, or baking crusts.",
+      "selectionTips": "Select food-grade, raw unrefined cacao butter wafers with a rich natural chocolate fragrance.",
+      "storageTips": "Store in a cool, dry pantry below 22°C (72°F) in a sealed glass container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/cacao-butter.webp",
+        "hero": "/cooking-oils/images/cacao-butter.webp"
+      },
+      "seo": {
+        "title": "Pure Cacao Butter nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Pure Cacao Butter.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/cacao-butter.webp"
+    },
+    {
+      "id": "oil-avocado",
+      "name": "Extra Virgin Avocado Oil",
+      "slug": "avocado-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Persea americana",
+      "commonNames": [
+        "Avocado Oil",
+        "Cold-Pressed Avocado Oil"
+      ],
+      "description": "Cold-pressed directly from the nutrient-dense green flesh of ripe avocados; emerald-green in color with exceptional thermal stability and cellular benefits.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Boasts an extraordinary 271°C (520°F) smoke point, making it the safest unrefined oil for high-heat searing, roasting, and grilling.",
+        "Supplies natural lutein carotenoids and beta-sitosterol, promoting macular eye health and balanced arterial cholesterol."
+      ],
+      "cautions": [
+        "Purchase in dark glass bottles to prevent UV photo-oxidation of delicate green chlorophyll pigments."
+      ],
+      "servingSuggestions": "Ideal for high-heat pan-roasting, stir-frying, dipping artisan bread, or whisking into dressings.",
+      "selectionTips": "Look for unrefined, extra virgin avocado oil with a deep emerald-green color and buttery, mild grassy aroma.",
+      "storageTips": "Store in a cool, dark pantry away from stovetop heat and direct light.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/avocado-oil.webp",
+        "hero": "/cooking-oils/images/avocado-oil.webp"
+      },
+      "seo": {
+        "title": "Extra Virgin Avocado Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Extra Virgin Avocado Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/avocado-oil.webp"
+    },
+    {
+      "id": "oil-rice-bran",
+      "name": "Cold-Pressed Rice Bran Oil",
+      "slug": "rice-bran-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Oryza sativa",
+      "commonNames": [
+        "Rice Bran Oil",
+        "Oryzanol Oil"
+      ],
+      "description": "Extracted from the nutrient-rich brown outer bran layer of whole rice grains; renowned for high heat stability, clean neutral taste, and cholesterol support.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Contains unique gamma-oryzanol, a powerful plant sterol that actively inhibits intestinal cholesterol absorption.",
+        "Supplies natural tocotrienols (super-vitamin E) that protect arterial walls from oxidative stress."
+      ],
+      "cautions": [
+        "Choose cold-pressed or physically refined rice bran oil; avoid solvent-extracted varieties using chemical hexane."
+      ],
+      "servingSuggestions": "Versatile all-purpose cooking oil ideal for stir-fries, everyday curries, and shallow pan-frying.",
+      "selectionTips": "Look for physically refined, non-GMO cold-pressed oil stating high oryzanol content (10,000+ ppm).",
+      "storageTips": "Store in a tightly capped container in a cool pantry away from light.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/rice-bran-oil.webp",
+        "hero": "/cooking-oils/images/rice-bran-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Rice Bran Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Rice Bran Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/rice-bran-oil.webp"
+    },
+    {
+      "id": "oil-red-palm",
+      "name": "Virgin Red Palm Fruit Oil",
+      "slug": "red-palm-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Elaeis guineensis",
+      "commonNames": [
+        "Red Palm Oil",
+        "Virgin Palm Fruit Oil",
+        "Dendê"
+      ],
+      "description": "Traditional unrefined virgin oil cold-pressed from the fleshy outer fruit (not the palm kernel) of tropical palms; intensely red from carotenes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, virgin unrefined fruit oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Highest plant source of natural mixed carotenoids (alpha- and beta-carotene, lycopene), giving it an intense crimson-orange color.",
+        "Supplies dense alpha- and gamma-tocotrienols, which cross the blood-brain barrier to protect neural cellular membranes."
+      ],
+      "cautions": [
+        "Intensely pigmented natural carotenoids can stain clothing and light porous cookware.",
+        "Ensure certified sustainably harvested RSPO/organic virgin fruit oil to protect rainforest habitats."
+      ],
+      "servingSuggestions": "Stir into West African and Brazilian stews, rice dishes, bean soups, or curries.",
+      "selectionTips": "Look for certified sustainable, unrefined virgin red palm fruit oil with a deep ruby-red hue and rich savory aroma.",
+      "storageTips": "Store at room temperature; semi-solidifies naturally below 24°C (75°F).",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/red-palm-oil.webp",
+        "hero": "/cooking-oils/images/red-palm-oil.webp"
+      },
+      "seo": {
+        "title": "Virgin Red Palm Fruit Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Virgin Red Palm Fruit Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/red-palm-oil.webp"
+    },
+    {
+      "id": "oil-safflower",
+      "name": "Cold-Pressed Safflower Oil",
+      "slug": "safflower-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Carthamus tinctorius",
+      "commonNames": [
+        "Kardi Oil",
+        "Kusum Oil",
+        "High-Oleic Safflower"
+      ],
+      "description": "Cold-pressed from whole safflower seeds (Kardi); a traditional heart-healthy cooking oil prized for clean light texture, high heat resistance, and vitamin E.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "High in monounsaturated oleic acid (up to 78%), helping maintain favorable HDL/LDL lipid balances.",
+        "Supplies 34mg of alpha-tocopherol (natural Vitamin E per 100g), shielding cellular lipids from oxidative breakdown."
+      ],
+      "cautions": [
+        "Select high-oleic cold-pressed Kardi oil rather than generic refined polyunsaturated versions for cooking."
+      ],
+      "servingSuggestions": "Great for daily Indian cooking, stir-frying, sautéing vegetables, and making light dressings.",
+      "selectionTips": "Look for golden-yellow, cold-pressed unrefined safflower oil packaged in glass bottles.",
+      "storageTips": "Keep in a cool, dark pantry tightly capped.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/safflower-oil.webp",
+        "hero": "/cooking-oils/images/safflower-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Safflower Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Safflower Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/safflower-oil.webp"
+    },
+    {
+      "id": "oil-niger-seed",
+      "name": "Cold-Pressed Niger Seed Oil",
+      "slug": "niger-seed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Guizotia abyssinica",
+      "commonNames": [
+        "Ramtil Oil",
+        "Uchellu Oil",
+        "Khursani Oil"
+      ],
+      "description": "Cold-pressed from small black niger seeds (Ramtil / Uchellu); a heritage oil of central and southern India celebrated for bone comfort, digestion, and rich flavor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Dense in polyunsaturated essential linoleic acid (up to 70%) and natural sesamol-like antioxidant lignans.",
+        "Traditional Indian remedy for joint suppleness, morning stiffness, and nourishing dry skin."
+      ],
+      "cautions": [
+        "Distinctly nutty, slightly sweet aroma; best paired with traditional regional recipes."
+      ],
+      "servingSuggestions": "Traditional oil for Maharashtrian and Karnataka dry chutneys, curries, and vegetable sautés.",
+      "selectionTips": "Select raw cold-pressed (wood-pressed / kachi ghani) Ramtil oil with deep golden-amber clarity.",
+      "storageTips": "Store in an airtight glass jar in a cool, dark cupboard.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/niger-seed-oil.webp",
+        "hero": "/cooking-oils/images/niger-seed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Niger Seed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Niger Seed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/niger-seed-oil.webp"
+    },
+    {
+      "id": "oil-black-seed",
+      "name": "Cold-Pressed Black Seed Oil",
+      "slug": "black-seed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Nigella sativa",
+      "commonNames": [
+        "Kalonji Oil",
+        "Habbat al-Barakah Oil",
+        "Black Cumin Oil"
+      ],
+      "description": "Cold-pressed from dark Nigella sativa seeds; an ancient 'oil of blessing' endowed with volatile thymoquinone for immune modulation and cellular defense.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, 100% pure cold-pressed oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Concentrated bioactive thymoquinone (TQ) neutralizes free radicals, modulates immune response, and supports lung health.",
+        "Helps regulate healthy insulin sensitivity, blood glucose balance, and hepatic liver detoxification."
+      ],
+      "cautions": [
+        "Therapeutic oil with a strong, pungent, peppery taste; consumed in measured teaspoon doses rather than deep frying."
+      ],
+      "servingSuggestions": "Take 1 teaspoon mixed with raw honey and warm water, or drizzle over finished salads and soups.",
+      "selectionTips": "Ensure 100% cold-pressed virgin Nigella sativa oil with guaranteed thymoquinone concentration in dark glass.",
+      "storageTips": "Store in an amber glass bottle in a cool, dark cupboard or refrigerator.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/black-seed-oil.webp",
+        "hero": "/cooking-oils/images/black-seed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Black Seed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Black Seed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/black-seed-oil.webp"
+    },
+    {
+      "id": "oil-pumpkin-seed",
+      "name": "Cold-Pressed Pumpkin Seed Oil",
+      "slug": "pumpkin-seed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Cucurbita pepo",
+      "commonNames": [
+        "Styrian Pumpkin Oil",
+        "Kürbiskernöl",
+        "Green Gold"
+      ],
+      "description": "Cold-pressed from dark green hull-less Styrian pumpkin seeds; renowned for its striking dichromatic green-red color, roasted nutty flavor, and prostate support.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Abundant in delta-7-sterols that bind to DHT receptors, supporting healthy prostate volume and hair follicle vitality.",
+        "Supplies dense chlorophyll, natural vitamin E isomers, and zinc precursors for microvascular tone."
+      ],
+      "cautions": [
+        "Delicate finishing oil; do not heat or fry. Always drizzle raw over warm or cold foods."
+      ],
+      "servingSuggestions": "Drizzle over creamy pumpkin soup, vanilla ice cream, artisan salad greens, or roasted root vegetables.",
+      "selectionTips": "Look for PGI-certified Styrian pumpkin seed oil with a thick, velvety green body and deep reddish reflections.",
+      "storageTips": "Store in a cool, dark cupboard or refrigerator; sensitive to UV light.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/pumpkin-seed-oil.webp",
+        "hero": "/cooking-oils/images/pumpkin-seed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Pumpkin Seed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Pumpkin Seed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/pumpkin-seed-oil.webp"
+    },
+    {
+      "id": "oil-perilla-seed",
+      "name": "Cold-Pressed Perilla Seed Oil",
+      "slug": "perilla-seed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Perilla frutescens",
+      "commonNames": [
+        "Deulgireum",
+        "Wild Sesame Oil",
+        "Perilla Oil"
+      ],
+      "description": "Cold-pressed from whole perilla seeds (Deulkkae); boasts the highest plant concentration of omega-3 alpha-linolenic acid (54-64%) of any edible culinary oil.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed virgin oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Contains 54% to 64% pure alpha-linolenic acid (ALA), promoting cardiac rhythm stability and brain membrane fluidity.",
+        "Enriched with natural rosmarinic acid and luteolin, helping soothe allergic respiratory reactions."
+      ],
+      "cautions": [
+        "Store strictly in the refrigerator after opening; delicate polyunsaturated omega-3 bonds are susceptible to oxidation."
+      ],
+      "servingSuggestions": "Drizzle over Korean bibimbap, seasoned steamed spinach (namul), and warm wild rice., Whisk with tamari and grated ginger for an authentic East Asian dipping sauce., Drizzle raw over silken tofu, seaweeds, and grain bowls.",
+      "selectionTips": "Look for 100% pure cold-pressed Korean or Himalayan perilla oil with a clean golden-yellow tone.",
+      "storageTips": "Refrigerate tightly sealed in dark glass after opening.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/perilla-seed-oil.webp",
+        "hero": "/cooking-oils/images/perilla-seed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Perilla Seed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Perilla Seed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/perilla-seed-oil.webp"
+    },
+    {
+      "id": "oil-chia-seed",
+      "name": "Cold-Pressed Chia Seed Oil",
+      "slug": "chia-seed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Salvia hispanica",
+      "commonNames": [
+        "Virgin Chia Oil",
+        "Chia Seed Oil"
+      ],
+      "description": "Cold-pressed from whole Aztec chia seeds; a light, golden, mild-tasting oil delivering over 60% ALA omega-3 and dense caffeic acid antioxidants.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed virgin oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Provides an extraordinary 63g of ALA omega-3 per 100g, supporting vascular elasticity and cellular hydration.",
+        "Packed with natural caffeic, chlorogenic, and quercetin antioxidants that extend stability compared to flax oil."
+      ],
+      "cautions": [
+        "Use strictly raw as a finishing oil or nutritional supplement; do not fry or sauté."
+      ],
+      "servingSuggestions": "Blend into morning fruit smoothies and protein shakes for a neutral, smooth omega-3 boost., Whisk into lemon salad dressings and grain bowl vinaigrettes., Drizzle over overnight oats, Greek yogurt, or fruit salads.",
+      "selectionTips": "Choose 100% cold-pressed extra virgin chia seed oil with clear golden brilliance and neutral aroma.",
+      "storageTips": "Refrigerate in a dark glass bottle after opening.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/chia-seed-oil.webp",
+        "hero": "/cooking-oils/images/chia-seed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Chia Seed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Chia Seed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/chia-seed-oil.webp"
+    },
+    {
+      "id": "oil-flaxseed",
+      "name": "Cold-Pressed Flaxseed Oil",
+      "slug": "flaxseed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Linum usitatissimum",
+      "commonNames": [
+        "Linseed Oil",
+        "Flax Oil",
+        "Alsi ka Tel"
+      ],
+      "description": "Cold-pressed from golden or brown flax seeds; a golden-yellow therapeutic oil celebrated for its exceptional alpha-linolenic acid and lignan precursors.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, unrefined cold-pressed oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Supplies over 53g of essential alpha-linolenic acid (ALA) per 100g, supporting optimal blood pressure and arterial flexibility.",
+        "Promotes joint lubrication, easing morning joint stiffness and exercise-induced inflammation."
+      ],
+      "cautions": [
+        "Extremely heat-sensitive (smoke point 107°C); MUST NEVER BE USED FOR COOKING OR HEATING.",
+        "Keep strictly refrigerated in opaque black bottles; consume within 6 weeks of opening."
+      ],
+      "servingSuggestions": "Blend with cottage cheese or quark (Budwig protocol) for optimal cellular sulfur-protein absorption., Drizzle over warm cooked oatmeal, dal, or grain bowls immediately before eating., Whisk with apple cider vinegar, Dijon mustard, and herbs for vibrant raw salad dressings.",
+      "selectionTips": "Choose cold-pressed, nitrogen-flushed organic flaxseed oil in opaque black or amber glass bottles.",
+      "storageTips": "Store in the refrigerator at all times; freeze for extended storage.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/flaxseed-oil.webp",
+        "hero": "/cooking-oils/images/flaxseed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Flaxseed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Flaxseed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/flaxseed-oil.webp"
+    },
+    {
+      "id": "oil-walnut",
+      "name": "Cold-Pressed Walnut Oil",
+      "slug": "walnut-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Juglans regia",
+      "commonNames": [
+        "Walnut Oil",
+        "Virgin Walnut Oil",
+        "Akhrot Tel"
+      ],
+      "description": "Cold-pressed from English walnut kernels; a pale golden oil with a rich, roasted, aristocratic nutty fragrance and dense neuro-protective lipids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Delivers 10.4g of plant omega-3 ALA and ellagitannin polyphenols that support cognitive function and vascular elasticity.",
+        "Improves endothelial vasodilation and helps maintain normal blood lipid profiles."
+      ],
+      "cautions": [
+        "Delicate gourmet finishing oil; avoid high heat as it turns bitter when overheated."
+      ],
+      "servingSuggestions": "Drizzle over mixed baby greens, goat cheese, sliced pears, and toasted pecans for a classic bistro salad., Toss with warm whole-grain pasta, fresh sage, and grated Parmesan cheese., Drizzle raw over roasted root vegetables like beets and sweet potatoes.",
+      "selectionTips": "Choose 100% virgin cold-pressed walnut oil with a delicate pale gold hue and fresh nutty aroma.",
+      "storageTips": "Refrigerate in a tightly sealed dark bottle once opened.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/walnut-oil.webp",
+        "hero": "/cooking-oils/images/walnut-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Walnut Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Walnut Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/walnut-oil.webp"
+    },
+    {
+      "id": "oil-hemp-seed",
+      "name": "Cold-Pressed Hemp Seed Oil",
+      "slug": "hemp-seed-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Cannabis sativa",
+      "commonNames": [
+        "Raw Hemp Oil",
+        "Virgin Hemp Seed Oil"
+      ],
+      "description": "Cold-pressed from whole hemp seeds; an emerald-green culinary oil with a rich, earthy, nutty flavor and a scientifically optimal balance of essential fatty acids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw cold-pressed oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Features the golden 3:1 ratio of linoleic acid (omega-6) to alpha-linolenic acid (omega-3), matching human cellular requirements.",
+        "Supplies rare gamma-linolenic acid (GLA) and stearidonic acid (SDA) that calm systemic skin and joint inflammation."
+      ],
+      "cautions": [
+        "Use strictly raw as a finishing oil or dressing; heat destroys its delicate fatty acids and rich chlorophyll."
+      ],
+      "servingSuggestions": "Drizzle over hummus, grain bowls, steamed broccoli, and avocado toast., Whisk into herbal vinaigrettes with lemon, apple cider vinegar, and minced garlic., Blend into cold pestos, gazpachos, and green smoothies.",
+      "selectionTips": "Look for deep emerald-green unrefined cold-pressed hemp oil with a grassy, nutty aroma.",
+      "storageTips": "Refrigerate or freeze tightly sealed in dark glass.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/hemp-seed-oil.webp",
+        "hero": "/cooking-oils/images/hemp-seed-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Hemp Seed Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Hemp Seed Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/hemp-seed-oil.webp"
+    },
+    {
+      "id": "oil-almond",
+      "name": "Cold-Pressed Sweet Almond Oil",
+      "slug": "almond-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Prunus dulcis",
+      "commonNames": [
+        "Badam Rogan",
+        "Sweet Almond Oil",
+        "Virgin Almond Oil"
+      ],
+      "description": "Cold-pressed from sweet edible almond kernels (Badam Rogan); celebrated in Ayurveda and Unani medicine for nourishing cognitive vitality and skin radiance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed virgin oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Dense in natural alpha-tocopherol (39.2mg/100g, over 260% DV), a primary antioxidant protecting brain neurons from oxidative stress.",
+        "Traditional Ayurvedic restorative (Badam Rogan Shirin) that lubricates the gastrointestinal tract and soothes evening nervousness."
+      ],
+      "cautions": [
+        "Ensure you choose food-grade sweet almond oil (Badam Rogan), not cosmetic preparations with added mineral oils."
+      ],
+      "servingSuggestions": "Stir 1 teaspoon into warm milk with a pinch of nutmeg and saffron before bed for restful sleep., Drizzle over delicate salads, fruit bowls, and morning whole-grain porridge., Use for light, gentle pan-sautéing of delicate fish and vegetables.",
+      "selectionTips": "Look for 100% pure edible virgin sweet almond oil (Roghan Badam Shirin).",
+      "storageTips": "Store in a cool, dark cupboard in a tightly sealed glass bottle.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/almond-oil.webp",
+        "hero": "/cooking-oils/images/almond-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Sweet Almond Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Sweet Almond Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/almond-oil.webp"
+    },
+    {
+      "id": "oil-macadamia",
+      "name": "Cold-Pressed Macadamia Nut Oil",
+      "slug": "macadamia-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Macadamia integrifolia",
+      "commonNames": [
+        "Macadamia Oil",
+        "Australian Nut Oil"
+      ],
+      "description": "Cold-pressed from rich macadamia nut kernels; a buttery, luxurious culinary oil containing up to 22% rare palmitoleic acid (omega-7) and high oleic stability.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Highest plant source of palmitoleic acid (omega-7, up to 20%), which supports insulin sensitivity and mucosal skin hydration.",
+        "Superior monounsaturated fatty acid stability makes it remarkably resistant to oxidative rancidity and heat degradation."
+      ],
+      "cautions": [
+        "Calorically dense gourmet nut oil; enjoy in measured culinary portions."
+      ],
+      "servingSuggestions": "Use for pan-searing seafood, scallops, and delicate poultry for buttery gourmet finish., Drizzle over tropical salads, roasted asparagus, or grilled fruit., Whisk with lime juice and honey for exotic citrus vinaigrettes.",
+      "selectionTips": "Look for extra virgin cold-pressed macadamia oil with a pale golden hue and buttery aroma.",
+      "storageTips": "Store in a cool, dry cupboard in a dark glass bottle.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/macadamia-oil.webp",
+        "hero": "/cooking-oils/images/macadamia-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Macadamia Nut Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Macadamia Nut Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/macadamia-oil.webp"
+    },
+    {
+      "id": "oil-hazelnut",
+      "name": "Cold-Pressed Hazelnut Oil",
+      "slug": "hazelnut-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Corylus avellana",
+      "commonNames": [
+        "Hazelnut Oil",
+        "Noisette Oil"
+      ],
+      "description": "Cold-pressed from roasted hazelnut kernels; prized for its intoxicating roasted aroma, high oleic acid concentration, and versatility in baking and finishing.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, cold-pressed unrefined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Contains up to 83% monounsaturated oleic acid (higher than olive oil), fostering balanced cholesterol ratios.",
+        "Packed with 47mg of natural vitamin E per 100g, shielding skin and vascular tissues from oxidative photo-damage."
+      ],
+      "cautions": [
+        "Rich roasted aroma; best paired with foods that complement its natural nutty character."
+      ],
+      "servingSuggestions": "Drizzle over roasted carrots, beetroot carpaccio, or warm goat cheese salads., Use in healthy baking of flourless dark chocolate cakes and artisan breads., Drizzle raw over morning oatmeal, berries, or Greek yogurt.",
+      "selectionTips": "Look for 100% pure virgin cold-pressed hazelnut oil with an authentic roasted hazelnut perfume.",
+      "storageTips": "Refrigerate in dark glass after opening.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/hazelnut-oil.webp",
+        "hero": "/cooking-oils/images/hazelnut-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Hazelnut Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Cold-Pressed Hazelnut Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/hazelnut-oil.webp"
+    },
+    {
+      "id": "oil-mct",
+      "name": "Pure MCT Oil",
+      "slug": "mct-oil",
+      "category": "Cooking Oils & Fats",
+      "botanicalName": "Cocos nucifera Fractionated Lipids",
+      "commonNames": [
+        "MCT Oil",
+        "C8/C10 Keto Oil",
+        "Brain Octane"
+      ],
+      "description": "Pure caprylic (C8) and capric (C10) fatty acids extracted from virgin coconuts; absorbed directly into portal circulation to fuel ketone production without bile digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, pure C8/C10 medium-chain triglycerides",
+        "calories_kcal": 860,
+        "carbohydrates_g": 0.0,
+        "fiber_g": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 100.0,
+        "sugars_g": 0.0,
+        "vitaminC_mg": 0.0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Bypasses lymphatic absorption and goes straight to the liver, where it is converted into clean ketone energy within minutes.",
+        "Enhances mental clarity, athletic endurance, and metabolic thermogenesis without stimulating insulin secretion."
+      ],
+      "cautions": [
+        "Start with 1 teaspoon (5ml) and build up gradually; high initial doses on an empty stomach can cause mild gastrointestinal cramping."
+      ],
+      "servingSuggestions": "Blend 1 tablespoon into morning black coffee with a dash of cinnamon for lasting mental focus., Stir into protein shakes, smoothies, or salad dressings (it is completely odorless and tasteless)., Drizzle over steamed greens or warm quinoa bowls for clean metabolic fuel.",
+      "selectionTips": "Look for 100% coconut-derived pure C8 (caprylic) and C10 (capric) formula with zero palm oil fillers.",
+      "storageTips": "Store in a glass container at room temperature away from direct sunlight.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/mct-oil.webp",
+        "hero": "/cooking-oils/images/mct-oil.webp"
+      },
+      "seo": {
+        "title": "Pure MCT Oil nutrition, benefits, smoke point and health information",
+        "description": "Nutrition, benefits, culinary uses, smoke point and storage information for Pure MCT Oil.",
+        "keywords": null
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN), where applicable"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/mct-oil.webp"
     }
   ]
 }

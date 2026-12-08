@@ -9,7 +9,7 @@ interface FoodCardSkeletonProps {
 export const FoodCardSkeleton: React.FC<FoodCardSkeletonProps> = ({ viewMode = 'grid' }) => {
   if (viewMode === 'list') {
     return (
-      <div className="bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border border-slate-100 dark:border-slate-800 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 w-full max-w-full overflow-hidden">
+      <div className="bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 w-full max-w-full overflow-hidden">
         <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1 w-full">
           {/* Thumbnail Skeleton */}
           <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl shimmer-box shrink-0" />
@@ -39,7 +39,7 @@ export const FoodCardSkeleton: React.FC<FoodCardSkeletonProps> = ({ viewMode = '
   }
 
   return (
-    <div className="bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-100 dark:border-slate-800 shadow-xs flex flex-col justify-between h-full space-y-3.5 w-full max-w-full overflow-hidden">
+    <div className="bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col justify-between h-full space-y-3.5 w-full max-w-full overflow-hidden">
       {/* Top Image Container Skeleton */}
       <div className="relative aspect-16/10 md:aspect-4/3 w-full rounded-2xl shimmer-box shrink-0">
         {/* Rating Score Badge Skeleton */}

@@ -19,7 +19,7 @@ export const SimilarFoodsSection: React.FC<SimilarFoodsSectionProps> = ({
   onSelectFood,
 }) => {
   return (
-    <section className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+    <section className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
       {/* Header */}
       <div className="flex items-center justify-between">
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
@@ -53,7 +53,7 @@ export const SimilarFoodsSection: React.FC<SimilarFoodsSectionProps> = ({
             <span className="text-sm font-bold text-slate-900 dark:text-white">{food.name}</span>
             <div className="flex items-center gap-1 text-amber-400 text-xs font-bold">
               <Star className="w-3.5 h-3.5 fill-amber-400" />
-              <span>{food.rating.toFixed(1)}</span>
+              <span>{(Number(food.rating) || 4.8).toFixed(1)}</span>
             </div>
           </div>
         ))}

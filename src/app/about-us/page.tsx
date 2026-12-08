@@ -52,7 +52,7 @@ export default function AboutUsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50/50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -246,7 +246,7 @@ export default function AboutUsPage() {
         {/* 3. CORE PILLARS (Our Mission, Our Vision, Our Values) */}
         <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Card 1: Our Mission */}
-          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4 flex flex-col">
+          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4 flex flex-col">
             <div className="space-y-3">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0">
@@ -268,7 +268,7 @@ export default function AboutUsPage() {
           </div>
 
           {/* Card 2: Our Vision */}
-          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4 flex flex-col">
+          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4 flex flex-col">
             <div className="space-y-3">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0">
@@ -290,7 +290,7 @@ export default function AboutUsPage() {
           </div>
 
           {/* Card 3: Our Values */}
-          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-100 dark:border-slate-800 shadow-xs space-y-4">
+          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-7 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0">
                 <Gem className="w-6 h-6" />
@@ -319,7 +319,7 @@ export default function AboutUsPage() {
         </section>
 
         {/* 4. WHAT WE PROVIDE RIBBON BAR */}
-        <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-100 dark:border-slate-800 shadow-xs space-y-5 text-center">
+        <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-5 text-center">
           <h3 className="text-sm font-extrabold text-emerald-700 dark:text-emerald-400 uppercase tracking-widest flex items-center justify-center gap-2">
             <span>🌿</span> WHAT WE PROVIDE <span>🌿</span>
           </h3>
@@ -476,7 +476,7 @@ export default function AboutUsPage() {
           </h3>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-xs flex items-center gap-4">
+            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex items-center gap-4">
               <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                 <Users className="w-6 h-6" />
               </div>
@@ -490,7 +490,7 @@ export default function AboutUsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-xs flex items-center gap-4">
+            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex items-center gap-4">
               <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                 <BookOpen className="w-6 h-6" />
               </div>
@@ -504,7 +504,7 @@ export default function AboutUsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-xs flex items-center gap-4">
+            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex items-center gap-4">
               <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                 <FileText className="w-6 h-6" />
               </div>
@@ -518,7 +518,7 @@ export default function AboutUsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-xs flex items-center gap-4">
+            <div className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex items-center gap-4">
               <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                 <Heart className="w-6 h-6 fill-emerald-600 text-emerald-600" />
               </div>

@@ -62,6 +62,8 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2 text-xs text-slate-400">
               <li><a href="/healthy-foods/fruits" className="hover:text-emerald-400 transition-colors">Fruits</a></li>
               <li><a href="/healthy-foods/vegetables" className="hover:text-emerald-400 transition-colors">Vegetables</a></li>
+              <li><a href="/healthy-foods/greens" className="hover:text-emerald-400 transition-colors">Spinach &amp; Greens</a></li>
+              <li><a href="/healthy-foods/sprouts" className="hover:text-emerald-400 transition-colors">Sprouts &amp; Microgreens</a></li>
               <li><a href="/healthy-foods/nuts-seeds" className="hover:text-emerald-400 transition-colors">Nuts & Seeds</a></li>
               <li><a href="/healthy-foods/fishes" className="hover:text-emerald-400 transition-colors">Fishes & Seafood</a></li>
               <li><a href="/healthy-foods/eggs" className="hover:text-emerald-400 transition-colors">Eggs</a></li>
