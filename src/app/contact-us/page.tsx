@@ -106,7 +106,7 @@ export default function ContactUsPage() {
       />
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Contact Us' }]} />
 
@@ -198,6 +198,7 @@ export default function ContactUsPage() {
                       <input
                         type="text"
                         required
+                        aria-label="Full Name"
                         placeholder={contactData.form.fullNamePlaceholder}
                         value={formData.fullName}
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
@@ -208,6 +209,7 @@ export default function ContactUsPage() {
                       <input
                         type="email"
                         required
+                        aria-label="Email Address"
                         placeholder={contactData.form.emailPlaceholder}
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -219,6 +221,7 @@ export default function ContactUsPage() {
                   {/* Row 2: Subject Dropdown */}
                   <div className="space-y-1">
                     <select
+                      aria-label="Message Subject"
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                       className="w-full px-4 py-3 rounded-2xl bg-slate-50/70 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-900 dark:text-white font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-500/50 cursor-pointer"
@@ -236,6 +239,7 @@ export default function ContactUsPage() {
                     <textarea
                       required
                       rows={5}
+                      aria-label="Your Message"
                       placeholder={contactData.form.messagePlaceholder}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}

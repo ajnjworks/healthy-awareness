@@ -180,25 +180,28 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
   const currentPick = seasonalPicks[activeSlide];
 
   return (
-    <aside className="space-y-6 w-full max-w-full min-w-0">
+    <aside aria-label="Filter foods" className="space-y-6 w-full max-w-full min-w-0">
       {/* 1. Main Filter Card */}
       <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4 w-full max-w-full overflow-hidden">
         {/* Filter Title */}
         <div className="flex items-center gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
-          <Filter className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-          <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
+          <Filter aria-hidden="true" className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+          <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
             {filterTitle}
-          </h3>
+          </h2>
         </div>
 
         {/* Accordion 1: Health Benefit */}
         <div className="border-b border-slate-100 dark:border-slate-800 pb-3">
           <button
+            type="button"
+            aria-expanded={expandedSections.benefits}
             onClick={() => toggleSection('benefits')}
             className="w-full flex items-center justify-between py-1 text-xs font-extrabold text-slate-900 dark:text-white cursor-pointer select-none"
           >
             <span>Health Benefit</span>
             <ChevronDown
+              aria-hidden="true"
               className={`w-4 h-4 text-slate-400 transition-transform duration-300 ease-in-out ${
                 expandedSections.benefits ? 'rotate-180 text-emerald-600' : ''
               }`}
@@ -236,6 +239,8 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
         {/* Accordion 2: Nutrients */}
         <div className="border-b border-slate-100 dark:border-slate-800 pb-3">
           <button
+            type="button"
+            aria-expanded={expandedSections.nutrients}
             onClick={() => toggleSection('nutrients')}
             className="w-full flex items-center justify-between py-1 text-xs font-extrabold text-slate-900 dark:text-white cursor-pointer select-none"
           >
@@ -248,6 +253,7 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
               )}
             </div>
             <ChevronDown
+              aria-hidden="true"
               className={`w-4 h-4 text-slate-400 transition-transform duration-300 ease-in-out ${
                 expandedSections.nutrients ? 'rotate-180 text-emerald-600' : ''
               }`}
@@ -285,6 +291,8 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
         {/* Accordion 3: Calories */}
         <div className="border-b border-slate-100 dark:border-slate-800 pb-3">
           <button
+            type="button"
+            aria-expanded={expandedSections.calories}
             onClick={() => toggleSection('calories')}
             className="w-full flex items-center justify-between py-1 text-xs font-extrabold text-slate-900 dark:text-white cursor-pointer select-none"
           >
@@ -297,6 +305,7 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
               )}
             </div>
             <ChevronDown
+              aria-hidden="true"
               className={`w-4 h-4 text-slate-400 transition-transform duration-300 ease-in-out ${
                 expandedSections.calories ? 'rotate-180 text-emerald-600' : ''
               }`}
@@ -334,6 +343,8 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
         {/* Accordion 4: Season */}
         <div className="border-b border-slate-100 dark:border-slate-800 pb-3">
           <button
+            type="button"
+            aria-expanded={expandedSections.season}
             onClick={() => toggleSection('season')}
             className="w-full flex items-center justify-between py-1 text-xs font-extrabold text-slate-900 dark:text-white cursor-pointer select-none"
           >
@@ -346,6 +357,7 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
               )}
             </div>
             <ChevronDown
+              aria-hidden="true"
               className={`w-4 h-4 text-slate-400 transition-transform duration-300 ease-in-out ${
                 expandedSections.season ? 'rotate-180 text-emerald-600' : ''
               }`}
@@ -382,10 +394,11 @@ export const FoodFilterSidebar: React.FC<FoodFilterSidebarProps> = ({
 
         {/* Clear All Link */}
         <button
+          type="button"
           onClick={handleClearAll}
-          className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-emerald-600 transition-colors cursor-pointer pt-1"
+          className="flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-600 transition-colors cursor-pointer pt-1"
         >
-          <RotateCcw className="w-3.5 h-3.5" />
+          <RotateCcw aria-hidden="true" className="w-3.5 h-3.5" />
           <span>Clear All</span>
         </button>
       </div>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/utils/seoMetadata";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,22 +14,68 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Healthy Awareness — Explore Nutrition & Health Benefits of Foods",
-  description: "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, and superfoods.",
-  keywords: ["nutrition", "health benefits", "fruits", "vegetables", "superfoods", "calories", "vitamins", "healthy eating"],
-  authors: [{ name: "Healthy Awareness Team" }],
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Healthy Awareness — Explore Nutrition & Health Benefits of Foods",
+    template: "%s | Healthy Awareness",
+  },
+  description:
+    "Discover research-backed nutritional facts, health scores, glycemic awareness, and dietary benefits of 970+ fruits, vegetables, millets, pulses, seafood, and superfoods.",
+  applicationName: SITE_NAME,
+  category: "Health & Nutrition",
+  keywords: [
+    "nutrition",
+    "health benefits",
+    "fruits",
+    "vegetables",
+    "millets",
+    "superfoods",
+    "calories",
+    "vitamins",
+    "healthy eating",
+    "ICMR NIN",
+    "USDA nutrition",
+  ],
+  authors: [{ name: "Healthy Awareness Team", url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  alternates: {
+    canonical: SITE_URL,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     title: "Healthy Awareness — Explore Nutrition & Health Benefits of Foods",
-    description: "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, and superfoods.",
-    url: "https://healthylife.app",
-    siteName: "Healthy Awareness",
+    description:
+      "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, millets, and superfoods.",
+    url: SITE_URL,
+    siteName: SITE_NAME,
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: DEFAULT_OG_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: "Healthy Awareness nutritional encyclopedia banner",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Healthy Awareness — Explore Nutrition & Health Benefits of Foods",
-    description: "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, and superfoods.",
+    description:
+      "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, and superfoods.",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 
@@ -51,7 +98,12 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <a href="#main-content" className="skip-link">
+          Skip to main content
+        </a>
+        {children}
+      </body>
     </html>
   );
 }

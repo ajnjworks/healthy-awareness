@@ -128,7 +128,7 @@ export default function FaqsPage() {
       />
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'FAQs' }]} />
 
@@ -139,16 +139,18 @@ export default function FaqsPage() {
           extraContent={
             <div className="pt-2">
               <form
+                role="search"
                 onSubmit={(e) => e.preventDefault()}
                 className="flex items-center gap-2 bg-white dark:bg-slate-800 p-2 pl-4 rounded-2xl border border-slate-200/80 dark:border-slate-700 shadow-2xs max-w-lg"
               >
-                <Search className="w-5 h-5 text-slate-400 shrink-0" />
+                <Search aria-hidden="true" className="w-5 h-5 text-slate-400 shrink-0" />
                 <input
-                  type="text"
+                  type="search"
+                  aria-label={faqsData.hero.searchPlaceholder || 'Search FAQs'}
                   placeholder={faqsData.hero.searchPlaceholder}
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-transparent text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 font-medium focus:outline-none"
+                  className="w-full bg-transparent text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-md"
                 />
                 <button
                   type="submit"
@@ -359,6 +361,7 @@ export default function FaqsPage() {
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
+                    aria-label="Email address for updates"
                     required
                     placeholder="Enter your email"
                     value={email}

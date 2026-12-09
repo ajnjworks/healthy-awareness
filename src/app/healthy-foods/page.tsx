@@ -341,7 +341,7 @@ export default function CategoryDesignPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb Navigation */}
         <Breadcrumb items={[{ label: 'Healthy Foods' }]} />
 
@@ -368,9 +368,10 @@ export default function CategoryDesignPage() {
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
           {/* Search Box */}
           <div className="relative flex-1 max-w-md">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <Search aria-hidden="true" className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
-              type="text"
+              type="search"
+              aria-label="Search food categories"
               placeholder="Search categories..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -506,8 +507,17 @@ export default function CategoryDesignPage() {
               {sortedCategories.map((cat) => (
                 <div
                   key={cat.id}
+                  role="link"
+                  tabIndex={0}
+                  aria-label={`Explore ${cat.name} category`}
                   onClick={() => router.push(cat.link)}
-                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      router.push(cat.link);
+                    }
+                  }}
+                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
                 >
                   {/* Food Image (Clean square layout with breathing room) */}
                   <div className="w-full aspect-square bg-slate-50 dark:bg-slate-800/60 rounded-2xl flex items-center justify-center overflow-hidden p-3 shrink-0">

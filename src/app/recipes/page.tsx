@@ -149,7 +149,7 @@ export default function RecipesPage() {
         onNavClick={(item) => setActiveNav(item)}
       />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
+      <main id="main-content" tabIndex={-1} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Healthy Recipes' }]} />
 
@@ -344,12 +344,14 @@ export default function RecipesPage() {
               <div className="space-y-3">
                 {/* Meal Type */}
                 <div className="space-y-1">
-                  <label className="text-[11px] font-bold text-slate-400 block">Meal Type</label>
+                  <label htmlFor="recipe-meal-type" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Meal Type</label>
                   <div className="relative">
                     <select
+                      id="recipe-meal-type"
+                      aria-label="Filter by meal type"
                       value={filterMeal}
                       onChange={(e) => setFilterMeal(e.target.value)}
-                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none cursor-pointer"
+                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
                       <option value="All">All Meal Types</option>
                       <option value="Breakfast">Breakfast</option>
@@ -359,18 +361,20 @@ export default function RecipesPage() {
                       <option value="Drinks">Drinks</option>
                       <option value="Desserts">Desserts</option>
                     </select>
-                    <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                    <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
                 </div>
 
                 {/* Diet Preference */}
                 <div className="space-y-1">
-                  <label className="text-[11px] font-bold text-slate-400 block">Diet Preference</label>
+                  <label htmlFor="recipe-diet-pref" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Diet Preference</label>
                   <div className="relative">
                     <select
+                      id="recipe-diet-pref"
+                      aria-label="Filter by diet preference"
                       value={filterDiet}
                       onChange={(e) => setFilterDiet(e.target.value)}
-                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none cursor-pointer"
+                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
                       <option value="All">All Diets</option>
                       <option value="Vegetarian">Vegetarian</option>
@@ -378,54 +382,60 @@ export default function RecipesPage() {
                       <option value="High-Protein">High-Protein</option>
                       <option value="Low-Carb">Low-Carb</option>
                     </select>
-                    <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                    <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
                 </div>
 
                 {/* Cooking Time */}
                 <div className="space-y-1">
-                  <label className="text-[11px] font-bold text-slate-400 block">Cooking Time</label>
+                  <label htmlFor="recipe-cook-time" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Cooking Time</label>
                   <div className="relative">
                     <select
+                      id="recipe-cook-time"
+                      aria-label="Filter by cooking time"
                       value={filterTime}
                       onChange={(e) => setFilterTime(e.target.value)}
-                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none cursor-pointer"
+                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
                       <option value="All">Any Cooking Time</option>
                       <option value="15">Under 15 Mins</option>
                       <option value="30">Under 30 Mins</option>
                       <option value="45">Under 45 Mins</option>
                     </select>
-                    <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                    <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
                 </div>
 
                 {/* Health Goal */}
                 <div className="space-y-1">
-                  <label className="text-[11px] font-bold text-slate-400 block">Health Goal</label>
+                  <label htmlFor="recipe-health-goal" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Health Goal</label>
                   <div className="relative">
                     <select
+                      id="recipe-health-goal"
+                      aria-label="Filter by health goal"
                       value={filterGoal}
                       onChange={(e) => setFilterGoal(e.target.value)}
-                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none cursor-pointer"
+                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
                       <option value="All">All Health Goals</option>
                       <option value="Weight Loss">Weight Loss</option>
                       <option value="Muscle Gain">Muscle Gain</option>
                       <option value="Energy Boost">Energy Boost</option>
                     </select>
-                    <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                    <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
                 </div>
 
                 {/* Ingredients */}
                 <div className="space-y-1">
-                  <label className="text-[11px] font-bold text-slate-400 block">Ingredients</label>
+                  <label htmlFor="recipe-ingredients" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Ingredients</label>
                   <div className="relative">
                     <select
+                      id="recipe-ingredients"
+                      aria-label="Filter by ingredients"
                       value={filterIngredient}
                       onChange={(e) => setFilterIngredient(e.target.value)}
-                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none cursor-pointer"
+                      className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
                       <option value="All">All Ingredients</option>
                       <option value="Quinoa">Quinoa</option>
@@ -525,6 +535,7 @@ export default function RecipesPage() {
               <form onSubmit={handleNewsletterSubmit} className="space-y-2">
                 <input
                   type="email"
+                    aria-label="Email address for updates"
                   value={newsletterEmail}
                   onChange={(e) => setNewsletterEmail(e.target.value)}
                   placeholder="Enter your email"

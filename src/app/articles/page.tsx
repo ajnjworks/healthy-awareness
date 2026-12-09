@@ -120,7 +120,7 @@ export default function ArticleListPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-x-clip">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Health Articles' }]} />
 
@@ -190,8 +190,17 @@ export default function ArticleListPage() {
               {filteredArticles.map((art) => (
                 <div
                   key={art.id}
+                  role="link"
+                  tabIndex={0}
+                  aria-label={`Read article: ${art.title}`}
                   onClick={() => router.push(`/articles/${art.id}`)}
-                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden"
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      router.push(`/articles/${art.id}`);
+                    }
+                  }}
+                  className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
                 >
                   {/* Top Image Container with Optional Featured Badge */}
                   <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
@@ -339,8 +348,17 @@ export default function ArticleListPage() {
                 {articlesRaw.popularSidebar.map((pop) => (
                   <div
                     key={pop.number}
+                    role="link"
+                    tabIndex={0}
+                    aria-label={`Read popular article: ${pop.title}`}
                     onClick={() => router.push(`/articles/${pop.id}`)}
-                    className="flex items-center gap-3 group cursor-pointer"
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        router.push(`/articles/${pop.id}`);
+                      }
+                    }}
+                    className="flex items-center gap-3 group cursor-pointer rounded-xl p-1 -m-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
                   >
                     <div className="w-5 h-5 rounded-full bg-emerald-700 text-white text-[11px] font-extrabold flex items-center justify-center shrink-0">
                       {pop.number}
@@ -393,6 +411,7 @@ export default function ArticleListPage() {
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
+                    aria-label="Email address for updates"
                     placeholder="Enter your email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}

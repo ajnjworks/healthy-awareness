@@ -120,7 +120,7 @@ export default function SeasonalFoodsDesignPage() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Seasonal Foods' }]} />
 
@@ -215,8 +215,17 @@ export default function SeasonalFoodsDesignPage() {
                 {activeSeason.foods.map((food) => (
                   <div
                     key={food.id}
+                    role="link"
+                    tabIndex={0}
+                    aria-label={`View nutrition details for ${food.name}`}
                     onClick={() => router.push(getFoodUrl(food.id))}
-                    className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer"
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        router.push(getFoodUrl(food.id));
+                      }
+                    }}
+                    className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
                   >
                     {/* Top Food Image Container */}
                     <div className="relative aspect-4/3 w-full rounded-2xl overflow-hidden bg-slate-50 dark:bg-slate-800 shrink-0">
@@ -436,6 +445,7 @@ export default function SeasonalFoodsDesignPage() {
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
+                    aria-label="Email address for updates"
                     placeholder="Enter your email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}

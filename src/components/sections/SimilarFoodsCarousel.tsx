@@ -103,8 +103,17 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
         {similarFoods.map((item) => (
           <div
             key={item.id}
+            role="link"
+            tabIndex={0}
+            aria-label={`View ${item.name} nutrition details`}
             onClick={() => router.push(getFoodUrl(item.id))}
-            className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-lg hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-1 transition-all duration-300 w-full cursor-pointer text-center space-y-2"
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                router.push(getFoodUrl(item.id));
+              }
+            }}
+            className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-lg hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-1 transition-all duration-300 w-full cursor-pointer text-center space-y-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
           >
             <div className="relative w-full aspect-square rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700/60 p-2 flex items-center justify-center">
               <img

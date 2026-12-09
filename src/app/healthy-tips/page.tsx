@@ -124,7 +124,7 @@ export default function HealthyTipsPage() {
         onNavClick={(item) => setActiveNav(item)}
       />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
         {/* 1. TOP BREADCRUMB */}
         <Breadcrumb items={[{ label: 'Healthy Tips' }]} />
 
@@ -410,6 +410,7 @@ export default function HealthyTipsPage() {
               <form onSubmit={handleNewsletterSubmit} className="space-y-2">
                 <input
                   type="email"
+                    aria-label="Email address for updates"
                   value={newsletterEmail}
                   onChange={(e) => setNewsletterEmail(e.target.value)}
                   placeholder="Enter your email"

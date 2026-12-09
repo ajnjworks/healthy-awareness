@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { X, ChevronLeft, ChevronRight, Maximize2, Camera, Info, Sparkles } from 'lucide-react';
 
 export interface ImageGalleryModalProps {
@@ -19,6 +19,7 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
   mainImage,
 }) => {
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
 
   // Curated gallery angles
   const galleryItems = [
@@ -42,6 +43,7 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
   useEffect(() => {
     if (!isOpen) return;
 
+    const previousFocus = document.activeElement as HTMLElement | null;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
       if (e.key === 'ArrowRight') {
@@ -55,10 +57,12 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
     window.addEventListener('keydown', handleKeyDown);
     const originalOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    setTimeout(() => closeBtnRef.current?.focus(), 50);
 
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = originalOverflow;
+      previousFocus?.focus?.();
     };
   }, [isOpen, onClose, galleryItems.length]);
 
@@ -70,7 +74,7 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={`${foodName} Gallery`}
+      aria-labelledby="image-gallery-modal-title"
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/85 backdrop-blur-md animate-fade-in"
       onClick={onClose}
     >
@@ -81,25 +85,27 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
         {/* Top Bar */}
         <div className="px-5 sm:px-7 py-4 border-b border-slate-800 flex items-center justify-between bg-slate-900/90">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center" aria-hidden="true">
               <Camera className="w-4 h-4" />
             </div>
             <div>
               <div className="text-xs font-bold text-emerald-400 uppercase tracking-wider">{category} Gallery</div>
-              <h3 className="text-base sm:text-lg font-extrabold tracking-tight">{foodName} Visual Specimen</h3>
+              <h2 id="image-gallery-modal-title" className="text-base sm:text-lg font-extrabold tracking-tight">{foodName} Visual Specimen</h2>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="text-xs font-semibold text-slate-400">
+            <span className="text-xs font-semibold text-slate-400" aria-live="polite">
               {activeImageIndex + 1} / {galleryItems.length}
             </span>
             <button
+              ref={closeBtnRef}
+              type="button"
               onClick={onClose}
               aria-label="Close gallery"
               className="p-2 rounded-full text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
             >
-              <X className="w-5 h-5" />
+              <X aria-hidden="true" className="w-5 h-5" />
             </button>
           </div>
         </div>

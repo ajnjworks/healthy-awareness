@@ -125,7 +125,7 @@ export default function ArticleDetailClient() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb
           items={[
@@ -546,11 +546,12 @@ export default function ArticleDetailClient() {
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
+                    aria-label="Email address for nutrition updates"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="Enter your email..."
                     required
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-white/10 placeholder-white/70 text-white text-xs border border-white/20 focus:outline-none focus:bg-white/20"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-white/10 placeholder-white/70 text-white text-xs border border-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus:bg-white/20"
                   />
                   <button
                     type="submit"

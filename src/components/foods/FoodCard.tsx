@@ -75,8 +75,17 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
   if (viewMode === 'list') {
     return (
       <div
+        role="button"
+        tabIndex={0}
+        aria-label={`View nutrition details for ${item.name}`}
         onClick={handleCardClick}
-        className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden ${
+        onKeyDown={(e) => {
+          if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+            e.preventDefault();
+            handleCardClick();
+          }
+        }}
+        className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
           isDangerScore
             ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
             : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
@@ -138,14 +147,17 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
 
         {/* Favorite Heart Button */}
         <button
+          type="button"
           onClick={(e) => {
             e.stopPropagation();
             setIsFavorite(!isFavorite);
           }}
-          aria-label="Toggle favorite"
+          aria-label={isFavorite ? `Remove ${item.name} from favorites` : `Add ${item.name} to favorites`}
+          aria-pressed={isFavorite}
           className="p-2 sm:p-2.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:scale-110 transition-transform cursor-pointer shrink-0 self-end sm:self-center"
         >
           <Heart
+            aria-hidden="true"
             className={`w-4 h-4 transition-colors ${
               isFavorite ? 'fill-rose-500 text-rose-500' : 'text-slate-500'
             }`}
@@ -157,8 +169,17 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
 
   return (
     <div
+      role="button"
+      tabIndex={0}
+      aria-label={`View nutrition details for ${item.name}`}
       onClick={handleCardClick}
-      className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden ${
+      onKeyDown={(e) => {
+        if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+          e.preventDefault();
+          handleCardClick();
+        }
+      }}
+      className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
         isDangerScore
           ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
           : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'

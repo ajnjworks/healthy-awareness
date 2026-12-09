@@ -369,7 +369,7 @@ function SearchResultsContent() {
       />
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Search Results' }]} />
 
@@ -391,15 +391,16 @@ function SearchResultsContent() {
             </p>
           }
           extraContent={
-            <form onSubmit={handleSearchSubmit} className="pt-2">
+            <form role="search" onSubmit={handleSearchSubmit} className="pt-2">
               <div className="flex items-center gap-3 bg-white dark:bg-slate-800 p-2.5 pl-4 rounded-2xl border-2 border-emerald-600/70 dark:border-emerald-500/70 shadow-xs max-w-xl">
-                <Search className="w-5 h-5 text-slate-400 shrink-0" />
+                <Search aria-hidden="true" className="w-5 h-5 text-slate-400 shrink-0" />
                 <input
-                  type="text"
+                  type="search"
+                  aria-label="Search any food"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Search any food (e.g. fruits, apple, spinach, salmon)..."
-                  className="w-full bg-transparent text-xs sm:text-sm text-slate-900 dark:text-white font-semibold focus:outline-none placeholder-slate-400"
+                  className="w-full bg-transparent text-xs sm:text-sm text-slate-900 dark:text-white font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-md placeholder-slate-400"
                 />
                 {query && (
                   <button
@@ -921,6 +922,7 @@ function SearchResultsContent() {
                   <input
                     type="text"
                     required
+                    aria-label="Missing food name"
                     placeholder="Enter food name (e.g. Dragonfruit, Chia Pudding)"
                     value={requestedFoodName}
                     onChange={(e) => setRequestedFoodName(e.target.value)}

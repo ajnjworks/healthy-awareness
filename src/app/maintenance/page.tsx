@@ -106,7 +106,7 @@ export default function MaintenancePage() {
       </header>
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
         {/* 1. MAIN HERO MAINTENANCE SECTION */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column Text Content */}
@@ -173,6 +173,7 @@ export default function MaintenancePage() {
                     <form onSubmit={handleNotifySubmit} className="flex items-center gap-2">
                       <input
                         type="email"
+                    aria-label="Email address for updates"
                         required
                         placeholder="Enter your email address"
                         value={email}
@@ -360,6 +361,7 @@ export default function MaintenancePage() {
                 <form onSubmit={handleFooterSubscribe} className="flex items-center gap-2">
                   <input
                     type="email"
+                    aria-label="Email address for updates"
                     required
                     placeholder="Enter your email"
                     value={footerEmail}

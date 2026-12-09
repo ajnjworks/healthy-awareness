@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import {
   Heart,
   Moon,
@@ -63,6 +63,22 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const foodsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const exploreTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    if (!categoriesDropdownOpen && !exploreDropdownOpen && !notificationsOpen && !mobileMenuOpen) {
+      return;
+    }
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setCategoriesDropdownOpen(false);
+        setExploreDropdownOpen(false);
+        setNotificationsOpen(false);
+        setMobileMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [categoriesDropdownOpen, exploreDropdownOpen, notificationsOpen, mobileMenuOpen]);
 
   const handleMouseEnter = (type: 'foods' | 'explore') => {
     if (type === 'foods') {
@@ -291,14 +307,13 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <div
-            onClick={() => {
-              router.push('/');
-              onNavClick('Home');
-            }}
-            className="flex items-center gap-2.5 cursor-pointer group select-none shrink-0"
+          <Link
+            href="/"
+            onClick={() => onNavClick('Home')}
+            aria-label="Healthy Awareness — Go to homepage"
+            className="flex items-center gap-2.5 cursor-pointer group select-none shrink-0 rounded-xl"
           >
-            <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform">
+            <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform" aria-hidden="true">
               <Leaf className="w-5 h-5 absolute -top-1 -right-1 text-amber-300 fill-amber-300" />
               <Heart className="w-5 h-5 fill-white text-white" />
             </div>
@@ -310,10 +325,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 Awareness
               </span>
             </div>
-          </div>
+          </Link>
 
           {/* Desktop Navigation Links (Visible on Large screens >= 1024px) */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+          <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => {
               const isActive =
                 activeNav === link.id ||
@@ -340,6 +355,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                   >
                     <Link
                       href={link.path || (isFoods ? '/healthy-foods' : '/seasonal-foods')}
+                      aria-haspopup="true"
+                      aria-expanded={isOpen}
+                      aria-current={isActive ? 'page' : undefined}
                       onClick={() => {
                         onNavClick(link.id);
                         setIsOpen(false);
@@ -491,6 +509,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               return (
                 <button
                   key={link.id}
+                  type="button"
+                  aria-current={isActive ? 'page' : undefined}
                   onClick={() => {
                     if (link.path) {
                       router.push(link.path);
@@ -516,28 +536,30 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
             {/* Top Search Bar */}
             <form
+              role="search"
               onSubmit={(e) => {
                 e.preventDefault();
                 const target = e.currentTarget.elements.namedItem('navSearch') as HTMLInputElement;
                 if (target && target.value.trim()) {
-                  window.location.href = `/search?q=${encodeURIComponent(target.value.trim())}`;
+                  router.push(`/search?q=${encodeURIComponent(target.value.trim())}`);
                 }
               }}
               className="relative flex items-center shrink-0"
             >
-              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 pointer-events-none" />
+              <Search aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute left-3 pointer-events-none" />
               <input
                 name="navSearch"
-                type="text"
+                type="search"
+                aria-label="Search any food"
                 placeholder="Search any food..."
                 className="pl-8 pr-8 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 w-32 xl:w-44 transition-all font-medium"
               />
               <button
                 type="submit"
-                aria-label="Search"
+                aria-label="Submit food search"
                 className="absolute right-2.5 p-1 text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer"
               >
-                <ArrowRight className="w-3.5 h-3.5" />
+                <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" />
               </button>
             </form>
 
@@ -662,11 +684,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               {darkMode ? <Sun className="w-5 h-5 text-amber-400" /> : <Moon className="w-5 h-5 text-slate-700 dark:text-slate-300" />}
             </button>
             <button
+              type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Toggle navigation menu"
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-nav-drawer"
               className="p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X aria-hidden="true" className="w-6 h-6" /> : <Menu aria-hidden="true" className="w-6 h-6" />}
             </button>
           </div>
         </div>
@@ -674,7 +699,11 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       {/* Mobile & Tablet Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-2 pb-6 space-y-2">
+        <nav
+          id="mobile-nav-drawer"
+          aria-label="Mobile navigation"
+          className="lg:hidden border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-2 pb-6 space-y-2"
+        >
           {navLinks.map((link) => {
             if (link.hasSubmenu) {
               const isFoods = link.submenuType === 'foods';
@@ -757,6 +786,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               {['EN', 'ES', 'FR'].map((lang) => (
                 <button
                   key={lang}
+                  type="button"
+                  aria-pressed={selectedLang === lang}
                   onClick={() => setSelectedLang(lang)}
                   className={`px-2.5 py-1 text-xs rounded-md font-semibold cursor-pointer ${selectedLang === lang
                     ? 'bg-emerald-600 text-white'
@@ -775,7 +806,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             Login / Sign Up
           </Link>
-        </div>
+        </nav>
       )}
     </header>
   );

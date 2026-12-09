@@ -40,8 +40,17 @@ export const SimilarFoodsSection: React.FC<SimilarFoodsSectionProps> = ({
         {foods.map((food) => (
           <div
             key={food.id}
+            role="button"
+            tabIndex={0}
+            aria-label={`Select ${food.name}`}
             onClick={() => onSelectFood(food.id)}
-            className="group p-3 rounded-2xl border border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 hover:bg-white dark:hover:bg-slate-800 hover:shadow-md transition-all duration-300 cursor-pointer flex flex-col items-center text-center space-y-2"
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onSelectFood(food.id);
+              }
+            }}
+            className="group p-3 rounded-2xl border border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 hover:bg-white dark:hover:bg-slate-800 hover:shadow-md transition-all duration-300 cursor-pointer flex flex-col items-center text-center space-y-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
           >
             <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shadow-xs border border-slate-100 dark:border-slate-700 group-hover:scale-105 transition-transform duration-300">
               <img

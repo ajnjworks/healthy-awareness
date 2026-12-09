@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   X,
   Scale,
@@ -38,11 +38,13 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<'label' | 'macros' | 'micros' | 'health'>('label');
   const [portionMode, setPortionMode] = useState<'100g' | 'serving'>('100g');
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
 
-  // Close on ESC key and prevent body scroll
+  // Close on ESC key, lock scroll, and restore focus
   useEffect(() => {
     if (!isOpen) return;
 
+    const previousFocus = document.activeElement as HTMLElement | null;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
@@ -50,10 +52,12 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
     window.addEventListener('keydown', handleKeyDown);
     const originalOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    setTimeout(() => closeBtnRef.current?.focus(), 50);
 
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = originalOverflow;
+      previousFocus?.focus?.();
     };
   }, [isOpen, onClose]);
 
@@ -203,6 +207,8 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
           </div>
 
           <button
+            ref={closeBtnRef}
+            type="button"
             onClick={onClose}
             aria-label="Close dialog"
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors cursor-pointer"

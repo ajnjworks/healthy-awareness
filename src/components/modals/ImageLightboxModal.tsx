@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import {
   X,
   ZoomIn,
@@ -30,6 +30,7 @@ export const ImageLightboxModal: React.FC<ImageLightboxModalProps> = ({
   badge,
 }) => {
   const [zoomLevel, setZoomLevel] = useState<number>(1);
+  const dialogRef = useRef<HTMLDivElement>(null);
 
   // Reset zoom whenever modal opens
   useEffect(() => {
@@ -38,13 +39,16 @@ export const ImageLightboxModal: React.FC<ImageLightboxModalProps> = ({
     }
   }, [isOpen]);
 
-  // Lock body scroll when modal is open
+  // Lock body scroll and manage focus when modal is open
   useEffect(() => {
     if (isOpen) {
+      const previousFocus = document.activeElement as HTMLElement | null;
       const originalOverflow = document.body.style.overflow;
       document.body.style.overflow = 'hidden';
+      setTimeout(() => dialogRef.current?.focus(), 50);
       return () => {
         document.body.style.overflow = originalOverflow;
+        previousFocus?.focus?.();
       };
     }
   }, [isOpen]);
@@ -91,10 +95,12 @@ export const ImageLightboxModal: React.FC<ImageLightboxModalProps> = ({
 
   return (
     <div
+      ref={dialogRef}
       role="dialog"
       aria-modal="true"
+      tabIndex={-1}
       aria-label={`Full size image preview of ${title}`}
-      className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex flex-col justify-between p-3 sm:p-6 animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex flex-col justify-between p-3 sm:p-6 animate-in fade-in duration-200 focus:outline-none"
       onClick={onClose}
     >
       {/* Top Header Bar */}

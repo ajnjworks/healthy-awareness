@@ -57,6 +57,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
   useEffect(() => {
     if (!isOpen) return;
 
+    const previousFocus = document.activeElement as HTMLElement | null;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
@@ -65,14 +66,14 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
     const originalOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
 
-    // Focus input on open
     setTimeout(() => {
       inputRef.current?.focus();
-    }, 100);
+    }, 50);
 
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = originalOverflow;
+      previousFocus?.focus?.();
     };
   }, [isOpen, onClose]);
 
@@ -82,7 +83,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={title}
+      aria-labelledby="food-select-modal-title"
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/75 backdrop-blur-sm animate-fade-in"
       onClick={onClose}
     >
@@ -93,29 +94,31 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
         {/* Header */}
         <div className="px-5 sm:px-6 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between bg-slate-50/80 dark:bg-slate-800/50">
           <div>
-            <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+            <h2 id="food-select-modal-title" className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
               {title}
-            </h3>
+            </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Select from {allFoods.length} verified foods in our healthy catalog
             </p>
           </div>
           <button
+            type="button"
             onClick={onClose}
             aria-label="Close food selection"
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
-            <X className="w-5 h-5" />
+            <X aria-hidden="true" className="w-5 h-5" />
           </button>
         </div>
 
         {/* Search Bar & Category Filter Bar */}
         <div className="p-4 border-b border-slate-100 dark:border-slate-800 space-y-3 bg-white dark:bg-slate-900">
           <div className="relative">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search aria-hidden="true" className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               ref={inputRef}
-              type="text"
+              type="search"
+              aria-label={`Search ${title}`}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search food by name (e.g. pecans, chia, spinach, salmon)..."

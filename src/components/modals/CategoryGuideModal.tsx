@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { X, BookOpen, CheckCircle, Sparkles, Clock, ShieldCheck, Thermometer } from 'lucide-react';
 
 export interface CategoryGuideModalProps {
@@ -14,9 +14,12 @@ export const CategoryGuideModal: React.FC<CategoryGuideModalProps> = ({
   onClose,
   guideTitle,
 }) => {
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+
   useEffect(() => {
     if (!isOpen) return;
 
+    const previousFocus = document.activeElement as HTMLElement | null;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
@@ -24,10 +27,12 @@ export const CategoryGuideModal: React.FC<CategoryGuideModalProps> = ({
     window.addEventListener('keydown', handleKeyDown);
     const originalOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    setTimeout(() => closeBtnRef.current?.focus(), 50);
 
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = originalOverflow;
+      previousFocus?.focus?.();
     };
   }, [isOpen, onClose]);
 
@@ -37,7 +42,7 @@ export const CategoryGuideModal: React.FC<CategoryGuideModalProps> = ({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label={guideTitle}
+      aria-labelledby="category-guide-modal-title"
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/75 backdrop-blur-sm animate-fade-in"
       onClick={onClose}
     >
@@ -48,25 +53,27 @@ export const CategoryGuideModal: React.FC<CategoryGuideModalProps> = ({
         {/* Header */}
         <div className="px-5 sm:px-7 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between bg-slate-50/80 dark:bg-slate-800/50">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 flex items-center justify-center" aria-hidden="true">
               <BookOpen className="w-5 h-5" />
             </div>
             <div>
               <div className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
                 Nutritional & Culinary Handbook
               </div>
-              <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+              <h2 id="category-guide-modal-title" className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
                 {guideTitle}
-              </h3>
+              </h2>
             </div>
           </div>
 
           <button
+            ref={closeBtnRef}
+            type="button"
             onClick={onClose}
             aria-label="Close guide"
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
-            <X className="w-5 h-5" />
+            <X aria-hidden="true" className="w-5 h-5" />
           </button>
         </div>
 

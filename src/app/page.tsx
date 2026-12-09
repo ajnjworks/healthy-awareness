@@ -151,7 +151,7 @@ export default function Home() {
       />
 
       {/* Main Content Area */}
-      <main className="flex-1 space-y-4 w-full min-w-0 max-w-full overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 space-y-4 w-full min-w-0 max-w-full overflow-hidden">
         {/* Hero Section with Search & Banner */}
         <HeroSection onSearch={handleSearch} activeQuery={searchQuery} />
 

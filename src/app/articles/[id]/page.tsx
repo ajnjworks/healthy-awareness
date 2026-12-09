@@ -1,6 +1,8 @@
+import type { Metadata } from 'next';
 import ArticleDetailClient from './ArticleDetailClient';
 import articlesRaw from '../../../data/articlesData.json';
 import { GUIDE_ARTICLES } from '../../../data/articleGuidesData';
+import { getArticleMetadata } from '@/utils/seoMetadata';
 
 export const dynamicParams = false;
 
@@ -14,7 +16,6 @@ export function generateStaticParams() {
 
   const guideIds = Object.keys(GUIDE_ARTICLES);
 
-  // Comprehensive list of all article slugs referenced across navigation, category guides, and sidebar
   const categoryGuideSlugs = [
     'how-to-eat-fruits',
     'vegetable-cooking-guide',
@@ -55,6 +56,15 @@ export function generateStaticParams() {
   );
 
   return allIds.map((id) => ({ id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  return getArticleMetadata(id);
 }
 
 export default function ArticleDetailPage() {

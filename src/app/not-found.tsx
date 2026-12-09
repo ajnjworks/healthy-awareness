@@ -144,7 +144,7 @@ export default function NotFoundPage() {
       />
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-12">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-12">
         {/* 1. HERO 404 SECTION */}
         <section className="bg-white dark:bg-slate-900 rounded-[32px] p-6 sm:p-10 lg:p-12 border border-slate-200/70 dark:border-slate-800 shadow-xs relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -267,8 +267,17 @@ export default function NotFoundPage() {
             {quickLinks.map((item, idx) => (
               <div
                 key={idx}
+                role="link"
+                tabIndex={0}
+                aria-label={`Go to ${item.title}`}
                 onClick={() => router.push(item.path)}
-                className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col items-center text-center space-y-3 cursor-pointer group"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    router.push(item.path);
+                  }
+                }}
+                className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col items-center text-center space-y-3 cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
               >
                 <div className="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/80 border border-emerald-100 dark:border-emerald-900/60 flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
                   {item.icon}

@@ -1,238 +1,102 @@
 import { MetadataRoute } from 'next';
+import { getAllCanonicalFoodSitemapEntries, SITE_URL } from '@/utils/seoMetadata';
+import { getAllRecipeIds } from '@/utils/recipeHelper';
+import articlesRaw from '@/data/articlesData.json';
+import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
 
 export const dynamic = 'force-static';
 
+const CATEGORY_SLUGS = [
+  'fruits',
+  'vegetables',
+  'greens',
+  'groceries',
+  'nuts-seeds',
+  'fishes',
+  'meats',
+  'eggs',
+  'grains-cereals',
+  'cooking-oils',
+  'beverages',
+  'sweeteners',
+  'dairy',
+  'seeds',
+  'pulses',
+  'millets',
+  'spices',
+  'sprouts',
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://healthylife.app';
+  const now = new Date();
+
+  const staticRoutes: Array<{ path: string; changeFrequency: 'daily' | 'weekly' | 'monthly'; priority: number }> = [
+    { path: '/', changeFrequency: 'daily', priority: 1.0 },
+    { path: '/healthy-foods/', changeFrequency: 'daily', priority: 0.95 },
+    { path: '/healthy-tips/', changeFrequency: 'daily', priority: 0.9 },
+    { path: '/recipes/', changeFrequency: 'daily', priority: 0.9 },
+    { path: '/seasonal-foods/', changeFrequency: 'weekly', priority: 0.85 },
+    { path: '/articles/', changeFrequency: 'weekly', priority: 0.85 },
+    { path: '/compare-foods/', changeFrequency: 'weekly', priority: 0.85 },
+    { path: '/faqs/', changeFrequency: 'weekly', priority: 0.8 },
+    { path: '/about-us/', changeFrequency: 'monthly', priority: 0.7 },
+    { path: '/contact-us/', changeFrequency: 'monthly', priority: 0.7 },
+    { path: '/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
+    { path: '/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
+  ];
+
+  const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
+    url: route.path === '/' ? SITE_URL : `${SITE_URL}${route.path}`,
+    lastModified: now,
+    changeFrequency: route.changeFrequency,
+    priority: route.priority,
+  }));
+
+  const categoryEntries: MetadataRoute.Sitemap = CATEGORY_SLUGS.map((slug) => ({
+    url: `${SITE_URL}/healthy-foods/${slug}/`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.9,
+  }));
+
+  const foodEntries: MetadataRoute.Sitemap = getAllCanonicalFoodSitemapEntries().map((entry) => ({
+    url: entry.url,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  }));
+
+  const articleIds = Array.from(
+    new Set([
+      ...((articlesRaw.articleList || []) as Array<{ id?: string; slug?: string }>)
+        .map((a) => a.id || a.slug)
+        .filter((v): v is string => Boolean(v && v !== '[id]')),
+      ...Object.keys(GUIDE_ARTICLES),
+    ])
+  );
+  const articleEntries: MetadataRoute.Sitemap = articleIds.map((id) => ({
+    url: `${SITE_URL}/articles/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
+  const recipeEntries: MetadataRoute.Sitemap = getAllRecipeIds()
+    .filter((id) => id && id !== '[id]')
+    .map((id) => ({
+      url: `${SITE_URL}/recipes/${encodeURIComponent(id)}/`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.75,
+    }));
 
   return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/healthy-foods`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/fruits`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/vegetables`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/greens`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/groceries`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/nuts-seeds`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/fishes`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/meats`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/eggs`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/grains-cereals`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/cooking-oils`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/beverages`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/sweeteners`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/dairy`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/seeds`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/pulses`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/millets`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/spices`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/sprouts`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/salmon`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/chicken-breast`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/chicken-egg`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/vegetables/spinach`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/fruits/apple`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/nuts-seeds/almonds`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/healthy-foods/groceries/oats`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/login`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/healthy-tips`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/recipes`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/seasonal-foods`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/articles`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/compare-foods`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about-us`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/contact-us`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/terms-and-conditions`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${baseUrl}/privacy-policy`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${baseUrl}/faqs`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
+    ...staticEntries,
+    ...categoryEntries,
+    ...foodEntries,
+    ...articleEntries,
+    ...recipeEntries,
   ];
 }

@@ -93,7 +93,7 @@ export default function LoginPage() {
       </header>
 
       {/* Main Body Container */}
-      <main className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-4 sm:py-8 flex flex-col justify-center gap-12 z-10">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-4 sm:py-8 flex flex-col justify-center gap-12 z-10">
         {/* Split Grid: Left Hero Branding vs Right Admin Login Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* LEFT 6 COLS: Hero Branding & Secure Access Note */}
@@ -165,13 +165,15 @@ export default function LoginPage() {
               <form onSubmit={handleLogin} className="space-y-4">
                 {/* Email Input */}
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-800 dark:text-slate-200">
+                  <label htmlFor="login-email" className="block text-xs font-bold text-slate-800 dark:text-slate-200">
                     Email Address
                   </label>
                   <div className="relative flex items-center">
-                    <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 pointer-events-none" />
+                    <Mail aria-hidden="true" className="w-4 h-4 text-slate-400 absolute left-3.5 pointer-events-none" />
                     <input
+                      id="login-email"
                       type="email"
+                      aria-label="Email Address"
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
@@ -183,13 +185,15 @@ export default function LoginPage() {
 
                 {/* Password Input */}
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-800 dark:text-slate-200">
+                  <label htmlFor="login-password" className="block text-xs font-bold text-slate-800 dark:text-slate-200">
                     Password
                   </label>
                   <div className="relative flex items-center">
-                    <Lock className="w-4 h-4 text-slate-400 absolute left-3.5 pointer-events-none" />
+                    <Lock aria-hidden="true" className="w-4 h-4 text-slate-400 absolute left-3.5 pointer-events-none" />
                     <input
+                      id="login-password"
                       type={showPassword ? 'text' : 'password'}
+                      aria-label="Password"
                       required
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
@@ -199,10 +203,11 @@ export default function LoginPage() {
                     <button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
-                      aria-label="Toggle password visibility"
+                      aria-label={showPassword ? 'Hide password' : 'Show password'}
+                      aria-pressed={showPassword}
                       className="absolute right-3.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors cursor-pointer"
                     >
-                      {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      {showPassword ? <EyeOff aria-hidden="true" className="w-4 h-4" /> : <Eye aria-hidden="true" className="w-4 h-4" />}
                     </button>
                   </div>
                 </div>

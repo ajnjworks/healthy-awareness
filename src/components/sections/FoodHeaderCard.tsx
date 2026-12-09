@@ -75,12 +75,13 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
           tabIndex={0}
           onClick={() => setIsLightboxOpen(true)}
           onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
+            if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+              e.preventDefault();
               setIsLightboxOpen(true);
             }
           }}
-          className="md:col-span-5 relative aspect-square w-full max-w-full rounded-2xl overflow-hidden border border-slate-200/70 dark:border-slate-800 shadow-xs bg-slate-100/70 dark:bg-slate-800/60 p-4 sm:p-6 flex items-center justify-center group cursor-pointer focus:outline-hidden"
-          aria-label="Click to enlarge image"
+          className="md:col-span-5 relative aspect-square w-full max-w-full rounded-2xl overflow-hidden border border-slate-200/70 dark:border-slate-800 shadow-xs bg-slate-100/70 dark:bg-slate-800/60 p-4 sm:p-6 flex items-center justify-center group cursor-pointer focus:outline-hidden focus-visible:ring-2 focus-visible:ring-emerald-500"
+          aria-label={`Enlarge ${food.name} image`}
         >
           <img
             src={food.image}

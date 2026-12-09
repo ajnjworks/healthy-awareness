@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/utils/seoMetadata';
 
 export const dynamic = 'force-static';
 
@@ -7,8 +8,9 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/private/'],
+      disallow: ['/private/', '/maintenance/', '/404/', '/thank-you/'],
     },
-    sitemap: 'https://healthylife.app/sitemap.xml',
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
   };
 }

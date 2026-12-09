@@ -287,7 +287,7 @@ function CompareFoodsContent() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Compare Foods' }]} />
 
@@ -466,9 +466,10 @@ function CompareFoodsContent() {
                 </label>
                 <div className="relative flex-1">
                   <select
+                    aria-label={`${foodA.name} portion size`}
                     value={portionA}
                     onChange={(e) => setPortionA(e.target.value as any)}
-                    className="w-full appearance-none bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2 pl-3 pr-8 rounded-xl shadow-xs focus:outline-none cursor-pointer"
+                    className="w-full appearance-none bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2 pl-3 pr-8 rounded-xl shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                   >
                     <option value="100g">100g (Standard Reference)</option>
                     <option value="serving">Standard Serving</option>
@@ -483,9 +484,10 @@ function CompareFoodsContent() {
                 </label>
                 <div className="relative flex-1">
                   <select
+                    aria-label={`${foodB.name} portion size`}
                     value={portionB}
                     onChange={(e) => setPortionB(e.target.value as any)}
-                    className="w-full appearance-none bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2 pl-3 pr-8 rounded-xl shadow-xs focus:outline-none cursor-pointer"
+                    className="w-full appearance-none bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2 pl-3 pr-8 rounded-xl shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                   >
                     <option value="100g">100g (Standard Reference)</option>
                     <option value="serving">Standard Serving</option>
@@ -807,9 +809,18 @@ function CompareFoodsContent() {
             {relatedFoods.map((item, idx) => (
               <div
                 key={`${item.category || 'rel'}-${item.id}-${idx}`}
+                role="button"
+                tabIndex={0}
+                aria-label={`Compare ${foodA.name} with ${item.name}`}
                 onClick={() => updateComparison(foodAId, item.id)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    updateComparison(foodAId, item.id);
+                  }
+                }}
                 title={`Compare ${foodA.name} with ${item.name}`}
-                className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center space-y-3 cursor-pointer relative"
+                className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center space-y-3 cursor-pointer relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
               >
                 <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-[10px] font-black border border-emerald-200 dark:border-emerald-800">
                   ⭐ {item.rating}

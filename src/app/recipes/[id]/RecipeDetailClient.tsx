@@ -71,7 +71,7 @@ export default function RecipeDetailClient() {
             else if (item === 'Healthy Recipes') router.push('/recipes');
           }}
         />
-        <main className="flex-1 max-w-4xl mx-auto px-4 py-16 text-center space-y-6 flex flex-col items-center justify-center">
+        <main id="main-content" tabIndex={-1} className="flex-1 max-w-4xl mx-auto px-4 py-16 text-center space-y-6 flex flex-col items-center justify-center">
           <div className="p-4 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600">
             <Utensils className="w-10 h-10" />
           </div>
@@ -115,7 +115,7 @@ export default function RecipeDetailClient() {
       />
 
       {/* Main Container */}
-      <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-8">
         {/* Breadcrumb Navigation */}
         <Breadcrumb items={breadcrumbItems} />
 
@@ -298,8 +298,17 @@ export default function RecipeDetailClient() {
                   return (
                     <li
                       key={idx}
+                      role="checkbox"
+                      aria-checked={isChecked}
+                      tabIndex={0}
                       onClick={() => toggleIngredient(idx)}
-                      className={`p-3 rounded-xl border transition-all cursor-pointer flex items-start gap-3 select-none ${
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          toggleIngredient(idx);
+                        }
+                      }}
+                      className={`p-3 rounded-xl border transition-all cursor-pointer flex items-start gap-3 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
                         isChecked
                           ? 'bg-emerald-50/60 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800/80 text-emerald-800 dark:text-emerald-300'
                           : 'bg-slate-50/70 dark:bg-slate-800/40 border-slate-100 dark:border-slate-700/60 text-slate-700 dark:text-slate-300 hover:border-slate-300'
@@ -390,8 +399,17 @@ export default function RecipeDetailClient() {
                   return (
                     <div
                       key={idx}
+                      role="checkbox"
+                      aria-checked={isDone}
+                      tabIndex={0}
                       onClick={() => toggleStep(idx)}
-                      className={`p-4 rounded-2xl border transition-all cursor-pointer flex gap-4 ${
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          toggleStep(idx);
+                        }
+                      }}
+                      className={`p-4 rounded-2xl border transition-all cursor-pointer flex gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
                         isDone
                           ? 'bg-emerald-50/40 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800/80'
                           : 'bg-slate-50/60 dark:bg-slate-800/30 border-slate-100 dark:border-slate-700/60 hover:border-emerald-200'

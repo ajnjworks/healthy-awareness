@@ -101,7 +101,7 @@ export default function PrivacyPolicyPage() {
       />
 
       {/* Main Content Layout Container */}
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Privacy Policy' }]} />
 
@@ -320,6 +320,7 @@ export default function PrivacyPolicyPage() {
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
+                    aria-label="Email address for updates"
                     required
                     placeholder="Enter your email"
                     value={email}
