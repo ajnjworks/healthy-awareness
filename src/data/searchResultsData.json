@@ -1,6 +1,6 @@
 {
   "searchQuery": "fruits",
-  "totalResults": 632,
+  "totalResults": 764,
   "hero": {
     "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80"
   },
@@ -8,22 +8,22 @@
     {
       "id": "all",
       "label": "All Categories",
-      "count": 632
+      "count": 764
     },
     {
       "id": "fruits",
       "label": "Fruits",
-      "count": 101
+      "count": 114
     },
     {
       "id": "vegetables",
       "label": "Vegetables",
-      "count": 99
+      "count": 115
     },
     {
       "id": "groceries",
       "label": "Groceries & Pantry",
-      "count": 84
+      "count": 90
     },
     {
       "id": "nuts-seeds",
@@ -33,12 +33,12 @@
     {
       "id": "fishes",
       "label": "Fishes & Seafood",
-      "count": 71
+      "count": 91
     },
     {
       "id": "meats",
       "label": "Meats & Poultry",
-      "count": 58
+      "count": 65
     },
     {
       "id": "eggs",
@@ -48,37 +48,37 @@
     {
       "id": "sweeteners",
       "label": "Sweeteners & Sugars",
-      "count": 4
+      "count": 9
     },
     {
       "id": "beverages",
       "label": "Beverages & Drinks",
-      "count": 107
+      "count": 112
     },
     {
       "id": "cooking-oils",
       "label": "Cooking Oils & Fats",
-      "count": 6
+      "count": 14
     },
     {
       "id": "grains-cereals",
       "label": "Grains & Cereals",
-      "count": 11
+      "count": 19
     },
     {
       "id": "dairy",
       "label": "Milk & Dairy",
-      "count": 9
+      "count": 18
     },
     {
       "id": "seeds",
       "label": "Nutrient Seeds",
-      "count": 5
+      "count": 10
     },
     {
       "id": "pulses",
       "label": "Pulses, Dals & Legumes",
-      "count": 10
+      "count": 17
     },
     {
       "id": "millets",
@@ -88,7 +88,7 @@
     {
       "id": "spices",
       "label": "Spices & Herbs",
-      "count": 7
+      "count": 20
     }
   ],
   "benefits": [
@@ -2970,7 +2970,7 @@
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
-      "score": 8.8,
+      "score": 9.7,
       "benefits": [
         "immunity",
         "digestion"
@@ -2997,7 +2997,7 @@
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
-      "score": 9.5,
+      "score": 9.7,
       "benefits": [
         "immunity",
         "digestion"
@@ -4100,8 +4100,8 @@
     },
     {
       "id": "yam",
-      "name": "Yam",
-      "subtitle": "Nutritious tubers supporting overall wellness & daily vitality",
+      "name": "White Yam (True Yam)",
+      "subtitle": "Cylindrical rough-brown true yam with white flesh, 816mg potassium & steady starch energy",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
@@ -4118,12 +4118,17 @@
       ],
       "image": "/vegetables/images/yam.webp",
       "actionText": "View Details",
-      "botanicalName": "Dioscorea spp.",
+      "botanicalName": "Dioscorea rotundata",
       "nutrients": [
-        "Rich in Micronutrients",
-        "Dietary Fiber"
+        "118 kcal",
+        "4.1g Fiber"
       ],
-      "tags": []
+      "tags": [
+        "white yam",
+        "true yam",
+        "yam",
+        "dioscorea"
+      ]
     },
     {
       "id": "raw-banana",
@@ -4429,7 +4434,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.2,
+      "score": 8.9,
       "benefits": [
         "energy",
         "heart"
@@ -4456,7 +4461,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.7,
+      "score": 9.6,
       "benefits": [
         "energy",
         "heart"
@@ -4483,7 +4488,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 9.9,
       "benefits": [
         "energy",
         "heart"
@@ -4537,7 +4542,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.8,
+      "score": 9.1,
       "benefits": [
         "energy",
         "heart"
@@ -4564,7 +4569,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.3,
+      "score": 9.1,
       "benefits": [
         "energy",
         "heart"
@@ -4618,7 +4623,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.1,
+      "score": 9.7,
       "benefits": [
         "energy",
         "heart"
@@ -4645,7 +4650,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.6,
+      "score": 9.5,
       "benefits": [
         "energy",
         "heart"
@@ -4672,7 +4677,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.9,
+      "score": 9.8,
       "benefits": [
         "energy",
         "heart"
@@ -4699,7 +4704,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.4,
+      "score": 9.1,
       "benefits": [
         "energy",
         "heart"
@@ -4726,7 +4731,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.7,
+      "score": 9.8,
       "benefits": [
         "energy",
         "heart"
@@ -4780,7 +4785,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.7,
+      "score": 9.5,
       "benefits": [
         "energy",
         "heart"
@@ -4807,7 +4812,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 9.4,
       "benefits": [
         "energy",
         "heart"
@@ -4834,7 +4839,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.5,
+      "score": 9.8,
       "benefits": [
         "energy",
         "heart"
@@ -4888,7 +4893,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.3,
+      "score": 7.4,
       "benefits": [
         "energy",
         "heart"
@@ -4915,7 +4920,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.8,
+      "score": 9.1,
       "benefits": [
         "energy",
         "heart"
@@ -4942,7 +4947,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.1,
+      "score": 9.3,
       "benefits": [
         "energy",
         "heart"
@@ -4996,7 +5001,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.9,
+      "score": 9.3,
       "benefits": [
         "energy",
         "heart"
@@ -5023,7 +5028,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.4,
+      "score": 8.9,
       "benefits": [
         "energy",
         "heart"
@@ -5050,7 +5055,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.7,
+      "score": 9.6,
       "benefits": [
         "energy",
         "heart"
@@ -5077,7 +5082,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.2,
+      "score": 9.6,
       "benefits": [
         "energy",
         "heart"
@@ -5131,7 +5136,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 9.5,
       "benefits": [
         "energy",
         "heart"
@@ -5158,7 +5163,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.5,
+      "score": 9.8,
       "benefits": [
         "energy",
         "heart"
@@ -5344,7 +5349,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.4,
+      "score": 7.2,
       "benefits": [
         "energy",
         "heart"
@@ -5398,7 +5403,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.2,
+      "score": 9.8,
       "benefits": [
         "energy",
         "heart"
@@ -5425,7 +5430,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.7,
+      "score": 7.4,
       "benefits": [
         "energy",
         "heart"
@@ -5452,7 +5457,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 9.2,
       "benefits": [
         "energy",
         "heart"
@@ -5479,7 +5484,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.5,
+      "score": 8.9,
       "benefits": [
         "energy",
         "heart"
@@ -5506,7 +5511,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.8,
+      "score": 9.2,
       "benefits": [
         "energy",
         "heart"
@@ -5533,7 +5538,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.3,
+      "score": 9.2,
       "benefits": [
         "energy",
         "heart"
@@ -5560,7 +5565,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.8,
+      "score": 9.6,
       "benefits": [
         "energy",
         "heart"
@@ -5611,7 +5616,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.6,
+      "score": 8.5,
       "benefits": [
         "energy",
         "heart"
@@ -5665,7 +5670,7 @@
       "category": "SWEETENERS & SUGARS",
       "categoryId": "sweeteners",
       "type": "food",
-      "score": 2.0,
+      "score": 2,
       "benefits": [],
       "foodType": "organic",
       "dietTypes": [
@@ -5689,7 +5694,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.7,
+      "score": 7,
       "benefits": [
         "energy",
         "heart"
@@ -5716,7 +5721,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.2,
+      "score": 7.4,
       "benefits": [
         "energy",
         "heart"
@@ -5743,7 +5748,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.7,
+      "score": 7.9,
       "benefits": [
         "energy",
         "heart"
@@ -5770,7 +5775,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 6.4,
       "benefits": [
         "energy",
         "heart"
@@ -5797,7 +5802,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.5,
+      "score": 6.5,
       "benefits": [
         "energy",
         "heart"
@@ -5824,7 +5829,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 5.0,
+      "score": 5,
       "benefits": [],
       "foodType": "organic",
       "dietTypes": [
@@ -5875,7 +5880,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.8,
+      "score": 9.5,
       "benefits": [
         "energy",
         "heart"
@@ -5902,7 +5907,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.1,
+      "score": 9.4,
       "benefits": [
         "energy",
         "heart"
@@ -5929,7 +5934,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.6,
+      "score": 9.4,
       "benefits": [
         "energy",
         "heart"
@@ -5956,7 +5961,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.9,
+      "score": 9.3,
       "benefits": [
         "energy",
         "heart"
@@ -6010,7 +6015,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.7,
+      "score": 9.5,
       "benefits": [
         "energy",
         "heart"
@@ -6037,7 +6042,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.2,
+      "score": 9.4,
       "benefits": [
         "energy",
         "heart"
@@ -6064,7 +6069,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.7,
+      "score": 9.1,
       "benefits": [
         "energy",
         "heart"
@@ -6091,7 +6096,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 9.2,
       "benefits": [
         "energy",
         "heart"
@@ -6118,7 +6123,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.5,
+      "score": 9.2,
       "benefits": [
         "energy",
         "heart"
@@ -6140,12 +6145,12 @@
     },
     {
       "id": "asafoetida",
-      "name": "Asafoetida / Hing",
-      "subtitle": "Wholesome kitchen staple essential for daily wholesome cooking & balance",
+      "name": "Asafoetida (Hing)",
+      "subtitle": "Aromatic digestive resin (Asafoetida / Kayam) that eases bloating and seasons dals",
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.8,
+      "score": 9,
       "benefits": [
         "energy",
         "heart"
@@ -6158,7 +6163,7 @@
       ],
       "image": "/groceries/images/asafoetida.webp",
       "actionText": "View Details",
-      "botanicalName": "Ferula spp.",
+      "botanicalName": "Ferula asafoetida (Perungayam / Kayam)",
       "nutrients": [
         "Plant Nutrition",
         "Energy Source"
@@ -6226,7 +6231,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.1,
+      "score": 9.3,
       "benefits": [
         "energy",
         "heart"
@@ -6253,7 +6258,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.6,
+      "score": 9.1,
       "benefits": [
         "energy",
         "heart"
@@ -6280,7 +6285,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 8.9,
+      "score": 9.8,
       "benefits": [
         "energy",
         "heart"
@@ -6388,7 +6393,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.7,
+      "score": 3.8,
       "benefits": [
         "energy",
         "heart"
@@ -6415,7 +6420,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9,
+      "score": 5,
       "benefits": [
         "energy",
         "heart"
@@ -6442,7 +6447,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.5,
+      "score": 4.5,
       "benefits": [
         "energy",
         "heart"
@@ -6523,7 +6528,7 @@
       "category": "GROCERIES & PANTRY",
       "categoryId": "groceries",
       "type": "food",
-      "score": 9.8,
+      "score": 6.2,
       "benefits": [
         "energy",
         "heart"
@@ -7441,7 +7446,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9,
+      "score": 9.4,
       "benefits": [
         "heart",
         "brain"
@@ -7469,7 +7474,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9.3,
+      "score": 9.8,
       "benefits": [
         "heart",
         "brain"
@@ -7497,7 +7502,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9.6,
+      "score": 9.5,
       "benefits": [
         "heart",
         "brain"
@@ -7525,7 +7530,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9,
+      "score": 8.9,
       "benefits": [
         "heart",
         "brain"
@@ -7553,7 +7558,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9.3,
+      "score": 8.9,
       "benefits": [
         "heart",
         "brain"
@@ -7581,7 +7586,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9.6,
+      "score": 9.4,
       "benefits": [
         "heart",
         "brain"
@@ -7609,7 +7614,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9,
+      "score": 9.2,
       "benefits": [
         "heart",
         "brain"
@@ -7665,7 +7670,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9.6,
+      "score": 9.4,
       "benefits": [
         "heart",
         "brain"
@@ -7693,7 +7698,7 @@
       "category": "NUTS & SEEDS",
       "categoryId": "nuts-seeds",
       "type": "food",
-      "score": 9,
+      "score": 9.3,
       "benefits": [
         "heart",
         "brain"
@@ -8617,7 +8622,7 @@
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
       "type": "food",
-      "score": 9.6,
+      "score": 6.4,
       "benefits": [
         "heart",
         "brain",
@@ -8645,7 +8650,7 @@
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
       "type": "food",
-      "score": 9.7,
+      "score": 6.4,
       "benefits": [
         "heart",
         "brain",
@@ -8836,7 +8841,7 @@
     },
     {
       "id": "vanjaram",
-      "name": "Vanjaram",
+      "name": "Seer Fish (Spanish Mackerel)",
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
@@ -8869,7 +8874,7 @@
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
       "type": "food",
-      "score": 9.6,
+      "score": 7.4,
       "benefits": [
         "heart",
         "brain",
@@ -8920,7 +8925,7 @@
     },
     {
       "id": "kora-fish",
-      "name": "Kora fish",
+      "name": "Indian Croaker",
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
@@ -8948,7 +8953,7 @@
     },
     {
       "id": "nethili",
-      "name": "Nethili",
+      "name": "Indian Anchovy",
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
@@ -8976,7 +8981,7 @@
     },
     {
       "id": "mathi",
-      "name": "Mathi",
+      "name": "Indian Oil Sardine",
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
@@ -9004,7 +9009,7 @@
     },
     {
       "id": "parava-fish",
-      "name": "Parava fish",
+      "name": "Malabar Trevally",
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
@@ -10437,7 +10442,7 @@
       "category": "MEATS & POULTRY",
       "categoryId": "meats",
       "type": "food",
-      "score": 8.8,
+      "score": 7.8,
       "benefits": [
         "muscle",
         "energy",
@@ -10773,7 +10778,7 @@
       "category": "MEATS & POULTRY",
       "categoryId": "meats",
       "type": "food",
-      "score": 9.2,
+      "score": 7.2,
       "benefits": [
         "muscle",
         "energy",
@@ -11221,7 +11226,7 @@
       "category": "MEATS & POULTRY",
       "categoryId": "meats",
       "type": "food",
-      "score": 9.5,
+      "score": 7,
       "benefits": [
         "muscle",
         "energy",
@@ -11651,7 +11656,7 @@
       "category": "SWEETENERS & SUGARS",
       "categoryId": "sweeteners",
       "type": "food",
-      "score": 9,
+      "score": 7,
       "benefits": [
         "energy",
         "digestion"
@@ -11679,7 +11684,7 @@
       "category": "SWEETENERS & SUGARS",
       "categoryId": "sweeteners",
       "type": "food",
-      "score": 9.4,
+      "score": 7.9,
       "benefits": [
         "energy",
         "digestion"
@@ -11707,7 +11712,7 @@
       "category": "SWEETENERS & SUGARS",
       "categoryId": "sweeteners",
       "type": "food",
-      "score": 9.8,
+      "score": 7.4,
       "benefits": [
         "energy",
         "digestion"
@@ -11735,7 +11740,7 @@
       "category": "BEVERAGES & DRINKS",
       "categoryId": "beverages",
       "type": "food",
-      "score": 9.4,
+      "score": 9.9,
       "benefits": [
         "skin",
         "digestion"
@@ -11996,7 +12001,7 @@
       "category": "COOKING OILS & FATS",
       "categoryId": "cooking-oils",
       "type": "food",
-      "score": 9.8,
+      "score": 7.4,
       "benefits": [
         "heart",
         "energy"
@@ -12275,7 +12280,7 @@
       "category": "GRAINS & CEREALS",
       "categoryId": "grains-cereals",
       "type": "food",
-      "score": 9.3,
+      "score": 7.4,
       "benefits": [
         "energy",
         "digestion"
@@ -13613,7 +13618,7 @@
     },
     {
       "id": "red-banana",
-      "name": "Red Banana (Sevvazhai / Dacca Red)",
+      "name": "Red Banana (Dacca Red)",
       "subtitle": "Beta-carotene rich crimson banana supporting vision, hemoglobin & cellular defense",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -13647,7 +13652,7 @@
     },
     {
       "id": "nendran-banana",
-      "name": "Nendran Banana (Kerala Plantain)",
+      "name": "Cooking Plantain (Kerala Plantain)",
       "subtitle": "High-potassium heritage plantain delivering sustained energy and gentle digestion",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -13681,7 +13686,7 @@
     },
     {
       "id": "yelakki-banana",
-      "name": "Yelakki Banana (Elakki / Baby Banana)",
+      "name": "Baby Banana (Lady Finger)",
       "subtitle": "Aromatic miniature dessert banana with delicate sweetness and easy digestibility",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -13714,7 +13719,7 @@
     },
     {
       "id": "rasthali-banana",
-      "name": "Rasthali Banana (Silk Banana / Malbhog)",
+      "name": "Silk Banana",
       "subtitle": "Silky melt-in-mouth dessert banana revered in traditional wellness for cooling digestive harmony",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -13747,12 +13752,12 @@
     },
     {
       "id": "poovan-banana",
-      "name": "Poovan Banana (Mysore Banana / Champa)",
+      "name": "Mysore Banana",
       "subtitle": "Classic sweet-tangy daily table banana packed with prebiotic soluble fiber and electrolytes",
       "category": "FRUITS",
       "categoryId": "fruits",
       "type": "food",
-      "score": 9.0,
+      "score": 9,
       "benefits": [
         "digestion",
         "immunity",
@@ -13780,7 +13785,7 @@
     },
     {
       "id": "karpooravalli-banana",
-      "name": "Karpooravalli Banana (Ash Banana)",
+      "name": "Ash Banana (Silver Banana)",
       "subtitle": "Intensely sweet ash-dusted medicinal banana celebrated for soothing respiratory and throat comfort",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -13813,7 +13818,7 @@
     },
     {
       "id": "green-banana",
-      "name": "Raw Green Banana (Plantain / Vazhaikkai)",
+      "name": "Raw Green Banana (Plantain)",
       "subtitle": "Unrivaled source of prebiotic Type-2 Resistant Starch for gut microbiome & metabolic balance",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -13950,7 +13955,7 @@
       "category": "FRUITS",
       "categoryId": "fruits",
       "type": "food",
-      "score": 9.0,
+      "score": 9,
       "benefits": [
         "heart",
         "digestion",
@@ -14215,7 +14220,7 @@
       "category": "FRUITS",
       "categoryId": "fruits",
       "type": "food",
-      "score": 9.0,
+      "score": 9,
       "benefits": [
         "digestion",
         "skin",
@@ -14342,7 +14347,7 @@
     },
     {
       "id": "brinjal-striped",
-      "name": "Small Striped Brinjal (Varikathirikai / Gutti Vankaya)",
+      "name": "Small Striped Eggplant",
       "subtitle": "Firm purple-and-white striped tender brinjal, the gold standard for stuffed curries",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14375,7 +14380,7 @@
     },
     {
       "id": "brinjal-green",
-      "name": "Green Brinjal (Pacha Kathirikai / Thai Green)",
+      "name": "Green Eggplant (Thai Green)",
       "subtitle": "Sweet, thin-skinned tender green brinjal essential for Vangi Bath & aromatic curries",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14413,7 +14418,7 @@
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
-      "score": 9.0,
+      "score": 9,
       "benefits": [
         "digestion",
         "heart",
@@ -14441,7 +14446,7 @@
     },
     {
       "id": "brinjal-white",
-      "name": "White Eggplant (Ghost Eggplant / Kasi Kathirikai)",
+      "name": "White Eggplant (Ghost Eggplant)",
       "subtitle": "Ivory-white heirloom eggplant with delicate velvety flesh and gentle, non-bitter sweetness",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14804,7 +14809,7 @@
     },
     {
       "id": "purple-yam",
-      "name": "Purple Yam (Rasa Valli Kizhangu / Greater Yam)",
+      "name": "Purple Yam (Greater Yam)",
       "subtitle": "Traditional antioxidant-rich purple tuber packed with anthocyanins, dietary fiber & potassium",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14839,7 +14844,7 @@
     },
     {
       "id": "air-potato",
-      "name": "Air Potato (Vettrilai Valli Kizhangu)",
+      "name": "Air Potato (Aerial Yam)",
       "subtitle": "Ancient climbing yam producing aerial edible tubers with heart-shaped leaves and restorative minerals",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14873,7 +14878,7 @@
     },
     {
       "id": "dosakaya",
-      "name": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari)",
+      "name": "Yellow Cooking Cucumber",
       "subtitle": "Tangy, firm yellow-and-green striped cooking cucumber essential for traditional South Indian sambar & dal",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14908,12 +14913,12 @@
     },
     {
       "id": "kani-vellari",
-      "name": "Golden Cucumber (Kani Vellari / Vishu Vellari)",
+      "name": "Golden Cucumber",
       "subtitle": "Auspicious golden-yellow round cucumber prized in traditional seasonal celebrations & cooling summer curries",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
-      "score": 9.0,
+      "score": 9,
       "benefits": [
         "digestion",
         "immunity",
@@ -14943,7 +14948,7 @@
     },
     {
       "id": "armenian-cucumber",
-      "name": "Armenian Cucumber (Kakri / Neela Vellarikai)",
+      "name": "Armenian Cucumber (Yard-Long Cucumber)",
       "subtitle": "Long, slender, ribbed pale green summer cucumber with ultra-crisp sweet flesh, thin edible skin & zero bitterness",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -14978,7 +14983,7 @@
     },
     {
       "id": "turkey-berry",
-      "name": "Turkey Berry (Sundaikai / Sundakkai)",
+      "name": "Turkey Berry (Wild Pea Eggplant)",
       "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -15013,7 +15018,7 @@
     },
     {
       "id": "little-wild-gourd",
-      "name": "Little Wild Gourd (Athalakkai)",
+      "name": "Little Wild Gourd (Wild Bitter Melon)",
       "subtitle": "Rare indigenous wild gourd from Tamil Nadu renowned for potent hypoglycemic charantin & metabolic control",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -15048,7 +15053,7 @@
     },
     {
       "id": "sugarcane",
-      "name": "Fresh Sugarcane (Karumbu / Whole Stalk)",
+      "name": "Fresh Sugarcane (Whole Stalk)",
       "subtitle": "Juicy, mineral-rich natural jointed cane stalk delivering instant alkaline hydration, organic potassium & festive joy",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
@@ -15083,7 +15088,7 @@
     },
     {
       "id": "palmyra-sprout",
-      "name": "Palmyra Sprout (Panangkilangu / Panam Kizhangu)",
+      "name": "Palmyra Sprout (Palmyra Palm Root)",
       "subtitle": "Ancient seasonal winter sprout harvested beneath the palmyra palm, loaded with dense dietary fiber & natural iron",
       "category": "SPROUTS & MICROGREENS",
       "categoryId": "sprouts",
@@ -15118,7 +15123,7 @@
     },
     {
       "id": "toddy-palm-fruit",
-      "name": "Ripe Palmyra Fruit (Panampazham / Toddy Palm Fruit)",
+      "name": "Ripe Palmyra Fruit (Toddy Palm Fruit)",
       "subtitle": "Aromatic golden-orange ripe fruit of the palmyra palm, rich in carotenoids, natural pectin & roasted delicacies",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -15153,7 +15158,7 @@
     },
     {
       "id": "dwarf-date",
-      "name": "Dwarf Wild Date (Eechampazham / Ceylon Date)",
+      "name": "Dwarf Wild Date (Ceylon Date)",
       "subtitle": "Indigenous wild shrub date packed with bioavailable non-heme iron, natural fructose & protective polyphenols",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -15188,7 +15193,7 @@
     },
     {
       "id": "palm-nectar",
-      "name": "Fresh Palm Nectar (Pathaneer / Padaneer / Neera)",
+      "name": "Fresh Palm Nectar (Palmyra Sap)",
       "subtitle": "Pure, unfermented sweet morning sap tapped from the palmyra palm, rich in natural minerals, low GI sugars & vitamin C",
       "category": "BEVERAGES & DRINKS",
       "categoryId": "beverages",
@@ -15223,7 +15228,7 @@
     },
     {
       "id": "tender-coconut-pulp",
-      "name": "Tender Coconut Pulp (Elaneer Vazhukkai / Coconut Malai)",
+      "name": "Tender Coconut Pulp (Young Coconut Flesh)",
       "subtitle": "Soft, translucent young coconut meat delivering soothing prebiotic dietary fiber and antimicrobial lauric acid",
       "category": "FRUITS",
       "categoryId": "fruits",
@@ -15258,7 +15263,7 @@
     },
     {
       "id": "spiny-loach",
-      "name": "Spiny Loach Fish (Ayirai Meen / Common Loach)",
+      "name": "Spiny Loach Fish (Common Loach)",
       "subtitle": "Prized freshwater riverbed fish celebrated in traditional Tamil fish curry for high calcium, phosphorus & deep stamina",
       "category": "FISHES & SEAFOOD",
       "categoryId": "fishes",
@@ -15292,7 +15297,7 @@
     },
     {
       "id": "colostrum-milk",
-      "name": "Colostrum Milk (Seem Paal / Ginnu / Beestings)",
+      "name": "Colostrum Milk (Beestings)",
       "subtitle": "Nature’s first immunity elixir packed with bioactive immunoglobulins (IgG), lactoferrin & peptides that repair the gut wall",
       "category": "DAIRY & EGGS",
       "categoryId": "dairy",
@@ -18317,7 +18322,7 @@
     },
     {
       "id": "nannari-juice",
-      "name": "Nannari Sherbet Juice (Indian Sarsaparilla Root)",
+      "name": "Indian Sarsaparilla Root Sherbet",
       "subtitle": "Traditional South Indian cooling root elixir brewed from fragrant Hemidesmus indicus root with fresh lemon and sabja seeds for instant body heat relief.",
       "category": "BEVERAGES & DRINKS",
       "categoryId": "beverages",
@@ -18347,8 +18352,8 @@
     },
     {
       "id": "moringa-flowers",
-      "name": "Moringa Flowers (Murungai Poo)",
-      "subtitle": "Delicate ivory-cream South Indian Murungai Poo blossoms rich in quercetin, calcium, vitamin C, and Siddha vitality polyphenols",
+      "name": "Moringa Flowers (Drumstick Blossoms)",
+      "subtitle": "Delicate ivory-cream South Indian Moringa Flowers blossoms rich in quercetin, calcium, vitamin C, and Siddha vitality polyphenols",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
@@ -18374,6 +18379,4004 @@
         "Cal: 38 kcal"
       ],
       "tags": []
+    },
+    {
+      "id": "gundu-dried-chilli",
+      "name": "Round Fat Dried Chilli",
+      "subtitle": "Plump crimson Ramnad Gundu dried chilli rich in capsaicin & carotenoids",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "immunity",
+        "energy",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/gundu-dried-chilli.webp",
+      "actionText": "View Details",
+      "botanicalName": "Capsicum annuum (Ramnad Gundu Fat Dried Chilly)",
+      "nutrients": [
+        "27.2g Fiber",
+        "Vitamin A"
+      ],
+      "tags": [
+        "fat dried chilli",
+        "gundu milagai",
+        "kashmiri chilli"
+      ]
+    },
+    {
+      "id": "mor-milagai",
+      "name": "Sun-Dried Curd Chilli (Crispy Salted Chilli)",
+      "subtitle": "Buttermilk-cured sun-dried plump chilli — enjoy occasionally in moderation",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 7.4,
+      "benefits": [
+        "digestion",
+        "energy"
+      ],
+      "foodType": "traditional",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/groceries/images/mor-milagai.webp",
+      "actionText": "View Details",
+      "botanicalName": "Capsicum annuum (Mor Milagai Fat Dried Chilly)",
+      "nutrients": [
+        "Fermented Tang",
+        "High Sodium"
+      ],
+      "tags": [
+        "mor milagai",
+        "curd chilli",
+        "fat dried chilli"
+      ]
+    },
+    {
+      "id": "kanthari-chilli",
+      "name": "Mini Green Chilli (Bird's Eye Chilli)",
+      "subtitle": "Tiny fiery wild Bird's Eye green chillies rich in Vitamin C & capsaicin",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "heart",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/kanthari-chilli.webp",
+      "actionText": "View Details",
+      "botanicalName": "Capsicum frutescens (Kanthari Mulagu Mini Green Chilli)",
+      "nutrients": [
+        "144mg Vitamin C",
+        "High Capsaicin"
+      ],
+      "tags": [
+        "mini green chilli",
+        "kanthari",
+        "birds eye chilli"
+      ]
+    },
+    {
+      "id": "coconut-flower",
+      "name": "Coconut Flower / Sprout (Coconut Apple)",
+      "subtitle": "Spongy sweet germinated coconut sprout packed with living enzymes & prebiotic fiber",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "immunity",
+        "digestion",
+        "energy",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/coconut-flower.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cocos nucifera (Coconut Inside Flower / Coconut Apple)",
+      "nutrients": [
+        "6.4g Fiber",
+        "390mg Potassium"
+      ],
+      "tags": [
+        "coconut flower",
+        "coconut apple",
+        "coconut sprout"
+      ]
+    },
+    {
+      "id": "ajinomoto",
+      "name": "Ajinomoto (MSG / Monosodium Glutamate)",
+      "subtitle": "Synthetic E621 umami flavor enhancer — high sodium additive to limit or avoid",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 2.8,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/groceries/images/ajinomoto.webp",
+      "actionText": "View Risks",
+      "botanicalName": "Monosodium Glutamate (Ajinomoto / MSG / E621)",
+      "nutrients": [
+        "12,300mg Sodium",
+        "Zero Fiber"
+      ],
+      "tags": [
+        "ajinomoto",
+        "ajin o motto",
+        "msg",
+        "monosodium glutamate"
+      ]
+    },
+    {
+      "id": "artificial-food-color",
+      "name": "Artificial Food Color (Synthetic Dyes / Kesari Powder)",
+      "subtitle": "Petroleum-derived E102/E110/E129 cosmetic food dyes — limit strictly",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 2,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/groceries/images/artificial-food-color.webp",
+      "actionText": "View Risks",
+      "botanicalName": "Tartrazine E102 / Sunset Yellow E110 / Allura Red E129 (Food Color)",
+      "nutrients": [
+        "Zero Nutrients",
+        "Synthetic Dye"
+      ],
+      "tags": [
+        "food color",
+        "food dye",
+        "kesari powder",
+        "tartrazine"
+      ]
+    },
+    {
+      "id": "butterfly-pea-flower",
+      "name": "Butterfly Pea Flower (Blue Pea)",
+      "subtitle": "Vibrant natural blue-purple antioxidant blossom — safe herbal food color",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "brain",
+        "immunity",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/butterfly-pea-flower.webp",
+      "actionText": "View Details",
+      "botanicalName": "Clitoria ternatea (Natural Blue Food Color)",
+      "nutrients": [
+        "Ternatin Anthocyanins",
+        "Caffeine-Free"
+      ],
+      "tags": [
+        "natural food color",
+        "blue tea",
+        "aparajita",
+        "sangupoo"
+      ]
+    },
+    {
+      "id": "annatto-seeds",
+      "name": "Annatto Seeds (Achiote / Natural Orange-Red Color)",
+      "subtitle": "Carotenoid bixin & tocotrienol seeds — natural orange-red food color swap",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/annatto-seeds.webp",
+      "actionText": "View Details",
+      "botanicalName": "Bixa orellana (Natural Orange Red Food Color)",
+      "nutrients": [
+        "Bixin Carotenoids",
+        "Vitamin E"
+      ],
+      "tags": [
+        "natural food color",
+        "annatto",
+        "achiote",
+        "kesari natural"
+      ]
+    },
+    {
+      "id": "refined-palm-oil",
+      "name": "Refined Palm Oil (Palmolein)",
+      "subtitle": "Industrial refined, bleached & deodorized oil high in palmitic saturated fat & process contaminants",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 2.6,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/refined-palm-oil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Elaeis guineensis (RBD Palm Olein)",
+      "nutrients": [
+        "884 kcal",
+        "~49g Sat Fat"
+      ],
+      "tags": [
+        "palm oil",
+        "palmolein",
+        "refined palm oil",
+        "edible vegetable oil"
+      ]
+    },
+    {
+      "id": "dalda-vanaspati",
+      "name": "Dalda / Vanaspati (Hydrogenated Vegetable Oil)",
+      "subtitle": "Chemically hydrogenated shortening high in trans fats & arterial plaque risk",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 1.8,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/dalda-vanaspati.webp",
+      "actionText": "View Details",
+      "botanicalName": "Partially & Interesterified Hydrogenated Vegetable Oil",
+      "nutrients": [
+        "884 kcal",
+        "Trans Fat Risk"
+      ],
+      "tags": [
+        "dalda",
+        "vanaspati",
+        "hydrogenated oil",
+        "shortening"
+      ]
+    },
+    {
+      "id": "milk-powder",
+      "name": "Milk Powder (Dairy Whitener / Spray-Dried Milk)",
+      "subtitle": "High-heat spray-dried milk solids often sweetened with sugar/maltodextrin & oxidized fats",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 4.2,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/milk-powder.webp",
+      "actionText": "View Details",
+      "botanicalName": "High-Heat Spray-Dried Cow Milk Solids",
+      "nutrients": [
+        "496 kcal",
+        "38.4g Sugars"
+      ],
+      "tags": [
+        "milk powder",
+        "dairy whitener",
+        "tea whitener",
+        "skim milk powder"
+      ]
+    },
+    {
+      "id": "cheese-slices",
+      "name": "Processed Cheese Slices",
+      "subtitle": "Ultra-processed cheese slices blended with phosphate emulsifiers, high sodium & sometimes palm oil",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 3.2,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/cheese-slices.webp",
+      "actionText": "View Details",
+      "botanicalName": "Emulsified Processed Cheese / Analogue Blend",
+      "nutrients": [
+        "330 kcal",
+        "~1450mg Sodium"
+      ],
+      "tags": [
+        "cheese slices",
+        "processed cheese",
+        "burger cheese",
+        "analogue cheese"
+      ]
+    },
+    {
+      "id": "small-shark",
+      "name": "Small Shark (Milk Shark)",
+      "subtitle": "Coastal milk shark (Milk Shark) — predator fish prone to mercury, arsenic & urea retention",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 5.8,
+      "benefits": [],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/small-shark.webp",
+      "actionText": "View Details",
+      "botanicalName": "Scoliodon laticaudus / Rhizoprionodon acutus",
+      "nutrients": [
+        "21g Protein",
+        "Mercury Risk"
+      ],
+      "tags": [
+        "small shark",
+        "paal sura",
+        "milk shark",
+        "sura meen",
+        "baby shark"
+      ]
+    },
+    {
+      "id": "clementine",
+      "name": "Clementine",
+      "subtitle": "Seedless sweet mandarin hybrid packed with bioavailable vitamin C, hesperidin citrus flavonoids, and gentle soluble pectin.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "fresh",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/clementine.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrus clementina",
+      "nutrients": [
+        "48.8mg Vit C",
+        "1.7g Fiber"
+      ],
+      "tags": [
+        "clementine",
+        "mandarin",
+        "citrus"
+      ]
+    },
+    {
+      "id": "loquat",
+      "name": "Loquat",
+      "subtitle": "Honey-apricot flavored golden fruit rich in provitamin A carotenoids, chlorogenic acid, and electrolyte potassium.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "eyes",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "fresh",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/loquat.webp",
+      "actionText": "View Details",
+      "botanicalName": "Eriobotrya japonica",
+      "nutrients": [
+        "1.0mg Vit C",
+        "1.7g Fiber"
+      ],
+      "tags": [
+        "loquat",
+        "japanese plum"
+      ]
+    },
+    {
+      "id": "hog-plum",
+      "name": "Hog Plum (Ambarella)",
+      "subtitle": "Crisp tangy tropical orchard fruit rich in vitamin C, crisp insoluble fiber, and iron-supporting organic acids.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 8.9,
+      "benefits": [
+        "immunity",
+        "digestion",
+        "weight"
+      ],
+      "foodType": "fresh",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/hog-plum.webp",
+      "actionText": "View Details",
+      "botanicalName": "Spondias dulcis",
+      "nutrients": [
+        "36.0mg Vit C",
+        "2.2g Fiber"
+      ],
+      "tags": [
+        "hog plum",
+        "ambarella",
+        "june plum"
+      ]
+    },
+    {
+      "id": "java-apple",
+      "name": "Java Apple (Wax Apple)",
+      "subtitle": "Bell-shaped crisp pink tropical fruit composed of over 90% water with gentle jambosine flavonoids and just 25 kcal.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9,
+      "benefits": [
+        "weight",
+        "digestion",
+        "skin"
+      ],
+      "foodType": "fresh",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/java-apple.webp",
+      "actionText": "View Details",
+      "botanicalName": "Syzygium samarangense",
+      "nutrients": [
+        "22.3mg Vit C",
+        "1.5g Fiber"
+      ],
+      "tags": [
+        "java apple",
+        "wax apple",
+        "rose apple"
+      ]
+    },
+    {
+      "id": "santol",
+      "name": "Santol (Cotton Fruit)",
+      "subtitle": "Velvety golden tropical fruit providing soluble pectin, B vitamins, potassium, and soothing digestive fiber.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 8.8,
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "fresh",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/santol.webp",
+      "actionText": "View Details",
+      "botanicalName": "Sandoricum koetjape",
+      "nutrients": [
+        "14.0mg Vit C",
+        "3.1g Fiber"
+      ],
+      "tags": [
+        "santol",
+        "cotton fruit"
+      ]
+    },
+    {
+      "id": "dry-green-peas",
+      "name": "Dried Green Peas",
+      "subtitle": "Whole dried green field peas rich in 24.5g plant protein & prebiotic fiber",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "digestion",
+        "heart",
+        "muscle"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/dry-green-peas.webp",
+      "actionText": "View Details",
+      "botanicalName": "Pisum sativum",
+      "nutrients": [
+        "24.5g Protein",
+        "16.6g Fiber"
+      ],
+      "tags": [
+        "dried green pea",
+        "dry green peas",
+        "green peas"
+      ]
+    },
+    {
+      "id": "sea-buckthorn",
+      "name": "Sea Buckthorn Berries",
+      "subtitle": "Tart bright-orange Himalayan berries extraordinarily dense in vitamin C, plant omega-7 palmitoleic acid, and carotenoids.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "skin",
+        "immunity",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/sea-buckthorn.webp",
+      "actionText": "View Details",
+      "botanicalName": "Hippophae rhamnoides",
+      "nutrients": [
+        "82 kcal",
+        "6.0g Fiber"
+      ],
+      "tags": [
+        "sea buckthorn",
+        "omega 7 berry"
+      ]
+    },
+    {
+      "id": "noni-fruit",
+      "name": "Noni Fruit",
+      "subtitle": "Traditional Polynesian tropical fruit containing iridoid glycosides, scopoletin, and potassium.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 8.4,
+      "benefits": [
+        "immunity",
+        "heart",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/noni-fruit.webp",
+      "actionText": "View Details",
+      "botanicalName": "Morinda citrifolia",
+      "nutrients": [
+        "47 kcal",
+        "2.0g Fiber"
+      ],
+      "tags": [
+        "noni",
+        "indian mulberry"
+      ]
+    },
+    {
+      "id": "camu-camu",
+      "name": "Camu Camu",
+      "subtitle": "Amazonian riverside berry ranked among the richest natural sources of vitamin C and ellagic acid polyphenols.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.7,
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/camu-camu.webp",
+      "actionText": "View Details",
+      "botanicalName": "Myrciaria dubia",
+      "nutrients": [
+        "24 kcal",
+        "1.1g Fiber"
+      ],
+      "tags": [
+        "camu camu",
+        "vitamin c berry"
+      ]
+    },
+    {
+      "id": "rosehip",
+      "name": "Rosehip",
+      "subtitle": "Ruby wild-rose fruit packed with natural vitamin C, galactolipids (GOPO) for joint comfort, and intense prebiotic fiber.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "skin",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/rosehip.webp",
+      "actionText": "View Details",
+      "botanicalName": "Rosa canina",
+      "nutrients": [
+        "162 kcal",
+        "24.1g Fiber"
+      ],
+      "tags": [
+        "rosehip",
+        "rose hip"
+      ]
+    },
+    {
+      "id": "tamarillo",
+      "name": "Tamarillo (Tree Tomato)",
+      "subtitle": "Egg-shaped Andean ruby fruit combining tomato lycopene, anthocyanins, vitamin C, and potassium at just 31 kcal.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9,
+      "benefits": [
+        "heart",
+        "eyes",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/tamarillo.webp",
+      "actionText": "View Details",
+      "botanicalName": "Solanum betaceum",
+      "nutrients": [
+        "31 kcal",
+        "3.3g Fiber"
+      ],
+      "tags": [
+        "tamarillo",
+        "tree tomato"
+      ]
+    },
+    {
+      "id": "langsat",
+      "name": "Langsat (Lanzones)",
+      "subtitle": "Translucent sweet-tart Southeast Asian cluster fruit rich in B-riboflavin, potassium, and natural polyphenols.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 8.9,
+      "benefits": [
+        "energy",
+        "digestion",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/langsat.webp",
+      "actionText": "View Details",
+      "botanicalName": "Lansium domesticum",
+      "nutrients": [
+        "57 kcal",
+        "2.3g Fiber"
+      ],
+      "tags": [
+        "langsat",
+        "lanzones",
+        "duku"
+      ]
+    },
+    {
+      "id": "haskap-berry",
+      "name": "Haskap Berry (Honeyberry)",
+      "subtitle": "Elongated deep indigo northern berry packed with cyanidin-3-glucoside anthocyanins and vitamin C.",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.7,
+      "benefits": [
+        "brain",
+        "heart",
+        "eyes",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/haskap-berry.webp",
+      "actionText": "View Details",
+      "botanicalName": "Lonicera caerulea",
+      "nutrients": [
+        "53 kcal",
+        "2.1g Fiber"
+      ],
+      "tags": [
+        "haskap",
+        "honeyberry"
+      ]
+    },
+    {
+      "id": "elephant-foot-yam",
+      "name": "Elephant Foot Yam",
+      "subtitle": "Hearty earthy tropical tuber rich in glucomannan-like resistant fiber, potassium, and vitamin B6.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/elephant-foot-yam.webp",
+      "actionText": "View Details",
+      "botanicalName": "Amorphophallus paeoniifolius",
+      "nutrients": [
+        "118 kcal",
+        "4.2g Fiber"
+      ],
+      "tags": [
+        "elephant foot yam",
+        "suran",
+        "jimikand"
+      ]
+    },
+    {
+      "id": "daikon-radish",
+      "name": "Daikon Radish",
+      "subtitle": "Crisp white winter radish supplying natural amylase/esterase digestive enzymes, vitamin C, and glucosinolates at just 18 kcal.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "weight",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/daikon-radish.webp",
+      "actionText": "View Details",
+      "botanicalName": "Raphanus sativus var. longipinnatus",
+      "nutrients": [
+        "18 kcal",
+        "1.6g Fiber"
+      ],
+      "tags": [
+        "daikon",
+        "white radish",
+        "mooli"
+      ]
+    },
+    {
+      "id": "celeriac",
+      "name": "Celeriac (Celery Root)",
+      "subtitle": "Knobby aromatic celery root delivering 41 mcg vitamin K, phosphorus, potassium, and apigenin with half the carbs of potatoes.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "heart",
+        "digestion",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/celeriac.webp",
+      "actionText": "View Details",
+      "botanicalName": "Apium graveolens var. rapaceum",
+      "nutrients": [
+        "42 kcal",
+        "1.8g Fiber"
+      ],
+      "tags": [
+        "celeriac",
+        "celery root"
+      ]
+    },
+    {
+      "id": "horseradish",
+      "name": "Fresh Horseradish Root",
+      "subtitle": "Pungent white crucifer root packed with sinigrin and allyl isothiocyanate that clear sinus congestion and supply antimicrobial protection.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "immunity",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/horseradish.webp",
+      "actionText": "View Details",
+      "botanicalName": "Armoracia rusticana",
+      "nutrients": [
+        "48 kcal",
+        "3.3g Fiber"
+      ],
+      "tags": [
+        "horseradish"
+      ]
+    },
+    {
+      "id": "jicama",
+      "name": "Jicama (Mexican Turnip)",
+      "subtitle": "Juicy crunchy tuberous root packed with 4.9g oligofructose inulin fiber per 100g to feed beneficial Bifidobacteria without spiking blood sugar.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "digestion",
+        "weight",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/jicama.webp",
+      "actionText": "View Details",
+      "botanicalName": "Pachyrhizus erosus",
+      "nutrients": [
+        "38 kcal",
+        "4.9g Fiber"
+      ],
+      "tags": [
+        "jicama",
+        "mexican turnip"
+      ]
+    },
+    {
+      "id": "tomatillo",
+      "name": "Tomatillo (Mexican Husk Tomato)",
+      "subtitle": "Tangy bright-green husk fruit rich in ixocarpalactone antioxidants, potassium, niacin, and vitamin C.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "immunity",
+        "heart",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/tomatillo.webp",
+      "actionText": "View Details",
+      "botanicalName": "Physalis philadelphica",
+      "nutrients": [
+        "32 kcal",
+        "1.9g Fiber"
+      ],
+      "tags": [
+        "tomatillo",
+        "husk tomato"
+      ]
+    },
+    {
+      "id": "burdock-root",
+      "name": "Burdock Root (Gobo)",
+      "subtitle": "Slender crisp Asian root dense in prebiotic inulin, arctigenin polyphenols, potassium, and manganese.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "skin",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/burdock-root.webp",
+      "actionText": "View Details",
+      "botanicalName": "Arctium lappa",
+      "nutrients": [
+        "72 kcal",
+        "3.3g Fiber"
+      ],
+      "tags": [
+        "burdock root",
+        "gobo"
+      ]
+    },
+    {
+      "id": "acorn-squash",
+      "name": "Acorn Squash",
+      "subtitle": "Ribbed dark-green winter squash offering slow-release starch, magnesium, potassium, and beta-carotene.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "heart",
+        "eyes",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/acorn-squash.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cucurbita pepo var. turbinata",
+      "nutrients": [
+        "40 kcal",
+        "1.5g Fiber"
+      ],
+      "tags": [
+        "acorn squash"
+      ]
+    },
+    {
+      "id": "kabocha-squash",
+      "name": "Kabocha Squash (Japanese Pumpkin)",
+      "subtitle": "Velvety chestnut-sweet winter squash dense in provitamin A beta-carotene, vitamin C, and slow-digesting fiber.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "eyes",
+        "immunity",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/kabocha-squash.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cucurbita maxima",
+      "nutrients": [
+        "34 kcal",
+        "1.7g Fiber"
+      ],
+      "tags": [
+        "kabocha squash",
+        "japanese pumpkin"
+      ]
+    },
+    {
+      "id": "spaghetti-squash",
+      "name": "Spaghetti Squash",
+      "subtitle": "Golden squash whose flesh separates into natural noodle-like strands—cutting pasta calories by over 75%.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "weight",
+        "digestion",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/spaghetti-squash.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cucurbita pepo",
+      "nutrients": [
+        "31 kcal",
+        "1.5g Fiber"
+      ],
+      "tags": [
+        "spaghetti squash"
+      ]
+    },
+    {
+      "id": "delicata-squash",
+      "name": "Delicata Squash",
+      "subtitle": "Creamy striped winter squash with tender edible skin that supplies carotenoids, potassium, and dietary fiber.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "eyes",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/delicata-squash.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cucurbita pepo",
+      "nutrients": [
+        "40 kcal",
+        "1.6g Fiber"
+      ],
+      "tags": [
+        "delicata squash"
+      ]
+    },
+    {
+      "id": "winged-bean",
+      "name": "Winged Bean (Four-Angled Bean)",
+      "subtitle": "Crisp four-winged tropical pod delivering nearly 7g protein, folate, vitamin C, and manganese per 100g.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "muscle",
+        "digestion",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/winged-bean.webp",
+      "actionText": "View Details",
+      "botanicalName": "Psophocarpus tetragonolobus",
+      "nutrients": [
+        "49 kcal",
+        "7.0g Protein"
+      ],
+      "tags": [
+        "winged bean",
+        "four angled bean"
+      ]
+    },
+    {
+      "id": "yardlong-bean",
+      "name": "Yardlong Bean (Asparagus Bean)",
+      "subtitle": "Slender tender long pods packed with folate, vitamin C, vitamin A, and soluble vegetable fiber.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/yardlong-bean.webp",
+      "actionText": "View Details",
+      "botanicalName": "Vigna unguiculata subsp. sesquipedalis",
+      "nutrients": [
+        "47 kcal",
+        "2.8g Fiber"
+      ],
+      "tags": [
+        "yardlong bean",
+        "long beans",
+        "bora"
+      ]
+    },
+    {
+      "id": "arrowroot",
+      "name": "Fresh Arrowroot Tuber",
+      "subtitle": "Soothing low-allergen rhizome providing resistant starch, folate, and 454mg potassium while calming sensitive digestion.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9,
+      "benefits": [
+        "digestion",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/arrowroot.webp",
+      "actionText": "View Details",
+      "botanicalName": "Maranta arundinacea",
+      "nutrients": [
+        "65 kcal",
+        "1.3g Fiber"
+      ],
+      "tags": [
+        "arrowroot",
+        "maranta"
+      ]
+    },
+    {
+      "id": "teasel-gourd",
+      "name": "Teasel Gourd (Spiny Gourd)",
+      "subtitle": "Nutritious small green seasonal monsoon gourd richer in protein and iron than regular bottle gourd.",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "digestion",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/teasel-gourd.webp",
+      "actionText": "View Details",
+      "botanicalName": "Momordica dioica",
+      "nutrients": [
+        "52 kcal",
+        "3.0g Fiber"
+      ],
+      "tags": [
+        "teasel gourd",
+        "kakrol",
+        "spiny gourd"
+      ]
+    },
+    {
+      "id": "endive",
+      "name": "Belgian Endive",
+      "subtitle": "Crisp pale-gold chicory shoots packed with prebiotic inulin fiber, vitamin K, folate, and bile-stimulating lactucin bitters.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/endive.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cichorium intybus",
+      "nutrients": [
+        "17 kcal",
+        "3.1g Fiber"
+      ],
+      "tags": [
+        "endive",
+        "belgian endive"
+      ]
+    },
+    {
+      "id": "radicchio",
+      "name": "Radicchio",
+      "subtitle": "Deep crimson Italian chicory head rich in anthocyanins, vitamin K1 (~255 mcg), and protective bitter polyphenols.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "heart",
+        "digestion",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/radicchio.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cichorium intybus var. foliosum",
+      "nutrients": [
+        "23 kcal",
+        "0.9g Fiber"
+      ],
+      "tags": [
+        "radicchio",
+        "red chicory"
+      ]
+    },
+    {
+      "id": "escarole",
+      "name": "Escarole",
+      "subtitle": "Broad tender-bitter leafy endive delivering over 140 mcg folate and 230 mcg vitamin K per 100g at 17 kcal.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/escarole.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cichorium endivia",
+      "nutrients": [
+        "17 kcal",
+        "3.1g Fiber"
+      ],
+      "tags": [
+        "escarole",
+        "broadleaf endive"
+      ]
+    },
+    {
+      "id": "tatsoi",
+      "name": "Tatsoi (Spoon Mustard Greens)",
+      "subtitle": "Rosette dark-emerald Asian brassica loaded with 130mg vitamin C, 210mg calcium, carotenoids, and glucosinolates.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "immunity",
+        "eyes",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/tatsoi.webp",
+      "actionText": "View Details",
+      "botanicalName": "Brassica rapa var. rosularis",
+      "nutrients": [
+        "22 kcal",
+        "2.2g Fiber"
+      ],
+      "tags": [
+        "tatsoi",
+        "spoon mustard"
+      ]
+    },
+    {
+      "id": "mizuna",
+      "name": "Mizuna (Japanese Mustard Greens)",
+      "subtitle": "Peppery feathery mustard greens dense in vitamin K, glucosinolates, vitamin C, and lutein.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "eyes",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/mizuna.webp",
+      "actionText": "View Details",
+      "botanicalName": "Brassica rapa var. nipposinica",
+      "nutrients": [
+        "26 kcal",
+        "2.4g Fiber"
+      ],
+      "tags": [
+        "mizuna"
+      ]
+    },
+    {
+      "id": "stinging-nettle",
+      "name": "Stinging Nettle Greens (Blanched)",
+      "subtitle": "Nutrient-packed wild spring green providing 6.9g fiber, 481mg bioavailable calcium, and anti-inflammatory flavonoids once blanched.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "immunity",
+        "digestion",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/stinging-nettle.webp",
+      "actionText": "View Details",
+      "botanicalName": "Urtica dioica",
+      "nutrients": [
+        "42 kcal",
+        "6.9g Fiber"
+      ],
+      "tags": [
+        "stinging nettle",
+        "nettle leaves"
+      ]
+    },
+    {
+      "id": "perilla-leaves",
+      "name": "Perilla Leaves (Shiso)",
+      "subtitle": "Fragrant heart-shaped Asian herb leaf exceptionally rich in rosmarinic acid, lutein, calcium, and 500mg potassium.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "eyes",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/perilla-leaves.webp",
+      "actionText": "View Details",
+      "botanicalName": "Perilla frutescens",
+      "nutrients": [
+        "37 kcal",
+        "3.7g Fiber"
+      ],
+      "tags": [
+        "perilla leaves",
+        "shiso",
+        "kkaennip"
+      ]
+    },
+    {
+      "id": "nori-seaweed",
+      "name": "Nori Seaweed (Dried Sea Vegetable)",
+      "subtitle": "Paper-thin toasted purple laver marine algae dense in iodine, plant protein, taurine, and bioactive trace minerals.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "energy",
+        "brain",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/nori-seaweed.webp",
+      "actionText": "View Details",
+      "botanicalName": "Pyropia yezoensis",
+      "nutrients": [
+        "35 kcal",
+        "5.8g Protein"
+      ],
+      "tags": [
+        "nori",
+        "laver",
+        "seaweed"
+      ]
+    },
+    {
+      "id": "wakame-seaweed",
+      "name": "Wakame Seaweed",
+      "subtitle": "Silky emerald brown kelp containing marine fucoxanthin carotenoids, fucoidan polysaccharides, calcium, and thyroid-supporting iodine.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "heart",
+        "weight",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/wakame-seaweed.webp",
+      "actionText": "View Details",
+      "botanicalName": "Undaria pinnatifida",
+      "nutrients": [
+        "45 kcal",
+        "0.5g Fiber"
+      ],
+      "tags": [
+        "wakame",
+        "seaweed"
+      ]
+    },
+    {
+      "id": "kelp-dulse",
+      "name": "Kelp & Dulse Seaweed",
+      "subtitle": "Mineral-dense cold-water sea vegetables supplying natural iodine, magnesium, vanadium, potassium, and soluble alginate fiber.",
+      "category": "GREENS",
+      "categoryId": "greens",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "energy",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/greens/images/kelp-dulse.webp",
+      "actionText": "View Details",
+      "botanicalName": "Laminaria digitata / Palmaria palmata",
+      "nutrients": [
+        "43 kcal",
+        "1.3g Fiber"
+      ],
+      "tags": [
+        "kelp",
+        "dulse",
+        "seaweed"
+      ]
+    },
+    {
+      "id": "oolong-tea",
+      "name": "Oolong Tea (Brewed)",
+      "subtitle": "Partially fermented aromatic whole-leaf tea combining green tea EGCG catechins with black tea theaflavins to support fat oxidation.",
+      "category": "BEVERAGES & DRINKS",
+      "categoryId": "beverages",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "heart",
+        "weight",
+        "brain",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/beverages/images/oolong-tea.webp",
+      "actionText": "View Details",
+      "botanicalName": "Camellia sinensis (Semi-Oxidized)",
+      "nutrients": [
+        "1 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "oolong tea"
+      ]
+    },
+    {
+      "id": "white-tea",
+      "name": "White Tea (Silver Needle Brew)",
+      "subtitle": "Gently sun-withered young tea buds retaining peak catechin polyphenols, L-theanine calm focus, and ultra-low caffeine.",
+      "category": "BEVERAGES & DRINKS",
+      "categoryId": "beverages",
+      "type": "food",
+      "score": 9.8,
+      "benefits": [
+        "skin",
+        "immunity",
+        "heart",
+        "brain"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/beverages/images/white-tea.webp",
+      "actionText": "View Details",
+      "botanicalName": "Camellia sinensis (Young Buds)",
+      "nutrients": [
+        "1 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "white tea",
+        "silver needle"
+      ]
+    },
+    {
+      "id": "rooibos-tea",
+      "name": "Rooibos Red Bush Tea",
+      "subtitle": "Naturally caffeine-free South African needle infusion rich in rare aspalathin and nothofagin antioxidants with zero oxalates.",
+      "category": "BEVERAGES & DRINKS",
+      "categoryId": "beverages",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "heart",
+        "digestion",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/beverages/images/rooibos-tea.webp",
+      "actionText": "View Details",
+      "botanicalName": "Aspalathus linearis",
+      "nutrients": [
+        "0 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "rooibos tea",
+        "red bush tea"
+      ]
+    },
+    {
+      "id": "yerba-mate",
+      "name": "Yerba Mate (Brewed)",
+      "subtitle": "Traditional South American holly leaf infusion rich in chlorogenic acid, saponins, xanthines, and trace minerals for clean sustained focus.",
+      "category": "BEVERAGES & DRINKS",
+      "categoryId": "beverages",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "brain",
+        "energy",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/beverages/images/yerba-mate.webp",
+      "actionText": "View Details",
+      "botanicalName": "Ilex paraguariensis",
+      "nutrients": [
+        "5 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "yerba mate"
+      ]
+    },
+    {
+      "id": "dandelion-root-tea",
+      "name": "Roasted Dandelion Root Tea",
+      "subtitle": "Caffeine-free earthy roasted root infusion providing soluble chicoric acid and gentle liver-bile digestive support.",
+      "category": "BEVERAGES & DRINKS",
+      "categoryId": "beverages",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/beverages/images/dandelion-root-tea.webp",
+      "actionText": "View Details",
+      "botanicalName": "Taraxacum officinale",
+      "nutrients": [
+        "4 kcal",
+        "0.1g Fiber"
+      ],
+      "tags": [
+        "dandelion root tea",
+        "dandelion tea"
+      ]
+    },
+    {
+      "id": "rye-berries",
+      "name": "Whole Rye Berries",
+      "subtitle": "Hearty whole-grain cereal berries packing 15.1g fiber and alkylresorcinols for superior satiety and lower insulin response.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/rye-berries.webp",
+      "actionText": "View Details",
+      "botanicalName": "Secale cereale",
+      "nutrients": [
+        "338 kcal",
+        "10.3g Protein"
+      ],
+      "tags": [
+        "rye berries",
+        "whole rye"
+      ]
+    },
+    {
+      "id": "triticale",
+      "name": "Whole Triticale",
+      "subtitle": "Nutritious whole cereal combining wheat's lysine-rich protein (13g) with rye's mineral density and 14.6g dietary fiber.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 9,
+      "benefits": [
+        "muscle",
+        "digestion",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/triticale.webp",
+      "actionText": "View Details",
+      "botanicalName": "× Triticosecale",
+      "nutrients": [
+        "336 kcal",
+        "13.0g Protein"
+      ],
+      "tags": [
+        "triticale"
+      ]
+    },
+    {
+      "id": "red-quinoa",
+      "name": "Red Quinoa",
+      "subtitle": "Firm nutty crimson Andean pseudocereal containing all 9 essential amino acids, betacyanin antioxidants, and gluten-free iron.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 9.7,
+      "benefits": [
+        "muscle",
+        "heart",
+        "digestion",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/red-quinoa.webp",
+      "actionText": "View Details",
+      "botanicalName": "Chenopodium quinoa",
+      "nutrients": [
+        "368 kcal",
+        "14.1g Protein"
+      ],
+      "tags": [
+        "red quinoa",
+        "quinoa"
+      ]
+    },
+    {
+      "id": "black-quinoa",
+      "name": "Black Quinoa",
+      "subtitle": "Earthy crunchy ebony quinoa bursting with extra anthocyanin pigments alongside complete protein, magnesium, and iron.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 9.8,
+      "benefits": [
+        "brain",
+        "muscle",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/black-quinoa.webp",
+      "actionText": "View Details",
+      "botanicalName": "Chenopodium quinoa",
+      "nutrients": [
+        "368 kcal",
+        "14.1g Protein"
+      ],
+      "tags": [
+        "black quinoa",
+        "quinoa"
+      ]
+    },
+    {
+      "id": "wheat-bran",
+      "name": "Wheat Bran (Unprocessed)",
+      "subtitle": "Nutrient-packed outer wheat layer containing 42.8g fiber, 611mg magnesium, zinc, and B6—stripped away during white maida milling.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/wheat-bran.webp",
+      "actionText": "View Details",
+      "botanicalName": "Triticum aestivum (Pericarp)",
+      "nutrients": [
+        "216 kcal",
+        "15.6g Protein"
+      ],
+      "tags": [
+        "wheat bran"
+      ]
+    },
+    {
+      "id": "oat-bran",
+      "name": "Oat Bran",
+      "subtitle": "Soluble beta-glucan powerhouse concentrated from the outer oat groat, clinically recognized for binding bile acids and lowering LDL.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "heart",
+        "digestion",
+        "weight"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/oat-bran.webp",
+      "actionText": "View Details",
+      "botanicalName": "Avena sativa (Bran)",
+      "nutrients": [
+        "246 kcal",
+        "17.3g Protein"
+      ],
+      "tags": [
+        "oat bran"
+      ]
+    },
+    {
+      "id": "jasmine-rice",
+      "name": "Polished White Jasmine Rice",
+      "subtitle": "Fragrant polished long-grain white rice stripped of bran and germ; digests rapidly into blood glucose (GI ~89–100) compared to brown/black rice.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 6.9,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/jasmine-rice.webp",
+      "actionText": "View Details",
+      "botanicalName": "Oryza sativa (Fragrant White)",
+      "nutrients": [
+        "365 kcal",
+        "7.1g Protein"
+      ],
+      "tags": [
+        "jasmine rice",
+        "white jasmine rice"
+      ]
+    },
+    {
+      "id": "sticky-glutinous-rice",
+      "name": "White Sticky Glutinous Rice",
+      "subtitle": "Waxy short-grain polished rice composed almost entirely of rapidly branched amylopectin starch, triggering sharp postprandial glycemic spikes.",
+      "category": "GRAINS & CEREALS",
+      "categoryId": "grains-cereals",
+      "type": "food",
+      "score": 6.6,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/grains-cereals/images/sticky-glutinous-rice.webp",
+      "actionText": "View Details",
+      "botanicalName": "Oryza sativa var. glutinosa",
+      "nutrients": [
+        "370 kcal",
+        "6.8g Protein"
+      ],
+      "tags": [
+        "sticky rice",
+        "glutinous rice",
+        "sweet rice"
+      ]
+    },
+    {
+      "id": "great-northern-beans",
+      "name": "Great Northern Beans",
+      "subtitle": "Mild delicate white beans supplying 21.9g protein, 20.2g fiber, and 1,387mg potassium per 100g dry weight.",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "heart",
+        "muscle",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/great-northern-beans.webp",
+      "actionText": "View Details",
+      "botanicalName": "Phaseolus vulgaris",
+      "nutrients": [
+        "339 kcal",
+        "21.9g Protein"
+      ],
+      "tags": [
+        "great northern beans",
+        "white beans"
+      ]
+    },
+    {
+      "id": "bambara-groundnut",
+      "name": "Bambara Groundnut",
+      "subtitle": "Ancient drought-hardy African-tropical subterranean bean rich in lysine protein, iron, potassium, and balanced slow carbs.",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "energy",
+        "muscle",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/bambara-groundnut.webp",
+      "actionText": "View Details",
+      "botanicalName": "Vigna subterranea",
+      "nutrients": [
+        "367 kcal",
+        "18.8g Protein"
+      ],
+      "tags": [
+        "bambara groundnut",
+        "bambara bean"
+      ]
+    },
+    {
+      "id": "red-split-lentils",
+      "name": "Red Split Lentils",
+      "subtitle": "Creamy quick-cooking split pink-orange lentils packed with 24.6g plant protein, iron, folate, and soothing soluble fiber.",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "muscle",
+        "digestion",
+        "heart",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/red-split-lentils.webp",
+      "actionText": "View Details",
+      "botanicalName": "Lens culinaris",
+      "nutrients": [
+        "358 kcal",
+        "24.6g Protein"
+      ],
+      "tags": [
+        "red lentils",
+        "red split lentils",
+        "masoor"
+      ]
+    },
+    {
+      "id": "yellow-split-peas",
+      "name": "Yellow Split Peas",
+      "subtitle": "Hearty golden split field peas packing over 25g dietary fiber and 24.6g protein per 100g with ultra-low glycemic index.",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight",
+        "muscle"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/yellow-split-peas.webp",
+      "actionText": "View Details",
+      "botanicalName": "Pisum sativum",
+      "nutrients": [
+        "341 kcal",
+        "24.6g Protein"
+      ],
+      "tags": [
+        "yellow split peas",
+        "yellow peas"
+      ]
+    },
+    {
+      "id": "green-split-peas",
+      "name": "Green Split Peas",
+      "subtitle": "Vibrant green split peas providing 25.5g prebiotic fiber, chlorophyll-rich lutein, plant protein, and potassium.",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight",
+        "muscle"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/green-split-peas.webp",
+      "actionText": "View Details",
+      "botanicalName": "Pisum sativum",
+      "nutrients": [
+        "341 kcal",
+        "24.6g Protein"
+      ],
+      "tags": [
+        "green split peas",
+        "split green peas"
+      ]
+    },
+    {
+      "id": "whole-mung-beans",
+      "name": "Whole Green Mung Beans",
+      "subtitle": "Whole unsplit mung beans renowned across Asia for gentle digestibility, 23.9g protein, vitexin antioxidants, and effortless sprouting.",
+      "category": "PULSES",
+      "categoryId": "pulses",
+      "type": "food",
+      "score": 9.7,
+      "benefits": [
+        "digestion",
+        "muscle",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/pulses/images/whole-mung-beans.webp",
+      "actionText": "View Details",
+      "botanicalName": "Vigna radiata",
+      "nutrients": [
+        "347 kcal",
+        "23.9g Protein"
+      ],
+      "tags": [
+        "whole mung beans",
+        "mung beans",
+        "moong"
+      ]
+    },
+    {
+      "id": "sacha-inchi-seeds",
+      "name": "Sacha Inchi Seeds (Inca Peanuts)",
+      "subtitle": "Star-shaped Amazonian seeds packing 27g protein and extraordinarily high plant omega-3 ALA fatty acids alongside vitamin E.",
+      "category": "SEEDS",
+      "categoryId": "seeds",
+      "type": "food",
+      "score": 9.7,
+      "benefits": [
+        "brain",
+        "heart",
+        "muscle"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/seeds/images/sacha-inchi-seeds.webp",
+      "actionText": "View Details",
+      "botanicalName": "Plukenetia volubilis",
+      "nutrients": [
+        "560 kcal",
+        "27.0g Protein"
+      ],
+      "tags": [
+        "sacha inchi",
+        "inca peanut"
+      ]
+    },
+    {
+      "id": "hemp-hearts",
+      "name": "Hemp Hearts (Shelled Hemp Seeds)",
+      "subtitle": "Creamy nut-like hulled hemp kernels delivering 31.6g complete edestin protein, ideal 3:1 omega-6/omega-3 ratio, and 700mg magnesium.",
+      "category": "SEEDS",
+      "categoryId": "seeds",
+      "type": "food",
+      "score": 9.8,
+      "benefits": [
+        "muscle",
+        "heart",
+        "brain",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/seeds/images/hemp-hearts.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cannabis sativa (Hulled Seed)",
+      "nutrients": [
+        "553 kcal",
+        "31.6g Protein"
+      ],
+      "tags": [
+        "hemp hearts",
+        "hulled hemp seeds"
+      ]
+    },
+    {
+      "id": "caraway-seeds",
+      "name": "Caraway Seeds",
+      "subtitle": "Aromatic ridged seeds rich in carvone, limonene, 38g fiber, and 16.2mg iron to calm bloating and intestinal spasms.",
+      "category": "SEEDS",
+      "categoryId": "seeds",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/seeds/images/caraway-seeds.webp",
+      "actionText": "View Details",
+      "botanicalName": "Carum carvi",
+      "nutrients": [
+        "333 kcal",
+        "19.8g Protein"
+      ],
+      "tags": [
+        "caraway seeds",
+        "shahi jeera"
+      ]
+    },
+    {
+      "id": "dill-seeds",
+      "name": "Dill Seeds",
+      "subtitle": "Flat aromatic carminative seeds packed with 21g fiber, calcium (1,516mg), iron, and monoterpenes to ease colic, gas, and acid indigestion.",
+      "category": "SEEDS",
+      "categoryId": "seeds",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/seeds/images/dill-seeds.webp",
+      "actionText": "View Details",
+      "botanicalName": "Anethum graveolens",
+      "nutrients": [
+        "305 kcal",
+        "16.0g Protein"
+      ],
+      "tags": [
+        "dill seeds",
+        "suva seeds"
+      ]
+    },
+    {
+      "id": "celery-seeds",
+      "name": "Celery Seeds",
+      "subtitle": "Potent aromatic seeds rich in 3-n-butylphthalide, apigenin, calcium (1767mg), and potassium to relax vascular tone and uric acid.",
+      "category": "SEEDS",
+      "categoryId": "seeds",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "heart",
+        "digestion",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/seeds/images/celery-seeds.webp",
+      "actionText": "View Details",
+      "botanicalName": "Apium graveolens",
+      "nutrients": [
+        "392 kcal",
+        "18.1g Protein"
+      ],
+      "tags": [
+        "celery seeds"
+      ]
+    },
+    {
+      "id": "pompano",
+      "name": "Silver Pompano",
+      "subtitle": "Delicate firm white coastal fish offering balanced omega-3 EPA/DHA, selenium, vitamin B12, and low mercury risk.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "heart",
+        "brain",
+        "muscle"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/pompano.webp",
+      "actionText": "View Details",
+      "botanicalName": "Trachinotus carolinus",
+      "nutrients": [
+        "164 kcal",
+        "18.5g Protein"
+      ],
+      "tags": [
+        "pompano",
+        "silver pompano"
+      ]
+    },
+    {
+      "id": "turbot",
+      "name": "European Turbot",
+      "subtitle": "Prized wild flatfish packed with lean marine protein, phosphorus, iodine, and B-complex vitamins with gentle mild flavor.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "muscle",
+        "brain",
+        "heart"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/turbot.webp",
+      "actionText": "View Details",
+      "botanicalName": "Scophthalmus maximus",
+      "nutrients": [
+        "95 kcal",
+        "16.1g Protein"
+      ],
+      "tags": [
+        "turbot"
+      ]
+    },
+    {
+      "id": "monkfish",
+      "name": "Monkfish",
+      "subtitle": "Lobster-textured deep-sea white fish providing pure lean protein, potassium, and selenium at only 76 kcal per 100g.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 8.9,
+      "benefits": [
+        "muscle",
+        "weight"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/monkfish.webp",
+      "actionText": "View Details",
+      "botanicalName": "Lophius piscatorius",
+      "nutrients": [
+        "76 kcal",
+        "14.5g Protein"
+      ],
+      "tags": [
+        "monkfish"
+      ]
+    },
+    {
+      "id": "sea-trout",
+      "name": "Wild Sea Trout",
+      "subtitle": "Rich migratory coastal trout brimming with pink astaxanthin antioxidants, omega-3 EPA/DHA, vitamin D, and B12.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "heart",
+        "brain",
+        "eyes",
+        "muscle"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/sea-trout.webp",
+      "actionText": "View Details",
+      "botanicalName": "Salmo trutta",
+      "nutrients": [
+        "148 kcal",
+        "20.5g Protein"
+      ],
+      "tags": [
+        "sea trout"
+      ]
+    },
+    {
+      "id": "flounder",
+      "name": "Wild Flounder",
+      "subtitle": "Ultra-lean delicate flatfish yielding clean protein, selenium, and niacin with minimal mercury accumulation.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "weight",
+        "muscle",
+        "heart"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/flounder.webp",
+      "actionText": "View Details",
+      "botanicalName": "Paralichthys lethostigma",
+      "nutrients": [
+        "70 kcal",
+        "12.4g Protein"
+      ],
+      "tags": [
+        "flounder",
+        "summer flounder"
+      ]
+    },
+    {
+      "id": "smelt",
+      "name": "Smelt (Whole Small Fish)",
+      "subtitle": "Tiny silver whole-eaten fish delivering massive bioavailable calcium, zinc, vitamin B12, and zero meaningful mercury buildup.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "bone",
+        "heart",
+        "brain",
+        "muscle"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/smelt.webp",
+      "actionText": "View Details",
+      "botanicalName": "Osmerus mordax",
+      "nutrients": [
+        "97 kcal",
+        "17.6g Protein"
+      ],
+      "tags": [
+        "smelt"
+      ]
+    },
+    {
+      "id": "mahseer",
+      "name": "Golden Mahseer (River Carp)",
+      "subtitle": "Firm Himalayan freshwater river fish rich in easily digestible protein, potassium, phosphorus, and clean riverine lipids.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "muscle",
+        "heart",
+        "energy"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/mahseer.webp",
+      "actionText": "View Details",
+      "botanicalName": "Tor putitora",
+      "nutrients": [
+        "112 kcal",
+        "19.2g Protein"
+      ],
+      "tags": [
+        "mahseer",
+        "golden mahseer"
+      ]
+    },
+    {
+      "id": "whiting",
+      "name": "Atlantic Whiting",
+      "subtitle": "Tender low-fat white fish supplying 18.3g complete protein, vitamin B6, selenium, and ultra-low mercury.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "muscle",
+        "weight",
+        "digestion"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/whiting.webp",
+      "actionText": "View Details",
+      "botanicalName": "Merlangius merlangus",
+      "nutrients": [
+        "90 kcal",
+        "18.3g Protein"
+      ],
+      "tags": [
+        "whiting"
+      ]
+    },
+    {
+      "id": "king-mackerel",
+      "name": "King Mackerel (Large Kingfish)",
+      "subtitle": "Large pelagic predator fish flagged on FDA/EPA 'Choices to Avoid' lists due to severe methylmercury biomagnification.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 5.2,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/king-mackerel.webp",
+      "actionText": "View Details",
+      "botanicalName": "Scomberomorus cavalla",
+      "nutrients": [
+        "105 kcal",
+        "20.3g Protein"
+      ],
+      "tags": [
+        "king mackerel",
+        "large kingfish"
+      ]
+    },
+    {
+      "id": "tilefish",
+      "name": "Golden Tilefish (Gulf of Mexico)",
+      "subtitle": "Long-lived deep-water bottom feeder containing among the highest mercury concentrations of any commercial marine fish.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 4.6,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/tilefish.webp",
+      "actionText": "View Details",
+      "botanicalName": "Lopholatilus chamaeleonticeps",
+      "nutrients": [
+        "96 kcal",
+        "17.5g Protein"
+      ],
+      "tags": [
+        "tilefish",
+        "golden tilefish"
+      ]
+    },
+    {
+      "id": "escolar",
+      "name": "Escolar (Oilfish / White Tuna)",
+      "subtitle": "Deep-sea fish sometimes mislabeled as 'white tuna' containing ~20% indigestible gempylotoxin wax esters that trigger severe GI distress.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 5.4,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/escolar.webp",
+      "actionText": "View Details",
+      "botanicalName": "Lepidocybium flavobrunneum",
+      "nutrients": [
+        "160 kcal",
+        "18.0g Protein"
+      ],
+      "tags": [
+        "escolar",
+        "oilfish",
+        "butterfish"
+      ]
+    },
+    {
+      "id": "ostrich-meat",
+      "name": "Ostrich Meat (Lean Red)",
+      "subtitle": "Dark iron-rich poultry that rivals beef flavor with less than a third of the fat (3g fat, 22g protein) and abundant B12.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "muscle",
+        "energy",
+        "heart"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/ostrich-meat.webp",
+      "actionText": "View Details",
+      "botanicalName": "Struthio camelus",
+      "nutrients": [
+        "123 kcal",
+        "22.0g Protein"
+      ],
+      "tags": [
+        "ostrich",
+        "ostrich meat"
+      ]
+    },
+    {
+      "id": "elk-meat",
+      "name": "Elk Meat (Wild Venison)",
+      "subtitle": "Pasture-foraged lean game meat delivering 22.9g complete protein, zinc, iron, and conjugated fats with only 1.5g fat.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "muscle",
+        "energy",
+        "immunity"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/elk-meat.webp",
+      "actionText": "View Details",
+      "botanicalName": "Cervus canadensis",
+      "nutrients": [
+        "111 kcal",
+        "22.9g Protein"
+      ],
+      "tags": [
+        "elk meat",
+        "elk venison"
+      ]
+    },
+    {
+      "id": "goat-liver",
+      "name": "Goat Liver",
+      "subtitle": "Concentrated traditional organ meat dense in bioavailable heme iron, folate, vitamin B12, copper, and preformed retinol.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 8.6,
+      "benefits": [
+        "energy",
+        "muscle",
+        "eyes"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/goat-liver.webp",
+      "actionText": "View Details",
+      "botanicalName": "Capra hircus (Hepar)",
+      "nutrients": [
+        "135 kcal",
+        "20.4g Protein"
+      ],
+      "tags": [
+        "goat liver",
+        "mutton liver"
+      ]
+    },
+    {
+      "id": "goat-kidney",
+      "name": "Goat Kidney",
+      "subtitle": "Lean organ cut exceptionally rich in antioxidant selenium, vitamin B12, riboflavin, and bioavailable heme iron.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 8.4,
+      "benefits": [
+        "immunity",
+        "energy",
+        "muscle"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/goat-kidney.webp",
+      "actionText": "View Details",
+      "botanicalName": "Capra hircus (Ren)",
+      "nutrients": [
+        "97 kcal",
+        "16.8g Protein"
+      ],
+      "tags": [
+        "goat kidney"
+      ]
+    },
+    {
+      "id": "chicken-bone-broth",
+      "name": "Chicken Bone Broth (Simmered)",
+      "subtitle": "Slow-simmered whole poultry bone stock supplying natural Type II collagen peptides, glycine, proline, and gentle gut-soothing amino acids.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "digestion",
+        "skin",
+        "muscle"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/chicken-bone-broth.webp",
+      "actionText": "View Details",
+      "botanicalName": "Gallus gallus (Slow-Simmered Stock)",
+      "nutrients": [
+        "36 kcal",
+        "7.8g Protein"
+      ],
+      "tags": [
+        "chicken bone broth",
+        "bone broth"
+      ]
+    },
+    {
+      "id": "pork-lard",
+      "name": "Pork Lard (Rendered Fat)",
+      "subtitle": "100% rendered animal adipose fat high in calories (902 kcal) and saturated fatty acids (~39g/100g); excess intake elevates LDL cholesterol.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 4.8,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/pork-lard.webp",
+      "actionText": "View Details",
+      "botanicalName": "Sus domesticus (Adipose)",
+      "nutrients": [
+        "902 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "pork lard",
+        "lard"
+      ]
+    },
+    {
+      "id": "beef-tallow",
+      "name": "Beef Tallow (Rendered Suet Fat)",
+      "subtitle": "Rendered cattle fat containing ~50% saturated palmitic and stearic fats plus cholesterol; heavy deep-frying intake adds excess vascular lipid load.",
+      "category": "MEATS & POULTRY",
+      "categoryId": "meats",
+      "type": "food",
+      "score": 5,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/meats/images/beef-tallow.webp",
+      "actionText": "View Details",
+      "botanicalName": "Bos taurus (Rendered Suet)",
+      "nutrients": [
+        "902 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "beef tallow",
+        "tallow"
+      ]
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi Cheese",
+      "subtitle": "Traditional Cypriot brined sheep-and-goat cheese delivering 22g protein and high calcium with a high melting point ideal for grilling.",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 8.8,
+      "benefits": [
+        "muscle",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/halloumi.webp",
+      "actionText": "View Details",
+      "botanicalName": "Sheep & Goat Milk Semi-Hard Curd",
+      "nutrients": [
+        "321 kcal",
+        "22.0g Protein"
+      ],
+      "tags": [
+        "halloumi"
+      ]
+    },
+    {
+      "id": "burrata",
+      "name": "Fresh Burrata Cheese",
+      "subtitle": "Artisanal Italian mozzarella pouch filled with fresh stracciatella curds, delivering bioavailable calcium and gentle dairy protein without phosphate emulsifiers.",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 8.7,
+      "benefits": [
+        "muscle",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/burrata.webp",
+      "actionText": "View Details",
+      "botanicalName": "Fresh Stretched Buffalo/Cow Curd",
+      "nutrients": [
+        "250 kcal",
+        "14.0g Protein"
+      ],
+      "tags": [
+        "burrata"
+      ]
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone Cream Cheese",
+      "subtitle": "Silky Italian triple-cream cheese with mild sweetness and fat-soluble vitamin A, though very energy-dense (44g fat).",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 7.8,
+      "benefits": [
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/mascarpone.webp",
+      "actionText": "View Details",
+      "botanicalName": "Acid-Coagulated Sweet Cream",
+      "nutrients": [
+        "429 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "mascarpone"
+      ]
+    },
+    {
+      "id": "brie",
+      "name": "Brie Cheese (Cultured)",
+      "subtitle": "Soft-ripened fermented cow cheese packing 20.8g protein, probiotics, vitamin B12, and vitamin K2 menaquinones.",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 8.8,
+      "benefits": [
+        "muscle",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/brie.webp",
+      "actionText": "View Details",
+      "botanicalName": "Penicillium candidum Soft-Ripened Milk",
+      "nutrients": [
+        "334 kcal",
+        "20.8g Protein"
+      ],
+      "tags": [
+        "brie",
+        "brie cheese"
+      ]
+    },
+    {
+      "id": "blue-cheese",
+      "name": "Blue Cheese (Roquefort / Gorgonzola)",
+      "subtitle": "Tangy aged fermented cheese rich in bioactive peptides, calcium (528mg), spermidine polyamines, and probiotics.",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 8.8,
+      "benefits": [
+        "heart",
+        "muscle",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/blue-cheese.webp",
+      "actionText": "View Details",
+      "botanicalName": "Penicillium roqueforti Fermented Curd",
+      "nutrients": [
+        "353 kcal",
+        "21.4g Protein"
+      ],
+      "tags": [
+        "blue cheese",
+        "gorgonzola",
+        "roquefort"
+      ]
+    },
+    {
+      "id": "ayran",
+      "name": "Ayran (Salted Probiotic Yogurt Drink)",
+      "subtitle": "Refreshing Middle Eastern and Turkish cultured yogurt drink rich in live lactobacilli, cooling hydration, and gut-soothing protein.",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "energy",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/ayran.webp",
+      "actionText": "View Details",
+      "botanicalName": "Churned Cultured Yogurt & Water",
+      "nutrients": [
+        "42 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "ayran",
+        "laban"
+      ]
+    },
+    {
+      "id": "condensed-milk",
+      "name": "Sweetened Condensed Milk",
+      "subtitle": "Thick canned milk concentrated with roughly 45–54g refined white sugar per 100g, driving extreme glycemic load and dental/metabolic stress.",
+      "category": "MILK & DAIRY",
+      "categoryId": "dairy",
+      "type": "food",
+      "score": 3.4,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "gf"
+      ],
+      "image": "/dairy/images/condensed-milk.webp",
+      "actionText": "View Details",
+      "botanicalName": "Evaporated Milk + ~45% Sucrose Syrup",
+      "nutrients": [
+        "321 kcal",
+        "7.9g Protein"
+      ],
+      "tags": [
+        "condensed milk",
+        "sweetened condensed milk"
+      ]
+    },
+    {
+      "id": "sumac",
+      "name": "Sumac Spice",
+      "subtitle": "Tangy crimson Middle Eastern berry spice scoring among the highest ORAC antioxidant levels, rich in gallic acid, tannins, and malic acid.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "heart",
+        "immunity",
+        "digestion"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/sumac.webp",
+      "actionText": "View Details",
+      "botanicalName": "Rhus coriaria",
+      "nutrients": [
+        "295 kcal",
+        "25.0g Fiber"
+      ],
+      "tags": [
+        "sumac"
+      ]
+    },
+    {
+      "id": "galangal",
+      "name": "Galangal Root",
+      "subtitle": "Crisp piney-citrus ginger relative dense in galangin and acetoxychavicol bioactives supporting digestion, respiratory comfort, and cellular protection.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.6,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "brain"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/galangal.webp",
+      "actionText": "View Details",
+      "botanicalName": "Alpinia galanga",
+      "nutrients": [
+        "71 kcal",
+        "2.0g Fiber"
+      ],
+      "tags": [
+        "galangal",
+        "thai ginger"
+      ]
+    },
+    {
+      "id": "kaffir-lime-leaves",
+      "name": "Kaffir Lime Leaves",
+      "subtitle": "Double-lobed intensely fragrant citrus leaves brimming with citronellal, nerol, and volatile antioxidants that aid digestion and oral freshness.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/kaffir-lime-leaves.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrus hystrix",
+      "nutrients": [
+        "45 kcal",
+        "3.8g Fiber"
+      ],
+      "tags": [
+        "kaffir lime leaves",
+        "makrut lime"
+      ]
+    },
+    {
+      "id": "allspice",
+      "name": "Allspice Berries (Pimento)",
+      "subtitle": "Warm aromatic dried Jamaican berries supplying natural eugenol, quercetin, manganese, and 39mg vitamin C.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/allspice.webp",
+      "actionText": "View Details",
+      "botanicalName": "Pimenta dioica",
+      "nutrients": [
+        "263 kcal",
+        "6.1g Protein"
+      ],
+      "tags": [
+        "allspice",
+        "pimento berries"
+      ]
+    },
+    {
+      "id": "juniper-berries",
+      "name": "Juniper Berries",
+      "subtitle": "Piney aromatic conifer seed cones rich in alpha-pinene, myrcene, and flavonoid bitters that gently support digestion and fluid balance.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "digestion",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/juniper-berries.webp",
+      "actionText": "View Details",
+      "botanicalName": "Juniperus communis",
+      "nutrients": [
+        "188 kcal",
+        "16.0g Fiber"
+      ],
+      "tags": [
+        "juniper berries"
+      ]
+    },
+    {
+      "id": "vanilla-bean",
+      "name": "Whole Vanilla Bean Pod",
+      "subtitle": "Fragrant fermented orchid pod rich in natural vanillin polyphenols—allowing delicious sweet aroma with far less added sugar.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "brain",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/vanilla-bean.webp",
+      "actionText": "View Details",
+      "botanicalName": "Vanilla planifolia",
+      "nutrients": [
+        "288 kcal",
+        "6.0g Fiber"
+      ],
+      "tags": [
+        "vanilla bean",
+        "vanilla pod"
+      ]
+    },
+    {
+      "id": "tarragon",
+      "name": "Fresh Tarragon Leaves",
+      "subtitle": "Sweet anise-scented culinary herb rich in apigenin, potassium, and polyphenols traditionally used to support healthy glucose metabolism.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "digestion",
+        "heart",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/tarragon.webp",
+      "actionText": "View Details",
+      "botanicalName": "Artemisia dracunculus",
+      "nutrients": [
+        "49 kcal",
+        "3.0g Fiber"
+      ],
+      "tags": [
+        "tarragon"
+      ]
+    },
+    {
+      "id": "marjoram",
+      "name": "Marjoram Leaves",
+      "subtitle": "Mild sweet oregano relative packed with vitamin K, iron, calcium, potassium, and anti-inflammatory carvacrol.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/marjoram.webp",
+      "actionText": "View Details",
+      "botanicalName": "Origanum majorana",
+      "nutrients": [
+        "271 kcal",
+        "12.7g Protein"
+      ],
+      "tags": [
+        "marjoram",
+        "sweet marjoram"
+      ]
+    },
+    {
+      "id": "chervil",
+      "name": "Fresh Chervil",
+      "subtitle": "Silky parsley-tarragon herb rich in vitamin C, beta-carotene, potassium, and blood-cleansing chlorophyll.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "eyes",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/chervil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Anthriscus cerefolium",
+      "nutrients": [
+        "45 kcal",
+        "2.8g Fiber"
+      ],
+      "tags": [
+        "chervil"
+      ]
+    },
+    {
+      "id": "chives",
+      "name": "Fresh Chives",
+      "subtitle": "Mild hollow green allium shoots delivering organosulfur thiosulfinates, 212 mcg vitamin K, lutein, and 58mg vitamin C.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "immunity",
+        "heart",
+        "eyes"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/chives.webp",
+      "actionText": "View Details",
+      "botanicalName": "Allium schoenoprasum",
+      "nutrients": [
+        "30 kcal",
+        "2.5g Fiber"
+      ],
+      "tags": [
+        "chives"
+      ]
+    },
+    {
+      "id": "black-sesame-oil",
+      "name": "Cold-Pressed Black Sesame Oil",
+      "subtitle": "Deep aromatic unrefined black sesame oil exceptionally rich in lignan antioxidants (sesamin, sesamolin), vitamin E, and joint-nourishing lipids.",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "heart",
+        "skin",
+        "energy"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/black-sesame-oil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Sesamum indicum (Black Seed)",
+      "nutrients": [
+        "884 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "black sesame oil"
+      ]
+    },
+    {
+      "id": "camelina-oil",
+      "name": "Cold-Pressed Camelina Oil",
+      "subtitle": "Golden wild-flax seed oil boasting ~35% plant omega-3 ALA plus abundant natural vitamin E tocopherols for better heat stability than flax oil.",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "heart",
+        "brain",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/camelina-oil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Camelina sativa",
+      "nutrients": [
+        "884 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "camelina oil",
+        "false flax oil"
+      ]
+    },
+    {
+      "id": "refined-soybean-oil",
+      "name": "Refined Soybean Oil",
+      "subtitle": "Hexane-extracted bleached soybean oil overloaded with ~51% linoleic omega-6 fatty acids that oxidize rapidly under frying heat.",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 3.6,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/refined-soybean-oil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Glycine max (Hexane-Refined)",
+      "nutrients": [
+        "884 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "soybean oil",
+        "refined soybean oil"
+      ]
+    },
+    {
+      "id": "refined-corn-oil",
+      "name": "Refined Corn Oil",
+      "subtitle": "Industrially refined corn germ oil containing >54% polyunsaturated omega-6 fats highly prone to aldehyde oxidation during frying.",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 3.5,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/refined-corn-oil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Zea mays (Refined Germ Oil)",
+      "nutrients": [
+        "884 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "corn oil",
+        "refined corn oil"
+      ]
+    },
+    {
+      "id": "refined-cottonseed-oil",
+      "name": "Refined Cottonseed Oil",
+      "subtitle": "Non-food crop oil heavily treated chemically to strip gossypol toxin; loaded with >50% omega-6 plus saturated palmitic acid (~26%).",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 3,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/refined-cottonseed-oil.webp",
+      "actionText": "View Details",
+      "botanicalName": "Gossypium hirsutum (Refined)",
+      "nutrients": [
+        "884 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "cottonseed oil",
+        "refined cottonseed oil"
+      ]
+    },
+    {
+      "id": "margarine",
+      "name": "Margarine (Hydrogenated Spread)",
+      "subtitle": "Ultra-processed butter substitute whipped from refined vegetable oils, water, synthetic emulsifiers, dyes, and hardened trans/interesterified fats.",
+      "category": "COOKING OILS & FATS",
+      "categoryId": "cooking-oils",
+      "type": "food",
+      "score": 2.2,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/cooking-oils/images/margarine.webp",
+      "actionText": "View Details",
+      "botanicalName": "Interesterified / Hydrogenated Vegetable Emulsion",
+      "nutrients": [
+        "717 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "margarine"
+      ]
+    },
+    {
+      "id": "high-fructose-corn-syrup",
+      "name": "High Fructose Corn Syrup (HFCS)",
+      "subtitle": "Concentrated liquid glucose-fructose syrup (~42–55% unbound fructose) metabolized almost exclusively by the liver, driving triglycerides and fatty liver.",
+      "category": "SWEETENERS & SUGARS",
+      "categoryId": "sweeteners",
+      "type": "food",
+      "score": 1.5,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/sweeteners/images/high-fructose-corn-syrup.webp",
+      "actionText": "View Details",
+      "botanicalName": "Enzymatically Isomerized Corn Syrup",
+      "nutrients": [
+        "281 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "hfcs",
+        "high fructose corn syrup",
+        "corn syrup"
+      ]
+    },
+    {
+      "id": "liquid-glucose-syrup",
+      "name": "Liquid Glucose Syrup",
+      "subtitle": "Pure refined starch hydrolysate with a glycemic index near 100 and zero vitamins, minerals, or fiber—driving instant blood sugar spikes.",
+      "category": "SWEETENERS & SUGARS",
+      "categoryId": "sweeteners",
+      "type": "food",
+      "score": 1.8,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/sweeteners/images/liquid-glucose-syrup.webp",
+      "actionText": "View Details",
+      "botanicalName": "Hydrolyzed Starch Syrup",
+      "nutrients": [
+        "286 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "liquid glucose",
+        "glucose syrup"
+      ]
+    },
+    {
+      "id": "aspartame",
+      "name": "Aspartame (E951)",
+      "subtitle": "Artificial synthetic dipeptide sweetener ~200x sweeter than sugar; breaks down into phenylalanine, aspartic acid, and trace methanol.",
+      "category": "SWEETENERS & SUGARS",
+      "categoryId": "sweeteners",
+      "type": "food",
+      "score": 3,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/sweeteners/images/aspartame.webp",
+      "actionText": "View Details",
+      "botanicalName": "Synthetic L-Aspartyl-L-Phenylalanine Methyl Ester",
+      "nutrients": [
+        "365 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "aspartame",
+        "e951",
+        "artificial sweetener"
+      ]
+    },
+    {
+      "id": "sucralose",
+      "name": "Sucralose (E955)",
+      "subtitle": "Chemically chlorinated sugar molecule ~600x sweeter than sucrose; resists digestion yet alters gut microbiome bacteria and forms chloropropanols if baked at high heat.",
+      "category": "SWEETENERS & SUGARS",
+      "categoryId": "sweeteners",
+      "type": "food",
+      "score": 3.2,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/sweeteners/images/sucralose.webp",
+      "actionText": "View Details",
+      "botanicalName": "Chlorinated Sucrose Derivative",
+      "nutrients": [
+        "0 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "sucralose",
+        "e955",
+        "splenda"
+      ]
+    },
+    {
+      "id": "saccharin",
+      "name": "Saccharin (E954)",
+      "subtitle": "Oldest petroleum-derived non-nutritive sweetener (~300–400x sweeter than sugar) associated with gut flora shifts and metallic bitter aftertaste.",
+      "category": "SWEETENERS & SUGARS",
+      "categoryId": "sweeteners",
+      "type": "food",
+      "score": 2.8,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/sweeteners/images/saccharin.webp",
+      "actionText": "View Details",
+      "botanicalName": "Synthetic Benzoic Sulfimide",
+      "nutrients": [
+        "0 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "saccharin",
+        "e954"
+      ]
+    },
+    {
+      "id": "synthetic-white-vinegar",
+      "name": "Synthetic White Vinegar (Acetic Acid)",
+      "subtitle": "Clear industrial acetic acid diluted in water, completely lacking the live 'mother' probiotics, polyphenols, and malic acid of naturally fermented apple cider vinegar.",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 4,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/groceries/images/synthetic-white-vinegar.webp",
+      "actionText": "View Details",
+      "botanicalName": "Diluted Petrochemical Acetic Acid (4–5%)",
+      "nutrients": [
+        "18 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "synthetic vinegar",
+        "white vinegar",
+        "acetic acid"
+      ]
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric Acid (Manufactured Sour Salt)",
+      "subtitle": "Concentrated refined souring crystals industrially produced via Aspergillus niger fermentation; lacks the vitamin C and bioflavonoids of real lemons or tamarind.",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 5.5,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/groceries/images/citric-acid.webp",
+      "actionText": "View Details",
+      "botanicalName": "Fermented Mold-Derived C6H8O7 Powder",
+      "nutrients": [
+        "247 kcal",
+        "0.0g Fiber"
+      ],
+      "tags": [
+        "citric acid",
+        "sour salt",
+        "nimbu phool"
+      ]
+    },
+    {
+      "id": "meal-maker",
+      "name": "Meal Maker (Soya Chunks / Textured Soy Protein)",
+      "subtitle": "High-protein meat-substitute nuggets (52g protein per 100g dry) extruded from defatted soybean meal left after industrial oil extraction. Offers high protein and iron, though commercial manufacturing typically uses hexane solvent defatting and high-heat extrusion.",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 7.2,
+      "benefits": [
+        "muscle",
+        "digestion",
+        "heart"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/groceries/images/meal-maker.webp",
+      "actionText": "View Details",
+      "botanicalName": "Glycine max (Extruded Defatted Soy Flour)",
+      "nutrients": [
+        "52.0g Protein",
+        "345 kcal"
+      ],
+      "tags": [
+        "meal maker",
+        "soya chunks",
+        "soy chunks",
+        "textured vegetable protein",
+        "tvp"
+      ]
+    },
+    {
+      "id": "dried-anchovies",
+      "name": "Dried Anchovies (Whole Sun-Dried)",
+      "subtitle": "Tiny whole sun-dried anchovies packed with ~62g concentrated protein and bioavailable soft-bone calcium (~900mg/100g) with minimal mercury risk, balanced against moderate curing sodium.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 7.4,
+      "benefits": [
+        "muscle",
+        "bone",
+        "heart"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-anchovies.webp",
+      "actionText": "View Details",
+      "botanicalName": "Stolephorus indicus (Sun-Dried Small Anchovy)",
+      "nutrients": [
+        "62.0g Protein",
+        "290 kcal"
+      ],
+      "tags": [
+        "dried anchovies",
+        "dry anchovy",
+        "dried nethili",
+        "small dried fish"
+      ]
+    },
+    {
+      "id": "dried-sardines",
+      "name": "Dried Sardines (Sun-Dried)",
+      "subtitle": "Sun-dried whole oil sardines supplying dense protein (~58g), vitamin B12, calcium, and marine lipids, though salting raises sodium load and sun-drying oxidizes delicate omega-3 fats.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 7.1,
+      "benefits": [
+        "muscle",
+        "bone"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-sardines.webp",
+      "actionText": "View Details",
+      "botanicalName": "Sardinella longiceps (Sun-Dried Sardine)",
+      "nutrients": [
+        "58.0g Protein",
+        "305 kcal"
+      ],
+      "tags": [
+        "dried sardines",
+        "dry sardine",
+        "salted sardine"
+      ]
+    },
+    {
+      "id": "dried-bombay-duck",
+      "name": "Dried Bombay Duck (Sun-Dried)",
+      "subtitle": "Air-dried translucent coastal Bombay duck fillets containing ~61g lean protein and minimal fat when sun-cured unsalted, though commercial batches vary widely in added salt and drying hygiene.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 7.2,
+      "benefits": [
+        "muscle",
+        "energy"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-bombay-duck.webp",
+      "actionText": "View Details",
+      "botanicalName": "Harpadon nehereus (Sun-Dried Lizardfish)",
+      "nutrients": [
+        "61.0g Protein",
+        "275 kcal"
+      ],
+      "tags": [
+        "dried bombay duck",
+        "dry bombay duck",
+        "bombil"
+      ]
+    },
+    {
+      "id": "dried-shrimp",
+      "name": "Dried Shrimp (Sun-Dried Prawns)",
+      "subtitle": "Concentrated boiled and sun-dried whole prawns packed with 55g protein, zinc, and astaxanthin, but carrying heavy salt (~1,800–2,800mg sodium/100g) and high purine/cholesterol concentration.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 7,
+      "benefits": [
+        "muscle",
+        "immunity"
+      ],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-shrimp.webp",
+      "actionText": "View Details",
+      "botanicalName": "Penaeus spp. (Boiled & Sun-Dried Shrimp)",
+      "nutrients": [
+        "55.0g Protein",
+        "253 kcal"
+      ],
+      "tags": [
+        "dried shrimp",
+        "dried prawns",
+        "dry prawns"
+      ]
+    },
+    {
+      "id": "dried-ribbonfish",
+      "name": "Salted Dried Ribbonfish",
+      "subtitle": "Sun-dried silver scabbard/ribbonfish strips cured heavily with coarse sea salt. Supplies concentrated protein (~56g) yet packs extreme sodium (3,000–5,000mg/100g) and preserved-fish curing by-products.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 6.2,
+      "benefits": [],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-ribbonfish.webp",
+      "actionText": "View Details",
+      "botanicalName": "Trichiurus lepturus (Salt-Cured Cutlassfish)",
+      "nutrients": [
+        "56.0g Protein",
+        "285 kcal"
+      ],
+      "tags": [
+        "dried ribbonfish",
+        "salted ribbonfish",
+        "dried scabbardfish",
+        "dried cutlassfish"
+      ]
+    },
+    {
+      "id": "dried-seer-fish",
+      "name": "Salted Dried Seer Fish (King Mackerel Cure)",
+      "subtitle": "Thick salted cured steaks of narrow-barred Spanish mackerel (Seer Fish). Combines heavy curing salt (~4,000+ mg sodium), preserved-fish nitrosamine concerns, and predator mercury concentration.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 5.8,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-seer-fish.webp",
+      "actionText": "View Details",
+      "botanicalName": "Scomberomorus commerson (Heavy Salt-Cured Seer Fish)",
+      "nutrients": [
+        "54.0g Protein",
+        "295 kcal"
+      ],
+      "tags": [
+        "dried seer fish",
+        "salted seer fish",
+        "dried king fish"
+      ]
+    },
+    {
+      "id": "dried-mackerel",
+      "name": "Salted Dried Mackerel",
+      "subtitle": "Split and salt-cured dried Indian mackerel fillets. While preserving protein (~52g), dense brine curing introduces extreme sodium and histamine/lipid-oxidation risk during warm sun-drying.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 6.1,
+      "benefits": [],
+      "foodType": "non-veg",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-mackerel.webp",
+      "actionText": "View Details",
+      "botanicalName": "Rastrelliger kanagurta (Salt-Cured Indian Mackerel)",
+      "nutrients": [
+        "52.0g Protein",
+        "310 kcal"
+      ],
+      "tags": [
+        "dried mackerel",
+        "salted mackerel"
+      ]
+    },
+    {
+      "id": "dried-shark",
+      "name": "Salted Dried Shark",
+      "subtitle": "Heavily salted sun-dried shark fillets. Concentrates three hazards simultaneously: apex-predator methylmercury & arsenic per dry gram, urea/ammonia residues, and extreme salt-curing sodium.",
+      "category": "FISHES & SEAFOOD",
+      "categoryId": "fishes",
+      "type": "food",
+      "score": 4.4,
+      "benefits": [],
+      "foodType": "refined",
+      "dietTypes": [
+        "non-veg",
+        "gf"
+      ],
+      "image": "/fishes/images/dried-shark.webp",
+      "actionText": "View Details",
+      "botanicalName": "Scoliodon / Carcharhinus spp. (Salt-Cured Shark)",
+      "nutrients": [
+        "60.0g Protein",
+        "270 kcal"
+      ],
+      "tags": [
+        "dried shark",
+        "salted shark",
+        "dry shark fish"
+      ]
+    },
+    {
+      "id": "jackfruit-seeds",
+      "name": "Jackfruit Seeds",
+      "subtitle": "Wholesome starchy seed kernels rich in resistant starch, B-vitamins, and potassium",
+      "category": "SEEDS",
+      "categoryId": "seeds",
+      "type": "food",
+      "score": 8.6,
+      "benefits": [
+        "digestion",
+        "energy",
+        "immunity"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/seeds/images/jackfruit-seeds.webp",
+      "actionText": "View Details",
+      "botanicalName": "Artocarpus heterophyllus",
+      "nutrients": [
+        "184 kcal",
+        "6.6g Protein",
+        "546mg Potassium"
+      ],
+      "tags": [
+        "jackfruit seeds",
+        "boiled jackfruit seeds"
+      ]
     }
   ]
 }

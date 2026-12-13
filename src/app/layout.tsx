@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/utils/seoMetadata";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/utils/seoBase";
+import siteStats from "@/data/siteStats.json";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | Healthy Awareness",
   },
   description:
-    "Discover research-backed nutritional facts, health scores, glycemic awareness, and dietary benefits of 970+ fruits, vegetables, millets, pulses, seafood, and superfoods.",
+    `Discover research-backed nutritional facts, health scores, glycemic awareness, and dietary benefits of ${siteStats.totalFoods}+ fruits, vegetables, millets, pulses, seafood, and superfoods.`,
   applicationName: SITE_NAME,
   category: "Health & Nutrition",
   keywords: [
@@ -33,8 +34,8 @@ export const metadata: Metadata = {
     "calories",
     "vitamins",
     "healthy eating",
-    "ICMR NIN",
-    "USDA nutrition",
+    "nutrition facts",
+    "food health scores",
   ],
   authors: [{ name: "Healthy Awareness Team", url: SITE_URL }],
   creator: SITE_NAME,
@@ -94,7 +95,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`,
           }}
         />
       </head>

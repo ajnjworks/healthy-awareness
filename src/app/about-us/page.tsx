@@ -137,18 +137,8 @@ export default function AboutUsPage() {
               </div>
             </div>
           }
-          rightContent={
-            <div className="w-full relative aspect-4/3 sm:aspect-16/10 rounded-3xl overflow-hidden shadow-md border border-slate-100 dark:border-slate-800">
-              <img
-                src={aboutData.hero.image}
-                alt="Happy healthy family eating together"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=1200&q=80';
-                }}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          }
+          heroImage="/images/banners/about-us.webp"
+          heroAlt="Fresh market harvest basket representing wholesome nutrition"
         />
 
         {/* 2. OUR PURPOSE SECTION */}

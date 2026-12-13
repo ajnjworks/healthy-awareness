@@ -29,7 +29,7 @@ export interface ComparedFoodData {
   servingSizes: string[];
   metrics: FoodComparisonMetrics;
   benefits: Array<{ title: string; desc: string; icon: string }>;
-  bestTime: { morning: string; evening: string };
+  bestTime: { morning?: string; afternoon?: string; evening?: string; night?: string; avoid?: string };
   didYouKnow?: string;
 }
 
@@ -118,7 +118,8 @@ export function buildComparedFood(rawKey: string, portion: '100g' | 'serving' = 
   const potassium100 = findNutrientValue(data, ['potassium']) ?? Math.round(cal100 * 0.7);
   const calcium100 = findNutrientValue(data, ['calcium']) ?? Math.round(cal100 * 0.15);
   const iron100 = findNutrientValue(data, ['iron']) ?? Math.round(cal100 * 0.005 * 10) / 10;
-  const score = data.healthScore?.overall || data.rating || 9.0;
+  const rawScore = Number(data.healthScore?.overall ?? data.score ?? data.rating ?? 9.0);
+  const score = rawScore > 10 ? Number((rawScore / 10).toFixed(1)) : rawScore;
 
   // Adjusted values based on portion
   const cal = Math.round(cal100 * multiplier);
@@ -161,10 +162,16 @@ export function buildComparedFood(rawKey: string, portion: '100g' | 'serving' = 
         },
       ];
 
-  const bestTime = data.bestTime || {
-    morning: 'Consume in morning meals or smoothies for steady, clean metabolic fuel throughout the day.',
-    evening: 'Incorporate lightly into evening preparations to support restorative cellular repair.',
-  };
+  const rawBt = data.bestTime;
+  const bestTime =
+    rawBt && typeof rawBt === 'object'
+      ? rawBt
+      : typeof rawBt === 'string' && rawBt.trim().length > 0
+      ? { afternoon: rawBt.trim() }
+      : {
+          morning: 'Consume in morning meals or smoothies for steady, clean metabolic fuel throughout the day.',
+          afternoon: 'Pair with balanced midday meals for steady digestion.',
+        };
 
   return {
     id: data.id || rawKey,
@@ -220,13 +227,14 @@ export function getAllUniqueFoods(): Array<{
     if (!item || !item.name) continue;
     const normalizedName = item.name.trim().toLowerCase();
     if (!map.has(normalizedName)) {
+      const rawRating = Number(item.healthScore?.overall ?? item.score ?? item.rating ?? 8.5);
       map.set(normalizedName, {
         id: item.id || key,
         name: item.name,
         category: item.category || 'General',
         image: item.image,
         calories: item.calories || '100 kcal',
-        rating: item.healthScore?.overall || item.rating || 8.5,
+        rating: rawRating > 10 ? Number((rawRating / 10).toFixed(1)) : rawRating,
       });
     }
   }

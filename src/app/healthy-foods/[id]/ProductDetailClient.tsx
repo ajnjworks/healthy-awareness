@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
+import { useTheme } from '@/utils/useTheme';
 import { useParams, useRouter, usePathname } from 'next/navigation';
 import { AlertTriangle, ShieldAlert } from 'lucide-react';
 import { Navbar } from '../../../components/layout/Navbar';
@@ -22,6 +23,7 @@ import { FaqAccordionSection } from '../../../components/sections/FaqAccordionSe
 import productDetailsRaw from '../../../data/productDetailsData.json';
 import { ALMONDS_DATA } from '../../../data/foodsData';
 import { FoodItem } from '../../../types/food';
+import { getCategorySlug } from '../../../utils/foodUrl';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
@@ -51,7 +53,7 @@ const normalizeLocalImagePaths = (value: unknown): unknown => {
 export default function ProductDetailClient() {
   const params = useParams();
   const router = useRouter();
-  const [darkMode, setDarkMode] = useState(false);
+  const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Foods');
   const [activeSidebarSection, setActiveSidebarSection] = useState('overview');
 
@@ -83,7 +85,54 @@ export default function ProductDetailClient() {
   const safeQuickNutrients = Array.isArray(foodData.quickNutrients) ? foodData.quickNutrients : (Array.isArray(ALMONDS_DATA.quickNutrients) ? ALMONDS_DATA.quickNutrients : []);
   const safeFaqs = Array.isArray(normalizedDetailRecord?.faqs) ? normalizedDetailRecord.faqs : [];
   const safeRecipes = Array.isArray(normalizedDetailRecord?.recipes) ? normalizedDetailRecord.recipes : [];
-  const safeSimilarFoods = Array.isArray(normalizedDetailRecord?.similarFoods) ? normalizedDetailRecord.similarFoods : [];
+  const rawSimilarFoods = Array.isArray(normalizedDetailRecord?.similarFoods) ? normalizedDetailRecord.similarFoods : [];
+  const safeSimilarFoods = (() => {
+    const targetCount = 6;
+    const result: Array<{ id: string; name: string; rating: number; image: string }> = [];
+    const seenIds = new Set<string>([foodKey, String(foodData.id || '').toLowerCase()]);
+    const seenNames = new Set<string>([String(foodData.name || '').toLowerCase().trim()]);
+
+    for (const item of rawSimilarFoods) {
+      if (!item?.id || !item?.name) continue;
+      const idKey = String(item.id).toLowerCase();
+      const nameKey = String(item.name).toLowerCase().trim();
+      if (seenIds.has(idKey) || seenNames.has(nameKey)) continue;
+      seenIds.add(idKey);
+      seenNames.add(nameKey);
+      result.push({
+        id: item.id,
+        name: item.name,
+        rating: Number(item.rating ?? item.score ?? 8.5),
+        image: item.image || '/fruits/images/apple.webp',
+      });
+      if (result.length >= targetCount) return result;
+    }
+
+    const currentCatSlug = getCategorySlug(foodData.category);
+    const sameCategoryCandidates = Object.entries(productDetailsRaw as Record<string, any>)
+      .map(([entryKey, rec]) => ({ entryKey, rec }))
+      .filter(({ rec }) => rec && rec.id && rec.name && rec.image && getCategorySlug(rec.category) === currentCatSlug)
+      .sort((a, b) => Number(b.rec.rating ?? b.rec.score ?? 0) - Number(a.rec.rating ?? a.rec.score ?? 0));
+
+    for (const { entryKey, rec } of sameCategoryCandidates) {
+      const idKey = String(rec.id || entryKey).toLowerCase();
+      const keyLower = entryKey.toLowerCase();
+      const nameKey = String(rec.name).toLowerCase().trim();
+      if (seenIds.has(idKey) || seenIds.has(keyLower) || seenNames.has(nameKey)) continue;
+      seenIds.add(idKey);
+      seenIds.add(keyLower);
+      seenNames.add(nameKey);
+      result.push({
+        id: entryKey,
+        name: rec.name,
+        rating: Number(rec.rating ?? rec.score ?? 8.5),
+        image: (normalizeLocalImagePaths(rec.image) as string) || '/fruits/images/apple.webp',
+      });
+      if (result.length >= targetCount) break;
+    }
+
+    return result;
+  })();
 
   // Normalize howToEat from data (which may have .bullets, .tips, or be a string)
   const rawHowToEat = currentDetailRecord?.howToEat;
@@ -129,18 +178,27 @@ export default function ProductDetailClient() {
     image: rawDidYouKnow?.image || (isCoconut ? coconutBanner : foodData.image),
   };
 
-  // BestTimeSection accesses bestTime.morning / bestTime.evening without optional chaining
-  const rawBestTime = (foodData as any).bestTime;
+  // BestTimeSection supports morning, afternoon, evening, night, and avoid guidance
+  const rawBestTime = (normalizedDetailRecord as any).bestTime;
   const safeBestTime =
     rawBestTime && typeof rawBestTime === 'object'
       ? rawBestTime
-      : {
+      : typeof rawBestTime === 'string' && rawBestTime.trim().length > 0
+        ? { afternoon: rawBestTime.trim() }
+        : {
           morning: 'Best consumed in the morning for optimal nutrition absorption.',
-          evening: 'Can also be enjoyed as an evening snack in moderation.',
+          afternoon: 'Enjoy as part of a balanced midday lunch.',
         };
 
   // HealthScoreCard accesses score.breakdown
-  const rawHealthScore = (foodData as any).healthScore;
+  const rawHealthScore = (normalizedDetailRecord as any).healthScore;
+  const recordFallbackRaw = (normalizedDetailRecord as any).score ?? (normalizedDetailRecord as any).rating;
+  const normalizedFallbackScore =
+    typeof recordFallbackRaw === 'number'
+      ? recordFallbackRaw > 10
+        ? recordFallbackRaw / 10
+        : recordFallbackRaw
+      : 8.5;
   const formatRatingText = (val: number) =>
     val >= 9 ? 'Exceptional' : val >= 8 ? 'Excellent' : val >= 6 ? 'Moderate / Use Sparingly' : 'Limit / Avoid';
   const safeHealthScore = (() => {
@@ -149,7 +207,7 @@ export default function ProductDetailClient() {
       return {
         overall,
         ratingText: formatRatingText(overall),
-        breakdown: { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 },
+        breakdown: { heart: overall, brain: overall, energy: overall, immunity: overall, skin: overall },
       };
     }
     if (rawHealthScore && typeof rawHealthScore === 'object') {
@@ -158,50 +216,45 @@ export default function ProductDetailClient() {
           ? rawHealthScore.overall > 10
             ? rawHealthScore.overall / 10
             : rawHealthScore.overall
-          : typeof (foodData as any).score === 'number'
-          ? (foodData as any).score
-          : 8.5;
+          : normalizedFallbackScore;
       const breakdown =
         rawHealthScore.breakdown && typeof rawHealthScore.breakdown === 'object'
           ? rawHealthScore.breakdown
-          : { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 };
+          : { heart: overall, brain: overall, energy: overall, immunity: overall, skin: overall };
       return {
         overall,
         ratingText: rawHealthScore.ratingText || formatRatingText(overall),
         breakdown,
       };
     }
-    const defaultScore =
-      typeof (foodData as any).score === 'number' ? (foodData as any).score : 8.5;
     return {
-      overall: defaultScore,
-      ratingText: formatRatingText(defaultScore),
-      breakdown: { heart: 8.5, brain: 8.0, energy: 9.0, immunity: 8.5, skin: 8.0 },
+      overall: normalizedFallbackScore,
+      ratingText: formatRatingText(normalizedFallbackScore),
+      breakdown: {
+        heart: normalizedFallbackScore,
+        brain: normalizedFallbackScore,
+        energy: normalizedFallbackScore,
+        immunity: normalizedFallbackScore,
+        skin: normalizedFallbackScore,
+      },
     };
   })();
 
   const isLowScoreWarning = safeHealthScore.overall < 7.5;
   const isDangerItem = safeHealthScore.overall < 6;
-  const safeCautions: string[] = Array.isArray((normalizedDetailRecord as any)?.cautions)
-    ? (normalizedDetailRecord as any).cautions.filter((c: unknown) => typeof c === 'string' && c.trim().length > 0)
-    : [];
+  const hasRealHealthRisk = Boolean((normalizedDetailRecord as any)?.hasHealthRisk);
+  const rawCautions = (normalizedDetailRecord as any)?.cautions;
+  const safeCautions: string[] = Array.isArray(rawCautions)
+    ? rawCautions.filter((c: unknown) => typeof c === 'string' && c.trim().length > 0)
+    : typeof rawCautions === 'string' && rawCautions.trim().length > 0
+      ? [rawCautions.trim()]
+      : [];
 
   const safeComparison = (foodData as any).comparison ?? {
     target: { name: '', nutrients: [] },
     competitor: { name: '', nutrients: [] },
   };
 
-  useEffect(() => {
-    if (darkMode) {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
-  }, [darkMode]);
-
-  const handleToggleDarkMode = () => {
-    setDarkMode((prev) => !prev);
-  };
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -264,15 +317,10 @@ export default function ProductDetailClient() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'Product',
-            name: foodData.name,
+            '@type': 'WebPage',
+            name: `${foodData.name} Nutrition Facts & Health Benefits`,
             image: foodData.image,
             description: foodData.description,
-            aggregateRating: {
-              '@type': 'AggregateRating',
-              ratingValue: foodData.rating,
-              reviewCount: foodData.reviewCount,
-            },
           }),
         }}
       />
@@ -310,47 +358,66 @@ export default function ProductDetailClient() {
           <div className="lg:col-span-9 space-y-6">
             {/* 1. Header Overview Card */}
             <div id="overview" className="scroll-mt-24">
-              <FoodHeaderCard food={foodData} />
+              <FoodHeaderCard
+                food={{
+                  ...foodData,
+                  rating: safeHealthScore.overall,
+                  healthScore: safeHealthScore,
+                }}
+              />
             </div>
 
-            {/* 2. Health Problems Warning (Red Highlight for Refined/Risky Foods) */}
-            {isLowScoreWarning && safeCautions.length > 0 && (
+            {/* 2. Health Risks & Precautions (Shown only for <7.5 items or items with real medical/toxic risks) */}
+            {(isLowScoreWarning || hasRealHealthRisk) && safeCautions.length > 0 && (
               <section
-                aria-label="Health risks and negative points"
-                className={`rounded-3xl p-5 sm:p-6 border shadow-sm space-y-4 ${
-                  isDangerItem
+                id="cautions"
+                aria-label="Health risks and precautions"
+                className={`rounded-3xl p-5 sm:p-6 border shadow-sm space-y-4 ${isDangerItem
                     ? 'bg-rose-50/90 dark:bg-rose-950/35 border-rose-300 dark:border-rose-800/80'
-                    : 'bg-amber-50/85 dark:bg-amber-950/30 border-amber-300 dark:border-amber-800/70'
-                }`}
+                    : isLowScoreWarning
+                      ? 'bg-amber-50/85 dark:bg-amber-950/30 border-amber-300 dark:border-amber-800/70'
+                      : 'bg-amber-50/40 dark:bg-slate-900/90 border-amber-200/70 dark:border-slate-700/80'
+                  }`}
               >
                 <div className="flex items-center gap-2.5">
                   <div
-                    className={`p-2 rounded-xl text-white shrink-0 ${
-                      isDangerItem ? 'bg-rose-600' : 'bg-amber-600'
-                    }`}
+                    className={`p-2 rounded-xl text-white shrink-0 ${isDangerItem
+                        ? 'bg-rose-600'
+                        : isLowScoreWarning
+                          ? 'bg-amber-600'
+                          : 'bg-amber-500'
+                      }`}
                   >
                     <ShieldAlert className="w-5 h-5" />
                   </div>
                   <div>
                     <h2
-                      className={`text-base sm:text-lg font-extrabold tracking-tight ${
-                        isDangerItem
+                      className={`text-base sm:text-lg font-extrabold tracking-tight ${isDangerItem
                           ? 'text-rose-900 dark:text-rose-200'
-                          : 'text-amber-900 dark:text-amber-200'
-                      }`}
+                          : isLowScoreWarning
+                            ? 'text-amber-900 dark:text-amber-200'
+                            : 'text-slate-900 dark:text-white'
+                        }`}
                     >
-                      {isDangerItem ? 'Health Problems & Risks (Limit / Avoid)' : 'Things to Watch Out For (Use Sparingly)'}
+                      {isDangerItem
+                        ? 'Health Problems & Risks (Limit / Avoid)'
+                        : isLowScoreWarning
+                          ? 'Things to Watch Out For (Use Sparingly)'
+                          : 'Health Notes & Minor Precautions'}
                     </h2>
                     <p
-                      className={`text-xs font-semibold ${
-                        isDangerItem
+                      className={`text-xs font-semibold ${isDangerItem
                           ? 'text-rose-700 dark:text-rose-300'
-                          : 'text-amber-700 dark:text-amber-300'
-                      }`}
+                          : isLowScoreWarning
+                            ? 'text-amber-700 dark:text-amber-300'
+                            : 'text-slate-600 dark:text-slate-400'
+                        }`}
                     >
                       {isDangerItem
                         ? 'Key downsides and metabolic concerns you should know before consuming:'
-                        : 'Moderation notes and nutritional trade-offs:'}
+                        : isLowScoreWarning
+                          ? 'Moderation notes and nutritional trade-offs:'
+                          : 'Potential sensitivities, interactions, or preparation precautions to keep in mind:'}
                     </p>
                   </div>
                 </div>
@@ -359,16 +426,20 @@ export default function ProductDetailClient() {
                   {safeCautions.map((problem, idx) => (
                     <li
                       key={idx}
-                      className={`flex items-start gap-2.5 p-3 rounded-2xl border text-xs sm:text-sm font-semibold ${
-                        isDangerItem
+                      className={`flex items-start gap-2.5 p-3 rounded-2xl border text-xs sm:text-sm font-semibold ${isDangerItem
                           ? 'bg-white/90 dark:bg-slate-900/80 border-rose-200/90 dark:border-rose-900/70 text-rose-950 dark:text-rose-100'
-                          : 'bg-white/90 dark:bg-slate-900/80 border-amber-200/90 dark:border-amber-900/60 text-amber-950 dark:text-amber-100'
-                      }`}
+                          : isLowScoreWarning
+                            ? 'bg-white/90 dark:bg-slate-900/80 border-amber-200/90 dark:border-amber-900/60 text-amber-950 dark:text-amber-100'
+                            : 'bg-white/95 dark:bg-slate-800/70 border-amber-200/60 dark:border-slate-700/70 text-slate-800 dark:text-slate-200'
+                        }`}
                     >
                       <AlertTriangle
-                        className={`w-4 h-4 shrink-0 mt-0.5 ${
-                          isDangerItem ? 'text-rose-600 dark:text-rose-400' : 'text-amber-600 dark:text-amber-400'
-                        }`}
+                        className={`w-4 h-4 shrink-0 mt-0.5 ${isDangerItem
+                            ? 'text-rose-600 dark:text-rose-400'
+                            : isLowScoreWarning
+                              ? 'text-amber-600 dark:text-amber-400'
+                              : 'text-amber-500 dark:text-amber-400'
+                          }`}
                       />
                       <span>{problem}</span>
                     </li>
@@ -388,16 +459,20 @@ export default function ProductDetailClient() {
         <div className="space-y-6 pt-2">
           {/* 3. 50% / 25% / 25% Nutrition, Best Time & Health Score Row (12 Columns) */}
           <div id="nutrition" className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-6 flex">
               <NutritionDashboard
                 nutritionRings={safeNutritionRings}
                 quickNutrients={safeQuickNutrients}
+                foodName={foodData.name}
+                category={foodData.category}
+                servingSize={foodData.type}
+                calories={foodData.calories}
               />
             </div>
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3 flex">
               <BestTimeSection bestTime={safeBestTime} />
             </div>
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3 flex">
               <HealthScoreCard score={safeHealthScore} />
             </div>
           </div>
@@ -416,7 +491,7 @@ export default function ProductDetailClient() {
           />
 
           {/* 6. Compare With & Popular Recipes Dual Grid (12 Columns: 50% / 50%) */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
             <FoodComparisonCard
               target={safeComparison.target}
               competitor={safeComparison.competitor}

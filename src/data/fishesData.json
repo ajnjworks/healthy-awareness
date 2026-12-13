@@ -1030,7 +1030,7 @@
     {
       "id": "swordfish",
       "name": "Swordfish",
-      "score": 9.6,
+      "score": 6.4,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Pelagic & Marine Fish",
       "originClimate": "Marine & Inland Waters",
@@ -1063,7 +1063,7 @@
     {
       "id": "marlin",
       "name": "Marlin",
-      "score": 9.7,
+      "score": 6.4,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Pelagic & Marine Fish",
       "originClimate": "Marine & Inland Waters",
@@ -1293,7 +1293,7 @@
     },
     {
       "id": "vanjaram",
-      "name": "Vanjaram",
+      "name": "Seer Fish (Spanish Mackerel)",
       "score": 8.9,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Coastal & Regional Fish",
@@ -1327,7 +1327,7 @@
     {
       "id": "king-fish",
       "name": "King fish",
-      "score": 9.6,
+      "score": 7.4,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Pelagic & Marine Fish",
       "originClimate": "Marine & Inland Waters",
@@ -1392,7 +1392,7 @@
     },
     {
       "id": "kora-fish",
-      "name": "Kora fish",
+      "name": "Indian Croaker",
       "score": 9.6,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Coastal & Regional Fish",
@@ -1425,7 +1425,7 @@
     },
     {
       "id": "nethili",
-      "name": "Nethili",
+      "name": "Indian Anchovy",
       "score": 9.3,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Coastal & Regional Fish",
@@ -1458,7 +1458,7 @@
     },
     {
       "id": "mathi",
-      "name": "Mathi",
+      "name": "Indian Oil Sardine",
       "score": 9,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Coastal & Regional Fish",
@@ -1491,7 +1491,7 @@
     },
     {
       "id": "parava-fish",
-      "name": "Parava fish",
+      "name": "Malabar Trevally",
       "score": 8.8,
       "subtitle": "Rich in Marine Omega-3 fatty acids, EPA/DHA & high-biological value protein.",
       "category": "Coastal & Regional Fish",
@@ -3043,7 +3043,7 @@
     {
       "id": "bottarga",
       "name": "Bottarga (Cured Mullet Roe)",
-      "score": 9.6,
+      "score": 7.2,
       "subtitle": "Sun-cured amber pouch of salted grey mullet roe, shaved like golden truffles over seafood and warm pastas.",
       "category": "Roe & Caviar",
       "originClimate": "Mediterranean & Coastal Lagoons",
@@ -3075,7 +3075,7 @@
     },
     {
       "id": "spiny-loach",
-      "name": "Spiny Loach Fish (Ayirai Meen / Common Loach)",
+      "name": "Spiny Loach Fish (Common Loach)",
       "score": 9.7,
       "subtitle": "Prized freshwater riverbed fish celebrated in traditional Tamil fish curry for high calcium, phosphorus & deep stamina",
       "category": "Freshwater & River Fish",
@@ -3113,16 +3113,871 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw whole fish",
         "calories_kcal": 96,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
         "protein_g": 19.4,
         "fat_g": 2.1,
-        "sugars_g": 0.0,
+        "sugars_g": 0,
         "potassium_mg": 320,
-        "vitaminC_mg": 0.0
+        "vitaminC_mg": 0
       },
       "calories_kcal": 96,
       "calories": 96
+    },
+    {
+      "id": "small-shark",
+      "name": "Small Shark (Milk Shark)",
+      "score": 5.8,
+      "subtitle": "Coastal milk shark (Milk Shark) — predator fish prone to mercury, arsenic & urea retention; limit strictly & avoid in pregnancy.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Scoliodon laticaudus / Rhizoprionodon acutus",
+      "originClimate": "Tropical Coastal Marine Waters",
+      "badge": "Mercury & Urea Caution · Limit",
+      "badgeType": "danger",
+      "views": "15.2k views",
+      "image": "/fishes/images/small-shark.webp",
+      "benefits": [],
+      "nutrients": [
+        {
+          "label": "Protein: 21g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Mercury Risk",
+          "icon": "HeartPulse"
+        },
+        {
+          "label": "Cal: 118 kcal",
+          "icon": "Zap"
+        }
+      ],
+      "calories_kcal": 118,
+      "calories": 118
+    },
+    {
+      "id": "pompano",
+      "name": "Silver Pompano",
+      "score": 9.3,
+      "subtitle": "Delicate firm white coastal fish offering balanced omega-3 EPA/DHA, selenium, vitamin B12, and low mercury risk.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Trachinotus carolinus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Clean Marine Omega-3",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 164 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 18.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 390mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/pompano.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 164,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18.5,
+        "fat_g": 9.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 390
+      },
+      "calories_kcal": 164,
+      "calories": 164
+    },
+    {
+      "id": "turbot",
+      "name": "European Turbot",
+      "score": 9.2,
+      "subtitle": "Prized wild flatfish packed with lean marine protein, phosphorus, iodine, and B-complex vitamins with gentle mild flavor.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Scophthalmus maximus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Lean Flatfish B12",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 95 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 16.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 320mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/turbot.webp",
+      "benefits": [
+        "muscle",
+        "brain",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 95,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 16.1,
+        "fat_g": 3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 320
+      },
+      "calories_kcal": 95,
+      "calories": 95
+    },
+    {
+      "id": "monkfish",
+      "name": "Monkfish",
+      "score": 8.9,
+      "subtitle": "Lobster-textured deep-sea white fish providing pure lean protein, potassium, and selenium at only 76 kcal per 100g.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Lophius piscatorius",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Lean Firm White Fish",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 76 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 14.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 400mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/monkfish.webp",
+      "benefits": [
+        "muscle",
+        "weight"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 76,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 14.5,
+        "fat_g": 1.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 400
+      },
+      "calories_kcal": 76,
+      "calories": 76
+    },
+    {
+      "id": "sea-trout",
+      "name": "Wild Sea Trout",
+      "score": 9.5,
+      "subtitle": "Rich migratory coastal trout brimming with pink astaxanthin antioxidants, omega-3 EPA/DHA, vitamin D, and B12.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Salmo trutta",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Astaxanthin & EPA/DHA",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 148 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 20.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 370mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/sea-trout.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "eyes",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 148,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20.5,
+        "fat_g": 6.6,
+        "sugars_g": 0,
+        "vitaminC_mg": 1,
+        "potassium_mg": 370
+      },
+      "calories_kcal": 148,
+      "calories": 148
+    },
+    {
+      "id": "flounder",
+      "name": "Wild Flounder",
+      "score": 9.2,
+      "subtitle": "Ultra-lean delicate flatfish yielding clean protein, selenium, and niacin with minimal mercury accumulation.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Paralichthys lethostigma",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Low-Mercury Flatfish",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 70 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 12.4g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 260mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/flounder.webp",
+      "benefits": [
+        "weight",
+        "muscle",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 70,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 12.4,
+        "fat_g": 1.9,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 260
+      },
+      "calories_kcal": 70,
+      "calories": 70
+    },
+    {
+      "id": "smelt",
+      "name": "Smelt (Whole Small Fish)",
+      "score": 9.4,
+      "subtitle": "Tiny silver whole-eaten fish delivering massive bioavailable calcium, zinc, vitamin B12, and zero meaningful mercury buildup.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Osmerus mordax",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Whole-Bone Calcium Fish",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 97 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 17.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 290mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/smelt.webp",
+      "benefits": [
+        "bone",
+        "heart",
+        "brain",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 97,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 17.6,
+        "fat_g": 2.4,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 290
+      },
+      "calories_kcal": 97,
+      "calories": 97
+    },
+    {
+      "id": "mahseer",
+      "name": "Golden Mahseer (River Carp)",
+      "score": 9.1,
+      "subtitle": "Firm Himalayan freshwater river fish rich in easily digestible protein, potassium, phosphorus, and clean riverine lipids.",
+      "category": "Freshwater & River Fish",
+      "botanicalName": "Tor putitora",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Freshwater River Protein",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 112 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 19.2g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 340mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/mahseer.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 112,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 19.2,
+        "fat_g": 3.4,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 340
+      },
+      "calories_kcal": 112,
+      "calories": 112
+    },
+    {
+      "id": "whiting",
+      "name": "Atlantic Whiting",
+      "score": 9.1,
+      "subtitle": "Tender low-fat white fish supplying 18.3g complete protein, vitamin B6, selenium, and ultra-low mercury.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Merlangius merlangus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Lean Mild Cod Family",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 90 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 18.3g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 330mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/fishes/images/whiting.webp",
+      "benefits": [
+        "muscle",
+        "weight",
+        "digestion"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 90,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18.3,
+        "fat_g": 1.3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 330
+      },
+      "calories_kcal": 90,
+      "calories": 90
+    },
+    {
+      "id": "king-mackerel",
+      "name": "King Mackerel (Large Kingfish)",
+      "score": 5.2,
+      "subtitle": "Large pelagic predator fish flagged on FDA/EPA 'Choices to Avoid' lists due to severe methylmercury biomagnification.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Scomberomorus cavalla",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Very High Mercury · Avoid",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 105 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 20.3g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Very High Mercury",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/king-mackerel.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 105,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20.3,
+        "fat_g": 2,
+        "sugars_g": 0,
+        "vitaminC_mg": 1.6,
+        "potassium_mg": 446
+      },
+      "calories_kcal": 105,
+      "calories": 105
+    },
+    {
+      "id": "tilefish",
+      "name": "Golden Tilefish (Gulf of Mexico)",
+      "score": 4.6,
+      "subtitle": "Long-lived deep-water bottom feeder containing among the highest mercury concentrations of any commercial marine fish.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Lopholatilus chamaeleonticeps",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Extreme Mercury · Avoid",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 96 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 17.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Extreme Mercury",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/tilefish.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 96,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 17.5,
+        "fat_g": 2.3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 390
+      },
+      "calories_kcal": 96,
+      "calories": 96
+    },
+    {
+      "id": "escolar",
+      "name": "Escolar (Oilfish / White Tuna)",
+      "score": 5.4,
+      "subtitle": "Deep-sea fish sometimes mislabeled as 'white tuna' containing ~20% indigestible gempylotoxin wax esters that trigger severe GI distress.",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Lepidocybium flavobrunneum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Indigestible Wax Ester · Caution",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 160 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 18.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Indigestible Wax Ester",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/escolar.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 160,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18,
+        "fat_g": 9.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 280
+      },
+      "calories_kcal": 160,
+      "calories": 160
+    },
+    {
+      "id": "dried-anchovies",
+      "name": "Dried Anchovies (Whole Sun-Dried)",
+      "score": 7.4,
+      "subtitle": "Tiny whole sun-dried anchovies packed with ~62g concentrated protein and bioavailable soft-bone calcium (~900mg/100g) with minimal mercury risk, balanced against moderate curing sodium.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Stolephorus indicus (Sun-Dried Small Anchovy)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "Calcium & Protein · Rinse Salt",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 290 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 62.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Rinse Salt",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-anchovies.webp",
+      "benefits": [
+        "muscle",
+        "bone",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 290,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 62,
+        "fat_g": 4.2,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 680
+      },
+      "calories_kcal": 290,
+      "calories": 290
+    },
+    {
+      "id": "dried-sardines",
+      "name": "Dried Sardines (Sun-Dried)",
+      "score": 7.1,
+      "subtitle": "Sun-dried whole oil sardines supplying dense protein (~58g), vitamin B12, calcium, and marine lipids, though salting raises sodium load and sun-drying oxidizes delicate omega-3 fats.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Sardinella longiceps (Sun-Dried Sardine)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "Protein & Calcium · Moderate Salt",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 305 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 58.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Moderate Salt",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-sardines.webp",
+      "benefits": [
+        "muscle",
+        "bone"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 305,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 58,
+        "fat_g": 7.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 620
+      },
+      "calories_kcal": 305,
+      "calories": 305
+    },
+    {
+      "id": "dried-bombay-duck",
+      "name": "Dried Bombay Duck (Sun-Dried)",
+      "score": 7.2,
+      "subtitle": "Air-dried translucent coastal Bombay duck fillets containing ~61g lean protein and minimal fat when sun-cured unsalted, though commercial batches vary widely in added salt and drying hygiene.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Harpadon nehereus (Sun-Dried Lizardfish)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "Lean Dried Protein · Rinse Well",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 275 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 61.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Rinse Well",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-bombay-duck.webp",
+      "benefits": [
+        "muscle",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 275,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 61,
+        "fat_g": 2.8,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 590
+      },
+      "calories_kcal": 275,
+      "calories": 275
+    },
+    {
+      "id": "dried-shrimp",
+      "name": "Dried Shrimp (Sun-Dried Prawns)",
+      "score": 7,
+      "subtitle": "Concentrated boiled and sun-dried whole prawns packed with 55g protein, zinc, and astaxanthin, but carrying heavy salt (~1,800–2,800mg sodium/100g) and high purine/cholesterol concentration.",
+      "category": "Crustaceans",
+      "botanicalName": "Penaeus spp. (Boiled & Sun-Dried Shrimp)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "High Sodium & Purines · Moderate",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 253 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 55.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Moderate",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-shrimp.webp",
+      "benefits": [
+        "muscle",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 253,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 55,
+        "fat_g": 3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 510
+      },
+      "calories_kcal": 253,
+      "calories": 253
+    },
+    {
+      "id": "dried-ribbonfish",
+      "name": "Salted Dried Ribbonfish",
+      "score": 6.2,
+      "subtitle": "Sun-dried silver scabbard/ribbonfish strips cured heavily with coarse sea salt. Supplies concentrated protein (~56g) yet packs extreme sodium (3,000–5,000mg/100g) and preserved-fish curing by-products.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Trichiurus lepturus (Salt-Cured Cutlassfish)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "Heavy Salt Cured · Limit",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 285 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 56.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Limit",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-ribbonfish.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 285,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 56,
+        "fat_g": 5.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 480
+      },
+      "calories_kcal": 285,
+      "calories": 285
+    },
+    {
+      "id": "dried-seer-fish",
+      "name": "Salted Dried Seer Fish (King Mackerel Cure)",
+      "score": 5.8,
+      "subtitle": "Thick salted cured steaks of narrow-barred Spanish mackerel (Seer Fish). Combines heavy curing salt (~4,000+ mg sodium), preserved-fish nitrosamine concerns, and predator mercury concentration.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Scomberomorus commerson (Heavy Salt-Cured Seer Fish)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "High Salt & Mercury · Limit Strictly",
+      "badgeType": "danger",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 295 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 54.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Limit Strictly",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-seer-fish.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 295,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 54,
+        "fat_g": 8,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 520
+      },
+      "calories_kcal": 295,
+      "calories": 295
+    },
+    {
+      "id": "dried-mackerel",
+      "name": "Salted Dried Mackerel",
+      "score": 6.1,
+      "subtitle": "Split and salt-cured dried Indian mackerel fillets. While preserving protein (~52g), dense brine curing introduces extreme sodium and histamine/lipid-oxidation risk during warm sun-drying.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Rastrelliger kanagurta (Salt-Cured Indian Mackerel)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "Heavy Salt Cured · Limit",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 310 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 52.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Limit",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-mackerel.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 310,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 52,
+        "fat_g": 10.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 540
+      },
+      "calories_kcal": 310,
+      "calories": 310
+    },
+    {
+      "id": "dried-shark",
+      "name": "Salted Dried Shark",
+      "score": 4.4,
+      "subtitle": "Heavily salted sun-dried shark fillets. Concentrates three hazards simultaneously: apex-predator methylmercury & arsenic per dry gram, urea/ammonia residues, and extreme salt-curing sodium.",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Scoliodon / Carcharhinus spp. (Salt-Cured Shark)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "Mercury, Urea & Salt · Avoid",
+      "badgeType": "danger",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 270 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 60.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Avoid",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/fishes/images/dried-shark.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 270,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 60,
+        "fat_g": 2.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 450
+      },
+      "calories_kcal": 270,
+      "calories": 270
     }
   ]
 }

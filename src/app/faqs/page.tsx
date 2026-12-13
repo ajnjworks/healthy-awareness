@@ -161,18 +161,8 @@ export default function FaqsPage() {
               </form>
             </div>
           }
-          rightContent={
-            <div className="w-full max-w-[360px] aspect-4/3 rounded-[24px] overflow-hidden shadow-md border-2 border-white dark:border-slate-800 bg-white dark:bg-slate-800">
-              <img
-                src={faqsData.hero.graphic}
-                alt="Fresh healthy salad bowl with avocado"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80';
-                }}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          }
+          heroImage="/images/banners/faqs.webp"
+          heroAlt="Clear glass teapot of green tea, fresh ginger root, turmeric slice, lemon wedges, and mint leaves banner"
         />
 
         {/* 2. MAIN LAYOUT GRID (Left 8 Cols Accordions | Right 4 Cols Sticky Sidebar) */}

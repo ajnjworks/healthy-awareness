@@ -5,9 +5,21 @@
     "title": "Contact Us",
     "subtitle": "We'd love to hear from you! Whether you have a question, feedback, or suggestion, our team is here to help.",
     "badges": [
-      { "id": "help", "label": "We're here to help", "icon": "Headphones" },
-      { "id": "response", "label": "Quick responses", "icon": "Clock" },
-      { "id": "health", "label": "Your health matters to us", "icon": "Heart" }
+      {
+        "id": "help",
+        "label": "We're here to help",
+        "icon": "Headphones"
+      },
+      {
+        "id": "response",
+        "label": "Quick responses",
+        "icon": "Clock"
+      },
+      {
+        "id": "health",
+        "label": "Your health matters to us",
+        "icon": "Heart"
+      }
     ],
     "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80"
   },
@@ -33,7 +45,7 @@
     "subtitle": "Reach out to us through any of the following options.",
     "email": {
       "title": "Email Us",
-      "address": "hello@healthyawareness.com",
+      "address": "ajnjworks@gmail.com",
       "subtext": "We aim to reply within 24 hours."
     },
     "call": {

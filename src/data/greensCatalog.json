@@ -137,7 +137,7 @@
         "Pasalai Keerai",
         "English Spinach"
       ],
-      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Keerai, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
+      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Leafy Greens, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 23,
@@ -181,7 +181,7 @@
           "palak spinach",
           "palak nutrition",
           "spinach benefits",
-          "pasalai keerai"
+          "pasalai leafy greens"
         ]
       },
       "sources": [
@@ -200,7 +200,7 @@
       ],
       "published": true,
       "image": "/vegetables/images/spinach.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "amaranth-greens",
@@ -239,7 +239,7 @@
       "sources": [],
       "published": true,
       "image": "/vegetables/images/amaranth-greens.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "fenugreek-leaves",
@@ -278,7 +278,7 @@
       "sources": [],
       "published": true,
       "image": "/vegetables/images/fenugreek-leaves.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "mustard-greens",
@@ -317,7 +317,7 @@
       "sources": [],
       "published": true,
       "image": "/vegetables/images/mustard-greens.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "curry-leaves",
@@ -356,7 +356,7 @@
       "sources": [],
       "published": true,
       "image": "/vegetables/images/curry-leaves.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "moringa-leaves",
@@ -395,7 +395,7 @@
       "sources": [],
       "published": true,
       "image": "/vegetables/images/moringa-leaves.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "beet-greens",
@@ -672,7 +672,7 @@
     },
     {
       "id": "ponnanganni-keerai",
-      "name": "Ponnanganni Keerai",
+      "name": "Sessile Joyweed (Water Amaranth)",
       "slug": "ponnanganni-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Alternanthera sessilis",
@@ -682,16 +682,16 @@
         "Matsyaksi",
         "Ponnamkanni"
       ],
-      "description": "Ponnanganni Keerai (Alternanthera sessilis), celebrated as 'Pon-aam-kaani' in traditional Siddha literature, is an indigenous aquatic-tolerant green revered for bestowing radiant skin and razor-sharp ocular acuity. It delivers unmatched concentrations of provitamin A carotenoids, bioavailable plant iron, and cooling phytosterols that relieve internal heat and revitalize hepatic function.",
+      "description": "Sessile Joyweed (Alternanthera sessilis), celebrated as 'Sessile Joyweed' in traditional Siddha literature, is an indigenous aquatic-tolerant green revered for bestowing radiant skin and razor-sharp ocular acuity. It delivers unmatched concentrations of provitamin A carotenoids, bioavailable plant iron, and cooling phytosterols that relieve internal heat and revitalize hepatic function.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 73,
         "carbohydrates_g": 11.6,
         "fiber_g": 2.5,
-        "protein_g": 5.0,
+        "protein_g": 5,
         "fat_g": 0.7,
         "sugars_g": 1.2,
-        "vitaminC_mg": 17.0,
+        "vitaminC_mg": 17,
         "potassium_mg": 480
       },
       "healthBenefits": [
@@ -718,13 +718,13 @@
         "hero": "/vegetables/images/ponnanganni-keerai.webp"
       },
       "seo": {
-        "title": "Ponnanganni Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Ponnanganni Keerai (Alternanthera sessilis). Verified against scientific databases.",
+        "title": "Sessile Joyweed - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Sessile Joyweed (Alternanthera sessilis). Verified against scientific databases.",
         "keywords": [
-          "ponnanganni-keerai",
-          "ponnanganni keerai",
-          "ponnanganni keerai nutrition",
-          "ponnanganni keerai benefits",
+          "ponnanganni-leafy greens",
+          "ponnanganni leafy greens",
+          "ponnanganni leafy greens nutrition",
+          "ponnanganni leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -744,11 +744,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/ponnanganni-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "manathakkali-keerai",
-      "name": "Manathakkali Keerai",
+      "name": "Black Nightshade Greens",
       "slug": "manathakkali-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Solanum nigrum",
@@ -758,16 +758,16 @@
         "Kakamachi",
         "Wonder Berry Leaves"
       ],
-      "description": "Manathakkali Keerai (Solanum nigrum), known as Black Nightshade Greens or Makoi, is an extraordinary therapeutic green treasured across Ayurveda and Siddha traditions. Clinically revered for its anti-ulcerogenic and hepatoprotective properties, it provides steroidal alkaloids, riboflavin, and 20.5 mg of plant iron that soothe burning gastric mucosa and accelerate epithelial ulcer healing.",
+      "description": "Black Nightshade Greens (Solanum nigrum), known as Black Nightshade Greens or Makoi, is an extraordinary therapeutic green treasured across Ayurveda and Siddha traditions. Clinically revered for its anti-ulcerogenic and hepatoprotective properties, it provides steroidal alkaloids, riboflavin, and 20.5 mg of plant iron that soothe burning gastric mucosa and accelerate epithelial ulcer healing.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 68,
         "carbohydrates_g": 8.9,
         "fiber_g": 2.1,
         "protein_g": 5.9,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "sugars_g": 0.8,
-        "vitaminC_mg": 11.0,
+        "vitaminC_mg": 11,
         "potassium_mg": 520
       },
       "healthBenefits": [
@@ -794,13 +794,13 @@
         "hero": "/vegetables/images/manathakkali-keerai.webp"
       },
       "seo": {
-        "title": "Manathakkali Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Manathakkali Keerai (Solanum nigrum). Verified against scientific databases.",
+        "title": "Black Nightshade Greens - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Black Nightshade Greens (Solanum nigrum). Verified against scientific databases.",
         "keywords": [
-          "manathakkali-keerai",
-          "manathakkali keerai",
-          "manathakkali keerai nutrition",
-          "manathakkali keerai benefits",
+          "manathakkali-leafy greens",
+          "manathakkali leafy greens",
+          "manathakkali leafy greens nutrition",
+          "manathakkali leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -820,11 +820,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/manathakkali-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "pulicha-keerai",
-      "name": "Pulicha Keerai (Gongura)",
+      "name": "Roselle Sorrel Leaves",
       "slug": "pulicha-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Hibiscus sabdariffa",
@@ -835,7 +835,7 @@
         "Kenaf",
         "Pitwaa"
       ],
-      "description": "Pulicha Keerai (Hibiscus sabdariffa), widely celebrated as Gongura or Roselle Leaves, is an iconic culinary and medicinal staple of South Indian cooking. Known for its distinct pleasant sourness derived from organic citric, malic, and hibiscus acids, it naturally acidifies the gut lumen to drastically enhance the absorption of dietary iron, calcium, and trace minerals.",
+      "description": "Roselle Sorrel Leaves (Hibiscus sabdariffa), widely celebrated as Gongura or Roselle Leaves, is an iconic culinary and medicinal staple of South Indian cooking. Known for its distinct pleasant sourness derived from organic citric, malic, and hibiscus acids, it naturally acidifies the gut lumen to drastically enhance the absorption of dietary iron, calcium, and trace minerals.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 49,
@@ -844,7 +844,7 @@
         "protein_g": 3.3,
         "fat_g": 0.3,
         "sugars_g": 1.1,
-        "vitaminC_mg": 20.0,
+        "vitaminC_mg": 20,
         "potassium_mg": 380
       },
       "healthBenefits": [
@@ -871,13 +871,13 @@
         "hero": "/vegetables/images/pulicha-keerai.webp"
       },
       "seo": {
-        "title": "Pulicha Keerai (Gongura) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Pulicha Keerai (Gongura) (Hibiscus sabdariffa). Verified against scientific databases.",
+        "title": "Roselle Sorrel Leaves - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Roselle Sorrel Leaves (Hibiscus sabdariffa). Verified against scientific databases.",
         "keywords": [
-          "pulicha-keerai",
-          "pulicha keerai (gongura)",
-          "pulicha keerai (gongura) nutrition",
-          "pulicha keerai (gongura) benefits",
+          "pulicha-leafy greens",
+          "pulicha leafy greens (gongura)",
+          "pulicha leafy greens (gongura) nutrition",
+          "pulicha leafy greens (gongura) benefits",
           "spinach & greens"
         ]
       },
@@ -897,11 +897,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/pulicha-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "paruppu-keerai",
-      "name": "Paruppu Keerai (Purslane)",
+      "name": "Common Purslane Greens",
       "slug": "paruppu-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Portulaca oleracea",
@@ -912,7 +912,7 @@
         "Luni-bhaji",
         "Khorfeh"
       ],
-      "description": "Paruppu Keerai (Portulaca oleracea), known internationally as Purslane and in northern India as Kulfa, is a succulently textured supergreen with unmatched nutritional density. Documented extensively by the USDA FoodData Central (FDC ID: 169274), it contains up to 400 mg of alpha-linolenic acid (ALA) omega-3 per 100g—the highest of any leafy vegetable—nourishing arterial endothelia and cognitive vitality.",
+      "description": "Common Purslane Greens (Portulaca oleracea), known internationally as Purslane and in northern India as Kulfa, is a succulently textured supergreen with unmatched nutritional density. Documented extensively by the USDA FoodData Central (FDC ID: 169274), it contains up to 400 mg of alpha-linolenic acid (ALA) omega-3 per 100g—the highest of any leafy vegetable—nourishing arterial endothelia and cognitive vitality.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 20,
@@ -921,7 +921,7 @@
         "protein_g": 2.03,
         "fat_g": 0.36,
         "sugars_g": 0.8,
-        "vitaminC_mg": 21.0,
+        "vitaminC_mg": 21,
         "potassium_mg": 494
       },
       "healthBenefits": [
@@ -936,7 +936,7 @@
       ],
       "servingSuggestions": [
         "Enjoy tender leaves and fleshy young stems raw in fresh salads with olive oil and lemon juice.",
-        "Simmer gently with yellow moong dal, shallots, and garlic into soothing Paruppu Keerai Masiyal.",
+        "Simmer gently with yellow moong dal, shallots, and garlic into soothing Common Purslane Greens Masiyal.",
         "Avoid overboiling; flash steam or sauté briefly to preserve delicate ALA omega-3 fatty acids."
       ],
       "selectionTips": "Select firm, succulent reddish-green stems with crisp plump leaves; avoid limp or wilted bunches.",
@@ -947,13 +947,13 @@
         "hero": "/vegetables/images/paruppu-keerai.webp"
       },
       "seo": {
-        "title": "Paruppu Keerai (Purslane) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Paruppu Keerai (Purslane) (Portulaca oleracea). Verified against scientific databases.",
+        "title": "Common Purslane Greens - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Common Purslane Greens (Portulaca oleracea). Verified against scientific databases.",
         "keywords": [
-          "paruppu-keerai",
-          "paruppu keerai (purslane)",
-          "paruppu keerai (purslane) nutrition",
-          "paruppu keerai (purslane) benefits",
+          "paruppu-leafy greens",
+          "paruppu leafy greens (purslane)",
+          "paruppu leafy greens (purslane) nutrition",
+          "paruppu leafy greens (purslane) benefits",
           "spinach & greens"
         ]
       },
@@ -973,11 +973,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/paruppu-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "siru-keerai",
-      "name": "Siru Keerai",
+      "name": "Slender Amaranth Greens",
       "slug": "siru-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Amaranthus viridis",
@@ -987,16 +987,16 @@
         "Cholai",
         "Tantulyaka"
       ],
-      "description": "Siru Keerai (Amaranthus viridis), also known as Slender Amaranth or Tropical Green Amaranth, is one of the most cherished everyday greens in indigenous culinary traditions. Prized for its exceptionally tender leaves and gentle digestibility, it supplies 18.7 mg of iron, 330 mg of calcium, and 60 mg of natural Vitamin C per 100g, making it ideal for children, elders, and convalescent diets.",
+      "description": "Slender Amaranth Greens (Amaranthus viridis), also known as Slender Amaranth or Tropical Green Amaranth, is one of the most cherished everyday greens in indigenous culinary traditions. Prized for its exceptionally tender leaves and gentle digestibility, it supplies 18.7 mg of iron, 330 mg of calcium, and 60 mg of natural Vitamin C per 100g, making it ideal for children, elders, and convalescent diets.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 43,
         "carbohydrates_g": 6.5,
         "fiber_g": 1.8,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 0.5,
         "sugars_g": 0.9,
-        "vitaminC_mg": 60.0,
+        "vitaminC_mg": 60,
         "potassium_mg": 420
       },
       "healthBenefits": [
@@ -1022,13 +1022,13 @@
         "hero": "/vegetables/images/siru-keerai.webp"
       },
       "seo": {
-        "title": "Siru Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Siru Keerai (Amaranthus viridis). Verified against scientific databases.",
+        "title": "Slender Amaranth Greens - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Slender Amaranth Greens (Amaranthus viridis). Verified against scientific databases.",
         "keywords": [
-          "siru-keerai",
-          "siru keerai",
-          "siru keerai nutrition",
-          "siru keerai benefits",
+          "siru-leafy greens",
+          "siru leafy greens",
+          "siru leafy greens nutrition",
+          "siru leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -1048,11 +1048,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/siru-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "agathi-keerai",
-      "name": "Agathi Keerai",
+      "name": "Vegetable Hummingbird Leaves (Agati)",
       "slug": "agathi-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Sesbania grandiflora",
@@ -1062,7 +1062,7 @@
         "Gaach-munga",
         "Agasti"
       ],
-      "description": "Agathi Keerai (Sesbania grandiflora), commonly known as Hummingbird Tree Leaves or Grandiflora, is one of the most nutrient-dense botanicals on earth. Validated by ICMR-NIN data (IFCT D001), it yields an astronomical 1,130 mg of bioavailable calcium per 100g—nearly ten times that of cow's milk—alongside 8.4 g of complete plant protein and 169 mg of Vitamin C, making it the supreme natural defense for bone density and deep biological detoxification.",
+      "description": "Vegetable Hummingbird Leaves (Sesbania grandiflora), commonly known as Hummingbird Tree Leaves or Grandiflora, is one of the most nutrient-dense botanicals on earth. Validated by ICMR-NIN data (IFCT D001), it yields an astronomical 1,130 mg of bioavailable calcium per 100g—nearly ten times that of cow's milk—alongside 8.4 g of complete plant protein and 169 mg of Vitamin C, making it the supreme natural defense for bone density and deep biological detoxification.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 93,
@@ -1071,7 +1071,7 @@
         "protein_g": 8.4,
         "fat_g": 1.4,
         "sugars_g": 1.4,
-        "vitaminC_mg": 169.0,
+        "vitaminC_mg": 169,
         "potassium_mg": 510
       },
       "healthBenefits": [
@@ -1098,13 +1098,13 @@
         "hero": "/vegetables/images/agathi-keerai.webp"
       },
       "seo": {
-        "title": "Agathi Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Agathi Keerai (Sesbania grandiflora). Verified against scientific databases.",
+        "title": "Vegetable Hummingbird Leaves - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Vegetable Hummingbird Leaves (Sesbania grandiflora). Verified against scientific databases.",
         "keywords": [
-          "agathi-keerai",
-          "agathi keerai",
-          "agathi keerai nutrition",
-          "agathi keerai benefits",
+          "agathi-leafy greens",
+          "agathi leafy greens",
+          "agathi leafy greens nutrition",
+          "agathi leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -1124,11 +1124,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/agathi-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "vallarai-keerai",
-      "name": "Vallarai Keerai (Gotu Kola)",
+      "name": "Gotu Kola (Asiatic Pennywort)",
       "slug": "vallarai-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Centella asiatica",
@@ -1139,7 +1139,7 @@
         "Mandukaparni",
         "Pegaga"
       ],
-      "description": "Vallarai Keerai (Centella asiatica), famed globally as Gotu Kola and Mandukaparni, is the quintessential Medhya Rasayana (cognitive revitalizer) of Indian medicine. Recognized by modern neuropharmacology, its triterpenoid saponins (asiaticoside and madecassoside) stimulate brain-derived neurotrophic factor (BDNF) and dendritic branching, while its astounding 31.4 mg of iron per 100g rapidly reverses nutritional anemia.",
+      "description": "Gotu Kola (Centella asiatica), famed globally as Gotu Kola and Mandukaparni, is the quintessential Medhya Rasayana (cognitive revitalizer) of Indian medicine. Recognized by modern neuropharmacology, its triterpenoid saponins (asiaticoside and madecassoside) stimulate brain-derived neurotrophic factor (BDNF) and dendritic branching, while its astounding 31.4 mg of iron per 100g rapidly reverses nutritional anemia.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 37,
@@ -1148,7 +1148,7 @@
         "protein_g": 2.4,
         "fat_g": 0.2,
         "sugars_g": 0.8,
-        "vitaminC_mg": 7.0,
+        "vitaminC_mg": 7,
         "potassium_mg": 390
       },
       "healthBenefits": [
@@ -1175,13 +1175,13 @@
         "hero": "/vegetables/images/vallarai-keerai.webp"
       },
       "seo": {
-        "title": "Vallarai Keerai (Gotu Kola) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Vallarai Keerai (Gotu Kola) (Centella asiatica). Verified against scientific databases.",
+        "title": "Gotu Kola - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Gotu Kola (Centella asiatica). Verified against scientific databases.",
         "keywords": [
-          "vallarai-keerai",
-          "vallarai keerai (gotu kola)",
-          "vallarai keerai (gotu kola) nutrition",
-          "vallarai keerai (gotu kola) benefits",
+          "vallarai-leafy greens",
+          "vallarai leafy greens (gotu kola)",
+          "vallarai leafy greens (gotu kola) nutrition",
+          "vallarai leafy greens (gotu kola) benefits",
           "spinach & greens"
         ]
       },
@@ -1201,11 +1201,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/vallarai-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "mudakathan-keerai",
-      "name": "Mudakathan Keerai",
+      "name": "Balloon Vine Leaves",
       "slug": "mudakathan-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Cardiospermum halicacabum",
@@ -1216,7 +1216,7 @@
         "Jyotishmati",
         "Modakkathan"
       ],
-      "description": "Mudakathan Keerai (Cardiospermum halicacabum), celebrated as Balloon Vine or Heartseed, is the quintessential anti-arthritic botanical of South Indian medicine. Known etymologically as 'Mudakku-aruthan' (the vanquisher of joint stiffness), it contains apigenin, luteolin, and procyanidin bioflavonoids that suppress COX-2 inflammatory pathways, lubricate synovial joints, and relieve chronic stiffness.",
+      "description": "Balloon Vine Leaves (Cardiospermum halicacabum), celebrated as Balloon Vine or Heartseed, is the quintessential anti-arthritic botanical of South Indian medicine. Known etymologically as 'Mudakku-aruthan' (the vanquisher of joint stiffness), it contains apigenin, luteolin, and procyanidin bioflavonoids that suppress COX-2 inflammatory pathways, lubricate synovial joints, and relieve chronic stiffness.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 61,
@@ -1225,7 +1225,7 @@
         "protein_g": 4.7,
         "fat_g": 0.6,
         "sugars_g": 0.9,
-        "vitaminC_mg": 40.0,
+        "vitaminC_mg": 40,
         "potassium_mg": 430
       },
       "healthBenefits": [
@@ -1252,13 +1252,13 @@
         "hero": "/vegetables/images/mudakathan-keerai.webp"
       },
       "seo": {
-        "title": "Mudakathan Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Mudakathan Keerai (Cardiospermum halicacabum). Verified against scientific databases.",
+        "title": "Balloon Vine Leaves - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Balloon Vine Leaves (Cardiospermum halicacabum). Verified against scientific databases.",
         "keywords": [
-          "mudakathan-keerai",
-          "mudakathan keerai",
-          "mudakathan keerai nutrition",
-          "mudakathan keerai benefits",
+          "mudakathan-leafy greens",
+          "mudakathan leafy greens",
+          "mudakathan leafy greens nutrition",
+          "mudakathan leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -1278,11 +1278,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/mudakathan-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "thoothuvalai-keerai",
-      "name": "Thoothuvalai Keerai",
+      "name": "Climbing Nightshade Leaves",
       "slug": "thoothuvalai-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Solanum trilobatum",
@@ -1292,7 +1292,7 @@
         "Kantakari",
         "Alarka"
       ],
-      "description": "Thoothuvalai Keerai (Solanum trilobatum), known as Climbing Brinjal or Purple Fruited Pea Leaves, is the foremost respiratory rejuvenating botanical (Kasa-Shvasahara) in Siddha and Ayurvedic medicine. Enriched with solasodine alkaloids, sobatum, and 32 mg of Vitamin C per 100g, it acts as a gentle bronchodilator and natural expectorant that dissolves stubborn bronchial mucus and fortifies pulmonary defenses.",
+      "description": "Climbing Nightshade Leaves (Solanum trilobatum), known as Climbing Brinjal or Purple Fruited Pea Leaves, is the foremost respiratory rejuvenating botanical (Kasa-Shvasahara) in Siddha and Ayurvedic medicine. Enriched with solasodine alkaloids, sobatum, and 32 mg of Vitamin C per 100g, it acts as a gentle bronchodilator and natural expectorant that dissolves stubborn bronchial mucus and fortifies pulmonary defenses.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 58,
@@ -1301,7 +1301,7 @@
         "protein_g": 4.2,
         "fat_g": 0.5,
         "sugars_g": 0.8,
-        "vitaminC_mg": 32.0,
+        "vitaminC_mg": 32,
         "potassium_mg": 395
       },
       "healthBenefits": [
@@ -1317,7 +1317,7 @@
       ],
       "servingSuggestions": [
         "Carefully snip off the tiny sharp thorns on the leaf underside and stems with kitchen shears.",
-        "Sauté leaves in ghee with cumin, garlic, and freshly crushed peppercorns, then simmer into comforting Thoothuvalai Rasam.",
+        "Sauté leaves in ghee with cumin, garlic, and freshly crushed peppercorns, then simmer into comforting Climbing Nightshade Leaves Rasam.",
         "Grind sautéed leaves with roasted lentils and ginger into a delicious thick thuvaiyal."
       ],
       "selectionTips": "Select fresh thorny green climbing leaves with vibrant texture; remove prickly thorns during prep.",
@@ -1328,13 +1328,13 @@
         "hero": "/vegetables/images/thoothuvalai-keerai.webp"
       },
       "seo": {
-        "title": "Thoothuvalai Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Thoothuvalai Keerai (Solanum trilobatum). Verified against scientific databases.",
+        "title": "Climbing Nightshade Leaves - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Climbing Nightshade Leaves (Solanum trilobatum). Verified against scientific databases.",
         "keywords": [
-          "thoothuvalai-keerai",
-          "thoothuvalai keerai",
-          "thoothuvalai keerai nutrition",
-          "thoothuvalai keerai benefits",
+          "thoothuvalai-leafy greens",
+          "thoothuvalai leafy greens",
+          "thoothuvalai leafy greens nutrition",
+          "thoothuvalai leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -1354,11 +1354,11 @@
       ],
       "published": true,
       "image": "/vegetables/images/thoothuvalai-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "karisalankanni-keerai",
-      "name": "Karisalankanni Keerai",
+      "name": "False Daisy Leaves (Bhringraj)",
       "slug": "karisalankanni-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Eclipta prostrata",
@@ -1369,7 +1369,7 @@
         "Kesharaja",
         "Bhrangaraja"
       ],
-      "description": "Karisalankanni Keerai (Eclipta prostrata / Eclipta alba), heralded as Bhringraj ('King of Hair') in Ayurveda and Karisalanganni in Siddha, is one of the supreme Kayakalpa (rejuvenating) herbs of the indigenous flora. Packed with wedelolactone, demethylwedelolactone, and 290 mg of calcium per 100g, it demonstrates extraordinary clinical capacity to protect hepatocytes, enhance melanin synthesis, and arrest premature hair fall.",
+      "description": "False Daisy Leaves (Eclipta prostrata / Eclipta alba), heralded as Bhringraj ('King of Hair') in Ayurveda and Karisalanganni in Siddha, is one of the supreme Kayakalpa (rejuvenating) herbs of the indigenous flora. Packed with wedelolactone, demethylwedelolactone, and 290 mg of calcium per 100g, it demonstrates extraordinary clinical capacity to protect hepatocytes, enhance melanin synthesis, and arrest premature hair fall.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 54,
@@ -1378,7 +1378,7 @@
         "protein_g": 4.1,
         "fat_g": 0.4,
         "sugars_g": 0.7,
-        "vitaminC_mg": 25.0,
+        "vitaminC_mg": 25,
         "potassium_mg": 410
       },
       "healthBenefits": [
@@ -1393,7 +1393,7 @@
         "Consume cooked rather than raw for optimal digestive ease."
       ],
       "servingSuggestions": [
-        "Sauté fresh leaves with sesame oil, shallots, cumin, and garlic; simmer into flavorful Karisalankanni Thokku.",
+        "Sauté fresh leaves with sesame oil, shallots, cumin, and garlic; simmer into flavorful False Daisy Leaves Thokku.",
         "Cook with yellow moong dal or toor dal to temper its earthy therapeutic bitterness.",
         "Both white-flowered and yellow-flowered varieties are equally celebrated for culinary and medicinal preparation."
       ],
@@ -1405,13 +1405,13 @@
         "hero": "/vegetables/images/karisalankanni-keerai.webp"
       },
       "seo": {
-        "title": "Karisalankanni Keerai - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for Karisalankanni Keerai (Eclipta prostrata). Verified against scientific databases.",
+        "title": "False Daisy Leaves - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and botanical guide for False Daisy Leaves (Eclipta prostrata). Verified against scientific databases.",
         "keywords": [
-          "karisalankanni-keerai",
-          "karisalankanni keerai",
-          "karisalankanni keerai nutrition",
-          "karisalankanni keerai benefits",
+          "karisalankanni-leafy greens",
+          "karisalankanni leafy greens",
+          "karisalankanni leafy greens nutrition",
+          "karisalankanni leafy greens benefits",
           "spinach & greens"
         ]
       },
@@ -1431,7 +1431,7 @@
       ],
       "published": true,
       "image": "/vegetables/images/karisalankanni-keerai.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
     },
     {
       "id": "malabar-spinach",
@@ -1451,11 +1451,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 19,
         "carbohydrates_g": 3.4,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 1.88,
         "fat_g": 0.34,
         "sugars_g": 0.6,
-        "vitaminC_mg": 102.0,
+        "vitaminC_mg": 102,
         "potassium_mg": 510
       },
       "healthBenefits": [
@@ -1530,7 +1530,7 @@
         "protein_g": 2.13,
         "fat_g": 0.52,
         "sugars_g": 0.87,
-        "vitaminC_mg": 27.0,
+        "vitaminC_mg": 27,
         "potassium_mg": 521
       },
       "healthBenefits": [
@@ -1682,7 +1682,7 @@
         "protein_g": 3.46,
         "fat_g": 1.12,
         "sugars_g": 0.5,
-        "vitaminC_mg": 85.0,
+        "vitaminC_mg": 85,
         "potassium_mg": 738
       },
       "healthBenefits": [
@@ -1752,7 +1752,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 32,
         "carbohydrates_g": 5.42,
-        "fiber_g": 4.0,
+        "fiber_g": 4,
         "protein_g": 3.02,
         "fat_g": 0.61,
         "sugars_g": 0.46,
@@ -1833,7 +1833,7 @@
         "protein_g": 2.6,
         "fat_g": 0.2,
         "sugars_g": 0.7,
-        "vitaminC_mg": 55.0,
+        "vitaminC_mg": 55,
         "potassium_mg": 312
       },
       "healthBenefits": [
@@ -1909,7 +1909,7 @@
         "protein_g": 2.7,
         "fat_g": 0.7,
         "sugars_g": 0.71,
-        "vitaminC_mg": 35.0,
+        "vitaminC_mg": 35,
         "potassium_mg": 397
       },
       "healthBenefits": [
@@ -1976,7 +1976,7 @@
         "Pasalai Keerai",
         "English Spinach"
       ],
-      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Keerai, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
+      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Leafy Greens, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 23,
@@ -2020,7 +2020,7 @@
           "palak spinach",
           "palak nutrition",
           "spinach benefits",
-          "pasalai keerai"
+          "pasalai leafy greens"
         ]
       },
       "sources": [
@@ -2039,7 +2039,475 @@
       ],
       "published": true,
       "image": "/vegetables/images/spinach.webp",
-      "subCategory": "traditional-keeraigal"
+      "subCategory": "traditional-leafy greens"
+    },
+    {
+      "id": "endive",
+      "name": "Belgian Endive",
+      "slug": "endive",
+      "category": "Salad Greens",
+      "botanicalName": "Cichorium intybus",
+      "commonNames": [
+        "Belgian Endive"
+      ],
+      "description": "Crisp pale-gold chicory shoots packed with prebiotic inulin fiber, vitamin K, folate, and bile-stimulating lactucin bitters.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 17,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 3.1,
+        "protein_g": 1.3,
+        "fat_g": 0.2,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 6.5,
+        "potassium_mg": 314
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Prebiotic chicory crunch & liver bile support",
+      "selectionTips": "Choose fresh, minimally processed Belgian Endive without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/endive.webp",
+        "hero": "/greens/images/endive.webp"
+      },
+      "seo": {
+        "title": "Belgian Endive - Nutrition, Health Score & Awareness",
+        "description": "Crisp pale-gold chicory shoots packed with prebiotic inulin fiber, vitamin K, folate, and bile-stimulating lactucin bitters.",
+        "keywords": "endive, belgian endive"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/endive.webp"
+    },
+    {
+      "id": "radicchio",
+      "name": "Radicchio",
+      "slug": "radicchio",
+      "category": "Salad Greens",
+      "botanicalName": "Cichorium intybus var. foliosum",
+      "commonNames": [
+        "Radicchio"
+      ],
+      "description": "Deep crimson Italian chicory head rich in anthocyanins, vitamin K1 (~255 mcg), and protective bitter polyphenols.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 23,
+        "carbohydrates_g": 4.5,
+        "fiber_g": 0.9,
+        "protein_g": 1.4,
+        "fat_g": 0.3,
+        "sugars_g": 3.6,
+        "vitaminC_mg": 8,
+        "potassium_mg": 302
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Digestive Health",
+        "Radiant Skin & Collagen"
+      ],
+      "cautions": null,
+      "servingSuggestions": "High vitamin K1 & crimson anthocyanin salad leaf",
+      "selectionTips": "Choose fresh, minimally processed Radicchio without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/radicchio.webp",
+        "hero": "/greens/images/radicchio.webp"
+      },
+      "seo": {
+        "title": "Radicchio - Nutrition, Health Score & Awareness",
+        "description": "Deep crimson Italian chicory head rich in anthocyanins, vitamin K1 (~255 mcg), and protective bitter polyphenols.",
+        "keywords": "radicchio, red chicory"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/radicchio.webp"
+    },
+    {
+      "id": "escarole",
+      "name": "Escarole",
+      "slug": "escarole",
+      "category": "Salad Greens",
+      "botanicalName": "Cichorium endivia",
+      "commonNames": [
+        "Escarole"
+      ],
+      "description": "Broad tender-bitter leafy endive delivering over 140 mcg folate and 230 mcg vitamin K per 100g at 17 kcal.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 17,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 3.1,
+        "protein_g": 1.3,
+        "fat_g": 0.2,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 6.5,
+        "potassium_mg": 314
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Heart-healthy soup & salad leafy green",
+      "selectionTips": "Choose fresh, minimally processed Escarole without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/escarole.webp",
+        "hero": "/greens/images/escarole.webp"
+      },
+      "seo": {
+        "title": "Escarole - Nutrition, Health Score & Awareness",
+        "description": "Broad tender-bitter leafy endive delivering over 140 mcg folate and 230 mcg vitamin K per 100g at 17 kcal.",
+        "keywords": "escarole, broadleaf endive"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/escarole.webp"
+    },
+    {
+      "id": "tatsoi",
+      "name": "Tatsoi (Spoon Mustard Greens)",
+      "slug": "tatsoi",
+      "category": "Asian Greens",
+      "botanicalName": "Brassica rapa var. rosularis",
+      "commonNames": [
+        "Tatsoi (Spoon Mustard Greens)"
+      ],
+      "description": "Rosette dark-emerald Asian brassica loaded with 130mg vitamin C, 210mg calcium, carotenoids, and glucosinolates.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 22,
+        "carbohydrates_g": 3.9,
+        "fiber_g": 2.2,
+        "protein_g": 2.2,
+        "fat_g": 0.2,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 130,
+        "potassium_mg": 276
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Vision & Cellular Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Vitamin C & plant calcium rosette green",
+      "selectionTips": "Choose fresh, minimally processed Tatsoi (Spoon Mustard Greens) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/tatsoi.webp",
+        "hero": "/greens/images/tatsoi.webp"
+      },
+      "seo": {
+        "title": "Tatsoi (Spoon Mustard Greens) - Nutrition, Health Score & Awareness",
+        "description": "Rosette dark-emerald Asian brassica loaded with 130mg vitamin C, 210mg calcium, carotenoids, and glucosinolates.",
+        "keywords": "tatsoi, spoon mustard"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/tatsoi.webp"
+    },
+    {
+      "id": "mizuna",
+      "name": "Mizuna (Japanese Mustard Greens)",
+      "slug": "mizuna",
+      "category": "Asian Greens",
+      "botanicalName": "Brassica rapa var. nipposinica",
+      "commonNames": [
+        "Mizuna (Japanese Mustard Greens)"
+      ],
+      "description": "Peppery feathery mustard greens dense in vitamin K, glucosinolates, vitamin C, and lutein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 26,
+        "carbohydrates_g": 4.4,
+        "fiber_g": 2.4,
+        "protein_g": 2.6,
+        "fat_g": 0.3,
+        "sugars_g": 2,
+        "vitaminC_mg": 70,
+        "potassium_mg": 358
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Vision & Cellular Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Peppery cruciferous detox & eye carotenoid green",
+      "selectionTips": "Choose fresh, minimally processed Mizuna (Japanese Mustard Greens) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/mizuna.webp",
+        "hero": "/greens/images/mizuna.webp"
+      },
+      "seo": {
+        "title": "Mizuna (Japanese Mustard Greens) - Nutrition, Health Score & Awareness",
+        "description": "Peppery feathery mustard greens dense in vitamin K, glucosinolates, vitamin C, and lutein.",
+        "keywords": "mizuna"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/mizuna.webp"
+    },
+    {
+      "id": "stinging-nettle",
+      "name": "Stinging Nettle Greens (Blanched)",
+      "slug": "stinging-nettle",
+      "category": "Traditional Keeraigal",
+      "botanicalName": "Urtica dioica",
+      "commonNames": [
+        "Stinging Nettle Greens (Blanched)"
+      ],
+      "description": "Nutrient-packed wild spring green providing 6.9g fiber, 481mg bioavailable calcium, and anti-inflammatory flavonoids once blanched.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 42,
+        "carbohydrates_g": 7.5,
+        "fiber_g": 6.9,
+        "protein_g": 2.7,
+        "fat_g": 0.1,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 334
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Digestive Health",
+        "Radiant Skin & Collagen"
+      ],
+      "cautions": [
+        "Must be steamed, blanched, or dried before handling/eating to disarm fresh stinging trichomes."
+      ],
+      "servingSuggestions": "High-calcium wild spring mineral green",
+      "selectionTips": "Choose fresh, minimally processed Stinging Nettle Greens (Blanched) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/stinging-nettle.webp",
+        "hero": "/greens/images/stinging-nettle.webp"
+      },
+      "seo": {
+        "title": "Stinging Nettle Greens (Blanched) - Nutrition, Health Score & Awareness",
+        "description": "Nutrient-packed wild spring green providing 6.9g fiber, 481mg bioavailable calcium, and anti-inflammatory flavonoids once blanched.",
+        "keywords": "stinging nettle, nettle leaves"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/stinging-nettle.webp"
+    },
+    {
+      "id": "perilla-leaves",
+      "name": "Perilla Leaves (Shiso)",
+      "slug": "perilla-leaves",
+      "category": "Asian Greens",
+      "botanicalName": "Perilla frutescens",
+      "commonNames": [
+        "Perilla Leaves (Shiso)"
+      ],
+      "description": "Fragrant heart-shaped Asian herb leaf exceptionally rich in rosmarinic acid, lutein, calcium, and 500mg potassium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 37,
+        "carbohydrates_g": 6.8,
+        "fiber_g": 3.7,
+        "protein_g": 3.1,
+        "fat_g": 0.6,
+        "sugars_g": 3.1,
+        "vitaminC_mg": 26,
+        "potassium_mg": 500
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Vision & Cellular Defense",
+        "Digestive Health"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Anti-allergy rosmarinic acid & iron-rich culinary leaf",
+      "selectionTips": "Choose fresh, minimally processed Perilla Leaves (Shiso) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/perilla-leaves.webp",
+        "hero": "/greens/images/perilla-leaves.webp"
+      },
+      "seo": {
+        "title": "Perilla Leaves (Shiso) - Nutrition, Health Score & Awareness",
+        "description": "Fragrant heart-shaped Asian herb leaf exceptionally rich in rosmarinic acid, lutein, calcium, and 500mg potassium.",
+        "keywords": "perilla leaves, shiso, kkaennip"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/perilla-leaves.webp"
+    },
+    {
+      "id": "nori-seaweed",
+      "name": "Nori Seaweed (Dried Sea Vegetable)",
+      "slug": "nori-seaweed",
+      "category": "Asian Greens",
+      "botanicalName": "Pyropia yezoensis",
+      "commonNames": [
+        "Nori Seaweed (Dried Sea Vegetable)"
+      ],
+      "description": "Paper-thin toasted purple laver marine algae dense in iodine, plant protein, taurine, and bioactive trace minerals.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 35,
+        "carbohydrates_g": 5.1,
+        "fiber_g": 0.3,
+        "protein_g": 5.8,
+        "fat_g": 0.3,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 39,
+        "potassium_mg": 356
+      },
+      "healthBenefits": [
+        "Sustained Cellular Energy",
+        "Cognitive & Nervous System",
+        "Cardiovascular Support"
+      ],
+      "cautions": [
+        "Consume in moderation (1–3 sheets/day) to avoid excessive iodine intake in hyperthyroidism."
+      ],
+      "servingSuggestions": "Thyroid iodine & ocean mineral nourishment",
+      "selectionTips": "Choose fresh, minimally processed Nori Seaweed (Dried Sea Vegetable) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/nori-seaweed.webp",
+        "hero": "/greens/images/nori-seaweed.webp"
+      },
+      "seo": {
+        "title": "Nori Seaweed (Dried Sea Vegetable) - Nutrition, Health Score & Awareness",
+        "description": "Paper-thin toasted purple laver marine algae dense in iodine, plant protein, taurine, and bioactive trace minerals.",
+        "keywords": "nori, laver, seaweed"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/nori-seaweed.webp"
+    },
+    {
+      "id": "wakame-seaweed",
+      "name": "Wakame Seaweed",
+      "slug": "wakame-seaweed",
+      "category": "Asian Greens",
+      "botanicalName": "Undaria pinnatifida",
+      "commonNames": [
+        "Wakame Seaweed"
+      ],
+      "description": "Silky emerald brown kelp containing marine fucoxanthin carotenoids, fucoidan polysaccharides, calcium, and thyroid-supporting iodine.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 45,
+        "carbohydrates_g": 9.1,
+        "fiber_g": 0.5,
+        "protein_g": 3,
+        "fat_g": 0.6,
+        "sugars_g": 8.6,
+        "vitaminC_mg": 3,
+        "potassium_mg": 50
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance",
+        "Immune Defense"
+      ],
+      "cautions": [
+        "Monitor portion size if managing thyroid conditions sensitive to excess dietary iodine."
+      ],
+      "servingSuggestions": "Marine fucoxanthin metabolism & trace minerals",
+      "selectionTips": "Choose fresh, minimally processed Wakame Seaweed without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/wakame-seaweed.webp",
+        "hero": "/greens/images/wakame-seaweed.webp"
+      },
+      "seo": {
+        "title": "Wakame Seaweed - Nutrition, Health Score & Awareness",
+        "description": "Silky emerald brown kelp containing marine fucoxanthin carotenoids, fucoidan polysaccharides, calcium, and thyroid-supporting iodine.",
+        "keywords": "wakame, seaweed"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/wakame-seaweed.webp"
+    },
+    {
+      "id": "kelp-dulse",
+      "name": "Kelp & Dulse Seaweed",
+      "slug": "kelp-dulse",
+      "category": "Asian Greens",
+      "botanicalName": "Laminaria digitata / Palmaria palmata",
+      "commonNames": [
+        "Kelp & Dulse Seaweed"
+      ],
+      "description": "Mineral-dense cold-water sea vegetables supplying natural iodine, magnesium, vanadium, potassium, and soluble alginate fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 43,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 1.3,
+        "protein_g": 1.7,
+        "fat_g": 0.6,
+        "sugars_g": 8.3,
+        "vitaminC_mg": 3,
+        "potassium_mg": 89
+      },
+      "healthBenefits": [
+        "Sustained Cellular Energy",
+        "Cardiovascular Support",
+        "Digestive Health"
+      ],
+      "cautions": [
+        "Very high iodine per gram—use small pinch/garnish amounts rather than large bowls daily."
+      ],
+      "servingSuggestions": "Concentrated marine mineral garnish",
+      "selectionTips": "Choose fresh, minimally processed Kelp & Dulse Seaweed without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/greens/images/kelp-dulse.webp",
+        "hero": "/greens/images/kelp-dulse.webp"
+      },
+      "seo": {
+        "title": "Kelp & Dulse Seaweed - Nutrition, Health Score & Awareness",
+        "description": "Mineral-dense cold-water sea vegetables supplying natural iodine, magnesium, vanadium, potassium, and soluble alginate fiber.",
+        "keywords": "kelp, dulse, seaweed"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/greens/images/kelp-dulse.webp"
     }
   ]
 }

@@ -712,7 +712,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
         <div className="px-5 sm:px-7 py-3.5 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
           <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
             <Info className="w-3.5 h-3.5" />
-            <span>Validated against verified USDA FoodData Central nutritional standards.</span>
+            <span>Nutritional values are compiled from trusted public nutrition references for educational use.</span>
           </div>
           <button
             onClick={onClose}

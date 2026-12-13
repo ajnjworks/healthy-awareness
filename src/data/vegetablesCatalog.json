@@ -1889,22 +1889,27 @@
     },
     {
       "id": "yam",
-      "name": "Yam",
+      "name": "White Yam (True Yam)",
       "slug": "yam",
       "category": "Tubers",
-      "botanicalName": "Dioscorea spp.",
-      "commonNames": null,
-      "description": null,
+      "botanicalName": "Dioscorea rotundata",
+      "commonNames": [
+        "White Yam",
+        "True Yam",
+        "Guinea Yam",
+        "Dioscorea rotundata"
+      ],
+      "description": "Cylindrical rough-brown true yam (Dioscorea rotundata) with crisp starchy white flesh rich in potassium (816mg), dietary fiber, and steady energy.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": 30,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 118,
+        "carbohydrates_g": 27.9,
+        "fiber_g": 4.1,
+        "protein_g": 1.5,
+        "fat_g": 0.2,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 17.1,
+        "potassium_mg": 816
       },
       "healthBenefits": null,
       "cautions": null,
@@ -1917,8 +1922,8 @@
         "hero": "/vegetables/images/yam.webp"
       },
       "seo": {
-        "title": null,
-        "description": null,
+        "title": "White Yam (True Yam) - Nutrition, Health Benefits & Calories",
+        "description": "Cylindrical rough-brown true yam (Dioscorea rotundata) with crisp starchy white flesh rich in potassium (816mg), dietary fiber, and steady energy.",
         "keywords": null
       },
       "sources": [],
@@ -2322,12 +2327,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 13,
-        "carbohydrates_g": 3.0,
+        "carbohydrates_g": 3,
         "fiber_g": 2.9,
         "protein_g": 0.4,
         "fat_g": 0.2,
         "sugars_g": 0.5,
-        "vitaminC_mg": 13.0,
+        "vitaminC_mg": 13,
         "potassium_mg": 110
       },
       "healthBenefits": [
@@ -2403,7 +2408,7 @@
         "protein_g": 2.6,
         "fat_g": 0.3,
         "sugars_g": 1.1,
-        "vitaminC_mg": 11.0,
+        "vitaminC_mg": 11,
         "potassium_mg": 303
       },
       "healthBenefits": [
@@ -2549,11 +2554,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 20,
         "carbohydrates_g": 2.2,
-        "fiber_g": 3.0,
-        "protein_g": 2.0,
+        "fiber_g": 3,
+        "protein_g": 2,
         "fat_g": 0.3,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 29.0,
+        "sugars_g": 1,
+        "vitaminC_mg": 29,
         "potassium_mg": 180
       },
       "healthBenefits": [
@@ -2628,7 +2633,7 @@
         "protein_g": 1.7,
         "fat_g": 0.1,
         "sugars_g": 2.6,
-        "vitaminC_mg": 62.0,
+        "vitaminC_mg": 62,
         "potassium_mg": 350
       },
       "healthBenefits": [
@@ -2704,7 +2709,7 @@
         "protein_g": 2.6,
         "fat_g": 0.1,
         "sugars_g": 0.5,
-        "vitaminC_mg": 44.0,
+        "vitaminC_mg": 44,
         "potassium_mg": 556
       },
       "healthBenefits": [
@@ -2760,7 +2765,7 @@
     },
     {
       "id": "hyacinth-beans",
-      "name": "Hyacinth Beans (Avarekai / Mochai)",
+      "name": "Hyacinth Beans (Lablab Beans)",
       "slug": "hyacinth-beans",
       "category": "Vegetables",
       "botanicalName": "Lablab purpureus",
@@ -2780,7 +2785,7 @@
         "protein_g": 3.2,
         "fat_g": 0.3,
         "sugars_g": 1.2,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 270
       },
       "healthBenefits": [
@@ -2852,11 +2857,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 29,
         "carbohydrates_g": 3.3,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 3.1,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "sugars_g": 0.8,
-        "vitaminC_mg": 26.0,
+        "vitaminC_mg": 26,
         "potassium_mg": 220
       },
       "healthBenefits": [
@@ -2927,11 +2932,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 97,
         "carbohydrates_g": 23.9,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 1.4,
         "fat_g": 0.1,
         "sugars_g": 4.8,
-        "vitaminC_mg": 4.0,
+        "vitaminC_mg": 4,
         "potassium_mg": 584
       },
       "healthBenefits": [
@@ -3007,7 +3012,7 @@
         "protein_g": 1.2,
         "fat_g": 0.2,
         "sugars_g": 1.5,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 139
       },
       "healthBenefits": [
@@ -3078,11 +3083,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 26,
         "carbohydrates_g": 5.3,
-        "fiber_g": 2.0,
+        "fiber_g": 2,
         "protein_g": 1.8,
         "fat_g": 0.2,
         "sugars_g": 1.6,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 180
       },
       "healthBenefits": [
@@ -3156,8 +3161,8 @@
         "fiber_g": 2.6,
         "protein_g": 2.8,
         "fat_g": 0.2,
-        "sugars_g": 4.0,
-        "vitaminC_mg": 60.0,
+        "sugars_g": 4,
+        "vitaminC_mg": 60,
         "potassium_mg": 200
       },
       "healthBenefits": [
@@ -3227,11 +3232,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 45,
         "carbohydrates_g": 11.7,
-        "fiber_g": 2.0,
-        "protein_g": 1.0,
+        "fiber_g": 2,
+        "protein_g": 1,
         "fat_g": 0.1,
         "sugars_g": 2.2,
-        "vitaminC_mg": 21.0,
+        "vitaminC_mg": 21,
         "potassium_mg": 352
       },
       "healthBenefits": [
@@ -3306,8 +3311,8 @@
         "fiber_g": 2.2,
         "protein_g": 2.6,
         "fat_g": 0.3,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 4.0,
+        "sugars_g": 3,
+        "vitaminC_mg": 4,
         "potassium_mg": 533
       },
       "healthBenefits": [
@@ -3377,12 +3382,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 25,
-        "carbohydrates_g": 5.0,
+        "carbohydrates_g": 5,
         "fiber_g": 2.6,
-        "protein_g": 2.0,
+        "protein_g": 2,
         "fat_g": 0.3,
-        "sugars_g": 2.0,
-        "vitaminC_mg": 50.0,
+        "sugars_g": 2,
+        "vitaminC_mg": 50,
         "potassium_mg": 310
       },
       "healthBenefits": [
@@ -3457,7 +3462,7 @@
         "protein_g": 3.3,
         "fat_g": 0.4,
         "sugars_g": 1.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 420
       },
       "healthBenefits": [
@@ -3533,7 +3538,7 @@
         "protein_g": 2.11,
         "fat_g": 0.35,
         "sugars_g": 2.2,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 364
       },
       "healthBenefits": [
@@ -3608,7 +3613,7 @@
         "protein_g": 2.24,
         "fat_g": 0.49,
         "sugars_g": 2.38,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 304
       },
       "healthBenefits": [
@@ -3674,8 +3679,8 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 25,
         "carbohydrates_g": 5.9,
-        "fiber_g": 3.0,
-        "protein_g": 1.0,
+        "fiber_g": 3,
+        "protein_g": 1,
         "fat_g": 0.2,
         "sugars_g": 3.5,
         "vitaminC_mg": 2.2,
@@ -3710,12 +3715,12 @@
     },
     {
       "id": "brinjal-striped",
-      "name": "Small Striped Brinjal (Varikathirikai / Gutti Vankaya)",
+      "name": "Small Striped Eggplant",
       "slug": "brinjal-striped",
       "category": "Nightshades",
       "botanicalName": "Solanum melongena 'Graffiti'",
       "originClimate": "South India & Mediterranean",
-      "description": "Small Striped Brinjal (Varikathirikai in Tamil, Gutti Vankaya in Telugu) features striking variegated purple-and-white stripes and small oval proportions. Its firm flesh holds together without turning mushy during braising, making it the undisputed king of stuffed South Indian dry fries, peanut-sesame gravies, and traditional wedding sambars.",
+      "description": "Small Striped Brinjal (Small Striped Eggplant in Tamil, Gutti Vankaya in Telugu) features striking variegated purple-and-white stripes and small oval proportions. Its firm flesh holds together without turning mushy during braising, making it the undisputed king of stuffed South Indian dry fries, peanut-sesame gravies, and traditional wedding sambars.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 24,
@@ -3724,7 +3729,7 @@
         "protein_g": 1.1,
         "fat_g": 0.18,
         "sugars_g": 3.2,
-        "vitaminC_mg": 3.0,
+        "vitaminC_mg": 3,
         "potassium_mg": 240
       },
       "healthBenefits": null,
@@ -3756,12 +3761,12 @@
     },
     {
       "id": "brinjal-green",
-      "name": "Green Brinjal (Pacha Kathirikai / Thai Green)",
+      "name": "Green Eggplant (Thai Green)",
       "slug": "brinjal-green",
       "category": "Nightshades",
       "botanicalName": "Solanum melongena 'Green Ball'",
       "originClimate": "Karnataka, Andhra & Southeast Asia",
-      "description": "Green Brinjal (Pacha Kathirikai / Udupi Mattu Gulla / Thai Round Green) is celebrated for its tender bright-green skin, natural sweet aroma, and complete absence of bitterness. A regional staple in coastal Karnataka for authentic Vangi Bath and Thai coconut curries, it delivers gentle dietary fiber that calms digestive heat.",
+      "description": "Green Brinjal (Green Eggplant / Udupi Mattu Gulla / Thai Round Green) is celebrated for its tender bright-green skin, natural sweet aroma, and complete absence of bitterness. A regional staple in coastal Karnataka for authentic Vangi Bath and Thai coconut curries, it delivers gentle dietary fiber that calms digestive heat.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 22,
@@ -3769,7 +3774,7 @@
         "fiber_g": 2.8,
         "protein_g": 0.95,
         "fat_g": 0.15,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "vitaminC_mg": 4.2,
         "potassium_mg": 220
       },
@@ -3813,7 +3818,7 @@
         "calories_kcal": 24,
         "carbohydrates_g": 5.6,
         "fiber_g": 2.5,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.2,
         "sugars_g": 3.1,
         "vitaminC_mg": 2.8,
@@ -3848,20 +3853,20 @@
     },
     {
       "id": "brinjal-white",
-      "name": "White Eggplant (Ghost Eggplant / Kasi Kathirikai)",
+      "name": "White Eggplant (Ghost Eggplant)",
       "slug": "brinjal-white",
       "category": "Nightshades",
       "botanicalName": "Solanum melongena 'Dourga'",
       "originClimate": "Mediterranean & India",
-      "description": "White Eggplant (Kasi Kathirikai / Ghost Eggplant) is an ancient ancestral variety featuring smooth, ivory-cream skin. Lacking purple anthocyanin astringency, its creamy, non-bitter flesh is revered in Mediterranean and sacred temple cooking for its pure velvety texture and gut-soothing profile.",
+      "description": "White Eggplant (Ghost Eggplant / Ghost Eggplant) is an ancient ancestral variety featuring smooth, ivory-cream skin. Lacking purple anthocyanin astringency, its creamy, non-bitter flesh is revered in Mediterranean and sacred temple cooking for its pure velvety texture and gut-soothing profile.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 23,
         "carbohydrates_g": 5.5,
         "fiber_g": 2.9,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.16,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "vitaminC_mg": 3.5,
         "potassium_mg": 230
       },
@@ -3905,10 +3910,10 @@
         "calories_kcal": 41,
         "carbohydrates_g": 9.6,
         "fiber_g": 3.2,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.2,
         "sugars_g": 4.8,
-        "vitaminC_mg": 7.0,
+        "vitaminC_mg": 7,
         "potassium_mg": 320
       },
       "healthBenefits": null,
@@ -4134,8 +4139,8 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 90,
         "carbohydrates_g": 20.7,
-        "fiber_g": 3.0,
-        "protein_g": 2.0,
+        "fiber_g": 3,
+        "protein_g": 2,
         "fat_g": 0.15,
         "sugars_g": 3.8,
         "vitaminC_mg": 19.6,
@@ -4179,8 +4184,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 25,
-        "carbohydrates_g": 5.0,
-        "fiber_g": 2.0,
+        "carbohydrates_g": 5,
+        "fiber_g": 2,
         "protein_g": 1.9,
         "fat_g": 0.28,
         "sugars_g": 1.9,
@@ -4227,10 +4232,10 @@
         "calories_kcal": 25,
         "carbohydrates_g": 5.1,
         "fiber_g": 2.1,
-        "protein_g": 2.0,
+        "protein_g": 2,
         "fat_g": 0.3,
-        "sugars_g": 2.0,
-        "vitaminC_mg": 46.0,
+        "sugars_g": 2,
+        "vitaminC_mg": 46,
         "potassium_mg": 305
       },
       "healthBenefits": null,
@@ -4364,7 +4369,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 17,
         "carbohydrates_g": 3.1,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 1.2,
         "fat_g": 0.3,
         "sugars_g": 2.2,
@@ -4400,7 +4405,7 @@
     },
     {
       "id": "purple-yam",
-      "name": "Purple Yam (Rasa Valli Kizhangu / Greater Yam)",
+      "name": "Purple Yam (Greater Yam)",
       "slug": "purple-yam",
       "category": "Root & Tuber Vegetables",
       "botanicalName": "Dioscorea alata",
@@ -4438,7 +4443,7 @@
         "hero": "/vegetables/images/purple-yam.webp"
       },
       "seo": {
-        "title": "Purple Yam (Rasa Valli Kizhangu / Greater Yam) - Health Benefits & Nutrition",
+        "title": "Purple Yam (Greater Yam) - Health Benefits & Nutrition",
         "description": "Traditional antioxidant-rich purple tuber packed with anthocyanins, dietary fiber & potassium",
         "keywords": "Rasa valli kizhangu, Peruvalli kizhangu, Ube, Greater Yam, Violet Yam"
       },
@@ -4448,7 +4453,7 @@
     },
     {
       "id": "air-potato",
-      "name": "Air Potato (Vettrilai Valli Kizhangu)",
+      "name": "Air Potato (Aerial Yam)",
       "slug": "air-potato",
       "category": "Root & Tuber Vegetables",
       "botanicalName": "Dioscorea bulbifera",
@@ -4485,7 +4490,7 @@
         "hero": "/vegetables/images/air-potato.webp"
       },
       "seo": {
-        "title": "Air Potato (Vettrilai Valli Kizhangu) - Health Benefits & Nutrition",
+        "title": "Air Potato (Aerial Yam) - Health Benefits & Nutrition",
         "description": "Ancient climbing yam producing aerial edible tubers with heart-shaped leaves and restorative minerals",
         "keywords": "Vettrilai valli kizhangu, Aerial Yam, Air Potato, Kaadu Kaachil"
       },
@@ -4495,7 +4500,7 @@
     },
     {
       "id": "dosakaya",
-      "name": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari)",
+      "name": "Yellow Cooking Cucumber",
       "slug": "dosakaya",
       "category": "Gourd vegetables",
       "botanicalName": "Cucumis sativus var.",
@@ -4533,9 +4538,9 @@
         "hero": "/vegetables/images/dosakaya.webp"
       },
       "seo": {
-        "title": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari) - Health Benefits & Nutrition",
+        "title": "Yellow Cooking Cucumber (Yellow Cooking Cucumber) - Health Benefits & Nutrition",
         "description": "Tangy, firm yellow-and-green striped cooking cucumber essential for traditional South Indian sambar & dal",
-        "keywords": "Dosakaya, Manjal Vellari, Sambar Vellari, Yellow Cucumber, Malabar Cucumber"
+        "keywords": "Dosakaya, Manjal Vellari, Yellow Cooking Cucumber, Yellow Cucumber, Malabar Cucumber"
       },
       "sources": [],
       "published": true,
@@ -4543,7 +4548,7 @@
     },
     {
       "id": "kani-vellari",
-      "name": "Golden Cucumber (Kani Vellari / Vishu Vellari)",
+      "name": "Golden Cucumber",
       "slug": "kani-vellari",
       "category": "Gourd vegetables",
       "botanicalName": "Cucumis melo var. conomon",
@@ -4581,9 +4586,9 @@
         "hero": "/vegetables/images/kani-vellari.webp"
       },
       "seo": {
-        "title": "Golden Cucumber (Kani Vellari / Vishu Vellari) - Health Benefits & Nutrition",
+        "title": "Golden Cucumber (Golden Cucumber) - Health Benefits & Nutrition",
         "description": "Auspicious golden-yellow round cucumber prized in traditional seasonal celebrations & cooling summer curries",
-        "keywords": "Kani Vellari, Pon Vellari, Vishu Vellari, Golden Melon-Cucumber, Lemon Cucumber"
+        "keywords": "Golden Cucumber, Pon Vellari, Golden Cucumber, Golden Melon-Cucumber, Lemon Cucumber"
       },
       "sources": [],
       "published": true,
@@ -4591,7 +4596,7 @@
     },
     {
       "id": "armenian-cucumber",
-      "name": "Armenian Cucumber (Kakri / Neela Vellarikai)",
+      "name": "Armenian Cucumber (Yard-Long Cucumber)",
       "slug": "armenian-cucumber",
       "category": "Gourd vegetables",
       "botanicalName": "Cucumis melo var. flexuosus",
@@ -4629,9 +4634,9 @@
         "hero": "/vegetables/images/armenian-cucumber.webp"
       },
       "seo": {
-        "title": "Armenian Cucumber (Kakri / Neela Vellarikai) - Health Benefits & Nutrition",
+        "title": "Armenian Cucumber (Yard-Long Cucumber) - Health Benefits & Nutrition",
         "description": "Long, slender, ribbed pale green summer cucumber with ultra-crisp sweet flesh, thin edible skin & zero bitterness",
-        "keywords": "Kakri, Armenian Cucumber, Snake Cucumber, Neela Vellarikai, Tar"
+        "keywords": "Kakri, Armenian Cucumber, Snake Cucumber, Armenian Cucumber, Tar"
       },
       "sources": [],
       "published": true,
@@ -4639,7 +4644,7 @@
     },
     {
       "id": "turkey-berry",
-      "name": "Turkey Berry (Sundaikai / Sundakkai)",
+      "name": "Turkey Berry (Wild Pea Eggplant)",
       "slug": "turkey-berry",
       "category": "Solanaceous vegetables",
       "botanicalName": "Solanum torvum",
@@ -4677,9 +4682,9 @@
         "hero": "/vegetables/images/turkey-berry.webp"
       },
       "seo": {
-        "title": "Turkey Berry (Sundaikai / Sundakkai) - Health Benefits & Nutrition",
+        "title": "Turkey Berry (Wild Pea Eggplant) - Health Benefits & Nutrition",
         "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
-        "keywords": "Sundaikai, Sundakkai, Turkey Berry, Pea Eggplant, Bhurat"
+        "keywords": "Turkey Berry, Turkey Berry, Turkey Berry, Pea Eggplant, Bhurat"
       },
       "sources": [],
       "published": true,
@@ -4687,7 +4692,7 @@
     },
     {
       "id": "little-wild-gourd",
-      "name": "Little Wild Gourd (Athalakkai)",
+      "name": "Little Wild Gourd (Wild Bitter Melon)",
       "slug": "little-wild-gourd",
       "category": "Gourd vegetables",
       "botanicalName": "Momordica cymbalaria",
@@ -4708,7 +4713,7 @@
         "fat_g": 0.2,
         "sugars_g": 0.8,
         "potassium_mg": 210,
-        "vitaminC_mg": 32.0
+        "vitaminC_mg": 32
       },
       "healthBenefits": [
         "Glucose Balance",
@@ -4725,9 +4730,9 @@
         "hero": "/vegetables/images/little-wild-gourd.webp"
       },
       "seo": {
-        "title": "Little Wild Gourd (Athalakkai) - Health Benefits & Nutrition",
+        "title": "Little Wild Gourd (Little Wild Gourd) - Health Benefits & Nutrition",
         "description": "Rare indigenous wild gourd from Tamil Nadu renowned for potent hypoglycemic charantin & metabolic control",
-        "keywords": "Athalakkai, Athalai, Little Wild Gourd, Kadavanchi, Karchikai"
+        "keywords": "Little Wild Gourd, Athalai, Little Wild Gourd, Kadavanchi, Karchikai"
       },
       "sources": [],
       "published": true,
@@ -4735,7 +4740,7 @@
     },
     {
       "id": "sugarcane",
-      "name": "Fresh Sugarcane (Karumbu / Whole Stalk)",
+      "name": "Fresh Sugarcane (Whole Stalk)",
       "slug": "sugarcane",
       "category": "Stem vegetables",
       "botanicalName": "Saccharum officinarum",
@@ -4773,9 +4778,9 @@
         "hero": "/vegetables/images/sugarcane.webp"
       },
       "seo": {
-        "title": "Fresh Sugarcane (Karumbu / Whole Stalk) - Health Benefits & Nutrition",
+        "title": "Fresh Sugarcane (Whole Stalk) - Health Benefits & Nutrition",
         "description": "Juicy, mineral-rich natural jointed cane stalk delivering instant alkaline hydration, organic potassium & festive joy",
-        "keywords": "Karumbu, Ganna, Sugarcane, Cheruku, Kabbu"
+        "keywords": "Sugarcane, Ganna, Sugarcane, Cheruku, Kabbu"
       },
       "sources": [],
       "published": true,
@@ -4783,7 +4788,7 @@
     },
     {
       "id": "moringa-flowers",
-      "name": "Moringa Flowers (Murungai Poo)",
+      "name": "Moringa Flowers (Drumstick Blossoms)",
       "slug": "moringa-flowers",
       "category": "Other vegetables",
       "botanicalName": "Moringa oleifera",
@@ -4794,7 +4799,7 @@
         "Sahjan Phool",
         "Nugge Hoovu"
       ],
-      "description": "Delicate cream-white blossoms of the Miracle Drumstick Tree (Moringa oleifera), prized in South Indian kitchens and classical Siddha wellness as Murungai Poo; abundant in quercetin, kaempferol, vitamin C, potassium, and gentle digestive amino acids.",
+      "description": "Delicate cream-white blossoms of the Miracle Drumstick Tree (Moringa oleifera), prized in South Indian kitchens and classical Siddha wellness as Moringa Flowers; abundant in quercetin, kaempferol, vitamin C, potassium, and gentle digestive amino acids.",
       "nutrition": {
         "basis": "per 100 g edible fresh flowers, raw",
         "calories_kcal": 38,
@@ -4803,12 +4808,12 @@
         "protein_g": 3.2,
         "fat_g": 0.4,
         "sugars_g": 1.2,
-        "vitaminC_mg": 55.0,
+        "vitaminC_mg": 55,
         "potassium_mg": 280
       },
       "healthBenefits": [
         "Quercetin & Kaempferol Flavonoids: Supports healthy endothelial nitric oxide signaling, joint comfort, and cellular longevity.",
-        "Classical Siddha Vitality & Tonic Action: Traditionally prepared as Murungai Poo Paal or ghee poriyal to nourish strength, immunity, and restful vitality.",
+        "Classical Siddha Vitality & Tonic Action: Traditionally prepared as Moringa Flowers Paal or ghee poriyal to nourish strength, immunity, and restful vitality.",
         "55mg Vitamin C & Plant Amino Acids: Delivers dense floral ascorbic acid alongside 3.2g protein and soluble fiber per 100g."
       ],
       "cautions": [
@@ -4816,7 +4821,7 @@
         "Pregnant women should stick strictly to normal small culinary portions and avoid concentrated medicinal moringa flower or root extracts."
       ],
       "servingSuggestions": [
-        "Lightly sauté cleaned Murungai Poo in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Murungai Poo Poriyal).",
+        "Lightly sauté cleaned Moringa Flowers in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Moringa Flowers Poriyal).",
         "Traditional Siddha Milk Tonic: simmer a handful of fresh moringa flowers gently in milk with cracked pepper, turmeric, and palm jaggery."
       ],
       "selectionTips": "Choose fresh, fragrant, creamy ivory-white intact blossoms without dark browning, damp wilt, or tiny insects.",
@@ -4827,8 +4832,8 @@
         "hero": "/vegetables/images/moringa-flowers.webp"
       },
       "seo": {
-        "title": "Moringa Flowers (Murungai Poo) nutrition, benefits and health information",
-        "description": "Verified nutrition, calories, Siddha benefits, cooking tips and storage guide for Moringa Flowers (Murungai Poo).",
+        "title": "Moringa Flowers (Moringa Flowers) nutrition, benefits and health information",
+        "description": "Verified nutrition, calories, Siddha benefits, cooking tips and storage guide for Moringa Flowers (Moringa Flowers).",
         "keywords": null
       },
       "sources": [
@@ -4837,6 +4842,698 @@
       ],
       "published": true,
       "image": "/vegetables/images/moringa-flowers.webp"
+    },
+    {
+      "id": "elephant-foot-yam",
+      "name": "Elephant Foot Yam",
+      "slug": "elephant-foot-yam",
+      "category": "Tubers",
+      "botanicalName": "Amorphophallus paeoniifolius",
+      "commonNames": [
+        "Elephant Foot Yam"
+      ],
+      "description": "Hearty earthy tropical tuber rich in glucomannan-like resistant fiber, potassium, and vitamin B6.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 118,
+        "carbohydrates_g": 27.9,
+        "fiber_g": 4.2,
+        "protein_g": 1.5,
+        "fat_g": 0.1,
+        "sugars_g": 23.7,
+        "vitaminC_mg": 4,
+        "potassium_mg": 620
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance"
+      ],
+      "cautions": [
+        "Peel and boil or cook thoroughly with tamarind/lemon to neutralize calcium oxalate raphides."
+      ],
+      "servingSuggestions": "Prebiotic resistant starch & gut motility",
+      "selectionTips": "Choose fresh, minimally processed Elephant Foot Yam without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/elephant-foot-yam.webp",
+        "hero": "/vegetables/images/elephant-foot-yam.webp"
+      },
+      "seo": {
+        "title": "Elephant Foot Yam - Nutrition, Health Score & Awareness",
+        "description": "Hearty earthy tropical tuber rich in glucomannan-like resistant fiber, potassium, and vitamin B6.",
+        "keywords": "elephant foot yam, suran, jimikand"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/elephant-foot-yam.webp"
+    },
+    {
+      "id": "daikon-radish",
+      "name": "Daikon Radish",
+      "slug": "daikon-radish",
+      "category": "Root Vegetables",
+      "botanicalName": "Raphanus sativus var. longipinnatus",
+      "commonNames": [
+        "Daikon Radish"
+      ],
+      "description": "Crisp white winter radish supplying natural amylase/esterase digestive enzymes, vitamin C, and glucosinolates at just 18 kcal.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 18,
+        "carbohydrates_g": 4.1,
+        "fiber_g": 1.6,
+        "protein_g": 0.6,
+        "fat_g": 0.1,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 22,
+        "potassium_mg": 227
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Metabolic & Satiety Balance",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Low-calorie starch digestion & liver crucifer support",
+      "selectionTips": "Choose fresh, minimally processed Daikon Radish without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/daikon-radish.webp",
+        "hero": "/vegetables/images/daikon-radish.webp"
+      },
+      "seo": {
+        "title": "Daikon Radish - Nutrition, Health Score & Awareness",
+        "description": "Crisp white winter radish supplying natural amylase/esterase digestive enzymes, vitamin C, and glucosinolates at just 18 kcal.",
+        "keywords": "daikon, white radish, mooli"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/daikon-radish.webp"
+    },
+    {
+      "id": "celeriac",
+      "name": "Celeriac (Celery Root)",
+      "slug": "celeriac",
+      "category": "Root Vegetables",
+      "botanicalName": "Apium graveolens var. rapaceum",
+      "commonNames": [
+        "Celeriac (Celery Root)"
+      ],
+      "description": "Knobby aromatic celery root delivering 41 mcg vitamin K, phosphorus, potassium, and apigenin with half the carbs of potatoes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 42,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 1.8,
+        "protein_g": 1.5,
+        "fat_g": 0.3,
+        "sugars_g": 7.4,
+        "vitaminC_mg": 8,
+        "potassium_mg": 300
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Digestive Health",
+        "Metabolic & Satiety Balance"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Low-carb mash substitute & bone vitamin K",
+      "selectionTips": "Choose fresh, minimally processed Celeriac (Celery Root) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/celeriac.webp",
+        "hero": "/vegetables/images/celeriac.webp"
+      },
+      "seo": {
+        "title": "Celeriac (Celery Root) - Nutrition, Health Score & Awareness",
+        "description": "Knobby aromatic celery root delivering 41 mcg vitamin K, phosphorus, potassium, and apigenin with half the carbs of potatoes.",
+        "keywords": "celeriac, celery root"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/celeriac.webp"
+    },
+    {
+      "id": "horseradish",
+      "name": "Fresh Horseradish Root",
+      "slug": "horseradish",
+      "category": "Root Vegetables",
+      "botanicalName": "Armoracia rusticana",
+      "commonNames": [
+        "Fresh Horseradish Root"
+      ],
+      "description": "Pungent white crucifer root packed with sinigrin and allyl isothiocyanate that clear sinus congestion and supply antimicrobial protection.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 48,
+        "carbohydrates_g": 11.3,
+        "fiber_g": 3.3,
+        "protein_g": 1.2,
+        "fat_g": 0.3,
+        "sugars_g": 8,
+        "vitaminC_mg": 24.9,
+        "potassium_mg": 246
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Digestive Health"
+      ],
+      "cautions": [
+        "Use in small freshly grated culinary amounts; intense volatiles can irritate gastritis."
+      ],
+      "servingSuggestions": "Natural sinus-clearing glucosinolates",
+      "selectionTips": "Choose fresh, minimally processed Fresh Horseradish Root without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/horseradish.webp",
+        "hero": "/vegetables/images/horseradish.webp"
+      },
+      "seo": {
+        "title": "Fresh Horseradish Root - Nutrition, Health Score & Awareness",
+        "description": "Pungent white crucifer root packed with sinigrin and allyl isothiocyanate that clear sinus congestion and supply antimicrobial protection.",
+        "keywords": "horseradish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/horseradish.webp"
+    },
+    {
+      "id": "jicama",
+      "name": "Jicama (Mexican Turnip)",
+      "slug": "jicama",
+      "category": "Root Vegetables",
+      "botanicalName": "Pachyrhizus erosus",
+      "commonNames": [
+        "Jicama (Mexican Turnip)"
+      ],
+      "description": "Juicy crunchy tuberous root packed with 4.9g oligofructose inulin fiber per 100g to feed beneficial Bifidobacteria without spiking blood sugar.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 38,
+        "carbohydrates_g": 8.8,
+        "fiber_g": 4.9,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 3.9,
+        "vitaminC_mg": 20.2,
+        "potassium_mg": 150
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Metabolic & Satiety Balance",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Gut microbiome inulin fuel & low-GI crunch",
+      "selectionTips": "Choose fresh, minimally processed Jicama (Mexican Turnip) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/jicama.webp",
+        "hero": "/vegetables/images/jicama.webp"
+      },
+      "seo": {
+        "title": "Jicama (Mexican Turnip) - Nutrition, Health Score & Awareness",
+        "description": "Juicy crunchy tuberous root packed with 4.9g oligofructose inulin fiber per 100g to feed beneficial Bifidobacteria without spiking blood sugar.",
+        "keywords": "jicama, mexican turnip"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/jicama.webp"
+    },
+    {
+      "id": "tomatillo",
+      "name": "Tomatillo (Mexican Husk Tomato)",
+      "slug": "tomatillo",
+      "category": "Peppers",
+      "botanicalName": "Physalis philadelphica",
+      "commonNames": [
+        "Tomatillo (Mexican Husk Tomato)"
+      ],
+      "description": "Tangy bright-green husk fruit rich in ixocarpalactone antioxidants, potassium, niacin, and vitamin C.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 32,
+        "carbohydrates_g": 5.8,
+        "fiber_g": 1.9,
+        "protein_g": 1,
+        "fat_g": 1,
+        "sugars_g": 3.9,
+        "vitaminC_mg": 11.7,
+        "potassium_mg": 268
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Antioxidant salsa base & tangy vitamin C",
+      "selectionTips": "Choose fresh, minimally processed Tomatillo (Mexican Husk Tomato) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/tomatillo.webp",
+        "hero": "/vegetables/images/tomatillo.webp"
+      },
+      "seo": {
+        "title": "Tomatillo (Mexican Husk Tomato) - Nutrition, Health Score & Awareness",
+        "description": "Tangy bright-green husk fruit rich in ixocarpalactone antioxidants, potassium, niacin, and vitamin C.",
+        "keywords": "tomatillo, husk tomato"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/tomatillo.webp"
+    },
+    {
+      "id": "burdock-root",
+      "name": "Burdock Root (Gobo)",
+      "slug": "burdock-root",
+      "category": "Root Vegetables",
+      "botanicalName": "Arctium lappa",
+      "commonNames": [
+        "Burdock Root (Gobo)"
+      ],
+      "description": "Slender crisp Asian root dense in prebiotic inulin, arctigenin polyphenols, potassium, and manganese.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 72,
+        "carbohydrates_g": 17.3,
+        "fiber_g": 3.3,
+        "protein_g": 1.5,
+        "fat_g": 0.2,
+        "sugars_g": 14,
+        "vitaminC_mg": 3,
+        "potassium_mg": 308
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Radiant Skin & Collagen",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Traditional liver-skin detoxifier & prebiotic fiber",
+      "selectionTips": "Choose fresh, minimally processed Burdock Root (Gobo) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/burdock-root.webp",
+        "hero": "/vegetables/images/burdock-root.webp"
+      },
+      "seo": {
+        "title": "Burdock Root (Gobo) - Nutrition, Health Score & Awareness",
+        "description": "Slender crisp Asian root dense in prebiotic inulin, arctigenin polyphenols, potassium, and manganese.",
+        "keywords": "burdock root, gobo"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/burdock-root.webp"
+    },
+    {
+      "id": "acorn-squash",
+      "name": "Acorn Squash",
+      "slug": "acorn-squash",
+      "category": "Gourds",
+      "botanicalName": "Cucurbita pepo var. turbinata",
+      "commonNames": [
+        "Acorn Squash"
+      ],
+      "description": "Ribbed dark-green winter squash offering slow-release starch, magnesium, potassium, and beta-carotene.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 40,
+        "carbohydrates_g": 10.4,
+        "fiber_g": 1.5,
+        "protein_g": 0.8,
+        "fat_g": 0.1,
+        "sugars_g": 8.9,
+        "vitaminC_mg": 11,
+        "potassium_mg": 347
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Vision & Cellular Defense",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Whole-food potassium & complex carbohydrate balance",
+      "selectionTips": "Choose fresh, minimally processed Acorn Squash without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/acorn-squash.webp",
+        "hero": "/vegetables/images/acorn-squash.webp"
+      },
+      "seo": {
+        "title": "Acorn Squash - Nutrition, Health Score & Awareness",
+        "description": "Ribbed dark-green winter squash offering slow-release starch, magnesium, potassium, and beta-carotene.",
+        "keywords": "acorn squash"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/acorn-squash.webp"
+    },
+    {
+      "id": "kabocha-squash",
+      "name": "Kabocha Squash (Japanese Pumpkin)",
+      "slug": "kabocha-squash",
+      "category": "Gourds",
+      "botanicalName": "Cucurbita maxima",
+      "commonNames": [
+        "Kabocha Squash (Japanese Pumpkin)"
+      ],
+      "description": "Velvety chestnut-sweet winter squash dense in provitamin A beta-carotene, vitamin C, and slow-digesting fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 34,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 1.7,
+        "protein_g": 1,
+        "fat_g": 0.1,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 9,
+        "potassium_mg": 340
+      },
+      "healthBenefits": [
+        "Vision & Cellular Defense",
+        "Immune Defense",
+        "Digestive Health"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Lower-carb winter squash & intense beta-carotene",
+      "selectionTips": "Choose fresh, minimally processed Kabocha Squash (Japanese Pumpkin) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/kabocha-squash.webp",
+        "hero": "/vegetables/images/kabocha-squash.webp"
+      },
+      "seo": {
+        "title": "Kabocha Squash (Japanese Pumpkin) - Nutrition, Health Score & Awareness",
+        "description": "Velvety chestnut-sweet winter squash dense in provitamin A beta-carotene, vitamin C, and slow-digesting fiber.",
+        "keywords": "kabocha squash, japanese pumpkin"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/kabocha-squash.webp"
+    },
+    {
+      "id": "spaghetti-squash",
+      "name": "Spaghetti Squash",
+      "slug": "spaghetti-squash",
+      "category": "Gourds",
+      "botanicalName": "Cucurbita pepo",
+      "commonNames": [
+        "Spaghetti Squash"
+      ],
+      "description": "Golden squash whose flesh separates into natural noodle-like strands—cutting pasta calories by over 75%.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 31,
+        "carbohydrates_g": 6.9,
+        "fiber_g": 1.5,
+        "protein_g": 0.6,
+        "fat_g": 0.6,
+        "sugars_g": 5.4,
+        "vitaminC_mg": 2.1,
+        "potassium_mg": 108
+      },
+      "healthBenefits": [
+        "Metabolic & Satiety Balance",
+        "Digestive Health",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Whole-food low-glycemic pasta replacement",
+      "selectionTips": "Choose fresh, minimally processed Spaghetti Squash without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/spaghetti-squash.webp",
+        "hero": "/vegetables/images/spaghetti-squash.webp"
+      },
+      "seo": {
+        "title": "Spaghetti Squash - Nutrition, Health Score & Awareness",
+        "description": "Golden squash whose flesh separates into natural noodle-like strands—cutting pasta calories by over 75%.",
+        "keywords": "spaghetti squash"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/spaghetti-squash.webp"
+    },
+    {
+      "id": "delicata-squash",
+      "name": "Delicata Squash",
+      "slug": "delicata-squash",
+      "category": "Gourds",
+      "botanicalName": "Cucurbita pepo",
+      "commonNames": [
+        "Delicata Squash"
+      ],
+      "description": "Creamy striped winter squash with tender edible skin that supplies carotenoids, potassium, and dietary fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 40,
+        "carbohydrates_g": 10,
+        "fiber_g": 1.6,
+        "protein_g": 1,
+        "fat_g": 0.2,
+        "sugars_g": 8.4,
+        "vitaminC_mg": 12,
+        "potassium_mg": 350
+      },
+      "healthBenefits": [
+        "Vision & Cellular Defense",
+        "Cardiovascular Support",
+        "Digestive Health"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Potassium-rich roasting squash with edible peel",
+      "selectionTips": "Choose fresh, minimally processed Delicata Squash without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/delicata-squash.webp",
+        "hero": "/vegetables/images/delicata-squash.webp"
+      },
+      "seo": {
+        "title": "Delicata Squash - Nutrition, Health Score & Awareness",
+        "description": "Creamy striped winter squash with tender edible skin that supplies carotenoids, potassium, and dietary fiber.",
+        "keywords": "delicata squash"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/delicata-squash.webp"
+    },
+    {
+      "id": "winged-bean",
+      "name": "Winged Bean (Four-Angled Bean)",
+      "slug": "winged-bean",
+      "category": "Legumes",
+      "botanicalName": "Psophocarpus tetragonolobus",
+      "commonNames": [
+        "Winged Bean (Four-Angled Bean)"
+      ],
+      "description": "Crisp four-winged tropical pod delivering nearly 7g protein, folate, vitamin C, and manganese per 100g.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 49,
+        "carbohydrates_g": 4.3,
+        "fiber_g": 2.6,
+        "protein_g": 7,
+        "fat_g": 0.9,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 18.3,
+        "potassium_mg": 240
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Digestive Health",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "High-protein fresh pod vegetable",
+      "selectionTips": "Choose fresh, minimally processed Winged Bean (Four-Angled Bean) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/winged-bean.webp",
+        "hero": "/vegetables/images/winged-bean.webp"
+      },
+      "seo": {
+        "title": "Winged Bean (Four-Angled Bean) - Nutrition, Health Score & Awareness",
+        "description": "Crisp four-winged tropical pod delivering nearly 7g protein, folate, vitamin C, and manganese per 100g.",
+        "keywords": "winged bean, four angled bean"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/winged-bean.webp"
+    },
+    {
+      "id": "yardlong-bean",
+      "name": "Yardlong Bean (Asparagus Bean)",
+      "slug": "yardlong-bean",
+      "category": "Legumes",
+      "botanicalName": "Vigna unguiculata subsp. sesquipedalis",
+      "commonNames": [
+        "Yardlong Bean (Asparagus Bean)"
+      ],
+      "description": "Slender tender long pods packed with folate, vitamin C, vitamin A, and soluble vegetable fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 47,
+        "carbohydrates_g": 8.4,
+        "fiber_g": 2.8,
+        "protein_g": 2.8,
+        "fat_g": 0.4,
+        "sugars_g": 5.6,
+        "vitaminC_mg": 18.8,
+        "potassium_mg": 240
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Daily stir-fry fiber & folate greens",
+      "selectionTips": "Choose fresh, minimally processed Yardlong Bean (Asparagus Bean) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/yardlong-bean.webp",
+        "hero": "/vegetables/images/yardlong-bean.webp"
+      },
+      "seo": {
+        "title": "Yardlong Bean (Asparagus Bean) - Nutrition, Health Score & Awareness",
+        "description": "Slender tender long pods packed with folate, vitamin C, vitamin A, and soluble vegetable fiber.",
+        "keywords": "yardlong bean, long beans, bora"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/yardlong-bean.webp"
+    },
+    {
+      "id": "arrowroot",
+      "name": "Fresh Arrowroot Tuber",
+      "slug": "arrowroot",
+      "category": "Tubers",
+      "botanicalName": "Maranta arundinacea",
+      "commonNames": [
+        "Fresh Arrowroot Tuber"
+      ],
+      "description": "Soothing low-allergen rhizome providing resistant starch, folate, and 454mg potassium while calming sensitive digestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 65,
+        "carbohydrates_g": 13.4,
+        "fiber_g": 1.3,
+        "protein_g": 4.2,
+        "fat_g": 0.2,
+        "sugars_g": 12.1,
+        "vitaminC_mg": 1.9,
+        "potassium_mg": 454
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Soothing gluten-free prebiotic starch",
+      "selectionTips": "Choose fresh, minimally processed Fresh Arrowroot Tuber without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/arrowroot.webp",
+        "hero": "/vegetables/images/arrowroot.webp"
+      },
+      "seo": {
+        "title": "Fresh Arrowroot Tuber - Nutrition, Health Score & Awareness",
+        "description": "Soothing low-allergen rhizome providing resistant starch, folate, and 454mg potassium while calming sensitive digestion.",
+        "keywords": "arrowroot, maranta"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/arrowroot.webp"
+    },
+    {
+      "id": "teasel-gourd",
+      "name": "Teasel Gourd (Spiny Gourd)",
+      "slug": "teasel-gourd",
+      "category": "Gourds",
+      "botanicalName": "Momordica dioica",
+      "commonNames": [
+        "Teasel Gourd (Spiny Gourd)"
+      ],
+      "description": "Nutritious small green seasonal monsoon gourd richer in protein and iron than regular bottle gourd.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 52,
+        "carbohydrates_g": 7.7,
+        "fiber_g": 3,
+        "protein_g": 3.1,
+        "fat_g": 0.9,
+        "sugars_g": 4.7,
+        "vitaminC_mg": 14,
+        "potassium_mg": 210
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Digestive Health",
+        "Metabolic & Satiety Balance"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Seasonal monsoon phytonutrient & blood sugar support",
+      "selectionTips": "Choose fresh, minimally processed Teasel Gourd (Spiny Gourd) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/teasel-gourd.webp",
+        "hero": "/vegetables/images/teasel-gourd.webp"
+      },
+      "seo": {
+        "title": "Teasel Gourd (Spiny Gourd) - Nutrition, Health Score & Awareness",
+        "description": "Nutritious small green seasonal monsoon gourd richer in protein and iron than regular bottle gourd.",
+        "keywords": "teasel gourd, kakrol, spiny gourd"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/vegetables/images/teasel-gourd.webp"
     }
   ]
 }

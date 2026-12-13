@@ -159,15 +159,8 @@ export default function SeasonalFoodsDesignPage() {
               ))}
             </div>
           }
-          rightContent={
-            <div className="relative w-44 h-44 sm:w-80 sm:h-80 flex items-center justify-center shrink-0 max-w-full">
-              <img
-                src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
-                alt="Seasonal Basket"
-                className="w-full h-full object-contain transform hover:scale-105 transition-transform duration-700"
-              />
-            </div>
-          }
+          heroImage="/images/banners/seasonal-foods.webp"
+          heroAlt="Seasonal Basket"
         />
 
         {/* 2. SEASON TABS BAR (Summer, Monsoon, Winter) */}

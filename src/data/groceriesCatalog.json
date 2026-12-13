@@ -104,7 +104,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 75.0,
+        "carbohydrates_g": 75,
         "fiber_g": 3.2,
         "protein_g": 8.5,
         "fat_g": 1.5,
@@ -142,10 +142,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 356,
-        "carbohydrates_g": 73.0,
-        "fiber_g": 4.0,
-        "protein_g": 9.0,
-        "fat_g": 2.0,
+        "carbohydrates_g": 73,
+        "fiber_g": 4,
+        "protein_g": 9,
+        "fat_g": 2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -180,7 +180,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 356,
-        "carbohydrates_g": 78.0,
+        "carbohydrates_g": 78,
         "protein_g": 8.5,
         "fat_g": 0.6,
         "fiber_g": 1.5
@@ -218,7 +218,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 352,
-        "carbohydrates_g": 76.0,
+        "carbohydrates_g": 76,
         "fiber_g": 1.8,
         "protein_g": 7.5,
         "fat_g": 0.8,
@@ -294,7 +294,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 340,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "protein_g": 13.2,
         "fat_g": 2.5,
         "fiber_g": 10.7
@@ -372,8 +372,8 @@
         "calories_kcal": 347,
         "carbohydrates_g": 67.5,
         "fiber_g": 11.5,
-        "protein_g": 11.0,
-        "fat_g": 5.0,
+        "protein_g": 11,
+        "fat_g": 5,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -408,7 +408,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 328,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "fiber_g": 11.2,
         "protein_g": 7.3,
         "fat_g": 1.3,
@@ -523,7 +523,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 353,
         "carbohydrates_g": 66.6,
-        "fiber_g": 9.0,
+        "fiber_g": 9,
         "protein_g": 8.3,
         "fat_g": 1.4,
         "sugars_g": null,
@@ -562,7 +562,7 @@
         "calories_kcal": 378,
         "carbohydrates_g": 70.4,
         "fiber_g": 8.5,
-        "protein_g": 11.0,
+        "protein_g": 11,
         "fat_g": 3.5,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -637,7 +637,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 368,
         "carbohydrates_g": 64.2,
-        "fiber_g": 7.0,
+        "fiber_g": 7,
         "protein_g": 14.1,
         "fat_g": 6.1,
         "sugars_g": null,
@@ -674,7 +674,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 362,
-        "carbohydrates_g": 77.0,
+        "carbohydrates_g": 77,
         "protein_g": 8.1,
         "fat_g": 3.6,
         "fiber_g": 7.3
@@ -712,7 +712,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 73.0,
+        "carbohydrates_g": 73,
         "protein_g": 12.7,
         "fat_g": 1.1,
         "fiber_g": 3.9
@@ -750,10 +750,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 346,
-        "carbohydrates_g": 77.0,
+        "carbohydrates_g": 77,
         "fiber_g": 2.8,
         "protein_g": 6.6,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -789,7 +789,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 335,
         "carbohydrates_g": 62.8,
-        "fiber_g": 15.0,
+        "fiber_g": 15,
         "protein_g": 22.3,
         "fat_g": 1.5,
         "sugars_g": null,
@@ -866,7 +866,7 @@
         "calories_kcal": 341,
         "carbohydrates_g": 58.9,
         "fiber_g": 18.3,
-        "protein_g": 24.0,
+        "protein_g": 24,
         "fat_g": 1.4,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -940,8 +940,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 364,
-        "carbohydrates_g": 60.0,
-        "fiber_g": 15.0,
+        "carbohydrates_g": 60,
+        "fiber_g": 15,
         "protein_g": 21.5,
         "fat_g": 5.3,
         "sugars_g": null,
@@ -978,10 +978,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 378,
-        "carbohydrates_g": 63.0,
+        "carbohydrates_g": 63,
         "fiber_g": 12.2,
         "protein_g": 20.5,
-        "fat_g": 6.0,
+        "fat_g": 6,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1016,7 +1016,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 61.0,
+        "carbohydrates_g": 61,
         "protein_g": 20.5,
         "fat_g": 5.3,
         "fiber_g": 17.4
@@ -1055,7 +1055,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 333,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "fiber_g": 24.9,
         "protein_g": 23.6,
         "fat_g": 0.8,
@@ -1131,7 +1131,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 337,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "protein_g": 22.3,
         "fat_g": 1.5,
         "fiber_g": 15.3
@@ -1207,8 +1207,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 340,
-        "carbohydrates_g": 72.0,
-        "protein_g": 12.0,
+        "carbohydrates_g": 72,
+        "protein_g": 12,
         "fat_g": 1.9,
         "fiber_g": 11.2
       },
@@ -1245,9 +1245,9 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 364,
-        "carbohydrates_g": 76.0,
+        "carbohydrates_g": 76,
         "protein_g": 10.3,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "fiber_g": 2.7
       },
       "healthBenefits": [],
@@ -1290,7 +1290,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 328,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "protein_g": 7.3,
         "fat_g": 1.3,
         "fiber_g": 11.5
@@ -1328,7 +1328,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 387,
-        "carbohydrates_g": 58.0,
+        "carbohydrates_g": 58,
         "protein_g": 22.4,
         "fat_g": 6.7,
         "fiber_g": 10.8
@@ -1366,8 +1366,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 366,
-        "carbohydrates_g": 80.0,
-        "protein_g": 6.0,
+        "carbohydrates_g": 80,
+        "protein_g": 6,
         "fat_g": 1.4,
         "fiber_g": 2.4
       },
@@ -1404,7 +1404,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 389,
-        "carbohydrates_g": 66.0,
+        "carbohydrates_g": 66,
         "protein_g": 16.9,
         "fat_g": 6.9,
         "fiber_g": 10.6
@@ -1442,10 +1442,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1480,10 +1480,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1518,10 +1518,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1556,10 +1556,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1594,10 +1594,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 892,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1632,10 +1632,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1670,10 +1670,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1708,10 +1708,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "fiber_g": 0
       },
       "healthBenefits": [],
       "cautions": [
@@ -1750,10 +1750,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 900,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Gut Lining & Butyrate",
@@ -1789,7 +1789,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 717,
         "carbohydrates_g": 0.1,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.9,
         "fat_g": 81.1,
         "sugars_g": null,
@@ -1829,10 +1829,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 387,
-        "carbohydrates_g": 100.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
+        "carbohydrates_g": 100,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1877,8 +1877,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 383,
-        "carbohydrates_g": 95.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 95,
+        "fiber_g": 0,
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": null,
@@ -1956,7 +1956,7 @@
         "carbohydrates_g": 82.4,
         "fiber_g": 0.2,
         "protein_g": 0.3,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1991,10 +1991,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Electrolyte Balance",
@@ -2029,10 +2029,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Mineral Hydration"
@@ -2066,10 +2066,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [],
       "cautions": [
@@ -2108,7 +2108,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 312,
-        "carbohydrates_g": 65.0,
+        "carbohydrates_g": 65,
         "fiber_g": 22.7,
         "protein_g": 7.8,
         "fat_g": 9.9,
@@ -2146,7 +2146,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 251,
-        "carbohydrates_g": 64.0,
+        "carbohydrates_g": 64,
         "fiber_g": 25.3,
         "protein_g": 10.4,
         "fat_g": 3.3,
@@ -2222,7 +2222,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 298,
-        "carbohydrates_g": 55.0,
+        "carbohydrates_g": 55,
         "fiber_g": 41.9,
         "protein_g": 12.4,
         "fat_g": 17.8,
@@ -2262,7 +2262,7 @@
         "calories_kcal": 247,
         "carbohydrates_g": 80.6,
         "fiber_g": 53.1,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 1.2,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -2298,10 +2298,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 311,
-        "carbohydrates_g": 68.0,
+        "carbohydrates_g": 68,
         "protein_g": 10.8,
         "fat_g": 6.7,
-        "fiber_g": 28.0
+        "fiber_g": 28
       },
       "healthBenefits": [
         "Digestive Soothing",
@@ -2338,8 +2338,8 @@
         "calories_kcal": 274,
         "carbohydrates_g": 65.5,
         "fiber_g": 33.9,
-        "protein_g": 6.0,
-        "fat_g": 13.0,
+        "protein_g": 6,
+        "fat_g": 13,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2376,7 +2376,7 @@
         "calories_kcal": 323,
         "carbohydrates_g": 58.4,
         "fiber_g": 24.6,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 6.4,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -2488,10 +2488,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 305,
-        "carbohydrates_g": 43.0,
-        "fiber_g": 21.0,
+        "carbohydrates_g": 43,
+        "fiber_g": 21,
         "protein_g": 15.4,
-        "fat_g": 25.0,
+        "fat_g": 25,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2517,7 +2517,7 @@
     },
     {
       "id": "asafoetida",
-      "name": "Asafoetida / Hing",
+      "name": "Asafoetida (Hing)",
       "slug": "asafoetida",
       "category": "Spices",
       "botanicalName": "Ferula spp.",
@@ -2528,7 +2528,7 @@
         "calories_kcal": 297,
         "carbohydrates_g": 67.8,
         "fiber_g": 4.1,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 1.1,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -2564,7 +2564,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 324,
-        "carbohydrates_g": 57.0,
+        "carbohydrates_g": 57,
         "protein_g": 13.4,
         "fat_g": 14.3,
         "fiber_g": 34.8
@@ -2602,7 +2602,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 313,
-        "carbohydrates_g": 75.0,
+        "carbohydrates_g": 75,
         "protein_g": 7.6,
         "fat_g": 8.4,
         "fiber_g": 26.3
@@ -2640,10 +2640,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 337,
-        "carbohydrates_g": 50.0,
+        "carbohydrates_g": 50,
         "fiber_g": 14.6,
-        "protein_g": 18.0,
-        "fat_g": 16.0,
+        "protein_g": 18,
+        "fat_g": 16,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2756,8 +2756,8 @@
         "calories_kcal": 1,
         "carbohydrates_g": 0.2,
         "protein_g": 0.1,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Calm Alertness",
@@ -2792,10 +2792,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 2,
-        "carbohydrates_g": 0.0,
+        "carbohydrates_g": 0,
         "protein_g": 0.1,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Mental Focus",
@@ -2830,7 +2830,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 228,
-        "carbohydrates_g": 58.0,
+        "carbohydrates_g": 58,
         "protein_g": 19.6,
         "fat_g": 13.7,
         "fiber_g": 33.2
@@ -2868,7 +2868,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 381,
-        "carbohydrates_g": 91.0,
+        "carbohydrates_g": 91,
         "protein_g": 0.3,
         "fat_g": 0.1,
         "fiber_g": 0.9
@@ -2905,10 +2905,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "pH Neutralizer"
@@ -2942,10 +2942,10 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 53,
-        "carbohydrates_g": 28.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "carbohydrates_g": 28,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Tender Leavening"
@@ -2980,9 +2980,9 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 18,
         "carbohydrates_g": 0.9,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Enzyme Secretion",
@@ -3018,9 +3018,9 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 22,
         "carbohydrates_g": 0.9,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0
       },
       "healthBenefits": [
         "Live Probiotic Culture",
@@ -3206,7 +3206,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 660,
-        "carbohydrates_g": 24.0,
+        "carbohydrates_g": 24,
         "protein_g": 6.9,
         "fat_g": 64.5,
         "fiber_g": 16.3
@@ -3244,9 +3244,9 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 654,
-        "carbohydrates_g": 25.0,
+        "carbohydrates_g": 25,
         "protein_g": 7.1,
-        "fat_g": 65.0,
+        "fat_g": 65,
         "fiber_g": 16.3
       },
       "healthBenefits": [
@@ -3273,7 +3273,7 @@
     },
     {
       "id": "horse-gram",
-      "name": "Horse Gram (Kulthi / Kollu)",
+      "name": "Horse Gram",
       "slug": "horse-gram",
       "category": "Legumes",
       "botanicalName": "Macrotyloma uniflorum",
@@ -3290,7 +3290,7 @@
         "calories_kcal": 321,
         "carbohydrates_g": 57.2,
         "fiber_g": 16.3,
-        "protein_g": 22.0,
+        "protein_g": 22,
         "fat_g": 0.5,
         "sugars_g": 1.5,
         "calcium_mg": 287,
@@ -3313,8 +3313,8 @@
         "hero": "/pulses/images/horse-gram.webp"
       },
       "seo": {
-        "title": "Horse Gram (Kulthi / Kollu) - Health Benefits, Nutrition & Uses",
-        "description": "Explore Horse Gram (Kulthi / Kollu) (Macrotyloma uniflorum): nutritional values, health benefits, calories, and culinary uses.",
+        "title": "Horse Gram (Horse Gram) - Health Benefits, Nutrition & Uses",
+        "description": "Explore Horse Gram (Horse Gram) (Macrotyloma uniflorum): nutritional values, health benefits, calories, and culinary uses.",
         "keywords": [
           "horse-gram",
           "Kulthi",
@@ -3424,11 +3424,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 336,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "fiber_g": 10.6,
         "protein_g": 23.5,
         "fat_g": 1.3,
-        "sugars_g": 7.0,
+        "sugars_g": 7,
         "iron_mg": 8.3,
         "potassium_mg": 1112,
         "folate_mcg": 446
@@ -3493,7 +3493,7 @@
         "calories_kcal": 343,
         "carbohydrates_g": 61.5,
         "fiber_g": 15.5,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 1.6,
         "sugars_g": 4.5,
         "zinc_mg": 3.7,
@@ -3561,7 +3561,7 @@
         "fiber_g": 16.6,
         "protein_g": 24.5,
         "fat_g": 1.2,
-        "sugars_g": 8.0,
+        "sugars_g": 8,
         "potassium_mg": 981,
         "iron_mg": 4.4,
         "folate_mcg": 274
@@ -3623,7 +3623,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 359,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "fiber_g": 9.7,
         "protein_g": 10.4,
         "fat_g": 3.1,
@@ -3689,9 +3689,9 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 361,
-        "carbohydrates_g": 67.0,
+        "carbohydrates_g": 67,
         "protein_g": 11.6,
-        "fat_g": 5.0,
+        "fat_g": 5,
         "fiber_g": 11.5
       },
       "healthBenefits": [
@@ -3751,7 +3751,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 335,
         "carbohydrates_g": 70.6,
-        "fiber_g": 10.0,
+        "fiber_g": 10,
         "protein_g": 12.6,
         "fat_g": 3.1,
         "sugars_g": 2.6,
@@ -3814,11 +3814,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 350,
-        "carbohydrates_g": 78.0,
+        "carbohydrates_g": 78,
         "fiber_g": 7.5,
-        "protein_g": 8.0,
+        "protein_g": 8,
         "fat_g": 0.8,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "potassium_mg": 584,
         "calcium_mg": 32,
         "iodine_trace": true
@@ -4010,11 +4010,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 342,
-        "carbohydrates_g": 73.0,
-        "fiber_g": 10.0,
-        "protein_g": 12.0,
+        "carbohydrates_g": 73,
+        "fiber_g": 10,
+        "protein_g": 12,
         "fat_g": 1.5,
-        "sugars_g": 1.0,
+        "sugars_g": 1,
         "iron_mg": 3.6,
         "magnesium_mg": 120,
         "potassium_mg": 360
@@ -4078,7 +4078,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 358,
-        "carbohydrates_g": 88.0,
+        "carbohydrates_g": 88,
         "fiber_g": 0.9,
         "protein_g": 0.2,
         "fat_g": 0.2,
@@ -4146,9 +4146,9 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 383,
-        "carbohydrates_g": 89.0,
+        "carbohydrates_g": 89,
         "fiber_g": 1.5,
-        "protein_g": 6.0,
+        "protein_g": 6,
         "fat_g": 0.5,
         "sugars_g": 0.2,
         "iron_mg": 4.4,
@@ -4214,11 +4214,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 78.0,
-        "fiber_g": 3.0,
-        "protein_g": 10.0,
+        "carbohydrates_g": 78,
+        "fiber_g": 3,
+        "protein_g": 10,
         "fat_g": 0.6,
-        "sugars_g": 2.0,
+        "sugars_g": 2,
         "iron_mg": 1.8,
         "calcium_mg": 18,
         "potassium_mg": 180
@@ -4282,11 +4282,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 323,
-        "carbohydrates_g": 45.0,
-        "fiber_g": 28.0,
-        "protein_g": 24.0,
-        "fat_g": 4.0,
-        "sugars_g": 3.0,
+        "carbohydrates_g": 45,
+        "fiber_g": 28,
+        "protein_g": 24,
+        "fat_g": 4,
+        "sugars_g": 3,
         "iron_mg": 18.5,
         "calcium_mg": 395,
         "potassium_mg": 770
@@ -4348,11 +4348,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 375,
-        "carbohydrates_g": 44.0,
-        "fiber_g": 10.0,
-        "protein_g": 16.0,
-        "fat_g": 22.0,
-        "sugars_g": 2.0,
+        "carbohydrates_g": 44,
+        "fiber_g": 10,
+        "protein_g": 16,
+        "fat_g": 22,
+        "sugars_g": 2,
         "iron_mg": 10.5,
         "calcium_mg": 570,
         "potassium_mg": 568
@@ -4415,8 +4415,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 311,
-        "carbohydrates_g": 68.0,
-        "fiber_g": 28.0,
+        "carbohydrates_g": 68,
+        "fiber_g": 28,
         "protein_g": 10.8,
         "fat_g": 6.7,
         "sugars_g": 0.5,
@@ -4481,12 +4481,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 305,
-        "carbohydrates_g": 75.0,
-        "fiber_g": 9.0,
-        "protein_g": 3.0,
-        "fat_g": 1.0,
-        "sugars_g": 18.0,
-        "vitaminC_mg": 45.0,
+        "carbohydrates_g": 75,
+        "fiber_g": 9,
+        "protein_g": 3,
+        "fat_g": 1,
+        "sugars_g": 18,
+        "vitaminC_mg": 45,
         "iron_mg": 45.2,
         "potassium_mg": 412
       },
@@ -4548,9 +4548,9 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 335,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "fiber_g": 14.1,
-        "protein_g": 9.0,
+        "protein_g": 9,
         "fat_g": 4.2,
         "sugars_g": 3.4,
         "potassium_mg": 1320,
@@ -4615,13 +4615,13 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
         "sodium_mg": 36000,
-        "iron_mg": 28.0,
+        "iron_mg": 28,
         "potassium_mg": 120
       },
       "healthBenefits": [
@@ -4681,11 +4681,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
         "sodium_mg": 37000,
         "calcium_mg": 160,
         "magnesium_mg": 100,
@@ -4747,12 +4747,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 62,
-        "carbohydrates_g": 13.0,
-        "fiber_g": 2.0,
+        "carbohydrates_g": 13,
+        "fiber_g": 2,
         "protein_g": 2.5,
         "fat_g": 0.5,
         "sugars_g": 1.5,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 380,
         "allicin_active": true
       },
@@ -4812,13 +4812,13 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 440,
-        "carbohydrates_g": 42.0,
+        "carbohydrates_g": 42,
         "fiber_g": 22.6,
         "protein_g": 14.8,
         "fat_g": 13.8,
         "sugars_g": 0.5,
         "calcium_mg": 244,
-        "iron_mg": 11.0,
+        "iron_mg": 11,
         "ala_omega3_g": 9.5
       },
       "healthBenefits": [
@@ -4861,6 +4861,146 @@
       ],
       "published": true,
       "image": "/groceries/images/sabja-seeds.webp"
+    },
+    {
+      "id": "synthetic-white-vinegar",
+      "name": "Synthetic White Vinegar (Acetic Acid)",
+      "slug": "synthetic-white-vinegar",
+      "category": "Pantry Staples",
+      "botanicalName": "Diluted Petrochemical Acetic Acid (4–5%)",
+      "commonNames": [
+        "Synthetic White Vinegar (Acetic Acid)"
+      ],
+      "description": "Clear industrial acetic acid diluted in water, completely lacking the live 'mother' probiotics, polyphenols, and malic acid of naturally fermented apple cider vinegar.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 18,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 2
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Contains zero enzymes, probiotics, potassium, or organic polyphenols found in brewed fruit or rice vinegars.",
+        "Undiluted or heavy daily intake erodes tooth enamel and irritates esophageal/gastric mucosa."
+      ],
+      "servingSuggestions": "Swap for raw fermented Apple Cider Vinegar or fresh lemon juice",
+      "selectionTips": "Swap for raw fermented Apple Cider Vinegar or fresh lemon juice",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/groceries/images/synthetic-white-vinegar.webp",
+        "hero": "/groceries/images/synthetic-white-vinegar.webp"
+      },
+      "seo": {
+        "title": "Synthetic White Vinegar (Acetic Acid) - Nutrition, Health Score & Awareness",
+        "description": "Clear industrial acetic acid diluted in water, completely lacking the live 'mother' probiotics, polyphenols, and malic acid of naturally fermented apple cider vinegar.",
+        "keywords": "synthetic vinegar, white vinegar, acetic acid"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/groceries/images/synthetic-white-vinegar.webp"
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric Acid (Manufactured Sour Salt)",
+      "slug": "citric-acid",
+      "category": "Pantry Staples",
+      "botanicalName": "Fermented Mold-Derived C6H8O7 Powder",
+      "commonNames": [
+        "Citric Acid (Manufactured Sour Salt)"
+      ],
+      "description": "Concentrated refined souring crystals industrially produced via Aspergillus niger fermentation; lacks the vitamin C and bioflavonoids of real lemons or tamarind.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 247,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Supplies pure sour acidity with zero vitamin C, hesperidin, or potassium unlike fresh lemon, lime, or kokum.",
+        "Concentrated crystal solutions aggressively demineralize tooth enamel and may trigger sensitivity in mold-allergic individuals."
+      ],
+      "servingSuggestions": "Use fresh lemon, lime, amchur, or kokum instead of sour powder",
+      "selectionTips": "Use fresh lemon, lime, amchur, or kokum instead of sour powder",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/groceries/images/citric-acid.webp",
+        "hero": "/groceries/images/citric-acid.webp"
+      },
+      "seo": {
+        "title": "Citric Acid (Manufactured Sour Salt) - Nutrition, Health Score & Awareness",
+        "description": "Concentrated refined souring crystals industrially produced via Aspergillus niger fermentation; lacks the vitamin C and bioflavonoids of real lemons or tamarind.",
+        "keywords": "citric acid, sour salt, nimbu phool"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/groceries/images/citric-acid.webp"
+    },
+    {
+      "id": "meal-maker",
+      "name": "Meal Maker (Soya Chunks / Textured Soy Protein)",
+      "slug": "meal-maker",
+      "category": "Pantry Staples",
+      "botanicalName": "Glycine max (Extruded Defatted Soy Flour)",
+      "commonNames": [
+        "Meal Maker (Soya Chunks / Textured Soy Protein)"
+      ],
+      "description": "High-protein meat-substitute nuggets (52g protein per 100g dry) extruded from defatted soybean meal left after industrial oil extraction. Offers high protein and iron, though commercial manufacturing typically uses hexane solvent defatting and high-heat extrusion.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 345,
+        "carbohydrates_g": 33,
+        "fiber_g": 13,
+        "protein_g": 52,
+        "fat_g": 0.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 1800
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Digestive Fiber & Gut Health",
+        "Cardiovascular Support"
+      ],
+      "cautions": [
+        "Produced from industrial defatted soy flour (commonly hexane-extracted) and high-temperature extrusion rather than whole fermented soy.",
+        "Boil thoroughly and squeeze out excess water twice before cooking to reduce anti-nutrients (phytates, trypsin inhibitors) and digestive bloating.",
+        "For cleaner daily soy protein, choose traditionally fermented whole tempeh, organic tofu, or boiled edamame/soybeans."
+      ],
+      "servingSuggestions": "High-protein vegetarian curry boost — boil & rinse well, or upgrade to Fermented Tempeh / Paneer",
+      "selectionTips": "Produced from industrial defatted soy flour (commonly hexane-extracted) and high-temperature extrusion rather than whole fermented soy.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/groceries/images/meal-maker.webp",
+        "hero": "/groceries/images/meal-maker.webp"
+      },
+      "seo": {
+        "title": "Meal Maker (Soya Chunks / Textured Soy Protein) - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "High-protein meat-substitute nuggets (52g protein per 100g dry) extruded from defatted soybean meal left after industrial oil extraction. Offers high protein and iron, though commercial manufacturing typically uses hexane solvent defatting and high-heat extrusion.",
+        "keywords": "meal maker, soya chunks, soy chunks, textured vegetable protein, tvp"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/groceries/images/meal-maker.webp"
     }
   ]
 }

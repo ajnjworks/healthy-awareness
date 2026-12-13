@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoMetadata';
+import { createPageMetadata } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Spinach & Leafy Greens (Keeraigal) — Nutrition & Health Benefits',
-  description: 'Explore traditional keeraigal, spinach, moringa leaves, and salad greens rich in iron, folate, vitamin K, and chlorophyll.',
+  title: 'Spinach & Leafy Greens — Nutrition & Health Benefits',
+  description: 'Explore traditional leafy greens, spinach, moringa leaves, and salad greens rich in iron, folate, vitamin K, and chlorophyll.',
   path: '/healthy-foods/greens',
-  keywords: ['spinach', 'keeraigal', 'leafy greens', 'iron rich foods'],
+  keywords: ['spinach', 'leafy greens', 'moringa leaves', 'iron rich foods'],
   noIndex: false,
 });
 

@@ -1425,7 +1425,7 @@
     },
     {
       "id": "palmyra-sprout",
-      "name": "Palmyra Sprout (Panangkilangu / Panam Kizhangu)",
+      "name": "Palmyra Sprout (Palmyra Palm Root)",
       "slug": "palmyra-sprout",
       "category": "Tuber Sprouts",
       "botanicalName": "Borassus flabellifer",
@@ -1463,9 +1463,9 @@
         "hero": "/sprouts/images/palmyra-sprout.webp"
       },
       "seo": {
-        "title": "Palmyra Sprout (Panangkilangu / Panam Kizhangu) - Health Benefits & Nutrition",
+        "title": "Palmyra Sprout (Palmyra Palm Root) - Health Benefits & Nutrition",
         "description": "Ancient seasonal winter sprout harvested beneath the palmyra palm, loaded with dense dietary fiber & natural iron",
-        "keywords": "Panangkilangu, Panam Kizhangu, Palmyra Sprout, Geylang, Palm Sprout"
+        "keywords": "Palmyra Sprout, Palmyra Palm Root, Palmyra Sprout, Geylang, Palm Sprout"
       },
       "sources": [],
       "published": true,

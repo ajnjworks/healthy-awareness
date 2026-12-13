@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoMetadata';
+import { createPageMetadata } from '@/utils/seoBase';
+import siteStats from '@/data/siteStats.json';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'All Healthy Foods — Explore 18 Nutrient-Rich Categories',
-  description: 'Browse 970+ verified fruits, vegetables, leafy greens, millets, pulses, seeds, seafood, and whole foods with USDA & ICMR-NIN nutrition scores.',
+  title: `All Healthy Foods — Explore ${siteStats.categoriesCount} Nutrient-Rich Categories`,
+  description: `Browse ${siteStats.totalFoods}+ fruits, vegetables, leafy greens, millets, pulses, seeds, seafood, and whole foods with trusted nutrition scores.`,
   path: '/healthy-foods',
-  keywords: ['healthy foods', 'nutrition database', 'food categories', 'superfoods'],
+  keywords: ['healthy foods', 'nutrition guide', 'food categories', 'superfoods'],
   noIndex: false,
 });
 

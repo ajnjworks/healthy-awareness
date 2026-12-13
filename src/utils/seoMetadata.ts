@@ -4,6 +4,15 @@ import articlesRaw from '@/data/articlesData.json';
 import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
 import { getCategorySlug } from '@/utils/foodUrl';
 import { getRecipeById } from '@/utils/recipeHelper';
+import {
+  createPageMetadata,
+  DEFAULT_OG_IMAGE,
+  SITE_NAME,
+  SITE_URL,
+  type PageSeoInput,
+} from '@/utils/seoBase';
+
+export { createPageMetadata, DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL, type PageSeoInput };
 
 import beveragesData from '@/data/beveragesData.json';
 import cookingOilsData from '@/data/cookingOilsData.json';
@@ -23,10 +32,6 @@ import spicesData from '@/data/spicesData.json';
 import sproutsData from '@/data/sproutsData.json';
 import sweetenersData from '@/data/sweetenersData.json';
 import vegetablesData from '@/data/vegetablesData.json';
-
-export const SITE_URL = 'https://healthylife.app';
-export const SITE_NAME = 'Healthy Awareness';
-export const DEFAULT_OG_IMAGE = '/images/hero-banner.png';
 
 type CategoryFoodRecord = {
   id: string;
@@ -59,75 +64,6 @@ const CATEGORY_LISTS: Record<string, CategoryFoodRecord[]> = {
   beverages: (beveragesData as any).beveragesList || [],
 };
 
-export interface PageSeoInput {
-  title: string;
-  description: string;
-  path: string;
-  keywords?: string[];
-  image?: string;
-  type?: 'website' | 'article';
-  noIndex?: boolean;
-}
-
-export function createPageMetadata({
-  title,
-  description,
-  path,
-  keywords,
-  image = DEFAULT_OG_IMAGE,
-  type = 'website',
-  noIndex = false,
-}: PageSeoInput): Metadata {
-  const normalizedPath = path.startsWith('/') ? path : `/${path}`;
-  const canonicalUrl =
-    normalizedPath === '/'
-      ? SITE_URL
-      : `${SITE_URL}${normalizedPath.replace(/\/$/, '')}/`;
-  const imageUrl = image.startsWith('http') ? image : `${SITE_URL}${image}`;
-
-  return {
-    title,
-    description,
-    keywords,
-    alternates: {
-      canonical: canonicalUrl,
-    },
-    robots: noIndex
-      ? { index: false, follow: true }
-      : {
-          index: true,
-          follow: true,
-          googleBot: {
-            index: true,
-            follow: true,
-            'max-image-preview': 'large',
-            'max-snippet': -1,
-            'max-video-preview': -1,
-          },
-        },
-    openGraph: {
-      title: `${title} | ${SITE_NAME}`,
-      description,
-      url: canonicalUrl,
-      siteName: SITE_NAME,
-      locale: 'en_US',
-      type,
-      images: [
-        {
-          url: imageUrl,
-          alt: title,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: `${title} | ${SITE_NAME}`,
-      description,
-      images: [imageUrl],
-    },
-  };
-}
-
 function findCategoryFallbackFood(id: string, categorySlug?: string): CategoryFoodRecord | undefined {
   if (categorySlug && CATEGORY_LISTS[categorySlug]) {
     const match = CATEGORY_LISTS[categorySlug].find((x) => x.id === id);
@@ -158,11 +94,11 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
   const name = details?.name || fallback?.name || id.replace(/-/g, ' ');
   const categorySlug = routeCategorySlug || getCategorySlug(details?.category || fallback?.category);
   const scoreVal = details?.healthScore?.overall ?? fallback?.score;
-  const scoreText = scoreVal !== undefined ? ` Health score: ${scoreVal}/10.` : '';
+  const scoreText = scoreVal !== undefined ? ` Health Rating: ${scoreVal}/10.` : '';
   const caloriesVal = details?.calories ?? details?.quickNutrients?.[0]?.value;
-  const calText = caloriesVal ? ` (${caloriesVal} per 100g).` : '.';
+  const calText = caloriesVal ? ` (${caloriesVal}).` : '.';
 
-  const tagline = details?.tagline || fallback?.subtitle || '';
+  const tagline = details?.tagline || fallback?.subtitle || details?.description || '';
   const benefitsPreview = Array.isArray(details?.healthBenefits)
     ? details.healthBenefits
         .slice(0, 3)
@@ -172,13 +108,15 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
     : '';
 
   const description = tagline
-    ? `${name} — ${tagline}${calText}${scoreText}${benefitsPreview ? ` Key benefits: ${benefitsPreview}.` : ''}`
-    : `Discover ${name} nutrition facts, vitamins, minerals, calories${calText}${scoreText} Verified with USDA & ICMR-NIN nutrition data.`;
+    ? `${scoreText.trim()}${scoreText ? ' ' : ''}${tagline}${benefitsPreview ? ` Key benefits: ${benefitsPreview}.` : ''}`
+    : `Discover ${name} nutrition facts, vitamins, minerals, calories${calText}${scoreText} Compiled from trusted dietary nutrition references.`;
 
   const image = details?.image || fallback?.image || DEFAULT_OG_IMAGE;
 
   return createPageMetadata({
-    title: `${name} — Nutrition Facts, Calories & Health Benefits`,
+    title: scoreVal !== undefined
+      ? `${name} (${scoreVal}/10 Health Rating) — Nutrition Facts & Benefits`
+      : `${name} — Nutrition Facts, Calories & Health Benefits`,
     description: description.slice(0, 160),
     path: `/healthy-foods/${categorySlug}/${id}`,
     keywords: [

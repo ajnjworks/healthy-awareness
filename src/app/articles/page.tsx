@@ -49,8 +49,8 @@ export default function ArticleListPage() {
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
 
-  
-  
+
+
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') {
@@ -129,19 +129,8 @@ export default function ArticleListPage() {
           title="Health Articles"
           subtitle="Expert-backed articles to help you make better food and lifestyle choices."
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
-          rightContent={
-            <div className="relative w-44 h-44 sm:w-64 sm:h-64 lg:w-72 lg:h-72 flex items-center justify-center shrink-0 max-w-full">
-              <img
-                src="/images/hero-banner.png"
-                alt="Health Articles Banner"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src =
-                    'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80';
-                }}
-                className="w-full h-full object-contain transform hover:scale-105 transition-transform duration-700"
-              />
-            </div>
-          }
+          heroImage="/images/banners/articles.webp"
+          heroAlt="Health Articles Banner"
         />
 
         {/* 2. CATEGORY FILTERS & SORT CONTROLS BAR */}
@@ -157,11 +146,10 @@ export default function ArticleListPage() {
                     setSelectedCategory(cat.id);
                     setCurrentPage(1);
                   }}
-                  className={`px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer ${
-                    isSelected
+                  className={`px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer ${isSelected
                       ? 'bg-emerald-700 text-white shadow-xs'
                       : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800'
-                  }`}
+                    }`}
                 >
                   {cat.name}
                 </button>
@@ -262,11 +250,10 @@ export default function ArticleListPage() {
                 <button
                   key={page}
                   onClick={() => setCurrentPage(page)}
-                  className={`w-8 h-8 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
-                    currentPage === page
+                  className={`w-8 h-8 rounded-full text-xs font-extrabold transition-all cursor-pointer ${currentPage === page
                       ? 'bg-emerald-700 text-white shadow-xs'
                       : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100'
-                  }`}
+                    }`}
                 >
                   {page}
                 </button>
@@ -276,11 +263,10 @@ export default function ArticleListPage() {
 
               <button
                 onClick={() => setCurrentPage(10)}
-                className={`w-8 h-8 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
-                  currentPage === 10
+                className={`w-8 h-8 rounded-full text-xs font-extrabold transition-all cursor-pointer ${currentPage === 10
                     ? 'bg-emerald-700 text-white shadow-xs'
                     : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100'
-                }`}
+                  }`}
               >
                 10
               </button>
@@ -310,11 +296,10 @@ export default function ArticleListPage() {
                       setSelectedCategory(cat.id);
                       setCurrentPage(1);
                     }}
-                    className={`w-full flex items-center justify-between p-2.5 rounded-2xl text-xs font-bold transition-all text-left cursor-pointer ${
-                      selectedCategory === cat.id
+                    className={`w-full flex items-center justify-between p-2.5 rounded-2xl text-xs font-bold transition-all text-left cursor-pointer ${selectedCategory === cat.id
                         ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300'
                         : 'text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/60'
-                    }`}
+                      }`}
                   >
                     <div className="flex items-center gap-2.5">
                       {getCategoryIcon(cat.icon)}

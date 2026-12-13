@@ -638,11 +638,11 @@
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 321,
         "carbohydrates_g": 57.2,
-        "fiber_g": 12.0,
-        "protein_g": 22.0,
+        "fiber_g": 12,
+        "protein_g": 22,
         "fat_g": 0.5,
         "sugars_g": 1.8,
-        "vitaminC_mg": 1.0,
+        "vitaminC_mg": 1,
         "potassium_mg": 1100
       },
       "healthBenefits": [
@@ -700,7 +700,7 @@
         "calories_kcal": 343,
         "carbohydrates_g": 61.5,
         "fiber_g": 15.3,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 1.6,
         "sugars_g": 4.2,
         "vitaminC_mg": 2.1,
@@ -761,7 +761,7 @@
       "nutrition": {
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 336,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "fiber_g": 10.6,
         "protein_g": 23.5,
         "fat_g": 1.3,
@@ -828,7 +828,7 @@
         "protein_g": 25.2,
         "fat_g": 1.6,
         "sugars_g": 2.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 983
       },
       "healthBenefits": [
@@ -890,7 +890,7 @@
         "protein_g": 8.9,
         "fat_g": 2.6,
         "sugars_g": 4.8,
-        "vitaminC_mg": 40.0,
+        "vitaminC_mg": 40,
         "potassium_mg": 429
       },
       "healthBenefits": [
@@ -948,11 +948,11 @@
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 343,
         "carbohydrates_g": 62.8,
-        "fiber_g": 15.0,
+        "fiber_g": 15,
         "protein_g": 21.7,
         "fat_g": 1.5,
         "sugars_g": 3.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1392
       },
       "healthBenefits": [
@@ -1009,11 +1009,11 @@
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 342,
         "carbohydrates_g": 60.5,
-        "fiber_g": 16.0,
-        "protein_g": 24.0,
+        "fiber_g": 16,
+        "protein_g": 24,
         "fat_g": 1.2,
         "sugars_g": 4.5,
-        "vitaminC_mg": 2.0,
+        "vitaminC_mg": 2,
         "potassium_mg": 1210
       },
       "healthBenefits": [
@@ -1074,7 +1074,7 @@
         "protein_g": 24.5,
         "fat_g": 1.5,
         "sugars_g": 2.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 960
       },
       "healthBenefits": [
@@ -1135,7 +1135,7 @@
         "fiber_g": 10.7,
         "protein_g": 24.6,
         "fat_g": 1.1,
-        "sugars_g": 2.0,
+        "sugars_g": 2,
         "vitaminC_mg": 4.5,
         "potassium_mg": 905
       },
@@ -1194,10 +1194,10 @@
         "calories_kcal": 350,
         "carbohydrates_g": 60.1,
         "fiber_g": 15.6,
-        "protein_g": 25.0,
+        "protein_g": 25,
         "fat_g": 1.1,
         "sugars_g": 2.4,
-        "vitaminC_mg": 4.0,
+        "vitaminC_mg": 4,
         "potassium_mg": 940
       },
       "healthBenefits": [
@@ -1253,11 +1253,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 348,
-        "carbohydrates_g": 60.0,
-        "fiber_g": 15.0,
-        "protein_g": 26.0,
+        "carbohydrates_g": 60,
+        "fiber_g": 15,
+        "protein_g": 26,
         "fat_g": 1.2,
-        "sugars_g": 2.0,
+        "sugars_g": 2,
         "vitaminC_mg": 4.5,
         "potassium_mg": 955
       },
@@ -1314,9 +1314,9 @@
       "nutrition": {
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 333,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "fiber_g": 24.5,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 0.8,
         "sugars_g": 2.2,
         "vitaminC_mg": 4.5,
@@ -1380,7 +1380,7 @@
         "protein_g": 19.9,
         "fat_g": 0.5,
         "sugars_g": 7.3,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1254
       },
       "healthBenefits": [
@@ -1441,7 +1441,7 @@
         "protein_g": 21.6,
         "fat_g": 1.4,
         "sugars_g": 2.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1483
       },
       "healthBenefits": [
@@ -1564,7 +1564,7 @@
         "protein_g": 23.4,
         "fat_g": 0.9,
         "sugars_g": 2.2,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1390
       },
       "healthBenefits": [
@@ -1626,7 +1626,7 @@
         "protein_g": 22.3,
         "fat_g": 1.5,
         "sugars_g": 3.9,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1185
       },
       "healthBenefits": [
@@ -1685,7 +1685,7 @@
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 341,
         "carbohydrates_g": 58.3,
-        "fiber_g": 25.0,
+        "fiber_g": 25,
         "protein_g": 26.1,
         "fat_g": 1.5,
         "sugars_g": 5.7,
@@ -1746,12 +1746,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; raw/dry unless stated otherwise",
         "calories_kcal": 371,
-        "carbohydrates_g": 40.0,
+        "carbohydrates_g": 40,
         "fiber_g": 18.9,
         "protein_g": 36.2,
         "fat_g": 9.7,
         "sugars_g": 0.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1013
       },
       "healthBenefits": [
@@ -1791,6 +1791,339 @@
       ],
       "published": true,
       "image": "/pulses/images/lupin-beans.webp"
+    },
+    {
+      "id": "dry-green-peas",
+      "name": "Dried Green Peas",
+      "slug": "dry-green-peas",
+      "category": "Hearty Kidney Beans & Peas",
+      "botanicalName": "Pisum sativum",
+      "commonNames": [
+        "Dried Green Peas",
+        "Dry Green Pea",
+        "Whole Green Field Peas"
+      ],
+      "description": "Whole dried green field peas rich in 24.5g plant protein, folate & 16.6g prebiotic resistant fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 341,
+        "carbohydrates_g": 60.2,
+        "fiber_g": 16.6,
+        "protein_g": 24.5,
+        "fat_g": 1.2,
+        "sugars_g": 8,
+        "potassium_mg": 981,
+        "vitaminC_mg": 1.8
+      },
+      "healthBenefits": [
+        "Prebiotic Gut Colonization",
+        "Cholesterol Binding",
+        "Sustained Muscle Protein"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Soak overnight, rinse, and pressure-cook or simmer into protein-rich curries, stews, or sundal.",
+      "selectionTips": "Choose uniform emerald-green whole dried peas free from moisture or insect holes.",
+      "storageTips": "Keep in an airtight glass jar in a cool dry pantry up to 12 months.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/dry-green-peas.webp",
+        "hero": "/pulses/images/dry-green-peas.webp"
+      },
+      "seo": {
+        "title": "Dried Green Peas - Nutrition, Health Benefits & Protein",
+        "description": "Whole dried green peas nutrition facts, protein, fiber, and digestive benefits.",
+        "keywords": "dried green pea, dry green peas, pisum sativum, green field peas"
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)"
+      ],
+      "published": true,
+      "image": "/pulses/images/dry-green-peas.webp"
+    },
+    {
+      "id": "great-northern-beans",
+      "name": "Great Northern Beans",
+      "slug": "great-northern-beans",
+      "category": "Global & Mediterranean Beans",
+      "botanicalName": "Phaseolus vulgaris",
+      "commonNames": [
+        "Great Northern Beans"
+      ],
+      "description": "Mild delicate white beans supplying 21.9g protein, 20.2g fiber, and 1,387mg potassium per 100g dry weight.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 339,
+        "carbohydrates_g": 62.4,
+        "fiber_g": 20.2,
+        "protein_g": 21.9,
+        "fat_g": 1.1,
+        "sugars_g": 42.2,
+        "vitaminC_mg": 5,
+        "potassium_mg": 1387
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Muscle Tissue & Amino Acids",
+        "Digestive Health"
+      ],
+      "cautions": [
+        "Soak overnight and discard soaking water before boiling thoroughly to neutralize lectins."
+      ],
+      "servingSuggestions": "Mild high-protein Mediterranean soup & stew bean",
+      "selectionTips": "Choose fresh, minimally processed Great Northern Beans without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/great-northern-beans.webp",
+        "hero": "/pulses/images/great-northern-beans.webp"
+      },
+      "seo": {
+        "title": "Great Northern Beans - Nutrition, Health Score & Awareness",
+        "description": "Mild delicate white beans supplying 21.9g protein, 20.2g fiber, and 1,387mg potassium per 100g dry weight.",
+        "keywords": "great northern beans, white beans"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/pulses/images/great-northern-beans.webp"
+    },
+    {
+      "id": "bambara-groundnut",
+      "name": "Bambara Groundnut",
+      "slug": "bambara-groundnut",
+      "category": "Whole Grams & Sprouting Super Pulses",
+      "botanicalName": "Vigna subterranea",
+      "commonNames": [
+        "Bambara Groundnut"
+      ],
+      "description": "Ancient drought-hardy African-tropical subterranean bean rich in lysine protein, iron, potassium, and balanced slow carbs.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 367,
+        "carbohydrates_g": 63,
+        "fiber_g": 5.2,
+        "protein_g": 18.8,
+        "fat_g": 6.2,
+        "sugars_g": 57.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 1140
+      },
+      "healthBenefits": [
+        "Sustained Cellular Energy",
+        "Muscle Tissue & Amino Acids",
+        "Digestive Health"
+      ],
+      "cautions": [
+        "Boil thoroughly after soaking until tender."
+      ],
+      "servingSuggestions": "Nutty subterranean protein & sustained energy pulse",
+      "selectionTips": "Choose fresh, minimally processed Bambara Groundnut without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/bambara-groundnut.webp",
+        "hero": "/pulses/images/bambara-groundnut.webp"
+      },
+      "seo": {
+        "title": "Bambara Groundnut - Nutrition, Health Score & Awareness",
+        "description": "Ancient drought-hardy African-tropical subterranean bean rich in lysine protein, iron, potassium, and balanced slow carbs.",
+        "keywords": "bambara groundnut, bambara bean"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/pulses/images/bambara-groundnut.webp"
+    },
+    {
+      "id": "red-split-lentils",
+      "name": "Red Split Lentils",
+      "slug": "red-split-lentils",
+      "category": "Traditional Split Dals & Lentils",
+      "botanicalName": "Lens culinaris",
+      "commonNames": [
+        "Red Split Lentils"
+      ],
+      "description": "Creamy quick-cooking split pink-orange lentils packed with 24.6g plant protein, iron, folate, and soothing soluble fiber.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 358,
+        "carbohydrates_g": 63.1,
+        "fiber_g": 10.8,
+        "protein_g": 24.6,
+        "fat_g": 1.1,
+        "sugars_g": 52.3,
+        "vitaminC_mg": 4.5,
+        "potassium_mg": 677
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Fast-cooking high-protein soup & dal staple",
+      "selectionTips": "Choose fresh, minimally processed Red Split Lentils without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/red-split-lentils.webp",
+        "hero": "/pulses/images/red-split-lentils.webp"
+      },
+      "seo": {
+        "title": "Red Split Lentils - Nutrition, Health Score & Awareness",
+        "description": "Creamy quick-cooking split pink-orange lentils packed with 24.6g plant protein, iron, folate, and soothing soluble fiber.",
+        "keywords": "red lentils, red split lentils, masoor"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/pulses/images/red-split-lentils.webp"
+    },
+    {
+      "id": "yellow-split-peas",
+      "name": "Yellow Split Peas",
+      "slug": "yellow-split-peas",
+      "category": "Hearty Kidney Beans & Peas",
+      "botanicalName": "Pisum sativum",
+      "commonNames": [
+        "Yellow Split Peas"
+      ],
+      "description": "Hearty golden split field peas packing over 25g dietary fiber and 24.6g protein per 100g with ultra-low glycemic index.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 341,
+        "carbohydrates_g": 60.4,
+        "fiber_g": 25.5,
+        "protein_g": 24.6,
+        "fat_g": 1.2,
+        "sugars_g": 34.9,
+        "vitaminC_mg": 1.8,
+        "potassium_mg": 981
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": null,
+      "servingSuggestions": "High-satiety blood sugar stabilizing split pea",
+      "selectionTips": "Choose fresh, minimally processed Yellow Split Peas without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/yellow-split-peas.webp",
+        "hero": "/pulses/images/yellow-split-peas.webp"
+      },
+      "seo": {
+        "title": "Yellow Split Peas - Nutrition, Health Score & Awareness",
+        "description": "Hearty golden split field peas packing over 25g dietary fiber and 24.6g protein per 100g with ultra-low glycemic index.",
+        "keywords": "yellow split peas, yellow peas"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/pulses/images/yellow-split-peas.webp"
+    },
+    {
+      "id": "green-split-peas",
+      "name": "Green Split Peas",
+      "slug": "green-split-peas",
+      "category": "Hearty Kidney Beans & Peas",
+      "botanicalName": "Pisum sativum",
+      "commonNames": [
+        "Green Split Peas"
+      ],
+      "description": "Vibrant green split peas providing 25.5g prebiotic fiber, chlorophyll-rich lutein, plant protein, and potassium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 341,
+        "carbohydrates_g": 60.4,
+        "fiber_g": 25.5,
+        "protein_g": 24.6,
+        "fat_g": 1.2,
+        "sugars_g": 34.9,
+        "vitaminC_mg": 1.8,
+        "potassium_mg": 981
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Prebiotic fiber & slow-release plant protein",
+      "selectionTips": "Choose fresh, minimally processed Green Split Peas without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/green-split-peas.webp",
+        "hero": "/pulses/images/green-split-peas.webp"
+      },
+      "seo": {
+        "title": "Green Split Peas - Nutrition, Health Score & Awareness",
+        "description": "Vibrant green split peas providing 25.5g prebiotic fiber, chlorophyll-rich lutein, plant protein, and potassium.",
+        "keywords": "green split peas, split green peas"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/pulses/images/green-split-peas.webp"
+    },
+    {
+      "id": "whole-mung-beans",
+      "name": "Whole Green Mung Beans",
+      "slug": "whole-mung-beans",
+      "category": "Whole Grams & Sprouting Super Pulses",
+      "botanicalName": "Vigna radiata",
+      "commonNames": [
+        "Whole Green Mung Beans"
+      ],
+      "description": "Whole unsplit mung beans renowned across Asia for gentle digestibility, 23.9g protein, vitexin antioxidants, and effortless sprouting.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 347,
+        "carbohydrates_g": 62.6,
+        "fiber_g": 16.3,
+        "protein_g": 23.9,
+        "fat_g": 1.2,
+        "sugars_g": 46.3,
+        "vitaminC_mg": 4.8,
+        "potassium_mg": 1246
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Muscle Tissue & Amino Acids",
+        "Cardiovascular Support",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Gentle whole sprouting pulse & balanced plant protein",
+      "selectionTips": "Choose fresh, minimally processed Whole Green Mung Beans without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/pulses/images/whole-mung-beans.webp",
+        "hero": "/pulses/images/whole-mung-beans.webp"
+      },
+      "seo": {
+        "title": "Whole Green Mung Beans - Nutrition, Health Score & Awareness",
+        "description": "Whole unsplit mung beans renowned across Asia for gentle digestibility, 23.9g protein, vitexin antioxidants, and effortless sprouting.",
+        "keywords": "whole mung beans, mung beans, moong"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/pulses/images/whole-mung-beans.webp"
     }
   ]
 }

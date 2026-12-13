@@ -37,8 +37,7 @@ function getCategoryVisuals(title: string) {
       icon: <Beef className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-rose-600 shadow-rose-600/20',
       badgeBg: 'bg-rose-100 dark:bg-rose-950/80 text-rose-600 dark:text-rose-300',
-      heroImage: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-rose-50/70 via-slate-50 to-amber-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/meats.webp',
     };
   }
   if (t.includes('fish') || t.includes('seafood')) {
@@ -46,8 +45,7 @@ function getCategoryVisuals(title: string) {
       icon: <Fish className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-sky-600 shadow-sky-600/20',
       badgeBg: 'bg-sky-100 dark:bg-sky-950/80 text-sky-600 dark:text-sky-300',
-      heroImage: 'https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-sky-50/70 via-slate-50 to-indigo-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/fishes.webp',
     };
   }
   if (t.includes('vegetable')) {
@@ -55,8 +53,7 @@ function getCategoryVisuals(title: string) {
       icon: <Carrot className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-amber-600 shadow-amber-600/20',
       badgeBg: 'bg-amber-100 dark:bg-amber-950/80 text-amber-600 dark:text-amber-300',
-      heroImage: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-amber-50/70 via-slate-50 to-emerald-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/vegetables.webp',
     };
   }
   if (t.includes('spinach') || t.includes('green') || t.includes('keerai')) {
@@ -64,17 +61,31 @@ function getCategoryVisuals(title: string) {
       icon: <Leaf className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-emerald-600 shadow-emerald-600/20',
       badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
-      heroImage: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-emerald-50/70 via-slate-50 to-teal-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/greens.webp',
     };
   }
-  if (t.includes('millet') || t.includes('grain') || t.includes('cereal')) {
+  if (t.includes('millet')) {
     return {
       icon: <Wheat className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-amber-600 shadow-amber-600/20',
       badgeBg: 'bg-amber-100 dark:bg-amber-950/80 text-amber-600 dark:text-amber-300',
-      heroImage: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-amber-50/70 via-slate-50 to-yellow-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/millets.webp',
+    };
+  }
+  if (t.includes('grain') || t.includes('cereal')) {
+    return {
+      icon: <Wheat className="w-6 h-6 sm:w-8 sm:h-8" />,
+      iconBg: 'bg-amber-600 shadow-amber-600/20',
+      badgeBg: 'bg-amber-100 dark:bg-amber-950/80 text-amber-600 dark:text-amber-300',
+      heroImage: '/images/banners/grains-cereals.webp',
+    };
+  }
+  if (t.includes('sprout')) {
+    return {
+      icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
+      iconBg: 'bg-emerald-600 shadow-emerald-600/20',
+      badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
+      heroImage: '/images/banners/sprouts.webp',
     };
   }
   if (t.includes('pulse') || t.includes('dal') || t.includes('legume')) {
@@ -82,8 +93,7 @@ function getCategoryVisuals(title: string) {
       icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-emerald-600 shadow-emerald-600/20',
       badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
-      heroImage: 'https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-emerald-50/70 via-slate-50 to-amber-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/pulses.webp',
     };
   }
   if (t.includes('dairy') || t.includes('milk')) {
@@ -91,8 +101,7 @@ function getCategoryVisuals(title: string) {
       icon: <Milk className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-sky-500 shadow-sky-500/20',
       badgeBg: 'bg-sky-100 dark:bg-sky-950/80 text-sky-600 dark:text-sky-300',
-      heroImage: 'https://images.unsplash.com/photo-1528750997573-59b89d56f4f7?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-sky-50/70 via-slate-50 to-blue-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/dairy.webp',
     };
   }
   if (t.includes('egg')) {
@@ -100,17 +109,7 @@ function getCategoryVisuals(title: string) {
       icon: <Egg className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-amber-500 shadow-amber-500/20',
       badgeBg: 'bg-amber-100 dark:bg-amber-950/80 text-amber-600 dark:text-amber-300',
-      heroImage: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-amber-50/70 via-slate-50 to-orange-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
-    };
-  }
-  if (t.includes('seed')) {
-    return {
-      icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
-      iconBg: 'bg-teal-600 shadow-teal-600/20',
-      badgeBg: 'bg-teal-100 dark:bg-teal-950/80 text-teal-600 dark:text-teal-300',
-      heroImage: 'https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-teal-50/70 via-slate-50 to-emerald-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/eggs.webp',
     };
   }
   if (t.includes('nut') || t.includes('dry fruit')) {
@@ -118,8 +117,15 @@ function getCategoryVisuals(title: string) {
       icon: <Nut className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-amber-700 shadow-amber-700/20',
       badgeBg: 'bg-amber-100 dark:bg-amber-950/80 text-amber-700 dark:text-amber-300',
-      heroImage: 'https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-amber-50/70 via-slate-50 to-orange-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/nuts-seeds.webp',
+    };
+  }
+  if (t.includes('seed')) {
+    return {
+      icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
+      iconBg: 'bg-teal-600 shadow-teal-600/20',
+      badgeBg: 'bg-teal-100 dark:bg-teal-950/80 text-teal-600 dark:text-teal-300',
+      heroImage: '/images/banners/seeds.webp',
     };
   }
   if (t.includes('oil')) {
@@ -127,8 +133,7 @@ function getCategoryVisuals(title: string) {
       icon: <Droplets className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-yellow-600 shadow-yellow-600/20',
       badgeBg: 'bg-yellow-100 dark:bg-yellow-950/80 text-yellow-600 dark:text-yellow-300',
-      heroImage: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-yellow-50/70 via-slate-50 to-amber-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/cooking-oils.webp',
     };
   }
   if (t.includes('beverage') || t.includes('juice') || t.includes('drink')) {
@@ -136,8 +141,7 @@ function getCategoryVisuals(title: string) {
       icon: <GlassWater className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-orange-500 shadow-orange-500/20',
       badgeBg: 'bg-orange-100 dark:bg-orange-950/80 text-orange-600 dark:text-orange-300',
-      heroImage: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-orange-50/70 via-slate-50 to-amber-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/beverages.webp',
     };
   }
   if (t.includes('spice')) {
@@ -145,8 +149,15 @@ function getCategoryVisuals(title: string) {
       icon: <Flame className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-red-600 shadow-red-600/20',
       badgeBg: 'bg-red-100 dark:bg-red-950/80 text-red-600 dark:text-red-300',
-      heroImage: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-red-50/70 via-slate-50 to-amber-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/spices.webp',
+    };
+  }
+  if (t.includes('sweetener') || t.includes('sugar')) {
+    return {
+      icon: <Sparkles className="w-6 h-6 sm:w-8 sm:h-8" />,
+      iconBg: 'bg-purple-600 shadow-purple-600/20',
+      badgeBg: 'bg-purple-100 dark:bg-purple-950/80 text-purple-600 dark:text-purple-300',
+      heroImage: '/images/banners/sweeteners.webp',
     };
   }
   if (t.includes('grocery') || t.includes('pantry')) {
@@ -154,8 +165,7 @@ function getCategoryVisuals(title: string) {
       icon: <ShoppingBag className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-emerald-600 shadow-emerald-600/20',
       badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
-      heroImage: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80',
-      gradient: 'from-emerald-50/70 via-slate-50 to-teal-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+      heroImage: '/images/banners/groceries.webp',
     };
   }
 
@@ -164,8 +174,7 @@ function getCategoryVisuals(title: string) {
     icon: <Apple className="w-6 h-6 sm:w-8 sm:h-8" />,
     iconBg: 'bg-emerald-600 shadow-emerald-600/20',
     badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
-    heroImage: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=1000&q=80',
-    gradient: 'from-emerald-50/60 via-slate-50 to-amber-50/40 dark:from-slate-900 dark:via-slate-900/90 dark:to-slate-900',
+    heroImage: '/images/banners/fruits.webp',
   };
 }
 
@@ -181,16 +190,20 @@ export const FoodListingBanner: React.FC<FoodListingBannerProps> = ({
   const activeHeroImage = heroImage || visuals.heroImage;
 
   return (
-    <section className={`bg-gradient-to-r ${visuals.gradient} rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-200/90 dark:border-slate-800 shadow-sm relative overflow-hidden w-full max-w-full`}>
-      {/* Background Hero Graphic */}
-      <div className="absolute right-0 top-0 bottom-0 w-1/2 lg:w-5/12 hidden md:block pointer-events-none overflow-hidden">
+    <section className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-200/90 dark:border-slate-800 shadow-sm relative overflow-hidden w-full max-w-full">
+      {/* Full-Width White-Merged Right-Subject Banner */}
+      <div className="absolute inset-0 hidden md:block pointer-events-none overflow-hidden">
         <img
           src={activeHeroImage}
           alt={`${categoryTitle} banner`}
           onError={(e) => {
-            (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1546548970-71785318a17b?auto=format&fit=crop&w=1000&q=80';
+            (e.target as HTMLImageElement).src = '/images/banners/fruits.webp';
           }}
-          className="w-full h-full object-cover object-left opacity-90 dark:opacity-40"
+          className="w-full h-full object-cover object-right opacity-100 dark:opacity-35"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-white via-white/85 to-transparent dark:from-slate-900 dark:via-slate-900/90 dark:to-transparent"
         />
       </div>
 

@@ -1924,7 +1924,7 @@
     },
     {
       "id": "palm-nectar",
-      "name": "Fresh Palm Nectar (Pathaneer / Padaneer / Neera)",
+      "name": "Fresh Palm Nectar (Palmyra Sap)",
       "score": 9.5,
       "subtitle": "Pure, unfermented sweet morning sap tapped from the palmyra palm, rich in natural minerals, low GI sugars & vitamin C",
       "category": "Pure Hydration & Natural Electrolytes",
@@ -1962,13 +1962,13 @@
       "nutritionDetails": {
         "basis": "per 100 ml raw unfermented sap",
         "calories_kcal": 48,
-        "carbohydrates_g": 12.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 12,
+        "fiber_g": 0,
         "protein_g": 0.3,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": 11.2,
         "potassium_mg": 160,
-        "vitaminC_mg": 12.0
+        "vitaminC_mg": 12
       },
       "calories_kcal": 48,
       "calories": 48
@@ -3559,7 +3559,7 @@
     },
     {
       "id": "nannari-juice",
-      "name": "Nannari Sherbet Juice (Indian Sarsaparilla Root)",
+      "name": "Indian Sarsaparilla Root Sherbet",
       "score": 9.6,
       "subtitle": "Traditional South Indian cooling root elixir brewed from fragrant Hemidesmus indicus root with fresh lemon and sabja seeds for instant body heat relief.",
       "category": "Pure Hydration & Natural Electrolytes",
@@ -3589,6 +3589,233 @@
       ],
       "calories_kcal": 18,
       "calories": 18
+    },
+    {
+      "id": "oolong-tea",
+      "name": "Oolong Tea (Brewed)",
+      "score": 9.6,
+      "subtitle": "Partially fermented aromatic whole-leaf tea combining green tea EGCG catechins with black tea theaflavins to support fat oxidation.",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Camellia sinensis (Semi-Oxidized)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Theaflavin Metabolism",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 1 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.2g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Theaflavin Metabolism",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/beverages/images/oolong-tea.webp",
+      "benefits": [
+        "heart",
+        "weight",
+        "brain",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 1,
+        "carbohydrates_g": 0.2,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 12
+      },
+      "calories_kcal": 1,
+      "calories": 1
+    },
+    {
+      "id": "white-tea",
+      "name": "White Tea (Silver Needle Brew)",
+      "score": 9.8,
+      "subtitle": "Gently sun-withered young tea buds retaining peak catechin polyphenols, L-theanine calm focus, and ultra-low caffeine.",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Camellia sinensis (Young Buds)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Minimally Processed Tea",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 1 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Minimally Processed Tea",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/beverages/images/white-tea.webp",
+      "benefits": [
+        "skin",
+        "immunity",
+        "heart",
+        "brain"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 1,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 10
+      },
+      "calories_kcal": 1,
+      "calories": 1
+    },
+    {
+      "id": "rooibos-tea",
+      "name": "Rooibos Red Bush Tea",
+      "score": 9.6,
+      "subtitle": "Naturally caffeine-free South African needle infusion rich in rare aspalathin and nothofagin antioxidants with zero oxalates.",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Aspalathus linearis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Caffeine-Free Aspalathin",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Caffeine-Free Aspalathin",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/beverages/images/rooibos-tea.webp",
+      "benefits": [
+        "heart",
+        "digestion",
+        "skin"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 7
+      },
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "yerba-mate",
+      "name": "Yerba Mate (Brewed)",
+      "score": 9.3,
+      "subtitle": "Traditional South American holly leaf infusion rich in chlorogenic acid, saponins, xanthines, and trace minerals for clean sustained focus.",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Ilex paraguariensis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Polyphenol Energy",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 5 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 1.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Polyphenol Energy",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/beverages/images/yerba-mate.webp",
+      "benefits": [
+        "brain",
+        "energy",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 5,
+        "carbohydrates_g": 1,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
+        "potassium_mg": 45
+      },
+      "calories_kcal": 5,
+      "calories": 5
+    },
+    {
+      "id": "dandelion-root-tea",
+      "name": "Roasted Dandelion Root Tea",
+      "score": 9.5,
+      "subtitle": "Caffeine-free earthy roasted root infusion providing soluble chicoric acid and gentle liver-bile digestive support.",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Taraxacum officinale",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Prebiotic Liver Brew",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 4 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Prebiotic Liver Brew",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/beverages/images/dandelion-root-tea.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 4,
+        "carbohydrates_g": 0.9,
+        "fiber_g": 0.1,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 28
+      },
+      "calories_kcal": 4,
+      "calories": 4
     }
   ],
   "subcategories": [

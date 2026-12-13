@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoMetadata';
+import { createPageMetadata } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Natural Sweeteners & Sugars — Glycemic Impact & Awareness',

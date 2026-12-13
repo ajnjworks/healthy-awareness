@@ -301,19 +301,8 @@ function CompareFoodsContent() {
             </p>
           }
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
-          rightContent={
-            <div className="relative w-44 h-44 sm:w-64 sm:h-64 lg:w-72 lg:h-72 flex items-center justify-center shrink-0 max-w-full">
-              <img
-                src="/images/hero-banner.png"
-                alt="Food Comparison Scale"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src =
-                    'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80';
-                }}
-                className="w-full h-full object-contain transform hover:scale-105 transition-transform duration-700"
-              />
-            </div>
-          }
+          heroImage="/images/banners/compare-foods.webp"
+          heroAlt="Compare Foods Side by Side Bowls"
         />
 
         {/* POPULAR COMPARISON CHIPS PRESETS */}
@@ -782,10 +771,12 @@ function CompareFoodsContent() {
             </div>
             <div className="text-[11px] text-slate-600 dark:text-slate-300 space-y-1">
               <div>
-                <strong>{foodA.name}:</strong> {foodA.bestTime.morning.slice(0, 75)}...
+                <strong>{foodA.name}:</strong>{' '}
+                {(foodA.bestTime.morning || foodA.bestTime.afternoon || foodA.bestTime.evening || foodA.bestTime.night || foodA.bestTime.avoid || '').slice(0, 75)}...
               </div>
               <div>
-                <strong>{foodB.name}:</strong> {foodB.bestTime.evening.slice(0, 75)}...
+                <strong>{foodB.name}:</strong>{' '}
+                {(foodB.bestTime.afternoon || foodB.bestTime.evening || foodB.bestTime.morning || foodB.bestTime.night || foodB.bestTime.avoid || '').slice(0, 75)}...
               </div>
             </div>
           </div>

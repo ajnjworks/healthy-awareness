@@ -22,7 +22,7 @@ import { Sparkles } from 'lucide-react';
 const GREENS_SEASONAL_PICKS: SeasonalPickItem[] = [
   {
     id: 'spinach',
-    name: 'Spinach (Palak / Pasalai Keerai)',
+    name: 'Spinach',
     tag: 'Iron & Vitamin K',
     description: 'Supreme leafy green supporting bone density, vitality & cellular health',
     image: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=300&q=80',
@@ -30,7 +30,7 @@ const GREENS_SEASONAL_PICKS: SeasonalPickItem[] = [
   },
   {
     id: 'moringa-leaves',
-    name: 'Moringa Leaves (Murungai Keerai)',
+    name: 'Moringa Leaves',
     tag: 'Natural Multivitamin',
     description: 'Packed with 7x vitamin C of oranges and 4x calcium of milk',
     image: '/vegetables/images/moringa-leaves.webp',
@@ -38,17 +38,17 @@ const GREENS_SEASONAL_PICKS: SeasonalPickItem[] = [
   },
   {
     id: 'amaranth-greens',
-    name: 'Amaranth Greens (Arai / Thandu Keerai)',
+    name: 'Amaranth Greens',
     tag: 'Folate & Calcium',
-    description: 'Traditional heritage keerai supporting red blood cell production',
+    description: 'Traditional heritage leafy greens supporting red blood cell production',
     image: '/vegetables/images/amaranth-greens.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
     id: 'fenugreek-leaves',
-    name: 'Fenugreek Leaves (Methi / Vendhaya Keerai)',
+    name: 'Fenugreek Leaves',
     tag: 'Blood Sugar Balance',
-    description: 'Aromatic medicinal keerai supporting digestion and glucose control',
+    description: 'Aromatic culinary greens supporting digestion and glucose control',
     image: '/vegetables/images/fenugreek-leaves.webp',
     tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },

@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { SITE_URL } from '@/utils/seoMetadata';
+import { SITE_URL } from '@/utils/seoBase';
 
 export const dynamic = 'force-static';
 

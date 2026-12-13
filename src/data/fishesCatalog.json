@@ -1231,7 +1231,7 @@
     },
     {
       "id": "vanjaram",
-      "name": "Vanjaram",
+      "name": "Seer Fish (Spanish Mackerel)",
       "slug": "vanjaram",
       "category": "Fish & Seafood",
       "botanicalName": null,
@@ -1327,7 +1327,7 @@
     },
     {
       "id": "kora_fish",
-      "name": "Kora fish",
+      "name": "Indian Croaker",
       "slug": "kora-fish",
       "category": "Fish & Seafood",
       "botanicalName": null,
@@ -1359,7 +1359,7 @@
     },
     {
       "id": "nethili",
-      "name": "Nethili",
+      "name": "Indian Anchovy",
       "slug": "nethili",
       "category": "Fish & Seafood",
       "botanicalName": null,
@@ -1391,7 +1391,7 @@
     },
     {
       "id": "mathi",
-      "name": "Mathi",
+      "name": "Indian Oil Sardine",
       "slug": "mathi",
       "category": "Fish & Seafood",
       "botanicalName": null,
@@ -1423,7 +1423,7 @@
     },
     {
       "id": "parava_fish",
-      "name": "Parava fish",
+      "name": "Malabar Trevally",
       "slug": "parava-fish",
       "category": "Fish & Seafood",
       "botanicalName": null,
@@ -2267,12 +2267,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 111,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 23.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 23,
         "fat_g": 2.3,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 435
       },
       "images": {
@@ -2306,12 +2306,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 91,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 19.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 19,
         "fat_g": 1.2,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 360
       },
       "images": {
@@ -2345,12 +2345,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 125,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 20.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20,
         "fat_g": 4.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 410
       },
       "images": {
@@ -2384,12 +2384,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 124,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 21.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 21,
         "fat_g": 3.5,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 420
       },
       "images": {
@@ -2423,12 +2423,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 158,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 18.0,
-        "fat_g": 9.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18,
+        "fat_g": 9,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 327
       },
       "images": {
@@ -2461,12 +2461,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 154,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 20.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20,
         "fat_g": 8.1,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 375
       },
       "images": {
@@ -2500,12 +2500,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 110,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 22.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 22,
         "fat_g": 2.1,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 420
       },
       "images": {
@@ -2540,12 +2540,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 95,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 20.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20,
         "fat_g": 1.5,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 390
       },
       "images": {
@@ -2579,12 +2579,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 105,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 22.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 22,
         "fat_g": 1.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 410
       },
       "images": {
@@ -2618,12 +2618,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 112,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 23.0,
-        "fat_g": 2.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 23,
+        "fat_g": 2,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 430
       },
       "images": {
@@ -2657,12 +2657,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 90,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 19.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 19,
         "fat_g": 1.5,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 350
       },
       "images": {
@@ -2696,12 +2696,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 105,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 21.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 21,
         "fat_g": 2.3,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 380
       },
       "images": {
@@ -2735,12 +2735,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 90,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 20.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20,
         "fat_g": 0.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 360
       },
       "images": {
@@ -2774,12 +2774,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 117,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 19.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 19,
         "fat_g": 3.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 395
       },
       "images": {
@@ -2813,12 +2813,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 106,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 21.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 21,
         "fat_g": 1.7,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 320
       },
       "images": {
@@ -2853,12 +2853,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 82,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 17.0,
-        "fat_g": 1.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 17,
+        "fat_g": 1,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 310
       },
       "images": {
@@ -2892,12 +2892,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 105,
-        "carbohydrates_g": 6.0,
-        "fiber_g": 0.0,
-        "protein_g": 17.0,
+        "carbohydrates_g": 6,
+        "fiber_g": 0,
+        "protein_g": 17,
         "fat_g": 0.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 2.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 2,
         "potassium_mg": 280
       },
       "images": {
@@ -2932,11 +2932,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 79,
         "carbohydrates_g": 4.7,
-        "fiber_g": 0.0,
-        "protein_g": 14.0,
+        "fiber_g": 0,
+        "protein_g": 14,
         "fat_g": 0.7,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 8.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 8,
         "potassium_mg": 250
       },
       "images": {
@@ -2970,12 +2970,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 264,
-        "carbohydrates_g": 4.0,
-        "fiber_g": 0.0,
-        "protein_g": 25.0,
-        "fat_g": 18.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 4,
+        "fiber_g": 0,
+        "protein_g": 25,
+        "fat_g": 18,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 181
       },
       "images": {
@@ -3010,11 +3010,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 120,
         "carbohydrates_g": 4.8,
-        "fiber_g": 0.0,
-        "protein_g": 14.0,
+        "fiber_g": 0,
+        "protein_g": 14,
         "fat_g": 4.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 280
       },
       "images": {
@@ -3048,11 +3048,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 140,
         "carbohydrates_g": 2.5,
-        "fiber_g": 0.0,
-        "protein_g": 22.0,
-        "fat_g": 5.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "fiber_g": 0,
+        "protein_g": 22,
+        "fat_g": 5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 220
       },
       "images": {
@@ -3087,11 +3087,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 380,
         "carbohydrates_g": 1.2,
-        "fiber_g": 0.0,
-        "protein_g": 35.0,
-        "fat_g": 26.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "fiber_g": 0,
+        "protein_g": 35,
+        "fat_g": 26,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 250
       },
       "images": {
@@ -3112,7 +3112,7 @@
     },
     {
       "id": "spiny-loach",
-      "name": "Spiny Loach Fish (Ayirai Meen / Common Loach)",
+      "name": "Spiny Loach Fish (Common Loach)",
       "slug": "spiny-loach",
       "category": "Freshwater Fish",
       "botanicalName": "Lepidocephalichthys thermalis",
@@ -3126,13 +3126,13 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw whole fish",
         "calories_kcal": 96,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
         "protein_g": 19.4,
         "fat_g": 2.1,
-        "sugars_g": 0.0,
+        "sugars_g": 0,
         "potassium_mg": 320,
-        "vitaminC_mg": 0.0
+        "vitaminC_mg": 0
       },
       "healthBenefits": [
         "Heart Health",
@@ -3149,13 +3149,951 @@
         "hero": "/fishes/images/spiny-loach.webp"
       },
       "seo": {
-        "title": "Spiny Loach Fish (Ayirai Meen / Common Loach) - Health Benefits & Nutrition",
+        "title": "Spiny Loach Fish (Common Loach) - Health Benefits & Nutrition",
         "description": "Prized freshwater riverbed fish celebrated in traditional Tamil fish curry for high calcium, phosphorus & deep stamina",
-        "keywords": "Ayirai Meen, Spiny Loach, Spotted Loach, Thermal Loach"
+        "keywords": "Spiny Loach, Spiny Loach, Spotted Loach, Thermal Loach"
       },
       "sources": [],
       "published": true,
       "image": "/fishes/images/spiny-loach.webp"
+    },
+    {
+      "id": "small-shark",
+      "name": "Small Shark (Milk Shark)",
+      "slug": "small-shark",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Scoliodon laticaudus / Rhizoprionodon acutus",
+      "commonNames": [
+        "Small Shark",
+        "Paal Sura",
+        "Milk Shark",
+        "Spadenose Shark",
+        "Baby Shark",
+        "Sura Meen"
+      ],
+      "description": "Coastal milk shark (Milk Shark) — predator fish prone to mercury, arsenic & urea retention; limit strictly & avoid in pregnancy.",
+      "nutrition": {
+        "basis": "per 100 g raw edible flesh",
+        "calories_kcal": 118,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 21,
+        "fat_g": 3.2,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 285
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Bioaccumulates methylmercury and inorganic arsenic as a marine predator, posing neurotoxic risk.",
+        "Strictly unsafe during pregnancy, lactation, and early childhood despite traditional folklore.",
+        "High urea retention rapidly degrades into toxic ammonia odor if freshness or soaking is inadequate."
+      ],
+      "servingSuggestions": "Limit strictly and avoid altogether if pregnant or feeding children; replace with low-mercury sardine, anchovy, or Indian mackerel.",
+      "selectionTips": "If consumed infrequently, look for freshly landed whole fish with zero ammonia smell and clean soaking; better to choose sustainable small pelagic fish.",
+      "storageTips": "Never store unfrozen shark flesh beyond a few hours due to rapid urea-to-ammonia spoilage.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/small-shark.webp",
+        "hero": "/fishes/images/small-shark.webp"
+      },
+      "seo": {
+        "title": "Small Shark (Milk Shark) - Health Risks, Nutrition & Better Alternatives",
+        "description": "Coastal milk shark (Milk Shark) — predator fish prone to mercury, arsenic & urea retention; limit strictly & avoid in pregnancy.",
+        "keywords": "Small Shark, Milk Shark, Milk Shark, Spadenose Shark, Baby Shark, Milk Shark"
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)",
+        "WHO / EFSA Food Safety Assessments"
+      ],
+      "published": true,
+      "image": "/fishes/images/small-shark.webp"
+    },
+    {
+      "id": "pompano",
+      "name": "Silver Pompano",
+      "slug": "pompano",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Trachinotus carolinus",
+      "commonNames": [
+        "Silver Pompano"
+      ],
+      "description": "Delicate firm white coastal fish offering balanced omega-3 EPA/DHA, selenium, vitamin B12, and low mercury risk.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 164,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18.5,
+        "fat_g": 9.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 390
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Cognitive & Nervous System",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Clean coastal marine protein & omega-3 fat",
+      "selectionTips": "Choose fresh, minimally processed Silver Pompano without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/pompano.webp",
+        "hero": "/fishes/images/pompano.webp"
+      },
+      "seo": {
+        "title": "Silver Pompano - Nutrition, Health Score & Awareness",
+        "description": "Delicate firm white coastal fish offering balanced omega-3 EPA/DHA, selenium, vitamin B12, and low mercury risk.",
+        "keywords": "pompano, silver pompano"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/pompano.webp"
+    },
+    {
+      "id": "turbot",
+      "name": "European Turbot",
+      "slug": "turbot",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Scophthalmus maximus",
+      "commonNames": [
+        "European Turbot"
+      ],
+      "description": "Prized wild flatfish packed with lean marine protein, phosphorus, iodine, and B-complex vitamins with gentle mild flavor.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 95,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 16.1,
+        "fat_g": 3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 320
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Cognitive & Nervous System",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Low-fat gentle white flatfish protein",
+      "selectionTips": "Choose fresh, minimally processed European Turbot without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/turbot.webp",
+        "hero": "/fishes/images/turbot.webp"
+      },
+      "seo": {
+        "title": "European Turbot - Nutrition, Health Score & Awareness",
+        "description": "Prized wild flatfish packed with lean marine protein, phosphorus, iodine, and B-complex vitamins with gentle mild flavor.",
+        "keywords": "turbot"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/turbot.webp"
+    },
+    {
+      "id": "monkfish",
+      "name": "Monkfish",
+      "slug": "monkfish",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Lophius piscatorius",
+      "commonNames": [
+        "Monkfish"
+      ],
+      "description": "Lobster-textured deep-sea white fish providing pure lean protein, potassium, and selenium at only 76 kcal per 100g.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 76,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 14.5,
+        "fat_g": 1.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 400
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Metabolic & Satiety Balance"
+      ],
+      "cautions": [
+        "Moderate mercury compared to sardines—limit to ~1 serving weekly during pregnancy."
+      ],
+      "servingSuggestions": "Low-fat firm culinary protein",
+      "selectionTips": "Choose fresh, minimally processed Monkfish without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/monkfish.webp",
+        "hero": "/fishes/images/monkfish.webp"
+      },
+      "seo": {
+        "title": "Monkfish - Nutrition, Health Score & Awareness",
+        "description": "Lobster-textured deep-sea white fish providing pure lean protein, potassium, and selenium at only 76 kcal per 100g.",
+        "keywords": "monkfish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/monkfish.webp"
+    },
+    {
+      "id": "sea-trout",
+      "name": "Wild Sea Trout",
+      "slug": "sea-trout",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Salmo trutta",
+      "commonNames": [
+        "Wild Sea Trout"
+      ],
+      "description": "Rich migratory coastal trout brimming with pink astaxanthin antioxidants, omega-3 EPA/DHA, vitamin D, and B12.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 148,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20.5,
+        "fat_g": 6.6,
+        "sugars_g": 0,
+        "vitaminC_mg": 1,
+        "potassium_mg": 370
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Cognitive & Nervous System",
+        "Vision & Cellular Defense",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Low-mercury salmonid rich in astaxanthin & vitamin D",
+      "selectionTips": "Choose fresh, minimally processed Wild Sea Trout without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/sea-trout.webp",
+        "hero": "/fishes/images/sea-trout.webp"
+      },
+      "seo": {
+        "title": "Wild Sea Trout - Nutrition, Health Score & Awareness",
+        "description": "Rich migratory coastal trout brimming with pink astaxanthin antioxidants, omega-3 EPA/DHA, vitamin D, and B12.",
+        "keywords": "sea trout"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/sea-trout.webp"
+    },
+    {
+      "id": "flounder",
+      "name": "Wild Flounder",
+      "slug": "flounder",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Paralichthys lethostigma",
+      "commonNames": [
+        "Wild Flounder"
+      ],
+      "description": "Ultra-lean delicate flatfish yielding clean protein, selenium, and niacin with minimal mercury accumulation.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 70,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 12.4,
+        "fat_g": 1.9,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 260
+      },
+      "healthBenefits": [
+        "Metabolic & Satiety Balance",
+        "Muscle Tissue & Amino Acids",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Pregnancy-safe low-mercury white fish",
+      "selectionTips": "Choose fresh, minimally processed Wild Flounder without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/flounder.webp",
+        "hero": "/fishes/images/flounder.webp"
+      },
+      "seo": {
+        "title": "Wild Flounder - Nutrition, Health Score & Awareness",
+        "description": "Ultra-lean delicate flatfish yielding clean protein, selenium, and niacin with minimal mercury accumulation.",
+        "keywords": "flounder, summer flounder"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/flounder.webp"
+    },
+    {
+      "id": "smelt",
+      "name": "Smelt (Whole Small Fish)",
+      "slug": "smelt",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Osmerus mordax",
+      "commonNames": [
+        "Smelt (Whole Small Fish)"
+      ],
+      "description": "Tiny silver whole-eaten fish delivering massive bioavailable calcium, zinc, vitamin B12, and zero meaningful mercury buildup.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 97,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 17.6,
+        "fat_g": 2.4,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 290
+      },
+      "healthBenefits": [
+        "Bone Mineral Density",
+        "Cardiovascular Support",
+        "Cognitive & Nervous System",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Whole-bone calcium & clean low-mercury nutrition",
+      "selectionTips": "Choose fresh, minimally processed Smelt (Whole Small Fish) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/smelt.webp",
+        "hero": "/fishes/images/smelt.webp"
+      },
+      "seo": {
+        "title": "Smelt (Whole Small Fish) - Nutrition, Health Score & Awareness",
+        "description": "Tiny silver whole-eaten fish delivering massive bioavailable calcium, zinc, vitamin B12, and zero meaningful mercury buildup.",
+        "keywords": "smelt"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/smelt.webp"
+    },
+    {
+      "id": "mahseer",
+      "name": "Golden Mahseer (River Carp)",
+      "slug": "mahseer",
+      "category": "Freshwater & River Fish",
+      "botanicalName": "Tor putitora",
+      "commonNames": [
+        "Golden Mahseer (River Carp)"
+      ],
+      "description": "Firm Himalayan freshwater river fish rich in easily digestible protein, potassium, phosphorus, and clean riverine lipids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 112,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 19.2,
+        "fat_g": 3.4,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 340
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Cardiovascular Support",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": [
+        "Choose sustainable hatchery-bred stock rather than endangered wild river catch."
+      ],
+      "servingSuggestions": "Clean freshwater high-protein steak fish",
+      "selectionTips": "Choose fresh, minimally processed Golden Mahseer (River Carp) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/mahseer.webp",
+        "hero": "/fishes/images/mahseer.webp"
+      },
+      "seo": {
+        "title": "Golden Mahseer (River Carp) - Nutrition, Health Score & Awareness",
+        "description": "Firm Himalayan freshwater river fish rich in easily digestible protein, potassium, phosphorus, and clean riverine lipids.",
+        "keywords": "mahseer, golden mahseer"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/mahseer.webp"
+    },
+    {
+      "id": "whiting",
+      "name": "Atlantic Whiting",
+      "slug": "whiting",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Merlangius merlangus",
+      "commonNames": [
+        "Atlantic Whiting"
+      ],
+      "description": "Tender low-fat white fish supplying 18.3g complete protein, vitamin B6, selenium, and ultra-low mercury.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 90,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18.3,
+        "fat_g": 1.3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 330
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Metabolic & Satiety Balance",
+        "Digestive Health"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Light easily digested white protein",
+      "selectionTips": "Choose fresh, minimally processed Atlantic Whiting without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/whiting.webp",
+        "hero": "/fishes/images/whiting.webp"
+      },
+      "seo": {
+        "title": "Atlantic Whiting - Nutrition, Health Score & Awareness",
+        "description": "Tender low-fat white fish supplying 18.3g complete protein, vitamin B6, selenium, and ultra-low mercury.",
+        "keywords": "whiting"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/whiting.webp"
+    },
+    {
+      "id": "king-mackerel",
+      "name": "King Mackerel (Large Kingfish)",
+      "slug": "king-mackerel",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Scomberomorus cavalla",
+      "commonNames": [
+        "King Mackerel (Large Kingfish)"
+      ],
+      "description": "Large pelagic predator fish flagged on FDA/EPA 'Choices to Avoid' lists due to severe methylmercury biomagnification.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 105,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 20.3,
+        "fat_g": 2,
+        "sugars_g": 0,
+        "vitaminC_mg": 1.6,
+        "potassium_mg": 446
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Very high methylmercury content (~0.73 ppm mean)—FDA/WHO warn pregnant women, breastfeeding mothers, and children to avoid completely.",
+        "Neurotoxic mercury risk outweighs omega-3 benefits compared to small Indian mackerel or sardines."
+      ],
+      "servingSuggestions": "Avoid in pregnancy/kids; swap for small Indian Mackerel or Sardines",
+      "selectionTips": "Avoid in pregnancy/kids; swap for small Indian Mackerel or Sardines",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/king-mackerel.webp",
+        "hero": "/fishes/images/king-mackerel.webp"
+      },
+      "seo": {
+        "title": "King Mackerel (Large Kingfish) - Nutrition, Health Score & Awareness",
+        "description": "Large pelagic predator fish flagged on FDA/EPA 'Choices to Avoid' lists due to severe methylmercury biomagnification.",
+        "keywords": "king mackerel, large kingfish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/king-mackerel.webp"
+    },
+    {
+      "id": "tilefish",
+      "name": "Golden Tilefish (Gulf of Mexico)",
+      "slug": "tilefish",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Lopholatilus chamaeleonticeps",
+      "commonNames": [
+        "Golden Tilefish (Gulf of Mexico)"
+      ],
+      "description": "Long-lived deep-water bottom feeder containing among the highest mercury concentrations of any commercial marine fish.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 96,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 17.5,
+        "fat_g": 2.3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 390
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Top-tier methylmercury contamination (~1.12 ppm in Gulf stocks)—explicitly listed under FDA 'Fish to Avoid'.",
+        "Chronic consumption risks peripheral neuropathy, memory impairment, and fetal neurodevelopmental harm."
+      ],
+      "servingSuggestions": "Avoid high-mercury tilefish; choose flounder, cod, or salmon",
+      "selectionTips": "Avoid high-mercury tilefish; choose flounder, cod, or salmon",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/tilefish.webp",
+        "hero": "/fishes/images/tilefish.webp"
+      },
+      "seo": {
+        "title": "Golden Tilefish (Gulf of Mexico) - Nutrition, Health Score & Awareness",
+        "description": "Long-lived deep-water bottom feeder containing among the highest mercury concentrations of any commercial marine fish.",
+        "keywords": "tilefish, golden tilefish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/tilefish.webp"
+    },
+    {
+      "id": "escolar",
+      "name": "Escolar (Oilfish / White Tuna)",
+      "slug": "escolar",
+      "category": "Pelagic & Marine Fish",
+      "botanicalName": "Lepidocybium flavobrunneum",
+      "commonNames": [
+        "Escolar (Oilfish / White Tuna)"
+      ],
+      "description": "Deep-sea fish sometimes mislabeled as 'white tuna' containing ~20% indigestible gempylotoxin wax esters that trigger severe GI distress.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 160,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 18,
+        "fat_g": 9.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 280
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Contains indigestible cetyl myristoleate wax esters (gempylotoxin) causing keriorrhea—urgent oily diarrhea and abdominal cramping within hours.",
+        "Banned or restricted from commercial sale in Japan and Italy; limit portion strictly under 100g if ever eaten."
+      ],
+      "servingSuggestions": "Avoid due to wax-ester GI distress; prefer true albacore or salmon",
+      "selectionTips": "Avoid due to wax-ester GI distress; prefer true albacore or salmon",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/escolar.webp",
+        "hero": "/fishes/images/escolar.webp"
+      },
+      "seo": {
+        "title": "Escolar (Oilfish / White Tuna) - Nutrition, Health Score & Awareness",
+        "description": "Deep-sea fish sometimes mislabeled as 'white tuna' containing ~20% indigestible gempylotoxin wax esters that trigger severe GI distress.",
+        "keywords": "escolar, oilfish, butterfish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/escolar.webp"
+    },
+    {
+      "id": "dried-anchovies",
+      "name": "Dried Anchovies (Whole Sun-Dried)",
+      "slug": "dried-anchovies",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Stolephorus indicus (Sun-Dried Small Anchovy)",
+      "commonNames": [
+        "Dried Anchovies (Whole Sun-Dried)"
+      ],
+      "description": "Tiny whole sun-dried anchovies packed with ~62g concentrated protein and bioavailable soft-bone calcium (~900mg/100g) with minimal mercury risk, balanced against moderate curing sodium.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 290,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 62,
+        "fat_g": 4.2,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 680
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Bone Mineral Density",
+        "Cardiovascular Support"
+      ],
+      "cautions": [
+        "High sodium (~1,200–1,800mg/100g) depending on salting—soak in warm water and rinse thoroughly before cooking.",
+        "Check sourcing hygiene: open sun-dried fish should be clean, dry, and free of chemical preservatives or sand grit."
+      ],
+      "servingSuggestions": "Bone-calcium & protein boost in small soaked portions — prefer unsalted dried or fresh anchovies",
+      "selectionTips": "High sodium (~1,200–1,800mg/100g) depending on salting—soak in warm water and rinse thoroughly before cooking.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-anchovies.webp",
+        "hero": "/fishes/images/dried-anchovies.webp"
+      },
+      "seo": {
+        "title": "Dried Anchovies (Whole Sun-Dried) - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Tiny whole sun-dried anchovies packed with ~62g concentrated protein and bioavailable soft-bone calcium (~900mg/100g) with minimal mercury risk, balanced against moderate curing sodium.",
+        "keywords": "dried anchovies, dry anchovy, dried nethili, small dried fish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-anchovies.webp"
+    },
+    {
+      "id": "dried-sardines",
+      "name": "Dried Sardines (Sun-Dried)",
+      "slug": "dried-sardines",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Sardinella longiceps (Sun-Dried Sardine)",
+      "commonNames": [
+        "Dried Sardines (Sun-Dried)"
+      ],
+      "description": "Sun-dried whole oil sardines supplying dense protein (~58g), vitamin B12, calcium, and marine lipids, though salting raises sodium load and sun-drying oxidizes delicate omega-3 fats.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 305,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 58,
+        "fat_g": 7.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 620
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Bone Mineral Density"
+      ],
+      "cautions": [
+        "High sodium from brine curing (~1,500–2,400mg/100g) requires thorough soaking and cautious intake in hypertension.",
+        "Air-drying oxidizes polyunsaturated marine omega-3s faster than eating fresh sardines."
+      ],
+      "servingSuggestions": "Occasional pantry coastal dish after salt soaking — fresh sardines preserve cleaner omega-3s",
+      "selectionTips": "High sodium from brine curing (~1,500–2,400mg/100g) requires thorough soaking and cautious intake in hypertension.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-sardines.webp",
+        "hero": "/fishes/images/dried-sardines.webp"
+      },
+      "seo": {
+        "title": "Dried Sardines (Sun-Dried) - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Sun-dried whole oil sardines supplying dense protein (~58g), vitamin B12, calcium, and marine lipids, though salting raises sodium load and sun-drying oxidizes delicate omega-3 fats.",
+        "keywords": "dried sardines, dry sardine, salted sardine"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-sardines.webp"
+    },
+    {
+      "id": "dried-bombay-duck",
+      "name": "Dried Bombay Duck (Sun-Dried)",
+      "slug": "dried-bombay-duck",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Harpadon nehereus (Sun-Dried Lizardfish)",
+      "commonNames": [
+        "Dried Bombay Duck (Sun-Dried)"
+      ],
+      "description": "Air-dried translucent coastal Bombay duck fillets containing ~61g lean protein and minimal fat when sun-cured unsalted, though commercial batches vary widely in added salt and drying hygiene.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 275,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 61,
+        "fat_g": 2.8,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 590
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": [
+        "Clean, trim heads/fins, and soak briefly to lower residual salt and surface dust before pan-roasting or cooking.",
+        "Strong-smelling lipid oxidation products mean sensitive stomachs should limit fried salted dried fish at night."
+      ],
+      "servingSuggestions": "Clean high-protein crisp roast when unsalted — choose hygienically rack-dried fish",
+      "selectionTips": "Clean, trim heads/fins, and soak briefly to lower residual salt and surface dust before pan-roasting or cooking.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-bombay-duck.webp",
+        "hero": "/fishes/images/dried-bombay-duck.webp"
+      },
+      "seo": {
+        "title": "Dried Bombay Duck (Sun-Dried) - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Air-dried translucent coastal Bombay duck fillets containing ~61g lean protein and minimal fat when sun-cured unsalted, though commercial batches vary widely in added salt and drying hygiene.",
+        "keywords": "dried bombay duck, dry bombay duck, bombil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-bombay-duck.webp"
+    },
+    {
+      "id": "dried-shrimp",
+      "name": "Dried Shrimp (Sun-Dried Prawns)",
+      "slug": "dried-shrimp",
+      "category": "Crustaceans",
+      "botanicalName": "Penaeus spp. (Boiled & Sun-Dried Shrimp)",
+      "commonNames": [
+        "Dried Shrimp (Sun-Dried Prawns)"
+      ],
+      "description": "Concentrated boiled and sun-dried whole prawns packed with 55g protein, zinc, and astaxanthin, but carrying heavy salt (~1,800–2,800mg sodium/100g) and high purine/cholesterol concentration.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 253,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 55,
+        "fat_g": 3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 510
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Immune Mineral Support"
+      ],
+      "cautions": [
+        "Very high sodium (~2,000+ mg/100g) and concentrated purines—limit strictly with hypertension, kidney disease, or gout.",
+        "Major crustacean shellfish allergen; concentrated dietary cholesterol (~550mg/100g dry)."
+      ],
+      "servingSuggestions": "Small 1-tablespoon seasoning garnish after warm-water rinsing",
+      "selectionTips": "Very high sodium (~2,000+ mg/100g) and concentrated purines—limit strictly with hypertension, kidney disease, or gout.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-shrimp.webp",
+        "hero": "/fishes/images/dried-shrimp.webp"
+      },
+      "seo": {
+        "title": "Dried Shrimp (Sun-Dried Prawns) - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Concentrated boiled and sun-dried whole prawns packed with 55g protein, zinc, and astaxanthin, but carrying heavy salt (~1,800–2,800mg sodium/100g) and high purine/cholesterol concentration.",
+        "keywords": "dried shrimp, dried prawns, dry prawns"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-shrimp.webp"
+    },
+    {
+      "id": "dried-ribbonfish",
+      "name": "Salted Dried Ribbonfish",
+      "slug": "dried-ribbonfish",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Trichiurus lepturus (Salt-Cured Cutlassfish)",
+      "commonNames": [
+        "Salted Dried Ribbonfish"
+      ],
+      "description": "Sun-dried silver scabbard/ribbonfish strips cured heavily with coarse sea salt. Supplies concentrated protein (~56g) yet packs extreme sodium (3,000–5,000mg/100g) and preserved-fish curing by-products.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 285,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 56,
+        "fat_g": 5.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 480
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Heavy brine salting yields excessive sodium (~3,000–5,000mg/100g), spiking blood pressure and renal workload.",
+        "Frequent intake of heavily salt-cured preserved fish is flagged by WHO/WCRF as a risk factor for gastric mucosal irritation and stomach cancer.",
+        "Always soak for 30+ minutes with multiple water changes and prefer fresh ribbonfish or sardines."
+      ],
+      "servingSuggestions": "Limit strictly and soak thoroughly — switch to fresh Ribbonfish or Sardines",
+      "selectionTips": "Heavy brine salting yields excessive sodium (~3,000–5,000mg/100g), spiking blood pressure and renal workload.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-ribbonfish.webp",
+        "hero": "/fishes/images/dried-ribbonfish.webp"
+      },
+      "seo": {
+        "title": "Salted Dried Ribbonfish - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Sun-dried silver scabbard/ribbonfish strips cured heavily with coarse sea salt. Supplies concentrated protein (~56g) yet packs extreme sodium (3,000–5,000mg/100g) and preserved-fish curing by-products.",
+        "keywords": "dried ribbonfish, salted ribbonfish, dried scabbardfish, dried cutlassfish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-ribbonfish.webp"
+    },
+    {
+      "id": "dried-seer-fish",
+      "name": "Salted Dried Seer Fish (King Mackerel Cure)",
+      "slug": "dried-seer-fish",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Scomberomorus commerson (Heavy Salt-Cured Seer Fish)",
+      "commonNames": [
+        "Salted Dried Seer Fish (King Mackerel Cure)"
+      ],
+      "description": "Thick salted cured steaks of narrow-barred Spanish mackerel (Seer Fish). Combines heavy curing salt (~4,000+ mg sodium), preserved-fish nitrosamine concerns, and predator mercury concentration.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 295,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 54,
+        "fat_g": 8,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 520
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Combines two high-risk factors: heavy salt-curing (~4,000+ mg sodium/100g + gastric nitrosamine risk per WHO/IARC) and predator methylmercury bioaccumulation.",
+        "Unsuitable for hypertension, kidney conditions, heart failure, pregnancy, or young children.",
+        "Replacing salted dried steaks with fresh small pelagic fish (sardines, anchovies, Indian mackerel) eliminates curing salt and slashes mercury exposure."
+      ],
+      "servingSuggestions": "Avoid regular intake — swap for fresh Sardines or fresh Indian Mackerel",
+      "selectionTips": "Combines two high-risk factors: heavy salt-curing (~4,000+ mg sodium/100g + gastric nitrosamine risk per WHO/IARC) and predator methylmercury bioaccumulation.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-seer-fish.webp",
+        "hero": "/fishes/images/dried-seer-fish.webp"
+      },
+      "seo": {
+        "title": "Salted Dried Seer Fish (King Mackerel Cure) - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Thick salted cured steaks of narrow-barred Spanish mackerel (Seer Fish). Combines heavy curing salt (~4,000+ mg sodium), preserved-fish nitrosamine concerns, and predator mercury concentration.",
+        "keywords": "dried seer fish, salted seer fish, dried king fish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-seer-fish.webp"
+    },
+    {
+      "id": "dried-mackerel",
+      "name": "Salted Dried Mackerel",
+      "slug": "dried-mackerel",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Rastrelliger kanagurta (Salt-Cured Indian Mackerel)",
+      "commonNames": [
+        "Salted Dried Mackerel"
+      ],
+      "description": "Split and salt-cured dried Indian mackerel fillets. While preserving protein (~52g), dense brine curing introduces extreme sodium and histamine/lipid-oxidation risk during warm sun-drying.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 310,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 52,
+        "fat_g": 10.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 540
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Extreme sodium content (~3,500–5,000mg/100g) stresses blood pressure and cardiovascular fluid balance.",
+        "Fatty mackerel lipids oxidize rapidly during prolonged sun-drying and improper storage can elevate histamine levels.",
+        "Heavily salted preserved fish raises stomach cancer risk when eaten habitually (WCRF/AICR guidance)."
+      ],
+      "servingSuggestions": "Limit strictly; rinse well — choose fresh Indian Mackerel instead",
+      "selectionTips": "Extreme sodium content (~3,500–5,000mg/100g) stresses blood pressure and cardiovascular fluid balance.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-mackerel.webp",
+        "hero": "/fishes/images/dried-mackerel.webp"
+      },
+      "seo": {
+        "title": "Salted Dried Mackerel - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Split and salt-cured dried Indian mackerel fillets. While preserving protein (~52g), dense brine curing introduces extreme sodium and histamine/lipid-oxidation risk during warm sun-drying.",
+        "keywords": "dried mackerel, salted mackerel"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-mackerel.webp"
+    },
+    {
+      "id": "dried-shark",
+      "name": "Salted Dried Shark",
+      "slug": "dried-shark",
+      "category": "Coastal & Regional Fish",
+      "botanicalName": "Scoliodon / Carcharhinus spp. (Salt-Cured Shark)",
+      "commonNames": [
+        "Salted Dried Shark"
+      ],
+      "description": "Heavily salted sun-dried shark fillets. Concentrates three hazards simultaneously: apex-predator methylmercury & arsenic per dry gram, urea/ammonia residues, and extreme salt-curing sodium.",
+      "nutrition": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 270,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 60,
+        "fat_g": 2.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 450
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Dehydration concentrates neurotoxic methylmercury and inorganic arsenic by 3–4x per 100g dry weight compared to wet flesh.",
+        "Heavy coarse-salt curing (~4,000+ mg sodium/100g) adds hypertensive and gastric mucosal nitrosamine risk.",
+        "Cartilaginous muscle urea breaks down into irritating ammonia during drying—strictly avoid in pregnancy, lactation, children, hypertension, and kidney disease."
+      ],
+      "servingSuggestions": "Avoid — replace with clean fresh Sardine, Anchovy, or Mackerel",
+      "selectionTips": "Dehydration concentrates neurotoxic methylmercury and inorganic arsenic by 3–4x per 100g dry weight compared to wet flesh.",
+      "storageTips": "Keep sealed in a dry airtight container away from humidity.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/fishes/images/dried-shark.webp",
+        "hero": "/fishes/images/dried-shark.webp"
+      },
+      "seo": {
+        "title": "Salted Dried Shark - Nutrition, Sodium/Processing Risks & Better Swaps",
+        "description": "Heavily salted sun-dried shark fillets. Concentrates three hazards simultaneously: apex-predator methylmercury & arsenic per dry gram, urea/ammonia residues, and extreme salt-curing sodium.",
+        "keywords": "dried shark, salted shark, dry shark fish"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/fishes/images/dried-shark.webp"
     }
   ]
 }

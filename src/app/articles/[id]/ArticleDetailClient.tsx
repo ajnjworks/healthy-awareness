@@ -15,7 +15,6 @@ import {
   Clock,
   Calendar,
   Eye,
-  Bookmark,
   CheckCircle2,
   ShieldCheck,
   Mail,
@@ -40,7 +39,6 @@ export default function ArticleDetailClient() {
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Articles');
-  const [isSaved, setIsSaved] = useState(false);
   const [copied, setCopied] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [email, setEmail] = useState('');
@@ -245,18 +243,6 @@ export default function ArticleDetailClient() {
               {copied && <span className="text-[11px] font-bold text-emerald-600 animate-fade-in">Copied to clipboard!</span>}
             </div>
           </div>
-
-          <button
-            onClick={() => setIsSaved(!isSaved)}
-            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer border ${
-              isSaved
-                ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
-                : 'bg-slate-50 dark:bg-slate-800 border-slate-200/80 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100'
-            }`}
-          >
-            <Bookmark className={`w-3.5 h-3.5 ${isSaved ? 'fill-white' : ''}`} />
-            <span>{isSaved ? 'Saved to Favorites' : 'Save for later'}</span>
-          </button>
         </div>
 
         {/* CONTENT GRID */}

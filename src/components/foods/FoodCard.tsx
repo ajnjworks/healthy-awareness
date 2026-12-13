@@ -1,10 +1,12 @@
 'use client';
 
-import React, { useState } from 'react';
-import { Heart, Droplets, Sun, Sparkles, Leaf, Zap, Milk, Wheat, HeartPulse } from 'lucide-react';
+import React from 'react';
+import { Droplets, Sun, Sparkles, Leaf, Zap, Milk, Wheat, HeartPulse } from 'lucide-react';
 import { usePathname, useRouter } from 'next/navigation';
 import { FruitProduct } from '../../data/fruitsData';
 import { getFoodUrl } from '../../utils/foodUrl';
+import { saveScrollPositionForPath } from '../../utils/useInfiniteScroll';
+import { HealthRatingBadge } from '../ui/StarRating';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const withBasePath = (src: string) =>
@@ -22,7 +24,6 @@ interface FoodCardProps {
 export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode = 'grid', categoryContext }) => {
   const router = useRouter();
   const pathname = usePathname();
-  const [isFavorite, setIsFavorite] = useState(false);
 
   // If user is on a category page e.g. /healthy-foods/groceries or /healthy-foods/spices,
   // preserve that category in the detail page URL!
@@ -35,6 +36,7 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
   const currentCategory = categoryContext || detectedCategory || item.category;
 
   const handleCardClick = () => {
+    saveScrollPositionForPath(pathname);
     if (onSelectItem) {
       onSelectItem(item.id);
     } else {
@@ -85,7 +87,7 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
             handleCardClick();
           }
         }}
-        className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+        className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 hover:z-30 focus-within:z-30 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
           isDangerScore
             ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
             : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
@@ -111,8 +113,11 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
               <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-2 leading-snug">
                 {item.name}
               </h3>
-              <span
-                className={`px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-extrabold shrink-0 ${
+              <HealthRatingBadge
+                score={numericScore}
+                tooltipAlign="left"
+                wrapperClassName="shrink-0"
+                pillClassName={`px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-extrabold ${
                   isDangerScore
                     ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300'
                     : isModerateScore
@@ -121,7 +126,7 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
                 }`}
               >
                 {numericScore.toFixed(1)} {isDangerScore ? 'Limit / Avoid' : 'Rating'}
-              </span>
+              </HealthRatingBadge>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed line-clamp-1 sm:line-clamp-2">
               {item.subtitle}
@@ -144,25 +149,6 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
             </div>
           </div>
         </div>
-
-        {/* Favorite Heart Button */}
-        <button
-          type="button"
-          onClick={(e) => {
-            e.stopPropagation();
-            setIsFavorite(!isFavorite);
-          }}
-          aria-label={isFavorite ? `Remove ${item.name} from favorites` : `Add ${item.name} to favorites`}
-          aria-pressed={isFavorite}
-          className="p-2 sm:p-2.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:scale-110 transition-transform cursor-pointer shrink-0 self-end sm:self-center"
-        >
-          <Heart
-            aria-hidden="true"
-            className={`w-4 h-4 transition-colors ${
-              isFavorite ? 'fill-rose-500 text-rose-500' : 'text-slate-500'
-            }`}
-          />
-        </button>
       </div>
     );
   }
@@ -179,53 +165,40 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
           handleCardClick();
         }
       }}
-      className={`group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+      className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 hover:z-30 focus-within:z-30 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
         isDangerScore
           ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
           : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
       }`}
     >
       {/* Top Image Container - Responsive Aspect Ratio */}
-      <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-2.5 sm:p-3 shrink-0 flex items-center justify-center">
-        <img
-          src={withBasePath(item.image)}
-          alt={item.name}
-          loading="lazy"
-          decoding="async"
-          onError={(e) => {
-            (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
-          }}
-          className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-105 transition-transform duration-500 relative z-10"
-        />
-
-        {/* Favorite Button */}
-        <button
-          onClick={(e) => {
-            e.stopPropagation();
-            setIsFavorite(!isFavorite);
-          }}
-          aria-label="Toggle favorite"
-          className="absolute top-2.5 left-2.5 w-8 h-8 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md flex items-center justify-center text-slate-600 dark:text-slate-300 hover:scale-110 transition-transform shadow-xs cursor-pointer z-20"
-        >
-          <Heart
-            className={`w-4 h-4 transition-colors ${
-              isFavorite ? 'fill-rose-500 text-rose-500' : 'text-slate-500'
-            }`}
+      <div className="relative aspect-square w-full rounded-2xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-2.5 sm:p-3 shrink-0 flex items-center justify-center">
+        <div className="w-full h-full rounded-xl overflow-hidden flex items-center justify-center">
+          <img
+            src={withBasePath(item.image)}
+            alt={item.name}
+            loading="lazy"
+            decoding="async"
+            onError={(e) => {
+              (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
+            }}
+            className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-105 transition-transform duration-500 relative z-10"
           />
-        </button>
+        </div>
 
-        {/* Rating Score Badge */}
-        <div
-          className={`absolute top-2.5 right-2.5 px-2.5 py-1 rounded-xl text-white font-extrabold text-xs shadow-xs flex items-center gap-1 z-20 ${
+        {/* Rating Score Badge with Hover Legend */}
+        <HealthRatingBadge
+          score={numericScore}
+          tooltipAlign="right"
+          wrapperClassName="absolute top-2.5 right-2.5 z-30"
+          pillClassName={`px-2.5 py-1 rounded-xl text-white font-extrabold text-xs ${
             isDangerScore
               ? 'bg-rose-600'
               : isModerateScore
               ? 'bg-amber-600'
               : 'bg-emerald-600'
           }`}
-        >
-          <span>{numericScore.toFixed(1)}</span>
-        </div>
+        />
       </div>
 
       {/* Content Details - Fixed Text Height for Horizontal Title Alignment */}

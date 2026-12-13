@@ -1910,7 +1910,7 @@
     },
     {
       "id": "country-chicken",
-      "name": "Country Chicken (Nattu Kozhi)",
+      "name": "Country Chicken (Free-Range Native Chicken)",
       "slug": "country-chicken",
       "category": "Meat & Poultry",
       "botanicalName": "Gallus gallus domesticus (Indigenous)",
@@ -1919,7 +1919,7 @@
         "Desi Murgh",
         "Free-Range Heritage Fowl"
       ],
-      "description": "Country Chicken (Nattu Kozhi / Desi Murgh) is naturally raised outdoors on open countryside pastures. Its dense, active musculature yields a deeply savory flavor and superior gelatinous bone broth traditionally brewed with black pepper to relieve colds, coughs, and joint stiffness.",
+      "description": "Country Chicken (Free-Range Native Chicken / Desi Murgh) is naturally raised outdoors on open countryside pastures. Its dense, active musculature yields a deeply savory flavor and superior gelatinous bone broth traditionally brewed with black pepper to relieve colds, coughs, and joint stiffness.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 145,
@@ -1936,8 +1936,8 @@
         "hero": "/meats/images/country-chicken.webp"
       },
       "seo": {
-        "title": "Country Chicken (Nattu Kozhi) Nutrition, Benefits & Health Information",
-        "description": "Comprehensive health benefits, bioavailable heme iron, protein profile and culinary guide for Country Chicken (Nattu Kozhi).",
+        "title": "Country Chicken (Free-Range Native Chicken) Nutrition, Benefits & Health Information",
+        "description": "Comprehensive health benefits, bioavailable heme iron, protein profile and culinary guide for Country Chicken (Free-Range Native Chicken).",
         "keywords": null
       },
       "sources": [
@@ -2754,6 +2754,332 @@
       ],
       "published": true,
       "image": "/meats/images/cornish-hen.webp"
+    },
+    {
+      "id": "ostrich-meat",
+      "name": "Ostrich Meat (Lean Red)",
+      "slug": "ostrich-meat",
+      "category": "Game & Specialty Meat",
+      "botanicalName": "Struthio camelus",
+      "commonNames": [
+        "Ostrich Meat (Lean Red)"
+      ],
+      "description": "Dark iron-rich poultry that rivals beef flavor with less than a third of the fat (3g fat, 22g protein) and abundant B12.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 123,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 22,
+        "fat_g": 3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 318
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Sustained Cellular Energy",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Ultra-lean iron-dense red-meat alternative",
+      "selectionTips": "Choose fresh, minimally processed Ostrich Meat (Lean Red) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/ostrich-meat.webp",
+        "hero": "/meats/images/ostrich-meat.webp"
+      },
+      "seo": {
+        "title": "Ostrich Meat (Lean Red) - Nutrition, Health Score & Awareness",
+        "description": "Dark iron-rich poultry that rivals beef flavor with less than a third of the fat (3g fat, 22g protein) and abundant B12.",
+        "keywords": "ostrich, ostrich meat"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/ostrich-meat.webp"
+    },
+    {
+      "id": "elk-meat",
+      "name": "Elk Meat (Wild Venison)",
+      "slug": "elk-meat",
+      "category": "Game & Specialty Meat",
+      "botanicalName": "Cervus canadensis",
+      "commonNames": [
+        "Elk Meat (Wild Venison)"
+      ],
+      "description": "Pasture-foraged lean game meat delivering 22.9g complete protein, zinc, iron, and conjugated fats with only 1.5g fat.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 111,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 22.9,
+        "fat_g": 1.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 326
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Sustained Cellular Energy",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Ultra-lean wild grass-fed protein & iron",
+      "selectionTips": "Choose fresh, minimally processed Elk Meat (Wild Venison) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/elk-meat.webp",
+        "hero": "/meats/images/elk-meat.webp"
+      },
+      "seo": {
+        "title": "Elk Meat (Wild Venison) - Nutrition, Health Score & Awareness",
+        "description": "Pasture-foraged lean game meat delivering 22.9g complete protein, zinc, iron, and conjugated fats with only 1.5g fat.",
+        "keywords": "elk meat, elk venison"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/elk-meat.webp"
+    },
+    {
+      "id": "goat-liver",
+      "name": "Goat Liver",
+      "slug": "goat-liver",
+      "category": "Organ Meats & Cuts",
+      "botanicalName": "Capra hircus (Hepar)",
+      "commonNames": [
+        "Goat Liver"
+      ],
+      "description": "Concentrated traditional organ meat dense in bioavailable heme iron, folate, vitamin B12, copper, and preformed retinol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 135,
+        "carbohydrates_g": 2.5,
+        "fiber_g": 0,
+        "protein_g": 20.4,
+        "fat_g": 4.4,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 24,
+        "potassium_mg": 320
+      },
+      "healthBenefits": [
+        "Sustained Cellular Energy",
+        "Muscle Tissue & Amino Acids",
+        "Vision & Cellular Defense"
+      ],
+      "cautions": [
+        "Extremely high preformed vitamin A and cholesterol—limit to small weekly portions (50–100g) and avoid excessive intake in early pregnancy."
+      ],
+      "servingSuggestions": "Occasional potent iron & B12 nutrient booster",
+      "selectionTips": "Choose fresh, minimally processed Goat Liver without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/goat-liver.webp",
+        "hero": "/meats/images/goat-liver.webp"
+      },
+      "seo": {
+        "title": "Goat Liver - Nutrition, Health Score & Awareness",
+        "description": "Concentrated traditional organ meat dense in bioavailable heme iron, folate, vitamin B12, copper, and preformed retinol.",
+        "keywords": "goat liver, mutton liver"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/goat-liver.webp"
+    },
+    {
+      "id": "goat-kidney",
+      "name": "Goat Kidney",
+      "slug": "goat-kidney",
+      "category": "Organ Meats & Cuts",
+      "botanicalName": "Capra hircus (Ren)",
+      "commonNames": [
+        "Goat Kidney"
+      ],
+      "description": "Lean organ cut exceptionally rich in antioxidant selenium, vitamin B12, riboflavin, and bioavailable heme iron.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 97,
+        "carbohydrates_g": 0.5,
+        "fiber_g": 0,
+        "protein_g": 16.8,
+        "fat_g": 2.8,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 12,
+        "potassium_mg": 260
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Sustained Cellular Energy",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": [
+        "High purine content—limit strictly if prone to gout or high uric acid; clean and cook thoroughly."
+      ],
+      "servingSuggestions": "Occasional selenium & B12 support",
+      "selectionTips": "Choose fresh, minimally processed Goat Kidney without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/goat-kidney.webp",
+        "hero": "/meats/images/goat-kidney.webp"
+      },
+      "seo": {
+        "title": "Goat Kidney - Nutrition, Health Score & Awareness",
+        "description": "Lean organ cut exceptionally rich in antioxidant selenium, vitamin B12, riboflavin, and bioavailable heme iron.",
+        "keywords": "goat kidney"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/goat-kidney.webp"
+    },
+    {
+      "id": "chicken-bone-broth",
+      "name": "Chicken Bone Broth (Simmered)",
+      "slug": "chicken-bone-broth",
+      "category": "Poultry & Fowl",
+      "botanicalName": "Gallus gallus (Slow-Simmered Stock)",
+      "commonNames": [
+        "Chicken Bone Broth (Simmered)"
+      ],
+      "description": "Slow-simmered whole poultry bone stock supplying natural Type II collagen peptides, glycine, proline, and gentle gut-soothing amino acids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 36,
+        "carbohydrates_g": 0.4,
+        "fiber_g": 0,
+        "protein_g": 7.8,
+        "fat_g": 0.5,
+        "sugars_g": 0.4,
+        "vitaminC_mg": 0,
+        "potassium_mg": 180
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Radiant Skin & Collagen",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": [
+        "Choose homemade unsalted broth rather than sodium-heavy commercial stock cubes."
+      ],
+      "servingSuggestions": "Gut barrier soothing & joint collagen hydration",
+      "selectionTips": "Choose fresh, minimally processed Chicken Bone Broth (Simmered) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/chicken-bone-broth.webp",
+        "hero": "/meats/images/chicken-bone-broth.webp"
+      },
+      "seo": {
+        "title": "Chicken Bone Broth (Simmered) - Nutrition, Health Score & Awareness",
+        "description": "Slow-simmered whole poultry bone stock supplying natural Type II collagen peptides, glycine, proline, and gentle gut-soothing amino acids.",
+        "keywords": "chicken bone broth, bone broth"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/chicken-bone-broth.webp"
+    },
+    {
+      "id": "pork-lard",
+      "name": "Pork Lard (Rendered Fat)",
+      "slug": "pork-lard",
+      "category": "Pork Cuts",
+      "botanicalName": "Sus domesticus (Adipose)",
+      "commonNames": [
+        "Pork Lard (Rendered Fat)"
+      ],
+      "description": "100% rendered animal adipose fat high in calories (902 kcal) and saturated fatty acids (~39g/100g); excess intake elevates LDL cholesterol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 902,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Contains ~39g saturated fat and 95mg dietary cholesterol per 100g, elevating LDL if consumed regularly.",
+        "Commercial hydrogenated lard blocks often add BHT/BHA synthetic preservatives and trans fats."
+      ],
+      "servingSuggestions": "Limit strictly; prefer olive oil, avocado oil, or cold-pressed oils",
+      "selectionTips": "Limit strictly; prefer olive oil, avocado oil, or cold-pressed oils",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/pork-lard.webp",
+        "hero": "/meats/images/pork-lard.webp"
+      },
+      "seo": {
+        "title": "Pork Lard (Rendered Fat) - Nutrition, Health Score & Awareness",
+        "description": "100% rendered animal adipose fat high in calories (902 kcal) and saturated fatty acids (~39g/100g); excess intake elevates LDL cholesterol.",
+        "keywords": "pork lard, lard"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/pork-lard.webp"
+    },
+    {
+      "id": "beef-tallow",
+      "name": "Beef Tallow (Rendered Suet Fat)",
+      "slug": "beef-tallow",
+      "category": "Red Meat & Beef",
+      "botanicalName": "Bos taurus (Rendered Suet)",
+      "commonNames": [
+        "Beef Tallow (Rendered Suet Fat)"
+      ],
+      "description": "Rendered cattle fat containing ~50% saturated palmitic and stearic fats plus cholesterol; heavy deep-frying intake adds excess vascular lipid load.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 902,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Very dense saturated fat (~50g/100g) + 109mg cholesterol per 100g—excess use raises ApoB and LDL cholesterol in sensitive individuals.",
+        "884–902 kcal per 100g promotes surplus caloric density in fried foods."
+      ],
+      "servingSuggestions": "Use sparingly or replace with plant monounsaturated oils",
+      "selectionTips": "Use sparingly or replace with plant monounsaturated oils",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/meats/images/beef-tallow.webp",
+        "hero": "/meats/images/beef-tallow.webp"
+      },
+      "seo": {
+        "title": "Beef Tallow (Rendered Suet Fat) - Nutrition, Health Score & Awareness",
+        "description": "Rendered cattle fat containing ~50% saturated palmitic and stearic fats plus cholesterol; heavy deep-frying intake adds excess vascular lipid load.",
+        "keywords": "beef tallow, tallow"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/meats/images/beef-tallow.webp"
     }
   ]
 }

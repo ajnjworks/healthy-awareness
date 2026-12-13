@@ -1196,6 +1196,321 @@
       ],
       "calories_kcal": 371,
       "calories": 371
+    },
+    {
+      "id": "dry-green-peas",
+      "name": "Dried Green Peas",
+      "subtitle": "Whole dried green field peas rich in 24.5g plant protein, folate & 16.6g prebiotic resistant fiber.",
+      "category": "Hearty Kidney Beans & Peas",
+      "score": 9.1,
+      "image": "/pulses/images/dry-green-peas.webp",
+      "badge": "Prebiotic Protein Pulse",
+      "badgeType": "popular",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "satiety"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "341 kcal"
+        },
+        {
+          "label": "Protein",
+          "value": "24.5g"
+        },
+        {
+          "label": "Fiber",
+          "value": "16.6g"
+        },
+        {
+          "label": "Potassium",
+          "value": "981mg"
+        }
+      ],
+      "tags": [
+        "Pulses, Dals & Legumes",
+        "Hearty Kidney Beans & Peas",
+        "Dried Green Pea",
+        "Dry Green Peas"
+      ],
+      "calories_kcal": 341,
+      "calories": 341
+    },
+    {
+      "id": "great-northern-beans",
+      "name": "Great Northern Beans",
+      "score": 9.4,
+      "subtitle": "Mild delicate white beans supplying 21.9g protein, 20.2g fiber, and 1,387mg potassium per 100g dry weight.",
+      "category": "Global & Mediterranean Beans",
+      "botanicalName": "Phaseolus vulgaris",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "High-Potassium Bean",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 339 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 21.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 20.2g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/pulses/images/great-northern-beans.webp",
+      "benefits": [
+        "heart",
+        "muscle",
+        "digestion"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 339,
+        "carbohydrates_g": 62.4,
+        "fiber_g": 20.2,
+        "protein_g": 21.9,
+        "fat_g": 1.1,
+        "sugars_g": 42.2,
+        "vitaminC_mg": 5,
+        "potassium_mg": 1387
+      },
+      "calories_kcal": 339,
+      "calories": 339
+    },
+    {
+      "id": "bambara-groundnut",
+      "name": "Bambara Groundnut",
+      "score": 9.3,
+      "subtitle": "Ancient drought-hardy African-tropical subterranean bean rich in lysine protein, iron, potassium, and balanced slow carbs.",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "botanicalName": "Vigna subterranea",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Resilient Complete Legume",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 367 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 18.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 5.2g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/pulses/images/bambara-groundnut.webp",
+      "benefits": [
+        "energy",
+        "muscle",
+        "digestion"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 367,
+        "carbohydrates_g": 63,
+        "fiber_g": 5.2,
+        "protein_g": 18.8,
+        "fat_g": 6.2,
+        "sugars_g": 57.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 1140
+      },
+      "calories_kcal": 367,
+      "calories": 367
+    },
+    {
+      "id": "red-split-lentils",
+      "name": "Red Split Lentils",
+      "score": 9.5,
+      "subtitle": "Creamy quick-cooking split pink-orange lentils packed with 24.6g plant protein, iron, folate, and soothing soluble fiber.",
+      "category": "Traditional Split Dals & Lentils",
+      "botanicalName": "Lens culinaris",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Quick-Cook Folate Dal",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 358 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 24.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 10.8g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/pulses/images/red-split-lentils.webp",
+      "benefits": [
+        "muscle",
+        "digestion",
+        "heart",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 358,
+        "carbohydrates_g": 63.1,
+        "fiber_g": 10.8,
+        "protein_g": 24.6,
+        "fat_g": 1.1,
+        "sugars_g": 52.3,
+        "vitaminC_mg": 4.5,
+        "potassium_mg": 677
+      },
+      "calories_kcal": 358,
+      "calories": 358
+    },
+    {
+      "id": "yellow-split-peas",
+      "name": "Yellow Split Peas",
+      "score": 9.4,
+      "subtitle": "Hearty golden split field peas packing over 25g dietary fiber and 24.6g protein per 100g with ultra-low glycemic index.",
+      "category": "Hearty Kidney Beans & Peas",
+      "botanicalName": "Pisum sativum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "25g Fiber & Folate",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 341 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 24.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 25.5g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/pulses/images/yellow-split-peas.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 341,
+        "carbohydrates_g": 60.4,
+        "fiber_g": 25.5,
+        "protein_g": 24.6,
+        "fat_g": 1.2,
+        "sugars_g": 34.9,
+        "vitaminC_mg": 1.8,
+        "potassium_mg": 981
+      },
+      "calories_kcal": 341,
+      "calories": 341
+    },
+    {
+      "id": "green-split-peas",
+      "name": "Green Split Peas",
+      "score": 9.5,
+      "subtitle": "Vibrant green split peas providing 25.5g prebiotic fiber, chlorophyll-rich lutein, plant protein, and potassium.",
+      "category": "Hearty Kidney Beans & Peas",
+      "botanicalName": "Pisum sativum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Chlorophyll & Fiber",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 341 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 24.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 25.5g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/pulses/images/green-split-peas.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "weight",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 341,
+        "carbohydrates_g": 60.4,
+        "fiber_g": 25.5,
+        "protein_g": 24.6,
+        "fat_g": 1.2,
+        "sugars_g": 34.9,
+        "vitaminC_mg": 1.8,
+        "potassium_mg": 981
+      },
+      "calories_kcal": 341,
+      "calories": 341
+    },
+    {
+      "id": "whole-mung-beans",
+      "name": "Whole Green Mung Beans",
+      "score": 9.7,
+      "subtitle": "Whole unsplit mung beans renowned across Asia for gentle digestibility, 23.9g protein, vitexin antioxidants, and effortless sprouting.",
+      "category": "Whole Grams & Sprouting Super-Pulses",
+      "botanicalName": "Vigna radiata",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Tridoshic Detox Pulse",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 347 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 23.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 16.3g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/pulses/images/whole-mung-beans.webp",
+      "benefits": [
+        "digestion",
+        "muscle",
+        "heart",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 347,
+        "carbohydrates_g": 62.6,
+        "fiber_g": 16.3,
+        "protein_g": 23.9,
+        "fat_g": 1.2,
+        "sugars_g": 46.3,
+        "vitaminC_mg": 4.8,
+        "potassium_mg": 1246
+      },
+      "calories_kcal": 347,
+      "calories": 347
     }
   ]
 }

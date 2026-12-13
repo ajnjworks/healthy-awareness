@@ -11,7 +11,7 @@ export interface CategoryMeta {
 export const CATEGORY_META: Record<string, CategoryMeta> = {
   fruits: { slug: 'fruits', name: 'Fruits', count: 126 },
   vegetables: { slug: 'vegetables', name: 'Vegetables', count: 98 },
-  greens: { slug: 'greens', name: 'Greens & Keeraigal', count: 35 },
+  greens: { slug: 'greens', name: 'Spinach & Leafy Greens', count: 35 },
   'nuts-seeds': { slug: 'nuts-seeds', name: 'Nuts & Seeds', count: 65 },
   seeds: { slug: 'seeds', name: 'Seeds', count: 50 },
   'grains-cereals': { slug: 'grains-cereals', name: 'Grains & Cereals', count: 89 },
@@ -263,6 +263,8 @@ export function getShowcaseFood(foodId?: string): FoodItem {
   const safeBestTime =
     rawItem.bestTime && typeof rawItem.bestTime === 'object'
       ? rawItem.bestTime
+      : typeof rawItem.bestTime === 'string' && rawItem.bestTime.trim().length > 0
+      ? { afternoon: rawItem.bestTime.trim() }
       : ALMONDS_DATA.bestTime;
 
   return {

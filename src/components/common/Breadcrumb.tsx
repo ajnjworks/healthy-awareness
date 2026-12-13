@@ -1,6 +1,9 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
+import { markScrollRestore } from '../../utils/useInfiniteScroll';
 
 export interface BreadcrumbItem {
   label: string;
@@ -33,7 +36,17 @@ export const Breadcrumb: React.FC<BreadcrumbProps> = ({ items }) => {
                   {item.label}
                 </span>
               ) : (
-                <Link href={item.path} className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors truncate">
+                <Link
+                  href={item.path}
+                  scroll={false}
+                  onClick={() => {
+                    const hasSaved = markScrollRestore(item.path);
+                    if (!hasSaved && typeof window !== 'undefined') {
+                      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+                    }
+                  }}
+                  className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors truncate"
+                >
                   {item.label}
                 </Link>
               )}

@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "foods": "Healthy Foods",
+    "discover": "Discover",
     "articles": "Articles",
     "healthyTips": "Healthy Tips",
     "recipes": "Healthy Recipes",
@@ -30,7 +31,10 @@
   "bestTime": {
     "title": "Best Time to Eat",
     "morning": "Morning",
-    "evening": "Evening"
+    "afternoon": "Afternoon / Lunch",
+    "evening": "Evening / Dinner",
+    "night": "Night / Bedtime",
+    "avoid": "When to Avoid"
   },
   "healthScore": {
     "title": "Health Score",
@@ -78,7 +82,7 @@
   },
   "footer": {
     "brandDescription": "Empowering your wellness journey with science-backed nutrition insights, food comparisons, and dietary guidance for a healthier life.",
-    "explore": "Explore",
+    "explore": "Discover",
     "categories": "Categories",
     "stayUpdated": "Stay Updated",
     "newsletterSubtitle": "Subscribe to get weekly nutrition tips and trending healthy food insights.",

@@ -1,22 +1,47 @@
 'use client';
 
-import React, { useState } from 'react';
-import Image from 'next/image';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { FoodSearchBar } from './FoodSearchBar';
 
 import heroSlidesRaw from '../../data/heroData.json';
+
+interface HeroSlide {
+  id: string;
+  categoryLabel?: string;
+  categoryHref?: string;
+  titlePart1: string;
+  titlePart2: string;
+  titleHighlight: string;
+  subtitle: string;
+  image: string;
+  alt: string;
+}
 
 interface HeroSectionProps {
   onSearch: (query: string) => void;
   activeQuery: string;
 }
 
+const AUTO_ADVANCE_MS = 5000;
+
 export const HeroSection: React.FC<HeroSectionProps> = ({ onSearch, activeQuery }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const heroSlides = heroSlidesRaw;
+  const [isPaused, setIsPaused] = useState(false);
+  const heroSlides = heroSlidesRaw as HeroSlide[];
 
-  const slide = heroSlides[currentSlide];
+  useEffect(() => {
+    if (heroSlides.length <= 1 || isPaused || activeQuery.trim().length > 0) {
+      return;
+    }
+
+    const timer = window.setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
+    }, AUTO_ADVANCE_MS);
+
+    return () => window.clearInterval(timer);
+  }, [heroSlides.length, isPaused, activeQuery]);
 
   const handlePrev = () => {
     setCurrentSlide((prev) => (prev === 0 ? heroSlides.length - 1 : prev - 1));
@@ -27,72 +52,163 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onSearch, activeQuery 
   };
 
   return (
-    <section className="relative py-3 sm:py-5 lg:py-6 overflow-hidden">
+    <section
+      className="relative py-3 sm:py-5 lg:py-6"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      onFocusCapture={() => setIsPaused(true)}
+      onBlurCapture={() => setIsPaused(false)}
+      aria-roledescription="carousel"
+      aria-label="Featured food categories"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column Text & Search */}
-          <div className="lg:col-span-6 space-y-6 sm:space-y-8 z-10">
-            <div className="space-y-3 sm:space-y-4">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 dark:text-white tracking-tight leading-[1.1]">
-                {slide.titlePart1}
-                <br />
-                {slide.titlePart2}
-                <span className="text-emerald-600 dark:text-emerald-400">
-                  {slide.titleHighlight}
-                </span>
+        <div className="relative z-20 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-8 lg:px-10 lg:py-8 border border-slate-200/90 dark:border-slate-800 shadow-sm min-h-[320px] sm:min-h-[380px] lg:min-h-[410px] flex items-center">
+          {/* White-Merged Right-Subject Background Banner (Crossfade) */}
+          <div className="absolute inset-0 hidden lg:block pointer-events-none rounded-3xl overflow-hidden">
+            {heroSlides.map((s, idx) => {
+              const isActive = idx === currentSlide;
+              return (
+                <img
+                  key={s.id}
+                  src={s.image}
+                  alt={isActive ? s.alt : ''}
+                  aria-hidden={!isActive}
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src = '/images/banners/fruits.webp';
+                  }}
+                  className={`absolute inset-0 w-full h-full object-cover object-right transition-opacity duration-700 ease-in-out ${
+                    isActive ? 'opacity-100 dark:opacity-35' : 'opacity-0'
+                  }`}
+                />
+              );
+            })}
+            <div
+              aria-hidden="true"
+              className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-white via-white/90 to-transparent dark:from-slate-900 dark:via-slate-900/90 dark:to-transparent z-10"
+            />
+          </div>
+
+          {/* Left Content Column */}
+          <div className="relative z-10 w-full lg:w-[58%] xl:w-[55%] space-y-4 sm:space-y-5">
+            <div className="space-y-2.5 sm:space-y-3">
+              {/* Category Spotlight Pill Crossfade */}
+              <div className="grid grid-cols-1 items-center">
+                {heroSlides.map((s, idx) => {
+                  const isActive = idx === currentSlide;
+                  return (
+                    <div
+                      key={s.id}
+                      aria-hidden={!isActive}
+                      style={{ gridArea: '1 / 1' }}
+                      className={`col-start-1 row-start-1 transition-all duration-700 ease-in-out ${
+                        isActive
+                          ? 'opacity-100 translate-y-0 z-10'
+                          : 'opacity-0 translate-y-1 pointer-events-none select-none'
+                      }`}
+                    >
+                      {s.categoryLabel && s.categoryHref && (
+                        <Link
+                          href={s.categoryHref}
+                          tabIndex={isActive ? 0 : -1}
+                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/80 dark:border-emerald-800/80 text-xs font-extrabold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors"
+                        >
+                          <span>{s.categoryLabel}</span>
+                          <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                        </Link>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Main Headline Crossfade */}
+              <h1 className="grid grid-cols-1 text-3xl sm:text-4xl lg:text-[2.75rem] xl:text-[3.1rem] font-black text-slate-900 dark:text-white tracking-tight leading-[1.1]">
+                {heroSlides.map((s, idx) => {
+                  const isActive = idx === currentSlide;
+                  return (
+                    <span
+                      key={s.id}
+                      aria-hidden={!isActive}
+                      style={{ gridArea: '1 / 1' }}
+                      className={`col-start-1 row-start-1 transition-all duration-700 ease-in-out ${
+                        isActive
+                          ? 'opacity-100 translate-y-0'
+                          : 'opacity-0 translate-y-1 pointer-events-none select-none'
+                      }`}
+                    >
+                      {s.titlePart1}
+                      <br />
+                      {s.titlePart2}
+                      <span className="text-emerald-600 dark:text-emerald-400">
+                        {s.titleHighlight}
+                      </span>
+                    </span>
+                  );
+                })}
               </h1>
-              <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-lg font-medium leading-relaxed">
-                {slide.subtitle}
-              </p>
+
+              {/* Subtitle Crossfade */}
+              <div className="grid grid-cols-1 max-w-lg">
+                {heroSlides.map((s, idx) => {
+                  const isActive = idx === currentSlide;
+                  return (
+                    <p
+                      key={s.id}
+                      aria-hidden={!isActive}
+                      style={{ gridArea: '1 / 1' }}
+                      className={`col-start-1 row-start-1 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-medium leading-relaxed transition-all duration-700 ease-in-out ${
+                        isActive
+                          ? 'opacity-100 translate-y-0'
+                          : 'opacity-0 translate-y-1 pointer-events-none select-none'
+                      }`}
+                    >
+                      {s.subtitle}
+                    </p>
+                  );
+                })}
+              </div>
             </div>
 
             {/* Interactive Search Component */}
             <FoodSearchBar onSearch={onSearch} activeQuery={activeQuery} />
 
-            {/* Carousel Dot Indicators */}
-            <div className="flex items-center gap-2 pt-2">
-              {heroSlides.map((_, idx) => (
-                <button
-                  key={idx}
-                  onClick={() => setCurrentSlide(idx)}
-                  className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                    currentSlide === idx
-                      ? 'w-7 bg-emerald-600 dark:bg-emerald-400'
-                      : 'w-2 bg-slate-300 dark:bg-slate-700 hover:bg-slate-400'
-                  }`}
-                  aria-label={`Go to slide ${idx + 1}`}
-                />
-              ))}
+            {/* Carousel Controls & Dots */}
+            <div className="flex items-center gap-3 pt-1">
+              <button
+                type="button"
+                onClick={handlePrev}
+                aria-label="Previous slide"
+                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 hover:text-emerald-700 dark:hover:bg-slate-700 transition-colors cursor-pointer"
+              >
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+
+              <div className="flex items-center gap-2">
+                {heroSlides.map((s, idx) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    onClick={() => setCurrentSlide(idx)}
+                    className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                      currentSlide === idx
+                        ? 'w-7 bg-emerald-600 dark:bg-emerald-400'
+                        : 'w-2 bg-slate-300 dark:bg-slate-700 hover:bg-slate-400'
+                    }`}
+                    aria-label={`Show ${s.categoryLabel ?? `slide ${idx + 1}`}`}
+                    aria-current={currentSlide === idx ? 'true' : 'false'}
+                  />
+                ))}
+              </div>
+
+              <button
+                type="button"
+                onClick={handleNext}
+                aria-label="Next slide"
+                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 hover:text-emerald-700 dark:hover:bg-slate-700 transition-colors cursor-pointer"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
             </div>
-          </div>
-
-          {/* Right Visual Image & Controls */}
-          <div className="lg:col-span-6 relative w-full max-w-full">
-            <div className="relative aspect-4/3 sm:aspect-16/10 w-full rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 transform lg:rotate-1 hover:rotate-0 transition-transform duration-500">
-              <img
-                src={slide.image}
-                alt={slide.alt}
-                className="w-full h-full object-cover transition-all duration-700 hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent pointer-events-none" />
-            </div>
-
-            {/* Navigation Carousel Buttons */}
-            <button
-              onClick={handlePrev}
-              aria-label="Previous slide"
-              className="absolute left-2 sm:-left-5 top-1/2 -translate-y-1/2 w-9 h-9 sm:w-12 sm:h-12 rounded-full bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 shadow-xl border border-slate-100 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 transition-all cursor-pointer z-20"
-            >
-              <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
-            </button>
-
-            <button
-              onClick={handleNext}
-              aria-label="Next slide"
-              className="absolute right-2 sm:-right-5 top-1/2 -translate-y-1/2 w-9 h-9 sm:w-12 sm:h-12 rounded-full bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 shadow-xl border border-slate-100 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 transition-all cursor-pointer z-20"
-            >
-              <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
-            </button>
           </div>
         </div>
       </div>

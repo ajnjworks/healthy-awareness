@@ -13,7 +13,6 @@ import {
   Flame,
   Users,
   ChefHat,
-  Heart,
   Share2,
   Check,
   CheckCircle2,
@@ -38,7 +37,6 @@ export default function RecipeDetailClient() {
   // Interactive Checklist states
   const [checkedIngredients, setCheckedIngredients] = useState<Record<number, boolean>>({});
   const [completedSteps, setCompletedSteps] = useState<Record<number, boolean>>({});
-  const [isSaved, setIsSaved] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const toggleIngredient = (idx: number) => {
@@ -152,21 +150,8 @@ export default function RecipeDetailClient() {
                   {recipe.tag}
                 </span>
 
-                {/* Save and Share Buttons */}
+                {/* Share Button */}
                 <div className="flex items-center gap-2">
-                  <button
-                    onClick={() => setIsSaved(!isSaved)}
-                    className={`p-2.5 rounded-xl border transition-all cursor-pointer flex items-center gap-1.5 text-xs font-bold ${
-                      isSaved
-                        ? 'bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800 text-red-600'
-                        : 'bg-slate-50 dark:bg-slate-800/80 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-red-300'
-                    }`}
-                    title="Save recipe"
-                  >
-                    <Heart className={`w-4 h-4 ${isSaved ? 'fill-red-500 text-red-500' : ''}`} />
-                    <span>{isSaved ? 'Saved' : 'Save'}</span>
-                  </button>
-
                   <button
                     onClick={handleShare}
                     className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 hover:border-emerald-300 transition-all cursor-pointer flex items-center gap-1.5 text-xs font-bold"

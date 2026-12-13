@@ -5,10 +5,26 @@
     "titleHighlight": "Live a Long, Healthy Life.",
     "subtitle": "We are here to create a healthier, aware and stronger tomorrow for you and the next generations.",
     "badges": [
-      { "id": "trusted", "label": "Trusted Information", "icon": "Leaf" },
-      { "id": "science", "label": "Science Based", "icon": "ShieldCheck" },
-      { "id": "health", "label": "Better Health Everyday", "icon": "Heart" },
-      { "id": "future", "label": "For You & Future Generations", "icon": "Users" }
+      {
+        "id": "trusted",
+        "label": "Trusted Information",
+        "icon": "Leaf"
+      },
+      {
+        "id": "science",
+        "label": "Science Based",
+        "icon": "ShieldCheck"
+      },
+      {
+        "id": "health",
+        "label": "Better Health Everyday",
+        "icon": "Heart"
+      },
+      {
+        "id": "future",
+        "label": "For You & Future Generations",
+        "icon": "Users"
+      }
     ],
     "image": "https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=1200&q=80"
   },
@@ -54,10 +70,22 @@
     "values": {
       "tag": "OUR VALUES",
       "items": [
-        { "title": "Trust & Transparency", "description": "We share only reliable and verified information." },
-        { "title": "Health First", "description": "Your health and well-being are our top priority." },
-        { "title": "Simplicity", "description": "We make complex nutrition knowledge simple and practical." },
-        { "title": "Compassion", "description": "We care for you, your family and future generations." }
+        {
+          "title": "Trust & Transparency",
+          "description": "We share only reliable and verified information."
+        },
+        {
+          "title": "Health First",
+          "description": "Your health and well-being are our top priority."
+        },
+        {
+          "title": "Simplicity",
+          "description": "We make complex nutrition knowledge simple and practical."
+        },
+        {
+          "title": "Compassion",
+          "description": "We care for you, your family and future generations."
+        }
       ]
     }
   },
@@ -100,16 +128,44 @@
     "buttonText": "Start Your Healthy Journey",
     "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80",
     "pills": [
-      { "label": "Eat Healthy", "icon": "Apple" },
-      { "label": "Stay Active", "icon": "Activity" },
-      { "label": "Think Positive", "icon": "Smile" },
-      { "label": "Live Longer", "icon": "Heart" }
+      {
+        "label": "Eat Healthy",
+        "icon": "Apple"
+      },
+      {
+        "label": "Stay Active",
+        "icon": "Activity"
+      },
+      {
+        "label": "Think Positive",
+        "icon": "Smile"
+      },
+      {
+        "label": "Live Longer",
+        "icon": "Heart"
+      }
     ]
   },
   "stats": [
-    { "number": "10K+", "label": "Happy Visitors", "icon": "Users" },
-    { "number": "1,000+", "label": "Food Items Covered", "icon": "BookOpen" },
-    { "number": "500+", "label": "Articles & Guides", "icon": "FileText" },
-    { "number": "Our Goal", "label": "Healthier Generations", "icon": "Heart" }
+    {
+      "number": "10K+",
+      "label": "Happy Visitors",
+      "icon": "Users"
+    },
+    {
+      "number": "1,000+",
+      "label": "Food Items Covered",
+      "icon": "BookOpen"
+    },
+    {
+      "number": "500+",
+      "label": "Articles & Guides",
+      "icon": "FileText"
+    },
+    {
+      "number": "Our Goal",
+      "label": "Healthier Generations",
+      "icon": "Heart"
+    }
   ]
 }

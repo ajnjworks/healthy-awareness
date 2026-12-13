@@ -344,7 +344,7 @@
       "name": "Muskmelon Seeds",
       "subtitle": "Traditional Ayurvedic cooling kernel rich in dietary fiber, plant lipids, and eye-friendly carotenoids.",
       "category": "Nutrient Kernels & Magaz",
-      "score": 9.0,
+      "score": 9,
       "image": "/seeds/images/muskmelon-seeds.webp",
       "badge": "Ayurvedic Magaz",
       "badgeType": "popular",
@@ -422,7 +422,7 @@
       "name": "Sweet Apricot Kernels",
       "subtitle": "Nutritious edible kernel delivering plant protein, oleic fatty acids, and essential trace minerals.",
       "category": "Nutrient Kernels & Magaz",
-      "score": 9.0,
+      "score": 9,
       "image": "/seeds/images/apricot-kernels.webp",
       "badge": "Heart & Protein",
       "badgeType": "popular",
@@ -968,7 +968,7 @@
       "name": "Coriander Seeds",
       "subtitle": "Rich in linalool, pinene, and soluble fiber supporting healthy blood sugar and lipid profiles.",
       "category": "Sprouting & Digestive Seeds",
-      "score": 9.1,
+      "score": 9.4,
       "image": "/seeds/images/coriander-seeds.webp",
       "badge": "Linalool & Detox",
       "badgeType": "popular",
@@ -1001,6 +1001,281 @@
       ],
       "calories_kcal": 298,
       "calories": 298
+    },
+    {
+      "id": "sacha-inchi-seeds",
+      "name": "Sacha Inchi Seeds (Inca Peanuts)",
+      "score": 9.7,
+      "subtitle": "Star-shaped Amazonian seeds packing 27g protein and extraordinarily high plant omega-3 ALA fatty acids alongside vitamin E.",
+      "category": "Omega-3 Rich Seeds",
+      "botanicalName": "Plukenetia volubilis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "48% Omega-3 ALA Seed",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 560 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 27.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 18.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/seeds/images/sacha-inchi-seeds.webp",
+      "benefits": [
+        "brain",
+        "heart",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 560,
+        "carbohydrates_g": 12,
+        "fiber_g": 18,
+        "protein_g": 27,
+        "fat_g": 48,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 520
+      },
+      "calories_kcal": 560,
+      "calories": 560
+    },
+    {
+      "id": "hemp-hearts",
+      "name": "Hemp Hearts (Shelled Hemp Seeds)",
+      "score": 9.8,
+      "subtitle": "Creamy nut-like hulled hemp kernels delivering 31.6g complete edestin protein, ideal 3:1 omega-6/omega-3 ratio, and 700mg magnesium.",
+      "category": "Omega-3 Rich Seeds",
+      "botanicalName": "Cannabis sativa (Hulled Seed)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "31g Complete Protein",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 553 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 31.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 4.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/seeds/images/hemp-hearts.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "brain",
+        "skin"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 553,
+        "carbohydrates_g": 8.7,
+        "fiber_g": 4,
+        "protein_g": 31.6,
+        "fat_g": 48.8,
+        "sugars_g": 4.7,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 1200
+      },
+      "calories_kcal": 553,
+      "calories": 553
+    },
+    {
+      "id": "caraway-seeds",
+      "name": "Caraway Seeds",
+      "score": 9.4,
+      "subtitle": "Aromatic ridged seeds rich in carvone, limonene, 38g fiber, and 16.2mg iron to calm bloating and intestinal spasms.",
+      "category": "Sprouting & Digestive Seeds",
+      "botanicalName": "Carum carvi",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Carvone Carminative",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 333 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 19.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 38.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/seeds/images/caraway-seeds.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 333,
+        "carbohydrates_g": 49.9,
+        "fiber_g": 38,
+        "protein_g": 19.8,
+        "fat_g": 14.6,
+        "sugars_g": 11.9,
+        "vitaminC_mg": 21,
+        "potassium_mg": 1351
+      },
+      "calories_kcal": 333,
+      "calories": 333
+    },
+    {
+      "id": "dill-seeds",
+      "name": "Dill Seeds",
+      "score": 9.4,
+      "subtitle": "Flat aromatic carminative seeds packed with 21g fiber, calcium (1,516mg), iron, and monoterpenes to ease colic, gas, and acid indigestion.",
+      "category": "Sprouting & Digestive Seeds",
+      "botanicalName": "Anethum graveolens",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Carminative Seed",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 305 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 16.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 21.1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/seeds/images/dill-seeds.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 305,
+        "carbohydrates_g": 55.2,
+        "fiber_g": 21.1,
+        "protein_g": 16,
+        "fat_g": 14.5,
+        "sugars_g": 34.1,
+        "vitaminC_mg": 21,
+        "potassium_mg": 1186
+      },
+      "calories_kcal": 305,
+      "calories": 305
+    },
+    {
+      "id": "celery-seeds",
+      "name": "Celery Seeds",
+      "score": 9.3,
+      "subtitle": "Potent aromatic seeds rich in 3-n-butylphthalide, apigenin, calcium (1767mg), and potassium to relax vascular tone and uric acid.",
+      "category": "Ayurvedic & Healing Seeds",
+      "botanicalName": "Apium graveolens",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Phthalide Blood Pressure",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 392 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 18.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 11.8g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/seeds/images/celery-seeds.webp",
+      "benefits": [
+        "heart",
+        "digestion",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 392,
+        "carbohydrates_g": 41.4,
+        "fiber_g": 11.8,
+        "protein_g": 18.1,
+        "fat_g": 25.3,
+        "sugars_g": 29.6,
+        "vitaminC_mg": 17.1,
+        "potassium_mg": 1400
+      },
+      "calories_kcal": 392,
+      "calories": 392
+    },
+    {
+      "id": "jackfruit-seeds",
+      "name": "Jackfruit Seeds",
+      "subtitle": "Wholesome starchy seed kernels rich in resistant starch, B-vitamins, potassium, and plant protein — always boil or roast before eating.",
+      "category": "Nutrient Kernels & Magaz",
+      "botanicalName": "Artocarpus heterophyllus",
+      "originClimate": "Tropical & South Asian Harvest",
+      "score": 8.6,
+      "image": "/seeds/images/jackfruit-seeds.webp",
+      "badge": "Resistant Starch & B-Vitamins",
+      "badgeType": "popular",
+      "views": "14.6k views",
+      "benefits": [
+        "digestion",
+        "energy",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 184 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 6.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Carbs: 38.4g",
+          "icon": "Leaf"
+        }
+      ],
+      "tags": [
+        "Seeds",
+        "Nutrient Kernels & Magaz"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 184,
+        "carbohydrates_g": 38.4,
+        "fiber_g": 1.5,
+        "protein_g": 6.6,
+        "fat_g": 0.4,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 13.7,
+        "potassium_mg": 546
+      },
+      "calories_kcal": 184,
+      "calories": 184
     }
   ]
 }

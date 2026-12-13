@@ -274,7 +274,7 @@
         "basis": "per 100 g edible portion, raw shelled hearts",
         "calories_kcal": 553,
         "carbohydrates_g": 8.7,
-        "fiber_g": 4.0,
+        "fiber_g": 4,
         "protein_g": 31.6,
         "fat_g": 48.8,
         "sugars_g": 1.5,
@@ -323,12 +323,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw seeds",
         "calories_kcal": 535,
-        "carbohydrates_g": 20.0,
-        "fiber_g": 18.0,
-        "protein_g": 22.0,
-        "fat_g": 43.0,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 20,
+        "fiber_g": 18,
+        "protein_g": 22,
+        "fat_g": 43,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
         "potassium_mg": 480
       },
       "healthBenefits": [
@@ -373,11 +373,11 @@
         "basis": "per 100 g edible portion, dried kernels",
         "calories_kcal": 557,
         "carbohydrates_g": 15.3,
-        "fiber_g": 5.0,
+        "fiber_g": 5,
         "protein_g": 28.3,
         "fat_g": 47.4,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 648
       },
       "healthBenefits": [
@@ -421,12 +421,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, dried kernels",
         "calories_kcal": 530,
-        "carbohydrates_g": 18.0,
-        "fiber_g": 7.0,
+        "carbohydrates_g": 18,
+        "fiber_g": 7,
         "protein_g": 24.5,
-        "fat_g": 42.0,
+        "fat_g": 42,
         "sugars_g": 1.2,
-        "vitaminC_mg": 3.0,
+        "vitaminC_mg": 3,
         "potassium_mg": 580
       },
       "healthBenefits": [
@@ -472,7 +472,7 @@
         "calories_kcal": 525,
         "carbohydrates_g": 16.5,
         "fiber_g": 6.8,
-        "protein_g": 25.0,
+        "protein_g": 25,
         "fat_g": 43.5,
         "sugars_g": 0.8,
         "vitaminC_mg": 2.5,
@@ -519,12 +519,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw sweet kernels",
         "calories_kcal": 604,
-        "carbohydrates_g": 13.0,
-        "fiber_g": 8.0,
-        "protein_g": 25.0,
-        "fat_g": 54.0,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 13,
+        "fiber_g": 8,
+        "protein_g": 25,
+        "fat_g": 54,
+        "sugars_g": 3,
+        "vitaminC_mg": 0,
         "potassium_mg": 599
       },
       "healthBenefits": [
@@ -569,8 +569,8 @@
       "nutrition": {
         "basis": "per 100 g edible portion, dry seeds",
         "calories_kcal": 442,
-        "carbohydrates_g": 42.0,
-        "fiber_g": 40.0,
+        "carbohydrates_g": 42,
+        "fiber_g": 40,
         "protein_g": 14.8,
         "fat_g": 13.8,
         "sugars_g": 0.5,
@@ -619,12 +619,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw seeds",
         "calories_kcal": 454,
-        "carbohydrates_g": 33.0,
-        "fiber_g": 8.0,
-        "protein_g": 25.0,
-        "fat_g": 24.0,
-        "sugars_g": 2.0,
-        "vitaminC_mg": 69.0,
+        "carbohydrates_g": 33,
+        "fiber_g": 8,
+        "protein_g": 25,
+        "fat_g": 24,
+        "sugars_g": 2,
+        "vitaminC_mg": 69,
         "potassium_mg": 606
       },
       "healthBenefits": [
@@ -669,12 +669,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw seeds",
         "calories_kcal": 375,
-        "carbohydrates_g": 44.0,
+        "carbohydrates_g": 44,
         "fiber_g": 10.5,
         "protein_g": 17.8,
-        "fat_g": 22.0,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 0.0,
+        "fat_g": 22,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
         "potassium_mg": 560
       },
       "healthBenefits": [
@@ -721,10 +721,10 @@
         "calories_kcal": 525,
         "carbohydrates_g": 28.1,
         "fiber_g": 19.5,
-        "protein_g": 18.0,
+        "protein_g": 18,
         "fat_g": 41.6,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 1.0,
+        "sugars_g": 3,
+        "vitaminC_mg": 1,
         "potassium_mg": 719
       },
       "healthBenefits": [
@@ -774,7 +774,7 @@
         "protein_g": 14.5,
         "fat_g": 1.9,
         "sugars_g": 0.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 500
       },
       "healthBenefits": [
@@ -823,7 +823,7 @@
         "protein_g": 17.7,
         "fat_g": 49.7,
         "sugars_g": 0.3,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 468
       },
       "healthBenefits": [
@@ -867,11 +867,11 @@
       "nutrition": {
         "basis": "per 100 g edible portion, dry sprouting seeds",
         "calories_kcal": 385,
-        "carbohydrates_g": 39.0,
-        "fiber_g": 25.0,
-        "protein_g": 35.0,
+        "carbohydrates_g": 39,
+        "fiber_g": 25,
+        "protein_g": 35,
         "fat_g": 2.6,
-        "sugars_g": 1.0,
+        "sugars_g": 1,
         "vitaminC_mg": 8.2,
         "potassium_mg": 790
       },
@@ -917,11 +917,11 @@
         "basis": "per 100 g edible portion, raw dry seeds",
         "calories_kcal": 368,
         "carbohydrates_g": 64.2,
-        "fiber_g": 7.0,
+        "fiber_g": 7,
         "protein_g": 14.1,
         "fat_g": 6.1,
         "sugars_g": 1.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 563
       },
       "healthBenefits": [
@@ -969,7 +969,7 @@
         "carbohydrates_g": 65.3,
         "fiber_g": 6.7,
         "protein_g": 13.6,
-        "fat_g": 7.0,
+        "fat_g": 7,
         "sugars_g": 1.7,
         "vitaminC_mg": 4.2,
         "potassium_mg": 508
@@ -1015,12 +1015,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, dried seeds/arils",
         "calories_kcal": 310,
-        "carbohydrates_g": 68.0,
-        "fiber_g": 12.0,
-        "protein_g": 5.0,
+        "carbohydrates_g": 68,
+        "fiber_g": 12,
+        "protein_g": 5,
         "fat_g": 4.5,
-        "sugars_g": 52.0,
-        "vitaminC_mg": 10.0,
+        "sugars_g": 52,
+        "vitaminC_mg": 10,
         "potassium_mg": 480
       },
       "healthBenefits": [
@@ -1066,10 +1066,10 @@
         "calories_kcal": 323,
         "carbohydrates_g": 58.4,
         "fiber_g": 24.6,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 6.4,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 3.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 3,
         "potassium_mg": 770
       },
       "healthBenefits": [
@@ -1166,8 +1166,8 @@
         "fiber_g": 39.8,
         "protein_g": 15.8,
         "fat_g": 14.9,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 21.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 21,
         "potassium_mg": 1694
       },
       "healthBenefits": [
@@ -1211,12 +1211,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, dried seeds",
         "calories_kcal": 298,
-        "carbohydrates_g": 55.0,
+        "carbohydrates_g": 55,
         "fiber_g": 41.9,
         "protein_g": 12.4,
         "fat_g": 17.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 21.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 21,
         "potassium_mg": 1267
       },
       "healthBenefits": [
@@ -1245,6 +1245,289 @@
       ],
       "published": true,
       "image": "/seeds/images/coriander-seeds.webp"
+    },
+    {
+      "id": "sacha-inchi-seeds",
+      "name": "Sacha Inchi Seeds (Inca Peanuts)",
+      "slug": "sacha-inchi-seeds",
+      "category": "Omega 3 Rich Seeds",
+      "botanicalName": "Plukenetia volubilis",
+      "commonNames": [
+        "Sacha Inchi Seeds (Inca Peanuts)"
+      ],
+      "description": "Star-shaped Amazonian seeds packing 27g protein and extraordinarily high plant omega-3 ALA fatty acids alongside vitamin E.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 560,
+        "carbohydrates_g": 12,
+        "fiber_g": 18,
+        "protein_g": 27,
+        "fat_g": 48,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 520
+      },
+      "healthBenefits": [
+        "Cognitive & Nervous System",
+        "Cardiovascular Support",
+        "Muscle Tissue & Amino Acids"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Complete plant protein & dense omega-3 ALA seed",
+      "selectionTips": "Choose fresh, minimally processed Sacha Inchi Seeds (Inca Peanuts) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/sacha-inchi-seeds.webp",
+        "hero": "/seeds/images/sacha-inchi-seeds.webp"
+      },
+      "seo": {
+        "title": "Sacha Inchi Seeds (Inca Peanuts) - Nutrition, Health Score & Awareness",
+        "description": "Star-shaped Amazonian seeds packing 27g protein and extraordinarily high plant omega-3 ALA fatty acids alongside vitamin E.",
+        "keywords": "sacha inchi, inca peanut"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/seeds/images/sacha-inchi-seeds.webp"
+    },
+    {
+      "id": "hemp-hearts",
+      "name": "Hemp Hearts (Shelled Hemp Seeds)",
+      "slug": "hemp-hearts",
+      "category": "Omega 3 Rich Seeds",
+      "botanicalName": "Cannabis sativa (Hulled Seed)",
+      "commonNames": [
+        "Hemp Hearts (Shelled Hemp Seeds)"
+      ],
+      "description": "Creamy nut-like hulled hemp kernels delivering 31.6g complete edestin protein, ideal 3:1 omega-6/omega-3 ratio, and 700mg magnesium.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 553,
+        "carbohydrates_g": 8.7,
+        "fiber_g": 4,
+        "protein_g": 31.6,
+        "fat_g": 48.8,
+        "sugars_g": 4.7,
+        "vitaminC_mg": 0.5,
+        "potassium_mg": 1200
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Cardiovascular Support",
+        "Cognitive & Nervous System",
+        "Radiant Skin & Collagen"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Creamy effortless salad/smoothie complete protein",
+      "selectionTips": "Choose fresh, minimally processed Hemp Hearts (Shelled Hemp Seeds) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/hemp-hearts.webp",
+        "hero": "/seeds/images/hemp-hearts.webp"
+      },
+      "seo": {
+        "title": "Hemp Hearts (Shelled Hemp Seeds) - Nutrition, Health Score & Awareness",
+        "description": "Creamy nut-like hulled hemp kernels delivering 31.6g complete edestin protein, ideal 3:1 omega-6/omega-3 ratio, and 700mg magnesium.",
+        "keywords": "hemp hearts, hulled hemp seeds"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/seeds/images/hemp-hearts.webp"
+    },
+    {
+      "id": "caraway-seeds",
+      "name": "Caraway Seeds",
+      "slug": "caraway-seeds",
+      "category": "Sprouting & Digestive Seeds",
+      "botanicalName": "Carum carvi",
+      "commonNames": [
+        "Caraway Seeds"
+      ],
+      "description": "Aromatic ridged seeds rich in carvone, limonene, 38g fiber, and 16.2mg iron to calm bloating and intestinal spasms.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 333,
+        "carbohydrates_g": 49.9,
+        "fiber_g": 38,
+        "protein_g": 19.8,
+        "fat_g": 14.6,
+        "sugars_g": 11.9,
+        "vitaminC_mg": 21,
+        "potassium_mg": 1351
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Traditional anti-bloating & iron-rich culinary seed",
+      "selectionTips": "Choose fresh, minimally processed Caraway Seeds without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/caraway-seeds.webp",
+        "hero": "/seeds/images/caraway-seeds.webp"
+      },
+      "seo": {
+        "title": "Caraway Seeds - Nutrition, Health Score & Awareness",
+        "description": "Aromatic ridged seeds rich in carvone, limonene, 38g fiber, and 16.2mg iron to calm bloating and intestinal spasms.",
+        "keywords": "caraway seeds, shahi jeera"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/seeds/images/caraway-seeds.webp"
+    },
+    {
+      "id": "dill-seeds",
+      "name": "Dill Seeds",
+      "slug": "dill-seeds",
+      "category": "Sprouting & Digestive Seeds",
+      "botanicalName": "Anethum graveolens",
+      "commonNames": [
+        "Dill Seeds"
+      ],
+      "description": "Flat aromatic carminative seeds packed with 21g fiber, calcium (1,516mg), iron, and monoterpenes to ease colic, gas, and acid indigestion.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 305,
+        "carbohydrates_g": 55.2,
+        "fiber_g": 21.1,
+        "protein_g": 16,
+        "fat_g": 14.5,
+        "sugars_g": 34.1,
+        "vitaminC_mg": 21,
+        "potassium_mg": 1186
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Immune Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Traditional anti-gas digestive & high-calcium seed",
+      "selectionTips": "Choose fresh, minimally processed Dill Seeds without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/dill-seeds.webp",
+        "hero": "/seeds/images/dill-seeds.webp"
+      },
+      "seo": {
+        "title": "Dill Seeds - Nutrition, Health Score & Awareness",
+        "description": "Flat aromatic carminative seeds packed with 21g fiber, calcium (1,516mg), iron, and monoterpenes to ease colic, gas, and acid indigestion.",
+        "keywords": "dill seeds, suva seeds"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/seeds/images/dill-seeds.webp"
+    },
+    {
+      "id": "celery-seeds",
+      "name": "Celery Seeds",
+      "slug": "celery-seeds",
+      "category": "Ayurvedic & Healing Seeds",
+      "botanicalName": "Apium graveolens",
+      "commonNames": [
+        "Celery Seeds"
+      ],
+      "description": "Potent aromatic seeds rich in 3-n-butylphthalide, apigenin, calcium (1767mg), and potassium to relax vascular tone and uric acid.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 392,
+        "carbohydrates_g": 41.4,
+        "fiber_g": 11.8,
+        "protein_g": 18.1,
+        "fat_g": 25.3,
+        "sugars_g": 29.6,
+        "vitaminC_mg": 17.1,
+        "potassium_mg": 1400
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Digestive Health",
+        "Immune Defense"
+      ],
+      "cautions": [
+        "Avoid concentrated medicinal extracts during pregnancy due to mild uterine stimulation; culinary amounts are safe."
+      ],
+      "servingSuggestions": "Vascular relaxation & natural uric acid balance",
+      "selectionTips": "Choose fresh, minimally processed Celery Seeds without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/seeds/images/celery-seeds.webp",
+        "hero": "/seeds/images/celery-seeds.webp"
+      },
+      "seo": {
+        "title": "Celery Seeds - Nutrition, Health Score & Awareness",
+        "description": "Potent aromatic seeds rich in 3-n-butylphthalide, apigenin, calcium (1767mg), and potassium to relax vascular tone and uric acid.",
+        "keywords": "celery seeds"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/seeds/images/celery-seeds.webp"
+    },
+    {
+      "id": "jackfruit-seeds",
+      "name": "Jackfruit Seeds",
+      "slug": "jackfruit-seeds",
+      "category": "Nutrient Kernels & Magaz",
+      "botanicalName": "Artocarpus heterophyllus",
+      "commonNames": [
+        "Jackfruit Seeds",
+        "Kathal Seeds",
+        "Palakottai"
+      ],
+      "description": "Wholesome starchy seed kernels rich in resistant starch, B-vitamins, potassium, and plant protein when boiled or roasted.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 184,
+        "carbohydrates_g": 38.4,
+        "fiber_g": 1.5,
+        "protein_g": 6.6,
+        "fat_g": 0.4,
+        "sugars_g": 1.2,
+        "vitaminC_mg": 13.7,
+        "potassium_mg": 546
+      },
+      "healthBenefits": [
+        "Gut-friendly resistant starch",
+        "Clean low-fat energy & protein",
+        "Potassium & B-vitamin support"
+      ],
+      "cautions": [
+        "Never eat jackfruit seeds raw — raw kernels contain natural trypsin inhibitors and lectins (jacalin) that irritate digestion; always boil, pressure-cook, or roast thoroughly before eating."
+      ],
+      "servingSuggestions": "Boil with a pinch of salt, roast like chestnuts, or simmer into curries and stir-fries.",
+      "selectionTips": "Choose plump, heavy, smooth seeds free from mold, black spots, or hollow dryness.",
+      "storageTips": "Store dry unpeeled seeds in a cool airtight container for a few weeks, or peel and refrigerate/freeze boiled kernels.",
+      "season": "Spring & Summer",
+      "images": {
+        "thumbnail": "/seeds/images/jackfruit-seeds.webp",
+        "hero": "/seeds/images/jackfruit-seeds.webp"
+      },
+      "seo": {
+        "title": "Jackfruit Seeds - Nutrition, Health Score & Benefits",
+        "description": "Nutrition, benefits, safe cooking methods, and cautions for Jackfruit Seeds (Artocarpus heterophyllus).",
+        "keywords": "jackfruit seeds, boiled jackfruit seeds, roasted jackfruit seeds"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/seeds/images/jackfruit-seeds.webp"
     }
   ]
 }

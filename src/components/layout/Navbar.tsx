@@ -15,9 +15,6 @@ import {
   Fish,
   Utensils,
   Egg,
-  Search,
-  Bell,
-  User as UserIcon,
   BookOpen,
   ArrowLeftRight,
   Calendar,
@@ -36,6 +33,8 @@ import { useRouter, usePathname } from 'next/navigation';
 import Link from 'next/link';
 
 import i18n from '../../data/i18n/en.json';
+import siteStats from '../../data/siteStats.json';
+import { SearchAutocomplete } from '../search/SearchAutocomplete';
 
 interface NavbarProps {
   darkMode: boolean;
@@ -55,30 +54,50 @@ export const Navbar: React.FC<NavbarProps> = ({
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [categoriesDropdownOpen, setCategoriesDropdownOpen] = useState(false);
   const [exploreDropdownOpen, setExploreDropdownOpen] = useState(false);
-  const [notificationsOpen, setNotificationsOpen] = useState(false);
-  const [unreadNotifications, setUnreadNotifications] = useState(3);
   const [mobileExploreOpen, setMobileExploreOpen] = useState(false);
   const [mobileFoodsOpen, setMobileFoodsOpen] = useState(false);
-  const [selectedLang, setSelectedLang] = useState('EN');
+
+  const renderGlobalSearchForm = (
+    formClassName: string,
+    inputClassName: string,
+    dropdownAlign: 'left' | 'right' | 'full' = 'right'
+  ) => (
+    <SearchAutocomplete
+      inputName="navSearch"
+      ariaLabel="Search fruits, vegetables, groceries, meats, and more"
+      placeholder="Search fruits, vegetables, groceries, meats, etc..."
+      inputWrapperClassName={formClassName}
+      formClassName="relative flex items-center w-full"
+      iconClassName="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 absolute left-3 pointer-events-none"
+      inputClassName={`rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-300/90 dark:border-slate-700 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:outline-none focus:bg-white dark:focus:bg-slate-900 focus:ring-2 focus:ring-emerald-500/50 transition-all font-medium ${inputClassName}`}
+      submitIconClassName="w-3.5 h-3.5"
+      submitAriaLabel="Submit food search"
+      dropdownAlign={dropdownAlign}
+      onNavigate={() => setMobileMenuOpen(false)}
+      onSubmitQuery={(query) => {
+        setMobileMenuOpen(false);
+        router.push(`/search?q=${encodeURIComponent(query)}`);
+      }}
+    />
+  );
 
   const foodsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const exploreTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
-    if (!categoriesDropdownOpen && !exploreDropdownOpen && !notificationsOpen && !mobileMenuOpen) {
+    if (!categoriesDropdownOpen && !exploreDropdownOpen && !mobileMenuOpen) {
       return;
     }
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setCategoriesDropdownOpen(false);
         setExploreDropdownOpen(false);
-        setNotificationsOpen(false);
         setMobileMenuOpen(false);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [categoriesDropdownOpen, exploreDropdownOpen, notificationsOpen, mobileMenuOpen]);
+  }, [categoriesDropdownOpen, exploreDropdownOpen, mobileMenuOpen]);
 
   const handleMouseEnter = (type: 'foods' | 'explore') => {
     if (type === 'foods') {
@@ -105,9 +124,9 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navLinks = [
     { id: 'Home', label: i18n.nav.home, path: '/' },
     { id: 'Foods', label: i18n.nav.foods, path: '/healthy-foods', hasSubmenu: true, submenuType: 'foods' },
-    { id: 'Explore', label: 'Explore', path: '/seasonal-foods', hasSubmenu: true, submenuType: 'explore' },
+    { id: 'Explore', label: i18n.nav.discover, path: '/seasonal-foods', hasSubmenu: true, submenuType: 'explore' },
     { id: 'Healthy Tips', label: i18n.nav.healthyTips, path: '/healthy-tips' },
-    { id: 'Healthy Recipes', label: i18n.nav.recipes, path: '/recipes' },
+    { id: 'About Us', label: i18n.nav.aboutUs, path: '/about-us' },
     { id: 'Contact Us', label: i18n.nav.contactUs, path: '/contact-us' },
   ];
 
@@ -262,6 +281,13 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: <BookOpen className="w-4 h-4 text-sky-500" />,
       path: '/articles',
     },
+    {
+      id: 'recipes',
+      label: i18n.nav.recipes,
+      subtitle: 'Wholesome bowls, smoothies & clean meals',
+      icon: <Utensils className="w-4 h-4 text-rose-500" />,
+      path: '/recipes',
+    },
   ];
 
   const foodCategoryColumns = [
@@ -305,7 +331,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       )}
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-20">
+        <div className="flex items-center justify-between h-14 md:h-16 lg:h-20">
           {/* Logo */}
           <Link
             href="/"
@@ -335,8 +361,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 (link.path === '/' && pathname === '/') ||
                 (link.submenuType === 'foods' && (pathname?.startsWith('/healthy-foods') || activeNav === 'Foods')) ||
                 (link.submenuType === 'explore' &&
-                  (['/seasonal-foods', '/compare-foods', '/articles'].some((p) => pathname?.startsWith(p)) ||
-                    ['Compare', 'Articles', 'Seasonal Foods'].includes(activeNav))) ||
+                  (['/seasonal-foods', '/compare-foods', '/articles', '/recipes'].some((p) => pathname?.startsWith(p)) ||
+                    ['Compare', 'Articles', 'Seasonal Foods', 'Healthy Recipes', 'Recipes'].includes(activeNav))) ||
+                (activeNav === 'AboutUs' && link.id === 'About Us') ||
                 (Boolean(link.path) && link.path !== '/' && Boolean(pathname?.startsWith(link.path!)));
 
               if (link.hasSubmenu) {
@@ -452,7 +479,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                               <div className="flex items-center justify-between px-3.5 py-2 bg-slate-50/90 dark:bg-slate-800/60 rounded-xl border border-slate-100 dark:border-slate-800/80 mt-3">
                                 <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
                                   <Sparkles className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                                  <span>Explore <strong>671+</strong> whole foods verified with USDA & ICMR-NIN nutritional databases</span>
+                                  <span>Explore <strong>{siteStats.totalFoods}+</strong> everyday foods curated from trusted nutrition references</span>
                                 </div>
                                 <div className="flex items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
                                   <Link
@@ -532,133 +559,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             })}
           </nav>
 
-          {/* Right Action Utilities (Search Input + Notifications + Theme & Lang) */}
+          {/* Right Action Utilities (Search Input + Theme) */}
           <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
             {/* Top Search Bar */}
-            <form
-              role="search"
-              onSubmit={(e) => {
-                e.preventDefault();
-                const target = e.currentTarget.elements.namedItem('navSearch') as HTMLInputElement;
-                if (target && target.value.trim()) {
-                  router.push(`/search?q=${encodeURIComponent(target.value.trim())}`);
-                }
-              }}
-              className="relative flex items-center shrink-0"
-            >
-              <Search aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute left-3 pointer-events-none" />
-              <input
-                name="navSearch"
-                type="search"
-                aria-label="Search any food"
-                placeholder="Search any food..."
-                className="pl-8 pr-8 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 w-32 xl:w-44 transition-all font-medium"
-              />
-              <button
-                type="submit"
-                aria-label="Submit food search"
-                className="absolute right-2.5 p-1 text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer"
-              >
-                <ArrowRight aria-hidden="true" className="w-3.5 h-3.5" />
-              </button>
-            </form>
-
-            {/* Notification Bell Badge with Popover */}
-            <div className="relative">
-              <button
-                onClick={() => setNotificationsOpen(!notificationsOpen)}
-                aria-label="Notifications"
-                aria-expanded={notificationsOpen}
-                className="relative p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
-              >
-                <Bell className="w-4 h-4" />
-                {unreadNotifications > 0 && (
-                  <span className="absolute top-1 right-1 w-3.5 h-3.5 rounded-full bg-emerald-600 text-white text-[9px] font-black flex items-center justify-center">
-                    {unreadNotifications}
-                  </span>
-                )}
-              </button>
-
-              {notificationsOpen && (
-                <>
-                  <div
-                    className="fixed inset-0 z-40"
-                    onClick={() => setNotificationsOpen(false)}
-                  />
-                  <div className="absolute right-0 mt-2 w-80 sm:w-88 bg-white dark:bg-slate-900 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800 py-3 z-50 animate-scale-in">
-                    <div className="px-4 pb-2 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-                      <div className="flex items-center gap-1.5">
-                        <span className="text-xs font-bold text-slate-900 dark:text-white">Health Alerts</span>
-                        {unreadNotifications > 0 && (
-                          <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">
-                            {unreadNotifications} new
-                          </span>
-                        )}
-                      </div>
-                      {unreadNotifications > 0 && (
-                        <button
-                          onClick={() => setUnreadNotifications(0)}
-                          className="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
-                        >
-                          Mark all as read
-                        </button>
-                      )}
-                    </div>
-
-                    <div className="divide-y divide-slate-100 dark:divide-slate-800 text-xs">
-                      <div className="p-3 hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors">
-                        <div className="flex items-start gap-2">
-                          <span className="w-2 h-2 rounded-full bg-emerald-500 mt-1.5 shrink-0" />
-                          <div className="space-y-0.5">
-                            <p className="font-bold text-slate-900 dark:text-white">New Seasonal Foods Added</p>
-                            <p className="text-[11px] text-slate-500 dark:text-slate-400">Discover fresh fall persimmons, pomegranate, and seasonal root crops.</p>
-                          </div>
-                        </div>
-                      </div>
-
-                      <div className="p-3 hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors">
-                        <div className="flex items-start gap-2">
-                          <span className="w-2 h-2 rounded-full bg-emerald-500 mt-1.5 shrink-0" />
-                          <div className="space-y-0.5">
-                            <p className="font-bold text-slate-900 dark:text-white">Nutrient Pairing Tip</p>
-                            <p className="text-[11px] text-slate-500 dark:text-slate-400">Pair vitamin C rich fruits with leafy greens to triple non-heme iron absorption.</p>
-                          </div>
-                        </div>
-                      </div>
-
-                      <div className="p-3 hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors">
-                        <div className="flex items-start gap-2">
-                          <span className="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-600 mt-1.5 shrink-0" />
-                          <div className="space-y-0.5">
-                            <p className="font-bold text-slate-900 dark:text-white">Cardiovascular Wellness</p>
-                            <p className="text-[11px] text-slate-500 dark:text-slate-400">Ancient millets catalog updated with heart-healthy glycemic scores.</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="px-4 pt-2 border-t border-slate-100 dark:border-slate-800 text-center">
-                      <Link
-                        href="/healthy-tips"
-                        onClick={() => setNotificationsOpen(false)}
-                        className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 hover:underline"
-                      >
-                        Explore All Health Tips & Updates →
-                      </Link>
-                    </div>
-                  </div>
-                </>
-              )}
-            </div>
-
-            {/* User Profile Button */}
-            <Link
-              href="/login"
-              aria-label="User Profile"
-              className="p-1.5 rounded-full border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer flex items-center justify-center shrink-0"
-            >
-              <UserIcon className="w-4 h-4" />
-            </Link>
+            {renderGlobalSearchForm('shrink-0', 'pl-8 pr-8 py-1.5 text-xs w-40 xl:w-56')}
 
             {/* Dark/Light mode toggle */}
             <button
@@ -672,6 +576,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <Moon className="w-4 h-4 text-slate-700 dark:text-slate-300" />
               )}
             </button>
+          </div>
+
+          {/* Tablet inline global search (768px - 1023px) */}
+          <div className="hidden md:flex lg:hidden flex-1 max-w-sm mx-4 min-w-0">
+            {renderGlobalSearchForm('w-full', 'w-full pl-8 pr-9 py-1.5 text-xs')}
           </div>
 
           {/* Mobile & Tablet menu (hamburger + dark mode button - always visible on < 1024px including landscape phones) */}
@@ -694,6 +603,11 @@ export const Navbar: React.FC<NavbarProps> = ({
               {mobileMenuOpen ? <X aria-hidden="true" className="w-6 h-6" /> : <Menu aria-hidden="true" className="w-6 h-6" />}
             </button>
           </div>
+        </div>
+
+        {/* Mobile Global Search Bar (< 768px) */}
+        <div className="md:hidden pb-2.5">
+          {renderGlobalSearchForm('w-full', 'w-full pl-9 pr-9 py-2 text-xs sm:text-sm', 'full')}
         </div>
       </div>
 
@@ -780,32 +694,6 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
             );
           })}
-          <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
-            <span className="text-sm font-semibold text-slate-500">Language</span>
-            <div className="flex gap-1">
-              {['EN', 'ES', 'FR'].map((lang) => (
-                <button
-                  key={lang}
-                  type="button"
-                  aria-pressed={selectedLang === lang}
-                  onClick={() => setSelectedLang(lang)}
-                  className={`px-2.5 py-1 text-xs rounded-md font-semibold cursor-pointer ${selectedLang === lang
-                    ? 'bg-emerald-600 text-white'
-                    : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'
-                    }`}
-                >
-                  {lang}
-                </button>
-              ))}
-            </div>
-          </div>
-          <Link
-            href="/login"
-            onClick={() => setMobileMenuOpen(false)}
-            className="mt-3 block w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center text-sm transition-colors shadow-xs"
-          >
-            Login / Sign Up
-          </Link>
         </nav>
       )}
     </header>

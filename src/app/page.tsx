@@ -8,6 +8,7 @@ import { HeroSection } from '../components/sections/HeroSection';
 import { CategoryGrid } from '../components/sections/CategoryGrid';
 import { TrendingAndPickSection } from '../components/sections/TrendingAndPickSection';
 import { FoodDetailSection } from '../components/sections/FoodDetailSection';
+import { AboutUsSection } from '../components/sections/AboutUsSection';
 import { Footer } from '../components/layout/Footer';
 
 import { useRouter } from 'next/navigation';
@@ -160,6 +161,9 @@ export default function Home() {
           selectedCategory={selectedCategory}
           onSelectCategory={handleSelectCategory}
         />
+
+        {/* About Us Overview Section */}
+        <AboutUsSection />
 
         {/* Trending Today & Daily Pick Spotlight */}
         <TrendingAndPickSection

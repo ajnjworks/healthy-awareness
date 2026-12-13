@@ -30,7 +30,7 @@
     {
       "id": "white-sugar",
       "name": "White Sugar",
-      "score": 2.0,
+      "score": 2,
       "subtitle": "Pure empty-calorie refined sucrose — spikes blood sugar & promotes fatty liver with zero fiber or nutrients",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Saccharum officinarum",
@@ -60,7 +60,7 @@
     {
       "id": "jaggery",
       "name": "Jaggery",
-      "score": 9,
+      "score": 7,
       "subtitle": "Traditional concentrated cane or palm sweetener.",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "originClimate": "Cultivated & Prepared Globally",
@@ -92,7 +92,7 @@
     {
       "id": "honey",
       "name": "Honey",
-      "score": 9.4,
+      "score": 7.9,
       "subtitle": "Sweet substance produced by bees from floral nectar.",
       "category": "Herbal & Bioactive Honeys",
       "originClimate": "Cultivated & Prepared Globally",
@@ -124,7 +124,7 @@
     {
       "id": "coconut-sugar",
       "name": "Coconut Sugar",
-      "score": 9.8,
+      "score": 7.4,
       "subtitle": "Sugar made from coconut palm sap.",
       "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Cocos nucifera",
@@ -157,7 +157,7 @@
     {
       "id": "manuka-honey",
       "name": "Raw Manuka Honey",
-      "score": 9.7,
+      "score": 8.2,
       "subtitle": "Monofloral bioactive honey sourced from the nectar of the wild Manuka tree, renowned for n...",
       "category": "Herbal & Bioactive Honeys",
       "botanicalName": "Leptospermum scoparium",
@@ -191,7 +191,7 @@
     {
       "id": "wildflower-honey",
       "name": "Raw Forest Wildflower Honey",
-      "score": 9.5,
+      "score": 7.9,
       "subtitle": "Unpasteurized, coarse-filtered honey harvested from diverse woodland flora, containing act...",
       "category": "Herbal & Bioactive Honeys",
       "botanicalName": "Multifloral Apis mellifera",
@@ -225,7 +225,7 @@
     {
       "id": "acacia-honey",
       "name": "Raw Acacia Honey",
-      "score": 9.4,
+      "score": 7.9,
       "subtitle": "Clear, pale-golden liquid honey with a remarkably high fructose-to-glucose ratio, ensuring...",
       "category": "Herbal & Bioactive Honeys",
       "botanicalName": "Robinia pseudoacacia",
@@ -259,7 +259,7 @@
     {
       "id": "eucalyptus-honey",
       "name": "Raw Eucalyptus Honey",
-      "score": 9.3,
+      "score": 7.8,
       "subtitle": "Distinctive amber-colored honey featuring bold herbal, woody undertones and natural cineol...",
       "category": "Herbal & Bioactive Honeys",
       "botanicalName": "Eucalyptus globulus",
@@ -293,7 +293,7 @@
     {
       "id": "maple-syrup",
       "name": "Pure Maple Syrup",
-      "score": 9.6,
+      "score": 7.2,
       "subtitle": "100% pure concentrated sap boiled down from sugar maple trees, naturally rich in zinc, man...",
       "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Acer saccharum",
@@ -327,7 +327,7 @@
     {
       "id": "date-sugar",
       "name": "Whole Date Sugar",
-      "score": 9.8,
+      "score": 7.8,
       "subtitle": "Unrefined whole sweetener made solely by finely dehydrating and pulverizing ripe whole pit...",
       "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Phoenix dactylifera",
@@ -361,7 +361,7 @@
     {
       "id": "date-syrup",
       "name": "Pure Date Syrup (Silan)",
-      "score": 9.5,
+      "score": 7.5,
       "subtitle": "Ancient, unrefined liquid nectar created by gently simmering whole dates in water and pres...",
       "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Phoenix dactylifera",
@@ -394,8 +394,8 @@
     },
     {
       "id": "palm-jaggery",
-      "name": "Palmyra Palm Jaggery (Karupatti)",
-      "score": 9.7,
+      "name": "Palmyra Palm Jaggery",
+      "score": 7.4,
       "subtitle": "Traditional unrefined solid sweetener crystallized from the fresh sweet sap (neera) of the...",
       "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Borassus flabellifer",
@@ -429,7 +429,7 @@
     {
       "id": "birch-xylitol",
       "name": "Natural Birch Xylitol",
-      "score": 9.4,
+      "score": 8.2,
       "subtitle": "Naturally occurring 5-carbon polyol sustainably extracted from hardwood birch bark, posses...",
       "category": "Tree Sap & Whole-Fruit Sugars",
       "botanicalName": "Betula pendula",
@@ -463,7 +463,7 @@
     {
       "id": "monk-fruit",
       "name": "Pure Monk Fruit Extract",
-      "score": 9.9,
+      "score": 9,
       "subtitle": "Clean, intense natural sweetener extracted from the dried melon of Siraitia grosvenorii, d...",
       "category": "Zero-Calorie Botanical Sweeteners",
       "botanicalName": "Siraitia grosvenorii",
@@ -497,7 +497,7 @@
     {
       "id": "green-stevia",
       "name": "Whole Green Stevia Leaf Powder",
-      "score": 9.5,
+      "score": 8.9,
       "subtitle": "Unrefined, 100% natural green powder made by simply drying and milling whole stevia leaves...",
       "category": "Zero-Calorie Botanical Sweeteners",
       "botanicalName": "Stevia rebaudiana",
@@ -531,7 +531,7 @@
     {
       "id": "allulose",
       "name": "Pure D-Allulose",
-      "score": 9.8,
+      "score": 8.5,
       "subtitle": "Revolutionary 'rare sugar' that possesses 70% of the sweetness of sucrose and identical mo...",
       "category": "Zero-Calorie Botanical Sweeteners",
       "botanicalName": "D-Psicose",
@@ -565,7 +565,7 @@
     {
       "id": "erythritol",
       "name": "Organic Fermented Erythritol",
-      "score": 9.2,
+      "score": 8,
       "subtitle": "Four-carbon sugar alcohol produced through natural yeast fermentation of plant starch, pro...",
       "category": "Zero-Calorie Botanical Sweeteners",
       "botanicalName": "Fermented Polyol",
@@ -599,7 +599,7 @@
     {
       "id": "glycyrrhiza-licorice",
       "name": "Licorice Root Sweetener (Sweet Root)",
-      "score": 9.4,
+      "score": 8.4,
       "subtitle": "Finely pulverized root of the Glycyrrhiza glabra legume, containing glycyrrhizin, an activ...",
       "category": "Zero-Calorie Botanical Sweeteners",
       "botanicalName": "Glycyrrhiza glabra",
@@ -633,7 +633,7 @@
     {
       "id": "blackstrap-molasses",
       "name": "Organic Blackstrap Molasses",
-      "score": 9.8,
+      "score": 7.8,
       "subtitle": "The dense, dark, nutrient-concentrated syrup remaining after the third boiling and crystal...",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Saccharum officinarum",
@@ -667,7 +667,7 @@
     {
       "id": "yacon-syrup",
       "name": "Andean Yacon Root Syrup",
-      "score": 9.9,
+      "score": 8.4,
       "subtitle": "Exquisite dark nectar extracted and gently evaporated from the crisp tuberous roots of the...",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Smallanthus sonchifolius",
@@ -731,7 +731,7 @@
     {
       "id": "brown-rice-syrup",
       "name": "Organic Fermented Brown Rice Syrup",
-      "score": 6.0,
+      "score": 6,
       "subtitle": "Natural maltose-glucose syrup (~GI 98) — steep rapid blood-sugar rise despite being fructose-free",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Oryza sativa",
@@ -765,7 +765,7 @@
     {
       "id": "barley-malt-syrup",
       "name": "Sprouted Organic Barley Malt Syrup",
-      "score": 9.4,
+      "score": 6.8,
       "subtitle": "Thick, dark, unrefined grain sweetener produced by naturally sprouting (malting) whole bar...",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Hordeum vulgare",
@@ -799,8 +799,8 @@
     {
       "id": "mishri",
       "name": "Ayurvedic Thread Mishri (Rock Sugar)",
-      "score": 9.5,
-      "subtitle": "Traditional unrefined, non-bleached crystallized cane sugar slowly grown over genuine cott...",
+      "score": 5.5,
+      "subtitle": "Crystallized Cane Sugar · Limit",
       "category": "Traditional Molasses & Prebiotic Syrups",
       "botanicalName": "Saccharum officinarum (Unrefined Crystallized)",
       "originClimate": "Ancient Indian Ayurvedic Traditions",
@@ -829,6 +829,211 @@
       ],
       "calories_kcal": 385,
       "calories": 385
+    },
+    {
+      "id": "high-fructose-corn-syrup",
+      "name": "High Fructose Corn Syrup (HFCS)",
+      "score": 1.5,
+      "subtitle": "Concentrated liquid glucose-fructose syrup (~42–55% unbound fructose) metabolized almost exclusively by the liver, driving triglycerides and fatty liver.",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Enzymatically Isomerized Corn Syrup",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Fatty Liver Risk · Avoid",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 281 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 76.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fatty Liver Risk",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/sweeteners/images/high-fructose-corn-syrup.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 281,
+        "carbohydrates_g": 76,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 76,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 281,
+      "calories": 281
+    },
+    {
+      "id": "liquid-glucose-syrup",
+      "name": "Liquid Glucose Syrup",
+      "score": 1.8,
+      "subtitle": "Pure refined starch hydrolysate with a glycemic index near 100 and zero vitamins, minerals, or fiber—driving instant blood sugar spikes.",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Hydrolyzed Starch Syrup",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Extreme GI ~100 · Avoid",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 286 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 75.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Extreme GI ~100",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/sweeteners/images/liquid-glucose-syrup.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 286,
+        "carbohydrates_g": 75,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 75,
+        "vitaminC_mg": 0,
+        "potassium_mg": 2
+      },
+      "calories_kcal": 286,
+      "calories": 286
+    },
+    {
+      "id": "aspartame",
+      "name": "Aspartame (E951)",
+      "score": 3,
+      "subtitle": "Artificial synthetic dipeptide sweetener ~200x sweeter than sugar; breaks down into phenylalanine, aspartic acid, and trace methanol.",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Synthetic L-Aspartyl-L-Phenylalanine Methyl Ester",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Artificial Sweetener · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 365 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Artificial Sweetener",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/sweeteners/images/aspartame.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 365,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 365,
+      "calories": 365
+    },
+    {
+      "id": "sucralose",
+      "name": "Sucralose (E955)",
+      "score": 3.2,
+      "subtitle": "Chemically chlorinated sugar molecule ~600x sweeter than sucrose; resists digestion yet alters gut microbiome bacteria and forms chloropropanols if baked at high heat.",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Chlorinated Sucrose Derivative",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Chlorinated Sweetener · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Chlorinated Sweetener",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/sweeteners/images/sucralose.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "saccharin",
+      "name": "Saccharin (E954)",
+      "score": 2.8,
+      "subtitle": "Oldest petroleum-derived non-nutritive sweetener (~300–400x sweeter than sugar) associated with gut flora shifts and metallic bitter aftertaste.",
+      "category": "Zero-Calorie Botanical Sweeteners",
+      "botanicalName": "Synthetic Benzoic Sulfimide",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Coal-Tar Sweetener · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Coal-Tar Sweetener",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/sweeteners/images/saccharin.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 0,
+      "calories": 0
     }
   ]
 }

@@ -470,11 +470,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 65,
         "carbohydrates_g": 4.8,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.4,
         "fat_g": 3.6,
         "sugars_g": 4.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 150
       },
       "healthBenefits": [
@@ -525,11 +525,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 97,
         "carbohydrates_g": 5.2,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.8,
         "fat_g": 6.9,
         "sugars_g": 5.2,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 178
       },
       "healthBenefits": [
@@ -580,11 +580,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 69,
         "carbohydrates_g": 4.5,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.6,
         "fat_g": 4.1,
         "sugars_g": 4.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 204
       },
       "healthBenefits": [
@@ -635,11 +635,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 54,
         "carbohydrates_g": 4.2,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.1,
         "fat_g": 2.9,
         "sugars_g": 4.2,
-        "vitaminC_mg": 5.0,
+        "vitaminC_mg": 5,
         "potassium_mg": 156
       },
       "healthBenefits": [
@@ -690,11 +690,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 108,
         "carbohydrates_g": 5.4,
-        "fiber_g": 0.0,
-        "protein_g": 6.0,
-        "fat_g": 7.0,
+        "fiber_g": 0,
+        "protein_g": 6,
+        "fat_g": 7,
         "sugars_g": 5.4,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 137
       },
       "healthBenefits": [
@@ -746,11 +746,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 35,
         "carbohydrates_g": 4.9,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.4,
         "fat_g": 0.1,
         "sugars_g": 4.9,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 156
       },
       "healthBenefits": [
@@ -802,11 +802,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 64,
         "carbohydrates_g": 4.8,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.5,
         "fat_g": 3.5,
         "sugars_g": 3.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 150
       },
       "healthBenefits": [
@@ -858,12 +858,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 130,
-        "carbohydrates_g": 4.0,
-        "fiber_g": 0.0,
-        "protein_g": 10.0,
-        "fat_g": 8.0,
+        "carbohydrates_g": 4,
+        "fiber_g": 0,
+        "protein_g": 10,
+        "fat_g": 8,
         "sugars_g": 3.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 140
       },
       "healthBenefits": [
@@ -913,12 +913,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 65,
-        "carbohydrates_g": 4.0,
-        "fiber_g": 0.0,
-        "protein_g": 11.0,
+        "carbohydrates_g": 4,
+        "fiber_g": 0,
+        "protein_g": 11,
         "fat_g": 0.2,
         "sugars_g": 3.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 160
       },
       "healthBenefits": [
@@ -969,11 +969,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 193,
         "carbohydrates_g": 4.6,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 2.4,
         "fat_g": 19.4,
         "sugars_g": 3.4,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 125
       },
       "healthBenefits": [
@@ -1025,11 +1025,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 75,
         "carbohydrates_g": 6.8,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 3.2,
         "fat_g": 3.5,
-        "sugars_g": 5.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 5,
+        "vitaminC_mg": 0,
         "potassium_mg": 145
       },
       "healthBenefits": [
@@ -1081,11 +1081,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 717,
         "carbohydrates_g": 0.5,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.8,
-        "fat_g": 81.0,
+        "fat_g": 81,
         "sugars_g": 0.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 24
       },
       "healthBenefits": [
@@ -1137,11 +1137,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 345,
         "carbohydrates_g": 2.8,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 2.1,
-        "fat_g": 37.0,
+        "fat_g": 37,
         "sugars_g": 2.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 95
       },
       "healthBenefits": [
@@ -1193,11 +1193,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 717,
         "carbohydrates_g": 0.1,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.9,
         "fat_g": 81.1,
         "sugars_g": 0.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 24
       },
       "healthBenefits": [
@@ -1250,11 +1250,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 280,
         "carbohydrates_g": 3.1,
-        "fiber_g": 0.0,
-        "protein_g": 22.0,
+        "fiber_g": 0,
+        "protein_g": 22,
         "fat_g": 19.5,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
         "potassium_mg": 95
       },
       "healthBenefits": [
@@ -1305,11 +1305,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 431,
         "carbohydrates_g": 4.1,
-        "fiber_g": 0.0,
-        "protein_g": 38.0,
-        "fat_g": 29.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "fiber_g": 0,
+        "protein_g": 38,
+        "fat_g": 29,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 125
       },
       "healthBenefits": [
@@ -1360,11 +1360,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 264,
         "carbohydrates_g": 4.1,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 14.2,
         "fat_g": 21.3,
         "sugars_g": 4.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 62
       },
       "healthBenefits": [
@@ -1415,11 +1415,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 150,
         "carbohydrates_g": 3.8,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 11.3,
-        "fat_g": 10.0,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 0.0,
+        "fat_g": 10,
+        "sugars_g": 3,
+        "vitaminC_mg": 0,
         "potassium_mg": 105
       },
       "healthBenefits": [
@@ -1470,11 +1470,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 356,
         "carbohydrates_g": 2.2,
-        "fiber_g": 0.0,
-        "protein_g": 25.0,
+        "fiber_g": 0,
+        "protein_g": 25,
         "fat_g": 27.4,
         "sugars_g": 2.2,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 121
       },
       "healthBenefits": [
@@ -1525,11 +1525,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 380,
         "carbohydrates_g": 1.5,
-        "fiber_g": 0.0,
-        "protein_g": 27.0,
-        "fat_g": 28.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "fiber_g": 0,
+        "protein_g": 27,
+        "fat_g": 28,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 130
       },
       "healthBenefits": [
@@ -1580,12 +1580,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 380,
-        "carbohydrates_g": 25.0,
-        "fiber_g": 0.0,
-        "protein_g": 15.0,
-        "fat_g": 25.0,
-        "sugars_g": 20.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 25,
+        "fiber_g": 0,
+        "protein_g": 15,
+        "fat_g": 25,
+        "sugars_g": 20,
+        "vitaminC_mg": 0,
         "potassium_mg": 320
       },
       "healthBenefits": [
@@ -1636,12 +1636,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 175,
-        "carbohydrates_g": 3.0,
-        "fiber_g": 0.0,
-        "protein_g": 18.0,
-        "fat_g": 10.0,
+        "carbohydrates_g": 3,
+        "fiber_g": 0,
+        "protein_g": 18,
+        "fat_g": 10,
         "sugars_g": 2.5,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 110
       },
       "healthBenefits": [
@@ -1693,11 +1693,11 @@
         "basis": "per 100 g edible portion, raw/prepared",
         "calories_kcal": 27,
         "carbohydrates_g": 5.1,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.9,
         "fat_g": 0.3,
         "sugars_g": 5.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 160
       },
       "healthBenefits": [
@@ -1735,7 +1735,7 @@
     },
     {
       "id": "colostrum-milk",
-      "name": "Colostrum Milk (Seem Paal / Ginnu / Beestings)",
+      "name": "Colostrum Milk (Beestings)",
       "slug": "colostrum-milk",
       "category": "Specialty Dairy",
       "botanicalName": "Bos indicus (First Postpartum Milk)",
@@ -1752,7 +1752,7 @@
         "basis": "per 100 g whole fresh colostrum",
         "calories_kcal": 130,
         "carbohydrates_g": 3.5,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 14.8,
         "fat_g": 6.2,
         "sugars_g": 3.4,
@@ -1774,13 +1774,444 @@
         "hero": "/dairy/images/colostrum-milk.webp"
       },
       "seo": {
-        "title": "Colostrum Milk (Seem Paal / Ginnu / Beestings) - Health Benefits & Nutrition",
+        "title": "Colostrum Milk (Beestings) - Health Benefits & Nutrition",
         "description": "Nature’s first immunity elixir packed with bioactive immunoglobulins (IgG), lactoferrin & peptides that repair the gut wall",
-        "keywords": "Seem Paal, Seempaal, Ginnu, Junnu, Kharvas, Bovine Colostrum"
+        "keywords": "Colostrum Milk, Colostrum Milk, Ginnu, Junnu, Kharvas, Bovine Colostrum"
       },
       "sources": [],
       "published": true,
       "image": "/dairy/images/colostrum-milk.webp"
+    },
+    {
+      "id": "milk-powder",
+      "name": "Milk Powder (Dairy Whitener / Spray-Dried Milk)",
+      "slug": "milk-powder",
+      "category": "Milk Solids & Whey",
+      "botanicalName": "High-Heat Spray-Dried Cow Milk Solids",
+      "commonNames": [
+        "Milk Powder",
+        "Dairy Whitener",
+        "Spray-Dried Milk Powder",
+        "Instant Milk Powder"
+      ],
+      "description": "High-heat spray-dried milk solids (often sold with added sugar/maltodextrin) carrying oxidized cholesterol — prefer fresh milk.",
+      "nutrition": {
+        "basis": "per 100 g dry powder",
+        "calories_kcal": 496,
+        "carbohydrates_g": 38.4,
+        "fiber_g": 0,
+        "protein_g": 26.3,
+        "fat_g": 26.7,
+        "sugars_g": 38.4,
+        "vitaminC_mg": 8,
+        "potassium_mg": 1330
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Commercial dairy whiteners frequently add refined white sugar, maltodextrin, and anti-caking agents.",
+        "High-temperature spray-drying creates oxysterols (oxidized cholesterol) and heat-damaged Maillard compounds.",
+        "Lacks beneficial live probiotics and native enzymes found in fresh milk and curd."
+      ],
+      "servingSuggestions": "Use only occasionally when fresh milk is unavailable; choose unsweetened whole A2 milk or plain yogurt daily.",
+      "selectionTips": "Avoid 'dairy whitener' blends with added sugar or vegetable oils—read the ingredient list carefully.",
+      "storageTips": "Keep sealed in an airtight glass jar in a cool dry pantry if kept for travel/emergency baking.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/milk-powder.webp",
+        "hero": "/dairy/images/milk-powder.webp"
+      },
+      "seo": {
+        "title": "Milk Powder (Dairy Whitener / Spray-Dried Milk) - Health Risks, Nutrition & Better Alternatives",
+        "description": "High-heat spray-dried milk solids (often sold with added sugar/maltodextrin) carrying oxidized cholesterol — prefer fresh milk.",
+        "keywords": "Milk Powder, Dairy Whitener, Spray-Dried Milk Powder, Instant Milk Powder"
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)",
+        "WHO / EFSA Food Safety Assessments"
+      ],
+      "published": true,
+      "image": "/dairy/images/milk-powder.webp"
+    },
+    {
+      "id": "cheese-slices",
+      "name": "Processed Cheese Slices",
+      "slug": "cheese-slices",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Emulsified Processed Cheese / Analogue Blend",
+      "commonNames": [
+        "Cheese Slices",
+        "Processed Cheese Slices",
+        "Burger Cheese",
+        "Analogue Cheese"
+      ],
+      "description": "Ultra-processed cheese slices blended with phosphate emulsifiers, high sodium & sometimes palm oil — swap for real cheddar or paneer.",
+      "nutrition": {
+        "basis": "per 100 g processed slices",
+        "calories_kcal": 330,
+        "carbohydrates_g": 3.5,
+        "fiber_g": 0,
+        "protein_g": 18,
+        "fat_g": 27,
+        "sugars_g": 2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 165
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Contains inorganic sodium phosphate emulsifiers linked to vascular stiffness and renal phosphate load.",
+        "Very high sodium (~1,200-1,600mg/100g), contributing to hypertension.",
+        "Many budget slices are 'cheese analogues' made with palm oil, starch, and synthetic color."
+      ],
+      "servingSuggestions": "Swap processed singles for real block cheddar, fresh mozzarella, or homemade paneer.",
+      "selectionTips": "Check ingredient labels: real cheese contains only milk, cultures, salt, and enzymes—avoid slices listing emulsifiers E339/E452 or palm oil.",
+      "storageTips": "Refrigerate if purchased, or replace altogether with real block cheese.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/cheese-slices.webp",
+        "hero": "/dairy/images/cheese-slices.webp"
+      },
+      "seo": {
+        "title": "Processed Cheese Slices - Health Risks, Nutrition & Better Alternatives",
+        "description": "Ultra-processed cheese slices blended with phosphate emulsifiers, high sodium & sometimes palm oil — swap for real cheddar or paneer.",
+        "keywords": "Cheese Slices, Processed Cheese Slices, Burger Cheese, Analogue Cheese"
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)",
+        "WHO / EFSA Food Safety Assessments"
+      ],
+      "published": true,
+      "image": "/dairy/images/cheese-slices.webp"
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi Cheese",
+      "slug": "halloumi",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Sheep & Goat Milk Semi-Hard Curd",
+      "commonNames": [
+        "Halloumi Cheese"
+      ],
+      "description": "Traditional Cypriot brined sheep-and-goat cheese delivering 22g protein and high calcium with a high melting point ideal for grilling.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 321,
+        "carbohydrates_g": 2.2,
+        "fiber_g": 0,
+        "protein_g": 22,
+        "fat_g": 25,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 140
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": [
+        "Fairly high in brine sodium (~1,100mg/100g)—rinse or enjoy moderate 30–40g portions."
+      ],
+      "servingSuggestions": "Firm grilled protein & calcium cheese",
+      "selectionTips": "Choose fresh, minimally processed Halloumi Cheese without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/halloumi.webp",
+        "hero": "/dairy/images/halloumi.webp"
+      },
+      "seo": {
+        "title": "Halloumi Cheese - Nutrition, Health Score & Awareness",
+        "description": "Traditional Cypriot brined sheep-and-goat cheese delivering 22g protein and high calcium with a high melting point ideal for grilling.",
+        "keywords": "halloumi"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/halloumi.webp"
+    },
+    {
+      "id": "burrata",
+      "name": "Fresh Burrata Cheese",
+      "slug": "burrata",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Fresh Stretched Buffalo/Cow Curd",
+      "commonNames": [
+        "Fresh Burrata Cheese"
+      ],
+      "description": "Artisanal Italian mozzarella pouch filled with fresh stracciatella curds, delivering bioavailable calcium and gentle dairy protein without phosphate emulsifiers.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 250,
+        "carbohydrates_g": 2,
+        "fiber_g": 0,
+        "protein_g": 14,
+        "fat_g": 21,
+        "sugars_g": 2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 90
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": [
+        "Rich in dairy fat—pair moderate portions with tomatoes, arugula, and olive oil."
+      ],
+      "servingSuggestions": "Additive-free fresh artisan dairy",
+      "selectionTips": "Choose fresh, minimally processed Fresh Burrata Cheese without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/burrata.webp",
+        "hero": "/dairy/images/burrata.webp"
+      },
+      "seo": {
+        "title": "Fresh Burrata Cheese - Nutrition, Health Score & Awareness",
+        "description": "Artisanal Italian mozzarella pouch filled with fresh stracciatella curds, delivering bioavailable calcium and gentle dairy protein without phosphate emulsifiers.",
+        "keywords": "burrata"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/burrata.webp"
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone Cream Cheese",
+      "slug": "mascarpone",
+      "category": "Traditional Creams & Butters",
+      "botanicalName": "Acid-Coagulated Sweet Cream",
+      "commonNames": [
+        "Mascarpone Cream Cheese"
+      ],
+      "description": "Silky Italian triple-cream cheese with mild sweetness and fat-soluble vitamin A, though very energy-dense (44g fat).",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 429,
+        "carbohydrates_g": 4,
+        "fiber_g": 0,
+        "protein_g": 4.8,
+        "fat_g": 44,
+        "sugars_g": 4,
+        "vitaminC_mg": 0,
+        "potassium_mg": 110
+      },
+      "healthBenefits": [
+        "Sustained Cellular Energy"
+      ],
+      "cautions": [
+        "Very calorie-dense (429 kcal, 29g saturated fat per 100g)—reserve for small culinary portions."
+      ],
+      "servingSuggestions": "Rich dessert/culinary cream in small portions",
+      "selectionTips": "Choose fresh, minimally processed Mascarpone Cream Cheese without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/mascarpone.webp",
+        "hero": "/dairy/images/mascarpone.webp"
+      },
+      "seo": {
+        "title": "Mascarpone Cream Cheese - Nutrition, Health Score & Awareness",
+        "description": "Silky Italian triple-cream cheese with mild sweetness and fat-soluble vitamin A, though very energy-dense (44g fat).",
+        "keywords": "mascarpone"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/mascarpone.webp"
+    },
+    {
+      "id": "brie",
+      "name": "Brie Cheese (Cultured)",
+      "slug": "brie",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Penicillium candidum Soft-Ripened Milk",
+      "commonNames": [
+        "Brie Cheese (Cultured)"
+      ],
+      "description": "Soft-ripened fermented cow cheese packing 20.8g protein, probiotics, vitamin B12, and vitamin K2 menaquinones.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 334,
+        "carbohydrates_g": 0.5,
+        "fiber_g": 0,
+        "protein_g": 20.8,
+        "fat_g": 27.7,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 152
+      },
+      "healthBenefits": [
+        "Muscle Tissue & Amino Acids",
+        "Cardiovascular Support",
+        "Digestive Health"
+      ],
+      "cautions": [
+        "Pasteurized versions are safer during pregnancy than unpasteurized soft cheeses."
+      ],
+      "servingSuggestions": "Fermented artisan protein & vitamin K2",
+      "selectionTips": "Choose fresh, minimally processed Brie Cheese (Cultured) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/brie.webp",
+        "hero": "/dairy/images/brie.webp"
+      },
+      "seo": {
+        "title": "Brie Cheese (Cultured) - Nutrition, Health Score & Awareness",
+        "description": "Soft-ripened fermented cow cheese packing 20.8g protein, probiotics, vitamin B12, and vitamin K2 menaquinones.",
+        "keywords": "brie, brie cheese"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/brie.webp"
+    },
+    {
+      "id": "blue-cheese",
+      "name": "Blue Cheese (Roquefort / Gorgonzola)",
+      "slug": "blue-cheese",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Penicillium roqueforti Fermented Curd",
+      "commonNames": [
+        "Blue Cheese (Roquefort / Gorgonzola)"
+      ],
+      "description": "Tangy aged fermented cheese rich in bioactive peptides, calcium (528mg), spermidine polyamines, and probiotics.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 353,
+        "carbohydrates_g": 2.3,
+        "fiber_g": 0,
+        "protein_g": 21.4,
+        "fat_g": 28.7,
+        "sugars_g": 2.3,
+        "vitaminC_mg": 0,
+        "potassium_mg": 256
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Muscle Tissue & Amino Acids",
+        "Digestive Health"
+      ],
+      "cautions": [
+        "High sodium (~1,146mg/100g) and mold cultures—use small crumbles over salads and avoid in pregnancy unless cooked thoroughly."
+      ],
+      "servingSuggestions": "Flavorful small-crumb probiotic calcium boost",
+      "selectionTips": "Choose fresh, minimally processed Blue Cheese (Roquefort / Gorgonzola) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/blue-cheese.webp",
+        "hero": "/dairy/images/blue-cheese.webp"
+      },
+      "seo": {
+        "title": "Blue Cheese (Roquefort / Gorgonzola) - Nutrition, Health Score & Awareness",
+        "description": "Tangy aged fermented cheese rich in bioactive peptides, calcium (528mg), spermidine polyamines, and probiotics.",
+        "keywords": "blue cheese, gorgonzola, roquefort"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/blue-cheese.webp"
+    },
+    {
+      "id": "ayran",
+      "name": "Ayran (Salted Probiotic Yogurt Drink)",
+      "slug": "ayran",
+      "category": "Cultured & Probiotic",
+      "botanicalName": "Churned Cultured Yogurt & Water",
+      "commonNames": [
+        "Ayran (Salted Probiotic Yogurt Drink)"
+      ],
+      "description": "Refreshing Middle Eastern and Turkish cultured yogurt drink rich in live lactobacilli, cooling hydration, and gut-soothing protein.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 42,
+        "carbohydrates_g": 3.2,
+        "fiber_g": 0,
+        "protein_g": 2.3,
+        "fat_g": 2.1,
+        "sugars_g": 3.2,
+        "vitaminC_mg": 0.3,
+        "potassium_mg": 120
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Sustained Cellular Energy",
+        "Immune Defense"
+      ],
+      "cautions": [
+        "Lightly salted—check salt levels if managing strict sodium-restricted hypertension."
+      ],
+      "servingSuggestions": "Cooling probiotic hydration with meals",
+      "selectionTips": "Choose fresh, minimally processed Ayran (Salted Probiotic Yogurt Drink) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/ayran.webp",
+        "hero": "/dairy/images/ayran.webp"
+      },
+      "seo": {
+        "title": "Ayran (Salted Probiotic Yogurt Drink) - Nutrition, Health Score & Awareness",
+        "description": "Refreshing Middle Eastern and Turkish cultured yogurt drink rich in live lactobacilli, cooling hydration, and gut-soothing protein.",
+        "keywords": "ayran, laban"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/ayran.webp"
+    },
+    {
+      "id": "condensed-milk",
+      "name": "Sweetened Condensed Milk",
+      "slug": "condensed-milk",
+      "category": "Milk Solids & Whey",
+      "botanicalName": "Evaporated Milk + ~45% Sucrose Syrup",
+      "commonNames": [
+        "Sweetened Condensed Milk"
+      ],
+      "description": "Thick canned milk concentrated with roughly 45–54g refined white sugar per 100g, driving extreme glycemic load and dental/metabolic stress.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 321,
+        "carbohydrates_g": 54.4,
+        "fiber_g": 0,
+        "protein_g": 7.9,
+        "fat_g": 8.7,
+        "sugars_g": 54.4,
+        "vitaminC_mg": 2.6,
+        "potassium_mg": 371
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Over half its weight (~54g/100g) is concentrated sugar and lactose, spiking blood glucose and triglycerides rapidly.",
+        "Frequently paired with coffee and heavy desserts, promoting fatty liver and weight gain when eaten routinely."
+      ],
+      "servingSuggestions": "Limit strictly; replace with unsweetened evaporated milk or fresh milk",
+      "selectionTips": "Limit strictly; replace with unsweetened evaporated milk or fresh milk",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/dairy/images/condensed-milk.webp",
+        "hero": "/dairy/images/condensed-milk.webp"
+      },
+      "seo": {
+        "title": "Sweetened Condensed Milk - Nutrition, Health Score & Awareness",
+        "description": "Thick canned milk concentrated with roughly 45–54g refined white sugar per 100g, driving extreme glycemic load and dental/metabolic stress.",
+        "keywords": "condensed milk, sweetened condensed milk"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/dairy/images/condensed-milk.webp"
     }
   ]
 }

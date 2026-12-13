@@ -1,11 +1,12 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Share2, Heart, Check, ZoomIn } from 'lucide-react';
+import { Share2, ZoomIn } from 'lucide-react';
 import { Badge } from '../ui/Badge';
 import { StarRating } from '../ui/StarRating';
 import { FoodItem } from '../../types/food';
 import { ImageLightboxModal } from '../modals/ImageLightboxModal';
+import { ShareFoodModal } from '../modals/ShareFoodModal';
 
 interface FoodHeaderCardProps {
   food: FoodItem;
@@ -13,57 +14,24 @@ interface FoodHeaderCardProps {
 }
 
 export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideActions = false }) => {
-  const [isSaved, setIsSaved] = useState(false);
-  const [copied, setCopied] = useState(false);
+  const [isShareOpen, setIsShareOpen] = useState(false);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
-
-  const handleShare = () => {
-    navigator.clipboard.writeText(window.location.href);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
 
   const botanical = (food as any).botanicalName;
   const subtitle = botanical
     ? `${botanical} • ${food.type || food.category}`
     : `${food.type || food.category || 'Nutrient-rich whole food'}`;
 
-  const numericScore = Number((food as any).healthScore?.overall ?? food.rating ?? (food as any).score ?? 8.5);
+  const rawScore = Number((food as any).healthScore?.overall ?? (food as any).score ?? food.rating ?? 8.5);
+  const numericScore = rawScore > 10 ? rawScore / 10 : rawScore;
   const isDanger = numericScore < 6;
   const isModerate = numericScore >= 6 && numericScore < 8;
 
   return (
     <div className="space-y-6">
-      {/* Share / Save Actions Bar */}
-      {!hideActions && (
-        <div className="flex items-center justify-end gap-2 text-xs sm:text-sm">
-          <button
-            onClick={handleShare}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer shadow-2xs"
-            title="Copy link to food"
-          >
-            {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Share2 className="w-3.5 h-3.5 text-slate-500" />}
-            <span>{copied ? 'Copied!' : 'Share'}</span>
-          </button>
-
-          <button
-            onClick={() => setIsSaved(!isSaved)}
-            className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-colors cursor-pointer shadow-2xs ${
-              isSaved
-                ? 'bg-rose-50 text-rose-600 border-rose-200 dark:bg-rose-950/50 dark:border-rose-900 dark:text-rose-400'
-                : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800'
-            }`}
-            title="Save food item"
-          >
-            <Heart className={`w-3.5 h-3.5 ${isSaved ? 'fill-rose-500 text-rose-500' : 'text-slate-500'}`} />
-            <span>{isSaved ? 'Saved' : 'Save'}</span>
-          </button>
-        </div>
-      )}
-
       {/* Main Header Content: Image + Details */}
       <div
-        className={`grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-center bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border shadow-sm w-full max-w-full overflow-hidden ${
+        className={`grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-center bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-7 border shadow-sm w-full max-w-full overflow-visible ${
           isDanger
             ? 'border-rose-300 dark:border-rose-800/80'
             : 'border-slate-200/90 dark:border-slate-800'
@@ -109,17 +77,32 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
 
         {/* Right Info */}
         <div className="md:col-span-7 space-y-4">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            {food.name}
-          </h1>
+          <div className="flex items-start justify-between gap-3">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight min-w-0">
+              {food.name}
+            </h1>
+
+            {!hideActions && (
+              <button
+                type="button"
+                onClick={() => setIsShareOpen(true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-200 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors cursor-pointer shadow-2xs shrink-0 mt-1"
+                title={`Share ${food.name}`}
+                aria-label={`Share ${food.name}`}
+              >
+                <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Share</span>
+              </button>
+            )}
+          </div>
 
           <div className="flex flex-wrap items-center gap-3">
             <Badge variant={isDanger ? 'danger' : isModerate ? 'warning' : 'superfood'} size="md">
               {food.badge}
             </Badge>
             <StarRating
-              rating={isDanger ? Math.max(1, Number((numericScore / 2).toFixed(1))) : food.rating}
-              reviewCount={food.reviewCount}
+              rating={numericScore}
+              score={numericScore}
               showNumeric
             />
           </div>
@@ -173,6 +156,17 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
         title={food.name}
         subtitle={subtitle}
         badge={food.badge}
+      />
+
+      {/* Rich Food Share Modal */}
+      <ShareFoodModal
+        isOpen={isShareOpen}
+        onClose={() => setIsShareOpen(false)}
+        title={food.name}
+        description={food.description}
+        imageSrc={food.image}
+        healthRating={numericScore}
+        category={food.category || food.type}
       />
     </div>
   );

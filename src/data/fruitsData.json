@@ -960,11 +960,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
         "carbohydrates_g": 11.1,
-        "fiber_g": 2.0,
+        "fiber_g": 2,
         "protein_g": 1.4,
         "fat_g": 0.4,
         "sugars_g": 9.2,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 259
       },
       "calories_kcal": 50,
@@ -1080,7 +1080,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 13.0,
+        "carbohydrates_g": 13,
         "fiber_g": 2.9,
         "protein_g": 1.2,
         "fat_g": 0.6,
@@ -1124,7 +1124,7 @@
         "protein_g": 2.2,
         "fat_g": 0.7,
         "sugars_g": 11.2,
-        "vitaminC_mg": 30.0,
+        "vitaminC_mg": 30,
         "potassium_mg": 348
       },
       "calories_kcal": 50,
@@ -1197,7 +1197,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 16.0,
+        "carbohydrates_g": 16,
         "fiber_g": 0.9,
         "protein_g": 0.7,
         "fat_g": 0.2,
@@ -1241,7 +1241,7 @@
         "protein_g": 1.3,
         "fat_g": 0.1,
         "sugars_g": 13.8,
-        "vitaminC_mg": 84.0,
+        "vitaminC_mg": 84,
         "potassium_mg": 266
       },
       "calories_kcal": 50,
@@ -1357,7 +1357,7 @@
         "fiber_g": 4.4,
         "protein_g": 1.7,
         "fat_g": 0.6,
-        "sugars_g": 18.0,
+        "sugars_g": 18,
         "vitaminC_mg": 36.3,
         "potassium_mg": 382
       },
@@ -1394,7 +1394,7 @@
         "calories_kcal": 50,
         "carbohydrates_g": 16.8,
         "fiber_g": 3.3,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.3,
         "sugars_g": 13.5,
         "vitaminC_mg": 20.6,
@@ -1431,11 +1431,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 20.0,
+        "carbohydrates_g": 20,
         "fiber_g": 5.3,
         "protein_g": 0.4,
         "fat_g": 1.1,
-        "sugars_g": 14.0,
+        "sugars_g": 14,
         "vitaminC_mg": 14.7,
         "potassium_mg": 193
       },
@@ -1472,9 +1472,9 @@
         "calories_kcal": 50,
         "carbohydrates_g": 6.7,
         "fiber_g": 2.8,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.3,
-        "sugars_g": 4.0,
+        "sugars_g": 4,
         "vitaminC_mg": 34.4,
         "potassium_mg": 133
       },
@@ -2007,8 +2007,8 @@
         "fiber_g": 2.8,
         "protein_g": 0.8,
         "fat_g": 0.3,
-        "sugars_g": 7.0,
-        "vitaminC_mg": 53.0,
+        "sugars_g": 7,
+        "vitaminC_mg": 53,
         "potassium_mg": 490
       },
       "calories_kcal": 50,
@@ -2043,11 +2043,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
         "carbohydrates_g": 9.6,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 0.8,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": 8.6,
-        "vitaminC_mg": 61.0,
+        "vitaminC_mg": 61,
         "potassium_mg": 216
       },
       "calories_kcal": 50,
@@ -2211,7 +2211,7 @@
         "protein_g": 1.4,
         "fat_g": 0.4,
         "sugars_g": 7.4,
-        "vitaminC_mg": 181.0,
+        "vitaminC_mg": 181,
         "potassium_mg": 322
       },
       "calories_kcal": 50,
@@ -2250,7 +2250,7 @@
         "protein_g": 1.4,
         "fat_g": 0.2,
         "sugars_g": 7.4,
-        "vitaminC_mg": 41.0,
+        "vitaminC_mg": 41,
         "potassium_mg": 275
       },
       "calories_kcal": 50,
@@ -2288,7 +2288,7 @@
         "fiber_g": 4.6,
         "protein_g": 0.4,
         "fat_g": 0.1,
-        "sugars_g": 4.0,
+        "sugars_g": 4,
         "vitaminC_mg": 13.3,
         "potassium_mg": 85
       },
@@ -2324,11 +2324,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
         "carbohydrates_g": 18.4,
-        "fiber_g": 7.0,
+        "fiber_g": 7,
         "protein_g": 0.7,
         "fat_g": 0.5,
         "sugars_g": 11.4,
-        "vitaminC_mg": 36.0,
+        "vitaminC_mg": 36,
         "potassium_mg": 280
       },
       "calories_kcal": 50,
@@ -2367,7 +2367,7 @@
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": 12.5,
-        "vitaminC_mg": 15.0,
+        "vitaminC_mg": 15,
         "potassium_mg": 197
       },
       "calories_kcal": 50,
@@ -2441,11 +2441,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
         "carbohydrates_g": 31.8,
-        "fiber_g": 5.0,
+        "fiber_g": 5,
         "protein_g": 7.1,
         "fat_g": 0.6,
-        "sugars_g": 20.0,
-        "vitaminC_mg": 8.0,
+        "sugars_g": 20,
+        "vitaminC_mg": 8,
         "potassium_mg": 600
       },
       "calories_kcal": 50,
@@ -2483,8 +2483,8 @@
         "fiber_g": 2.9,
         "protein_g": 1.8,
         "fat_g": 0.4,
-        "sugars_g": 28.0,
-        "vitaminC_mg": 60.0,
+        "sugars_g": 28,
+        "vitaminC_mg": 60,
         "potassium_mg": 600
       },
       "calories_kcal": 50,
@@ -2523,7 +2523,7 @@
         "protein_g": 0.9,
         "fat_g": 0.6,
         "sugars_g": 4.4,
-        "vitaminC_mg": 600.0,
+        "vitaminC_mg": 600,
         "potassium_mg": 198
       },
       "calories_kcal": 50,
@@ -2557,12 +2557,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 14.0,
+        "carbohydrates_g": 14,
         "fiber_g": 1.5,
         "protein_g": 0.7,
         "fat_g": 0.2,
-        "sugars_g": 12.0,
-        "vitaminC_mg": 18.0,
+        "sugars_g": 12,
+        "vitaminC_mg": 18,
         "potassium_mg": 55
       },
       "calories_kcal": 50,
@@ -2597,11 +2597,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
         "carbohydrates_g": 20.2,
-        "fiber_g": 2.0,
+        "fiber_g": 2,
         "protein_g": 1.2,
         "fat_g": 0.2,
-        "sugars_g": 17.0,
-        "vitaminC_mg": 69.0,
+        "sugars_g": 17,
+        "vitaminC_mg": 69,
         "potassium_mg": 250
       },
       "calories_kcal": 50,
@@ -2635,12 +2635,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 10.0,
+        "carbohydrates_g": 10,
         "fiber_g": 1.6,
         "protein_g": 0.6,
         "fat_g": 0.2,
-        "sugars_g": 8.0,
-        "vitaminC_mg": 9.0,
+        "sugars_g": 8,
+        "vitaminC_mg": 9,
         "potassium_mg": 260
       },
       "calories_kcal": 50,
@@ -2674,11 +2674,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 20.0,
+        "carbohydrates_g": 20,
         "fiber_g": 5.3,
         "protein_g": 0.4,
         "fat_g": 1.1,
-        "sugars_g": 14.0,
+        "sugars_g": 14,
         "vitaminC_mg": 14.7,
         "potassium_mg": 193
       },
@@ -2796,7 +2796,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 8.1,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 228
       },
       "calories_kcal": 50,
@@ -2834,7 +2834,7 @@
         "fiber_g": 2.3,
         "protein_g": 1.3,
         "fat_g": 0.4,
-        "sugars_g": 15.0,
+        "sugars_g": 15,
         "vitaminC_mg": 18.4,
         "potassium_mg": 499
       },
@@ -2873,8 +2873,8 @@
         "fiber_g": 4.9,
         "protein_g": 1.1,
         "fat_g": 0.2,
-        "sugars_g": 11.0,
-        "vitaminC_mg": 29.0,
+        "sugars_g": 11,
+        "vitaminC_mg": 29,
         "potassium_mg": 490
       },
       "calories_kcal": 50,
@@ -2908,7 +2908,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 13.0,
+        "carbohydrates_g": 13,
         "fiber_g": 6.4,
         "protein_g": 0.7,
         "fat_g": 0.6,
@@ -2951,8 +2951,8 @@
         "fiber_g": 4.9,
         "protein_g": 1.9,
         "fat_g": 0.7,
-        "sugars_g": 5.0,
-        "vitaminC_mg": 28.0,
+        "sugars_g": 5,
+        "vitaminC_mg": 28,
         "potassium_mg": 292
       },
       "calories_kcal": 50,
@@ -2986,7 +2986,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 13.0,
+        "carbohydrates_g": 13,
         "fiber_g": 2.9,
         "protein_g": 1.2,
         "fat_g": 0.6,
@@ -3029,7 +3029,7 @@
         "fiber_g": 3.8,
         "protein_g": 1.5,
         "fat_g": 5.3,
-        "sugars_g": 14.0,
+        "sugars_g": 14,
         "vitaminC_mg": 19.7,
         "potassium_mg": 436
       },
@@ -3064,11 +3064,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 21.0,
+        "carbohydrates_g": 21,
         "fiber_g": 2.5,
         "protein_g": 0.8,
         "fat_g": 0.4,
-        "sugars_g": 16.0,
+        "sugars_g": 16,
         "vitaminC_mg": 8.4,
         "potassium_mg": 428
       },
@@ -3104,11 +3104,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
         "carbohydrates_g": 11.5,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 0.7,
         "fat_g": 0.5,
-        "sugars_g": 7.0,
-        "vitaminC_mg": 44.0,
+        "sugars_g": 7,
+        "vitaminC_mg": 44,
         "potassium_mg": 103
       },
       "calories_kcal": 50,
@@ -3146,8 +3146,8 @@
         "fiber_g": 5.3,
         "protein_g": 1.1,
         "fat_g": 0.3,
-        "sugars_g": 7.0,
-        "vitaminC_mg": 21.0,
+        "sugars_g": 7,
+        "vitaminC_mg": 21,
         "potassium_mg": 196
       },
       "calories_kcal": 50,
@@ -3181,12 +3181,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 13.0,
+        "carbohydrates_g": 13,
         "fiber_g": 5.3,
         "protein_g": 1.5,
         "fat_g": 0.4,
         "sugars_g": 7.9,
-        "vitaminC_mg": 24.0,
+        "vitaminC_mg": 24,
         "potassium_mg": 220
       },
       "calories_kcal": 50,
@@ -3220,12 +3220,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 9.0,
-        "fiber_g": 6.0,
+        "carbohydrates_g": 9,
+        "fiber_g": 6,
         "protein_g": 1.3,
         "fat_g": 0.8,
-        "sugars_g": 6.0,
-        "vitaminC_mg": 158.0,
+        "sugars_g": 6,
+        "vitaminC_mg": 158,
         "potassium_mg": 210
       },
       "calories_kcal": 50,
@@ -3259,8 +3259,8 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 50,
-        "carbohydrates_g": 77.0,
-        "fiber_g": 13.0,
+        "carbohydrates_g": 77,
+        "fiber_g": 13,
         "protein_g": 14.3,
         "fat_g": 0.4,
         "sugars_g": 45.6,
@@ -3303,7 +3303,7 @@
         "protein_g": 1.4,
         "fat_g": 0.5,
         "sugars_g": 4.3,
-        "vitaminC_mg": 21.0,
+        "vitaminC_mg": 21,
         "potassium_mg": 162
       },
       "calories_kcal": 50,
@@ -3350,7 +3350,7 @@
     },
     {
       "id": "ice-apple",
-      "name": "Ice Apple (Nungu / Tadgola)",
+      "name": "Ice Apple (Palmyra Palm Fruit)",
       "score": 9.3,
       "subtitle": "Translucent hydrating super-fruit rich in cooling electrolytes",
       "category": "tropical",
@@ -3385,7 +3385,7 @@
         "protein_g": 0.8,
         "fat_g": 0.1,
         "sugars_g": 8.5,
-        "vitaminC_mg": 5.0,
+        "vitaminC_mg": 5,
         "potassium_mg": 180,
         "calcium_mg": 27
       },
@@ -3473,7 +3473,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 9.2,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 165
       },
       "calories_kcal": 60,
@@ -3516,7 +3516,7 @@
         "protein_g": 1.3,
         "fat_g": 0.4,
         "sugars_g": 10.1,
-        "vitaminC_mg": 22.0,
+        "vitaminC_mg": 22,
         "potassium_mg": 350,
         "iron_mg": 3.1,
         "calcium_mg": 129
@@ -3526,8 +3526,8 @@
     },
     {
       "id": "star-gooseberry",
-      "name": "Star Gooseberry (Aranelli)",
-      "score": 9.0,
+      "name": "Star Gooseberry (Otaheite Gooseberry)",
+      "score": 9,
       "subtitle": "Ribbed sour tree berry delivering intense Vitamin C & digestive zest",
       "category": "tropical",
       "botanicalName": "Phyllanthus acidus",
@@ -3605,7 +3605,7 @@
         "protein_g": 1.5,
         "fat_g": 0.2,
         "sugars_g": 7.2,
-        "vitaminC_mg": 14.0,
+        "vitaminC_mg": 14,
         "potassium_mg": 195,
         "calcium_mg": 42
       },
@@ -3648,7 +3648,7 @@
         "fiber_g": 3.1,
         "protein_g": 0.8,
         "fat_g": 0.2,
-        "sugars_g": 8.0,
+        "sugars_g": 8,
         "vitaminC_mg": 10.5,
         "potassium_mg": 175,
         "calcium_mg": 32
@@ -3659,7 +3659,7 @@
     {
       "id": "asian-pear",
       "name": "Asian Pear (Nashi Pear)",
-      "score": 9.0,
+      "score": 9,
       "subtitle": "Crisp round water pear delivering refreshing crunch & soluble fiber",
       "category": "pome",
       "botanicalName": "Pyrus pyrifolia",
@@ -3821,7 +3821,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 75,
         "carbohydrates_g": 17.71,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 1.57,
         "fat_g": 0.68,
         "sugars_g": 12.87,
@@ -3869,7 +3869,7 @@
         "protein_g": 0.75,
         "fat_g": 0.54,
         "sugars_g": 5.74,
-        "vitaminC_mg": 11.0,
+        "vitaminC_mg": 11,
         "potassium_mg": 80
       },
       "calories_kcal": 54,
@@ -3911,8 +3911,8 @@
         "fiber_g": 3.4,
         "protein_g": 0.9,
         "fat_g": 0.2,
-        "sugars_g": 11.0,
-        "vitaminC_mg": 130.0,
+        "sugars_g": 11,
+        "vitaminC_mg": 130,
         "potassium_mg": 220,
         "calcium_mg": 22
       },
@@ -3956,7 +3956,7 @@
         "protein_g": 1.45,
         "fat_g": 0.46,
         "sugars_g": 20.14,
-        "vitaminC_mg": 23.0,
+        "vitaminC_mg": 23,
         "potassium_mg": 454,
         "vitaminB6_mg": 0.72
       },
@@ -4000,7 +4000,7 @@
         "protein_g": 0.9,
         "fat_g": 0.2,
         "sugars_g": 4.8,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 110
       },
       "calories_kcal": 38,
@@ -4008,7 +4008,7 @@
     },
     {
       "id": "red-banana",
-      "name": "Red Banana (Sevvazhai / Dacca Red)",
+      "name": "Red Banana (Dacca Red)",
       "score": 9.4,
       "subtitle": "Beta-carotene rich crimson banana supporting vision, hemoglobin & cellular defense",
       "category": "tropical",
@@ -4051,10 +4051,10 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 90,
         "carbohydrates_g": 22.8,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 1.3,
         "fat_g": 0.3,
-        "sugars_g": 12.0,
+        "sugars_g": 12,
         "vitaminC_mg": 9.8,
         "potassium_mg": 358
       },
@@ -4063,7 +4063,7 @@
     },
     {
       "id": "nendran-banana",
-      "name": "Nendran Banana (Kerala Plantain)",
+      "name": "Cooking Plantain (Kerala Plantain)",
       "score": 9.3,
       "subtitle": "High-potassium heritage plantain delivering sustained energy and gentle digestion",
       "category": "tropical",
@@ -4109,8 +4109,8 @@
         "fiber_g": 3.2,
         "protein_g": 1.2,
         "fat_g": 0.2,
-        "sugars_g": 14.0,
-        "vitaminC_mg": 12.0,
+        "sugars_g": 14,
+        "vitaminC_mg": 12,
         "potassium_mg": 420
       },
       "calories_kcal": 112,
@@ -4118,7 +4118,7 @@
     },
     {
       "id": "yelakki-banana",
-      "name": "Yelakki Banana (Elakki / Baby Banana)",
+      "name": "Baby Banana (Lady Finger)",
       "score": 9.2,
       "subtitle": "Aromatic miniature dessert banana with delicate sweetness and easy digestibility",
       "category": "tropical",
@@ -4169,7 +4169,7 @@
     },
     {
       "id": "rasthali-banana",
-      "name": "Rasthali Banana (Silk Banana / Malbhog)",
+      "name": "Silk Banana",
       "score": 9.1,
       "subtitle": "Silky melt-in-mouth dessert banana revered in traditional wellness for cooling digestive harmony",
       "category": "tropical",
@@ -4212,7 +4212,7 @@
         "protein_g": 1.15,
         "fat_g": 0.25,
         "sugars_g": 14.2,
-        "vitaminC_mg": 8.0,
+        "vitaminC_mg": 8,
         "potassium_mg": 350
       },
       "calories_kcal": 92,
@@ -4220,8 +4220,8 @@
     },
     {
       "id": "poovan-banana",
-      "name": "Poovan Banana (Mysore Banana / Champa)",
-      "score": 9.0,
+      "name": "Mysore Banana",
+      "score": 9,
       "subtitle": "Classic sweet-tangy daily table banana packed with prebiotic soluble fiber and electrolytes",
       "category": "tropical",
       "botanicalName": "Musa acuminata 'Poovan'",
@@ -4271,7 +4271,7 @@
     },
     {
       "id": "karpooravalli-banana",
-      "name": "Karpooravalli Banana (Ash Banana)",
+      "name": "Ash Banana (Silver Banana)",
       "score": 9.2,
       "subtitle": "Intensely sweet ash-dusted medicinal banana celebrated for soothing respiratory and throat comfort",
       "category": "tropical",
@@ -4309,11 +4309,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 95,
-        "carbohydrates_g": 24.0,
+        "carbohydrates_g": 24,
         "fiber_g": 2.7,
         "protein_g": 1.1,
         "fat_g": 0.2,
-        "sugars_g": 15.0,
+        "sugars_g": 15,
         "vitaminC_mg": 10.2,
         "potassium_mg": 365
       },
@@ -4322,7 +4322,7 @@
     },
     {
       "id": "green-banana",
-      "name": "Raw Green Banana (Plantain / Vazhaikkai)",
+      "name": "Raw Green Banana (Plantain)",
       "score": 9.5,
       "subtitle": "Unrivaled source of prebiotic Type-2 Resistant Starch for gut microbiome & metabolic balance",
       "category": "tropical",
@@ -4360,12 +4360,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 89,
-        "carbohydrates_g": 23.0,
-        "fiber_g": 4.0,
+        "carbohydrates_g": 23,
+        "fiber_g": 4,
         "protein_g": 1.1,
         "fat_g": 0.2,
         "sugars_g": 1.2,
-        "vitaminC_mg": 14.0,
+        "vitaminC_mg": 14,
         "potassium_mg": 400
       },
       "calories_kcal": 89,
@@ -4466,8 +4466,8 @@
         "fiber_g": 1.1,
         "protein_g": 0.7,
         "fat_g": 0.2,
-        "sugars_g": 15.0,
-        "vitaminC_mg": 4.0,
+        "sugars_g": 15,
+        "vitaminC_mg": 4,
         "potassium_mg": 195
       },
       "calories_kcal": 68,
@@ -4518,7 +4518,7 @@
         "protein_g": 0.4,
         "fat_g": 0.2,
         "sugars_g": 9.6,
-        "vitaminC_mg": 5.0,
+        "vitaminC_mg": 5,
         "potassium_mg": 120
       },
       "calories_kcal": 52,
@@ -4527,7 +4527,7 @@
     {
       "id": "golden-apple",
       "name": "Golden Apple (Yellow Delicious)",
-      "score": 9.0,
+      "score": 9,
       "subtitle": "Mellow honey-sweet yellow apple offering bioflavonoids, potassium & soluble fiber",
       "category": "pome",
       "botanicalName": "Malus domestica 'Golden Delicious'",
@@ -4617,10 +4617,10 @@
         "calories_kcal": 63,
         "carbohydrates_g": 15.8,
         "fiber_g": 1.4,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.3,
         "sugars_g": 12.3,
-        "vitaminC_mg": 161.0,
+        "vitaminC_mg": 161,
         "potassium_mg": 315
       },
       "calories_kcal": 63,
@@ -4675,7 +4675,7 @@
         "protein_g": 2.5,
         "fat_g": 0.95,
         "sugars_g": 8.9,
-        "vitaminC_mg": 228.0,
+        "vitaminC_mg": 228,
         "potassium_mg": 417
       },
       "calories_kcal": 68,
@@ -4726,7 +4726,7 @@
         "protein_g": 1.2,
         "fat_g": 0.6,
         "sugars_g": 7.7,
-        "vitaminC_mg": 9.0,
+        "vitaminC_mg": 9,
         "potassium_mg": 220
       },
       "calories_kcal": 60,
@@ -4825,10 +4825,10 @@
         "calories_kcal": 50,
         "carbohydrates_g": 12.2,
         "fiber_g": 1.6,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.3,
         "sugars_g": 8.5,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 173
       },
       "calories_kcal": 50,
@@ -4878,8 +4878,8 @@
         "fiber_g": 5.5,
         "protein_g": 1.4,
         "fat_g": 0.5,
-        "sugars_g": 5.0,
-        "vitaminC_mg": 26.0,
+        "sugars_g": 5,
+        "vitaminC_mg": 26,
         "potassium_mg": 160
       },
       "calories_kcal": 55,
@@ -4939,7 +4939,7 @@
     {
       "id": "yellow-plum",
       "name": "Yellow Plum (Mirabelle Plum)",
-      "score": 9.0,
+      "score": 9,
       "subtitle": "Honey-sweet petite golden plum rich in dietary sorbitol, potassium & digestive carotenoids",
       "category": "stone-fruits",
       "botanicalName": "Prunus domestica subsp. syriaca",
@@ -5032,7 +5032,7 @@
         "protein_g": 0.75,
         "fat_g": 0.3,
         "sugars_g": 16.3,
-        "vitaminC_mg": 2.0,
+        "vitaminC_mg": 2,
         "potassium_mg": 232
       },
       "calories_kcal": 74,
@@ -5083,7 +5083,7 @@
         "protein_g": 0.7,
         "fat_g": 0.1,
         "sugars_g": 7.3,
-        "vitaminC_mg": 34.0,
+        "vitaminC_mg": 34,
         "potassium_mg": 148
       },
       "calories_kcal": 33,
@@ -5091,7 +5091,7 @@
     },
     {
       "id": "toddy-palm-fruit",
-      "name": "Ripe Palmyra Fruit (Panampazham / Toddy Palm Fruit)",
+      "name": "Ripe Palmyra Fruit (Toddy Palm Fruit)",
       "score": 9.2,
       "subtitle": "Aromatic golden-orange ripe fruit of the palmyra palm, rich in carotenoids, natural pectin & roasted delicacies",
       "category": "tropical",
@@ -5142,7 +5142,7 @@
     },
     {
       "id": "dwarf-date",
-      "name": "Dwarf Wild Date (Eechampazham / Ceylon Date)",
+      "name": "Dwarf Wild Date (Ceylon Date)",
       "score": 9.3,
       "subtitle": "Indigenous wild shrub date packed with bioavailable non-heme iron, natural fructose & protective polyphenols",
       "category": "drupe",
@@ -5193,7 +5193,7 @@
     },
     {
       "id": "tender-coconut-pulp",
-      "name": "Tender Coconut Pulp (Elaneer Vazhukkai / Coconut Malai)",
+      "name": "Tender Coconut Pulp (Young Coconut Flesh)",
       "score": 9.6,
       "subtitle": "Soft, translucent young coconut meat delivering soothing prebiotic dietary fiber and antimicrobial lauric acid",
       "category": "tropical",
@@ -5241,6 +5241,690 @@
       },
       "calories_kcal": 142,
       "calories": 142
+    },
+    {
+      "id": "coconut-flower",
+      "name": "Coconut Flower / Sprout (Coconut Apple)",
+      "score": 9.6,
+      "subtitle": "Rare spongy white cotyledon (haustorium) formed inside a germinating coconut—rich in enzymes, prebiotic fiber & electrolytes",
+      "category": "tropical",
+      "botanicalName": "Cocos nucifera (Germinated Haustorium)",
+      "originClimate": "Tropical Coastal India & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "125 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Prebiotic Fiber",
+          "value": "6.4g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium",
+          "value": "390 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/fruits/images/coconut-flower.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Bioactive Enzymes"
+        },
+        {
+          "id": "digestion",
+          "name": "Prebiotic Gut Fuel"
+        },
+        {
+          "id": "heart",
+          "name": "Lauric MCT Energy"
+        }
+      ],
+      "calories_kcal": 125,
+      "calories": 125
+    },
+    {
+      "id": "clementine",
+      "name": "Clementine",
+      "score": 9.4,
+      "subtitle": "Seedless sweet mandarin hybrid packed with bioavailable vitamin C, hesperidin citrus flavonoids, and gentle soluble pectin.",
+      "category": "citrus",
+      "botanicalName": "Citrus clementina",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Cal: 47 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 48.8mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 1.7g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/clementine.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 47,
+        "carbohydrates_g": 12,
+        "fiber_g": 1.7,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 10.3,
+        "vitaminC_mg": 48.8,
+        "potassium_mg": 177
+      },
+      "calories_kcal": 47,
+      "calories": 47
+    },
+    {
+      "id": "loquat",
+      "name": "Loquat",
+      "score": 9.1,
+      "subtitle": "Honey-apricot flavored golden fruit rich in provitamin A carotenoids, chlorogenic acid, and electrolyte potassium.",
+      "category": "stone-fruits",
+      "botanicalName": "Eriobotrya japonica",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Cal: 47 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 1.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 1.7g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/loquat.webp",
+      "benefits": [
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Carotenoids"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 47,
+        "carbohydrates_g": 12.1,
+        "fiber_g": 1.7,
+        "protein_g": 0.4,
+        "fat_g": 0.2,
+        "sugars_g": 10.4,
+        "vitaminC_mg": 1,
+        "potassium_mg": 266
+      },
+      "calories_kcal": 47,
+      "calories": 47
+    },
+    {
+      "id": "hog-plum",
+      "name": "Hog Plum (Ambarella)",
+      "score": 8.9,
+      "subtitle": "Crisp tangy tropical orchard fruit rich in vitamin C, crisp insoluble fiber, and iron-supporting organic acids.",
+      "category": "tropical",
+      "botanicalName": "Spondias dulcis",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Cal: 46 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 36.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.2g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/hog-plum.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "weight",
+          "name": "Light Satiety & Hydration"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 46,
+        "carbohydrates_g": 11.8,
+        "fiber_g": 2.2,
+        "protein_g": 0.7,
+        "fat_g": 0.3,
+        "sugars_g": 9.6,
+        "vitaminC_mg": 36,
+        "potassium_mg": 250
+      },
+      "calories_kcal": 46,
+      "calories": 46
+    },
+    {
+      "id": "java-apple",
+      "name": "Java Apple (Wax Apple)",
+      "score": 9,
+      "subtitle": "Bell-shaped crisp pink tropical fruit composed of over 90% water with gentle jambosine flavonoids and just 25 kcal.",
+      "category": "tropical",
+      "botanicalName": "Syzygium samarangense",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Cal: 25 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 22.3mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 1.5g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/java-apple.webp",
+      "benefits": [
+        {
+          "id": "weight",
+          "name": "Light Satiety & Hydration"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 25,
+        "carbohydrates_g": 5.7,
+        "fiber_g": 1.5,
+        "protein_g": 0.6,
+        "fat_g": 0.3,
+        "sugars_g": 4.2,
+        "vitaminC_mg": 22.3,
+        "potassium_mg": 123
+      },
+      "calories_kcal": 25,
+      "calories": 25
+    },
+    {
+      "id": "santol",
+      "name": "Santol (Cotton Fruit)",
+      "score": 8.8,
+      "subtitle": "Velvety golden tropical fruit providing soluble pectin, B vitamins, potassium, and soothing digestive fiber.",
+      "category": "tropical",
+      "botanicalName": "Sandoricum koetjape",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "Cal: 57 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/santol.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 57,
+        "carbohydrates_g": 13.7,
+        "fiber_g": 3.1,
+        "protein_g": 0.4,
+        "fat_g": 0.7,
+        "sugars_g": 10.6,
+        "vitaminC_mg": 14,
+        "potassium_mg": 328
+      },
+      "calories_kcal": 57,
+      "calories": 57
+    },
+    {
+      "id": "sea-buckthorn",
+      "name": "Sea Buckthorn Berries",
+      "score": 9.6,
+      "subtitle": "Tart bright-orange Himalayan berries extraordinarily dense in vitamin C, plant omega-7 palmitoleic acid, and carotenoids.",
+      "category": "berries",
+      "botanicalName": "Hippophae rhamnoides",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Omega-7 Superberry",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 82 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 400.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 6.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/sea-buckthorn.webp",
+      "benefits": [
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 82,
+        "carbohydrates_g": 10.2,
+        "fiber_g": 6,
+        "protein_g": 1.4,
+        "fat_g": 5.4,
+        "sugars_g": 4.2,
+        "vitaminC_mg": 400,
+        "potassium_mg": 193
+      },
+      "calories_kcal": 82,
+      "calories": 82
+    },
+    {
+      "id": "noni-fruit",
+      "name": "Noni Fruit",
+      "score": 8.4,
+      "subtitle": "Traditional Polynesian tropical fruit containing iridoid glycosides, scopoletin, and potassium.",
+      "category": "tropical",
+      "botanicalName": "Morinda citrifolia",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Phytochemical Tonic",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 47 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 33.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/noni-fruit.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "energy",
+          "name": "Sustained Cellular Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 47,
+        "carbohydrates_g": 11,
+        "fiber_g": 2,
+        "protein_g": 0.4,
+        "fat_g": 0.3,
+        "sugars_g": 9,
+        "vitaminC_mg": 33,
+        "potassium_mg": 145
+      },
+      "calories_kcal": 47,
+      "calories": 47
+    },
+    {
+      "id": "camu-camu",
+      "name": "Camu Camu",
+      "score": 9.7,
+      "subtitle": "Amazonian riverside berry ranked among the richest natural sources of vitamin C and ellagic acid polyphenols.",
+      "category": "berries",
+      "botanicalName": "Myrciaria dubia",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Extreme Vitamin C",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 24 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 2280.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Extreme Vitamin C",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/fruits/images/camu-camu.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 24,
+        "carbohydrates_g": 5.9,
+        "fiber_g": 1.1,
+        "protein_g": 0.4,
+        "fat_g": 0.2,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 2280,
+        "potassium_mg": 84
+      },
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
+      "id": "rosehip",
+      "name": "Rosehip",
+      "score": 9.4,
+      "subtitle": "Ruby wild-rose fruit packed with natural vitamin C, galactolipids (GOPO) for joint comfort, and intense prebiotic fiber.",
+      "category": "berries",
+      "botanicalName": "Rosa canina",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Joint & Collagen Berry",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 162 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 426.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 24.1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/rosehip.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 162,
+        "carbohydrates_g": 38.2,
+        "fiber_g": 24.1,
+        "protein_g": 1.6,
+        "fat_g": 0.3,
+        "sugars_g": 14.1,
+        "vitaminC_mg": 426,
+        "potassium_mg": 429
+      },
+      "calories_kcal": 162,
+      "calories": 162
+    },
+    {
+      "id": "tamarillo",
+      "name": "Tamarillo (Tree Tomato)",
+      "score": 9,
+      "subtitle": "Egg-shaped Andean ruby fruit combining tomato lycopene, anthocyanins, vitamin C, and potassium at just 31 kcal.",
+      "category": "tropical",
+      "botanicalName": "Solanum betaceum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Anthocyanin Fruit",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 31 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 29.8mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.3g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/tamarillo.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 31,
+        "carbohydrates_g": 3.8,
+        "fiber_g": 3.3,
+        "protein_g": 2,
+        "fat_g": 0.4,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 29.8,
+        "potassium_mg": 321
+      },
+      "calories_kcal": 31,
+      "calories": 31
+    },
+    {
+      "id": "langsat",
+      "name": "Langsat (Lanzones)",
+      "score": 8.9,
+      "subtitle": "Translucent sweet-tart Southeast Asian cluster fruit rich in B-riboflavin, potassium, and natural polyphenols.",
+      "category": "tropical",
+      "botanicalName": "Lansium domesticum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Polyphenol Tropical",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 57 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 14.2g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 2.3g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/langsat.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Sustained Cellular Energy"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 57,
+        "carbohydrates_g": 14.2,
+        "fiber_g": 2.3,
+        "protein_g": 0.8,
+        "fat_g": 0.2,
+        "sugars_g": 11.9,
+        "vitaminC_mg": 4,
+        "potassium_mg": 275
+      },
+      "calories_kcal": 57,
+      "calories": 57
+    },
+    {
+      "id": "haskap-berry",
+      "name": "Haskap Berry (Honeyberry)",
+      "score": 9.7,
+      "subtitle": "Elongated deep indigo northern berry packed with cyanidin-3-glucoside anthocyanins and vitamin C.",
+      "category": "berries",
+      "botanicalName": "Lonicera caerulea",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Anthocyanin Superberry",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 53 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 44.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/fruits/images/haskap-berry.webp",
+      "benefits": [
+        {
+          "id": "brain",
+          "name": "Cognitive & Nervous System"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 53,
+        "carbohydrates_g": 12.1,
+        "fiber_g": 2.1,
+        "protein_g": 0.7,
+        "fat_g": 0.6,
+        "sugars_g": 10,
+        "vitaminC_mg": 44,
+        "potassium_mg": 190
+      },
+      "calories_kcal": 53,
+      "calories": 53
     }
   ]
 }

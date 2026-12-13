@@ -105,16 +105,60 @@
     "Is fruit good for diabetes?"
   ],
   "topics": [
-    { "id": "all", "label": "All Topics", "icon": "Grid" },
-    { "id": "general", "label": "General", "icon": "Sprout" },
-    { "id": "nutrition", "label": "Food & Nutrition", "icon": "Apple" },
-    { "id": "health", "label": "Health Conditions", "icon": "Heart" },
-    { "id": "recipes", "label": "Recipes", "icon": "Utensils" },
-    { "id": "tips", "label": "Healthy Tips", "icon": "Leaf" },
-    { "id": "seasonal", "label": "Seasonal Foods", "icon": "Calendar" },
-    { "id": "compare", "label": "Compare", "icon": "ArrowLeftRight" },
-    { "id": "account", "label": "Account & Website", "icon": "User" },
-    { "id": "privacy", "label": "Privacy & Data", "icon": "Lock" },
-    { "id": "others", "label": "Others", "icon": "HelpCircle" }
+    {
+      "id": "all",
+      "label": "All Topics",
+      "icon": "Grid"
+    },
+    {
+      "id": "general",
+      "label": "General",
+      "icon": "Sprout"
+    },
+    {
+      "id": "nutrition",
+      "label": "Food & Nutrition",
+      "icon": "Apple"
+    },
+    {
+      "id": "health",
+      "label": "Health Conditions",
+      "icon": "Heart"
+    },
+    {
+      "id": "recipes",
+      "label": "Recipes",
+      "icon": "Utensils"
+    },
+    {
+      "id": "tips",
+      "label": "Healthy Tips",
+      "icon": "Leaf"
+    },
+    {
+      "id": "seasonal",
+      "label": "Seasonal Foods",
+      "icon": "Calendar"
+    },
+    {
+      "id": "compare",
+      "label": "Compare",
+      "icon": "ArrowLeftRight"
+    },
+    {
+      "id": "account",
+      "label": "Account & Website",
+      "icon": "User"
+    },
+    {
+      "id": "privacy",
+      "label": "Privacy & Data",
+      "icon": "Lock"
+    },
+    {
+      "id": "others",
+      "label": "Others",
+      "icon": "HelpCircle"
+    }
   ]
 }

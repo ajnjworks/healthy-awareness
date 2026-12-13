@@ -202,7 +202,7 @@
     "badge": "Super Food",
     "badgeType": "superfood",
     "views": "1.2k views",
-    "rating": 4.8,
+    "rating": 9.0,
     "reviewCount": 128,
     "image": "/nuts-seeds/images/almonds.webp",
     "description": "Almonds are nutrient-rich nuts packed with healthy fats, vitamins, minerals and antioxidants.",
@@ -319,7 +319,7 @@
       "evening": "Great as a healthy evening snack."
     },
     "healthScore": {
-      "overall": 9.2,
+      "overall": 9.0,
       "ratingText": "Excellent",
       "breakdown": {
         "heart": 9.5,
@@ -357,25 +357,25 @@
       {
         "id": "cashews",
         "name": "Cashews",
-        "rating": 4.7,
+        "rating": 9.6,
         "image": "/nuts-seeds/images/cashews.webp"
       },
       {
         "id": "pistachios",
         "name": "Pistachios",
-        "rating": 4.6,
+        "rating": 9.0,
         "image": "/nuts-seeds/images/pistachios.webp"
       },
       {
         "id": "peanuts",
         "name": "Peanuts",
-        "rating": 4.5,
+        "rating": 9.3,
         "image": "/nuts-seeds/images/peanuts.webp"
       },
       {
         "id": "walnuts",
         "name": "Walnuts",
-        "rating": 4.8,
+        "rating": 9.3,
         "image": "/nuts-seeds/images/walnuts.webp"
       }
     ]

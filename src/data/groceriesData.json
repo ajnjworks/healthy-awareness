@@ -197,7 +197,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 75.0,
+        "carbohydrates_g": 75,
         "fiber_g": 3.2,
         "protein_g": 8.5,
         "fat_g": 1.5,
@@ -255,10 +255,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 356,
-        "carbohydrates_g": 73.0,
-        "fiber_g": 4.0,
-        "protein_g": 9.0,
-        "fat_g": 2.0,
+        "carbohydrates_g": 73,
+        "fiber_g": 4,
+        "protein_g": 9,
+        "fat_g": 2,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -307,7 +307,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 356,
-        "carbohydrates_g": 78.0,
+        "carbohydrates_g": 78,
         "protein_g": 8.5,
         "fat_g": 0.6,
         "fiber_g": 1.5,
@@ -355,7 +355,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 352,
-        "carbohydrates_g": 76.0,
+        "carbohydrates_g": 76,
         "fiber_g": 1.8,
         "protein_g": 7.5,
         "fat_g": 0.8,
@@ -457,13 +457,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 340,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "protein_g": 13.2,
         "fat_g": 2.5,
         "fiber_g": 10.7,
         "sugars_g": 3.6,
         "vitaminC_mg": 0,
-        "potassium_mg": 330.0
+        "potassium_mg": 330
       },
       "calories_kcal": 340,
       "calories": 340
@@ -565,8 +565,8 @@
         "calories_kcal": 347,
         "carbohydrates_g": 67.5,
         "fiber_g": 11.5,
-        "protein_g": 11.0,
-        "fat_g": 5.0,
+        "protein_g": 11,
+        "fat_g": 5,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -621,7 +621,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 328,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "fiber_g": 11.2,
         "protein_g": 7.3,
         "fat_g": 1.3,
@@ -796,7 +796,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 353,
         "carbohydrates_g": 66.6,
-        "fiber_g": 9.0,
+        "fiber_g": 9,
         "protein_g": 8.3,
         "fat_g": 1.4,
         "sugars_g": null,
@@ -855,7 +855,7 @@
         "calories_kcal": 378,
         "carbohydrates_g": 70.4,
         "fiber_g": 8.5,
-        "protein_g": 11.0,
+        "protein_g": 11,
         "fat_g": 3.5,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -966,7 +966,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 368,
         "carbohydrates_g": 64.2,
-        "fiber_g": 7.0,
+        "fiber_g": 7,
         "protein_g": 14.1,
         "fat_g": 6.1,
         "sugars_g": null,
@@ -1017,7 +1017,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 362,
-        "carbohydrates_g": 77.0,
+        "carbohydrates_g": 77,
         "protein_g": 8.1,
         "fat_g": 3.6,
         "fiber_g": 7.3,
@@ -1031,7 +1031,7 @@
     {
       "id": "semolina",
       "name": "Semolina / Sooji / Rava",
-      "score": 9.3,
+      "score": 7.4,
       "subtitle": "Purified coarse durum wheat middlings ideal for wholesome upma, halwa, and homemade durum pasta.",
       "category": "wheat-products",
       "botanicalName": "Triticum aestivum",
@@ -1067,7 +1067,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 73.0,
+        "carbohydrates_g": 73,
         "protein_g": 12.7,
         "fat_g": 1.1,
         "fiber_g": 3.9,
@@ -1115,10 +1115,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 346,
-        "carbohydrates_g": 77.0,
+        "carbohydrates_g": 77,
         "fiber_g": 2.8,
         "protein_g": 6.6,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1174,7 +1174,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 335,
         "carbohydrates_g": 62.8,
-        "fiber_g": 15.0,
+        "fiber_g": 15,
         "protein_g": 22.3,
         "fat_g": 1.5,
         "sugars_g": null,
@@ -1291,7 +1291,7 @@
         "calories_kcal": 341,
         "carbohydrates_g": 58.9,
         "fiber_g": 18.3,
-        "protein_g": 24.0,
+        "protein_g": 24,
         "fat_g": 1.4,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -1405,8 +1405,8 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 364,
-        "carbohydrates_g": 60.0,
-        "fiber_g": 15.0,
+        "carbohydrates_g": 60,
+        "fiber_g": 15,
         "protein_g": 21.5,
         "fat_g": 5.3,
         "sugars_g": null,
@@ -1463,10 +1463,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 378,
-        "carbohydrates_g": 63.0,
+        "carbohydrates_g": 63,
         "fiber_g": 12.2,
         "protein_g": 20.5,
-        "fat_g": 6.0,
+        "fat_g": 6,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -1524,7 +1524,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 61.0,
+        "carbohydrates_g": 61,
         "protein_g": 20.5,
         "fat_g": 5.3,
         "fiber_g": 17.4,
@@ -1580,7 +1580,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 333,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "fiber_g": 24.9,
         "protein_g": 23.6,
         "fat_g": 0.8,
@@ -1690,11 +1690,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 337,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "protein_g": 22.3,
         "fat_g": 1.5,
         "fiber_g": 15.3,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "vitaminC_mg": 0,
         "potassium_mg": 557.5
       },
@@ -1798,13 +1798,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 340,
-        "carbohydrates_g": 72.0,
-        "protein_g": 12.0,
+        "carbohydrates_g": 72,
+        "protein_g": 12,
         "fat_g": 1.9,
         "fiber_g": 11.2,
         "sugars_g": 3.6,
         "vitaminC_mg": 0,
-        "potassium_mg": 300.0
+        "potassium_mg": 300
       },
       "calories_kcal": 340,
       "calories": 340
@@ -1839,9 +1839,9 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 364,
-        "carbohydrates_g": 76.0,
+        "carbohydrates_g": 76,
         "protein_g": 10.3,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "fiber_g": 2.7,
         "sugars_g": 3.8,
         "vitaminC_mg": 0,
@@ -1891,7 +1891,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 328,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "protein_g": 7.3,
         "fat_g": 1.3,
         "fiber_g": 11.5,
@@ -1941,13 +1941,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 387,
-        "carbohydrates_g": 58.0,
+        "carbohydrates_g": 58,
         "protein_g": 22.4,
         "fat_g": 6.7,
         "fiber_g": 10.8,
         "sugars_g": 2.9,
         "vitaminC_mg": 0,
-        "potassium_mg": 560.0
+        "potassium_mg": 560
       },
       "calories_kcal": 387,
       "calories": 387
@@ -1955,7 +1955,7 @@
     {
       "id": "rice-flour",
       "name": "Rice Flour",
-      "score": 9.4,
+      "score": 7.2,
       "subtitle": "Silky white flour milled from finely ground rice grains, ideal for crisp dosas, idiyappam, and gluten-free baking.",
       "category": "flours",
       "botanicalName": "Oryza sativa",
@@ -1991,13 +1991,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 366,
-        "carbohydrates_g": 80.0,
-        "protein_g": 6.0,
+        "carbohydrates_g": 80,
+        "protein_g": 6,
         "fat_g": 1.4,
         "fiber_g": 2.4,
-        "sugars_g": 4.0,
+        "sugars_g": 4,
         "vitaminC_mg": 0,
-        "potassium_mg": 150.0
+        "potassium_mg": 150
       },
       "calories_kcal": 366,
       "calories": 366
@@ -2046,7 +2046,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 389,
-        "carbohydrates_g": 66.0,
+        "carbohydrates_g": 66,
         "protein_g": 16.9,
         "fat_g": 6.9,
         "fiber_g": 10.6,
@@ -2094,10 +2094,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2110,7 +2110,7 @@
     {
       "id": "sunflower-oil",
       "name": "Sunflower Oil",
-      "score": 9.8,
+      "score": 7.4,
       "subtitle": "Vegetable oil commonly used for cooking.",
       "category": "cooking-oils",
       "botanicalName": "Helianthus annuus",
@@ -2144,10 +2144,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2194,10 +2194,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2244,10 +2244,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2294,10 +2294,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 892,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2348,10 +2348,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2398,10 +2398,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2441,13 +2441,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 884,
       "calories": 884,
@@ -2457,7 +2457,7 @@
     {
       "id": "ghee",
       "name": "Ghee",
-      "score": 9.6,
+      "score": 8.5,
       "subtitle": "Artisanal clarified butter fat simmered to perfection, loaded with butyrate, fat-soluble vitamins, and high smoke point.",
       "category": "dairy-fats",
       "originClimate": "Global Agricultural Regions",
@@ -2492,13 +2492,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 900,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 900,
       "calories": 900
@@ -2548,7 +2548,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 717,
         "carbohydrates_g": 0.1,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.9,
         "fat_g": 81.1,
         "sugars_g": null,
@@ -2563,7 +2563,7 @@
     {
       "id": "white-sugar",
       "name": "White Sugar",
-      "score": 2.0,
+      "score": 2,
       "subtitle": "Pure empty-calorie refined sucrose — spikes blood sugar & promotes fatty liver with zero fiber or nutrients",
       "category": "sweeteners",
       "botanicalName": "Saccharum officinarum",
@@ -2588,10 +2588,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 387,
-        "carbohydrates_g": 100.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
+        "carbohydrates_g": 100,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2604,7 +2604,7 @@
     {
       "id": "jaggery",
       "name": "Jaggery",
-      "score": 9,
+      "score": 7,
       "subtitle": "Traditional concentrated cane or palm sweetener.",
       "category": "sweeteners",
       "botanicalName": "Saccharum officinarum",
@@ -2638,8 +2638,8 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 383,
-        "carbohydrates_g": 95.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 95,
+        "fiber_g": 0,
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": null,
@@ -2654,7 +2654,7 @@
     {
       "id": "coconut-sugar",
       "name": "Coconut Sugar",
-      "score": 9.8,
+      "score": 7.4,
       "subtitle": "Sugar made from coconut palm sap.",
       "category": "sweeteners",
       "botanicalName": "Cocos nucifera",
@@ -2704,7 +2704,7 @@
     {
       "id": "honey",
       "name": "Honey",
-      "score": 9.4,
+      "score": 7.9,
       "subtitle": "Sweet substance produced by bees from floral nectar.",
       "category": "sweeteners",
       "originClimate": "Global Agricultural Regions",
@@ -2740,7 +2740,7 @@
         "carbohydrates_g": 82.4,
         "fiber_g": 0.2,
         "protein_g": 0.3,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -2753,7 +2753,7 @@
     {
       "id": "rock-salt",
       "name": "Rock Salt",
-      "score": 9,
+      "score": 6.4,
       "subtitle": "Raw, unrefined pink mineral halite crystal containing 84 trace minerals and gentle alkaline cellular hydration.",
       "category": "salt",
       "originClimate": "Global Agricultural Regions",
@@ -2788,13 +2788,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 0,
       "calories": 0
@@ -2802,7 +2802,7 @@
     {
       "id": "sea-salt",
       "name": "Sea Salt",
-      "score": 9.5,
+      "score": 6.5,
       "subtitle": "Clean solar-evaporated oceanic salt harvested naturally, retaining vital magnesium, potassium, and calcium trace ions.",
       "category": "salt",
       "originClimate": "Global Agricultural Regions",
@@ -2828,13 +2828,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 0,
       "calories": 0
@@ -2842,7 +2842,7 @@
     {
       "id": "iodized-salt",
       "name": "Iodized Salt",
-      "score": 5.0,
+      "score": 5,
       "subtitle": "Bleached ~99% refined NaCl with anti-caking additives — easy sodium overload stresses blood pressure",
       "category": "salt",
       "originClimate": "Global Agricultural Regions",
@@ -2863,13 +2863,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 0,
       "calories": 0,
@@ -2921,7 +2921,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 312,
-        "carbohydrates_g": 65.0,
+        "carbohydrates_g": 65,
         "fiber_g": 22.7,
         "protein_g": 7.8,
         "fat_g": 9.9,
@@ -2979,7 +2979,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 251,
-        "carbohydrates_g": 64.0,
+        "carbohydrates_g": 64,
         "fiber_g": 25.3,
         "protein_g": 10.4,
         "fat_g": 3.3,
@@ -3095,7 +3095,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 298,
-        "carbohydrates_g": 55.0,
+        "carbohydrates_g": 55,
         "fiber_g": 41.9,
         "protein_g": 12.4,
         "fat_g": 17.8,
@@ -3155,7 +3155,7 @@
         "calories_kcal": 247,
         "carbohydrates_g": 80.6,
         "fiber_g": 53.1,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 1.2,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -3205,13 +3205,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 311,
-        "carbohydrates_g": 68.0,
+        "carbohydrates_g": 68,
         "protein_g": 10.8,
         "fat_g": 6.7,
-        "fiber_g": 28.0,
+        "fiber_g": 28,
         "sugars_g": 3.4,
         "vitaminC_mg": 0,
-        "potassium_mg": 270.0
+        "potassium_mg": 270
       },
       "calories_kcal": 311,
       "calories": 311
@@ -3263,8 +3263,8 @@
         "calories_kcal": 274,
         "carbohydrates_g": 65.5,
         "fiber_g": 33.9,
-        "protein_g": 6.0,
-        "fat_g": 13.0,
+        "protein_g": 6,
+        "fat_g": 13,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -3277,7 +3277,7 @@
     {
       "id": "fenugreek-seeds",
       "name": "Fenugreek Seeds",
-      "score": 9.3,
+      "score": 9.4,
       "subtitle": "Golden amber rhombic seeds with a pleasant bitter-sweet maple note, renowned for glycemic and metabolic support.",
       "category": "spices",
       "botanicalName": "Trigonella foenum-graecum",
@@ -3321,7 +3321,7 @@
         "calories_kcal": 323,
         "carbohydrates_g": 58.4,
         "fiber_g": 24.6,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 6.4,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -3493,10 +3493,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 305,
-        "carbohydrates_g": 43.0,
-        "fiber_g": 21.0,
+        "carbohydrates_g": 43,
+        "fiber_g": 21,
         "protein_g": 15.4,
-        "fat_g": 25.0,
+        "fat_g": 25,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -3508,8 +3508,8 @@
     },
     {
       "id": "asafoetida",
-      "name": "Asafoetida / Hing",
-      "score": 9.0,
+      "name": "Asafoetida (Hing)",
+      "score": 9,
       "subtitle": "Aromatic dried oleo-gum-resin that blooms in warm oil into a deeply savory, allium-like flavor, essential for digesting legumes.",
       "category": "spices",
       "botanicalName": "Ferula spp.",
@@ -3553,7 +3553,7 @@
         "calories_kcal": 297,
         "carbohydrates_g": 67.8,
         "fiber_g": 4.1,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 1.1,
         "sugars_g": null,
         "vitaminC_mg": null,
@@ -3603,13 +3603,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 324,
-        "carbohydrates_g": 57.0,
+        "carbohydrates_g": 57,
         "protein_g": 13.4,
         "fat_g": 14.3,
         "fiber_g": 34.8,
         "sugars_g": 2.9,
         "vitaminC_mg": 0,
-        "potassium_mg": 335.0
+        "potassium_mg": 335
       },
       "calories_kcal": 324,
       "calories": 324
@@ -3653,13 +3653,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 313,
-        "carbohydrates_g": 75.0,
+        "carbohydrates_g": 75,
         "protein_g": 7.6,
         "fat_g": 8.4,
         "fiber_g": 26.3,
         "sugars_g": 3.8,
         "vitaminC_mg": 0,
-        "potassium_mg": 190.0
+        "potassium_mg": 190
       },
       "calories_kcal": 313,
       "calories": 313
@@ -3709,10 +3709,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 337,
-        "carbohydrates_g": 50.0,
+        "carbohydrates_g": 50,
         "fiber_g": 14.6,
-        "protein_g": 18.0,
-        "fat_g": 16.0,
+        "protein_g": 18,
+        "fat_g": 16,
         "sugars_g": null,
         "vitaminC_mg": null,
         "potassium_mg": null
@@ -3883,9 +3883,9 @@
         "calories_kcal": 1,
         "carbohydrates_g": 0.2,
         "protein_g": 0.1,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
-        "sugars_g": 0.0,
+        "fat_g": 0,
+        "fiber_g": 0,
+        "sugars_g": 0,
         "vitaminC_mg": 0,
         "potassium_mg": 2.5
       },
@@ -3931,10 +3931,10 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 2,
-        "carbohydrates_g": 0.0,
+        "carbohydrates_g": 0,
         "protein_g": 0.1,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
+        "fat_g": 0,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
         "potassium_mg": 2.5
@@ -3986,13 +3986,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 228,
-        "carbohydrates_g": 58.0,
+        "carbohydrates_g": 58,
         "protein_g": 19.6,
         "fat_g": 13.7,
         "fiber_g": 33.2,
         "sugars_g": 2.9,
         "vitaminC_mg": 0,
-        "potassium_mg": 490.0
+        "potassium_mg": 490
       },
       "calories_kcal": 228,
       "calories": 228
@@ -4000,8 +4000,8 @@
     {
       "id": "corn-starch",
       "name": "Corn Starch",
-      "score": 9.7,
-      "subtitle": "Pure silky corn endosperm starch essential for light, glossy culinary sauces, crisp batters, and baking structure.",
+      "score": 3.8,
+      "subtitle": "Refined Corn Starch · Pure Carbs (Limit)",
       "category": "pantry-staples",
       "botanicalName": "Zea mays",
       "originClimate": "Global Agricultural Regions",
@@ -4012,9 +4012,12 @@
           "icon": "Zap"
         },
         {
-          "label": "Carbs",
-          "value": "91g",
+          "label": "91g Carbs",
           "icon": "Wheat"
+        },
+        {
+          "label": "0.9g Fiber",
+          "icon": "Leaf"
         }
       ],
       "image": "/groceries/images/corn-starch.webp",
@@ -4027,7 +4030,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 381,
-        "carbohydrates_g": 91.0,
+        "carbohydrates_g": 91,
         "protein_g": 0.3,
         "fat_g": 0.1,
         "fiber_g": 0.9,
@@ -4041,8 +4044,8 @@
     {
       "id": "baking-soda",
       "name": "Baking Soda",
-      "score": 9,
-      "subtitle": "Pure sodium bicarbonate mineral leavener that neutralizes acidity, lightens crumb texture, and supports kitchen wellness.",
+      "score": 5,
+      "subtitle": "Sodium Bicarbonate · Leavener",
       "category": "baking",
       "originClimate": "Global Agricultural Regions",
       "nutrients": [
@@ -4067,13 +4070,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
         "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 0,
       "calories": 0
@@ -4081,8 +4084,8 @@
     {
       "id": "baking-powder",
       "name": "Baking Powder",
-      "score": 9.5,
-      "subtitle": "Double-acting balanced leavening blend engineered for tender crumb lift in pancakes, tea cakes, and quick breads.",
+      "score": 4.5,
+      "subtitle": "Chemical Leavener · High Sodium",
       "category": "baking",
       "originClimate": "Global Agricultural Regions",
       "nutrients": [
@@ -4107,13 +4110,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 53,
-        "carbohydrates_g": 28.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 28,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
         "sugars_g": 1.4,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 53,
       "calories": 53
@@ -4152,12 +4155,12 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 18,
         "carbohydrates_g": 0.9,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
-        "sugars_g": 0.0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
+        "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 18,
       "calories": 18
@@ -4202,12 +4205,12 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 22,
         "carbohydrates_g": 0.9,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "fiber_g": 0.0,
-        "sugars_g": 0.0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "fiber_g": 0,
+        "sugars_g": 0,
         "vitaminC_mg": 0,
-        "potassium_mg": 0.0
+        "potassium_mg": 0
       },
       "calories_kcal": 22,
       "calories": 22
@@ -4215,8 +4218,8 @@
     {
       "id": "soy-sauce",
       "name": "Soy Sauce",
-      "score": 9.8,
-      "subtitle": "Naturally brewed dark umami seasoning crafted through prolonged micro-fermentation of whole soybeans and roasted wheat.",
+      "score": 6.2,
+      "subtitle": "Fermented Soy Condiment · High Sodium",
       "category": "condiments",
       "botanicalName": "Glycine max",
       "originClimate": "Global Agricultural Regions",
@@ -4403,7 +4406,7 @@
         "fiber_g": 5.1,
         "sugars_g": 3.1,
         "vitaminC_mg": 0,
-        "potassium_mg": 70.0
+        "potassium_mg": 70
       },
       "calories_kcal": 239,
       "calories": 239
@@ -4447,7 +4450,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 660,
-        "carbohydrates_g": 24.0,
+        "carbohydrates_g": 24,
         "protein_g": 6.9,
         "fat_g": 64.5,
         "fiber_g": 16.3,
@@ -4497,9 +4500,9 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 654,
-        "carbohydrates_g": 25.0,
+        "carbohydrates_g": 25,
         "protein_g": 7.1,
-        "fat_g": 65.0,
+        "fat_g": 65,
         "fiber_g": 16.3,
         "sugars_g": 1.2,
         "vitaminC_mg": 0,
@@ -4510,7 +4513,7 @@
     },
     {
       "id": "horse-gram",
-      "name": "Horse Gram (Kulthi / Kollu)",
+      "name": "Horse Gram",
       "score": 9.7,
       "subtitle": "Ancient drought-hardy pulse famous in Siddha and Ayurveda for dissolving kidney stones, bo...",
       "category": "legumes",
@@ -4555,7 +4558,7 @@
         "calories_kcal": 321,
         "carbohydrates_g": 57.2,
         "fiber_g": 16.3,
-        "protein_g": 22.0,
+        "protein_g": 22,
         "fat_g": 0.5,
         "sugars_g": 1.5,
         "calcium_mg": 287,
@@ -4663,11 +4666,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 336,
-        "carbohydrates_g": 60.0,
+        "carbohydrates_g": 60,
         "fiber_g": 10.6,
         "protein_g": 23.5,
         "fat_g": 1.3,
-        "sugars_g": 7.0,
+        "sugars_g": 7,
         "iron_mg": 8.3,
         "potassium_mg": 1112,
         "folate_mcg": 446
@@ -4714,7 +4717,7 @@
         "calories_kcal": 343,
         "carbohydrates_g": 61.5,
         "fiber_g": 15.5,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 1.6,
         "sugars_g": 4.5,
         "zinc_mg": 3.7,
@@ -4726,7 +4729,7 @@
     },
     {
       "id": "dry-green-peas",
-      "name": "Dry Green Peas (Vatana / Sukha Matar)",
+      "name": "Dried Green Peas",
       "score": 9.1,
       "subtitle": "Classic round dry pulse staple loaded with prebiotic resistant starch & minerals",
       "category": "legumes",
@@ -4765,7 +4768,7 @@
         "fiber_g": 16.6,
         "protein_g": 24.5,
         "fat_g": 1.2,
-        "sugars_g": 8.0,
+        "sugars_g": 8,
         "potassium_mg": 981,
         "iron_mg": 4.4,
         "folate_mcg": 274
@@ -4810,7 +4813,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 359,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "fiber_g": 9.7,
         "protein_g": 10.4,
         "fat_g": 3.1,
@@ -4866,13 +4869,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 361,
-        "carbohydrates_g": 67.0,
+        "carbohydrates_g": 67,
         "protein_g": 11.6,
-        "fat_g": 5.0,
+        "fat_g": 5,
         "fiber_g": 11.5,
         "sugars_g": 3.4,
         "vitaminC_mg": 0,
-        "potassium_mg": 290.0
+        "potassium_mg": 290
       },
       "calories_kcal": 361,
       "calories": 361
@@ -4915,7 +4918,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 335,
         "carbohydrates_g": 70.6,
-        "fiber_g": 10.0,
+        "fiber_g": 10,
         "protein_g": 12.6,
         "fat_g": 3.1,
         "sugars_g": 2.6,
@@ -4963,11 +4966,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 350,
-        "carbohydrates_g": 78.0,
+        "carbohydrates_g": 78,
         "fiber_g": 7.5,
-        "protein_g": 8.0,
+        "protein_g": 8,
         "fat_g": 0.8,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "potassium_mg": 584,
         "calcium_mg": 32,
         "iodine_trace": true
@@ -4978,7 +4981,7 @@
     {
       "id": "maize-flour",
       "name": "Maize Flour / Makki Ka Atta (Corn Flour)",
-      "score": 9.0,
+      "score": 9,
       "subtitle": "Golden stone-ground corn flour packed with carotenoids, lutein & dietary fiber",
       "category": "flours",
       "botanicalName": "Zea mays",
@@ -5110,11 +5113,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 342,
-        "carbohydrates_g": 73.0,
-        "fiber_g": 10.0,
-        "protein_g": 12.0,
+        "carbohydrates_g": 73,
+        "fiber_g": 10,
+        "protein_g": 12,
         "fat_g": 1.5,
-        "sugars_g": 1.0,
+        "sugars_g": 1,
         "iron_mg": 3.6,
         "magnesium_mg": 120,
         "potassium_mg": 360
@@ -5125,7 +5128,7 @@
     {
       "id": "sabudana",
       "name": "Sago / Tapioca Pearls (Sabudana)",
-      "score": 8.8,
+      "score": 6.5,
       "subtitle": "Clean, gentle carbohydrate pearls offering quick non-irritating digestive energy",
       "category": "pantry-staples",
       "botanicalName": "Manihot esculenta",
@@ -5159,7 +5162,7 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 358,
-        "carbohydrates_g": 88.0,
+        "carbohydrates_g": 88,
         "fiber_g": 0.9,
         "protein_g": 0.2,
         "fat_g": 0.2,
@@ -5174,7 +5177,7 @@
     {
       "id": "puffed-rice",
       "name": "Puffed Rice (Murmura / Kurmura)",
-      "score": 8.9,
+      "score": 7,
       "subtitle": "Ultra-light, airy puffed grain staple delivering quick digestion & negligible fat",
       "category": "grains",
       "botanicalName": "Oryza sativa",
@@ -5208,9 +5211,9 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 383,
-        "carbohydrates_g": 89.0,
+        "carbohydrates_g": 89,
         "fiber_g": 1.5,
-        "protein_g": 6.0,
+        "protein_g": 6,
         "fat_g": 0.5,
         "sugars_g": 0.2,
         "iron_mg": 4.4,
@@ -5223,7 +5226,7 @@
     {
       "id": "vermicelli",
       "name": "Vermicelli (Sevaiya / Semiya)",
-      "score": 5.0,
+      "score": 5,
       "subtitle": "Low-fiber extruded white wheat/semolina strands — fast starch digestion & quick blood-sugar rise",
       "category": "pantry-staples",
       "botanicalName": "Triticum durum",
@@ -5248,11 +5251,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 360,
-        "carbohydrates_g": 78.0,
-        "fiber_g": 3.0,
-        "protein_g": 10.0,
+        "carbohydrates_g": 78,
+        "fiber_g": 3,
+        "protein_g": 10,
         "fat_g": 0.6,
-        "sugars_g": 2.0,
+        "sugars_g": 2,
         "iron_mg": 1.8,
         "calcium_mg": 18,
         "potassium_mg": 180
@@ -5295,11 +5298,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 323,
-        "carbohydrates_g": 45.0,
-        "fiber_g": 28.0,
-        "protein_g": 24.0,
-        "fat_g": 4.0,
-        "sugars_g": 3.0,
+        "carbohydrates_g": 45,
+        "fiber_g": 28,
+        "protein_g": 24,
+        "fat_g": 4,
+        "sugars_g": 3,
         "iron_mg": 18.5,
         "calcium_mg": 395,
         "potassium_mg": 770
@@ -5352,11 +5355,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 375,
-        "carbohydrates_g": 44.0,
-        "fiber_g": 10.0,
-        "protein_g": 16.0,
-        "fat_g": 22.0,
-        "sugars_g": 2.0,
+        "carbohydrates_g": 44,
+        "fiber_g": 10,
+        "protein_g": 16,
+        "fat_g": 22,
+        "sugars_g": 2,
         "iron_mg": 10.5,
         "calcium_mg": 570,
         "potassium_mg": 568
@@ -5403,8 +5406,8 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 311,
-        "carbohydrates_g": 68.0,
-        "fiber_g": 28.0,
+        "carbohydrates_g": 68,
+        "fiber_g": 28,
         "protein_g": 10.8,
         "fat_g": 6.7,
         "sugars_g": 0.5,
@@ -5452,12 +5455,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 305,
-        "carbohydrates_g": 75.0,
-        "fiber_g": 9.0,
-        "protein_g": 3.0,
-        "fat_g": 1.0,
-        "sugars_g": 18.0,
-        "vitaminC_mg": 45.0,
+        "carbohydrates_g": 75,
+        "fiber_g": 9,
+        "protein_g": 3,
+        "fat_g": 1,
+        "sugars_g": 18,
+        "vitaminC_mg": 45,
         "iron_mg": 45.2,
         "potassium_mg": 412
       },
@@ -5501,9 +5504,9 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 335,
-        "carbohydrates_g": 72.0,
+        "carbohydrates_g": 72,
         "fiber_g": 14.1,
-        "protein_g": 9.0,
+        "protein_g": 9,
         "fat_g": 4.2,
         "sugars_g": 3.4,
         "potassium_mg": 1320,
@@ -5516,7 +5519,7 @@
     {
       "id": "black-salt",
       "name": "Black Salt (Kala Namak)",
-      "score": 9.3,
+      "score": 6.6,
       "subtitle": "Traditional kiln-fired Ayurvedic rock salt known for carminative & digestive qualities",
       "category": "pantry-staples",
       "botanicalName": "Volcanic Halite Mineral / Greigite",
@@ -5550,13 +5553,13 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
         "sodium_mg": 36000,
-        "iron_mg": 28.0,
+        "iron_mg": 28,
         "potassium_mg": 120
       },
       "calories_kcal": 0,
@@ -5565,7 +5568,7 @@
     {
       "id": "pink-himalayan-salt",
       "name": "Pink Himalayan Salt (Sendha Namak)",
-      "score": 9.4,
+      "score": 6.6,
       "subtitle": "Unrefined ancient rock salt rich in 84 trace minerals supporting cellular hydration",
       "category": "pantry-staples",
       "botanicalName": "Unrefined Halite Mineral",
@@ -5599,11 +5602,11 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 0,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
         "sodium_mg": 37000,
         "calcium_mg": 160,
         "magnesium_mg": 100,
@@ -5649,12 +5652,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 62,
-        "carbohydrates_g": 13.0,
-        "fiber_g": 2.0,
+        "carbohydrates_g": 13,
+        "fiber_g": 2,
         "protein_g": 2.5,
         "fat_g": 0.5,
         "sugars_g": 1.5,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 380,
         "allicin_active": true
       },
@@ -5698,17 +5701,352 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 440,
-        "carbohydrates_g": 42.0,
+        "carbohydrates_g": 42,
         "fiber_g": 22.6,
         "protein_g": 14.8,
         "fat_g": 13.8,
         "sugars_g": 0.5,
         "calcium_mg": 244,
-        "iron_mg": 11.0,
+        "iron_mg": 11,
         "ala_omega3_g": 9.5
       },
       "calories_kcal": 440,
       "calories": 440
+    },
+    {
+      "id": "gundu-dried-chilli",
+      "name": "Round Fat Dried Chilli",
+      "subtitle": "Plump, ruby-red sun-dried sun-dried round chillies rich in capsaicinoids, beta-carotene, and mellow smoky warmth.",
+      "category": "spices",
+      "score": 9.2,
+      "image": "/groceries/images/gundu-dried-chilli.webp",
+      "badge": "Metabolic Warmth",
+      "badgeType": "popular",
+      "benefits": [
+        {
+          "id": "metabolism",
+          "name": "Metabolism"
+        },
+        {
+          "id": "antioxidants",
+          "name": "Antioxidants"
+        },
+        {
+          "id": "circulation",
+          "name": "Circulation"
+        }
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "282 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber",
+          "value": "27.2g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vitamin A",
+          "value": "29,200 IU",
+          "icon": "Sun"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 282,
+      "calories": 282,
+      "botanicalName": "Capsicum annuum (Ramnad Mundu)",
+      "originClimate": "Tamil Nadu (Ramnad), South India"
+    },
+    {
+      "id": "mor-milagai",
+      "name": "Sun-Dried Curd Chilli (Crispy Salted Chilli)",
+      "score": 7.4,
+      "subtitle": "Buttermilk-Cured Sun-Dried Chilli · Use Sparingly (High Salt / Fried)",
+      "category": "pantry-staples",
+      "botanicalName": "Capsicum annuum (Fermented Curd-Cured)",
+      "originClimate": "South India",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "245 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber",
+          "value": "18.5g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "High Sodium",
+          "value": "Brined",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/groceries/images/mor-milagai.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Fermented Tang"
+        }
+      ],
+      "badge": "Salted Ferment · Sparingly",
+      "badgeType": "warning",
+      "calories_kcal": 245,
+      "calories": 245
+    },
+    {
+      "id": "ajinomoto",
+      "name": "Ajinomoto (MSG / Monosodium Glutamate)",
+      "score": 2.8,
+      "subtitle": "Synthetic Flavor Enhancer · Limit Strictly (High Sodium / Additives)",
+      "category": "pantry-staples",
+      "botanicalName": "C5H8NO4Na (Sodium Salt of Glutamic Acid)",
+      "originClimate": "Industrial Fermentation Processing",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Sodium",
+          "value": "12,300 mg",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Zero Nutrients",
+          "value": "Additive",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/groceries/images/ajinomoto.webp",
+      "benefits": [],
+      "badge": "Flavor Additive · Limit Strictly",
+      "badgeType": "danger",
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "artificial-food-color",
+      "name": "Artificial Food Color (Synthetic Dyes / Kesari Powder)",
+      "score": 2,
+      "subtitle": "Synthetic Petroleum-Derived Dyes (E102 / E110 / E122 / E129) · Limit Strictly",
+      "category": "pantry-staples",
+      "botanicalName": "Tartrazine / Sunset Yellow / Allura Red / Carmoisine",
+      "originClimate": "Industrial Chemical Synthesis",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "0 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Zero Nutrients",
+          "value": "Synthetic Dye",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Avoid",
+          "value": "E102 / E110 / E129",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/groceries/images/artificial-food-color.webp",
+      "benefits": [],
+      "badge": "Synthetic Dye · Limit Strictly",
+      "badgeType": "danger",
+      "calories_kcal": 0,
+      "calories": 0
+    },
+    {
+      "id": "annatto-seeds",
+      "name": "Annatto Seeds (Achiote / Natural Orange-Red Color)",
+      "score": 9.1,
+      "subtitle": "Carotenoid-rich natural red-orange seeds (bixin/norbixin) offering an earthy antioxidant swap for synthetic kesari dye",
+      "category": "spices",
+      "image": "/groceries/images/annatto-seeds.webp",
+      "badge": "Natural Carotenoid Hue",
+      "badgeType": "superfood",
+      "benefits": [
+        {
+          "id": "antioxidants",
+          "name": "Bixin Carotenoids"
+        },
+        {
+          "id": "eyes",
+          "name": "Retinal Protection"
+        },
+        {
+          "id": "immunity",
+          "name": "Tocotrienol Vit E"
+        }
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "310 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carotenoids",
+          "value": "Bixin & Tocotrienols",
+          "icon": "Sun"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High",
+          "icon": "Sparkles"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 310,
+      "calories": 310,
+      "botanicalName": "Bixa orellana (Latkan / Sindoor / Achiote)",
+      "originClimate": "Tropical India, Central & South America"
+    },
+    {
+      "id": "synthetic-white-vinegar",
+      "name": "Synthetic White Vinegar (Acetic Acid)",
+      "score": 4,
+      "subtitle": "Clear industrial acetic acid diluted in water, completely lacking the live 'mother' probiotics, polyphenols, and malic acid of naturally fermented apple cider vinegar.",
+      "category": "pantry-staples",
+      "botanicalName": "Diluted Petrochemical Acetic Acid (4–5%)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Petroleum Acetic Acid · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 18 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Petroleum Acetic Acid",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/groceries/images/synthetic-white-vinegar.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 18,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 2
+      },
+      "calories_kcal": 18,
+      "calories": 18
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric Acid (Manufactured Sour Salt)",
+      "score": 5.5,
+      "subtitle": "Concentrated refined souring crystals industrially produced via Aspergillus niger fermentation; lacks the vitamin C and bioflavonoids of real lemons or tamarind.",
+      "category": "pantry-staples",
+      "botanicalName": "Fermented Mold-Derived C6H8O7 Powder",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Refined Additive Acid · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 247 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 0.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Refined Additive Acid",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/groceries/images/citric-acid.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 247,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 247,
+      "calories": 247
+    },
+    {
+      "id": "meal-maker",
+      "name": "Meal Maker (Soya Chunks / Textured Soy Protein)",
+      "score": 7.2,
+      "subtitle": "High-protein meat-substitute nuggets (52g protein per 100g dry) extruded from defatted soybean meal left after industrial oil extraction. Offers high protein and iron, though commercial manufacturing typically uses hexane solvent defatting and high-heat extrusion.",
+      "category": "pantry-staples",
+      "botanicalName": "Glycine max (Extruded Defatted Soy Flour)",
+      "originClimate": "Global & Coastal Cured Food",
+      "badge": "High Protein · Processed Soy Caution",
+      "badgeType": "warning",
+      "views": "14.1k views",
+      "nutrients": [
+        {
+          "label": "Cal: 345 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 52.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Processed Soy Caution",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/groceries/images/meal-maker.webp",
+      "benefits": [
+        {
+          "id": "muscle",
+          "name": "Muscle Tissue & Amino Acids"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Fiber & Gut Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g dry / cured edible portion",
+        "calories_kcal": 345,
+        "carbohydrates_g": 33,
+        "fiber_g": 13,
+        "protein_g": 52,
+        "fat_g": 0.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 1800
+      },
+      "calories_kcal": 345,
+      "calories": 345
     }
   ]
 }

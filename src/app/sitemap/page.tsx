@@ -197,28 +197,8 @@ export default function SitemapPage() {
         <HeroBanner
           title="Sitemap"
           subtitle="Explore all the pages of Healthy Awareness. Find the information you need to live a healthier, happier life."
-          rightContent={
-            <div className="w-full max-w-[340px] aspect-4/3 rounded-[24px] bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-6 relative overflow-hidden shadow-xs border border-emerald-100 dark:border-slate-700">
-              {/* Folded Map & Location Pin Graphic */}
-              <svg viewBox="0 0 200 160" className="w-full h-full max-h-36">
-                <path d="M20 30 L65 15 L135 35 L180 20 V130 L135 145 L65 125 L20 140 Z" fill="#d1fae5" stroke="#34d399" strokeWidth="2" />
-                <path d="M65 15 V125 M135 35 V145" stroke="#10b981" strokeWidth="2" strokeDasharray="4 4" />
-                
-                {/* Map Pins and Route */}
-                <path d="M40 100 Q80 50 140 70" fill="none" stroke="#1c6628" strokeWidth="3" strokeDasharray="6 4" />
-                
-                {/* Large Central Pin */}
-                <path d="M100 35 C85 35 75 48 75 62 C75 82 100 105 100 105 C100 105 125 82 125 62 C125 48 115 35 100 35 Z" fill="#1c6628" stroke="#ffffff" strokeWidth="2" />
-                <circle cx="100" cy="58" r="10" fill="#ffffff" />
-                <path d="M96 58 C96 54 100 52 100 52 C100 52 104 54 104 58" fill="none" stroke="#1c6628" strokeWidth="2" strokeLinecap="round" />
-                <path d="M97 60 C97 60 100 57 100 57 C100 57 103 60 103 60" fill="none" stroke="#1c6628" strokeWidth="2" strokeLinecap="round" />
-
-                {/* Leaves Accents */}
-                <path d="M165 40 C150 25, 180 20, 175 38 Z" fill="#10b981" />
-                <path d="M170 50 C155 35, 185 30, 180 48 Z" fill="#6ee7b7" />
-              </svg>
-            </div>
-          }
+          heroImage="/images/banners/sitemap.webp"
+          heroAlt="Geometric grid of small white bowls holding oats, berries, nuts, spices, and grains banner"
         />
 
         {/* 2. MAIN SITE STRUCTURE TREE */}

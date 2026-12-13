@@ -578,7 +578,7 @@
     },
     {
       "id": "sweetener-palm-jaggery",
-      "name": "Palmyra Palm Jaggery (Karupatti)",
+      "name": "Palmyra Palm Jaggery",
       "slug": "palm-jaggery",
       "category": "Sweeteners & Sugars",
       "botanicalName": "Borassus flabellifer",
@@ -610,7 +610,7 @@
         "Hard block texture requires grating or crushing with a pestle prior to use."
       ],
       "servingSuggestions": "Shave into herbal Sukku Malli coffee (dry ginger coriander tea), traditional payasam, or warm spiced milk.",
-      "selectionTips": "Authentic Karupatti is deep dark brown to almost black, hard, matte, and carries a distinct earthy caramel aroma.",
+      "selectionTips": "Authentic Palmyra Palm Jaggery is deep dark brown to almost black, hard, matte, and carries a distinct earthy caramel aroma.",
       "storageTips": "Store in an airtight ceramic or steel jar in a cool, moisture-free environment.",
       "season": "Year-round",
       "images": {
@@ -618,8 +618,8 @@
         "hero": "/sweeteners/images/palm-jaggery.webp"
       },
       "seo": {
-        "title": "Palmyra Palm Jaggery (Karupatti) nutrition, benefits and health information",
-        "description": "Verified nutrition, health benefits, culinary uses and selection information for Palmyra Palm Jaggery (Karupatti).",
+        "title": "Palmyra Palm Jaggery nutrition, benefits and health information",
+        "description": "Verified nutrition, health benefits, culinary uses and selection information for Palmyra Palm Jaggery.",
         "keywords": null
       },
       "sources": [
@@ -1254,6 +1254,231 @@
       ],
       "published": true,
       "image": "/sweeteners/images/mishri.webp"
+    },
+    {
+      "id": "high-fructose-corn-syrup",
+      "name": "High Fructose Corn Syrup (HFCS)",
+      "slug": "high-fructose-corn-syrup",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Enzymatically Isomerized Corn Syrup",
+      "commonNames": [
+        "High Fructose Corn Syrup (HFCS)"
+      ],
+      "description": "Concentrated liquid glucose-fructose syrup (~42–55% unbound fructose) metabolized almost exclusively by the liver, driving triglycerides and fatty liver.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 281,
+        "carbohydrates_g": 76,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 76,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Free liquid fructose bypasses insulin regulation and fuels hepatic de novo lipogenesis—a primary driver of non-alcoholic fatty liver (NAFLD).",
+        "Elevates serum uric acid, visceral adiposity, and leptin resistance far faster than intact whole fruit."
+      ],
+      "servingSuggestions": "Strictly avoid; use small amounts of whole dates or monk fruit",
+      "selectionTips": "Strictly avoid; use small amounts of whole dates or monk fruit",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/high-fructose-corn-syrup.webp",
+        "hero": "/sweeteners/images/high-fructose-corn-syrup.webp"
+      },
+      "seo": {
+        "title": "High Fructose Corn Syrup (HFCS) - Nutrition, Health Score & Awareness",
+        "description": "Concentrated liquid glucose-fructose syrup (~42–55% unbound fructose) metabolized almost exclusively by the liver, driving triglycerides and fatty liver.",
+        "keywords": "hfcs, high fructose corn syrup, corn syrup"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/high-fructose-corn-syrup.webp"
+    },
+    {
+      "id": "liquid-glucose-syrup",
+      "name": "Liquid Glucose Syrup",
+      "slug": "liquid-glucose-syrup",
+      "category": "Traditional Molasses & Prebiotic Syrups",
+      "botanicalName": "Hydrolyzed Starch Syrup",
+      "commonNames": [
+        "Liquid Glucose Syrup"
+      ],
+      "description": "Pure refined starch hydrolysate with a glycemic index near 100 and zero vitamins, minerals, or fiber—driving instant blood sugar spikes.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 286,
+        "carbohydrates_g": 75,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 75,
+        "vitaminC_mg": 0,
+        "potassium_mg": 2
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Glycemic index near 100 sends blood glucose and insulin surging within minutes.",
+        "Pure empty calories linked to glycation (AGEs), dental decay, and reactive hypoglycemia crashes."
+      ],
+      "servingSuggestions": "Strictly avoid; replace with small whole-fruit sweetness",
+      "selectionTips": "Strictly avoid; replace with small whole-fruit sweetness",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/liquid-glucose-syrup.webp",
+        "hero": "/sweeteners/images/liquid-glucose-syrup.webp"
+      },
+      "seo": {
+        "title": "Liquid Glucose Syrup - Nutrition, Health Score & Awareness",
+        "description": "Pure refined starch hydrolysate with a glycemic index near 100 and zero vitamins, minerals, or fiber—driving instant blood sugar spikes.",
+        "keywords": "liquid glucose, glucose syrup"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/liquid-glucose-syrup.webp"
+    },
+    {
+      "id": "aspartame",
+      "name": "Aspartame (E951)",
+      "slug": "aspartame",
+      "category": "Zero Calorie Botanical Sweeteners",
+      "botanicalName": "Synthetic L-Aspartyl-L-Phenylalanine Methyl Ester",
+      "commonNames": [
+        "Aspartame (E951)"
+      ],
+      "description": "Artificial synthetic dipeptide sweetener ~200x sweeter than sugar; breaks down into phenylalanine, aspartic acid, and trace methanol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 365,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "WHO/IARC classified aspartame as Group 2B (possibly carcinogenic) and advises against non-sugar sweeteners for long-term weight control.",
+        "Unsafe for individuals with phenylketonuria (PKU); may trigger headaches or sweet-craving dysregulation in sensitive adults."
+      ],
+      "servingSuggestions": "Avoid artificial sweeteners; choose whole green stevia or monk fruit",
+      "selectionTips": "Avoid artificial sweeteners; choose whole green stevia or monk fruit",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/aspartame.webp",
+        "hero": "/sweeteners/images/aspartame.webp"
+      },
+      "seo": {
+        "title": "Aspartame (E951) - Nutrition, Health Score & Awareness",
+        "description": "Artificial synthetic dipeptide sweetener ~200x sweeter than sugar; breaks down into phenylalanine, aspartic acid, and trace methanol.",
+        "keywords": "aspartame, e951, artificial sweetener"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/aspartame.webp"
+    },
+    {
+      "id": "sucralose",
+      "name": "Sucralose (E955)",
+      "slug": "sucralose",
+      "category": "Zero Calorie Botanical Sweeteners",
+      "botanicalName": "Chlorinated Sucrose Derivative",
+      "commonNames": [
+        "Sucralose (E955)"
+      ],
+      "description": "Chemically chlorinated sugar molecule ~600x sweeter than sucrose; resists digestion yet alters gut microbiome bacteria and forms chloropropanols if baked at high heat.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Human trials show sucralose can reduce beneficial Bifidobacteria and alter post-meal insulin sensitivity when consumed with carbs.",
+        "Heating sucralose above 120°C can generate harmful chlorinated compounds (chloropropanols)."
+      ],
+      "servingSuggestions": "Limit strictly; opt for pure green stevia leaf or monk fruit extract",
+      "selectionTips": "Limit strictly; opt for pure green stevia leaf or monk fruit extract",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/sucralose.webp",
+        "hero": "/sweeteners/images/sucralose.webp"
+      },
+      "seo": {
+        "title": "Sucralose (E955) - Nutrition, Health Score & Awareness",
+        "description": "Chemically chlorinated sugar molecule ~600x sweeter than sucrose; resists digestion yet alters gut microbiome bacteria and forms chloropropanols if baked at high heat.",
+        "keywords": "sucralose, e955, splenda"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/sucralose.webp"
+    },
+    {
+      "id": "saccharin",
+      "name": "Saccharin (E954)",
+      "slug": "saccharin",
+      "category": "Zero Calorie Botanical Sweeteners",
+      "botanicalName": "Synthetic Benzoic Sulfimide",
+      "commonNames": [
+        "Saccharin (E954)"
+      ],
+      "description": "Oldest petroleum-derived non-nutritive sweetener (~300–400x sweeter than sugar) associated with gut flora shifts and metallic bitter aftertaste.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Clinical microbiome studies link routine saccharin intake to altered gut bacterial composition and impaired glucose tolerance in susceptible individuals.",
+        "WHO advises against synthetic non-sugar sweeteners for chronic weight or metabolic management."
+      ],
+      "servingSuggestions": "Avoid; replace with unsweetened drinks or whole-leaf stevia",
+      "selectionTips": "Avoid; replace with unsweetened drinks or whole-leaf stevia",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/sweeteners/images/saccharin.webp",
+        "hero": "/sweeteners/images/saccharin.webp"
+      },
+      "seo": {
+        "title": "Saccharin (E954) - Nutrition, Health Score & Awareness",
+        "description": "Oldest petroleum-derived non-nutritive sweetener (~300–400x sweeter than sugar) associated with gut flora shifts and metallic bitter aftertaste.",
+        "keywords": "saccharin, e954"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/sweeteners/images/saccharin.webp"
     }
   ]
 }

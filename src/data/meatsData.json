@@ -865,7 +865,7 @@
     {
       "id": "beef-ribeye",
       "name": "Beef ribeye",
-      "score": 8.8,
+      "score": 7.8,
       "subtitle": "Prime bioavailable protein, heme iron, zinc & active vitamin B-complex.",
       "category": "Red Meat & Beef",
       "originClimate": "Farmstead & Pasture",
@@ -1261,7 +1261,7 @@
     {
       "id": "pork-belly",
       "name": "Pork belly",
-      "score": 9.2,
+      "score": 7.2,
       "subtitle": "Prime bioavailable protein, heme iron, zinc & active vitamin B-complex.",
       "category": "Pork Cuts",
       "originClimate": "Farmstead & Pasture",
@@ -1789,7 +1789,7 @@
     {
       "id": "mutton-brain",
       "name": "Mutton brain",
-      "score": 9.5,
+      "score": 7,
       "subtitle": "Prime bioavailable protein, heme iron, zinc & active vitamin B-complex.",
       "category": "Organ Meats & Cuts",
       "originClimate": "Farmstead & Pasture",
@@ -1986,7 +1986,7 @@
     },
     {
       "id": "country-chicken",
-      "name": "Country Chicken (Nattu Kozhi)",
+      "name": "Country Chicken (Free-Range Native Chicken)",
       "score": 9.5,
       "subtitle": "Traditional pasture-raised desi chicken delivering dense, lean muscle fiber and collagen-rich healing broth.",
       "category": "Poultry & Fowl",
@@ -2416,7 +2416,7 @@
     {
       "id": "beef-short-ribs",
       "name": "Beef Short Ribs",
-      "score": 9.4,
+      "score": 7.6,
       "subtitle": "Intensely marbled, bone-in cut beloved in Texas pit barbecues and Korean Galbi for tender, melting umami.",
       "category": "Red Meat & Beef",
       "originClimate": "Pasture-Raised Cattle",
@@ -2515,7 +2515,7 @@
     {
       "id": "pork-ribs",
       "name": "Pork Ribs (Baby Back Ribs)",
-      "score": 9.3,
+      "score": 7.6,
       "subtitle": "Tender meat hugging curved rib bones, the worldwide gold standard for slow-smoked barbecue and glazed roasts.",
       "category": "Pork Cuts",
       "originClimate": "Farmstead & Pasture",
@@ -2548,7 +2548,7 @@
     {
       "id": "bacon",
       "name": "Pork Bacon (Streaky Bacon)",
-      "score": 3.0,
+      "score": 3,
       "subtitle": "Nitrite-cured & smoked pork belly — WHO Group 1 processed meat risk with high sodium and saturated fat",
       "category": "Pork Cuts",
       "originClimate": "Artisanal Smokehouse & Farm",
@@ -2664,6 +2664,313 @@
       ],
       "calories_kcal": 135,
       "calories": 135
+    },
+    {
+      "id": "ostrich-meat",
+      "name": "Ostrich Meat (Lean Red)",
+      "score": 9.2,
+      "subtitle": "Dark iron-rich poultry that rivals beef flavor with less than a third of the fat (3g fat, 22g protein) and abundant B12.",
+      "category": "Game & Specialty Meat",
+      "botanicalName": "Struthio camelus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Ultra-Lean Heme Iron",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 123 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 22.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 318mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/meats/images/ostrich-meat.webp",
+      "benefits": [
+        "muscle",
+        "energy",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 123,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 22,
+        "fat_g": 3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 318
+      },
+      "calories_kcal": 123,
+      "calories": 123
+    },
+    {
+      "id": "elk-meat",
+      "name": "Elk Meat (Wild Venison)",
+      "score": 9.3,
+      "subtitle": "Pasture-foraged lean game meat delivering 22.9g complete protein, zinc, iron, and conjugated fats with only 1.5g fat.",
+      "category": "Game & Specialty Meat",
+      "botanicalName": "Cervus canadensis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Lean Grass-Fed Protein",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 111 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 22.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 326mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/meats/images/elk-meat.webp",
+      "benefits": [
+        "muscle",
+        "energy",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 111,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 22.9,
+        "fat_g": 1.5,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 326
+      },
+      "calories_kcal": 111,
+      "calories": 111
+    },
+    {
+      "id": "goat-liver",
+      "name": "Goat Liver",
+      "score": 8.6,
+      "subtitle": "Concentrated traditional organ meat dense in bioavailable heme iron, folate, vitamin B12, copper, and preformed retinol.",
+      "category": "Organ Meats & Cuts",
+      "botanicalName": "Capra hircus (Hepar)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Vitamin A & Heme Iron",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 135 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 20.4g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 320mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/meats/images/goat-liver.webp",
+      "benefits": [
+        "energy",
+        "muscle",
+        "eyes"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 135,
+        "carbohydrates_g": 2.5,
+        "fiber_g": 0,
+        "protein_g": 20.4,
+        "fat_g": 4.4,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 24,
+        "potassium_mg": 320
+      },
+      "calories_kcal": 135,
+      "calories": 135
+    },
+    {
+      "id": "goat-kidney",
+      "name": "Goat Kidney",
+      "score": 8.4,
+      "subtitle": "Lean organ cut exceptionally rich in antioxidant selenium, vitamin B12, riboflavin, and bioavailable heme iron.",
+      "category": "Organ Meats & Cuts",
+      "botanicalName": "Capra hircus (Ren)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Selenium & B12 Organ",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 97 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 16.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 260mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/meats/images/goat-kidney.webp",
+      "benefits": [
+        "immunity",
+        "energy",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 97,
+        "carbohydrates_g": 0.5,
+        "fiber_g": 0,
+        "protein_g": 16.8,
+        "fat_g": 2.8,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 12,
+        "potassium_mg": 260
+      },
+      "calories_kcal": 97,
+      "calories": 97
+    },
+    {
+      "id": "chicken-bone-broth",
+      "name": "Chicken Bone Broth (Simmered)",
+      "score": 9.5,
+      "subtitle": "Slow-simmered whole poultry bone stock supplying natural Type II collagen peptides, glycine, proline, and gentle gut-soothing amino acids.",
+      "category": "Poultry & Fowl",
+      "botanicalName": "Gallus gallus (Slow-Simmered Stock)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Collagen & Glycine",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 36 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 7.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 180mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/meats/images/chicken-bone-broth.webp",
+      "benefits": [
+        "digestion",
+        "skin",
+        "muscle"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 36,
+        "carbohydrates_g": 0.4,
+        "fiber_g": 0,
+        "protein_g": 7.8,
+        "fat_g": 0.5,
+        "sugars_g": 0.4,
+        "vitaminC_mg": 0,
+        "potassium_mg": 180
+      },
+      "calories_kcal": 36,
+      "calories": 36
+    },
+    {
+      "id": "pork-lard",
+      "name": "Pork Lard (Rendered Fat)",
+      "score": 4.8,
+      "subtitle": "100% rendered animal adipose fat high in calories (902 kcal) and saturated fatty acids (~39g/100g); excess intake elevates LDL cholesterol.",
+      "category": "Pork Cuts",
+      "botanicalName": "Sus domesticus (Adipose)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Dense Saturated Fat · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 902 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Dense Saturated Fat",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/meats/images/pork-lard.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 902,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 902,
+      "calories": 902
+    },
+    {
+      "id": "beef-tallow",
+      "name": "Beef Tallow (Rendered Suet Fat)",
+      "score": 5,
+      "subtitle": "Rendered cattle fat containing ~50% saturated palmitic and stearic fats plus cholesterol; heavy deep-frying intake adds excess vascular lipid load.",
+      "category": "Red Meat & Beef",
+      "botanicalName": "Bos taurus (Rendered Suet)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "High Saturated Fat · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 902 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "High Saturated Fat",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/meats/images/beef-tallow.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 902,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 902,
+      "calories": 902
     }
   ]
 }

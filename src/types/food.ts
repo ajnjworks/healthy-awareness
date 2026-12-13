@@ -31,8 +31,11 @@ export interface QuickNutrient {
 }
 
 export interface BestTimeInfo {
-  morning: string;
-  evening: string;
+  morning?: string;
+  afternoon?: string;
+  evening?: string;
+  night?: string;
+  avoid?: string;
 }
 
 export interface HealthScoreBreakdown {

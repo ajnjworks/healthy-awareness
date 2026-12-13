@@ -334,12 +334,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 13,
-        "carbohydrates_g": 3.0,
+        "carbohydrates_g": 3,
         "fiber_g": 0.8,
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": 1.2,
-        "vitaminC_mg": 13.0,
+        "vitaminC_mg": 13,
         "potassium_mg": 190
       },
       "healthBenefits": [
@@ -394,11 +394,11 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 42,
         "carbohydrates_g": 9.6,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 0.9,
         "fat_g": 0.2,
         "sugars_g": 5.2,
-        "vitaminC_mg": 9.0,
+        "vitaminC_mg": 9,
         "potassium_mg": 320
       },
       "healthBenefits": [
@@ -456,7 +456,7 @@
         "fiber_g": 0.2,
         "protein_g": 0.7,
         "fat_g": 0.3,
-        "sugars_g": 12.0,
+        "sugars_g": 12,
         "vitaminC_mg": 10.2,
         "potassium_mg": 214
       },
@@ -575,7 +575,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 10.5,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 173
       },
       "healthBenefits": [
@@ -747,11 +747,11 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 46,
-        "carbohydrates_g": 12.0,
+        "carbohydrates_g": 12,
         "fiber_g": 0.1,
         "protein_g": 0.4,
         "fat_g": 0.1,
-        "sugars_g": 4.0,
+        "sugars_g": 4,
         "vitaminC_mg": 13.3,
         "potassium_mg": 77
       },
@@ -811,7 +811,7 @@
         "protein_g": 1.2,
         "fat_g": 0.2,
         "sugars_g": 2.4,
-        "vitaminC_mg": 22.0,
+        "vitaminC_mg": 22,
         "potassium_mg": 290
       },
       "healthBenefits": [
@@ -865,7 +865,7 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 16,
-        "carbohydrates_g": 3.0,
+        "carbohydrates_g": 3,
         "fiber_g": 0.4,
         "protein_g": 0.7,
         "fat_g": 0.2,
@@ -929,7 +929,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 4.1,
-        "vitaminC_mg": 600.0,
+        "vitaminC_mg": 600,
         "potassium_mg": 298
       },
       "healthBenefits": [
@@ -983,12 +983,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 20,
-        "carbohydrates_g": 4.0,
+        "carbohydrates_g": 4,
         "fiber_g": 0.5,
         "protein_g": 1.5,
         "fat_g": 0.2,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 15.0,
+        "sugars_g": 1,
+        "vitaminC_mg": 15,
         "potassium_mg": 147
       },
       "healthBenefits": [
@@ -1043,11 +1043,11 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 17,
         "carbohydrates_g": 3.7,
-        "fiber_g": 1.0,
-        "protein_g": 1.0,
+        "fiber_g": 1,
+        "protein_g": 1,
         "fat_g": 0.2,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 33.0,
+        "sugars_g": 1,
+        "vitaminC_mg": 33,
         "potassium_mg": 296
       },
       "healthBenefits": [
@@ -1105,7 +1105,7 @@
         "fiber_g": 0.5,
         "protein_g": 0.1,
         "fat_g": 0.1,
-        "sugars_g": 1.0,
+        "sugars_g": 1,
         "vitaminC_mg": 3.8,
         "potassium_mg": 130
       },
@@ -1164,7 +1164,7 @@
         "fiber_g": 0.3,
         "protein_g": 0.3,
         "fat_g": 0.1,
-        "sugars_g": 1.0,
+        "sugars_g": 1,
         "vitaminC_mg": 18.6,
         "potassium_mg": 49
       },
@@ -1220,11 +1220,11 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 2,
         "carbohydrates_g": 0.5,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 5.0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 5,
         "potassium_mg": 250
       },
       "healthBenefits": [
@@ -1338,11 +1338,11 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 2,
         "carbohydrates_g": 0.4,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.2,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 6.0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 6,
         "potassium_mg": 27
       },
       "healthBenefits": [
@@ -1400,8 +1400,8 @@
         "fiber_g": 0.6,
         "protein_g": 0.6,
         "fat_g": 0.1,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 3.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 3,
         "potassium_mg": 54
       },
       "healthBenefits": [
@@ -1457,10 +1457,10 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 2,
         "carbohydrates_g": 0.5,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.1,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
+        "fat_g": 0,
+        "sugars_g": 0,
         "vitaminC_mg": 18.4,
         "potassium_mg": 25
       },
@@ -1516,11 +1516,11 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 2,
         "carbohydrates_g": 0.4,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.2,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 1.0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 1,
         "potassium_mg": 18
       },
       "healthBenefits": [
@@ -1575,10 +1575,10 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 2,
         "carbohydrates_g": 0.5,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.1,
-        "fat_g": 0.0,
-        "sugars_g": 0.0,
+        "fat_g": 0,
+        "sugars_g": 0,
         "vitaminC_mg": 2.5,
         "potassium_mg": 22
       },
@@ -1638,7 +1638,7 @@
         "protein_g": 0.2,
         "fat_g": 0.1,
         "sugars_g": 0.3,
-        "vitaminC_mg": 3.0,
+        "vitaminC_mg": 3,
         "potassium_mg": 45
       },
       "healthBenefits": [
@@ -1692,12 +1692,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 30,
-        "carbohydrates_g": 7.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 7,
+        "fiber_g": 0,
         "protein_g": 0.2,
-        "fat_g": 0.0,
-        "sugars_g": 5.0,
-        "vitaminC_mg": 2.0,
+        "fat_g": 0,
+        "sugars_g": 5,
+        "vitaminC_mg": 2,
         "potassium_mg": 45
       },
       "healthBenefits": [
@@ -1756,8 +1756,8 @@
         "fiber_g": 0.2,
         "protein_g": 3.2,
         "fat_g": 0.9,
-        "sugars_g": 4.0,
-        "vitaminC_mg": 1.0,
+        "sugars_g": 4,
+        "vitaminC_mg": 1,
         "potassium_mg": 150
       },
       "healthBenefits": [
@@ -1812,9 +1812,9 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 4,
         "carbohydrates_g": 0.9,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.1,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": 0.4,
         "vitaminC_mg": 0.5,
         "potassium_mg": 73
@@ -1870,11 +1870,11 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 85,
-        "carbohydrates_g": 8.0,
+        "carbohydrates_g": 8,
         "fiber_g": 0.8,
         "protein_g": 3.5,
         "fat_g": 4.5,
-        "sugars_g": 5.0,
+        "sugars_g": 5,
         "vitaminC_mg": 1.5,
         "potassium_mg": 210
       },
@@ -1933,8 +1933,8 @@
         "fiber_g": 0.5,
         "protein_g": 0.8,
         "fat_g": 0.3,
-        "sugars_g": 8.0,
-        "vitaminC_mg": 50.0,
+        "sugars_g": 8,
+        "vitaminC_mg": 50,
         "potassium_mg": 210
       },
       "healthBenefits": [
@@ -2166,7 +2166,7 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 60,
-        "carbohydrates_g": 15.0,
+        "carbohydrates_g": 15,
         "fiber_g": 1.6,
         "protein_g": 0.8,
         "fat_g": 0.4,
@@ -2348,7 +2348,7 @@
         "protein_g": 0.9,
         "fat_g": 0.4,
         "sugars_g": 8.9,
-        "vitaminC_mg": 180.0,
+        "vitaminC_mg": 180,
         "potassium_mg": 284
       },
       "healthBenefits": [
@@ -2407,7 +2407,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 6.9,
-        "vitaminC_mg": 38.0,
+        "vitaminC_mg": 38,
         "potassium_mg": 162
       },
       "healthBenefits": [
@@ -2461,12 +2461,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 25,
-        "carbohydrates_g": 6.0,
+        "carbohydrates_g": 6,
         "fiber_g": 0.4,
         "protein_g": 0.6,
         "fat_g": 0.1,
         "sugars_g": 3.2,
-        "vitaminC_mg": 45.0,
+        "vitaminC_mg": 45,
         "potassium_mg": 130
       },
       "healthBenefits": [
@@ -2583,7 +2583,7 @@
         "fiber_g": 0.5,
         "protein_g": 0.4,
         "fat_g": 0.1,
-        "sugars_g": 10.0,
+        "sugars_g": 10,
         "vitaminC_mg": 7.2,
         "potassium_mg": 77
       },
@@ -2639,7 +2639,7 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 32,
         "carbohydrates_g": 7.7,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 0.7,
         "fat_g": 0.3,
         "sugars_g": 4.9,
@@ -2698,7 +2698,7 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 71,
         "carbohydrates_g": 17.5,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 0.6,
         "fat_g": 0.1,
         "sugars_g": 16.4,
@@ -2938,7 +2938,7 @@
         "protein_g": 0.7,
         "fat_g": 0.2,
         "sugars_g": 11.2,
-        "vitaminC_mg": 30.0,
+        "vitaminC_mg": 30,
         "potassium_mg": 278
       },
       "healthBenefits": [
@@ -2992,12 +2992,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 50,
-        "carbohydrates_g": 11.0,
+        "carbohydrates_g": 11,
         "fiber_g": 1.5,
         "protein_g": 1.1,
         "fat_g": 0.4,
-        "sugars_g": 8.0,
-        "vitaminC_mg": 9.0,
+        "sugars_g": 8,
+        "vitaminC_mg": 9,
         "potassium_mg": 190
       },
       "healthBenefits": [
@@ -3111,12 +3111,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 30,
-        "carbohydrates_g": 7.0,
+        "carbohydrates_g": 7,
         "fiber_g": 0.6,
         "protein_g": 0.7,
         "fat_g": 0.1,
         "sugars_g": 5.5,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 160
       },
       "healthBenefits": [
@@ -3175,8 +3175,8 @@
         "fiber_g": 2.1,
         "protein_g": 1.2,
         "fat_g": 0.2,
-        "sugars_g": 11.0,
-        "vitaminC_mg": 15.0,
+        "sugars_g": 11,
+        "vitaminC_mg": 15,
         "potassium_mg": 240
       },
       "healthBenefits": [
@@ -3236,7 +3236,7 @@
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": 16.5,
-        "vitaminC_mg": 8.0,
+        "vitaminC_mg": 8,
         "potassium_mg": 140
       },
       "healthBenefits": [
@@ -3336,7 +3336,7 @@
     },
     {
       "id": "palm-nectar",
-      "name": "Fresh Palm Nectar (Pathaneer / Padaneer / Neera)",
+      "name": "Fresh Palm Nectar (Palmyra Sap)",
       "slug": "palm-nectar",
       "category": "Traditional Natural Tonics",
       "botanicalName": "Borassus flabellifer",
@@ -3351,13 +3351,13 @@
       "nutrition": {
         "basis": "per 100 ml raw unfermented sap",
         "calories_kcal": 48,
-        "carbohydrates_g": 12.0,
-        "fiber_g": 0.0,
+        "carbohydrates_g": 12,
+        "fiber_g": 0,
         "protein_g": 0.3,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": 11.2,
         "potassium_mg": 160,
-        "vitaminC_mg": 12.0
+        "vitaminC_mg": 12
       },
       "healthBenefits": [
         "Instant Hydration",
@@ -3374,9 +3374,9 @@
         "hero": "/beverages/images/palm-nectar.webp"
       },
       "seo": {
-        "title": "Fresh Palm Nectar (Pathaneer / Padaneer / Neera) - Health Benefits & Nutrition",
+        "title": "Fresh Palm Nectar (Palmyra Sap) - Health Benefits & Nutrition",
         "description": "Pure, unfermented sweet morning sap tapped from the palmyra palm, rich in natural minerals, low GI sugars & vitamin C",
-        "keywords": "Pathaneer, Padaneer, Neera, Sweet Palm Sap, Palmyra Nectar"
+        "keywords": "Palm Nectar, Palm Nectar, Neera, Sweet Palm Sap, Palmyra Nectar"
       },
       "sources": [],
       "published": true,
@@ -3402,7 +3402,7 @@
         "protein_g": 0.5,
         "fat_g": 0.2,
         "sugars_g": 8.7,
-        "vitaminC_mg": 31.0,
+        "vitaminC_mg": 31,
         "potassium_mg": 178
       },
       "healthBenefits": [
@@ -3457,7 +3457,7 @@
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": 1.7,
-        "vitaminC_mg": 30.0,
+        "vitaminC_mg": 30,
         "potassium_mg": 117
       },
       "healthBenefits": [
@@ -3510,7 +3510,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 1.5,
-        "vitaminC_mg": 40.0,
+        "vitaminC_mg": 40,
         "potassium_mg": 150
       },
       "healthBenefits": [
@@ -3563,7 +3563,7 @@
         "protein_g": 0.3,
         "fat_g": 0.1,
         "sugars_g": 7.1,
-        "vitaminC_mg": 36.0,
+        "vitaminC_mg": 36,
         "potassium_mg": 135
       },
       "healthBenefits": [
@@ -3715,7 +3715,7 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 56,
-        "carbohydrates_g": 14.0,
+        "carbohydrates_g": 14,
         "fiber_g": 0.9,
         "protein_g": 0.8,
         "fat_g": 0.2,
@@ -3772,7 +3772,7 @@
         "protein_g": 1.1,
         "fat_g": 4.2,
         "sugars_g": 1.2,
-        "vitaminC_mg": 2.0,
+        "vitaminC_mg": 2,
         "potassium_mg": 105
       },
       "healthBenefits": [
@@ -3872,11 +3872,11 @@
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 42,
         "carbohydrates_g": 9.6,
-        "fiber_g": 1.0,
-        "protein_g": 1.0,
+        "fiber_g": 1,
+        "protein_g": 1,
         "fat_g": 0.3,
         "sugars_g": 4.9,
-        "vitaminC_mg": 21.0,
+        "vitaminC_mg": 21,
         "potassium_mg": 162
       },
       "healthBenefits": [
@@ -3928,7 +3928,7 @@
         "protein_g": 0.7,
         "fat_g": 0.2,
         "sugars_g": 8.9,
-        "vitaminC_mg": 140.0,
+        "vitaminC_mg": 140,
         "potassium_mg": 265
       },
       "healthBenefits": [
@@ -3980,7 +3980,7 @@
         "protein_g": 0.8,
         "fat_g": 0.1,
         "sugars_g": 5.8,
-        "vitaminC_mg": 41.0,
+        "vitaminC_mg": 41,
         "potassium_mg": 240
       },
       "healthBenefits": [
@@ -4084,7 +4084,7 @@
         "protein_g": 1.8,
         "fat_g": 0.3,
         "sugars_g": 8.6,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 198
       },
       "healthBenefits": [
@@ -4240,7 +4240,7 @@
         "protein_g": 0.8,
         "fat_g": 0.2,
         "sugars_g": 7.9,
-        "vitaminC_mg": 9.0,
+        "vitaminC_mg": 9,
         "potassium_mg": 201
       },
       "healthBenefits": [
@@ -4292,7 +4292,7 @@
         "protein_g": 0.9,
         "fat_g": 0.2,
         "sugars_g": 9.2,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 259
       },
       "healthBenefits": [
@@ -4449,7 +4449,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 8.1,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 228
       },
       "healthBenefits": [
@@ -4502,7 +4502,7 @@
         "protein_g": 0.2,
         "fat_g": 0.1,
         "sugars_g": 2.1,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 145
       },
       "healthBenefits": [
@@ -4554,7 +4554,7 @@
         "protein_g": 0.7,
         "fat_g": 0.1,
         "sugars_g": 8.4,
-        "vitaminC_mg": 22.0,
+        "vitaminC_mg": 22,
         "potassium_mg": 290
       },
       "healthBenefits": [
@@ -4607,7 +4607,7 @@
         "protein_g": 1.6,
         "fat_g": 0.3,
         "sugars_g": 16.5,
-        "vitaminC_mg": 32.0,
+        "vitaminC_mg": 32,
         "potassium_mg": 247
       },
       "healthBenefits": [
@@ -4711,8 +4711,8 @@
         "fiber_g": 1.9,
         "protein_g": 0.8,
         "fat_g": 0.2,
-        "sugars_g": 14.0,
-        "vitaminC_mg": 2.0,
+        "sugars_g": 14,
+        "vitaminC_mg": 2,
         "potassium_mg": 212
       },
       "healthBenefits": [
@@ -4816,7 +4816,7 @@
         "protein_g": 0.8,
         "fat_g": 0.1,
         "sugars_g": 7.6,
-        "vitaminC_mg": 15.0,
+        "vitaminC_mg": 15,
         "potassium_mg": 225
       },
       "healthBenefits": [
@@ -4868,7 +4868,7 @@
         "protein_g": 0.8,
         "fat_g": 0.1,
         "sugars_g": 7.3,
-        "vitaminC_mg": 26.0,
+        "vitaminC_mg": 26,
         "potassium_mg": 220
       },
       "healthBenefits": [
@@ -4920,7 +4920,7 @@
         "protein_g": 0.9,
         "fat_g": 0.1,
         "sugars_g": 9.2,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 240
       },
       "healthBenefits": [
@@ -4967,12 +4967,12 @@
       "nutrition": {
         "basis": "per 100 ml edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 43,
-        "carbohydrates_g": 10.0,
+        "carbohydrates_g": 10,
         "fiber_g": 0.7,
         "protein_g": 0.8,
         "fat_g": 0.1,
         "sugars_g": 7.1,
-        "vitaminC_mg": 95.0,
+        "vitaminC_mg": 95,
         "potassium_mg": 235
       },
       "healthBenefits": [
@@ -5024,7 +5024,7 @@
         "protein_g": 0.8,
         "fat_g": 0.2,
         "sugars_g": 7.9,
-        "vitaminC_mg": 38.0,
+        "vitaminC_mg": 38,
         "potassium_mg": 230
       },
       "healthBenefits": [
@@ -5076,7 +5076,7 @@
         "protein_g": 0.6,
         "fat_g": 0.1,
         "sugars_g": 6.4,
-        "vitaminC_mg": 11.0,
+        "vitaminC_mg": 11,
         "potassium_mg": 245
       },
       "healthBenefits": [
@@ -5177,10 +5177,10 @@
         "calories_kcal": 46,
         "carbohydrates_g": 10.6,
         "fiber_g": 0.4,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.1,
         "sugars_g": 8.4,
-        "vitaminC_mg": 24.0,
+        "vitaminC_mg": 24,
         "potassium_mg": 255
       },
       "healthBenefits": [
@@ -5231,7 +5231,7 @@
         "fiber_g": 0.5,
         "protein_g": 0.8,
         "fat_g": 0.1,
-        "sugars_g": 4.0,
+        "sugars_g": 4,
         "vitaminC_mg": 9.5,
         "potassium_mg": 215
       },
@@ -5284,7 +5284,7 @@
         "protein_g": 0.9,
         "fat_g": 0.1,
         "sugars_g": 3.4,
-        "vitaminC_mg": 14.0,
+        "vitaminC_mg": 14,
         "potassium_mg": 238
       },
       "healthBenefits": [
@@ -5336,7 +5336,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 1.3,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 155
       },
       "healthBenefits": [
@@ -5388,7 +5388,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 1.6,
-        "vitaminC_mg": 42.0,
+        "vitaminC_mg": 42,
         "potassium_mg": 165
       },
       "healthBenefits": [
@@ -5440,7 +5440,7 @@
         "protein_g": 0.4,
         "fat_g": 0.1,
         "sugars_g": 1.4,
-        "vitaminC_mg": 22.0,
+        "vitaminC_mg": 22,
         "potassium_mg": 125
       },
       "healthBenefits": [
@@ -5492,7 +5492,7 @@
         "protein_g": 0.9,
         "fat_g": 0.1,
         "sugars_g": 6.8,
-        "vitaminC_mg": 29.0,
+        "vitaminC_mg": 29,
         "potassium_mg": 225
       },
       "healthBenefits": [
@@ -5544,7 +5544,7 @@
         "protein_g": 1.1,
         "fat_g": 0.1,
         "sugars_g": 3.5,
-        "vitaminC_mg": 34.0,
+        "vitaminC_mg": 34,
         "potassium_mg": 240
       },
       "healthBenefits": [
@@ -5596,7 +5596,7 @@
         "protein_g": 0.5,
         "fat_g": 0.1,
         "sugars_g": 5.5,
-        "vitaminC_mg": 26.0,
+        "vitaminC_mg": 26,
         "potassium_mg": 138
       },
       "healthBenefits": [
@@ -5700,7 +5700,7 @@
         "protein_g": 0.8,
         "fat_g": 0.1,
         "sugars_g": 9.6,
-        "vitaminC_mg": 36.0,
+        "vitaminC_mg": 36,
         "potassium_mg": 210
       },
       "healthBenefits": [
@@ -5752,7 +5752,7 @@
         "protein_g": 0.8,
         "fat_g": 0.2,
         "sugars_g": 7.6,
-        "vitaminC_mg": 46.0,
+        "vitaminC_mg": 46,
         "potassium_mg": 190
       },
       "healthBenefits": [
@@ -5804,7 +5804,7 @@
         "protein_g": 0.3,
         "fat_g": 0.1,
         "sugars_g": 6.8,
-        "vitaminC_mg": 115.0,
+        "vitaminC_mg": 115,
         "potassium_mg": 132
       },
       "healthBenefits": [
@@ -5856,7 +5856,7 @@
         "protein_g": 0.9,
         "fat_g": 0.1,
         "sugars_g": 3.1,
-        "vitaminC_mg": 24.0,
+        "vitaminC_mg": 24,
         "potassium_mg": 265
       },
       "healthBenefits": [
@@ -5891,7 +5891,7 @@
     },
     {
       "id": "bev-nannari-juice",
-      "name": "Nannari Sherbet Juice (Indian Sarsaparilla Root)",
+      "name": "Indian Sarsaparilla Root Sherbet",
       "slug": "nannari-juice",
       "category": "Beverages",
       "botanicalName": "Hemidesmus indicus",
@@ -5909,7 +5909,7 @@
         "carbohydrates_g": 4.2,
         "fiber_g": 0.2,
         "protein_g": 0.1,
-        "fat_g": 0.0,
+        "fat_g": 0,
         "sugars_g": 2.8,
         "vitaminC_mg": 6.5,
         "potassium_mg": 95
@@ -5945,6 +5945,242 @@
       ],
       "published": true,
       "image": "/beverages/images/nannari-juice.webp"
+    },
+    {
+      "id": "oolong-tea",
+      "name": "Oolong Tea (Brewed)",
+      "slug": "oolong-tea",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Camellia sinensis (Semi-Oxidized)",
+      "commonNames": [
+        "Oolong Tea (Brewed)"
+      ],
+      "description": "Partially fermented aromatic whole-leaf tea combining green tea EGCG catechins with black tea theaflavins to support fat oxidation.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 1,
+        "carbohydrates_g": 0.2,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 12
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Metabolic & Satiety Balance",
+        "Cognitive & Nervous System",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Calorie-free polyphenol metabolism & alertness",
+      "selectionTips": "Choose fresh, minimally processed Oolong Tea (Brewed) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/beverages/images/oolong-tea.webp",
+        "hero": "/beverages/images/oolong-tea.webp"
+      },
+      "seo": {
+        "title": "Oolong Tea (Brewed) - Nutrition, Health Score & Awareness",
+        "description": "Partially fermented aromatic whole-leaf tea combining green tea EGCG catechins with black tea theaflavins to support fat oxidation.",
+        "keywords": "oolong tea"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/beverages/images/oolong-tea.webp"
+    },
+    {
+      "id": "white-tea",
+      "name": "White Tea (Silver Needle Brew)",
+      "slug": "white-tea",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Camellia sinensis (Young Buds)",
+      "commonNames": [
+        "White Tea (Silver Needle Brew)"
+      ],
+      "description": "Gently sun-withered young tea buds retaining peak catechin polyphenols, L-theanine calm focus, and ultra-low caffeine.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 1,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 10
+      },
+      "healthBenefits": [
+        "Radiant Skin & Collagen",
+        "Immune Defense",
+        "Cardiovascular Support",
+        "Cognitive & Nervous System"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Collagen-protecting catechins & calm L-theanine focus",
+      "selectionTips": "Choose fresh, minimally processed White Tea (Silver Needle Brew) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/beverages/images/white-tea.webp",
+        "hero": "/beverages/images/white-tea.webp"
+      },
+      "seo": {
+        "title": "White Tea (Silver Needle Brew) - Nutrition, Health Score & Awareness",
+        "description": "Gently sun-withered young tea buds retaining peak catechin polyphenols, L-theanine calm focus, and ultra-low caffeine.",
+        "keywords": "white tea, silver needle"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/beverages/images/white-tea.webp"
+    },
+    {
+      "id": "rooibos-tea",
+      "name": "Rooibos Red Bush Tea",
+      "slug": "rooibos-tea",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Aspalathus linearis",
+      "commonNames": [
+        "Rooibos Red Bush Tea"
+      ],
+      "description": "Naturally caffeine-free South African needle infusion rich in rare aspalathin and nothofagin antioxidants with zero oxalates.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 7
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Digestive Health",
+        "Radiant Skin & Collagen"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Evening caffeine-free blood sugar & skin soothing brew",
+      "selectionTips": "Choose fresh, minimally processed Rooibos Red Bush Tea without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/beverages/images/rooibos-tea.webp",
+        "hero": "/beverages/images/rooibos-tea.webp"
+      },
+      "seo": {
+        "title": "Rooibos Red Bush Tea - Nutrition, Health Score & Awareness",
+        "description": "Naturally caffeine-free South African needle infusion rich in rare aspalathin and nothofagin antioxidants with zero oxalates.",
+        "keywords": "rooibos tea, red bush tea"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/beverages/images/rooibos-tea.webp"
+    },
+    {
+      "id": "yerba-mate",
+      "name": "Yerba Mate (Brewed)",
+      "slug": "yerba-mate",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Ilex paraguariensis",
+      "commonNames": [
+        "Yerba Mate (Brewed)"
+      ],
+      "description": "Traditional South American holly leaf infusion rich in chlorogenic acid, saponins, xanthines, and trace minerals for clean sustained focus.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 5,
+        "carbohydrates_g": 1,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 1,
+        "vitaminC_mg": 0,
+        "potassium_mg": 45
+      },
+      "healthBenefits": [
+        "Cognitive & Nervous System",
+        "Sustained Cellular Energy",
+        "Cardiovascular Support"
+      ],
+      "cautions": [
+        "Drink warm rather than scalding (>65°C) to protect esophageal lining; moderate if caffeine-sensitive."
+      ],
+      "servingSuggestions": "Clean sustained cognitive endurance",
+      "selectionTips": "Choose fresh, minimally processed Yerba Mate (Brewed) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/beverages/images/yerba-mate.webp",
+        "hero": "/beverages/images/yerba-mate.webp"
+      },
+      "seo": {
+        "title": "Yerba Mate (Brewed) - Nutrition, Health Score & Awareness",
+        "description": "Traditional South American holly leaf infusion rich in chlorogenic acid, saponins, xanthines, and trace minerals for clean sustained focus.",
+        "keywords": "yerba mate"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/beverages/images/yerba-mate.webp"
+    },
+    {
+      "id": "dandelion-root-tea",
+      "name": "Roasted Dandelion Root Tea",
+      "slug": "dandelion-root-tea",
+      "category": "Antioxidant Teas & Botanical Infusions",
+      "botanicalName": "Taraxacum officinale",
+      "commonNames": [
+        "Roasted Dandelion Root Tea"
+      ],
+      "description": "Caffeine-free earthy roasted root infusion providing soluble chicoric acid and gentle liver-bile digestive support.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 4,
+        "carbohydrates_g": 0.9,
+        "fiber_g": 0.1,
+        "protein_g": 0,
+        "fat_g": 0,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 0,
+        "potassium_mg": 28
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Immune Defense"
+      ],
+      "cautions": [
+        "Avoid if allergic to ragweed family plants or taking diuretics without medical advice."
+      ],
+      "servingSuggestions": "Caffeine-free roasted coffee alternative & digestion",
+      "selectionTips": "Choose fresh, minimally processed Roasted Dandelion Root Tea without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/beverages/images/dandelion-root-tea.webp",
+        "hero": "/beverages/images/dandelion-root-tea.webp"
+      },
+      "seo": {
+        "title": "Roasted Dandelion Root Tea - Nutrition, Health Score & Awareness",
+        "description": "Caffeine-free earthy roasted root infusion providing soluble chicoric acid and gentle liver-bile digestive support.",
+        "keywords": "dandelion root tea, dandelion tea"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/beverages/images/dandelion-root-tea.webp"
     }
   ]
 }

@@ -368,11 +368,11 @@
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 311,
         "carbohydrates_g": 68.5,
-        "fiber_g": 28.0,
+        "fiber_g": 28,
         "protein_g": 10.8,
         "fat_g": 6.7,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 21.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 21,
         "potassium_mg": 1119
       },
       "healthBenefits": [
@@ -421,8 +421,8 @@
         "calories_kcal": 274,
         "carbohydrates_g": 65.5,
         "fiber_g": 33.9,
-        "protein_g": 6.0,
-        "fat_g": 13.0,
+        "protein_g": 6,
+        "fat_g": 13,
         "sugars_g": 2.4,
         "vitaminC_mg": 0.2,
         "potassium_mg": 1020
@@ -527,8 +527,8 @@
         "fiber_g": 39.8,
         "protein_g": 15.8,
         "fat_g": 14.9,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 21.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 21,
         "potassium_mg": 1694
       },
       "healthBenefits": [
@@ -576,10 +576,10 @@
         "calories_kcal": 323,
         "carbohydrates_g": 58.3,
         "fiber_g": 24.6,
-        "protein_g": 23.0,
+        "protein_g": 23,
         "fat_g": 6.4,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 3.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 3,
         "potassium_mg": 770
       },
       "healthBenefits": [
@@ -626,12 +626,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 305,
-        "carbohydrates_g": 43.0,
-        "fiber_g": 21.0,
-        "protein_g": 16.0,
-        "fat_g": 15.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 43,
+        "fiber_g": 21,
+        "protein_g": 16,
+        "fat_g": 15,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 1350
       },
       "healthBenefits": [
@@ -680,10 +680,10 @@
         "calories_kcal": 297,
         "carbohydrates_g": 67.8,
         "fiber_g": 4.1,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 1.1,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 390
       },
       "healthBenefits": [
@@ -730,12 +730,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 337,
-        "carbohydrates_g": 50.0,
+        "carbohydrates_g": 50,
         "fiber_g": 14.6,
         "protein_g": 17.6,
         "fat_g": 15.9,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 21.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 21,
         "potassium_mg": 1441
       },
       "healthBenefits": [
@@ -785,7 +785,7 @@
         "protein_g": 5.8,
         "fat_g": 36.3,
         "sugars_g": 2.8,
-        "vitaminC_mg": 3.0,
+        "vitaminC_mg": 3,
         "potassium_mg": 350
       },
       "healthBenefits": [
@@ -836,7 +836,7 @@
         "fiber_g": 3.9,
         "protein_g": 11.4,
         "fat_g": 5.9,
-        "sugars_g": 0.0,
+        "sugars_g": 0,
         "vitaminC_mg": 80.8,
         "potassium_mg": 1724
       },
@@ -887,8 +887,8 @@
         "fiber_g": 26.2,
         "protein_g": 10.4,
         "fat_g": 2.1,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 73
       },
       "healthBenefits": [
@@ -937,8 +937,8 @@
         "fiber_g": 20.2,
         "protein_g": 6.7,
         "fat_g": 32.4,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 463
       },
       "healthBenefits": [
@@ -971,7 +971,7 @@
     },
     {
       "id": "spice-black-stone-flower",
-      "name": "Black Stone Flower (Kalpasi)",
+      "name": "Black Stone Flower",
       "slug": "black-stone-flower",
       "category": "Spices & Herbs",
       "botanicalName": "Parmotrema perlatum",
@@ -984,12 +984,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 280,
-        "carbohydrates_g": 55.0,
-        "fiber_g": 30.0,
-        "protein_g": 8.0,
+        "carbohydrates_g": 55,
+        "fiber_g": 30,
+        "protein_g": 8,
         "fat_g": 3.5,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 2.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 2,
         "potassium_mg": 520
       },
       "healthBenefits": [
@@ -1035,12 +1035,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 255,
-        "carbohydrates_g": 60.0,
-        "fiber_g": 28.0,
+        "carbohydrates_g": 60,
+        "fiber_g": 28,
         "protein_g": 9.5,
         "fat_g": 1.5,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 5.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 5,
         "potassium_mg": 890
       },
       "healthBenefits": [
@@ -1088,10 +1088,10 @@
         "calories_kcal": 525,
         "carbohydrates_g": 28.1,
         "fiber_g": 19.5,
-        "protein_g": 18.0,
+        "protein_g": 18,
         "fat_g": 41.6,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 1.0,
+        "sugars_g": 3,
+        "vitaminC_mg": 1,
         "potassium_mg": 719
       },
       "healthBenefits": [
@@ -1138,12 +1138,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 295,
-        "carbohydrates_g": 61.0,
-        "fiber_g": 32.0,
+        "carbohydrates_g": 61,
+        "fiber_g": 32,
         "protein_g": 8.5,
         "fat_g": 4.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 15.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 15,
         "potassium_mg": 980
       },
       "healthBenefits": [
@@ -1194,7 +1194,7 @@
         "protein_g": 3.2,
         "fat_g": 0.6,
         "sugars_g": 0.3,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 295
       },
       "healthBenefits": [
@@ -1243,9 +1243,9 @@
         "carbohydrates_g": 18.7,
         "fiber_g": 6.4,
         "protein_g": 6.1,
-        "fat_g": 1.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 4.0,
+        "fat_g": 1,
+        "sugars_g": 0,
+        "vitaminC_mg": 4,
         "potassium_mg": 610
       },
       "healthBenefits": [
@@ -1294,8 +1294,8 @@
         "fiber_g": 14.1,
         "protein_g": 3.3,
         "fat_g": 5.9,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 22.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 22,
         "potassium_mg": 668
       },
       "healthBenefits": [
@@ -1342,7 +1342,7 @@
         "calories_kcal": 265,
         "carbohydrates_g": 68.9,
         "fiber_g": 42.5,
-        "protein_g": 9.0,
+        "protein_g": 9,
         "fat_g": 4.3,
         "sugars_g": 4.1,
         "vitaminC_mg": 2.3,
@@ -1391,10 +1391,10 @@
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 101,
         "carbohydrates_g": 24.5,
-        "fiber_g": 14.0,
+        "fiber_g": 14,
         "protein_g": 5.6,
         "fat_g": 1.7,
-        "sugars_g": 0.0,
+        "sugars_g": 0,
         "vitaminC_mg": 160.1,
         "potassium_mg": 601
       },
@@ -1445,7 +1445,7 @@
         "protein_g": 3.2,
         "fat_g": 0.6,
         "sugars_g": 0.3,
-        "vitaminC_mg": 18.0,
+        "vitaminC_mg": 18,
         "potassium_mg": 295
       },
       "healthBenefits": [
@@ -1542,10 +1542,10 @@
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 99,
         "carbohydrates_g": 25.3,
-        "fiber_g": 4.0,
+        "fiber_g": 4,
         "protein_g": 1.8,
         "fat_g": 0.5,
-        "sugars_g": 0.0,
+        "sugars_g": 0,
         "vitaminC_mg": 2.6,
         "potassium_mg": 722
       },
@@ -1594,10 +1594,10 @@
         "calories_kcal": 36,
         "carbohydrates_g": 6.3,
         "fiber_g": 3.3,
-        "protein_g": 3.0,
+        "protein_g": 3,
         "fat_g": 0.8,
         "sugars_g": 0.9,
-        "vitaminC_mg": 133.0,
+        "vitaminC_mg": 133,
         "potassium_mg": 554
       },
       "healthBenefits": [
@@ -1628,6 +1628,466 @@
       ],
       "published": true,
       "image": "/spices/images/parsley.webp"
+    },
+    {
+      "id": "sumac",
+      "name": "Sumac Spice",
+      "slug": "sumac",
+      "category": "Aromatic Seeds & Barks",
+      "botanicalName": "Rhus coriaria",
+      "commonNames": [
+        "Sumac Spice"
+      ],
+      "description": "Tangy crimson Middle Eastern berry spice scoring among the highest ORAC antioxidant levels, rich in gallic acid, tannins, and malic acid.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 295,
+        "carbohydrates_g": 58,
+        "fiber_g": 25,
+        "protein_g": 4.5,
+        "fat_g": 8.2,
+        "sugars_g": 33,
+        "vitaminC_mg": 12,
+        "potassium_mg": 820
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Immune Defense",
+        "Digestive Health"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Citrus-tangy salt-free polyphenol seasoning",
+      "selectionTips": "Choose fresh, minimally processed Sumac Spice without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/sumac.webp",
+        "hero": "/spices/images/sumac.webp"
+      },
+      "seo": {
+        "title": "Sumac Spice - Nutrition, Health Score & Awareness",
+        "description": "Tangy crimson Middle Eastern berry spice scoring among the highest ORAC antioxidant levels, rich in gallic acid, tannins, and malic acid.",
+        "keywords": "sumac"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/sumac.webp"
+    },
+    {
+      "id": "galangal",
+      "name": "Galangal Root",
+      "slug": "galangal",
+      "category": "Roots & Fresh Aromatics",
+      "botanicalName": "Alpinia galanga",
+      "commonNames": [
+        "Galangal Root"
+      ],
+      "description": "Crisp piney-citrus ginger relative dense in galangin and acetoxychavicol bioactives supporting digestion, respiratory comfort, and cellular protection.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 71,
+        "carbohydrates_g": 15,
+        "fiber_g": 2,
+        "protein_g": 1,
+        "fat_g": 0.4,
+        "sugars_g": 13,
+        "vitaminC_mg": 5.4,
+        "potassium_mg": 380
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense",
+        "Cognitive & Nervous System"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Aromatic Southeast Asian soup & stir-fry root",
+      "selectionTips": "Choose fresh, minimally processed Galangal Root without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/galangal.webp",
+        "hero": "/spices/images/galangal.webp"
+      },
+      "seo": {
+        "title": "Galangal Root - Nutrition, Health Score & Awareness",
+        "description": "Crisp piney-citrus ginger relative dense in galangin and acetoxychavicol bioactives supporting digestion, respiratory comfort, and cellular protection.",
+        "keywords": "galangal, thai ginger"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/galangal.webp"
+    },
+    {
+      "id": "kaffir-lime-leaves",
+      "name": "Kaffir Lime Leaves",
+      "slug": "kaffir-lime-leaves",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Citrus hystrix",
+      "commonNames": [
+        "Kaffir Lime Leaves"
+      ],
+      "description": "Double-lobed intensely fragrant citrus leaves brimming with citronellal, nerol, and volatile antioxidants that aid digestion and oral freshness.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 45,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 3.8,
+        "protein_g": 1.5,
+        "fat_g": 0.5,
+        "sugars_g": 5.4,
+        "vitaminC_mg": 28,
+        "potassium_mg": 310
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense",
+        "Radiant Skin & Collagen"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Aromatic citrus leaf oil infusion in broths",
+      "selectionTips": "Choose fresh, minimally processed Kaffir Lime Leaves without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/kaffir-lime-leaves.webp",
+        "hero": "/spices/images/kaffir-lime-leaves.webp"
+      },
+      "seo": {
+        "title": "Kaffir Lime Leaves - Nutrition, Health Score & Awareness",
+        "description": "Double-lobed intensely fragrant citrus leaves brimming with citronellal, nerol, and volatile antioxidants that aid digestion and oral freshness.",
+        "keywords": "kaffir lime leaves, makrut lime"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/kaffir-lime-leaves.webp"
+    },
+    {
+      "id": "allspice",
+      "name": "Allspice Berries (Pimento)",
+      "slug": "allspice",
+      "category": "Whole Spices & Pods",
+      "botanicalName": "Pimenta dioica",
+      "commonNames": [
+        "Allspice Berries (Pimento)"
+      ],
+      "description": "Warm aromatic dried Jamaican berries supplying natural eugenol, quercetin, manganese, and 39mg vitamin C.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 263,
+        "carbohydrates_g": 72.1,
+        "fiber_g": 21.6,
+        "protein_g": 6.1,
+        "fat_g": 8.7,
+        "sugars_g": 50.5,
+        "vitaminC_mg": 39.2,
+        "potassium_mg": 1044
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Warming eugenol & potassium spice",
+      "selectionTips": "Choose fresh, minimally processed Allspice Berries (Pimento) without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/allspice.webp",
+        "hero": "/spices/images/allspice.webp"
+      },
+      "seo": {
+        "title": "Allspice Berries (Pimento) - Nutrition, Health Score & Awareness",
+        "description": "Warm aromatic dried Jamaican berries supplying natural eugenol, quercetin, manganese, and 39mg vitamin C.",
+        "keywords": "allspice, pimento berries"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/allspice.webp"
+    },
+    {
+      "id": "juniper-berries",
+      "name": "Juniper Berries",
+      "slug": "juniper-berries",
+      "category": "Whole Spices & Pods",
+      "botanicalName": "Juniperus communis",
+      "commonNames": [
+        "Juniper Berries"
+      ],
+      "description": "Piney aromatic conifer seed cones rich in alpha-pinene, myrcene, and flavonoid bitters that gently support digestion and fluid balance.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 188,
+        "carbohydrates_g": 39,
+        "fiber_g": 16,
+        "protein_g": 2.5,
+        "fat_g": 4,
+        "sugars_g": 23,
+        "vitaminC_mg": 16,
+        "potassium_mg": 620
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense"
+      ],
+      "cautions": [
+        "Use strictly as a culinary spice; avoid concentrated extracts during pregnancy or kidney inflammation."
+      ],
+      "servingSuggestions": "Aromatic savory spice for broths & marinades",
+      "selectionTips": "Choose fresh, minimally processed Juniper Berries without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/juniper-berries.webp",
+        "hero": "/spices/images/juniper-berries.webp"
+      },
+      "seo": {
+        "title": "Juniper Berries - Nutrition, Health Score & Awareness",
+        "description": "Piney aromatic conifer seed cones rich in alpha-pinene, myrcene, and flavonoid bitters that gently support digestion and fluid balance.",
+        "keywords": "juniper berries"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/juniper-berries.webp"
+    },
+    {
+      "id": "vanilla-bean",
+      "name": "Whole Vanilla Bean Pod",
+      "slug": "vanilla-bean",
+      "category": "Whole Spices & Pods",
+      "botanicalName": "Vanilla planifolia",
+      "commonNames": [
+        "Whole Vanilla Bean Pod"
+      ],
+      "description": "Fragrant fermented orchid pod rich in natural vanillin polyphenols—allowing delicious sweet aroma with far less added sugar.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 288,
+        "carbohydrates_g": 12.6,
+        "fiber_g": 6,
+        "protein_g": 0.1,
+        "fat_g": 0.1,
+        "sugars_g": 6.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 148
+      },
+      "healthBenefits": [
+        "Cognitive & Nervous System",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Sugar-reducing aromatic whole pod",
+      "selectionTips": "Choose fresh, minimally processed Whole Vanilla Bean Pod without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/vanilla-bean.webp",
+        "hero": "/spices/images/vanilla-bean.webp"
+      },
+      "seo": {
+        "title": "Whole Vanilla Bean Pod - Nutrition, Health Score & Awareness",
+        "description": "Fragrant fermented orchid pod rich in natural vanillin polyphenols—allowing delicious sweet aroma with far less added sugar.",
+        "keywords": "vanilla bean, vanilla pod"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/vanilla-bean.webp"
+    },
+    {
+      "id": "tarragon",
+      "name": "Fresh Tarragon Leaves",
+      "slug": "tarragon",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Artemisia dracunculus",
+      "commonNames": [
+        "Fresh Tarragon Leaves"
+      ],
+      "description": "Sweet anise-scented culinary herb rich in apigenin, potassium, and polyphenols traditionally used to support healthy glucose metabolism.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 49,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 3,
+        "protein_g": 3.8,
+        "fat_g": 1.2,
+        "sugars_g": 5.5,
+        "vitaminC_mg": 15,
+        "potassium_mg": 502
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Cardiovascular Support",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Fragrant potassium-rich herbal seasoning",
+      "selectionTips": "Choose fresh, minimally processed Fresh Tarragon Leaves without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/tarragon.webp",
+        "hero": "/spices/images/tarragon.webp"
+      },
+      "seo": {
+        "title": "Fresh Tarragon Leaves - Nutrition, Health Score & Awareness",
+        "description": "Sweet anise-scented culinary herb rich in apigenin, potassium, and polyphenols traditionally used to support healthy glucose metabolism.",
+        "keywords": "tarragon"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/tarragon.webp"
+    },
+    {
+      "id": "marjoram",
+      "name": "Marjoram Leaves",
+      "slug": "marjoram",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Origanum majorana",
+      "commonNames": [
+        "Marjoram Leaves"
+      ],
+      "description": "Mild sweet oregano relative packed with vitamin K, iron, calcium, potassium, and anti-inflammatory carvacrol.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 271,
+        "carbohydrates_g": 60.6,
+        "fiber_g": 40.3,
+        "protein_g": 12.7,
+        "fat_g": 7,
+        "sugars_g": 20.3,
+        "vitaminC_mg": 51.4,
+        "potassium_mg": 1522
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Immune Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Gentle Mediterranean digestion & mineral herb",
+      "selectionTips": "Choose fresh, minimally processed Marjoram Leaves without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/marjoram.webp",
+        "hero": "/spices/images/marjoram.webp"
+      },
+      "seo": {
+        "title": "Marjoram Leaves - Nutrition, Health Score & Awareness",
+        "description": "Mild sweet oregano relative packed with vitamin K, iron, calcium, potassium, and anti-inflammatory carvacrol.",
+        "keywords": "marjoram, sweet marjoram"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/marjoram.webp"
+    },
+    {
+      "id": "chervil",
+      "name": "Fresh Chervil",
+      "slug": "chervil",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Anthriscus cerefolium",
+      "commonNames": [
+        "Fresh Chervil"
+      ],
+      "description": "Silky parsley-tarragon herb rich in vitamin C, beta-carotene, potassium, and blood-cleansing chlorophyll.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 45,
+        "carbohydrates_g": 7.6,
+        "fiber_g": 2.8,
+        "protein_g": 3.6,
+        "fat_g": 0.6,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 20,
+        "potassium_mg": 610
+      },
+      "healthBenefits": [
+        "Digestive Health",
+        "Vision & Cellular Defense",
+        "Cardiovascular Support"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Delicate finishing herb for soups & eggs",
+      "selectionTips": "Choose fresh, minimally processed Fresh Chervil without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/chervil.webp",
+        "hero": "/spices/images/chervil.webp"
+      },
+      "seo": {
+        "title": "Fresh Chervil - Nutrition, Health Score & Awareness",
+        "description": "Silky parsley-tarragon herb rich in vitamin C, beta-carotene, potassium, and blood-cleansing chlorophyll.",
+        "keywords": "chervil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/chervil.webp"
+    },
+    {
+      "id": "chives",
+      "name": "Fresh Chives",
+      "slug": "chives",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Allium schoenoprasum",
+      "commonNames": [
+        "Fresh Chives"
+      ],
+      "description": "Mild hollow green allium shoots delivering organosulfur thiosulfinates, 212 mcg vitamin K, lutein, and 58mg vitamin C.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 30,
+        "carbohydrates_g": 4.4,
+        "fiber_g": 2.5,
+        "protein_g": 3.3,
+        "fat_g": 0.7,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 58.1,
+        "potassium_mg": 296
+      },
+      "healthBenefits": [
+        "Immune Defense",
+        "Cardiovascular Support",
+        "Vision & Cellular Defense"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Gentle allium vitamin C & lutein garnish",
+      "selectionTips": "Choose fresh, minimally processed Fresh Chives without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/spices/images/chives.webp",
+        "hero": "/spices/images/chives.webp"
+      },
+      "seo": {
+        "title": "Fresh Chives - Nutrition, Health Score & Awareness",
+        "description": "Mild hollow green allium shoots delivering organosulfur thiosulfinates, 212 mcg vitamin K, lutein, and 58mg vitamin C.",
+        "keywords": "chives"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/chives.webp"
     }
   ]
 }

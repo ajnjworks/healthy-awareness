@@ -700,7 +700,7 @@
       "name": "Sour Cream (Crème Fraîche)",
       "subtitle": "Velvety cultured heavy cream fermented with lactic acid bacteria for a rich, tangy culinary finish.",
       "category": "Cultured & Probiotic",
-      "score": 9.0,
+      "score": 7.4,
       "image": "/dairy/images/sour-cream.webp",
       "badge": "Lactic Acid Silkiness",
       "badgeType": "popular",
@@ -778,7 +778,7 @@
       "name": "Cultured White Butter (Makhan)",
       "subtitle": "Freshly churned cultured dahi butter; unsalted, unbleached, rich in natural lecithin and fat-soluble vitamins.",
       "category": "Traditional Creams & Butters",
-      "score": 9.4,
+      "score": 7.6,
       "image": "/dairy/images/white-butter.webp",
       "badge": "Unsalted Fresh Lecithin",
       "badgeType": "top-rated",
@@ -817,7 +817,7 @@
       "name": "Fresh Heavy Cream (Malai)",
       "subtitle": "Thick, golden milk fat layer skimmed from boiled whole milk, supplying rich natural energy and culinary decadence.",
       "category": "Traditional Creams & Butters",
-      "score": 9.1,
+      "score": 7.2,
       "image": "/dairy/images/malai.webp",
       "badge": "Pure Dairy Lipid Energy",
       "badgeType": "popular",
@@ -1129,7 +1129,7 @@
       "name": "Khoya / Mawa (Dried Milk Solids)",
       "subtitle": "Whole milk slow-reduced in an iron kadai until condensed into a rich, fudge-like caramelized solid block.",
       "category": "Milk Solids & Whey",
-      "score": 9.2,
+      "score": 7.4,
       "image": "/dairy/images/khoya.webp",
       "badge": "Slow-Reduced Caramelized Solids",
       "badgeType": "essential",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "colostrum-milk",
-      "name": "Colostrum Milk (Seem Paal / Ginnu / Beestings)",
+      "name": "Colostrum Milk (Beestings)",
       "score": 9.8,
       "subtitle": "Nature’s first immunity elixir packed with bioactive immunoglobulins (IgG), lactoferrin & peptides that repair the gut wall",
       "category": "specialty-dairy",
@@ -1282,7 +1282,7 @@
         "basis": "per 100 g whole fresh colostrum",
         "calories_kcal": 130,
         "carbohydrates_g": 3.5,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 14.8,
         "fat_g": 6.2,
         "sugars_g": 3.4,
@@ -1291,6 +1291,389 @@
       },
       "calories_kcal": 130,
       "calories": 130
+    },
+    {
+      "id": "milk-powder",
+      "name": "Milk Powder (Dairy Whitener / Spray-Dried Milk)",
+      "subtitle": "High-heat spray-dried milk solids (often sold with added sugar/maltodextrin) carrying oxidized cholesterol — prefer fresh milk.",
+      "category": "Milk Solids & Whey",
+      "botanicalName": "High-Heat Spray-Dried Cow Milk Solids",
+      "score": 4.2,
+      "image": "/dairy/images/milk-powder.webp",
+      "badge": "Processed Dairy · Limit",
+      "badgeType": "danger",
+      "benefits": [],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "496 kcal"
+        },
+        {
+          "label": "Sugars/Lactose",
+          "value": "38.4g"
+        },
+        {
+          "label": "Protein",
+          "value": "26.3g"
+        },
+        {
+          "label": "Fat",
+          "value": "26.7g"
+        }
+      ],
+      "tags": [
+        "Milk Powder",
+        "Dairy Whitener",
+        "Tea Whitener",
+        "Skimmed Milk Powder"
+      ],
+      "calories_kcal": 496,
+      "calories": 496
+    },
+    {
+      "id": "cheese-slices",
+      "name": "Processed Cheese Slices",
+      "subtitle": "Ultra-processed cheese slices blended with phosphate emulsifiers, high sodium & sometimes palm oil — swap for real cheddar or paneer.",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Emulsified Processed Cheese / Analogue Blend",
+      "score": 3.2,
+      "image": "/dairy/images/cheese-slices.webp",
+      "badge": "Ultra-Processed · Limit Strictly",
+      "badgeType": "danger",
+      "benefits": [],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "330 kcal"
+        },
+        {
+          "label": "Sodium",
+          "value": "~1450mg"
+        },
+        {
+          "label": "Fat",
+          "value": "27.0g"
+        },
+        {
+          "label": "Phosphate Salts",
+          "value": "High"
+        }
+      ],
+      "tags": [
+        "Cheese Slices",
+        "Processed Cheese",
+        "Burger Cheese",
+        "Analogue Cheese"
+      ],
+      "calories_kcal": 330,
+      "calories": 330
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi Cheese",
+      "score": 8.8,
+      "subtitle": "Traditional Cypriot brined sheep-and-goat cheese delivering 22g protein and high calcium with a high melting point ideal for grilling.",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Sheep & Goat Milk Semi-Hard Curd",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "High-Protein Grill Cheese",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 321 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 22.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "High-Protein Grill Cheese",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/dairy/images/halloumi.webp",
+      "benefits": [
+        "muscle",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 321,
+        "carbohydrates_g": 2.2,
+        "fiber_g": 0,
+        "protein_g": 22,
+        "fat_g": 25,
+        "sugars_g": 2.2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 140
+      },
+      "calories_kcal": 321,
+      "calories": 321
+    },
+    {
+      "id": "burrata",
+      "name": "Fresh Burrata Cheese",
+      "score": 8.7,
+      "subtitle": "Artisanal Italian mozzarella pouch filled with fresh stracciatella curds, delivering bioavailable calcium and gentle dairy protein without phosphate emulsifiers.",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Fresh Stretched Buffalo/Cow Curd",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Fresh Creamy Curd",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 250 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 14.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fresh Creamy Curd",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/dairy/images/burrata.webp",
+      "benefits": [
+        "muscle",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 250,
+        "carbohydrates_g": 2,
+        "fiber_g": 0,
+        "protein_g": 14,
+        "fat_g": 21,
+        "sugars_g": 2,
+        "vitaminC_mg": 0,
+        "potassium_mg": 90
+      },
+      "calories_kcal": 250,
+      "calories": 250
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone Cream Cheese",
+      "score": 7.8,
+      "subtitle": "Silky Italian triple-cream cheese with mild sweetness and fat-soluble vitamin A, though very energy-dense (44g fat).",
+      "category": "Traditional Creams & Butters",
+      "botanicalName": "Acid-Coagulated Sweet Cream",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Rich Cream Fat · Moderate",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 429 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 44.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Rich Cream Fat · Moderate",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/dairy/images/mascarpone.webp",
+      "benefits": [
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 429,
+        "carbohydrates_g": 4,
+        "fiber_g": 0,
+        "protein_g": 4.8,
+        "fat_g": 44,
+        "sugars_g": 4,
+        "vitaminC_mg": 0,
+        "potassium_mg": 110
+      },
+      "calories_kcal": 429,
+      "calories": 429
+    },
+    {
+      "id": "brie",
+      "name": "Brie Cheese (Cultured)",
+      "score": 8.8,
+      "subtitle": "Soft-ripened fermented cow cheese packing 20.8g protein, probiotics, vitamin B12, and vitamin K2 menaquinones.",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Penicillium candidum Soft-Ripened Milk",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Cultured Vitamin K2",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 334 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 20.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 152mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/dairy/images/brie.webp",
+      "benefits": [
+        "muscle",
+        "heart",
+        "digestion"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 334,
+        "carbohydrates_g": 0.5,
+        "fiber_g": 0,
+        "protein_g": 20.8,
+        "fat_g": 27.7,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 0,
+        "potassium_mg": 152
+      },
+      "calories_kcal": 334,
+      "calories": 334
+    },
+    {
+      "id": "blue-cheese",
+      "name": "Blue Cheese (Roquefort / Gorgonzola)",
+      "score": 8.8,
+      "subtitle": "Tangy aged fermented cheese rich in bioactive peptides, calcium (528mg), spermidine polyamines, and probiotics.",
+      "category": "Artisan Cheeses & Paneer",
+      "botanicalName": "Penicillium roqueforti Fermented Curd",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Spermidine & K2 Cheese",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 353 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 21.4g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 256mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/dairy/images/blue-cheese.webp",
+      "benefits": [
+        "heart",
+        "muscle",
+        "digestion"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 353,
+        "carbohydrates_g": 2.3,
+        "fiber_g": 0,
+        "protein_g": 21.4,
+        "fat_g": 28.7,
+        "sugars_g": 2.3,
+        "vitaminC_mg": 0,
+        "potassium_mg": 256
+      },
+      "calories_kcal": 353,
+      "calories": 353
+    },
+    {
+      "id": "ayran",
+      "name": "Ayran (Salted Probiotic Yogurt Drink)",
+      "score": 9.3,
+      "subtitle": "Refreshing Middle Eastern and Turkish cultured yogurt drink rich in live lactobacilli, cooling hydration, and gut-soothing protein.",
+      "category": "Cultured & Probiotic",
+      "botanicalName": "Churned Cultured Yogurt & Water",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Probiotic Electrolytes",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 3.2g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Probiotic Electrolytes",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/dairy/images/ayran.webp",
+      "benefits": [
+        "digestion",
+        "energy",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 42,
+        "carbohydrates_g": 3.2,
+        "fiber_g": 0,
+        "protein_g": 2.3,
+        "fat_g": 2.1,
+        "sugars_g": 3.2,
+        "vitaminC_mg": 0.3,
+        "potassium_mg": 120
+      },
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "condensed-milk",
+      "name": "Sweetened Condensed Milk",
+      "score": 3.4,
+      "subtitle": "Thick canned milk concentrated with roughly 45–54g refined white sugar per 100g, driving extreme glycemic load and dental/metabolic stress.",
+      "category": "Milk Solids & Whey",
+      "botanicalName": "Evaporated Milk + ~45% Sucrose Syrup",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "~45% Added Sugar · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 321 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 7.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "~45% Added Sugar",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/dairy/images/condensed-milk.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 321,
+        "carbohydrates_g": 54.4,
+        "fiber_g": 0,
+        "protein_g": 7.9,
+        "fat_g": 8.7,
+        "sugars_g": 54.4,
+        "vitaminC_mg": 2.6,
+        "potassium_mg": 371
+      },
+      "calories_kcal": 321,
+      "calories": 321
     }
   ]
 }

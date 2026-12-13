@@ -318,12 +318,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, pure clarified butterfat",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
         "fat_g": 99.8,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 5
       },
       "healthBenefits": [
@@ -369,11 +369,11 @@
         "basis": "per 100 g edible portion, fresh unsalted cultured butter",
         "calories_kcal": 717,
         "carbohydrates_g": 0.8,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.9,
-        "fat_g": 81.0,
+        "fat_g": 81,
         "sugars_g": 0.8,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 24
       },
       "healthBenefits": [
@@ -419,11 +419,11 @@
         "basis": "per 100 g edible portion, pasture-raised unsalted butter",
         "calories_kcal": 717,
         "carbohydrates_g": 0.1,
-        "fiber_g": 0.0,
+        "fiber_g": 0,
         "protein_g": 0.9,
         "fat_g": 81.1,
         "sugars_g": 0.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 24
       },
       "healthBenefits": [
@@ -467,12 +467,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, unrefined pure cacao butter",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -516,12 +516,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -565,12 +565,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -615,12 +615,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, virgin unrefined fruit oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -666,12 +666,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -716,12 +716,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -766,12 +766,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, 100% pure cold-pressed oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -816,12 +816,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -866,12 +866,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed virgin oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -915,12 +915,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed virgin oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -965,12 +965,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, unrefined cold-pressed oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1016,12 +1016,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1065,12 +1065,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, raw cold-pressed oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1115,12 +1115,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed virgin oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1164,12 +1164,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1213,12 +1213,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, cold-pressed unrefined oil",
         "calories_kcal": 884,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1263,12 +1263,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion, pure C8/C10 medium-chain triglycerides",
         "calories_kcal": 860,
-        "carbohydrates_g": 0.0,
-        "fiber_g": 0.0,
-        "protein_g": 0.0,
-        "fat_g": 100.0,
-        "sugars_g": 0.0,
-        "vitaminC_mg": 0.0,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
         "potassium_mg": 0
       },
       "healthBenefits": [
@@ -1297,6 +1297,380 @@
       ],
       "published": true,
       "image": "/cooking-oils/images/mct-oil.webp"
+    },
+    {
+      "id": "refined-palm-oil",
+      "name": "Refined Palm Oil (Palmolein)",
+      "slug": "refined-palm-oil",
+      "category": "Fruit & High-Heat Oils",
+      "botanicalName": "Elaeis guineensis (RBD Palm Olein)",
+      "commonNames": [
+        "Refined Palm Oil",
+        "Palmolein",
+        "RBD Palm Oil",
+        "Edible Vegetable Oil (Palm)"
+      ],
+      "description": "Industrial refined, bleached & deodorized oil high in palmitic saturated fat & process contaminants — limit strictly.",
+      "nutrition": {
+        "basis": "per 100 g refined oil",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "High saturated palmitic acid (~49g/100g) raises LDL cholesterol.",
+        "High-temperature bleaching and deodorizing forms 3-MCPD and glycidyl fatty acid esters.",
+        "Frequently reheated in commercial frying, producing toxic lipid oxidation aldehydes."
+      ],
+      "servingSuggestions": "Avoid for daily home cooking and deep-frying; swap for cold-pressed groundnut oil, mustard oil, or A2 ghee.",
+      "selectionTips": "Check packaged snack, biscuit, and chocolate labels closely—'edible vegetable oil' in India commonly refers to palmolein.",
+      "storageTips": "N/A — avoid stocking for regular cooking.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/refined-palm-oil.webp",
+        "hero": "/cooking-oils/images/refined-palm-oil.webp"
+      },
+      "seo": {
+        "title": "Refined Palm Oil (Palmolein) - Health Risks, Nutrition & Better Alternatives",
+        "description": "Industrial refined, bleached & deodorized oil high in palmitic saturated fat & process contaminants — limit strictly.",
+        "keywords": "Refined Palm Oil, Palmolein, RBD Palm Oil, Edible Vegetable Oil (Palm)"
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)",
+        "WHO / EFSA Food Safety Assessments"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/refined-palm-oil.webp"
+    },
+    {
+      "id": "dalda-vanaspati",
+      "name": "Dalda / Vanaspati (Hydrogenated Vegetable Oil)",
+      "slug": "dalda-vanaspati",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Partially & Interesterified Hydrogenated Vegetable Oil",
+      "commonNames": [
+        "Dalda",
+        "Vanaspati",
+        "Hydrogenated Vegetable Oil",
+        "Vegetable Shortening"
+      ],
+      "description": "Chemically hydrogenated shortening high in trans fats & arterial plaque risk — avoid as ghee substitute.",
+      "nutrition": {
+        "basis": "per 100 g hydrogenated shortening",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Chemically hydrogenated vegetable fat carrying trans fatty acid and arterial inflammation risk.",
+        "Raises LDL ('bad') cholesterol while lowering protective HDL cholesterol.",
+        "Linked to coronary heart disease, insulin resistance, and visceral fat accumulation."
+      ],
+      "servingSuggestions": "Do not substitute vanaspati for pure ghee in sweets, parottas, or pastries; use real cultured cow ghee or cold-pressed coconut oil.",
+      "selectionTips": "Inspect bakery puffs, street parottas, and budget mithai ingredient lists for 'hydrogenated vegetable fat' or 'vanaspati'.",
+      "storageTips": "Avoid storing or using in household kitchens.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/dalda-vanaspati.webp",
+        "hero": "/cooking-oils/images/dalda-vanaspati.webp"
+      },
+      "seo": {
+        "title": "Dalda / Vanaspati (Hydrogenated Vegetable Oil) - Health Risks, Nutrition & Better Alternatives",
+        "description": "Chemically hydrogenated shortening high in trans fats & arterial plaque risk — avoid as ghee substitute.",
+        "keywords": "Dalda, Vanaspati, Hydrogenated Vegetable Oil, Vegetable Shortening"
+      },
+      "sources": [
+        "USDA FoodData Central",
+        "Indian Food Composition Tables (ICMR-NIN)",
+        "WHO / EFSA Food Safety Assessments"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/dalda-vanaspati.webp"
+    },
+    {
+      "id": "black-sesame-oil",
+      "name": "Cold-Pressed Black Sesame Oil",
+      "slug": "black-sesame-oil",
+      "category": "Cold Pressed Seed Oils",
+      "botanicalName": "Sesamum indicum (Black Seed)",
+      "commonNames": [
+        "Cold-Pressed Black Sesame Oil"
+      ],
+      "description": "Deep aromatic unrefined black sesame oil exceptionally rich in lignan antioxidants (sesamin, sesamolin), vitamin E, and joint-nourishing lipids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Radiant Skin & Collagen",
+        "Sustained Cellular Energy"
+      ],
+      "cautions": null,
+      "servingSuggestions": "Traditional mineral-rich antioxidant cooking & finishing oil",
+      "selectionTips": "Choose fresh, minimally processed Cold-Pressed Black Sesame Oil without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/black-sesame-oil.webp",
+        "hero": "/cooking-oils/images/black-sesame-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Black Sesame Oil - Nutrition, Health Score & Awareness",
+        "description": "Deep aromatic unrefined black sesame oil exceptionally rich in lignan antioxidants (sesamin, sesamolin), vitamin E, and joint-nourishing lipids.",
+        "keywords": "black sesame oil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/black-sesame-oil.webp"
+    },
+    {
+      "id": "camelina-oil",
+      "name": "Cold-Pressed Camelina Oil",
+      "slug": "camelina-oil",
+      "category": "Cold Pressed Seed Oils",
+      "botanicalName": "Camelina sativa",
+      "commonNames": [
+        "Cold-Pressed Camelina Oil"
+      ],
+      "description": "Golden wild-flax seed oil boasting ~35% plant omega-3 ALA plus abundant natural vitamin E tocopherols for better heat stability than flax oil.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [
+        "Cardiovascular Support",
+        "Cognitive & Nervous System",
+        "Radiant Skin & Collagen"
+      ],
+      "cautions": null,
+      "servingSuggestions": "High-omega-3 cooking & dressing oil",
+      "selectionTips": "Choose fresh, minimally processed Cold-Pressed Camelina Oil without added preservatives or artificial dyes.",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/camelina-oil.webp",
+        "hero": "/cooking-oils/images/camelina-oil.webp"
+      },
+      "seo": {
+        "title": "Cold-Pressed Camelina Oil - Nutrition, Health Score & Awareness",
+        "description": "Golden wild-flax seed oil boasting ~35% plant omega-3 ALA plus abundant natural vitamin E tocopherols for better heat stability than flax oil.",
+        "keywords": "camelina oil, false flax oil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/camelina-oil.webp"
+    },
+    {
+      "id": "refined-soybean-oil",
+      "name": "Refined Soybean Oil",
+      "slug": "refined-soybean-oil",
+      "category": "Cold Pressed Seed Oils",
+      "botanicalName": "Glycine max (Hexane-Refined)",
+      "commonNames": [
+        "Refined Soybean Oil"
+      ],
+      "description": "Hexane-extracted bleached soybean oil overloaded with ~51% linoleic omega-6 fatty acids that oxidize rapidly under frying heat.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Extreme omega-6 dominance (~51g/100g) skews cellular omega-6:omega-3 balance toward chronic vascular and liver inflammation.",
+        "Industrial solvent refining strips natural phospholipids and creates oxidized lipid by-products when heated repeatedly."
+      ],
+      "servingSuggestions": "Limit strictly; swap for olive, groundnut, mustard, or coconut oil",
+      "selectionTips": "Limit strictly; swap for olive, groundnut, mustard, or coconut oil",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/refined-soybean-oil.webp",
+        "hero": "/cooking-oils/images/refined-soybean-oil.webp"
+      },
+      "seo": {
+        "title": "Refined Soybean Oil - Nutrition, Health Score & Awareness",
+        "description": "Hexane-extracted bleached soybean oil overloaded with ~51% linoleic omega-6 fatty acids that oxidize rapidly under frying heat.",
+        "keywords": "soybean oil, refined soybean oil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/refined-soybean-oil.webp"
+    },
+    {
+      "id": "refined-corn-oil",
+      "name": "Refined Corn Oil",
+      "slug": "refined-corn-oil",
+      "category": "Cold Pressed Seed Oils",
+      "botanicalName": "Zea mays (Refined Germ Oil)",
+      "commonNames": [
+        "Refined Corn Oil"
+      ],
+      "description": "Industrially refined corn germ oil containing >54% polyunsaturated omega-6 fats highly prone to aldehyde oxidation during frying.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Extremely skewed omega-6 to omega-3 ratio (>45:1) promotes lipid peroxidation and inflammatory eicosanoids.",
+        "Repeated restaurant heating generates toxic HNE (4-hydroxynonenal) aldehydes."
+      ],
+      "servingSuggestions": "Avoid for frying; choose wood-pressed groundnut, avocado, or olive oil",
+      "selectionTips": "Avoid for frying; choose wood-pressed groundnut, avocado, or olive oil",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/refined-corn-oil.webp",
+        "hero": "/cooking-oils/images/refined-corn-oil.webp"
+      },
+      "seo": {
+        "title": "Refined Corn Oil - Nutrition, Health Score & Awareness",
+        "description": "Industrially refined corn germ oil containing >54% polyunsaturated omega-6 fats highly prone to aldehyde oxidation during frying.",
+        "keywords": "corn oil, refined corn oil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/refined-corn-oil.webp"
+    },
+    {
+      "id": "refined-cottonseed-oil",
+      "name": "Refined Cottonseed Oil",
+      "slug": "refined-cottonseed-oil",
+      "category": "Cold Pressed Seed Oils",
+      "botanicalName": "Gossypium hirsutum (Refined)",
+      "commonNames": [
+        "Refined Cottonseed Oil"
+      ],
+      "description": "Non-food crop oil heavily treated chemically to strip gossypol toxin; loaded with >50% omega-6 plus saturated palmitic acid (~26%).",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Derived from a heavily sprayed industrial fiber crop requiring intensive bleaching and deodorizing.",
+        "Combines >50% fragile omega-6 fat with ~26% palmitic saturated fat—commonly hidden in commercial fried snacks."
+      ],
+      "servingSuggestions": "Avoid; replace with pure wood-pressed groundnut, sesame, or olive oil",
+      "selectionTips": "Avoid; replace with pure wood-pressed groundnut, sesame, or olive oil",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/refined-cottonseed-oil.webp",
+        "hero": "/cooking-oils/images/refined-cottonseed-oil.webp"
+      },
+      "seo": {
+        "title": "Refined Cottonseed Oil - Nutrition, Health Score & Awareness",
+        "description": "Non-food crop oil heavily treated chemically to strip gossypol toxin; loaded with >50% omega-6 plus saturated palmitic acid (~26%).",
+        "keywords": "cottonseed oil, refined cottonseed oil"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/refined-cottonseed-oil.webp"
+    },
+    {
+      "id": "margarine",
+      "name": "Margarine (Hydrogenated Spread)",
+      "slug": "margarine",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Interesterified / Hydrogenated Vegetable Emulsion",
+      "commonNames": [
+        "Margarine (Hydrogenated Spread)"
+      ],
+      "description": "Ultra-processed butter substitute whipped from refined vegetable oils, water, synthetic emulsifiers, dyes, and hardened trans/interesterified fats.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0,
+        "protein_g": 0.2,
+        "fat_g": 80.7,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 0.1,
+        "potassium_mg": 42
+      },
+      "healthBenefits": [],
+      "cautions": [
+        "Historically loaded with industrial trans fats; modern interesterified blends still rely on heavily processed seed oils and emulsifiers.",
+        "Linked to worse cardiovascular lipid markers compared to traditional cultured butter or extra virgin olive oil."
+      ],
+      "servingSuggestions": "Avoid; switch to pure A2 ghee, cultured butter, or olive oil",
+      "selectionTips": "Avoid; switch to pure A2 ghee, cultured butter, or olive oil",
+      "storageTips": "Store appropriately refrigerated or in an airtight cool dry container.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/cooking-oils/images/margarine.webp",
+        "hero": "/cooking-oils/images/margarine.webp"
+      },
+      "seo": {
+        "title": "Margarine (Hydrogenated Spread) - Nutrition, Health Score & Awareness",
+        "description": "Ultra-processed butter substitute whipped from refined vegetable oils, water, synthetic emulsifiers, dyes, and hardened trans/interesterified fats.",
+        "keywords": "margarine"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/cooking-oils/images/margarine.webp"
     }
   ]
 }

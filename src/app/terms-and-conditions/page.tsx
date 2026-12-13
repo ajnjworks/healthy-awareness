@@ -128,35 +128,8 @@ export default function TermsAndConditionsPage() {
               </div>
             </div>
           }
-          rightContent={
-            <div className="w-full max-w-[340px] aspect-4/3 rounded-[24px] bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-6 relative overflow-hidden shadow-xs border border-emerald-100 dark:border-slate-700">
-              {/* SVG Vector Clipboard & Shield Graphic */}
-              <svg viewBox="0 0 200 160" className="w-full h-full max-h-36">
-                {/* Leaf Graphic Accents */}
-                <path d="M20 50 C10 30, 40 20, 35 45 Z" fill="#6ee7b7" opacity="0.8" />
-                <path d="M25 70 C10 50, 45 40, 40 65 Z" fill="#10b981" opacity="0.9" />
-                <path d="M175 30 C160 15, 190 10, 185 28 Z" fill="#6ee7b7" opacity="0.8" />
-                
-                {/* Clipboard Body */}
-                <rect x="55" y="25" width="90" height="120" rx="12" fill="#15501f" />
-                <rect x="62" y="35" width="76" height="102" rx="8" fill="#ffffff" />
-                
-                {/* Clipboard Top Clip */}
-                <rect x="82" y="18" width="36" height="14" rx="4" fill="#0f3d17" />
-
-                {/* Document Checklist Lines */}
-                <line x1="72" y1="52" x2="124" y2="52" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
-                <line x1="72" y1="66" x2="124" y2="66" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
-                <line x1="72" y1="80" x2="124" y2="80" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
-                <line x1="72" y1="94" x2="110" y2="94" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
-                <line x1="72" y1="108" x2="118" y2="108" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
-
-                {/* Green Shield Badge with Checkmark */}
-                <path d="M125 75 C125 75, 155 70, 155 95 C155 120, 125 135, 125 135 C125 135, 95 120, 95 95 C95 70, 125 75, 125 75 Z" fill="#1c6628" stroke="#ffffff" strokeWidth="3" />
-                <path d="M117 95 L123 101 L133 89" fill="none" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
-          }
+          heroImage="/images/banners/legal-trust.webp"
+          heroAlt="Minimalist olive branches, crisp green apple, and spring water glass banner"
         />
 
         {/* 2. MAIN LAYOUT GRID (Left 8 Cols | Right 4 Sticky Cols) */}

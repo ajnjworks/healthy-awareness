@@ -9,6 +9,41 @@ interface ProgressRingProps {
   color?: string;
 }
 
+const TAILWIND_COLOR_TO_HEX: Array<[string, string]> = [
+  ['emerald', '#10b981'],
+  ['green', '#16a34a'],
+  ['teal', '#14b8a6'],
+  ['cyan', '#06b6d4'],
+  ['sky', '#0ea5e9'],
+  ['blue', '#3b82f6'],
+  ['indigo', '#6366f1'],
+  ['purple', '#a855f7'],
+  ['violet', '#8b5cf6'],
+  ['amber', '#f59e0b'],
+  ['yellow', '#eab308'],
+  ['orange', '#f97316'],
+  ['rose', '#f43f5e'],
+  ['red', '#ef4444'],
+];
+
+function resolveStrokeColor(color?: string): string {
+  if (!color || typeof color !== 'string') return '#16a34a';
+  const trimmed = color.trim();
+  if (
+    trimmed.startsWith('#') ||
+    trimmed.startsWith('rgb') ||
+    trimmed.startsWith('hsl') ||
+    trimmed.startsWith('var(')
+  ) {
+    return trimmed;
+  }
+  const lower = trimmed.toLowerCase();
+  for (const [token, hex] of TAILWIND_COLOR_TO_HEX) {
+    if (lower.includes(token)) return hex;
+  }
+  return '#16a34a';
+}
+
 export const ProgressRing: React.FC<ProgressRingProps> = ({
   percentage,
   label,
@@ -17,6 +52,7 @@ export const ProgressRing: React.FC<ProgressRingProps> = ({
   strokeWidth = 8,
   color = '#16a34a',
 }) => {
+  const strokeColor = resolveStrokeColor(color);
   const radius = (size - strokeWidth) / 2;
   const circumference = 2 * Math.PI * radius;
   const parsedPct = typeof percentage === 'number'
@@ -46,7 +82,7 @@ export const ProgressRing: React.FC<ProgressRingProps> = ({
             cx={size / 2}
             cy={size / 2}
             r={radius}
-            stroke={color}
+            stroke={strokeColor}
             strokeWidth={strokeWidth}
             strokeDasharray={circumference}
             strokeDashoffset={strokeDashoffset}

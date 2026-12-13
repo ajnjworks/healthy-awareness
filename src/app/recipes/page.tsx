@@ -190,15 +190,8 @@ export default function RecipesPage() {
               </div>
             </div>
           }
-          rightContent={
-            <div className="relative w-full max-w-sm aspect-4/3 rounded-3xl overflow-hidden shadow-md border-4 border-white dark:border-slate-800">
-              <img
-                src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
-                alt="Healthy Recipe Salad Bowl"
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-              />
-            </div>
-          }
+          heroImage="/images/banners/recipes.webp"
+          heroAlt="Healthy Recipe Salad Bowl"
         />
 
         {/* 2. CATEGORY FILTER CHIPS & SORT BAR */}

@@ -991,7 +991,7 @@
     {
       "id": "garlic",
       "name": "Garlic",
-      "score": 8.8,
+      "score": 9.7,
       "subtitle": "Nutritious alliums supporting overall wellness & daily vitality",
       "category": "alliums",
       "botanicalName": "Allium sativum",
@@ -1034,7 +1034,7 @@
     {
       "id": "ginger",
       "name": "Ginger",
-      "score": 9.5,
+      "score": 9.7,
       "subtitle": "Nutritious roots supporting overall wellness & daily vitality",
       "category": "roots",
       "botanicalName": "Zingiber officinale",
@@ -2108,20 +2108,24 @@
     },
     {
       "id": "yam",
-      "name": "Yam",
+      "name": "White Yam (True Yam)",
       "score": 9.6,
-      "subtitle": "Nutritious tubers supporting overall wellness & daily vitality",
+      "subtitle": "Cylindrical rough-brown true yam with crisp starchy white flesh, 816mg potassium, resistant starch & vitamin B6.",
       "category": "tubers",
-      "botanicalName": "Dioscorea spp.",
-      "originClimate": "Temperate & Subtropical",
+      "botanicalName": "Dioscorea rotundata",
+      "originClimate": "West African & Tropical",
       "nutrients": [
         {
-          "label": "Rich in Micronutrients",
+          "label": "Cal: 118 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 4.1g",
           "icon": "Leaf"
         },
         {
-          "label": "Dietary Fiber",
-          "icon": "Droplets"
+          "label": "Potassium: 816mg",
+          "icon": "Heart"
         }
       ],
       "image": "/vegetables/images/yam.webp",
@@ -2137,17 +2141,17 @@
       ],
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": 30,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 118,
+        "carbohydrates_g": 27.9,
+        "fiber_g": 4.1,
+        "protein_g": 1.5,
+        "fat_g": 0.2,
+        "sugars_g": 0.5,
+        "vitaminC_mg": 17.1,
+        "potassium_mg": 816
       },
-      "calories_kcal": 30,
-      "calories": 30
+      "calories_kcal": 118,
+      "calories": 118
     },
     {
       "id": "raw-banana",
@@ -2611,12 +2615,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 13,
-        "carbohydrates_g": 3.0,
+        "carbohydrates_g": 3,
         "fiber_g": 2.9,
         "protein_g": 0.4,
         "fat_g": 0.2,
         "sugars_g": 0.5,
-        "vitaminC_mg": 13.0,
+        "vitaminC_mg": 13,
         "potassium_mg": 110
       },
       "subCategory": "gourds",
@@ -2660,7 +2664,7 @@
         "protein_g": 2.6,
         "fat_g": 0.3,
         "sugars_g": 1.1,
-        "vitaminC_mg": 11.0,
+        "vitaminC_mg": 11,
         "potassium_mg": 303
       },
       "subCategory": "gourds",
@@ -2744,11 +2748,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 20,
         "carbohydrates_g": 2.2,
-        "fiber_g": 3.0,
-        "protein_g": 2.0,
+        "fiber_g": 3,
+        "protein_g": 2,
         "fat_g": 0.3,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 29.0,
+        "sugars_g": 1,
+        "vitaminC_mg": 29,
         "potassium_mg": 180
       },
       "subCategory": "gourds",
@@ -2792,7 +2796,7 @@
         "protein_g": 1.7,
         "fat_g": 0.1,
         "sugars_g": 2.6,
-        "vitaminC_mg": 62.0,
+        "vitaminC_mg": 62,
         "potassium_mg": 350
       },
       "subCategory": "cruciferous-vegetables",
@@ -2836,7 +2840,7 @@
         "protein_g": 2.6,
         "fat_g": 0.1,
         "sugars_g": 0.5,
-        "vitaminC_mg": 44.0,
+        "vitaminC_mg": 44,
         "potassium_mg": 556
       },
       "subCategory": "root-vegetables",
@@ -2845,7 +2849,7 @@
     },
     {
       "id": "hyacinth-beans",
-      "name": "Hyacinth Beans (Avarekai / Mochai)",
+      "name": "Hyacinth Beans (Lablab Beans)",
       "score": 9.4,
       "subtitle": "Beloved winter pulse pod rich in 3.2 g plant protein, zinc and sustained dietary fiber",
       "category": "Vegetables",
@@ -2880,7 +2884,7 @@
         "protein_g": 3.2,
         "fat_g": 0.3,
         "sugars_g": 1.2,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 270
       },
       "subCategory": "legumes",
@@ -2920,11 +2924,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 29,
         "carbohydrates_g": 3.3,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 3.1,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "sugars_g": 0.8,
-        "vitaminC_mg": 26.0,
+        "vitaminC_mg": 26,
         "potassium_mg": 220
       },
       "subCategory": "gourds",
@@ -2964,11 +2968,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 97,
         "carbohydrates_g": 23.9,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 1.4,
         "fat_g": 0.1,
         "sugars_g": 4.8,
-        "vitaminC_mg": 4.0,
+        "vitaminC_mg": 4,
         "potassium_mg": 584
       },
       "subCategory": "root-vegetables",
@@ -3012,7 +3016,7 @@
         "protein_g": 1.2,
         "fat_g": 0.2,
         "sugars_g": 1.5,
-        "vitaminC_mg": 12.0,
+        "vitaminC_mg": 12,
         "potassium_mg": 139
       },
       "subCategory": "gourds",
@@ -3052,11 +3056,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 26,
         "carbohydrates_g": 5.3,
-        "fiber_g": 2.0,
+        "fiber_g": 2,
         "protein_g": 1.8,
         "fat_g": 0.2,
         "sugars_g": 1.6,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 180
       },
       "subCategory": "cruciferous-vegetables",
@@ -3099,8 +3103,8 @@
         "fiber_g": 2.6,
         "protein_g": 2.8,
         "fat_g": 0.2,
-        "sugars_g": 4.0,
-        "vitaminC_mg": 60.0,
+        "sugars_g": 4,
+        "vitaminC_mg": 60,
         "potassium_mg": 200
       },
       "subCategory": "legumes",
@@ -3140,11 +3144,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 45,
         "carbohydrates_g": 11.7,
-        "fiber_g": 2.0,
-        "protein_g": 1.0,
+        "fiber_g": 2,
+        "protein_g": 1,
         "fat_g": 0.1,
         "sugars_g": 2.2,
-        "vitaminC_mg": 21.0,
+        "vitaminC_mg": 21,
         "potassium_mg": 352
       },
       "subCategory": "gourds",
@@ -3187,8 +3191,8 @@
         "fiber_g": 2.2,
         "protein_g": 2.6,
         "fat_g": 0.3,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 4.0,
+        "sugars_g": 3,
+        "vitaminC_mg": 4,
         "potassium_mg": 533
       },
       "subCategory": "gourds",
@@ -3227,12 +3231,12 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 25,
-        "carbohydrates_g": 5.0,
+        "carbohydrates_g": 5,
         "fiber_g": 2.6,
-        "protein_g": 2.0,
+        "protein_g": 2,
         "fat_g": 0.3,
-        "sugars_g": 2.0,
-        "vitaminC_mg": 50.0,
+        "sugars_g": 2,
+        "vitaminC_mg": 50,
         "potassium_mg": 310
       },
       "subCategory": "cruciferous-vegetables",
@@ -3276,7 +3280,7 @@
         "protein_g": 3.3,
         "fat_g": 0.4,
         "sugars_g": 1.1,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 420
       },
       "subCategory": "cruciferous-vegetables",
@@ -3320,7 +3324,7 @@
         "protein_g": 2.11,
         "fat_g": 0.35,
         "sugars_g": 2.2,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 364
       },
       "subCategory": "cruciferous-vegetables",
@@ -3364,7 +3368,7 @@
         "protein_g": 2.24,
         "fat_g": 0.49,
         "sugars_g": 2.38,
-        "vitaminC_mg": 0.0,
+        "vitaminC_mg": 0,
         "potassium_mg": 304
       },
       "subCategory": "cruciferous-vegetables",
@@ -3412,8 +3416,8 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 25,
         "carbohydrates_g": 5.9,
-        "fiber_g": 3.0,
-        "protein_g": 1.0,
+        "fiber_g": 3,
+        "protein_g": 1,
         "fat_g": 0.2,
         "sugars_g": 3.5,
         "vitaminC_mg": 2.2,
@@ -3424,7 +3428,7 @@
     },
     {
       "id": "brinjal-striped",
-      "name": "Small Striped Brinjal (Varikathirikai / Gutti Vankaya)",
+      "name": "Small Striped Eggplant",
       "score": 9.4,
       "subtitle": "Firm purple-and-white striped tender brinjal, the gold standard for stuffed curries",
       "category": "nightshades",
@@ -3467,7 +3471,7 @@
         "protein_g": 1.1,
         "fat_g": 0.18,
         "sugars_g": 3.2,
-        "vitaminC_mg": 3.0,
+        "vitaminC_mg": 3,
         "potassium_mg": 240
       },
       "calories_kcal": 24,
@@ -3475,7 +3479,7 @@
     },
     {
       "id": "brinjal-green",
-      "name": "Green Brinjal (Pacha Kathirikai / Thai Green)",
+      "name": "Green Eggplant (Thai Green)",
       "score": 9.1,
       "subtitle": "Sweet, thin-skinned tender green brinjal essential for Vangi Bath & aromatic curries",
       "category": "nightshades",
@@ -3517,7 +3521,7 @@
         "fiber_g": 2.8,
         "protein_g": 0.95,
         "fat_g": 0.15,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "vitaminC_mg": 4.2,
         "potassium_mg": 220
       },
@@ -3527,7 +3531,7 @@
     {
       "id": "brinjal-long",
       "name": "Asian Long Brinjal (Japanese Long Eggplant)",
-      "score": 9.0,
+      "score": 9,
       "subtitle": "Slender seedless purple brinjal with tender paper-thin skin, ideal for quick stir-fries",
       "category": "nightshades",
       "botanicalName": "Solanum melongena var. serpentinum",
@@ -3566,7 +3570,7 @@
         "calories_kcal": 24,
         "carbohydrates_g": 5.6,
         "fiber_g": 2.5,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.2,
         "sugars_g": 3.1,
         "vitaminC_mg": 2.8,
@@ -3577,7 +3581,7 @@
     },
     {
       "id": "brinjal-white",
-      "name": "White Eggplant (Ghost Eggplant / Kasi Kathirikai)",
+      "name": "White Eggplant (Ghost Eggplant)",
       "score": 9.3,
       "subtitle": "Ivory-white heirloom eggplant with delicate velvety flesh and gentle, non-bitter sweetness",
       "category": "nightshades",
@@ -3617,9 +3621,9 @@
         "calories_kcal": 23,
         "carbohydrates_g": 5.5,
         "fiber_g": 2.9,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.16,
-        "sugars_g": 3.0,
+        "sugars_g": 3,
         "vitaminC_mg": 3.5,
         "potassium_mg": 230
       },
@@ -3668,10 +3672,10 @@
         "calories_kcal": 41,
         "carbohydrates_g": 9.6,
         "fiber_g": 3.2,
-        "protein_g": 1.0,
+        "protein_g": 1,
         "fat_g": 0.2,
         "sugars_g": 4.8,
-        "vitaminC_mg": 7.0,
+        "vitaminC_mg": 7,
         "potassium_mg": 320
       },
       "calories_kcal": 41,
@@ -3922,8 +3926,8 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 90,
         "carbohydrates_g": 20.7,
-        "fiber_g": 3.0,
-        "protein_g": 2.0,
+        "fiber_g": 3,
+        "protein_g": 2,
         "fat_g": 0.15,
         "sugars_g": 3.8,
         "vitaminC_mg": 19.6,
@@ -3972,8 +3976,8 @@
       "nutritionDetails": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 25,
-        "carbohydrates_g": 5.0,
-        "fiber_g": 2.0,
+        "carbohydrates_g": 5,
+        "fiber_g": 2,
         "protein_g": 1.9,
         "fat_g": 0.28,
         "sugars_g": 1.9,
@@ -4025,10 +4029,10 @@
         "calories_kcal": 25,
         "carbohydrates_g": 5.1,
         "fiber_g": 2.1,
-        "protein_g": 2.0,
+        "protein_g": 2,
         "fat_g": 0.3,
-        "sugars_g": 2.0,
-        "vitaminC_mg": 46.0,
+        "sugars_g": 2,
+        "vitaminC_mg": 46,
         "potassium_mg": 305
       },
       "calories_kcal": 25,
@@ -4037,7 +4041,7 @@
     {
       "id": "napa-cabbage",
       "name": "Napa Cabbage (Chinese Cabbage)",
-      "score": 9.3,
+      "score": 9.2,
       "subtitle": "Tender crinkled sweet Asian cabbage, the traditional foundation of gut-healing probiotic kimchi",
       "category": "cruciferous-vegetables",
       "botanicalName": "Brassica rapa subsp. pekinensis",
@@ -4177,7 +4181,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 17,
         "carbohydrates_g": 3.1,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 1.2,
         "fat_g": 0.3,
         "sugars_g": 2.2,
@@ -4189,7 +4193,7 @@
     },
     {
       "id": "purple-yam",
-      "name": "Purple Yam (Rasa Valli Kizhangu / Greater Yam)",
+      "name": "Purple Yam (Greater Yam)",
       "score": 9.4,
       "subtitle": "Traditional antioxidant-rich purple tuber packed with anthocyanins, dietary fiber & potassium",
       "category": "root-tubers",
@@ -4240,7 +4244,7 @@
     },
     {
       "id": "air-potato",
-      "name": "Air Potato (Vettrilai Valli Kizhangu)",
+      "name": "Air Potato (Aerial Yam)",
       "score": 9.1,
       "subtitle": "Ancient climbing yam producing aerial edible tubers with heart-shaped leaves and restorative minerals",
       "category": "root-tubers",
@@ -4291,7 +4295,7 @@
     },
     {
       "id": "dosakaya",
-      "name": "Yellow Cooking Cucumber (Dosakaya / Sambar Vellari)",
+      "name": "Yellow Cooking Cucumber",
       "score": 8.9,
       "subtitle": "Tangy, firm yellow-and-green striped cooking cucumber essential for traditional South Indian sambar & dal",
       "category": "gourd-vegetables",
@@ -4342,8 +4346,8 @@
     },
     {
       "id": "kani-vellari",
-      "name": "Golden Cucumber (Kani Vellari / Vishu Vellari)",
-      "score": 9.0,
+      "name": "Golden Cucumber",
+      "score": 9,
       "subtitle": "Auspicious golden-yellow round cucumber prized in traditional seasonal celebrations & cooling summer curries",
       "category": "gourd-vegetables",
       "botanicalName": "Cucumis melo var. conomon",
@@ -4393,7 +4397,7 @@
     },
     {
       "id": "armenian-cucumber",
-      "name": "Armenian Cucumber (Kakri / Neela Vellarikai)",
+      "name": "Armenian Cucumber (Yard-Long Cucumber)",
       "score": 8.8,
       "subtitle": "Long, slender, ribbed pale green summer cucumber with ultra-crisp sweet flesh, thin edible skin & zero bitterness",
       "category": "gourd-vegetables",
@@ -4444,7 +4448,7 @@
     },
     {
       "id": "turkey-berry",
-      "name": "Turkey Berry (Sundaikai / Sundakkai)",
+      "name": "Turkey Berry (Wild Pea Eggplant)",
       "score": 9.5,
       "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
       "category": "solanaceous",
@@ -4495,7 +4499,7 @@
     },
     {
       "id": "little-wild-gourd",
-      "name": "Little Wild Gourd (Athalakkai)",
+      "name": "Little Wild Gourd (Wild Bitter Melon)",
       "score": 9.6,
       "subtitle": "Rare indigenous wild gourd from Tamil Nadu renowned for potent hypoglycemic charantin & metabolic control",
       "category": "gourd-vegetables",
@@ -4539,14 +4543,14 @@
         "fat_g": 0.2,
         "sugars_g": 0.8,
         "potassium_mg": 210,
-        "vitaminC_mg": 32.0
+        "vitaminC_mg": 32
       },
       "calories_kcal": 22,
       "calories": 22
     },
     {
       "id": "sugarcane",
-      "name": "Fresh Sugarcane (Karumbu / Whole Stalk)",
+      "name": "Fresh Sugarcane (Whole Stalk)",
       "score": 8.7,
       "subtitle": "Juicy, mineral-rich natural jointed cane stalk delivering instant alkaline hydration, organic potassium & festive joy",
       "category": "stem-vegetables",
@@ -4597,9 +4601,9 @@
     },
     {
       "id": "moringa-flowers",
-      "name": "Moringa Flowers (Murungai Poo)",
+      "name": "Moringa Flowers (Drumstick Blossoms)",
       "score": 9.4,
-      "subtitle": "Delicate ivory-cream South Indian Murungai Poo blossoms rich in quercetin, calcium, vitamin C, and Siddha vitality polyphenols",
+      "subtitle": "Delicate ivory-cream South Indian Moringa Flowers blossoms rich in quercetin, calcium, vitamin C, and Siddha vitality polyphenols",
       "category": "other-vegetables",
       "botanicalName": "Moringa oleifera",
       "originClimate": "South India, Deccan Tropics & Tropical Asia",
@@ -4640,11 +4644,856 @@
         "protein_g": 3.2,
         "fat_g": 0.4,
         "sugars_g": 1.2,
-        "vitaminC_mg": 55.0,
+        "vitaminC_mg": 55,
         "potassium_mg": 280
       },
       "calories_kcal": 38,
       "calories": 38
+    },
+    {
+      "id": "kanthari-chilli",
+      "name": "Mini Green Chilli (Bird's Eye Chilli)",
+      "score": 9.4,
+      "subtitle": "Fiery tiny wild Bird's Eye chillies packed with potent capsaicin, Vitamin C & metabolism support",
+      "category": "peppers",
+      "botanicalName": "Capsicum frutescens (Kanthari Mulagu)",
+      "originClimate": "Kerala, Northeast India & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "40 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vitamin C",
+          "value": "144 mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Capsaicin",
+          "value": "High Potency",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/kanthari-chilli.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Vitamin C Power"
+        },
+        {
+          "id": "metabolism",
+          "name": "Metabolic Fire"
+        },
+        {
+          "id": "heart",
+          "name": "Lipid Support"
+        }
+      ],
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "elephant-foot-yam",
+      "name": "Elephant Foot Yam",
+      "score": 9.1,
+      "subtitle": "Hearty earthy tropical tuber rich in glucomannan-like resistant fiber, potassium, and vitamin B6.",
+      "category": "tubers",
+      "botanicalName": "Amorphophallus paeoniifolius",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Prebiotic Tuber",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 118 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 27.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 4.2g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/elephant-foot-yam.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 118,
+        "carbohydrates_g": 27.9,
+        "fiber_g": 4.2,
+        "protein_g": 1.5,
+        "fat_g": 0.1,
+        "sugars_g": 23.7,
+        "vitaminC_mg": 4,
+        "potassium_mg": 620
+      },
+      "calories_kcal": 118,
+      "calories": 118
+    },
+    {
+      "id": "daikon-radish",
+      "name": "Daikon Radish",
+      "score": 9.3,
+      "subtitle": "Crisp white winter radish supplying natural amylase/esterase digestive enzymes, vitamin C, and glucosinolates at just 18 kcal.",
+      "category": "root-vegetables",
+      "botanicalName": "Raphanus sativus var. longipinnatus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Digestive Enzyme Root",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 18 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 22.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Potassium: 227mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/daikon-radish.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 18,
+        "carbohydrates_g": 4.1,
+        "fiber_g": 1.6,
+        "protein_g": 0.6,
+        "fat_g": 0.1,
+        "sugars_g": 2.5,
+        "vitaminC_mg": 22,
+        "potassium_mg": 227
+      },
+      "calories_kcal": 18,
+      "calories": 18
+    },
+    {
+      "id": "celeriac",
+      "name": "Celeriac (Celery Root)",
+      "score": 9.2,
+      "subtitle": "Knobby aromatic celery root delivering 41 mcg vitamin K, phosphorus, potassium, and apigenin with half the carbs of potatoes.",
+      "category": "root-vegetables",
+      "botanicalName": "Apium graveolens var. rapaceum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Vitamin K & Potassium",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 9.2g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 300mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/celeriac.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 42,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 1.8,
+        "protein_g": 1.5,
+        "fat_g": 0.3,
+        "sugars_g": 7.4,
+        "vitaminC_mg": 8,
+        "potassium_mg": 300
+      },
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "horseradish",
+      "name": "Fresh Horseradish Root",
+      "score": 9.1,
+      "subtitle": "Pungent white crucifer root packed with sinigrin and allyl isothiocyanate that clear sinus congestion and supply antimicrobial protection.",
+      "category": "root-vegetables",
+      "botanicalName": "Armoracia rusticana",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Allyl Isothiocyanate",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 24.9mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.3g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/horseradish.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 48,
+        "carbohydrates_g": 11.3,
+        "fiber_g": 3.3,
+        "protein_g": 1.2,
+        "fat_g": 0.3,
+        "sugars_g": 8,
+        "vitaminC_mg": 24.9,
+        "potassium_mg": 246
+      },
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "jicama",
+      "name": "Jicama (Mexican Turnip)",
+      "score": 9.4,
+      "subtitle": "Juicy crunchy tuberous root packed with 4.9g oligofructose inulin fiber per 100g to feed beneficial Bifidobacteria without spiking blood sugar.",
+      "category": "root-vegetables",
+      "botanicalName": "Pachyrhizus erosus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Inulin Prebiotic Root",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 38 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 20.2mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 4.9g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/jicama.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 38,
+        "carbohydrates_g": 8.8,
+        "fiber_g": 4.9,
+        "protein_g": 0.7,
+        "fat_g": 0.1,
+        "sugars_g": 3.9,
+        "vitaminC_mg": 20.2,
+        "potassium_mg": 150
+      },
+      "calories_kcal": 38,
+      "calories": 38
+    },
+    {
+      "id": "tomatillo",
+      "name": "Tomatillo (Mexican Husk Tomato)",
+      "score": 9.1,
+      "subtitle": "Tangy bright-green husk fruit rich in ixocarpalactone antioxidants, potassium, niacin, and vitamin C.",
+      "category": "peppers",
+      "botanicalName": "Physalis philadelphica",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Low-Calorie Phytonutrient",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 32 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 11.7mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Potassium: 268mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/tomatillo.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 32,
+        "carbohydrates_g": 5.8,
+        "fiber_g": 1.9,
+        "protein_g": 1,
+        "fat_g": 1,
+        "sugars_g": 3.9,
+        "vitaminC_mg": 11.7,
+        "potassium_mg": 268
+      },
+      "calories_kcal": 32,
+      "calories": 32
+    },
+    {
+      "id": "burdock-root",
+      "name": "Burdock Root (Gobo)",
+      "score": 9.3,
+      "subtitle": "Slender crisp Asian root dense in prebiotic inulin, arctigenin polyphenols, potassium, and manganese.",
+      "category": "root-vegetables",
+      "botanicalName": "Arctium lappa",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Inulin & Blood Cleanser",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 72 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 17.3g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 3.3g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/burdock-root.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 72,
+        "carbohydrates_g": 17.3,
+        "fiber_g": 3.3,
+        "protein_g": 1.5,
+        "fat_g": 0.2,
+        "sugars_g": 14,
+        "vitaminC_mg": 3,
+        "potassium_mg": 308
+      },
+      "calories_kcal": 72,
+      "calories": 72
+    },
+    {
+      "id": "acorn-squash",
+      "name": "Acorn Squash",
+      "score": 9.2,
+      "subtitle": "Ribbed dark-green winter squash offering slow-release starch, magnesium, potassium, and beta-carotene.",
+      "category": "gourds",
+      "botanicalName": "Cucurbita pepo var. turbinata",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Beta-Carotene & Mg",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 40 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 11.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Potassium: 347mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/acorn-squash.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "energy",
+          "name": "Sustained Cellular Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 40,
+        "carbohydrates_g": 10.4,
+        "fiber_g": 1.5,
+        "protein_g": 0.8,
+        "fat_g": 0.1,
+        "sugars_g": 8.9,
+        "vitaminC_mg": 11,
+        "potassium_mg": 347
+      },
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "kabocha-squash",
+      "name": "Kabocha Squash (Japanese Pumpkin)",
+      "score": 9.4,
+      "subtitle": "Velvety chestnut-sweet winter squash dense in provitamin A beta-carotene, vitamin C, and slow-digesting fiber.",
+      "category": "gourds",
+      "botanicalName": "Cucurbita maxima",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Carotenoid Squash",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 34 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 8.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 340mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/kabocha-squash.webp",
+      "benefits": [
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 34,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 1.7,
+        "protein_g": 1,
+        "fat_g": 0.1,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 9,
+        "potassium_mg": 340
+      },
+      "calories_kcal": 34,
+      "calories": 34
+    },
+    {
+      "id": "spaghetti-squash",
+      "name": "Spaghetti Squash",
+      "score": 9.2,
+      "subtitle": "Golden squash whose flesh separates into natural noodle-like strands—cutting pasta calories by over 75%.",
+      "category": "gourds",
+      "botanicalName": "Cucurbita pepo",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Low-Carb Pasta Swap",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 31 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 6.9g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Low-Carb Pasta Swap",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/vegetables/images/spaghetti-squash.webp",
+      "benefits": [
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 31,
+        "carbohydrates_g": 6.9,
+        "fiber_g": 1.5,
+        "protein_g": 0.6,
+        "fat_g": 0.6,
+        "sugars_g": 5.4,
+        "vitaminC_mg": 2.1,
+        "potassium_mg": 108
+      },
+      "calories_kcal": 31,
+      "calories": 31
+    },
+    {
+      "id": "delicata-squash",
+      "name": "Delicata Squash",
+      "score": 9.2,
+      "subtitle": "Creamy striped winter squash with tender edible skin that supplies carotenoids, potassium, and dietary fiber.",
+      "category": "gourds",
+      "botanicalName": "Cucurbita pepo",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Edible-Skin Squash",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 40 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 12.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Potassium: 350mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/delicata-squash.webp",
+      "benefits": [
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 40,
+        "carbohydrates_g": 10,
+        "fiber_g": 1.6,
+        "protein_g": 1,
+        "fat_g": 0.2,
+        "sugars_g": 8.4,
+        "vitaminC_mg": 12,
+        "potassium_mg": 350
+      },
+      "calories_kcal": 40,
+      "calories": 40
+    },
+    {
+      "id": "winged-bean",
+      "name": "Winged Bean (Four-Angled Bean)",
+      "score": 9.3,
+      "subtitle": "Crisp four-winged tropical pod delivering nearly 7g protein, folate, vitamin C, and manganese per 100g.",
+      "category": "legumes",
+      "botanicalName": "Psophocarpus tetragonolobus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Folate & Protein Pod",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 49 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 7.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 2.6g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/winged-bean.webp",
+      "benefits": [
+        {
+          "id": "muscle",
+          "name": "Muscle Tissue & Amino Acids"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 49,
+        "carbohydrates_g": 4.3,
+        "fiber_g": 2.6,
+        "protein_g": 7,
+        "fat_g": 0.9,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 18.3,
+        "potassium_mg": 240
+      },
+      "calories_kcal": 49,
+      "calories": 49
+    },
+    {
+      "id": "yardlong-bean",
+      "name": "Yardlong Bean (Asparagus Bean)",
+      "score": 9.2,
+      "subtitle": "Slender tender long pods packed with folate, vitamin C, vitamin A, and soluble vegetable fiber.",
+      "category": "legumes",
+      "botanicalName": "Vigna unguiculata subsp. sesquipedalis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Folate & Crisp Fiber",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 47 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.8mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.8g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/yardlong-bean.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 47,
+        "carbohydrates_g": 8.4,
+        "fiber_g": 2.8,
+        "protein_g": 2.8,
+        "fat_g": 0.4,
+        "sugars_g": 5.6,
+        "vitaminC_mg": 18.8,
+        "potassium_mg": 240
+      },
+      "calories_kcal": 47,
+      "calories": 47
+    },
+    {
+      "id": "arrowroot",
+      "name": "Fresh Arrowroot Tuber",
+      "score": 9,
+      "subtitle": "Soothing low-allergen rhizome providing resistant starch, folate, and 454mg potassium while calming sensitive digestion.",
+      "category": "tubers",
+      "botanicalName": "Maranta arundinacea",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Gentle Gut Starch",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 65 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 13.4g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 454mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/vegetables/images/arrowroot.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "energy",
+          "name": "Sustained Cellular Energy"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 65,
+        "carbohydrates_g": 13.4,
+        "fiber_g": 1.3,
+        "protein_g": 4.2,
+        "fat_g": 0.2,
+        "sugars_g": 12.1,
+        "vitaminC_mg": 1.9,
+        "potassium_mg": 454
+      },
+      "calories_kcal": 65,
+      "calories": 65
+    },
+    {
+      "id": "teasel-gourd",
+      "name": "Teasel Gourd (Spiny Gourd)",
+      "score": 9.4,
+      "subtitle": "Nutritious small green seasonal monsoon gourd richer in protein and iron than regular bottle gourd.",
+      "category": "gourds",
+      "botanicalName": "Momordica dioica",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Antioxidant Gourd",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 52 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/teasel-gourd.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 52,
+        "carbohydrates_g": 7.7,
+        "fiber_g": 3,
+        "protein_g": 3.1,
+        "fat_g": 0.9,
+        "sugars_g": 4.7,
+        "vitaminC_mg": 14,
+        "potassium_mg": 210
+      },
+      "calories_kcal": 52,
+      "calories": 52
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Healthy Tips",
-    "subtitle": "Simple tips for a healthier and happier you every day.",
+    "subtitle": "Simple, science-backed daily habits for stronger immunity, better digestion, and lasting energy.",
     "badges": [
       {
         "id": "eat-smart",
@@ -31,100 +31,478 @@
     "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
   },
   "categories": [
-    { "id": "All Tips", "label": "All Tips", "icon": "Utensils" },
-    { "id": "Nutrition", "label": "Nutrition", "icon": "Apple" },
-    { "id": "Fitness", "label": "Fitness", "icon": "Dumbbell" },
-    { "id": "Mind & Body", "label": "Mind & Body", "icon": "Brain" },
-    { "id": "Lifestyle", "label": "Lifestyle", "icon": "Leaf" },
-    { "id": "Weight Management", "label": "Weight Management", "icon": "Scale" },
-    { "id": "Immunity", "label": "Immunity", "icon": "Shield" }
+    {
+      "id": "All Tips",
+      "label": "All Tips",
+      "icon": "Utensils"
+    },
+    {
+      "id": "Nutrition",
+      "label": "Nutrition",
+      "icon": "Apple"
+    },
+    {
+      "id": "Immunity",
+      "label": "Immunity",
+      "icon": "Shield"
+    },
+    {
+      "id": "Weight Management",
+      "label": "Weight Management",
+      "icon": "Scale"
+    },
+    {
+      "id": "Fitness",
+      "label": "Fitness",
+      "icon": "Dumbbell"
+    },
+    {
+      "id": "Mind & Body",
+      "label": "Mind & Body",
+      "icon": "Brain"
+    },
+    {
+      "id": "Lifestyle",
+      "label": "Lifestyle",
+      "icon": "Leaf"
+    }
   ],
   "dailyTips": [
     {
       "id": "1",
       "title": "Start Your Day with Warm Water & Lemon",
-      "description": "Drinking warm water with lemon on an empty stomach helps flush out toxins, improves digestion, and boosts metabolism.",
+      "description": "Rehydrating gently after 7–8 hours of sleep jumpstarts gastric motility, supports liver bile flow, and delivers vitamin C before caffeine.",
       "category": "Nutrition",
-      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80",
+      "benefitTag": "Morning Hydration",
+      "keyAction": "Drink 250ml lukewarm water with ½ fresh lemon 20 min before breakfast.",
+      "steps": [
+        "Use lukewarm (not boiling) water so delicate vitamin C stays intact.",
+        "Squeeze half a fresh lemon or amla shot; skip added refined sugar.",
+        "Rinse your mouth with plain water afterward to protect tooth enamel."
+      ],
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80",
       "readTime": "3 min read"
     },
     {
       "id": "2",
-      "title": "Eat a Rainbow of Foods",
-      "description": "Different colored foods provide different essential nutrients. Try to include a variety of fruits and vegetables every day.",
+      "title": "Eat a Rainbow of Whole Plant Colors",
+      "description": "Each natural pigment supplies unique phytonutrients—lycopene in red tomatoes, anthocyanins in black rice and berries, and lutein in dark greens.",
       "category": "Nutrition",
-      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+      "benefitTag": "Antioxidant Variety",
+      "keyAction": "Include at least 3 distinct natural produce colors on every lunch and dinner plate.",
+      "steps": [
+        "Pair dark leafy greens (spinach/moringa) with colorful carrots or bell peppers.",
+        "Add berries, pomegranate arils, or purple cabbage for deep anthocyanin antioxidants.",
+        "Keep peels on scrubbed produce like apples and cucumbers for extra polyphenols."
+      ],
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80",
       "readTime": "4 min read"
     },
     {
       "id": "3",
-      "title": "Stay Hydrated",
-      "description": "Drink at least 8–10 glasses of water throughout the day to keep your body hydrated and functioning well.",
-      "category": "Lifestyle",
-      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+      "title": "Pair Plant Iron with Vitamin C for Double Absorption",
+      "description": "Non-heme iron from spinach, lentils, and millets absorbs far better when eaten alongside ascorbic acid from lemon, amla, or bell peppers.",
+      "category": "Nutrition",
+      "benefitTag": "Iron & Oxygen Boost",
+      "keyAction": "Squeeze fresh lemon juice over dal, palak, chana, or millet bowls just before serving.",
+      "steps": [
+        "Finish cooked greens and lentil curries with fresh lemon juice instead of boiling it.",
+        "Wait at least 45–60 minutes after iron-rich meals before drinking tea or coffee.",
+        "Cook acidic tomato-based gravies in seasoned cast-iron cookware occasionally."
+      ],
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80",
       "readTime": "3 min read"
     },
     {
       "id": "4",
-      "title": "Practice Mindful Breathing",
-      "description": "Spend a few minutes in deep breathing or meditation daily to reduce stress and improve mental clarity.",
-      "category": "Mind & Body",
-      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80",
+      "title": "Soak Grains, Millets, Lentils & Nuts Overnight",
+      "description": "Soaking activates natural phytase enzymes that break down phytic acid and enzyme inhibitors, reducing bloating and unlocking zinc and magnesium.",
+      "category": "Nutrition",
+      "benefitTag": "Better Digestibility",
+      "keyAction": "Soak almonds 8 hours (peel skins) and soak millets/dals 4–6 hours before cooking.",
+      "steps": [
+        "Rinse whole grains, millets, and beans thoroughly before and after soaking.",
+        "Discard bean soaking water and cook with fresh water plus a pinch of ginger or ajwain.",
+        "Peel soaked almonds in the morning to remove bitter tannins in the thin brown skin."
+      ],
+      "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=700&q=80",
       "readTime": "4 min read"
     },
     {
       "id": "5",
-      "title": "Move More, Sit Less",
-      "description": "Try to be active for at least 30 minutes every day. Small steps every day lead to big changes.",
-      "category": "Fitness",
-      "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=600&q=80",
+      "title": "Turbocharge Turmeric with Black Pepper & Healthy Fat",
+      "description": "Curcumin alone has low absorption, but piperine in black pepper boosts bioavailability up to 2,000% while healthy fat carries it into the bloodstream.",
+      "category": "Immunity",
+      "benefitTag": "Anti-Inflammatory",
+      "keyAction": "Always combine a pinch of cracked black pepper and ghee or olive oil with turmeric.",
+      "steps": [
+        "Simmer ¼ tsp haldi with a pinch of freshly ground black pepper in warm A2 milk or soup.",
+        "Temper turmeric gently in oil or ghee for curries rather than scorching it dry.",
+        "Stick to culinary daily amounts if taking blood-thinning medications."
+      ],
+      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "6",
+      "title": "Feed Your Gut Microbiome Daily with Natural Probiotics",
+      "description": "Roughly 70% of immune cells reside along the gut lining. Live fermented foods nourish beneficial bacteria that train resilient immune defenses.",
+      "category": "Immunity",
+      "benefitTag": "Gut-Immune Axis",
+      "keyAction": "Enjoy 1 bowl of homemade curd, spiced buttermilk (chaas), kefir, or fermented kanji at lunch.",
+      "steps": [
+        "Eat probiotic foods at room temperature or after lunch rather than mixing with boiling curries.",
+        "Combine probiotics with prebiotic fibers like banana, garlic, onion, and oats.",
+        "Rotate fermented staples such as dosa batter, buttermilk, and pickled beets."
+      ],
+      "image": "https://images.unsplash.com/photo-1528750997573-59b89d66f4f7?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "7",
+      "title": "Crush Garlic & Let It Rest 10 Minutes Before Cooking",
+      "description": "Chopping or crushing garlic triggers alliinase enzymes to form potent antimicrobial allicin—waiting 10 minutes preserves much of it during light cooking.",
+      "category": "Immunity",
+      "benefitTag": "Antimicrobial Defense",
+      "keyAction": "Chop garlic first while prepping vegetables and add it toward the end of sautéing.",
+      "steps": [
+        "Mince or smash garlic cloves with the flat of a knife before heating your pan.",
+        "Let crushed garlic sit 10 minutes on the cutting board to maximize allicin formation.",
+        "Stir into warm soups or sautéed greens during the last 2–3 minutes of cooking."
+      ],
+      "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "8",
+      "title": "Add Daily Vitamin C from Whole Amla, Guava & Citrus",
+      "description": "Because vitamin C is water-soluble and not stored in bulk, steady daily intake from whole fruits protects white blood cells against oxidative stress.",
+      "category": "Immunity",
+      "benefitTag": "Immune Shield",
+      "keyAction": "Eat 1 whole guava, orange, kiwi, or fresh amla chutney in the mid-morning.",
+      "steps": [
+        "Prefer whole cut fruit over strained bottled juice so intact fiber slows sugar uptake.",
+        "Consume freshly cut fruits within 20–30 minutes to minimize vitamin C oxidation.",
+        "Pair amla or kiwi in mid-morning bowls with soaked pumpkin or sunflower seeds."
+      ],
+      "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "9",
+      "title": "Follow the Fiber-First Plate Order at Every Meal",
+      "description": "Eating fiber-rich salad or cooked vegetables before rice, rotis, or starches coats the gut lining and blunts post-meal glucose and insulin spikes by up to 30%.",
+      "category": "Weight Management",
+      "benefitTag": "Glycemic Control",
+      "keyAction": "Start lunch and dinner with cucumber-greens salad + protein before touching carbs.",
+      "steps": [
+        "Fill half your plate with non-starchy sautéed vegetables or crisp cucumber-carrot salad.",
+        "Eat your dal, curd, paneer, egg, or fish next to trigger satiety hormones (GLP-1).",
+        "Finish with measured portions of whole grains or millets like black rice or ragi."
+      ],
+      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "10",
+      "title": "Walk 10–15 Minutes Right After Main Meals",
+      "description": "Light leg muscle movement immediately pulls circulating glucose out of the bloodstream without needing an extra insulin surge.",
+      "category": "Weight Management",
+      "benefitTag": "Post-Meal Metabolism",
+      "keyAction": "Stroll at an easy conversational pace for 10 minutes after lunch and dinner.",
+      "steps": [
+        "Keep it gentle—intense sprinting isn't needed; a relaxed walk indoors or outdoors works.",
+        "Aim to start walking within 15–30 minutes of finishing your meal.",
+        "Pair an evening walk with light stretching before winding down."
+      ],
+      "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "11",
+      "title": "Prioritize 20–30g Complete Protein at Breakfast",
+      "description": "Starting the day with solid protein instead of refined sugary toast lowers ghrelin hunger hormones and curbs 4 PM snack cravings.",
+      "category": "Weight Management",
+      "benefitTag": "All-Day Satiety",
+      "keyAction": "Anchor breakfast with eggs, paneer, moong dal chilla, Greek yogurt, or sprouted legumes.",
+      "steps": [
+        "Combine whole grains or millets with a visible protein source at your first meal.",
+        "Add 1 tbsp hemp, chia, or roasted flaxseeds to morning bowls for extra protein and omega-3s.",
+        "Avoid liquid sugar calories from sweetened teas, packaged juices, and sugary cereals."
+      ],
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=80",
       "readTime": "5 min read"
+    },
+    {
+      "id": "12",
+      "title": "Swap Liquid Calories for Whole Fruit & Unsweetened Infusions",
+      "description": "Liquid sugars bypass chewing satiety signals and spike liver fat synthesis, whereas whole chewing activates fullness hormones naturally.",
+      "category": "Weight Management",
+      "benefitTag": "Clean Calorie Cut",
+      "keyAction": "Replace bottled fruit drinks and sugary sodas with whole fruit, chaas, or herbal tea.",
+      "steps": [
+        "Drink plain water, sparkling water with mint/lime, or unsweetened green tea.",
+        "Save cold-pressed fruit juices for small 150ml portions paired with meals, never sweetened.",
+        "Read beverage labels carefully to spot hidden syrups like agave or corn syrup."
+      ],
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "13",
+      "title": "Move More, Sit Less with Hourly 3-Minute Breaks",
+      "description": "Even if you work out daily, unbroken 4-hour desk sitting stiffens hips and lowers insulin sensitivity. Micro-movement keeps circulation active all day.",
+      "category": "Fitness",
+      "benefitTag": "Active Circulation",
+      "keyAction": "Stand up every 50–60 minutes for 2–3 minutes of walking, calf raises, or shoulder rolls.",
+      "steps": [
+        "Take phone calls standing or pacing calmly around your room.",
+        "Use stairs for 2–3 floors instead of the elevator whenever practical.",
+        "Target 7,500–10,000 natural steps across errands, walks, and breaks."
+      ],
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "14",
+      "title": "Build Lean Muscle Twice a Week with Resistance Training",
+      "description": "Muscle tissue acts as your body's largest glucose sponge and protects joints, bone density, and basal metabolic rate as you age.",
+      "category": "Fitness",
+      "benefitTag": "Strength & Longevity",
+      "keyAction": "Complete 2–3 weekly 30-minute sessions of bodyweight squats, push-ups, or weights.",
+      "steps": [
+        "Focus on compound movements: squats, lunges, rows, push-ups, and core planks.",
+        "Progress slowly with good form rather than rushing heavy loads.",
+        "Refuel within 1–2 hours using whole protein foods like eggs, fish, paneer, or dal-rice."
+      ],
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80",
+      "readTime": "5 min read"
+    },
+    {
+      "id": "15",
+      "title": "Protect Mobility with 10 Minutes of Morning Joint Stretching",
+      "description": "Gentle spinal twists, hip openers, and ankle circles lubricate joint cartilage and reduce lower-back stiffness from desk work.",
+      "category": "Fitness",
+      "benefitTag": "Joint Flexibility",
+      "keyAction": "Spend 8–10 minutes on gentle cat-cow, thoracic rotations, and hamstring stretches after waking.",
+      "steps": [
+        "Move slowly into mild tension—never bounce or force painful ranges.",
+        "Include deep slow nasal inhales while opening the chest and shoulders.",
+        "Finish with a minute of single-leg balance to strengthen ankle stabilizers."
+      ],
+      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "16",
+      "title": "Hydrate with Natural Electrolytes After Heavy Sweating",
+      "description": "Replacing lost sodium, potassium, and magnesium after intense exercise or hot summer walks prevents muscle cramps and post-workout fatigue.",
+      "category": "Fitness",
+      "benefitTag": "Electrolyte Recovery",
+      "keyAction": "Sip fresh tender coconut water or salted lemon shikanji instead of neon sports drinks.",
+      "steps": [
+        "Mix 300ml water with half a lemon, a pinch of rock salt, and optionally soaked chia seeds.",
+        "Or enjoy fresh coconut water alongside a potassium-rich banana after endurance training.",
+        "Monitor urine color—pale straw yellow indicates healthy hydration."
+      ],
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "17",
+      "title": "Practice 5 Minutes of Slow Cyclic Sighing or Box Breathing",
+      "description": "Extending your exhale slightly longer than your inhale activates the vagus nerve, lowering cortisol and calming elevated heart rate within minutes.",
+      "category": "Mind & Body",
+      "benefitTag": "Stress Reset",
+      "keyAction": "Breathe in for 4 seconds, pause gently, and exhale slowly for 6–8 seconds for 5 minutes.",
+      "steps": [
+        "Sit upright comfortably with relaxed shoulders away from your ears.",
+        "Breathe smoothly through your nose into your lower ribs rather than shallow chest breaths.",
+        "Use this right before stressful meetings or before dinner for smoother digestion."
+      ],
+      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "18",
+      "title": "Get 10 Minutes of Natural Morning Sunlight Within an Hour of Waking",
+      "description": "Early outdoor daylight anchors your brain's circadian clock, boosting daytime dopamine focus and triggering natural melatonin release 14 hours later.",
+      "category": "Mind & Body",
+      "benefitTag": "Circadian Rhythm",
+      "keyAction": "Step outside on a balcony or walk outdoors for 10 minutes before checking work emails.",
+      "steps": [
+        "Skip dark sunglasses during those morning 10 minutes (never look directly at the sun).",
+        "Even on overcast mornings, outdoor brightness far exceeds indoor office lighting.",
+        "Combine morning light with your hydration or gentle stretching routine."
+      ],
+      "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "19",
+      "title": "Chew Food Thoroughly & Eat Without Scrolling Screens",
+      "description": "Distracted screen eating blunts cephalic-phase digestive enzymes and delays satiety signals by 15–20 minutes, leading to effortless overeating.",
+      "category": "Mind & Body",
+      "benefitTag": "Mindful Digestion",
+      "keyAction": "Keep phones face-down during meals and chew each bite until soft before swallowing.",
+      "steps": [
+        "Notice aromas, textures, and spice flavors for the first three bites of your meal.",
+        "Put your spoon or fork down between bites to slow your eating pace naturally.",
+        "Stop at comfortable ~80% fullness (Hara Hachi Bu) rather than stuffed discomfort."
+      ],
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "20",
+      "title": "Feed Brain Membranes with Omega-3 ALA, Walnuts & Fatty Fish",
+      "description": "Human brain tissue is rich in DHA and phospholipids; regular omega-3 intake supports memory resilience, balanced mood, and visual clarity.",
+      "category": "Mind & Body",
+      "benefitTag": "Cognitive Clarity",
+      "keyAction": "Eat 2–3 walnut halves + 1 tbsp freshly ground flaxseeds daily, or wild fatty fish twice weekly.",
+      "steps": [
+        "Grind raw flaxseeds in small weekly batches and store in an airtight glass jar in the fridge.",
+        "Enjoy soaked walnuts in the morning or chia pudding as clean plant ALA sources.",
+        "If eating fish, favor small low-mercury species like sardines, mackerel, and wild salmon."
+      ],
+      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "21",
+      "title": "Stay Consistently Hydrated Across the Entire Day",
+      "description": "Even mild 1–2% dehydration drops concentration, triggers false afternoon hunger cravings, and slows bowel transit.",
+      "category": "Lifestyle",
+      "benefitTag": "Daily Energy",
+      "keyAction": "Keep a reusable 750ml glass or steel bottle visible and sip steadily—don't chug all at night.",
+      "steps": [
+        "Drink 1–2 glasses within 30 minutes of waking and 1 glass 20 minutes before meals.",
+        "Reduce heavy fluids in the final 90 minutes before bed to avoid waking mid-sleep.",
+        "Boost water intake naturally with cucumber, watermelon, bottle gourd, and clear soups."
+      ],
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "22",
+      "title": "Protect Deep Sleep with a 3-2-1 Evening Wind-Down Rule",
+      "description": "Stopping food 3 hours before bed, work/emails 2 hours before, and bright screens 1 hour before lets core temperature drop into restorative slow-wave sleep.",
+      "category": "Lifestyle",
+      "benefitTag": "Restorative Sleep",
+      "keyAction": "Finish dinner at least 2.5–3 hours before sleep and dim overhead blue LEDs after 9 PM.",
+      "steps": [
+        "Keep caffeine (coffee, matcha, strong black tea) strictly before 2:00 PM.",
+        "Enjoy warm spiced milk, chamomile, or tart cherry if hungry in the evening.",
+        "Keep your bedroom cool, quiet, and consistently timed within a 30-minute sleep window."
+      ],
+      "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=700&q=80",
+      "readTime": "5 min read"
+    },
+    {
+      "id": "23",
+      "title": "Finish Your Kitchen Meal Earlier to Support Overnight Gut Repair",
+      "description": "Giving your digestive tract a clean 12-hour overnight rest (for example 8 PM dinner to 8 AM breakfast) supports cellular cleanup and morning energy.",
+      "category": "Lifestyle",
+      "benefitTag": "Digestive Reset",
+      "keyAction": "Aim for a lighter early dinner and avoid mindless late-night pantry snacking.",
+      "steps": [
+        "Shift heavier grains and proteins to breakfast and midday lunch when digestion peaks.",
+        "Keep dinner lighter—warm vegetable soups, moong dal khichdi, or steamed fish and greens.",
+        "Brush your teeth shortly after dinner to signal clearly to your brain that eating is done."
+      ],
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
+    },
+    {
+      "id": "24",
+      "title": "Upgrade Cooking Oils & Never Reuse Deep-Frying Oil",
+      "description": "Reheating polyunsaturated vegetable oils repeatedly creates toxic lipid peroxides and aldehydes. Cold-pressed cooking oils protect vascular health.",
+      "category": "Lifestyle",
+      "benefitTag": "Heart Protection",
+      "keyAction": "Use cold-pressed olive, mustard, groundnut, or sesame oil—and avoid refined seed oils.",
+      "steps": [
+        "Store oils in dark glass bottles away from stove heat to prevent oxidation.",
+        "Match oil to heat: extra-virgin olive or walnut oil for low/raw; mustard, avocado, or ghee for medium-high sautéing.",
+        "Discard leftover pan-frying oil instead of topping up and reheating the same batch."
+      ],
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80",
+      "readTime": "4 min read"
     }
   ],
   "popularTips": [
     {
       "id": "pop-1",
-      "title": "10 Morning Habits for a Healthy Day",
-      "readTime": "6 min read",
-      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=300&q=80"
+      "tipId": "9",
+      "category": "Weight Management",
+      "title": "Fiber-First Plate Order for Steady Blood Sugar",
+      "readTime": "4 min read",
+      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=300&q=80"
     },
     {
       "id": "pop-2",
-      "title": "Foods That Boost Your Immunity",
-      "readTime": "5 min read",
-      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=80"
+      "tipId": "5",
+      "category": "Immunity",
+      "title": "Turmeric + Black Pepper Absorption Hack",
+      "readTime": "3 min read",
+      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=300&q=80"
     },
     {
       "id": "pop-3",
-      "title": "How to Improve Your Sleep Naturally",
-      "readTime": "4 min read",
+      "tipId": "22",
+      "category": "Lifestyle",
+      "title": "The 3-2-1 Rule for Deep Restorative Sleep",
+      "readTime": "5 min read",
       "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=300&q=80"
     },
     {
       "id": "pop-4",
-      "title": "Simple Ways to Drink More Water",
-      "readTime": "4 min read",
+      "tipId": "1",
+      "category": "Nutrition",
+      "title": "Morning Warm Water & Lemon Ritual",
+      "readTime": "3 min read",
       "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300&q=80"
     },
     {
       "id": "pop-5",
-      "title": "Healthy Snacks for Weight Loss",
-      "readTime": "5 min read",
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=300&q=80"
+      "tipId": "10",
+      "category": "Weight Management",
+      "title": "Why 10-Minute Post-Meal Walks Work Wonders",
+      "readTime": "3 min read",
+      "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=300&q=80"
     }
   ],
   "tipsOfDay": [
     {
       "id": "totd-1",
-      "quote": "Take a 10-minute walk after meals. It helps in better digestion and blood sugar control."
+      "quote": "Take a gentle 10-minute walk right after lunch and dinner—your muscles soak up excess blood glucose effortlessly."
     },
     {
       "id": "totd-2",
-      "quote": "Keep a water bottle at your desk to remind yourself to stay hydrated throughout the day."
+      "quote": "Eat your greens and protein before touching rice or bread to cut post-meal blood sugar spikes by up to 30%."
     },
     {
       "id": "totd-3",
-      "quote": "Aim to turn off digital screens 30 minutes before bedtime to improve deep sleep quality."
+      "quote": "Soak almonds, millets, and lentils overnight to neutralize phytic acid and unlock zinc, iron, and magnesium."
+    },
+    {
+      "id": "totd-4",
+      "quote": "Let chopped garlic rest 10 minutes on the board before cooking so enzyme alliinase maximizes natural allicin."
+    },
+    {
+      "id": "totd-5",
+      "quote": "Always pair turmeric with a pinch of cracked black pepper and healthy fat for dramatic curcumin absorption."
+    },
+    {
+      "id": "totd-6",
+      "quote": "Step outdoors for 10 minutes of natural morning light to anchor your energy clock and deepen nighttime sleep."
+    },
+    {
+      "id": "totd-7",
+      "quote": "Cut off coffee and strong matcha after 2:00 PM—caffeine takes 6–8 hours to clear half its effect from your brain."
+    },
+    {
+      "id": "totd-8",
+      "quote": "Turn off bright overhead LEDs and phones 45 minutes before bed so melatonin rises cleanly."
     }
   ],
   "moreWays": [

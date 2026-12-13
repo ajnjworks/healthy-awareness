@@ -35,6 +35,8 @@ export default function ContactUsPage() {
   const [activeNav, setActiveNav] = useState('ContactUs');
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   // Form State
   const [formData, setFormData] = useState({
@@ -45,8 +47,6 @@ export default function ContactUsPage() {
     agree: true,
   });
 
-  
-  
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') {
@@ -62,11 +62,37 @@ export default function ContactUsPage() {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitted(true);
-    setTimeout(() => {
-      setIsSubmitted(false);
+    setSubmitError(null);
+    if (!formData.agree) {
+      setSubmitError('Please accept the Privacy Policy and Terms & Conditions to continue.');
+      return;
+    }
+
+    setIsSubmitting(true);
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/ajnjworks@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.fullName,
+          email: formData.email,
+          _replyto: formData.email,
+          _subject: `[Healthy Awareness] ${formData.subject}`,
+          _template: 'table',
+          message: formData.message,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error(`Submission failed with status ${response.status}`);
+      }
+
+      setIsSubmitted(true);
       setFormData({
         fullName: '',
         email: '',
@@ -74,7 +100,14 @@ export default function ContactUsPage() {
         message: '',
         agree: true,
       });
-    }, 4000);
+      router.push('/thank-you');
+    } catch {
+      setSubmitError(
+        'Could not send message right now. Please try again or email ajnjworks@gmail.com directly.'
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const toggleFaq = (idx: number) => {
@@ -150,18 +183,8 @@ export default function ContactUsPage() {
               </div>
             </div>
           }
-          rightContent={
-            <div className="w-full max-w-[360px] aspect-4/3 rounded-[24px] overflow-hidden shadow-md border-2 border-white dark:border-slate-800 bg-white dark:bg-slate-800">
-              <img
-                src="/images/contact_banner_bowl.jpg"
-                alt="Heart shaped food bowl with green detox smoothie"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=80';
-                }}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          }
+          heroImage="/images/banners/contact-us.webp"
+          heroAlt="Chamomile tea mug, fresh mint leaves, lemon wedge, and mixed berries banner"
         />
 
         {/* 2. DUAL COLUMN CONTAINER (Send Us a Message 50% | Contact Information 50%) */}
@@ -267,16 +290,32 @@ export default function ContactUsPage() {
                       .
                     </span>
                   </label>
+                  {/* Error Feedback */}
+                  {submitError && (
+                    <div
+                      role="alert"
+                      className="p-3.5 rounded-2xl bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800/80 text-xs font-semibold text-rose-700 dark:text-rose-300 flex flex-wrap items-center justify-between gap-2"
+                    >
+                      <span>{submitError}</span>
+                      <a
+                        href={`mailto:ajnjworks@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
+                        className="underline font-bold hover:text-rose-900 dark:hover:text-rose-100"
+                      >
+                        Email via App →
+                      </a>
+                    </div>
+                  )}
                 </div>
 
                 {/* Submit Button (Full Width Dark Green Pill matching Mockup) */}
                 <div className="pt-2">
                   <button
                     type="submit"
-                    className="w-full py-3.5 sm:py-4 rounded-2xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2.5 shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer"
+                    disabled={isSubmitting}
+                    className="w-full py-3.5 sm:py-4 rounded-2xl bg-[#1c6628] hover:bg-[#15501f] disabled:opacity-60 disabled:cursor-not-allowed text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2.5 shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer"
                   >
-                    <span>{contactData.form.buttonText}</span>
-                    <Send className="w-4 h-4" />
+                    <span>{isSubmitting ? 'Sending...' : contactData.form.buttonText}</span>
+                    <Send aria-hidden="true" className="w-4 h-4" />
                   </button>
                 </div>
               </form>

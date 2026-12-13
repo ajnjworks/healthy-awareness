@@ -194,7 +194,7 @@
         "vitaminC_mg": 28.1,
         "potassium_mg": 558
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 23,
       "calories": 23
     },
@@ -238,7 +238,7 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 30,
       "calories": 30
     },
@@ -282,7 +282,7 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 30,
       "calories": 30
     },
@@ -326,7 +326,7 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 30,
       "calories": 30
     },
@@ -370,7 +370,7 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 108,
       "calories": 108
     },
@@ -414,7 +414,7 @@
         "vitaminC_mg": null,
         "potassium_mg": null
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 30,
       "calories": 30
     },
@@ -728,7 +728,7 @@
     },
     {
       "id": "ponnanganni-keerai",
-      "name": "Ponnanganni Keerai",
+      "name": "Sessile Joyweed (Water Amaranth)",
       "score": 9.6,
       "subtitle": "Ancient Siddha vision herb rich in provitamin A carotenoids, iron & natural cooling bioactives",
       "category": "Spinach & Greens",
@@ -760,19 +760,19 @@
         "calories_kcal": 73,
         "carbohydrates_g": 11.6,
         "fiber_g": 2.5,
-        "protein_g": 5.0,
+        "protein_g": 5,
         "fat_g": 0.7,
         "sugars_g": 1.2,
-        "vitaminC_mg": 17.0,
+        "vitaminC_mg": 17,
         "potassium_mg": 480
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 73,
       "calories": 73
     },
     {
       "id": "manathakkali-keerai",
-      "name": "Manathakkali Keerai",
+      "name": "Black Nightshade Greens",
       "score": 9.7,
       "subtitle": "Renowned gastroprotective green providing rapid relief for mouth ulcers, gastritis & liver congestion",
       "category": "Spinach & Greens",
@@ -805,18 +805,18 @@
         "carbohydrates_g": 8.9,
         "fiber_g": 2.1,
         "protein_g": 5.9,
-        "fat_g": 1.0,
+        "fat_g": 1,
         "sugars_g": 0.8,
-        "vitaminC_mg": 11.0,
+        "vitaminC_mg": 11,
         "potassium_mg": 520
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 68,
       "calories": 68
     },
     {
       "id": "pulicha-keerai",
-      "name": "Pulicha Keerai (Gongura)",
+      "name": "Roselle Sorrel Leaves",
       "score": 9.5,
       "subtitle": "Vibrant tangy green packed with organic acids, anthocyanins & bioavailable iron",
       "category": "Spinach & Greens",
@@ -851,16 +851,16 @@
         "protein_g": 3.3,
         "fat_g": 0.3,
         "sugars_g": 1.1,
-        "vitaminC_mg": 20.0,
+        "vitaminC_mg": 20,
         "potassium_mg": 380
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 49,
       "calories": 49
     },
     {
       "id": "paruppu-keerai",
-      "name": "Paruppu Keerai (Purslane)",
+      "name": "Common Purslane Greens",
       "score": 9.6,
       "subtitle": "Nature's richest plant source of alpha-linolenic acid (ALA) omega-3 and cellular antioxidants",
       "category": "Spinach & Greens",
@@ -895,16 +895,16 @@
         "protein_g": 2.03,
         "fat_g": 0.36,
         "sugars_g": 0.8,
-        "vitaminC_mg": 21.0,
+        "vitaminC_mg": 21,
         "potassium_mg": 494
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 20,
       "calories": 20
     },
     {
       "id": "siru-keerai",
-      "name": "Siru Keerai",
+      "name": "Slender Amaranth Greens",
       "score": 9.4,
       "subtitle": "Delicate, easily digestible wild amaranth providing 18.7 mg iron and 60 mg Vitamin C per 100g",
       "category": "Spinach & Greens",
@@ -936,19 +936,19 @@
         "calories_kcal": 43,
         "carbohydrates_g": 6.5,
         "fiber_g": 1.8,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 0.5,
         "sugars_g": 0.9,
-        "vitaminC_mg": 60.0,
+        "vitaminC_mg": 60,
         "potassium_mg": 420
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 43,
       "calories": 43
     },
     {
       "id": "agathi-keerai",
-      "name": "Agathi Keerai",
+      "name": "Vegetable Hummingbird Leaves (Agati)",
       "score": 9.8,
       "subtitle": "Unmatched botanical supergreen delivering 1,130 mg calcium, 8.4 g protein and 169 mg Vitamin C",
       "category": "Spinach & Greens",
@@ -983,16 +983,16 @@
         "protein_g": 8.4,
         "fat_g": 1.4,
         "sugars_g": 1.4,
-        "vitaminC_mg": 169.0,
+        "vitaminC_mg": 169,
         "potassium_mg": 510
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 93,
       "calories": 93
     },
     {
       "id": "vallarai-keerai",
-      "name": "Vallarai Keerai (Gotu Kola)",
+      "name": "Gotu Kola (Asiatic Pennywort)",
       "score": 9.9,
       "subtitle": "World-renowned nootropic superherb boosting memory, cerebral blood flow & delivering 31.4 mg iron",
       "category": "Spinach & Greens",
@@ -1027,16 +1027,16 @@
         "protein_g": 2.4,
         "fat_g": 0.2,
         "sugars_g": 0.8,
-        "vitaminC_mg": 7.0,
+        "vitaminC_mg": 7,
         "potassium_mg": 390
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 37,
       "calories": 37
     },
     {
       "id": "mudakathan-keerai",
-      "name": "Mudakathan Keerai",
+      "name": "Balloon Vine Leaves",
       "score": 9.6,
       "subtitle": "Legendary Siddha joint-care botanical alleviating arthritis, stiffness & musculoskeletal discomfort",
       "category": "Spinach & Greens",
@@ -1071,16 +1071,16 @@
         "protein_g": 4.7,
         "fat_g": 0.6,
         "sugars_g": 0.9,
-        "vitaminC_mg": 40.0,
+        "vitaminC_mg": 40,
         "potassium_mg": 430
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 61,
       "calories": 61
     },
     {
       "id": "thoothuvalai-keerai",
-      "name": "Thoothuvalai Keerai",
+      "name": "Climbing Nightshade Leaves",
       "score": 9.6,
       "subtitle": "Premier pulmonary herbal tonic dissolving chest congestion, stubborn coughs & boosting lung immunity",
       "category": "Spinach & Greens",
@@ -1115,16 +1115,16 @@
         "protein_g": 4.2,
         "fat_g": 0.5,
         "sugars_g": 0.8,
-        "vitaminC_mg": 32.0,
+        "vitaminC_mg": 32,
         "potassium_mg": 395
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 58,
       "calories": 58
     },
     {
       "id": "karisalankanni-keerai",
-      "name": "Karisalankanni Keerai",
+      "name": "False Daisy Leaves (Bhringraj)",
       "score": 9.7,
       "subtitle": "King of herbs for liver rejuvenation, hair follicle regeneration & deep biological cellular detox",
       "category": "Spinach & Greens",
@@ -1159,10 +1159,10 @@
         "protein_g": 4.1,
         "fat_g": 0.4,
         "sugars_g": 0.7,
-        "vitaminC_mg": 25.0,
+        "vitaminC_mg": 25,
         "potassium_mg": 410
       },
-      "subCategory": "traditional-keeraigal",
+      "subCategory": "traditional-leafy greens",
       "calories_kcal": 54,
       "calories": 54
     },
@@ -1199,11 +1199,11 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 19,
         "carbohydrates_g": 3.4,
-        "fiber_g": 1.0,
+        "fiber_g": 1,
         "protein_g": 1.88,
         "fat_g": 0.34,
         "sugars_g": 0.6,
-        "vitaminC_mg": 102.0,
+        "vitaminC_mg": 102,
         "potassium_mg": 510
       },
       "subCategory": "salad-greens",
@@ -1247,7 +1247,7 @@
         "protein_g": 2.13,
         "fat_g": 0.52,
         "sugars_g": 0.87,
-        "vitaminC_mg": 27.0,
+        "vitaminC_mg": 27,
         "potassium_mg": 521
       },
       "subCategory": "salad-greens",
@@ -1335,7 +1335,7 @@
         "protein_g": 3.46,
         "fat_g": 1.12,
         "sugars_g": 0.5,
-        "vitaminC_mg": 85.0,
+        "vitaminC_mg": 85,
         "potassium_mg": 738
       },
       "subCategory": "salad-greens",
@@ -1375,7 +1375,7 @@
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 32,
         "carbohydrates_g": 5.42,
-        "fiber_g": 4.0,
+        "fiber_g": 4,
         "protein_g": 3.02,
         "fat_g": 0.61,
         "sugars_g": 0.46,
@@ -1423,7 +1423,7 @@
         "protein_g": 2.6,
         "fat_g": 0.2,
         "sugars_g": 0.7,
-        "vitaminC_mg": 55.0,
+        "vitaminC_mg": 55,
         "potassium_mg": 312
       },
       "subCategory": "asian-greens",
@@ -1467,12 +1467,552 @@
         "protein_g": 2.7,
         "fat_g": 0.7,
         "sugars_g": 0.71,
-        "vitaminC_mg": 35.0,
+        "vitaminC_mg": 35,
         "potassium_mg": 397
       },
       "subCategory": "salad-greens",
       "calories_kcal": 45,
       "calories": 45
+    },
+    {
+      "id": "endive",
+      "name": "Belgian Endive",
+      "score": 9.3,
+      "subtitle": "Crisp pale-gold chicory shoots packed with prebiotic inulin fiber, vitamin K, folate, and bile-stimulating lactucin bitters.",
+      "category": "salad-greens",
+      "botanicalName": "Cichorium intybus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Inulin Bitter Green",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 17 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 3.4g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 3.1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/greens/images/endive.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 17,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 3.1,
+        "protein_g": 1.3,
+        "fat_g": 0.2,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 6.5,
+        "potassium_mg": 314
+      },
+      "calories_kcal": 17,
+      "calories": 17
+    },
+    {
+      "id": "radicchio",
+      "name": "Radicchio",
+      "score": 9.4,
+      "subtitle": "Deep crimson Italian chicory head rich in anthocyanins, vitamin K1 (~255 mcg), and protective bitter polyphenols.",
+      "category": "salad-greens",
+      "botanicalName": "Cichorium intybus var. foliosum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Anthocyanin Bitter Leaf",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 23 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 4.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 302mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/greens/images/radicchio.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 23,
+        "carbohydrates_g": 4.5,
+        "fiber_g": 0.9,
+        "protein_g": 1.4,
+        "fat_g": 0.3,
+        "sugars_g": 3.6,
+        "vitaminC_mg": 8,
+        "potassium_mg": 302
+      },
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "escarole",
+      "name": "Escarole",
+      "score": 9.3,
+      "subtitle": "Broad tender-bitter leafy endive delivering over 140 mcg folate and 230 mcg vitamin K per 100g at 17 kcal.",
+      "category": "salad-greens",
+      "botanicalName": "Cichorium endivia",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Folate & Vitamin K",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 17 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 3.4g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 3.1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/greens/images/escarole.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 17,
+        "carbohydrates_g": 3.4,
+        "fiber_g": 3.1,
+        "protein_g": 1.3,
+        "fat_g": 0.2,
+        "sugars_g": 0.3,
+        "vitaminC_mg": 6.5,
+        "potassium_mg": 314
+      },
+      "calories_kcal": 17,
+      "calories": 17
+    },
+    {
+      "id": "tatsoi",
+      "name": "Tatsoi (Spoon Mustard Greens)",
+      "score": 9.5,
+      "subtitle": "Rosette dark-emerald Asian brassica loaded with 130mg vitamin C, 210mg calcium, carotenoids, and glucosinolates.",
+      "category": "asian-greens",
+      "botanicalName": "Brassica rapa var. rosularis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Calcium & Vitamin C",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 22 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 130.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.2g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/greens/images/tatsoi.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 22,
+        "carbohydrates_g": 3.9,
+        "fiber_g": 2.2,
+        "protein_g": 2.2,
+        "fat_g": 0.2,
+        "sugars_g": 1.7,
+        "vitaminC_mg": 130,
+        "potassium_mg": 276
+      },
+      "calories_kcal": 22,
+      "calories": 22
+    },
+    {
+      "id": "mizuna",
+      "name": "Mizuna (Japanese Mustard Greens)",
+      "score": 9.4,
+      "subtitle": "Peppery feathery mustard greens dense in vitamin K, glucosinolates, vitamin C, and lutein.",
+      "category": "asian-greens",
+      "botanicalName": "Brassica rapa var. nipposinica",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Crucifer Vitamin K",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 26 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 70.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.4g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/greens/images/mizuna.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 26,
+        "carbohydrates_g": 4.4,
+        "fiber_g": 2.4,
+        "protein_g": 2.6,
+        "fat_g": 0.3,
+        "sugars_g": 2,
+        "vitaminC_mg": 70,
+        "potassium_mg": 358
+      },
+      "calories_kcal": 26,
+      "calories": 26
+    },
+    {
+      "id": "stinging-nettle",
+      "name": "Stinging Nettle Greens (Blanched)",
+      "score": 9.5,
+      "subtitle": "Nutrient-packed wild spring green providing 6.9g fiber, 481mg bioavailable calcium, and anti-inflammatory flavonoids once blanched.",
+      "category": "traditional-keeraigal",
+      "botanicalName": "Urtica dioica",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Iron & Silica Herb",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 7.5g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 6.9g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/greens/images/stinging-nettle.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        },
+        {
+          "id": "skin",
+          "name": "Radiant Skin & Collagen"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 42,
+        "carbohydrates_g": 7.5,
+        "fiber_g": 6.9,
+        "protein_g": 2.7,
+        "fat_g": 0.1,
+        "sugars_g": 0.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 334
+      },
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "perilla-leaves",
+      "name": "Perilla Leaves (Shiso)",
+      "score": 9.4,
+      "subtitle": "Fragrant heart-shaped Asian herb leaf exceptionally rich in rosmarinic acid, lutein, calcium, and 500mg potassium.",
+      "category": "asian-greens",
+      "botanicalName": "Perilla frutescens",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Rosmarinic Acid Leaf",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 37 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 26.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.7g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/greens/images/perilla-leaves.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "eyes",
+          "name": "Vision & Cellular Defense"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 37,
+        "carbohydrates_g": 6.8,
+        "fiber_g": 3.7,
+        "protein_g": 3.1,
+        "fat_g": 0.6,
+        "sugars_g": 3.1,
+        "vitaminC_mg": 26,
+        "potassium_mg": 500
+      },
+      "calories_kcal": 37,
+      "calories": 37
+    },
+    {
+      "id": "nori-seaweed",
+      "name": "Nori Seaweed (Dried Sea Vegetable)",
+      "score": 9.6,
+      "subtitle": "Paper-thin toasted purple laver marine algae dense in iodine, plant protein, taurine, and bioactive trace minerals.",
+      "category": "asian-greens",
+      "botanicalName": "Pyropia yezoensis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Iodine & Plant B12",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 35 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 5.8g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Potassium: 356mg",
+          "icon": "Heart"
+        }
+      ],
+      "image": "/greens/images/nori-seaweed.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Sustained Cellular Energy"
+        },
+        {
+          "id": "brain",
+          "name": "Cognitive & Nervous System"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 35,
+        "carbohydrates_g": 5.1,
+        "fiber_g": 0.3,
+        "protein_g": 5.8,
+        "fat_g": 0.3,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 39,
+        "potassium_mg": 356
+      },
+      "calories_kcal": 35,
+      "calories": 35
+    },
+    {
+      "id": "wakame-seaweed",
+      "name": "Wakame Seaweed",
+      "score": 9.5,
+      "subtitle": "Silky emerald brown kelp containing marine fucoxanthin carotenoids, fucoidan polysaccharides, calcium, and thyroid-supporting iodine.",
+      "category": "asian-greens",
+      "botanicalName": "Undaria pinnatifida",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Fucoxanthin & Iodine",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 45 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 9.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fucoxanthin & Iodine",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/greens/images/wakame-seaweed.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "weight",
+          "name": "Metabolic & Satiety Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Immune Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 45,
+        "carbohydrates_g": 9.1,
+        "fiber_g": 0.5,
+        "protein_g": 3,
+        "fat_g": 0.6,
+        "sugars_g": 8.6,
+        "vitaminC_mg": 3,
+        "potassium_mg": 50
+      },
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "kelp-dulse",
+      "name": "Kelp & Dulse Seaweed",
+      "score": 9.4,
+      "subtitle": "Mineral-dense cold-water sea vegetables supplying natural iodine, magnesium, vanadium, potassium, and soluble alginate fiber.",
+      "category": "asian-greens",
+      "botanicalName": "Laminaria digitata / Palmaria palmata",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Ocean Trace Minerals",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 9.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Ocean Trace Minerals",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/greens/images/kelp-dulse.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Sustained Cellular Energy"
+        },
+        {
+          "id": "heart",
+          "name": "Cardiovascular Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Health"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 43,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 1.3,
+        "protein_g": 1.7,
+        "fat_g": 0.6,
+        "sugars_g": 8.3,
+        "vitaminC_mg": 3,
+        "potassium_mg": 89
+      },
+      "calories_kcal": 43,
+      "calories": 43
     }
   ]
 }

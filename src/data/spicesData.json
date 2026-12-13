@@ -461,7 +461,7 @@
       "name": "Fenugreek Seeds",
       "subtitle": "Golden amber rhombic seeds with a pleasant bitter-sweet maple note, renowned for glycemic and metabolic support.",
       "category": "Aromatic Seeds & Barks",
-      "score": 9.3,
+      "score": 9.4,
       "image": "/spices/images/fenugreek-seeds.webp",
       "badge": "Glycemic Control",
       "badgeType": "essential",
@@ -539,7 +539,7 @@
       "name": "Asafoetida (Hing)",
       "subtitle": "Aromatic dried oleo-gum-resin that blooms in warm oil into a deeply savory, allium-like flavor, essential for digesting legumes.",
       "category": "Whole Spices & Pods",
-      "score": 9.0,
+      "score": 9,
       "image": "/spices/images/asafoetida.webp",
       "badge": "Gut Gas Defense",
       "badgeType": "essential",
@@ -696,7 +696,7 @@
       "name": "White Pepper",
       "subtitle": "Fully ripened peppercorns with the outer fruit skin removed, offering sharp, earthy, clean heat without black specks.",
       "category": "Whole Spices & Pods",
-      "score": 9.0,
+      "score": 9,
       "image": "/spices/images/white-pepper.webp",
       "badge": "Subtle Pungency",
       "badgeType": "popular",
@@ -771,7 +771,7 @@
     },
     {
       "id": "black-stone-flower",
-      "name": "Black Stone Flower (Kalpasi)",
+      "name": "Black Stone Flower",
       "subtitle": "An edible wild lichen harvested from rock outcrops; blooms in warm oil to provide legendary Goda masala and Chettinad earthiness.",
       "category": "Whole Spices & Pods",
       "score": 9.1,
@@ -852,7 +852,7 @@
       "name": "Poppy Seeds (Khus Khus)",
       "subtitle": "Tiny ivory oilseeds ground to create rich, velvety gravies, traditional sweets, and soothing evening drinks.",
       "category": "Aromatic Seeds & Barks",
-      "score": 9.2,
+      "score": 9.3,
       "image": "/spices/images/poppy-seeds.webp",
       "badge": "Calcium & Calming Rich",
       "badgeType": "popular",
@@ -891,7 +891,7 @@
       "name": "Sichuan Pepper (Tirphal)",
       "subtitle": "Aromatic citrus-berry husks producing a delightful electric tingling sensation on the tongue, celebrated in coastal fish curries.",
       "category": "Whole Spices & Pods",
-      "score": 9.0,
+      "score": 9,
       "image": "/spices/images/sichuan-pepper.webp",
       "badge": "Tingling Citrus Zing",
       "badgeType": "popular",
@@ -970,7 +970,7 @@
       "name": "Curry Leaves",
       "subtitle": "Emerald aromatic leaves that create the quintessential sizzle and fragrance of South Indian tempering.",
       "category": "Culinary & Healing Herbs",
-      "score": 9.5,
+      "score": 9.7,
       "image": "/spices/images/curry-leaves.webp",
       "badge": "Hair & Metabolic Tonic",
       "badgeType": "essential",
@@ -1279,6 +1279,606 @@
       ],
       "calories_kcal": 36,
       "calories": 36
+    },
+    {
+      "id": "gundu-dried-chilli",
+      "name": "Round Fat Dried Chilli",
+      "subtitle": "Plump, ruby-red sun-dried sun-dried round chillies rich in capsaicinoids, beta-carotene, and mellow smoky warmth.",
+      "category": "Whole Spices & Pods",
+      "score": 9.2,
+      "image": "/spices/images/gundu-dried-chilli.webp",
+      "badge": "Metabolic Warmth",
+      "badgeType": "popular",
+      "benefits": [
+        "metabolism",
+        "antioxidants",
+        "circulation"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "282 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber",
+          "value": "27.2g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Vitamin A",
+          "value": "29,200 IU",
+          "icon": "Sun"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Whole Spices & Pods"
+      ],
+      "calories_kcal": 282,
+      "calories": 282
+    },
+    {
+      "id": "kanthari-chilli",
+      "name": "Mini Green Chilli (Bird's Eye Chilli)",
+      "score": 9.4,
+      "subtitle": "Fiery tiny wild Bird's Eye chillies packed with potent capsaicin, Vitamin C & metabolism support",
+      "category": "Roots & Fresh Aromatics",
+      "botanicalName": "Capsicum frutescens (Kanthari Mulagu)",
+      "originClimate": "Kerala, Northeast India & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "40 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vitamin C",
+          "value": "144 mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Capsaicin",
+          "value": "High Potency",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/kanthari-chilli.webp",
+      "benefits": [
+        "immunity",
+        "metabolism",
+        "heart"
+      ],
+      "calories_kcal": 40,
+      "calories": 40,
+      "tags": [
+        "Spices & Herbs",
+        "Roots & Fresh Aromatics"
+      ]
+    },
+    {
+      "id": "butterfly-pea-flower",
+      "name": "Butterfly Pea Flower (Blue Pea)",
+      "score": 9.6,
+      "subtitle": "Vibrant natural blue-purple antioxidant blossom rich in brain-protective ternatin anthocyanins",
+      "category": "Culinary & Healing Herbs",
+      "image": "/spices/images/butterfly-pea-flower.webp",
+      "badge": "Natural Blue Color",
+      "badgeType": "superfood",
+      "benefits": [
+        "brain",
+        "antioxidants",
+        "eyes"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "12 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Anthocyanins",
+          "value": "Ternatins",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Caffeine",
+          "value": "0 mg",
+          "icon": "Leaf"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Culinary & Healing Herbs"
+      ],
+      "calories_kcal": 12,
+      "calories": 12
+    },
+    {
+      "id": "annatto-seeds",
+      "name": "Annatto Seeds (Achiote / Natural Orange-Red Color)",
+      "score": 9.1,
+      "subtitle": "Carotenoid-rich natural red-orange seeds (bixin/norbixin) offering an earthy antioxidant swap for synthetic kesari dye",
+      "category": "Aromatic Seeds & Barks",
+      "image": "/spices/images/annatto-seeds.webp",
+      "badge": "Natural Carotenoid Hue",
+      "badgeType": "superfood",
+      "benefits": [
+        "antioxidants",
+        "eyes",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "310 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carotenoids",
+          "value": "Bixin & Tocotrienols",
+          "icon": "Sun"
+        },
+        {
+          "label": "Antioxidants",
+          "value": "High",
+          "icon": "Sparkles"
+        }
+      ],
+      "tags": [
+        "Spices & Herbs",
+        "Aromatic Seeds & Barks"
+      ],
+      "calories_kcal": 310,
+      "calories": 310
+    },
+    {
+      "id": "sumac",
+      "name": "Sumac Spice",
+      "score": 9.6,
+      "subtitle": "Tangy crimson Middle Eastern berry spice scoring among the highest ORAC antioxidant levels, rich in gallic acid, tannins, and malic acid.",
+      "category": "Aromatic Seeds & Barks",
+      "botanicalName": "Rhus coriaria",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "ORAC Antioxidant Spice",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 295 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 12.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 25.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/sumac.webp",
+      "benefits": [
+        "heart",
+        "immunity",
+        "digestion"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 295,
+        "carbohydrates_g": 58,
+        "fiber_g": 25,
+        "protein_g": 4.5,
+        "fat_g": 8.2,
+        "sugars_g": 33,
+        "vitaminC_mg": 12,
+        "potassium_mg": 820
+      },
+      "calories_kcal": 295,
+      "calories": 295
+    },
+    {
+      "id": "galangal",
+      "name": "Galangal Root",
+      "score": 9.6,
+      "subtitle": "Crisp piney-citrus ginger relative dense in galangin and acetoxychavicol bioactives supporting digestion, respiratory comfort, and cellular protection.",
+      "category": "Roots & Fresh Aromatics",
+      "botanicalName": "Alpinia galanga",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Galangin Anti-Inflammatory",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 71 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 15.0g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 2.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/galangal.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "brain"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 71,
+        "carbohydrates_g": 15,
+        "fiber_g": 2,
+        "protein_g": 1,
+        "fat_g": 0.4,
+        "sugars_g": 13,
+        "vitaminC_mg": 5.4,
+        "potassium_mg": 380
+      },
+      "calories_kcal": 71,
+      "calories": 71
+    },
+    {
+      "id": "kaffir-lime-leaves",
+      "name": "Kaffir Lime Leaves",
+      "score": 9.5,
+      "subtitle": "Double-lobed intensely fragrant citrus leaves brimming with citronellal, nerol, and volatile antioxidants that aid digestion and oral freshness.",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Citrus hystrix",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Citronellal Aromatic Leaf",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 45 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 28.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.8g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/kaffir-lime-leaves.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "skin"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 45,
+        "carbohydrates_g": 9.2,
+        "fiber_g": 3.8,
+        "protein_g": 1.5,
+        "fat_g": 0.5,
+        "sugars_g": 5.4,
+        "vitaminC_mg": 28,
+        "potassium_mg": 310
+      },
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "allspice",
+      "name": "Allspice Berries (Pimento)",
+      "score": 9.4,
+      "subtitle": "Warm aromatic dried Jamaican berries supplying natural eugenol, quercetin, manganese, and 39mg vitamin C.",
+      "category": "Whole Spices & Pods",
+      "botanicalName": "Pimenta dioica",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Eugenol Digestive Berry",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 263 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 6.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 21.6g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/allspice.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 263,
+        "carbohydrates_g": 72.1,
+        "fiber_g": 21.6,
+        "protein_g": 6.1,
+        "fat_g": 8.7,
+        "sugars_g": 50.5,
+        "vitaminC_mg": 39.2,
+        "potassium_mg": 1044
+      },
+      "calories_kcal": 263,
+      "calories": 263
+    },
+    {
+      "id": "juniper-berries",
+      "name": "Juniper Berries",
+      "score": 9.2,
+      "subtitle": "Piney aromatic conifer seed cones rich in alpha-pinene, myrcene, and flavonoid bitters that gently support digestion and fluid balance.",
+      "category": "Whole Spices & Pods",
+      "botanicalName": "Juniperus communis",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Urinary & Terpene Spice",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 188 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 16.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 16.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/juniper-berries.webp",
+      "benefits": [
+        "digestion",
+        "immunity"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 188,
+        "carbohydrates_g": 39,
+        "fiber_g": 16,
+        "protein_g": 2.5,
+        "fat_g": 4,
+        "sugars_g": 23,
+        "vitaminC_mg": 16,
+        "potassium_mg": 620
+      },
+      "calories_kcal": 188,
+      "calories": 188
+    },
+    {
+      "id": "vanilla-bean",
+      "name": "Whole Vanilla Bean Pod",
+      "score": 9.3,
+      "subtitle": "Fragrant fermented orchid pod rich in natural vanillin polyphenols—allowing delicious sweet aroma with far less added sugar.",
+      "category": "Whole Spices & Pods",
+      "botanicalName": "Vanilla planifolia",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Real Vanillin Antioxidant",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 288 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Carbs: 12.6g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 6.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/vanilla-bean.webp",
+      "benefits": [
+        "brain",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 288,
+        "carbohydrates_g": 12.6,
+        "fiber_g": 6,
+        "protein_g": 0.1,
+        "fat_g": 0.1,
+        "sugars_g": 6.6,
+        "vitaminC_mg": 0,
+        "potassium_mg": 148
+      },
+      "calories_kcal": 288,
+      "calories": 288
+    },
+    {
+      "id": "tarragon",
+      "name": "Fresh Tarragon Leaves",
+      "score": 9.4,
+      "subtitle": "Sweet anise-scented culinary herb rich in apigenin, potassium, and polyphenols traditionally used to support healthy glucose metabolism.",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Artemisia dracunculus",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Insulin-Sensitizing Herb",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 49 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 15.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 3.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/tarragon.webp",
+      "benefits": [
+        "digestion",
+        "heart",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 49,
+        "carbohydrates_g": 8.5,
+        "fiber_g": 3,
+        "protein_g": 3.8,
+        "fat_g": 1.2,
+        "sugars_g": 5.5,
+        "vitaminC_mg": 15,
+        "potassium_mg": 502
+      },
+      "calories_kcal": 49,
+      "calories": 49
+    },
+    {
+      "id": "marjoram",
+      "name": "Marjoram Leaves",
+      "score": 9.5,
+      "subtitle": "Mild sweet oregano relative packed with vitamin K, iron, calcium, potassium, and anti-inflammatory carvacrol.",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Origanum majorana",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Ursolic Acid Herb",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 271 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 12.7g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 40.3g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/marjoram.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 271,
+        "carbohydrates_g": 60.6,
+        "fiber_g": 40.3,
+        "protein_g": 12.7,
+        "fat_g": 7,
+        "sugars_g": 20.3,
+        "vitaminC_mg": 51.4,
+        "potassium_mg": 1522
+      },
+      "calories_kcal": 271,
+      "calories": 271
+    },
+    {
+      "id": "chervil",
+      "name": "Fresh Chervil",
+      "score": 9.3,
+      "subtitle": "Silky parsley-tarragon herb rich in vitamin C, beta-carotene, potassium, and blood-cleansing chlorophyll.",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Anthriscus cerefolium",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Delicate Parsley Herb",
+      "badgeType": "organic",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 45 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 20.0mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.8g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/chervil.webp",
+      "benefits": [
+        "digestion",
+        "eyes",
+        "heart"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 45,
+        "carbohydrates_g": 7.6,
+        "fiber_g": 2.8,
+        "protein_g": 3.6,
+        "fat_g": 0.6,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 20,
+        "potassium_mg": 610
+      },
+      "calories_kcal": 45,
+      "calories": 45
+    },
+    {
+      "id": "chives",
+      "name": "Fresh Chives",
+      "score": 9.5,
+      "subtitle": "Mild hollow green allium shoots delivering organosulfur thiosulfinates, 212 mcg vitamin K, lutein, and 58mg vitamin C.",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Allium schoenoprasum",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Allicin & Vitamin K Herb",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 30 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 58.1mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.5g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/chives.webp",
+      "benefits": [
+        "immunity",
+        "heart",
+        "eyes"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 30,
+        "carbohydrates_g": 4.4,
+        "fiber_g": 2.5,
+        "protein_g": 3.3,
+        "fat_g": 0.7,
+        "sugars_g": 1.9,
+        "vitaminC_mg": 58.1,
+        "potassium_mg": 296
+      },
+      "calories_kcal": 30,
+      "calories": 30
     }
   ]
 }

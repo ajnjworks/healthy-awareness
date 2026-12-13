@@ -162,7 +162,7 @@
     {
       "id": "sunflower-oil",
       "name": "Sunflower Oil",
-      "score": 9.8,
+      "score": 7.4,
       "subtitle": "Vegetable oil commonly used for cooking.",
       "category": "Cold-Pressed Seed Oils",
       "botanicalName": "Helianthus annuus",
@@ -228,7 +228,7 @@
     {
       "id": "desi-cow-ghee",
       "name": "Desi Cow A2 Ghee",
-      "score": 9.9,
+      "score": 8.7,
       "subtitle": "Ayurveda's premier cooking fat: butyric acid, CLA, and ultra-high smoke point.",
       "category": "Traditional Ghee & Butters",
       "botanicalName": "Bos indicus A2 Milk Fat",
@@ -262,7 +262,7 @@
     {
       "id": "white-butter",
       "name": "Cultured White Butter",
-      "score": 9.5,
+      "score": 7.6,
       "subtitle": "Traditional freshly churned cultured cream butter with live probiotics, lecithin, and light digestibility.",
       "category": "Traditional Ghee & Butters",
       "botanicalName": "Cultured Curd Cream Lipids",
@@ -296,7 +296,7 @@
     {
       "id": "grass-fed-butter",
       "name": "Grass-Fed Pasture Butter",
-      "score": 9.6,
+      "score": 7.8,
       "subtitle": "Pure unsalted pasture-raised butter rich in Vitamin K2 (MK-4), conjugated linoleic acid, and beta-carotene.",
       "category": "Traditional Ghee & Butters",
       "botanicalName": "Pasture-Fed Bovine Lipids",
@@ -904,6 +904,320 @@
       ],
       "calories_kcal": 860,
       "calories": 860
+    },
+    {
+      "id": "refined-palm-oil",
+      "name": "Refined Palm Oil (Palmolein)",
+      "score": 2.6,
+      "subtitle": "Industrial refined, bleached & deodorized oil high in palmitic saturated fat & process contaminants — limit strictly.",
+      "category": "Fruit & High-Heat Oils",
+      "botanicalName": "Elaeis guineensis (RBD Palm Olein)",
+      "originClimate": "Industrial Solvent & High-Heat Refining",
+      "badge": "Refined Palmolein · Limit Strictly",
+      "badgeType": "danger",
+      "views": "21.4k views",
+      "image": "/cooking-oils/images/refined-palm-oil.webp",
+      "benefits": [],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Sat Fat: ~49g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "3-MCPD / GE Risk",
+          "icon": "HeartPulse"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "dalda-vanaspati",
+      "name": "Dalda / Vanaspati (Hydrogenated Vegetable Oil)",
+      "score": 1.8,
+      "subtitle": "Chemically hydrogenated shortening high in trans fats & arterial plaque risk — avoid as ghee substitute.",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Partially & Interesterified Hydrogenated Vegetable Oil",
+      "originClimate": "Industrial Hydrogenation",
+      "badge": "Hydrogenated Fat · Avoid",
+      "badgeType": "danger",
+      "views": "24.8k views",
+      "image": "/cooking-oils/images/dalda-vanaspati.webp",
+      "benefits": [],
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Trans / Sat Fat",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Zero Vitamins",
+          "icon": "HeartPulse"
+        }
+      ],
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "black-sesame-oil",
+      "name": "Cold-Pressed Black Sesame Oil",
+      "score": 9.5,
+      "subtitle": "Deep aromatic unrefined black sesame oil exceptionally rich in lignan antioxidants (sesamin, sesamolin), vitamin E, and joint-nourishing lipids.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Sesamum indicum (Black Seed)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Sesamin & Sesamol Lipid",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Sesamin & Sesamol Lipid",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/cooking-oils/images/black-sesame-oil.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "energy"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "camelina-oil",
+      "name": "Cold-Pressed Camelina Oil",
+      "score": 9.4,
+      "subtitle": "Golden wild-flax seed oil boasting ~35% plant omega-3 ALA plus abundant natural vitamin E tocopherols for better heat stability than flax oil.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Camelina sativa",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "High Omega-3 + Vitamin E",
+      "badgeType": "superfood",
+      "views": "11.2k views",
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "High Omega-3 + Vitamin E",
+          "icon": "Sparkles"
+        }
+      ],
+      "image": "/cooking-oils/images/camelina-oil.webp",
+      "benefits": [
+        "heart",
+        "brain",
+        "skin"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "refined-soybean-oil",
+      "name": "Refined Soybean Oil",
+      "score": 3.6,
+      "subtitle": "Hexane-extracted bleached soybean oil overloaded with ~51% linoleic omega-6 fatty acids that oxidize rapidly under frying heat.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Glycine max (Hexane-Refined)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Ultra-High Omega-6 · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Ultra-High Omega-6",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/cooking-oils/images/refined-soybean-oil.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "refined-corn-oil",
+      "name": "Refined Corn Oil",
+      "score": 3.5,
+      "subtitle": "Industrially refined corn germ oil containing >54% polyunsaturated omega-6 fats highly prone to aldehyde oxidation during frying.",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Zea mays (Refined Germ Oil)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Inflammatory Omega-6 · Limit",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Inflammatory Omega-6",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/cooking-oils/images/refined-corn-oil.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "refined-cottonseed-oil",
+      "name": "Refined Cottonseed Oil",
+      "score": 3,
+      "subtitle": "Non-food crop oil heavily treated chemically to strip gossypol toxin; loaded with >50% omega-6 plus saturated palmitic acid (~26%).",
+      "category": "Cold-Pressed Seed Oils",
+      "botanicalName": "Gossypium hirsutum (Refined)",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Industrial Seed Oil · Avoid",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 884 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 100.0g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Industrial Seed Oil",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/cooking-oils/images/refined-cottonseed-oil.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 884,
+        "carbohydrates_g": 0,
+        "fiber_g": 0,
+        "protein_g": 0,
+        "fat_g": 100,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 0
+      },
+      "calories_kcal": 884,
+      "calories": 884
+    },
+    {
+      "id": "margarine",
+      "name": "Margarine (Hydrogenated Spread)",
+      "score": 2.2,
+      "subtitle": "Ultra-processed butter substitute whipped from refined vegetable oils, water, synthetic emulsifiers, dyes, and hardened trans/interesterified fats.",
+      "category": "Traditional Ghee & Butters",
+      "botanicalName": "Interesterified / Hydrogenated Vegetable Emulsion",
+      "originClimate": "Global Culinary & Agricultural Distribution",
+      "badge": "Synthetic Spread · Avoid",
+      "badgeType": "danger",
+      "views": "9.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 717 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fat: 80.7g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Synthetic Spread",
+          "icon": "HeartPulse"
+        }
+      ],
+      "image": "/cooking-oils/images/margarine.webp",
+      "benefits": [],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 717,
+        "carbohydrates_g": 0.7,
+        "fiber_g": 0,
+        "protein_g": 0.2,
+        "fat_g": 80.7,
+        "sugars_g": 0.7,
+        "vitaminC_mg": 0.1,
+        "potassium_mg": 42
+      },
+      "calories_kcal": 717,
+      "calories": 717
     }
   ]
 }

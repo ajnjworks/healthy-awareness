@@ -17,6 +17,8 @@ interface NutritionDashboardProps {
   calories?: string | number;
 }
 
+const NUTRITION_RING_COLOR = '#16a34a';
+
 export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
   nutritionRings,
   quickNutrients,
@@ -52,7 +54,7 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
               percentage={ring.percentage}
               label={ring.label}
               amount={ring.amount}
-              color={ring.color}
+              color={NUTRITION_RING_COLOR}
               size={98}
             />
           ))}

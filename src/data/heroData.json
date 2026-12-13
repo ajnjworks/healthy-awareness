@@ -1,20 +1,46 @@
 [
   {
     "id": "slide-1",
-    "titlePart1": "Know Your Food.",
-    "titlePart2": "Live ",
-    "titleHighlight": "Healthier.",
-    "subtitle": "Discover the benefits, nutrition & facts about every food you eat.",
-    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=80",
-    "alt": "Fresh healthy food bowl with avocado, berries, and vegetables"
+    "categoryLabel": "Fruits",
+    "categoryHref": "/healthy-foods/fruits",
+    "titlePart1": "Fresh Fruits.",
+    "titlePart2": "Boost Daily ",
+    "titleHighlight": "Vitality.",
+    "subtitle": "Discover antioxidant-rich whole fruits packed with vitamins, hydration, and natural dietary fiber.",
+    "image": "/images/banners/home-slide-1.webp",
+    "alt": "Woven basket overflowing with vibrant fresh apples, mangoes, berries, kiwi, and oranges"
   },
   {
     "id": "slide-2",
-    "titlePart1": "Eat Fresh.",
-    "titlePart2": "Boost Your ",
-    "titleHighlight": "Vitality.",
-    "subtitle": "Explore superfoods rich in antioxidants, vitamins, and minerals.",
-    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=80",
-    "alt": "Healthy salad bowl"
+    "categoryLabel": "Vegetables & Greens",
+    "categoryHref": "/healthy-foods/vegetables",
+    "titlePart1": "Farm Vegetables.",
+    "titlePart2": "Nourish ",
+    "titleHighlight": "Every Meal.",
+    "subtitle": "Explore crisp vegetables and mineral-dense leafy greens supporting gut health, immunity, and clean energy.",
+    "image": "/images/banners/home-slide-2.webp",
+    "alt": "Crisp garden harvest of leafy spinach, kale, carrots, broccoli, and tomatoes"
+  },
+  {
+    "id": "slide-3",
+    "categoryLabel": "Millets, Grains & Pulses",
+    "categoryHref": "/healthy-foods/millets",
+    "titlePart1": "Ancient Millets.",
+    "titlePart2": "Sustained ",
+    "titleHighlight": "Energy.",
+    "subtitle": "Compare high-fiber millets, whole grains, and protein-rich pulses for steady blood sugar and daily strength.",
+    "image": "/images/banners/home-slide-3.webp",
+    "alt": "Artisanal ceramic bowls of golden millets, quinoa, red lentils, chickpeas, and whole grains"
+  },
+  {
+    "id": "slide-4",
+    "categoryLabel": "Nuts, Seeds & Healthy Fats",
+    "categoryHref": "/healthy-foods/nuts-seeds",
+    "titlePart1": "Nuts & Seeds.",
+    "titlePart2": "Power Heart & ",
+    "titleHighlight": "Focus.",
+    "subtitle": "Fuel brain clarity and cardiovascular wellness with omega-rich nuts, seeds, and nutrient-dense dry fruits.",
+    "image": "/images/banners/home-slide-4.webp",
+    "alt": "Olive-wood bowl of raw almonds, walnuts, pistachios, dates, chia seeds, and flaxseeds"
   }
 ]

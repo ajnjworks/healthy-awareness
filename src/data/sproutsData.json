@@ -1013,7 +1013,7 @@
     },
     {
       "id": "palmyra-sprout",
-      "name": "Palmyra Sprout (Panangkilangu / Panam Kizhangu)",
+      "name": "Palmyra Sprout (Palmyra Palm Root)",
       "score": 9.4,
       "subtitle": "Ancient seasonal winter sprout harvested beneath the palmyra palm, loaded with dense dietary fiber & natural iron",
       "category": "tuber-sprouts",
@@ -1061,6 +1061,49 @@
       },
       "calories_kcal": 87,
       "calories": 87
+    },
+    {
+      "id": "coconut-flower",
+      "name": "Coconut Flower / Sprout (Coconut Apple)",
+      "score": 9.6,
+      "subtitle": "Rare spongy white cotyledon (haustorium) formed inside a germinating coconut—rich in enzymes, prebiotic fiber & electrolytes",
+      "category": "Seed & Herbaceous Microgreens",
+      "botanicalName": "Cocos nucifera (Germinated Haustorium)",
+      "originClimate": "Tropical Coastal India & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Calories",
+          "value": "125 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Prebiotic Fiber",
+          "value": "6.4g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Potassium",
+          "value": "390 mg",
+          "icon": "Droplets"
+        }
+      ],
+      "image": "/sprouts/images/coconut-flower.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Bioactive Enzymes"
+        },
+        {
+          "id": "digestion",
+          "name": "Prebiotic Gut Fuel"
+        },
+        {
+          "id": "heart",
+          "name": "Lauric MCT Energy"
+        }
+      ],
+      "calories_kcal": 125,
+      "calories": 125
     }
   ]
 }

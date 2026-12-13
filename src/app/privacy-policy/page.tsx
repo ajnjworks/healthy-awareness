@@ -117,35 +117,8 @@ export default function PrivacyPolicyPage() {
               </div>
             </div>
           }
-          rightContent={
-            <div className="w-full max-w-[340px] aspect-4/3 rounded-[24px] bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-6 relative overflow-hidden shadow-xs border border-emerald-100 dark:border-slate-700">
-              {/* SVG Vector Shield Lock & User Badge Graphic */}
-              <svg viewBox="0 0 200 160" className="w-full h-full max-h-36">
-                {/* Leaf Graphic Accents */}
-                <path d="M20 50 C10 30, 40 20, 35 45 Z" fill="#6ee7b7" opacity="0.8" />
-                <path d="M25 70 C10 50, 45 40, 40 65 Z" fill="#10b981" opacity="0.9" />
-                <path d="M175 30 C160 15, 190 10, 185 28 Z" fill="#6ee7b7" opacity="0.8" />
-
-                {/* Big Green Shield Body */}
-                <path d="M100 20 C100 20, 150 15, 150 65 C150 115, 100 145, 100 145 C100 145, 50 115, 50 65 C50 15, 100 20, 100 20 Z" fill="#1c6628" />
-
-                {/* Lock Graphic in Center Shield */}
-                <rect x="85" y="70" width="30" height="32" rx="6" fill="#ffffff" />
-                <path d="M92 70 V60 A8 8 0 0 1 108 60 V70" fill="none" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
-                <circle cx="100" cy="83" r="3.5" fill="#1c6628" />
-
-                {/* Left Checklist Document Card */}
-                <rect x="25" y="65" width="40" height="52" rx="6" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
-                <path d="M32 78 L37 83 L47 73" fill="none" stroke="#10b981" strokeWidth="2.5" strokeLinecap="round" />
-                <path d="M32 92 L37 97 L47 87" fill="none" stroke="#10b981" strokeWidth="2.5" strokeLinecap="round" />
-
-                {/* Right User Badge Circle */}
-                <circle cx="155" cy="95" r="18" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
-                <circle cx="155" cy="90" r="6" fill="#1c6628" />
-                <path d="M143 107 C143 100, 149 97, 155 97 C161 97, 167 100, 167 107" fill="none" stroke="#1c6628" strokeWidth="2.5" strokeLinecap="round" />
-              </svg>
-            </div>
-          }
+          heroImage="/images/banners/legal-trust.webp"
+          heroAlt="Minimalist olive branches, crisp green apple, and spring water glass banner"
         />
 
         {/* 2. MAIN LAYOUT GRID (Left 8 Cols | Right 4 Sticky Cols) */}

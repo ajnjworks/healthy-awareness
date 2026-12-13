@@ -11,6 +11,7 @@ import { HeroBanner } from '../../components/common/HeroBanner';
 import { DidYouKnowCard } from '../../components/foods/DidYouKnowCard';
 import { getFoodUrl } from '../../utils/foodUrl';
 import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
+import { HealthRatingBadge } from '../../components/ui/StarRating';
 
 const SEARCH_SORT_OPTIONS: SortOption[] = [
   { value: 'relevance', label: 'Relevance' },
@@ -32,6 +33,7 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
+  ChevronDown,
   CheckCircle2,
   Users,
   Lightbulb,
@@ -39,6 +41,7 @@ import {
 } from 'lucide-react';
 
 import searchData from '../../data/searchResultsData.json';
+import { SearchAutocomplete } from '../../components/search/SearchAutocomplete';
 
 const ITEMS_PER_PAGE = 12;
 
@@ -108,6 +111,23 @@ function SearchResultsContent() {
   const [showRequestModal, setShowRequestModal] = useState(false);
   const [requestedFoodName, setRequestedFoodName] = useState('');
   const [requestSuccess, setRequestSuccess] = useState(false);
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [filterSectionsOpen, setFilterSectionsOpen] = useState({
+    categories: true,
+    benefits: false,
+    foodTypes: false,
+    dietTypes: false,
+  });
+
+  const toggleFilterSection = (section: keyof typeof filterSectionsOpen) => {
+    setFilterSectionsOpen((prev) => ({ ...prev, [section]: !prev[section] }));
+  };
+
+  const activeFilterCount =
+    (selectedCategory !== 'all' ? 1 : 0) +
+    selectedBenefits.length +
+    selectedFoodTypes.length +
+    selectedDietTypes.length;
 
   useEffect(() => {
     const qParam = searchParams.get('q');
@@ -130,11 +150,6 @@ function SearchResultsContent() {
     } else {
       router.push('/');
     }
-  };
-
-  const handleSearchSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    router.push(`/search?q=${encodeURIComponent(query.trim())}`);
   };
 
   const handleClearQuery = () => {
@@ -391,42 +406,26 @@ function SearchResultsContent() {
             </p>
           }
           extraContent={
-            <form role="search" onSubmit={handleSearchSubmit} className="pt-2">
-              <div className="flex items-center gap-3 bg-white dark:bg-slate-800 p-2.5 pl-4 rounded-2xl border-2 border-emerald-600/70 dark:border-emerald-500/70 shadow-xs max-w-xl">
-                <Search aria-hidden="true" className="w-5 h-5 text-slate-400 shrink-0" />
-                <input
-                  type="search"
-                  aria-label="Search any food"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search any food (e.g. fruits, apple, spinach, salmon)..."
-                  className="w-full bg-transparent text-xs sm:text-sm text-slate-900 dark:text-white font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-md placeholder-slate-400"
-                />
-                {query && (
-                  <button
-                    type="button"
-                    onClick={handleClearQuery}
-                    className="p-1 rounded-full text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer shrink-0"
-                    aria-label="Clear search query"
-                  >
-                    <X className="w-4 h-4" />
-                  </button>
-                )}
-              </div>
-            </form>
+            <SearchAutocomplete
+              value={query}
+              onChange={setQuery}
+              onSubmitQuery={(q) => router.push(`/search?q=${encodeURIComponent(q)}`)}
+              onClear={handleClearQuery}
+              placeholder="Search fruits, vegetables, groceries, meats, etc..."
+              ariaLabel="Search fruits, vegetables, groceries, meats, and more"
+              inputWrapperClassName="pt-2 max-w-xl w-full"
+              formClassName="flex items-center gap-2.5 bg-white dark:bg-slate-800 p-2 pl-4 rounded-2xl border-2 border-emerald-600/70 dark:border-emerald-500/70 shadow-xs"
+              iconClassName="w-5 h-5 text-slate-400 shrink-0"
+              inputClassName="w-full bg-transparent text-xs sm:text-sm text-slate-900 dark:text-white font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-md placeholder-slate-400"
+              showClearButton={true}
+              submitButtonClassName="p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition-colors shrink-0 cursor-pointer"
+              submitIconClassName="w-4 h-4"
+              submitAriaLabel="Submit food search"
+              dropdownAlign="full"
+            />
           }
-          rightContent={
-            <div className="w-full max-w-[360px] aspect-4/3 rounded-[24px] overflow-hidden shadow-md border-2 border-white dark:border-slate-800 bg-white dark:bg-slate-800">
-              <img
-                src={heroGraphic}
-                alt={query ? `Search results for ${query}` : "Healthy food assortment"}
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
-                }}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          }
+          heroImage="/images/banners/search.webp"
+          heroAlt={query ? `Search results for ${query}` : "Healthy food assortment"}
         />
 
         {/* 2. RESULTS HEADER BAR (Found Count | Sort By | View Toggle) */}
@@ -475,150 +474,258 @@ function SearchResultsContent() {
 
         {/* 3. THREE COLUMN MAIN CONTENT CONTAINER */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          {/* LEFT COLUMN: FILTER RESULTS SIDEBAR (3 cols) */}
-          <aside className="lg:col-span-3 bg-white dark:bg-slate-900 rounded-[28px] p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs space-y-6">
-            <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
-              <div className="flex items-center gap-2">
-                <Filter className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
-                <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white uppercase tracking-wider">
-                  Filter Results
-                </h2>
-              </div>
+          {/* LEFT COLUMN: FILTER RESULTS SIDEBAR (3 cols, compact accordion on mobile) */}
+          <aside className="lg:col-span-3 bg-white dark:bg-slate-900 rounded-2xl lg:rounded-[28px] p-4 sm:p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs">
+            <div className="flex items-center justify-between gap-2">
               <button
-                onClick={handleClearAllFilters}
-                className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer"
+                type="button"
+                onClick={() => setMobileFiltersOpen((prev) => !prev)}
+                aria-expanded={mobileFiltersOpen}
+                aria-controls="search-filter-body"
+                className="flex-1 flex items-center justify-between gap-2 text-left cursor-pointer lg:pointer-events-none py-0.5"
               >
-                Clear All
+                <div className="flex items-center gap-2">
+                  <Filter className="w-4 h-4 text-emerald-700 dark:text-emerald-400 shrink-0" />
+                  <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white uppercase tracking-wider">
+                    Filter Results
+                  </h2>
+                  {activeFilterCount > 0 && (
+                    <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-extrabold">
+                      {activeFilterCount}
+                    </span>
+                  )}
+                </div>
+                <ChevronDown
+                  aria-hidden="true"
+                  className={`w-4 h-4 text-slate-500 transition-transform duration-300 lg:hidden ${
+                    mobileFiltersOpen ? 'rotate-180 text-emerald-600' : ''
+                  }`}
+                />
               </button>
+              {activeFilterCount > 0 && (
+                <button
+                  type="button"
+                  onClick={handleClearAllFilters}
+                  className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer shrink-0 pl-2"
+                >
+                  Clear All
+                </button>
+              )}
             </div>
 
-            {/* Categories with custom scrollable box */}
-            <div className="space-y-2">
-              <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                Categories
-              </h3>
-              <div className="space-y-1 text-xs font-semibold max-h-60 overflow-y-auto pr-1">
-                {dynamicCategories.map((cat) => (
-                  <button
-                    key={cat.id}
-                    disabled={cat.count === 0 && cat.id !== 'all'}
-                    onClick={() => setSelectedCategory(cat.id)}
-                    className={`w-full flex items-center justify-between p-2 rounded-xl transition-colors cursor-pointer text-left ${
-                      selectedCategory === cat.id
-                        ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 font-extrabold'
-                        : cat.count === 0
-                        ? 'text-slate-400 dark:text-slate-600 opacity-50 cursor-not-allowed'
-                        : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800'
+            <div
+              id="search-filter-body"
+              className={`${mobileFiltersOpen ? 'block mt-4 pt-4 border-t border-slate-100 dark:border-slate-800' : 'hidden'} lg:block lg:mt-4 lg:pt-4 lg:border-t lg:border-slate-100 lg:dark:border-slate-800 space-y-4`}
+            >
+              {/* Categories Accordion */}
+              <div>
+                <button
+                  type="button"
+                  aria-expanded={filterSectionsOpen.categories}
+                  onClick={() => toggleFilterSection('categories')}
+                  className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
+                >
+                  <span>Categories</span>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className={`w-4 h-4 text-slate-400 transition-transform duration-300 ${
+                      filterSectionsOpen.categories ? 'rotate-180 text-emerald-600' : ''
                     }`}
-                  >
-                    <span className="truncate pr-1">{cat.label}</span>
-                    <span className="text-[10px] text-slate-400 font-bold shrink-0">{cat.count}</span>
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {/* Health Benefit */}
-            <div className="space-y-2 pt-2 border-t border-slate-100 dark:border-slate-800">
-              <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                Health Benefit
-              </h3>
-              <div className="space-y-2 text-xs font-medium">
-                {dynamicBenefits.map((b) => (
-                  <label
-                    key={b.id}
-                    className={`flex items-center justify-between cursor-pointer text-slate-700 dark:text-slate-300 ${
-                      b.count === 0 ? 'opacity-40 cursor-not-allowed' : ''
-                    }`}
-                  >
-                    <div className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        disabled={b.count === 0}
-                        checked={selectedBenefits.includes(b.id)}
-                        onChange={() => toggleBenefitFilter(b.id)}
-                        className="w-3.5 h-3.5 accent-emerald-600 rounded cursor-pointer disabled:cursor-not-allowed"
-                      />
-                      <span>{b.label}</span>
+                  />
+                </button>
+                <div className={`accordion-collapse ${filterSectionsOpen.categories ? 'expanded' : ''}`}>
+                  <div>
+                    <div className="mt-2 space-y-1 text-xs font-semibold max-h-60 overflow-y-auto pr-1">
+                      {dynamicCategories.map((cat) => (
+                        <button
+                          key={cat.id}
+                          disabled={cat.count === 0 && cat.id !== 'all'}
+                          onClick={() => setSelectedCategory(cat.id)}
+                          className={`w-full flex items-center justify-between p-2 rounded-xl transition-colors cursor-pointer text-left ${
+                            selectedCategory === cat.id
+                              ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 font-extrabold'
+                              : cat.count === 0
+                              ? 'text-slate-400 dark:text-slate-600 opacity-50 cursor-not-allowed'
+                              : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800'
+                          }`}
+                        >
+                          <span className="truncate pr-1">{cat.label}</span>
+                          <span className="text-[10px] text-slate-400 font-bold shrink-0">{cat.count}</span>
+                        </button>
+                      ))}
                     </div>
-                    <span className="text-[10px] text-slate-400">{b.count}</span>
-                  </label>
-                ))}
+                  </div>
+                </div>
               </div>
-            </div>
 
-            {/* Food Type */}
-            <div className="space-y-2 pt-2 border-t border-slate-100 dark:border-slate-800">
-              <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                Food Type
-              </h3>
-              <div className="space-y-2 text-xs font-medium">
-                {dynamicFoodTypes.map((ft) => (
-                  <label
-                    key={ft.id}
-                    className={`flex items-center justify-between cursor-pointer text-slate-700 dark:text-slate-300 ${
-                      ft.count === 0 ? 'opacity-40 cursor-not-allowed' : ''
+              {/* Health Benefit Accordion */}
+              <div className="pt-3 border-t border-slate-100 dark:border-slate-800">
+                <button
+                  type="button"
+                  aria-expanded={filterSectionsOpen.benefits}
+                  onClick={() => toggleFilterSection('benefits')}
+                  className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
+                >
+                  <div className="flex items-center gap-1.5">
+                    <span>Health Benefit</span>
+                    {selectedBenefits.length > 0 && (
+                      <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
+                        {selectedBenefits.length}
+                      </span>
+                    )}
+                  </div>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className={`w-4 h-4 text-slate-400 transition-transform duration-300 ${
+                      filterSectionsOpen.benefits ? 'rotate-180 text-emerald-600' : ''
                     }`}
-                  >
-                    <div className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        disabled={ft.count === 0}
-                        checked={selectedFoodTypes.includes(ft.id)}
-                        onChange={() => toggleFoodTypeFilter(ft.id)}
-                        className="w-3.5 h-3.5 accent-emerald-600 rounded cursor-pointer disabled:cursor-not-allowed"
-                      />
-                      <span>{ft.label}</span>
+                  />
+                </button>
+                <div className={`accordion-collapse ${filterSectionsOpen.benefits ? 'expanded' : ''}`}>
+                  <div>
+                    <div className="mt-2.5 space-y-2 text-xs font-medium">
+                      {dynamicBenefits.map((b) => (
+                        <label
+                          key={b.id}
+                          className={`flex items-center justify-between cursor-pointer text-slate-700 dark:text-slate-300 ${
+                            b.count === 0 ? 'opacity-40 cursor-not-allowed' : ''
+                          }`}
+                        >
+                          <div className="flex items-center gap-2">
+                            <input
+                              type="checkbox"
+                              disabled={b.count === 0}
+                              checked={selectedBenefits.includes(b.id)}
+                              onChange={() => toggleBenefitFilter(b.id)}
+                              className="w-3.5 h-3.5 accent-emerald-600 rounded cursor-pointer disabled:cursor-not-allowed"
+                            />
+                            <span>{b.label}</span>
+                          </div>
+                          <span className="text-[10px] text-slate-400">{b.count}</span>
+                        </label>
+                      ))}
                     </div>
-                    <span className="text-[10px] text-slate-400">{ft.count}</span>
-                  </label>
-                ))}
+                  </div>
+                </div>
               </div>
-            </div>
 
-            {/* Diet Type */}
-            <div className="space-y-2 pt-2 border-t border-slate-100 dark:border-slate-800">
-              <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                Diet Type
-              </h3>
-              <div className="space-y-2 text-xs font-medium">
-                {dynamicDietTypes.map((dt) => (
-                  <label
-                    key={dt.id}
-                    className={`flex items-center justify-between cursor-pointer text-slate-700 dark:text-slate-300 ${
-                      dt.count === 0 ? 'opacity-40 cursor-not-allowed' : ''
+              {/* Food Type Accordion */}
+              <div className="pt-3 border-t border-slate-100 dark:border-slate-800">
+                <button
+                  type="button"
+                  aria-expanded={filterSectionsOpen.foodTypes}
+                  onClick={() => toggleFilterSection('foodTypes')}
+                  className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
+                >
+                  <div className="flex items-center gap-1.5">
+                    <span>Food Type</span>
+                    {selectedFoodTypes.length > 0 && (
+                      <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
+                        {selectedFoodTypes.length}
+                      </span>
+                    )}
+                  </div>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className={`w-4 h-4 text-slate-400 transition-transform duration-300 ${
+                      filterSectionsOpen.foodTypes ? 'rotate-180 text-emerald-600' : ''
                     }`}
-                  >
-                    <div className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        disabled={dt.count === 0}
-                        checked={selectedDietTypes.includes(dt.id)}
-                        onChange={() => toggleDietTypeFilter(dt.id)}
-                        className="w-3.5 h-3.5 accent-emerald-600 rounded cursor-pointer disabled:cursor-not-allowed"
-                      />
-                      <span>{dt.label}</span>
+                  />
+                </button>
+                <div className={`accordion-collapse ${filterSectionsOpen.foodTypes ? 'expanded' : ''}`}>
+                  <div>
+                    <div className="mt-2.5 space-y-2 text-xs font-medium">
+                      {dynamicFoodTypes.map((ft) => (
+                        <label
+                          key={ft.id}
+                          className={`flex items-center justify-between cursor-pointer text-slate-700 dark:text-slate-300 ${
+                            ft.count === 0 ? 'opacity-40 cursor-not-allowed' : ''
+                          }`}
+                        >
+                          <div className="flex items-center gap-2">
+                            <input
+                              type="checkbox"
+                              disabled={ft.count === 0}
+                              checked={selectedFoodTypes.includes(ft.id)}
+                              onChange={() => toggleFoodTypeFilter(ft.id)}
+                              className="w-3.5 h-3.5 accent-emerald-600 rounded cursor-pointer disabled:cursor-not-allowed"
+                            />
+                            <span>{ft.label}</span>
+                          </div>
+                          <span className="text-[10px] text-slate-400">{ft.count}</span>
+                        </label>
+                      ))}
                     </div>
-                    <span className="text-[10px] text-slate-400">{dt.count}</span>
-                  </label>
-                ))}
+                  </div>
+                </div>
               </div>
-            </div>
 
-            {/* Request a Food Card */}
-            <div className="bg-[#f0f3eb] dark:bg-slate-800 p-4 rounded-2xl border border-emerald-100 dark:border-slate-700 space-y-2 text-center">
-              <h4 className="text-xs font-black text-slate-900 dark:text-white">
-                Can't find what you're looking for?
-              </h4>
-              <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
-                Let us know and we'll add it!
-              </p>
-              <button
-                onClick={() => setShowRequestModal(true)}
-                className="w-full py-2 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs transition-colors cursor-pointer"
-              >
-                Request a Food
-              </button>
+              {/* Diet Type Accordion */}
+              <div className="pt-3 border-t border-slate-100 dark:border-slate-800">
+                <button
+                  type="button"
+                  aria-expanded={filterSectionsOpen.dietTypes}
+                  onClick={() => toggleFilterSection('dietTypes')}
+                  className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
+                >
+                  <div className="flex items-center gap-1.5">
+                    <span>Diet Type</span>
+                    {selectedDietTypes.length > 0 && (
+                      <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
+                        {selectedDietTypes.length}
+                      </span>
+                    )}
+                  </div>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className={`w-4 h-4 text-slate-400 transition-transform duration-300 ${
+                      filterSectionsOpen.dietTypes ? 'rotate-180 text-emerald-600' : ''
+                    }`}
+                  />
+                </button>
+                <div className={`accordion-collapse ${filterSectionsOpen.dietTypes ? 'expanded' : ''}`}>
+                  <div>
+                    <div className="mt-2.5 space-y-2 text-xs font-medium">
+                      {dynamicDietTypes.map((dt) => (
+                        <label
+                          key={dt.id}
+                          className={`flex items-center justify-between cursor-pointer text-slate-700 dark:text-slate-300 ${
+                            dt.count === 0 ? 'opacity-40 cursor-not-allowed' : ''
+                          }`}
+                        >
+                          <div className="flex items-center gap-2">
+                            <input
+                              type="checkbox"
+                              disabled={dt.count === 0}
+                              checked={selectedDietTypes.includes(dt.id)}
+                              onChange={() => toggleDietTypeFilter(dt.id)}
+                              className="w-3.5 h-3.5 accent-emerald-600 rounded cursor-pointer disabled:cursor-not-allowed"
+                            />
+                            <span>{dt.label}</span>
+                          </div>
+                          <span className="text-[10px] text-slate-400">{dt.count}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Request a Food Card */}
+              <div className="bg-[#f0f3eb] dark:bg-slate-800 p-4 rounded-2xl border border-emerald-100 dark:border-slate-700 space-y-2 text-center">
+                <h4 className="text-xs font-black text-slate-900 dark:text-white">
+                  Can't find what you're looking for?
+                </h4>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+                  Let us know and we'll add it!
+                </p>
+                <button
+                  onClick={() => setShowRequestModal(true)}
+                  className="w-full py-2 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs transition-colors cursor-pointer"
+                >
+                  Request a Food
+                </button>
+              </div>
             </div>
           </aside>
 
@@ -652,42 +759,57 @@ function SearchResultsContent() {
                   const numScore = Number(item.score) || 8.5;
                   const isDanger = numScore < 6;
                   const isModerate = numScore >= 6 && numScore < 8;
+                  const targetUrl = getFoodUrl(item.id, item.category);
+                  const handleNavigate = () => router.push(targetUrl);
                   return (
                   <div
                     key={`${item.categoryId}-${item.id}`}
-                    className={`bg-white dark:bg-slate-900 rounded-3xl p-3.5 border shadow-2xs hover:shadow-md transition-all duration-200 ${
+                    role="button"
+                    tabIndex={0}
+                    aria-label={`View nutrition details for ${item.name}`}
+                    onClick={handleNavigate}
+                    onKeyDown={(e) => {
+                      if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+                        e.preventDefault();
+                        handleNavigate();
+                      }
+                    }}
+                    className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3.5 border shadow-2xs hover:shadow-lg hover:-translate-y-0.5 hover:z-30 focus-within:z-30 transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
                       isDanger
-                        ? 'border-rose-300 dark:border-rose-800/80'
-                        : 'border-slate-200/80 dark:border-slate-800'
+                        ? 'border-rose-300 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
+                        : 'border-slate-200/80 dark:border-slate-800 hover:border-emerald-300/80 dark:hover:border-emerald-700/70'
                     } ${
                       viewMode === 'list'
                         ? 'flex flex-col sm:flex-row sm:items-center justify-between gap-4'
                         : 'flex flex-col justify-between'
-                    } w-full max-w-full overflow-hidden`}
+                    } w-full max-w-full`}
                   >
                     <div className={`space-y-3 w-full ${viewMode === 'list' ? 'flex flex-col sm:flex-row sm:items-center gap-4 space-y-0 flex-1' : ''}`}>
                       {/* Image Box with Score Badge */}
-                      <div className={`relative ${viewMode === 'list' ? 'w-full sm:w-36 aspect-square shrink-0' : 'aspect-square w-full'} rounded-2xl overflow-hidden bg-slate-50 dark:bg-slate-800 p-2.5 flex items-center justify-center`}>
-                        <img
-                          src={item.image}
-                          alt={item.name}
-                          onError={(e) => {
-                            (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
-                          }}
-                          className="w-full h-full object-contain"
-                        />
-                        {/* Score Badge */}
-                        <div
-                          className={`absolute top-2.5 right-2.5 px-2 py-0.5 rounded-lg text-white text-[11px] font-black shadow-xs ${
+                      <div className={`relative ${viewMode === 'list' ? 'w-full sm:w-36 aspect-square shrink-0' : 'aspect-square w-full'} rounded-2xl bg-slate-50 dark:bg-slate-800 p-2.5 flex items-center justify-center`}>
+                        <div className="w-full h-full rounded-xl overflow-hidden flex items-center justify-center">
+                          <img
+                            src={item.image}
+                            alt={item.name}
+                            onError={(e) => {
+                              (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
+                            }}
+                            className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                        {/* Score Badge with Hover Legend */}
+                        <HealthRatingBadge
+                          score={numScore}
+                          tooltipAlign="right"
+                          wrapperClassName="absolute top-2.5 right-2.5 z-30"
+                          pillClassName={`px-2 py-0.5 rounded-lg text-white text-[11px] font-black ${
                             isDanger
                               ? 'bg-rose-600'
                               : isModerate
                               ? 'bg-amber-600'
                               : 'bg-emerald-700'
                           }`}
-                        >
-                          {item.score}
-                        </div>
+                        />
 
                         {/* Category Badge */}
                         <div className="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded-md bg-white/90 dark:bg-slate-900/90 text-slate-800 dark:text-slate-200 text-[9px] font-black uppercase tracking-wider">
@@ -697,7 +819,7 @@ function SearchResultsContent() {
 
                       {/* Content */}
                       <div className="space-y-1 flex-1 min-w-0">
-                        <h3 className="text-sm font-black text-slate-900 dark:text-white tracking-tight line-clamp-1">
+                        <h3 className="text-sm font-black text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors tracking-tight line-clamp-1">
                           {item.name}
                         </h3>
                         <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium line-clamp-2">
@@ -724,8 +846,12 @@ function SearchResultsContent() {
                     {/* Action Button */}
                     <div className={`${viewMode === 'list' ? 'sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0 sm:mt-0' : 'pt-3 border-t mt-3'} border-slate-100 dark:border-slate-800 shrink-0`}>
                       <button
-                        onClick={() => router.push(getFoodUrl(item.id, item.category))}
-                        className={`text-[11px] font-extrabold hover:underline flex items-center gap-1 cursor-pointer ${
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleNavigate();
+                        }}
+                        className={`text-[11px] font-extrabold group-hover:underline hover:underline flex items-center gap-1 cursor-pointer ${
                           isDanger
                             ? 'text-rose-700 dark:text-rose-400'
                             : 'text-emerald-700 dark:text-emerald-400'

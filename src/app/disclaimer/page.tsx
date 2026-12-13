@@ -119,59 +119,8 @@ export default function DisclaimerPage() {
         <HeroBanner
           title="Disclaimer"
           subtitle="The information provided on Healthy Awareness is for general informational and educational purposes only."
-          rightContent={
-            <div className="w-full max-w-[360px] aspect-4/3 rounded-[24px] bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-4 relative overflow-hidden shadow-xs border border-emerald-100 dark:border-slate-700">
-              {/* Healthy Salad Bowl & Botanical SVG */}
-              <svg viewBox="0 0 240 180" className="w-full h-full max-h-40">
-                <defs>
-                  <linearGradient id="bowlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#fef3c7" />
-                    <stop offset="100%" stopColor="#d97706" />
-                  </linearGradient>
-                  <radialGradient id="oilGrad" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stopColor="#fef08a" />
-                    <stop offset="100%" stopColor="#ca8a04" />
-                  </radialGradient>
-                </defs>
-
-                {/* Leaf Accents */}
-                <circle cx="210" cy="30" r="14" fill="#86efac" opacity="0.4" />
-                <path d="M200 20 C190 5, 220 5, 215 25 Z" fill="#10b981" />
-                <path d="M30 40 C15 25, 45 20, 40 42 Z" fill="#34d399" />
-                <circle cx="25" cy="45" r="4" fill="#059669" />
-
-                {/* Salad Bowl Base */}
-                <ellipse cx="120" cy="115" rx="75" ry="45" fill="#f59e0b" opacity="0.2" />
-                <path d="M45 95 C45 145, 195 145, 195 95 Z" fill="url(#bowlGrad)" stroke="#b45309" strokeWidth="2" />
-                <ellipse cx="120" cy="95" rx="75" ry="25" fill="#ecfdf5" stroke="#059669" strokeWidth="2" />
-
-                {/* Salad Ingredients (Avocado, Broccoli, Chickpeas, Seeds) */}
-                <circle cx="85" cy="92" r="14" fill="#15803d" />
-                <circle cx="85" cy="92" r="8" fill="#fef08a" />
-                <circle cx="85" cy="92" r="4" fill="#78350f" />
-
-                {/* Broccoli Florets */}
-                <circle cx="115" cy="85" r="12" fill="#166534" />
-                <circle cx="124" cy="82" r="9" fill="#22c55e" />
-                <circle cx="106" cy="88" r="8" fill="#15803d" />
-
-                {/* Chickpeas */}
-                <circle cx="145" cy="95" r="5" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-                <circle cx="155" cy="90" r="4.5" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-                <circle cx="150" cy="102" r="5" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-                <circle cx="138" cy="100" r="4" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-
-                {/* Cherry Tomatoes */}
-                <circle cx="98" cy="104" r="7" fill="#ef4444" />
-                <circle cx="125" cy="106" r="6" fill="#dc2626" />
-
-                {/* Olive Oil Glass Bottle (Right side) */}
-                <rect x="185" y="65" width="22" height="40" rx="6" fill="url(#oilGrad)" stroke="#a16207" strokeWidth="1.5" />
-                <rect x="192" y="52" width="8" height="14" rx="2" fill="#eab308" />
-                <rect x="190" y="47" width="12" height="6" rx="2" fill="#78350f" />
-              </svg>
-            </div>
-          }
+          heroImage="/images/banners/disclaimer.webp"
+          heroAlt="Fresh rosemary sprigs, eucalyptus leaves, and ceramic bowl of berries and citrus slices banner"
         />
 
         {/* 2. INTRO INFO ALERT BANNER */}

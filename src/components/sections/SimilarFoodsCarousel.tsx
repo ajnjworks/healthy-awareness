@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useRef } from 'react';
-import { ChevronLeft, ChevronRight, Star } from 'lucide-react';
+import React from 'react';
+import { Star } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { getFoodUrl } from '../../utils/foodUrl';
 
@@ -21,81 +21,54 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
     {
       id: 'banana',
       name: 'Banana',
-      rating: 4.8,
+      rating: 9.0,
       image: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=300&q=80',
     },
     {
-      id: 'blueberries',
-      name: 'Blueberries',
-      rating: 4.9,
+      id: 'blueberry',
+      name: 'Blueberry',
+      rating: 8.7,
       image: 'https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&w=300&q=80',
     },
     {
       id: 'orange',
       name: 'Orange',
-      rating: 4.7,
+      rating: 9.1,
       image: 'https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=300&q=80',
     },
     {
       id: 'mango',
       name: 'Mango',
-      rating: 4.9,
+      rating: 8.9,
       image: 'https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=300&q=80',
     },
     {
       id: 'pomegranate',
       name: 'Pomegranate',
-      rating: 4.8,
+      rating: 9.0,
       image: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=300&q=80',
     },
     {
       id: 'strawberry',
       name: 'Strawberry',
-      rating: 4.7,
+      rating: 9.1,
       image: 'https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=300&q=80',
     },
   ],
 }) => {
   const router = useRouter();
-  const scrollRef = useRef<HTMLDivElement>(null);
 
-  const scrollLeft = () => {
-    if (scrollRef.current) {
-      scrollRef.current.scrollBy({ left: -260, behavior: 'smooth' });
-    }
-  };
-
-  const scrollRight = () => {
-    if (scrollRef.current) {
-      scrollRef.current.scrollBy({ left: 260, behavior: 'smooth' });
-    }
-  };
+  if (!similarFoods || similarFoods.length === 0) {
+    return null;
+  }
 
   return (
     <section id="similar-foods" className="space-y-4">
-      {/* Header with Arrow Navigation */}
+      {/* Header */}
       <div className="flex items-center justify-between">
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
           Similar Foods You May Like
         </h3>
-
-        <div className="flex items-center gap-2">
-          <button
-            onClick={scrollLeft}
-            aria-label="Previous similar foods"
-            className="w-8 h-8 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 transition-colors shadow-xs cursor-pointer"
-          >
-            <ChevronLeft className="w-4 h-4" />
-          </button>
-
-          <button
-            onClick={scrollRight}
-            aria-label="Next similar foods"
-            className="w-8 h-8 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 transition-colors shadow-xs cursor-pointer"
-          >
-            <ChevronRight className="w-4 h-4" />
-          </button>
-        </div>
       </div>
 
       {/* 6-Column Grid Layout matching 12-column full page width */}
