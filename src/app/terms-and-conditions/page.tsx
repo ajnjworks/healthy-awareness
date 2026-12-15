@@ -128,8 +128,8 @@ export default function TermsAndConditionsPage() {
               </div>
             </div>
           }
-          heroImage="/images/banners/legal-trust.webp"
-          heroAlt="Minimalist olive branches, crisp green apple, and spring water glass banner"
+          heroImage="/images/banners/terms-and-conditions.webp"
+          heroAlt="Minimalist linen clipboard, brass pen, wooden balance scale, sage sprigs, almonds, and green tea banner"
         />
 
         {/* 2. MAIN LAYOUT GRID (Left 8 Cols | Right 4 Sticky Cols) */}

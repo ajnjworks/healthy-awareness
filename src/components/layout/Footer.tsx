@@ -2,8 +2,9 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Heart, Leaf, Send, Check } from 'lucide-react';
+import { Send, Check } from 'lucide-react';
 import i18n from '../../data/i18n/en.json';
+import { BrandLogoMark } from '../common/BrandLogoMark';
 
 export const Footer: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -25,16 +26,13 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Brand Column */}
           <div className="md:col-span-4 space-y-4">
-            <div className="flex items-center gap-2.5">
-              <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center text-white shadow-md">
-                <Leaf className="w-5 h-5 absolute -top-1 -right-1 text-amber-300 fill-amber-300" />
-                <Heart className="w-5 h-5 fill-white text-white" />
-              </div>
-              <div className="flex flex-col">
+            <div className="flex items-center gap-2">
+              <BrandLogoMark className="w-[58px] h-[58px]" />
+              <div className="flex flex-col justify-center pt-0.5">
                 <span className="text-xl font-bold tracking-tight text-white leading-none">
                   Healthy
                 </span>
-                <span className="text-xs font-semibold text-emerald-400 tracking-wider">
+                <span className="text-xs font-semibold text-emerald-400 tracking-wider leading-tight mt-0.5">
                   Awareness
                 </span>
               </div>

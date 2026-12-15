@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { Breadcrumb } from '../components/common/Breadcrumb';
+import { HeroBanner } from '../components/common/HeroBanner';
 import {
   Home,
   LayoutGrid,
@@ -146,28 +147,30 @@ export default function NotFoundPage() {
       {/* Main Content Layout Container */}
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-12">
         {/* 1. HERO 404 SECTION */}
-        <section className="bg-white dark:bg-slate-900 rounded-[32px] p-6 sm:p-10 lg:p-12 border border-slate-200/70 dark:border-slate-800 shadow-xs relative overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            {/* Left Content */}
-            <div className="lg:col-span-6 space-y-5">
-              {/* Big 404 Text */}
-              <div className="text-6xl sm:text-7xl lg:text-8xl font-black tracking-tight text-emerald-600 dark:text-emerald-500 leading-none">
-                404
-              </div>
-
-              {/* Title & Subtitle */}
-              <div className="space-y-2">
-                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-                  Oops! Page not found
-                </h1>
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed max-w-md">
-                  The page you're looking for doesn't exist or has been moved.
-                </p>
-                <div className="w-16 h-1 bg-emerald-500 rounded-full" />
-              </div>
-
+        <HeroBanner
+          className="lg:min-h-[380px] xl:min-h-[400px]"
+          leftSpanCols="lg:col-span-6"
+          rightSpanCols="lg:col-span-6"
+          badge={
+            <div className="text-6xl sm:text-7xl lg:text-8xl font-black tracking-tight text-emerald-600 dark:text-emerald-500 leading-none">
+              404
+            </div>
+          }
+          title={
+            <div className="space-y-2">
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
+                Oops! Page not found
+              </h1>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed max-w-md">
+                The page you're looking for doesn't exist or has been moved.
+              </p>
+              <div className="w-16 h-1 bg-emerald-500 rounded-full" />
+            </div>
+          }
+          extraContent={
+            <div className="space-y-3 pt-1">
               {/* Action Buttons */}
-              <div className="flex flex-wrap items-center gap-3 pt-2">
+              <div className="flex flex-wrap items-center gap-3">
                 <button
                   onClick={() => router.push('/')}
                   className="px-6 py-3 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs sm:text-sm shadow-md transition-all duration-200 inline-flex items-center gap-2 cursor-pointer hover:scale-105"
@@ -186,7 +189,7 @@ export default function NotFoundPage() {
               </div>
 
               {/* Secondary Need Help link */}
-              <div className="pt-2">
+              <div>
                 <a
                   href="/contact-us"
                   className="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline inline-flex items-center gap-1.5 cursor-pointer"
@@ -196,63 +199,10 @@ export default function NotFoundPage() {
                 </a>
               </div>
             </div>
-
-            {/* Right Confused Avocado & Wooden Sign Graphic */}
-            <div className="lg:col-span-6 relative flex justify-center">
-              <div className="w-full max-w-[420px] aspect-4/3 rounded-[32px] bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-6 relative overflow-hidden shadow-xs border border-emerald-100 dark:border-slate-700">
-                {/* Avocado & Wooden Sign SVG */}
-                <svg viewBox="0 0 300 220" className="w-full h-full max-h-56">
-                  {/* Floating Question Mark */}
-                  <text x="250" y="45" fontSize="28" fontWeight="900" fill="#15803d" opacity="0.8">
-                    ?
-                  </text>
-
-                  {/* Leaf Graphic Backgrounds */}
-                  <path d="M20 50 C10 20, 50 10, 45 40 Z" fill="#6ee7b7" opacity="0.6" />
-                  <path d="M260 140 C280 120, 290 160, 275 165 Z" fill="#34d399" opacity="0.7" />
-
-                  {/* Wooden Sign Board */}
-                  <rect x="130" y="80" width="20" height="110" fill="#854d0e" rx="4" />
-                  <polygon points="120,35 240,35 230,85 120,85" fill="#ca8a04" stroke="#78350f" strokeWidth="2" />
-                  <polygon points="240,35 255,60 230,85" fill="#a16207" stroke="#78350f" strokeWidth="2" />
-
-                  {/* Sign text */}
-                  <text x="175" y="54" textAnchor="middle" fontSize="10" fontWeight="900" fill="#ffffff">
-                    This way to
-                  </text>
-                  <text x="175" y="66" textAnchor="middle" fontSize="10" fontWeight="900" fill="#ffffff">
-                    healthy living!
-                  </text>
-                  <path d="M170 74 L185 74 M180 70 L186 74 L180 78" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" />
-
-                  {/* Grass Base */}
-                  <ellipse cx="150" cy="180" rx="120" ry="20" fill="#bbf7d0" opacity="0.8" />
-                  <ellipse cx="200" cy="175" rx="70" ry="15" fill="#4ade80" opacity="0.4" />
-
-                  {/* Confused Avocado Character */}
-                  <g transform="translate(180, 50)">
-                    {/* Outer green skin */}
-                    <path d="M50 20 C25 20, 15 50, 10 80 C5 115, 30 135, 50 135 C70 135, 95 115, 90 80 C85 50, 75 20, 50 20 Z" fill="#15803d" stroke="#14532d" strokeWidth="3" />
-                    {/* Inner light green flesh */}
-                    <path d="M50 26 C30 26, 22 52, 17 78 C12 108, 33 127, 50 127 C67 127, 88 108, 83 78 C78 52, 70 26, 50 26 Z" fill="#bbf7d0" />
-                    {/* Seed Nut */}
-                    <circle cx="50" cy="92" r="20" fill="#78350f" stroke="#451a03" strokeWidth="2" />
-                    <circle cx="44" cy="86" r="5" fill="#a16207" />
-
-                    {/* Eyes (Sad / Confused) */}
-                    <circle cx="38" cy="60" r="3" fill="#0f172a" />
-                    <circle cx="62" cy="60" r="3" fill="#0f172a" />
-                    {/* Eyebrows */}
-                    <path d="M33 53 L43 57" stroke="#0f172a" strokeWidth="2" strokeLinecap="round" />
-                    <path d="M67 53 L57 57" stroke="#0f172a" strokeWidth="2" strokeLinecap="round" />
-                    {/* Mouth (Frown) */}
-                    <path d="M43 72 C47 67, 53 67, 57 72" fill="none" stroke="#0f172a" strokeWidth="2" strokeLinecap="round" />
-                  </g>
-                </svg>
-              </div>
-            </div>
-          </div>
-        </section>
+          }
+          heroImage="/images/banners/404.webp"
+          heroAlt="Puzzled avocado character beside a wooden signpost reading This way to healthy living"
+        />
 
         {/* 2. YOU MIGHT BE LOOKING FOR SECTION */}
         <section className="space-y-6">

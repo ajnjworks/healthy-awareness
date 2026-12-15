@@ -56,7 +56,15 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/vegetables.webp',
     };
   }
-  if (t.includes('spinach') || t.includes('green') || t.includes('keerai')) {
+  if (t.includes('sprout') || t.includes('microgreen')) {
+    return {
+      icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
+      iconBg: 'bg-emerald-600 shadow-emerald-600/20',
+      badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
+      heroImage: '/images/banners/sprouts.webp',
+    };
+  }
+  if (t.includes('spinach') || /\bgreens?\b/.test(t) || t.includes('keerai')) {
     return {
       icon: <Leaf className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-emerald-600 shadow-emerald-600/20',
@@ -80,14 +88,6 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/grains-cereals.webp',
     };
   }
-  if (t.includes('sprout')) {
-    return {
-      icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
-      iconBg: 'bg-emerald-600 shadow-emerald-600/20',
-      badgeBg: 'bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300',
-      heroImage: '/images/banners/sprouts.webp',
-    };
-  }
   if (t.includes('pulse') || t.includes('dal') || t.includes('legume')) {
     return {
       icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
@@ -104,7 +104,7 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/dairy.webp',
     };
   }
-  if (t.includes('egg')) {
+  if (/\beggs?\b/.test(t)) {
     return {
       icon: <Egg className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-amber-500 shadow-amber-500/20',
@@ -112,7 +112,7 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/eggs.webp',
     };
   }
-  if (t.includes('nut') || t.includes('dry fruit')) {
+  if (/\bnuts?\b/.test(t) || t.includes('dry fruit')) {
     return {
       icon: <Nut className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-amber-700 shadow-amber-700/20',
@@ -120,7 +120,7 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/nuts-seeds.webp',
     };
   }
-  if (t.includes('seed')) {
+  if (/\bseeds?\b/.test(t)) {
     return {
       icon: <Sprout className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-teal-600 shadow-teal-600/20',
@@ -128,7 +128,7 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/seeds.webp',
     };
   }
-  if (t.includes('oil')) {
+  if (/\boils?\b/.test(t)) {
     return {
       icon: <Droplets className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-yellow-600 shadow-yellow-600/20',
@@ -160,7 +160,7 @@ function getCategoryVisuals(title: string) {
       heroImage: '/images/banners/sweeteners.webp',
     };
   }
-  if (t.includes('grocery') || t.includes('pantry')) {
+  if (t.includes('grocer') || t.includes('pantry')) {
     return {
       icon: <ShoppingBag className="w-6 h-6 sm:w-8 sm:h-8" />,
       iconBg: 'bg-emerald-600 shadow-emerald-600/20',

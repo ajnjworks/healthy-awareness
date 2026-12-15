@@ -5,6 +5,7 @@ export const metadata: Metadata = createPageMetadata({
   title: 'Compare Foods Side-by-Side — Macros, Vitamins & Health Score',
   description: 'Compare any two foods side by side by calories, protein, fiber, vitamins, minerals, glycemic profile, and overall health score.',
   path: '/compare-foods',
+  image: '/images/banners/compare-foods.webp',
   keywords: ['compare foods', 'food comparison tool', 'nutrition comparison'],
   noIndex: false,
 });

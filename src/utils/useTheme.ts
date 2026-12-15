@@ -18,21 +18,19 @@ export function useTheme() {
   }, []);
 
   const toggleDarkMode = useCallback(() => {
-    setDarkMode((prev) => {
-      const next = !prev;
-      if (next) {
-        document.documentElement.classList.add('dark');
-        try {
-          localStorage.setItem('theme', 'dark');
-        } catch (_) {}
-      } else {
-        document.documentElement.classList.remove('dark');
-        try {
-          localStorage.setItem('theme', 'light');
-        } catch (_) {}
-      }
-      return next;
-    });
+    const next = !document.documentElement.classList.contains('dark');
+    if (next) {
+      document.documentElement.classList.add('dark');
+      try {
+        localStorage.setItem('theme', 'dark');
+      } catch (_) {}
+    } else {
+      document.documentElement.classList.remove('dark');
+      try {
+        localStorage.setItem('theme', 'light');
+      } catch (_) {}
+    }
+    setDarkMode(next);
   }, []);
 
   return { darkMode, toggleDarkMode, mounted };

@@ -84,11 +84,6 @@ export default function AboutUsPage() {
         <HeroBanner
           leftSpanCols="lg:col-span-6"
           rightSpanCols="lg:col-span-6"
-          badge={
-            <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-widest bg-emerald-50 dark:bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-200 dark:border-emerald-800/80">
-              {aboutData.hero.tag}
-            </span>
-          }
           title={
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-[1.15]">
               {aboutData.hero.title}{' '}
@@ -138,7 +133,7 @@ export default function AboutUsPage() {
             </div>
           }
           heroImage="/images/banners/about-us.webp"
-          heroAlt="Fresh market harvest basket representing wholesome nutrition"
+          heroAlt="Happy family sharing fresh salads, berries, avocado, and oranges around a sunlit dining table"
         />
 
         {/* 2. OUR PURPOSE SECTION */}

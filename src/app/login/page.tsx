@@ -5,9 +5,8 @@ import { useTheme } from '@/utils/useTheme';
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { BrandLogoMark } from '@/components/common/BrandLogoMark';
 import {
-  Heart,
-  Leaf,
   Mail,
   Lock,
   Eye,
@@ -64,16 +63,13 @@ export default function LoginPage() {
     <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col justify-between font-sans transition-colors duration-300 relative overflow-hidden">
       {/* Top Navbar Header Row with Logo & Dark Mode */}
       <header className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between z-20">
-        <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform duration-300">
-            <Leaf className="w-5 h-5 absolute -top-1 -right-1 text-amber-300 fill-amber-300" />
-            <Heart className="w-5 h-5 fill-white text-white" />
-          </div>
-          <div className="flex flex-col">
+        <Link href="/" className="flex items-center gap-2">
+          <BrandLogoMark className="w-[58px] h-[58px]" />
+          <div className="flex flex-col justify-center pt-0.5">
             <span className="text-xl font-black tracking-tight text-slate-900 dark:text-white leading-none">
               Healthy
             </span>
-            <span className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 tracking-wider">
+            <span className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 tracking-wider leading-tight mt-0.5">
               Awareness
             </span>
           </div>

@@ -27,7 +27,6 @@ import {
   ArrowRight,
   ArrowLeftRight,
   Star,
-  Check,
   Crown,
 } from 'lucide-react';
 
@@ -39,6 +38,7 @@ import {
   ComparedFoodData,
 } from '../../utils/foodComparisonHelper';
 import { FoodSelectModal } from '../../components/modals/FoodSelectModal';
+import { ShareComparisonModal } from '../../components/modals/ShareComparisonModal';
 
 function CompareFoodsContent() {
   const router = useRouter();
@@ -57,7 +57,7 @@ function CompareFoodsContent() {
   const [portionB, setPortionB] = useState<'100g' | 'serving'>('100g');
 
   const [modalTarget, setModalTarget] = useState<'A' | 'B' | null>(null);
-  const [shared, setShared] = useState(false);
+  const [isShareOpen, setIsShareOpen] = useState(false);
   const [activeNav, setActiveNav] = useState('Compare');
 
   // Load all unique foods from productDetailsData.json
@@ -99,11 +99,7 @@ function CompareFoodsContent() {
   };
 
   const handleShare = () => {
-    if (typeof window !== 'undefined') {
-      navigator.clipboard.writeText(window.location.href);
-      setShared(true);
-      setTimeout(() => setShared(false), 2000);
-    }
+    setIsShareOpen(true);
   };
 
   const handleNavClick = (navItem: string) => {
@@ -302,7 +298,7 @@ function CompareFoodsContent() {
           }
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
           heroImage="/images/banners/compare-foods.webp"
-          heroAlt="Compare Foods Side by Side Bowls"
+          heroAlt="Compare Foods Weighing Scale With Two Whole Food Bowls"
         />
 
         {/* POPULAR COMPARISON CHIPS PRESETS */}
@@ -533,20 +529,12 @@ function CompareFoodsContent() {
 
             <div className="pt-2">
               <button
+                type="button"
                 onClick={handleShare}
-                className="w-full py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                className="w-full py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-emerald-50 hover:border-emerald-200 hover:text-emerald-700 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 transition-colors cursor-pointer"
               >
-                {shared ? (
-                  <>
-                    <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Link Copied to Clipboard!</span>
-                  </>
-                ) : (
-                  <>
-                    <Share2 className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Share Comparison URL</span>
-                  </>
-                )}
+                <Share2 className="w-3.5 h-3.5 text-emerald-600" />
+                <span>Share Comparison</span>
               </button>
             </div>
           </div>
@@ -863,6 +851,15 @@ function CompareFoodsContent() {
           }
           setModalTarget(null);
         }}
+      />
+
+      {/* Rich Comparison Share Modal */}
+      <ShareComparisonModal
+        isOpen={isShareOpen}
+        onClose={() => setIsShareOpen(false)}
+        foodA={foodA}
+        foodB={foodB}
+        summaryText={recommendationSynthesis}
       />
     </div>
   );

@@ -35,6 +35,7 @@ import Link from 'next/link';
 import i18n from '../../data/i18n/en.json';
 import siteStats from '../../data/siteStats.json';
 import { SearchAutocomplete } from '../search/SearchAutocomplete';
+import { BrandLogoMark } from '../common/BrandLogoMark';
 
 interface NavbarProps {
   darkMode: boolean;
@@ -124,7 +125,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navLinks = [
     { id: 'Home', label: i18n.nav.home, path: '/' },
     { id: 'Foods', label: i18n.nav.foods, path: '/healthy-foods', hasSubmenu: true, submenuType: 'foods' },
-    { id: 'Explore', label: i18n.nav.discover, path: '/seasonal-foods', hasSubmenu: true, submenuType: 'explore' },
+    { id: 'Explore', label: i18n.nav.discover, hasSubmenu: true, submenuType: 'explore' },
     { id: 'Healthy Tips', label: i18n.nav.healthyTips, path: '/healthy-tips' },
     { id: 'About Us', label: i18n.nav.aboutUs, path: '/about-us' },
     { id: 'Contact Us', label: i18n.nav.contactUs, path: '/contact-us' },
@@ -331,23 +332,20 @@ export const Navbar: React.FC<NavbarProps> = ({
       )}
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-14 md:h-16 lg:h-20">
+        <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link
             href="/"
             onClick={() => onNavClick('Home')}
             aria-label="Healthy Awareness — Go to homepage"
-            className="flex items-center gap-2.5 cursor-pointer group select-none shrink-0 rounded-xl"
+            className="flex items-center gap-2 cursor-pointer select-none shrink-0 rounded-xl"
           >
-            <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform" aria-hidden="true">
-              <Leaf className="w-5 h-5 absolute -top-1 -right-1 text-amber-300 fill-amber-300" />
-              <Heart className="w-5 h-5 fill-white text-white" />
-            </div>
-            <div className="flex flex-col">
+            <BrandLogoMark className="w-[58px] h-[58px]" />
+            <div className="flex flex-col justify-center pt-0.5">
               <span className="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white leading-none">
                 Healthy
               </span>
-              <span className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 tracking-wider">
+              <span className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 tracking-wider leading-tight mt-0.5">
                 Awareness
               </span>
             </div>
@@ -380,26 +378,45 @@ export const Navbar: React.FC<NavbarProps> = ({
                     onMouseEnter={() => handleMouseEnter(submenuType)}
                     onMouseLeave={() => handleMouseLeave(submenuType)}
                   >
-                    <Link
-                      href={link.path || (isFoods ? '/healthy-foods' : '/seasonal-foods')}
-                      aria-haspopup="true"
-                      aria-expanded={isOpen}
-                      aria-current={isActive ? 'page' : undefined}
-                      onClick={() => {
-                        onNavClick(link.id);
-                        setIsOpen(false);
-                      }}
-                      className={`relative flex items-center gap-1 px-3.5 py-2 text-sm font-semibold transition-colors rounded-lg cursor-pointer ${isActive
-                        ? 'text-emerald-600 dark:text-emerald-400'
-                        : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60'
-                        }`}
-                    >
-                      <span>{link.label}</span>
-                      <ChevronDown className={`w-3.5 h-3.5 opacity-70 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-                      {isActive && (
-                        <span className="absolute bottom-0 left-3.5 right-3.5 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
-                      )}
-                    </Link>
+                    {link.path ? (
+                      <Link
+                        href={link.path}
+                        aria-haspopup="true"
+                        aria-expanded={isOpen}
+                        aria-current={isActive ? 'page' : undefined}
+                        onClick={() => {
+                          onNavClick(link.id);
+                          setIsOpen(false);
+                        }}
+                        className={`relative flex items-center gap-1 px-3.5 py-2 text-sm font-semibold transition-colors rounded-lg cursor-pointer ${isActive
+                          ? 'text-emerald-600 dark:text-emerald-400'
+                          : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60'
+                          }`}
+                      >
+                        <span>{link.label}</span>
+                        <ChevronDown className={`w-3.5 h-3.5 opacity-70 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                        {isActive && (
+                          <span className="absolute bottom-0 left-3.5 right-3.5 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
+                        )}
+                      </Link>
+                    ) : (
+                      <button
+                        type="button"
+                        aria-haspopup="true"
+                        aria-expanded={isOpen}
+                        onClick={() => setIsOpen(!isOpen)}
+                        className={`relative flex items-center gap-1 px-3.5 py-2 text-sm font-semibold transition-colors rounded-lg cursor-pointer ${isActive
+                          ? 'text-emerald-600 dark:text-emerald-400'
+                          : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60'
+                          }`}
+                      >
+                        <span>{link.label}</span>
+                        <ChevronDown className={`w-3.5 h-3.5 opacity-70 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                        {isActive && (
+                          <span className="absolute bottom-0 left-3.5 right-3.5 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
+                        )}
+                      </button>
+                    )}
 
                     {/* Submenu Dropdown: Fat Mega-Menu for Foods (Zero Scrollbar), Compact for Explore */}
                     {isOpen && (
@@ -566,15 +583,14 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             {/* Dark/Light mode toggle */}
             <button
+              type="button"
               onClick={onToggleDarkMode}
               aria-label="Toggle theme"
+              aria-pressed={darkMode}
               className="p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
             >
-              {darkMode ? (
-                <Sun className="w-4 h-4 text-amber-400 fill-amber-400/20" />
-              ) : (
-                <Moon className="w-4 h-4 text-slate-700 dark:text-slate-300" />
-              )}
+              <Sun aria-hidden="true" className="w-4 h-4 text-amber-400 fill-amber-400/20 hidden dark:block" />
+              <Moon aria-hidden="true" className="w-4 h-4 text-slate-700 dark:text-slate-300 block dark:hidden" />
             </button>
           </div>
 
@@ -586,11 +602,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Mobile & Tablet menu (hamburger + dark mode button - always visible on < 1024px including landscape phones) */}
           <div className="flex lg:hidden items-center gap-2 shrink-0">
             <button
+              type="button"
               onClick={onToggleDarkMode}
               aria-label="Toggle theme"
+              aria-pressed={darkMode}
               className="p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
             >
-              {darkMode ? <Sun className="w-5 h-5 text-amber-400" /> : <Moon className="w-5 h-5 text-slate-700 dark:text-slate-300" />}
+              <Sun aria-hidden="true" className="w-5 h-5 text-amber-400 hidden dark:block" />
+              <Moon aria-hidden="true" className="w-5 h-5 text-slate-700 dark:text-slate-300 block dark:hidden" />
             </button>
             <button
               type="button"
@@ -624,21 +643,30 @@ export const Navbar: React.FC<NavbarProps> = ({
               const isOpen = isFoods ? mobileFoodsOpen : mobileExploreOpen;
               const setIsOpen = isFoods ? setMobileFoodsOpen : setMobileExploreOpen;
               const items = isFoods ? categorySubmenu : exploreSubmenu;
-              const linkTarget = link.path || (isFoods ? '/healthy-foods' : '/seasonal-foods');
 
               return (
                 <div key={link.id} className="space-y-1">
                   <div className="flex items-center justify-between w-full px-4 py-1.5 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800/60">
-                    <Link
-                      href={linkTarget}
-                      onClick={() => {
-                        onNavClick(link.id);
-                        setMobileMenuOpen(false);
-                      }}
-                      className="flex-1 font-semibold text-sm text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 py-1"
-                    >
-                      {link.label}
-                    </Link>
+                    {link.path ? (
+                      <Link
+                        href={link.path}
+                        onClick={() => {
+                          onNavClick(link.id);
+                          setMobileMenuOpen(false);
+                        }}
+                        className="flex-1 font-semibold text-sm text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 py-1"
+                      >
+                        {link.label}
+                      </Link>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => setIsOpen(!isOpen)}
+                        className="flex-1 text-left font-semibold text-sm text-slate-700 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 py-1 cursor-pointer"
+                      >
+                        {link.label}
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={(e) => {

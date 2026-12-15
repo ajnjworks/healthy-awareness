@@ -4,6 +4,12 @@ import React from 'react';
 import { AlertTriangle, CheckCircle2, Lightbulb, Sparkles } from 'lucide-react';
 import { getCategorySlug } from '../../utils/foodUrl';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const withBasePath = (src: string) =>
+  BASE_PATH && src && src.startsWith('/') && !src.startsWith(`${BASE_PATH}/`)
+    ? `${BASE_PATH}${src}`
+    : src;
+
 interface HowToEatSectionProps {
   howToEat?: {
     bullets?: string[];
@@ -238,10 +244,22 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
       </div>
 
       {/* Right Column: Did You Know? Callout Box (5 cols) */}
-      <div className="lg:col-span-5 bg-amber-50/90 dark:bg-amber-950/30 rounded-3xl p-5 sm:p-6 border border-amber-200/80 dark:border-amber-900/40 shadow-sm flex flex-col justify-between space-y-4">
-        <div className="space-y-3">
+      <div className="lg:col-span-5 relative overflow-hidden bg-amber-50/90 dark:bg-amber-950/30 rounded-3xl p-5 sm:p-6 border border-amber-200/80 dark:border-amber-900/40 shadow-sm flex flex-col justify-between space-y-4">
+        {/* Full-Card Low-Opacity Botanical Bulb Watermark Background */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none select-none absolute inset-0 overflow-hidden flex items-center justify-center"
+        >
+          <img
+            src={withBasePath('/images/did-you-know-bulb.jpg')}
+            alt=""
+            className="w-full h-full object-cover object-center opacity-20 dark:opacity-10 mix-blend-multiply"
+          />
+        </div>
+
+        <div className="relative z-10 space-y-3">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-300">
+            <div className="p-2 rounded-xl bg-amber-100/90 dark:bg-amber-950/60 text-amber-600 dark:text-amber-300">
               <Lightbulb className="w-5 h-5 fill-amber-400" />
             </div>
             <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
@@ -249,21 +267,23 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
             </h3>
           </div>
 
-          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+          <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
             {didYouKnowFact}
           </p>
         </div>
 
-        {/* Full Category-Specific Banner Image */}
-        <div className="h-32 w-full rounded-2xl overflow-hidden border-2 border-white dark:border-slate-800 shadow-xs bg-white dark:bg-slate-800">
-          <img
-            src={didYouKnowImage}
-            alt="Did You Know category graphic"
-            onError={(e) => {
-              (e.target as HTMLImageElement).src = defaultCategoryBanner;
-            }}
-            className="w-full h-full object-cover"
-          />
+        {/* Right Product Image */}
+        <div className="relative z-10 flex justify-end items-end pt-1">
+          <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden shrink-0 flex items-center justify-center dark:bg-slate-800/70 dark:p-1.5 dark:border dark:border-slate-700/70">
+            <img
+              src={withBasePath(didYouKnowImage)}
+              alt={foodName ? `${foodName} fact illustration` : 'Did You Know food graphic'}
+              onError={(e) => {
+                (e.target as HTMLImageElement).src = defaultCategoryBanner;
+              }}
+              className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal"
+            />
+          </div>
         </div>
       </div>
     </div>

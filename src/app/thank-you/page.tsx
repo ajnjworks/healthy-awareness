@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
+import { HeroBanner } from '../../components/common/HeroBanner';
 import {
   Check,
   Heart,
@@ -110,100 +111,45 @@ export default function ThankYouPage() {
         <Breadcrumb items={[{ label: 'Thank You' }]} />
 
         {/* 1. HERO SECTION */}
-        <section className="bg-white dark:bg-slate-900 rounded-[32px] p-6 sm:p-10 lg:p-12 border border-slate-200/70 dark:border-slate-800 shadow-xs relative overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            {/* Left Main Content */}
-            <div className="lg:col-span-7 space-y-6">
-              {/* Checkmark Icon Circle */}
-              <div className="w-16 h-16 rounded-full bg-emerald-100 dark:bg-emerald-950/80 border-2 border-emerald-300 dark:border-emerald-700 flex items-center justify-center text-emerald-700 dark:text-emerald-300 shadow-xs">
-                <Check className="w-9 h-9 stroke-[3]" />
-              </div>
-
-              {/* Title & Badge */}
-              <div className="space-y-2">
-                <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-                  Thank You!
-                </h1>
-                <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-extrabold text-base sm:text-lg">
-                  <Heart className="w-4 h-4 fill-emerald-600 text-emerald-600" />
-                  <span>We Appreciate You</span>
-                </div>
-              </div>
-
-              {/* Subtitle */}
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed max-w-lg">
-                Your submission has been received successfully. We will get back to you as soon as possible.
-              </p>
-
-              {/* Confirmation Email Alert Card */}
-              <div className="bg-[#f2f8f2] dark:bg-slate-800/90 rounded-2xl p-4 sm:p-5 border border-emerald-200/80 dark:border-slate-700 flex items-start gap-4 max-w-md shadow-2xs">
-                <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900/80 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
-                  <Mail className="w-5 h-5 stroke-[2]" />
-                </div>
-                <div className="space-y-0.5">
-                  <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white">
-                    Confirmation sent!
-                  </h2>
-                  <p className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 font-medium">
-                    We've sent a confirmation email to your provided email address.
-                  </p>
-                </div>
+        <HeroBanner
+          className="lg:min-h-[360px]"
+          leftSpanCols="lg:col-span-6"
+          rightSpanCols="lg:col-span-6"
+          badge={
+            <div className="w-16 h-16 rounded-full bg-emerald-100 dark:bg-emerald-950/80 border-2 border-emerald-300 dark:border-emerald-700 flex items-center justify-center text-emerald-700 dark:text-emerald-300 shadow-xs">
+              <Check className="w-9 h-9 stroke-[3]" />
+            </div>
+          }
+          title={
+            <div className="space-y-2">
+              <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
+                Thank You!
+              </h1>
+              <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-extrabold text-base sm:text-lg">
+                <Heart className="w-4 h-4 fill-emerald-600 text-emerald-600" />
+                <span>We Appreciate You</span>
               </div>
             </div>
-
-            {/* Right Graphic Banner */}
-            <div className="lg:col-span-5 relative flex flex-col items-center justify-center">
-              <div className="w-full max-w-[360px] aspect-4/3 rounded-[28px] bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-6 relative overflow-hidden shadow-xs border border-emerald-100 dark:border-slate-700">
-                {/* Background Leaf Accents */}
-                <div className="absolute top-4 right-4 text-emerald-500/20 dark:text-emerald-400/20">
-                  <Heart className="w-24 h-24 fill-current" />
-                </div>
-
-                {/* SVG Illustration of Salad, Lemon & Olive Oil */}
-                <svg viewBox="0 0 240 180" className="w-full h-full max-h-48 z-10">
-                  <defs>
-                    <radialGradient id="saladGrad" cx="50%" cy="50%" r="50%">
-                      <stop offset="0%" stopColor="#4ade80" />
-                      <stop offset="100%" stopColor="#15803d" />
-                    </radialGradient>
-                  </defs>
-
-                  {/* Healthy Meal Bowl */}
-                  <ellipse cx="120" cy="115" rx="70" ry="40" fill="#000000" opacity="0.1" />
-                  <path d="M50 90 C50 140, 190 140, 190 90 Z" fill="#d97706" />
-                  <ellipse cx="120" cy="90" rx="70" ry="24" fill="#ecfdf5" stroke="#15803d" strokeWidth="2" />
-
-                  {/* Greens & Salad toppings */}
-                  <circle cx="85" cy="88" r="14" fill="url(#saladGrad)" />
-                  <circle cx="110" cy="82" r="16" fill="#22c55e" />
-                  <circle cx="135" cy="85" r="13" fill="#166534" />
-
-                  {/* Chickpeas & Tomatoes */}
-                  <circle cx="95" cy="95" r="4.5" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-                  <circle cx="105" cy="98" r="4.5" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-                  <circle cx="115" cy="94" r="4.5" fill="#fde047" stroke="#ca8a04" strokeWidth="1" />
-                  <circle cx="140" cy="92" r="6" fill="#ef4444" />
-                  <circle cx="80" cy="96" r="5" fill="#dc2626" />
-
-                  {/* Olive Oil Bottle */}
-                  <rect x="185" y="55" width="24" height="48" rx="6" fill="#fef08a" stroke="#ca8a04" strokeWidth="1.5" />
-                  <rect x="193" y="40" width="8" height="15" rx="2" fill="#eab308" />
-                  <rect x="190" y="34" width="14" height="6" rx="2" fill="#78350f" />
-
-                  {/* Lemon Wedge */}
-                  <path d="M40 105 Q60 135 75 110 Z" fill="#facc15" stroke="#ca8a04" strokeWidth="1.5" />
-                </svg>
-
-                {/* Overlaid Inspirational Text */}
-                <div className="absolute bottom-3 text-center px-4">
-                  <p className="text-xs font-black italic text-emerald-900 dark:text-emerald-200 tracking-tight">
-                    "Your step towards a healthier life matters to us. ♡"
-                  </p>
-                </div>
+          }
+          subtitle="Your submission has been received successfully. We will get back to you as soon as possible."
+          extraContent={
+            <div className="bg-[#f2f8f2] dark:bg-slate-800/90 rounded-2xl p-4 sm:p-5 border border-emerald-200/80 dark:border-slate-700 flex items-start gap-4 max-w-md shadow-2xs">
+              <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900/80 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                <Mail className="w-5 h-5 stroke-[2]" />
+              </div>
+              <div className="space-y-0.5">
+                <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white">
+                  Confirmation sent!
+                </h2>
+                <p className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 font-medium">
+                  We've sent a confirmation email to your provided email address.
+                </p>
               </div>
             </div>
-          </div>
-        </section>
+          }
+          heroImage="/images/banners/thank-you.webp"
+          heroAlt="Wooden bowl of greens, chickpeas, and tomatoes with lemon, olive oil, and healthier life message"
+        />
 
         {/* 2. WHAT'S NEXT SECTION */}
         <section className="space-y-6">

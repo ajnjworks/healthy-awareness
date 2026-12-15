@@ -22377,6 +22377,38 @@
         "jackfruit seeds",
         "boiled jackfruit seeds"
       ]
+    },
+    {
+      "id": "neem-leaves",
+      "name": "Neem Leaves",
+      "subtitle": "Traditional bitter culinary leaves — enjoy only in tiny culinary amounts with key safety cautions.",
+      "category": "SPICES & HERBS",
+      "categoryId": "spices",
+      "type": "food",
+      "score": 7.9,
+      "benefits": [
+        "immunity",
+        "digestion",
+        "skin"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/spices/images/neem-leaves.webp",
+      "actionText": "View Details",
+      "botanicalName": "Azadirachta indica",
+      "nutrients": [
+        "105 kcal",
+        "7.1g Protein",
+        "6.0g Fiber"
+      ],
+      "tags": [
+        "neem leaves",
+        "azadirachta indica"
+      ]
     }
   ]
 }

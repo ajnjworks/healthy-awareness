@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Share2, ZoomIn } from 'lucide-react';
+import { Download, Share2, ZoomIn } from 'lucide-react';
 import { Badge } from '../ui/Badge';
 import { StarRating } from '../ui/StarRating';
 import { FoodItem } from '../../types/food';
@@ -14,7 +14,7 @@ interface FoodHeaderCardProps {
 }
 
 export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideActions = false }) => {
-  const [isShareOpen, setIsShareOpen] = useState(false);
+  const [shareModalMode, setShareModalMode] = useState<'share' | 'status' | null>(null);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
 
   const botanical = (food as any).botanicalName;
@@ -83,16 +83,39 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
             </h1>
 
             {!hideActions && (
-              <button
-                type="button"
-                onClick={() => setIsShareOpen(true)}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-200 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors cursor-pointer shadow-2xs shrink-0 mt-1"
-                title={`Share ${food.name}`}
-                aria-label={`Share ${food.name}`}
-              >
-                <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Share</span>
-              </button>
+              <div className="flex flex-wrap items-center justify-end gap-2 shrink-0 mt-1">
+                {food.id === 'apple' && (
+                  <div className="relative group/status">
+                    <button
+                      type="button"
+                      onClick={() => setShareModalMode('status')}
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
+                      aria-label={`Download WhatsApp & Instagram Status Card for ${food.name}`}
+                    >
+                      <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>Mobile Status Card</span>
+                    </button>
+
+                    <div
+                      role="tooltip"
+                      className="pointer-events-none absolute bottom-full right-0 sm:right-auto sm:left-1/2 sm:-translate-x-1/2 mb-2 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 translate-y-1 group-hover/status:opacity-100 group-hover/status:translate-y-0 group-focus-within/status:opacity-100 group-focus-within/status:translate-y-0 transition-all duration-150 z-30"
+                    >
+                      WhatsApp / Instagram Status Card
+                    </div>
+                  </div>
+                )}
+
+                <button
+                  type="button"
+                  onClick={() => setShareModalMode('share')}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-200 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors cursor-pointer shadow-2xs"
+                  title={`Share ${food.name}`}
+                  aria-label={`Share ${food.name}`}
+                >
+                  <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Share</span>
+                </button>
+              </div>
             )}
           </div>
 
@@ -158,15 +181,27 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
         badge={food.badge}
       />
 
-      {/* Rich Food Share Modal */}
+      {/* Rich Food Share & Status Card Modal */}
       <ShareFoodModal
-        isOpen={isShareOpen}
-        onClose={() => setIsShareOpen(false)}
+        isOpen={shareModalMode !== null}
+        onClose={() => setShareModalMode(null)}
         title={food.name}
         description={food.description}
         imageSrc={food.image}
         healthRating={numericScore}
         category={food.category || food.type}
+        useStatusCard={shareModalMode === 'status'}
+        tags={[
+          food.badge,
+          ...(((food as any).quickNutrients || [])
+            .filter((n: { label?: string; value?: string }) =>
+              n?.label && n?.value && !['fat', 'sugars'].includes(n.label.toLowerCase())
+            )
+            .slice(0, 3)
+            .map((n: { label: string; value: string }) =>
+              n.label.toLowerCase() === 'calories' ? n.value : `${n.label}: ${n.value}`
+            )),
+        ].filter(Boolean).slice(0, 4)}
       />
     </div>
   );

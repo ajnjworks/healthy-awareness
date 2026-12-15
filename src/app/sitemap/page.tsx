@@ -195,10 +195,12 @@ export default function SitemapPage() {
 
         {/* 1. HERO HEADER BANNER */}
         <HeroBanner
+          leftSpanCols="lg:col-span-6"
+          rightSpanCols="lg:col-span-6"
           title="Sitemap"
           subtitle="Explore all the pages of Healthy Awareness. Find the information you need to live a healthier, happier life."
           heroImage="/images/banners/sitemap.webp"
-          heroAlt="Geometric grid of small white bowls holding oats, berries, nuts, spices, and grains banner"
+          heroAlt="Folded botanical site map with green heart-leaf location pin banner"
         />
 
         {/* 2. MAIN SITE STRUCTURE TREE */}

@@ -9,7 +9,7 @@ import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
 import { DidYouKnowCard } from '../../components/foods/DidYouKnowCard';
-import { getFoodUrl } from '../../utils/foodUrl';
+import { getFoodUrl, getCategorySlug } from '../../utils/foodUrl';
 import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
 import { HealthRatingBadge } from '../../components/ui/StarRating';
 
@@ -355,6 +355,17 @@ function SearchResultsContent() {
     ) || (filteredResults[0]?.categoryId || 'fruits')
   );
 
+  const firstResult = filteredResults[0];
+  const firstResultBannerSlug = firstResult?.categoryId
+    ? getCategorySlug(firstResult.categoryId)
+    : firstResult?.category
+    ? getCategorySlug(firstResult.category)
+    : '';
+  const searchHeroImage =
+    filteredResults.length > 0 && firstResultBannerSlug
+      ? `/images/banners/${firstResultBannerSlug}.webp`
+      : '/images/banners/search.webp';
+
   const heroGraphic =
     CATEGORY_META[activeCategoryKey]?.heroImg ||
     filteredResults[0]?.image ||
@@ -424,8 +435,15 @@ function SearchResultsContent() {
               dropdownAlign="full"
             />
           }
-          heroImage="/images/banners/search.webp"
-          heroAlt={query ? `Search results for ${query}` : "Healthy food assortment"}
+          heroImage={searchHeroImage}
+          imageFit={filteredResults.length > 0 ? 'cover' : 'contain'}
+          heroAlt={
+            filteredResults.length > 0 && firstResult?.category
+              ? `${firstResult.category} banner`
+              : query
+              ? `Search results for ${query}`
+              : 'Healthy food assortment'
+          }
         />
 
         {/* 2. RESULTS HEADER BAR (Found Count | Sort By | View Toggle) */}

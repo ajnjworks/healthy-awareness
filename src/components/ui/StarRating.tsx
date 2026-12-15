@@ -1,4 +1,6 @@
-import React, { useId } from 'react';
+'use client';
+
+import React, { useId, useState, useEffect, useRef, useCallback } from 'react';
 import { Star } from 'lucide-react';
 
 interface StarRatingProps {
@@ -53,57 +55,140 @@ function getActiveRatingTier(tenPointScore: number) {
   return tenPointScore >= 8 ? 'excellent' : tenPointScore >= 6 ? 'moderate' : 'poor';
 }
 
+function useRatingTooltip(defaultAlign: 'left' | 'right') {
+  const [isOpen, setIsOpen] = useState(false);
+  const [resolvedAlign, setResolvedAlign] = useState<'left' | 'right'>(defaultAlign);
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  const updateAlignment = useCallback(() => {
+    if (typeof window === 'undefined' || !containerRef.current) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    const tooltipWidth = 176; // w-44
+    const gutter = 12;
+
+    if (defaultAlign === 'left') {
+      if (rect.left + tooltipWidth + gutter > window.innerWidth && rect.right - tooltipWidth >= gutter) {
+        setResolvedAlign('right');
+      } else {
+        setResolvedAlign('left');
+      }
+    } else {
+      if (rect.right - tooltipWidth < gutter && rect.left + tooltipWidth + gutter <= window.innerWidth) {
+        setResolvedAlign('left');
+      } else {
+        setResolvedAlign('right');
+      }
+    }
+  }, [defaultAlign]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    updateAlignment();
+
+    const handlePointerDown = (e: PointerEvent) => {
+      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+        setIsOpen(false);
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsOpen(false);
+      }
+    };
+
+    document.addEventListener('pointerdown', handlePointerDown);
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isOpen, updateAlignment]);
+
+  const handlePointerEnter = (e: React.PointerEvent) => {
+    if (e.pointerType === 'mouse') {
+      updateAlignment();
+      setIsOpen(true);
+    }
+  };
+
+  const handlePointerLeave = (e: React.PointerEvent) => {
+    if (e.pointerType === 'mouse') {
+      setIsOpen(false);
+    }
+  };
+
+  const handleToggleClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    updateAlignment();
+    setIsOpen((prev) => !prev);
+  };
+
+  return {
+    isOpen,
+    resolvedAlign,
+    containerRef,
+    handlePointerEnter,
+    handlePointerLeave,
+    handleToggleClick,
+  };
+}
+
 const HealthRatingTooltipCard: React.FC<{
   id: string;
   label: string;
   tenPointScore: number;
   align?: 'left' | 'right';
-  hoverClass?: string;
+  isOpen: boolean;
 }> = ({
   id,
   label,
   tenPointScore,
   align = 'left',
-  hoverClass = 'group-hover/rating:opacity-100 group-hover/rating:visible group-hover/rating:translate-y-0 group-focus-visible/rating:opacity-100 group-focus-visible/rating:visible group-focus-visible/rating:translate-y-0',
+  isOpen,
 }) => {
-    const activeTier = getActiveRatingTier(tenPointScore);
-    const alignPos = align === 'right' ? 'right-0' : 'left-0';
-    const arrowPos = align === 'right' ? 'right-3' : 'left-4';
+  const activeTier = getActiveRatingTier(tenPointScore);
+  const alignPos = align === 'right' ? 'right-0' : 'left-0';
+  const arrowPos = align === 'right' ? 'right-3' : 'left-4';
 
-    return (
-      <div
-        id={id}
-        role="tooltip"
-        className={`pointer-events-none absolute top-full ${alignPos} mt-1.5 z-50 w-44 rounded-xl bg-white dark:bg-slate-900 p-1.5 shadow-lg border border-slate-200 dark:border-slate-700 space-y-1 opacity-0 invisible -translate-y-1 transition-all duration-150 text-left ${hoverClass}`}
-      >
-        <span
-          aria-hidden="true"
-          className={`absolute -top-1 ${arrowPos} w-2 h-2 rotate-45 bg-white dark:bg-slate-900 border-l border-t border-slate-200 dark:border-slate-700`}
-        />
-        <div className="flex items-center justify-between text-[10px] font-extrabold text-slate-800 dark:text-slate-100 pb-0.5 border-b border-slate-100 dark:border-slate-800">
-          <span>{label}</span>
-          <span>{tenPointScore.toFixed(1)}/10</span>
-        </div>
-
-        <div className="space-y-1">
-          {HEALTH_RATING_TIERS.map((tier) => {
-            const isActive = activeTier === tier.key;
-            return (
-              <div
-                key={tier.key}
-                className={`flex items-center gap-1.5 rounded-full pr-2 p-0.5 text-[10px] font-bold transition-all ${tier.pillClass} ${isActive ? tier.activeRing : 'opacity-80'
-                  }`}
-              >
-                <span className={`w-3 h-3 rounded-full shrink-0 ${tier.dotClass}`} />
-                <span className={`w-11 whitespace-nowrap shrink-0 ${tier.rangeClass}`}>{tier.range}</span>
-                <span className="flex-1 whitespace-nowrap text-slate-900 dark:text-white">{tier.text}</span>
-              </div>
-            );
-          })}
-        </div>
+  return (
+    <div
+      id={id}
+      role="tooltip"
+      className={`pointer-events-none absolute top-full ${alignPos} mt-1.5 z-[60] w-44 rounded-xl bg-white dark:bg-slate-900 p-1.5 shadow-lg border border-slate-200 dark:border-slate-700 space-y-1 transition-all duration-150 text-left ${
+        isOpen
+          ? 'opacity-100 visible translate-y-0'
+          : 'opacity-0 invisible -translate-y-1'
+      }`}
+    >
+      <span
+        aria-hidden="true"
+        className={`absolute -top-1 ${arrowPos} w-2 h-2 rotate-45 bg-white dark:bg-slate-900 border-l border-t border-slate-200 dark:border-slate-700`}
+      />
+      <div className="flex items-center justify-between text-[10px] font-extrabold text-slate-800 dark:text-slate-100 pb-0.5 border-b border-slate-100 dark:border-slate-800">
+        <span>{label}</span>
+        <span>{tenPointScore.toFixed(1)}/10</span>
       </div>
-    );
-  };
+
+      <div className="space-y-1">
+        {HEALTH_RATING_TIERS.map((tier) => {
+          const isActive = activeTier === tier.key;
+          return (
+            <div
+              key={tier.key}
+              className={`flex items-center gap-1.5 rounded-full pr-2 p-0.5 text-[10px] font-bold transition-all ${tier.pillClass} ${
+                isActive ? tier.activeRing : 'opacity-80'
+              }`}
+            >
+              <span className={`w-3 h-3 rounded-full shrink-0 ${tier.dotClass}`} />
+              <span className={`w-11 whitespace-nowrap shrink-0 ${tier.rangeClass}`}>{tier.range}</span>
+              <span className="flex-1 whitespace-nowrap text-slate-900 dark:text-white">{tier.text}</span>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
 
 interface HealthRatingBadgeProps {
   score: number | string;
@@ -125,6 +210,14 @@ export const HealthRatingBadge: React.FC<HealthRatingBadgeProps> = ({
   const tooltipId = useId();
   const tenPointScore = normalizeTenPointScore(score, 8.5);
   const tier = getActiveRatingTier(tenPointScore);
+  const {
+    isOpen,
+    resolvedAlign,
+    containerRef,
+    handlePointerEnter,
+    handlePointerLeave,
+    handleToggleClick,
+  } = useRatingTooltip(tooltipAlign);
 
   const defaultColorClass =
     tier === 'poor'
@@ -137,28 +230,37 @@ export const HealthRatingBadge: React.FC<HealthRatingBadgeProps> = ({
 
   return (
     <div
-      tabIndex={0}
-      aria-describedby={tooltipId}
-      aria-label={`${label}: ${tenPointScore.toFixed(1)} out of 10`}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.stopPropagation();
-        }
-      }}
-      className={`group/score ${hasPositionClass ? '' : 'relative'} inline-flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-xl ${wrapperClassName}`}
+      ref={containerRef}
+      onPointerEnter={handlePointerEnter}
+      onPointerLeave={handlePointerLeave}
+      className={`${hasPositionClass ? '' : 'relative'} inline-flex ${isOpen ? 'z-40' : ''} ${wrapperClassName}`}
     >
-      <span
-        className={`inline-flex items-center gap-1 shadow-xs ${pillClassName || `px-2.5 py-1 rounded-xl text-xs font-extrabold ${defaultColorClass}`}`}
+      <button
+        type="button"
+        onClick={handleToggleClick}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.stopPropagation();
+          }
+        }}
+        aria-describedby={tooltipId}
+        aria-expanded={isOpen}
+        aria-label={`${label}: ${tenPointScore.toFixed(1)} out of 10`}
+        className="inline-flex rounded-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
       >
-        {children ?? tenPointScore.toFixed(1)}
-      </span>
+        <span
+          className={`inline-flex items-center gap-1 shadow-xs ${pillClassName || `px-2.5 py-1 rounded-xl text-xs font-extrabold ${defaultColorClass}`}`}
+        >
+          {children ?? tenPointScore.toFixed(1)}
+        </span>
+      </button>
 
       <HealthRatingTooltipCard
         id={tooltipId}
         label={label}
         tenPointScore={tenPointScore}
-        align={tooltipAlign}
-        hoverClass="group-hover/score:opacity-100 group-hover/score:visible group-hover/score:translate-y-0 group-focus-visible/score:opacity-100 group-focus-visible/score:visible group-focus-visible/score:translate-y-0"
+        align={resolvedAlign}
+        isOpen={isOpen}
       />
     </div>
   );
@@ -188,6 +290,15 @@ export const StarRating: React.FC<StarRatingProps> = ({
   const formattedRating = displayRating.toFixed(1);
   const starScore = scaleMax === 10 ? (displayRating / 10) * maxStars : displayRating;
 
+  const {
+    isOpen,
+    resolvedAlign,
+    containerRef,
+    handlePointerEnter,
+    handlePointerLeave,
+    handleToggleClick,
+  } = useRatingTooltip('left');
+
   const iconSizes = {
     sm: 'w-3.5 h-3.5',
     md: 'w-4 h-4',
@@ -196,50 +307,60 @@ export const StarRating: React.FC<StarRatingProps> = ({
 
   return (
     <div
-      tabIndex={0}
-      aria-describedby={tooltipId}
-      aria-label={`${label}: ${formattedRating} out of ${scaleMax}`}
-      className="relative group/rating inline-flex items-center gap-1.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-default"
+      ref={containerRef}
+      onPointerEnter={handlePointerEnter}
+      onPointerLeave={handlePointerLeave}
+      className={`relative inline-flex ${isOpen ? 'z-40' : ''}`}
     >
-      <div className="flex items-center gap-0.5 text-amber-400" aria-hidden="true">
-        {Array.from({ length: maxStars }).map((_, idx) => {
-          const fillRatio = Math.max(0, Math.min(1, starScore - idx));
-          return (
-            <span key={idx} className={`relative inline-block ${iconSizes[size]} shrink-0`}>
-              <Star
-                className={`${iconSizes[size]} fill-slate-200 dark:fill-slate-700 text-slate-300 dark:text-slate-600`}
-              />
-              {fillRatio > 0 && (
-                <span
-                  className="absolute inset-y-0 left-0 overflow-hidden"
-                  style={{ width: `${Math.round(fillRatio * 100)}%` }}
-                >
-                  <Star className={`${iconSizes[size]} fill-amber-400 text-amber-400`} />
-                </span>
-              )}
-            </span>
-          );
-        })}
-      </div>
+      <button
+        type="button"
+        onClick={handleToggleClick}
+        aria-describedby={tooltipId}
+        aria-expanded={isOpen}
+        aria-label={`${label}: ${formattedRating} out of ${scaleMax}`}
+        className="inline-flex items-center gap-1.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
+      >
+        <div className="flex items-center gap-0.5 text-amber-400" aria-hidden="true">
+          {Array.from({ length: maxStars }).map((_, idx) => {
+            const fillRatio = Math.max(0, Math.min(1, starScore - idx));
+            return (
+              <span key={idx} className={`relative inline-block ${iconSizes[size]} shrink-0`}>
+                <Star
+                  className={`${iconSizes[size]} fill-slate-200 dark:fill-slate-700 text-slate-300 dark:text-slate-600`}
+                />
+                {fillRatio > 0 && (
+                  <span
+                    className="absolute inset-y-0 left-0 overflow-hidden"
+                    style={{ width: `${Math.round(fillRatio * 100)}%` }}
+                  >
+                    <Star className={`${iconSizes[size]} fill-amber-400 text-amber-400`} />
+                  </span>
+                )}
+              </span>
+            );
+          })}
+        </div>
 
-      {showNumeric && (
-        <span className="text-xs font-bold text-slate-800 dark:text-slate-200">
-          {formattedRating}
-        </span>
-      )}
+        {showNumeric && (
+          <span className="text-xs font-bold text-slate-800 dark:text-slate-200">
+            {formattedRating}
+          </span>
+        )}
 
-      {label && (
-        <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-          {label}
-        </span>
-      )}
+        {label && (
+          <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+            {label}
+          </span>
+        )}
+      </button>
 
-      {/* Hover & focus rating scale tooltip */}
+      {/* Hover & tap rating scale tooltip */}
       <HealthRatingTooltipCard
         id={tooltipId}
         label={label}
         tenPointScore={tenPointScore}
-        align="left"
+        align={resolvedAlign}
+        isOpen={isOpen}
       />
     </div>
   );

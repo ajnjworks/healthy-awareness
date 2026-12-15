@@ -14,9 +14,7 @@ import {
   Heart,
   ChevronRight,
   Mail,
-  Phone,
   MapPin,
-  Share2,
   Send,
   CheckCircle2,
   HelpCircle,
@@ -184,7 +182,7 @@ export default function ContactUsPage() {
             </div>
           }
           heroImage="/images/banners/contact-us.webp"
-          heroAlt="Chamomile tea mug, fresh mint leaves, lemon wedge, and mixed berries banner"
+          heroAlt="Sage green correspondence envelope with leaf seal, message card, pen, smartphone, mint leaves, berries, and herbal tea banner"
         />
 
         {/* 2. DUAL COLUMN CONTAINER (Send Us a Message 50% | Contact Information 50%) */}
@@ -323,7 +321,7 @@ export default function ContactUsPage() {
           </div>
 
           {/* Right Column: Contact Information Cards (6 cols) */}
-          <div className="lg:col-span-6 bg-white dark:bg-slate-900 rounded-[28px] p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs space-y-6 flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-white dark:bg-slate-900 rounded-[28px] p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs space-y-6 flex flex-col">
             <div className="space-y-1">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
                 {contactData.info.title}
@@ -355,25 +353,7 @@ export default function ContactUsPage() {
                 </div>
               </div>
 
-              {/* Card 2: Call Us */}
-              <div className="flex items-start gap-4 p-4 rounded-2xl bg-emerald-50/40 dark:bg-slate-800/60 border border-emerald-100/80 dark:border-slate-700">
-                <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
-                  <Phone className="w-5 h-5" />
-                </div>
-                <div className="space-y-0.5">
-                  <h3 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
-                    {contactData.info.call.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
-                    {contactData.info.call.number}
-                  </p>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
-                    {contactData.info.call.subtext}
-                  </p>
-                </div>
-              </div>
-
-              {/* Card 3: Our Address */}
+              {/* Card 2: Our Address */}
               <div className="flex items-start gap-4 p-4 rounded-2xl bg-emerald-50/40 dark:bg-slate-800/60 border border-emerald-100/80 dark:border-slate-700">
                 <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                   <MapPin className="w-5 h-5" />
@@ -385,81 +365,6 @@ export default function ContactUsPage() {
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                     {contactData.info.address.location}
                   </p>
-                </div>
-              </div>
-
-              {/* Follow Us Social Bar (Exact Match with Mockup Brand Colors) */}
-              <div className="pt-2 flex items-center justify-between">
-                <span className="text-xs font-extrabold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
-                  {contactData.info.socialsTitle}
-                </span>
-                <div className="flex items-center gap-2">
-                  {/* Facebook */}
-                  <a
-                    href="https://facebook.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Facebook"
-                    className="w-8 h-8 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:opacity-90 transition-opacity shadow-2xs cursor-pointer"
-                  >
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                    </svg>
-                  </a>
-
-                  {/* Instagram */}
-                  <a
-                    href="https://instagram.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Instagram"
-                    className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#fccc63] via-[#e52d27] to-[#b31217] text-white flex items-center justify-center hover:opacity-90 transition-opacity shadow-2xs cursor-pointer"
-                  >
-                    <svg className="w-4 h-4 fill-none stroke-current stroke-[2]" viewBox="0 0 24 24">
-                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                    </svg>
-                  </a>
-
-                  {/* Pinterest */}
-                  <a
-                    href="https://pinterest.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Pinterest"
-                    className="w-8 h-8 rounded-full bg-[#bd081c] text-white flex items-center justify-center hover:opacity-90 transition-opacity shadow-2xs cursor-pointer"
-                  >
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z" />
-                    </svg>
-                  </a>
-
-                  {/* YouTube */}
-                  <a
-                    href="https://youtube.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="YouTube"
-                    className="w-8 h-8 rounded-full bg-[#ff0000] text-white flex items-center justify-center hover:opacity-90 transition-opacity shadow-2xs cursor-pointer"
-                  >
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                    </svg>
-                  </a>
-
-                  {/* Twitter */}
-                  <a
-                    href="https://twitter.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Twitter"
-                    className="w-8 h-8 rounded-full bg-[#1da1f2] text-white flex items-center justify-center hover:opacity-90 transition-opacity shadow-2xs cursor-pointer"
-                  >
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.936 9.936 0 0024 4.59z" />
-                    </svg>
-                  </a>
                 </div>
               </div>
             </div>
@@ -486,20 +391,20 @@ export default function ContactUsPage() {
                   <ellipse cx="175" cy="70" rx="15" ry="20" fill="#a7f3d0" />
                   <ellipse cx="162" cy="73" rx="12" ry="17" fill="#6ee7b7" />
                   <ellipse cx="180" cy="78" rx="10" ry="12" fill="#34d399" />
-                  
+
                   {/* Flying Paper Plane Top Left */}
                   <path d="M35 30 L55 20 L48 38 L44 32 Z" fill="#059669" opacity="0.8" />
                   <path d="M48 38 L44 32 L55 20 Z" fill="#047857" opacity="0.6" />
-                  
+
                   {/* Flying Paper Plane Top Right */}
                   <path d="M145 25 L168 15 L160 33 L155 28 Z" fill="#10b981" opacity="0.9" />
-                  
+
                   {/* Main Envelope Body */}
                   <rect x="55" y="38" width="90" height="52" rx="8" fill="#ffffff" stroke="#059669" strokeWidth="2.5" />
-                  
+
                   {/* Envelope Flap Lines */}
                   <path d="M55 38 L100 68 L145 38" fill="none" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                  
+
                   {/* @ Badge Circle */}
                   <circle cx="100" cy="65" r="13" fill="#059669" />
                   <text x="100" y="70" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="bold" fontFamily="system-ui, sans-serif">@</text>
@@ -631,18 +536,16 @@ export default function ContactUsPage() {
                       >
                         <span className="line-clamp-1">{faq.question}</span>
                         <ChevronDown
-                          className={`w-3.5 h-3.5 shrink-0 ml-1 transition-transform duration-300 ease-in-out ${
-                            isOpen ? 'rotate-180 text-emerald-600' : 'text-slate-400'
-                          }`}
+                          className={`w-3.5 h-3.5 shrink-0 ml-1 transition-transform duration-300 ease-in-out ${isOpen ? 'rotate-180 text-emerald-600' : 'text-slate-400'
+                            }`}
                         />
                       </button>
 
                       <div className={`accordion-collapse ${isOpen ? 'expanded' : ''}`}>
                         <div>
                           <div
-                            className={`px-3 pb-3 text-[11px] text-slate-600 dark:text-slate-300 font-medium leading-relaxed border-t border-slate-100 dark:border-slate-700/60 pt-2 transition-opacity duration-300 ease-in-out ${
-                              isOpen ? 'opacity-100' : 'opacity-0'
-                            }`}
+                            className={`px-3 pb-3 text-[11px] text-slate-600 dark:text-slate-300 font-medium leading-relaxed border-t border-slate-100 dark:border-slate-700/60 pt-2 transition-opacity duration-300 ease-in-out ${isOpen ? 'opacity-100' : 'opacity-0'
+                              }`}
                           >
                             {faq.answer}
                           </div>

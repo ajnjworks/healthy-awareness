@@ -4,6 +4,7 @@ import { useTheme } from '@/utils/useTheme';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import { BrandLogoMark } from '@/components/common/BrandLogoMark';
 import {
   Heart,
   Leaf,
@@ -72,16 +73,13 @@ export default function MaintenancePage() {
       <header className="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2.5">
-            <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center text-white shadow-md">
-              <Leaf className="w-4 h-4 absolute -top-1 -right-1 text-amber-300 fill-amber-300" />
-              <Heart className="w-4.5 h-4.5 fill-white text-white" />
-            </div>
-            <div className="flex flex-col">
+          <a href="/" className="flex items-center gap-2">
+            <BrandLogoMark className="w-[58px] h-[58px]" />
+            <div className="flex flex-col justify-center pt-0.5">
               <span className="text-base font-bold tracking-tight text-slate-900 dark:text-white leading-none">
                 Healthy
               </span>
-              <span className="text-[10px] font-semibold text-emerald-600 dark:text-emerald-400 tracking-wider">
+              <span className="text-[10px] font-semibold text-emerald-600 dark:text-emerald-400 tracking-wider leading-tight mt-0.5">
                 Awareness
               </span>
             </div>
@@ -338,10 +336,8 @@ export default function MaintenancePage() {
             {/* Brand */}
             <div className="md:col-span-4 space-y-2">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
-                  <Heart className="w-4 h-4 fill-white" />
-                </div>
-                <span className="text-base font-bold text-slate-900 dark:text-white">
+                <BrandLogoMark className="w-[58px] h-[58px]" />
+                <span className="text-base font-bold text-slate-900 dark:text-white pt-0.5">
                   Healthy Awareness
                 </span>
               </div>

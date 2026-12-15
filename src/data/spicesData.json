@@ -1879,6 +1879,51 @@
       },
       "calories_kcal": 30,
       "calories": 30
+    },
+    {
+      "id": "neem-leaves",
+      "name": "Neem Leaves",
+      "score": 7.9,
+      "subtitle": "Traditional bitter Ayurvedic & culinary leaves rich in quercetin and bitter polyphenols — enjoy only in tiny culinary amounts with key safety cautions.",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Azadirachta indica",
+      "originClimate": "South Asian Tropical & Subtropical Herb",
+      "badge": "Traditional Bitter Herb · Small Dose",
+      "badgeType": "organic",
+      "views": "12.4k views",
+      "nutrients": [
+        {
+          "label": "Cal: 105 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 7.1g",
+          "icon": "Wheat"
+        },
+        {
+          "label": "Fiber: 6.0g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/spices/images/neem-leaves.webp",
+      "benefits": [
+        "immunity",
+        "digestion",
+        "skin"
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 105,
+        "carbohydrates_g": 22.9,
+        "fiber_g": 6,
+        "protein_g": 7.1,
+        "fat_g": 1,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 18.5,
+        "potassium_mg": 460
+      },
+      "calories_kcal": 105,
+      "calories": 105
     }
   ]
 }

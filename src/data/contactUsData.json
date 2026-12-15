@@ -34,7 +34,9 @@
       "Content Suggestion",
       "Feedback & Support",
       "Partnership & Collaboration",
-      "Recipe Submission"
+      "Advertisement",
+      "Recipe Submission",
+      "Article Submission"
     ],
     "messagePlaceholder": "Type your message here...",
     "agreeText": "I agree to the Privacy Policy and Terms & Conditions.",

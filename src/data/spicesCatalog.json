@@ -2088,6 +2088,58 @@
       ],
       "published": true,
       "image": "/spices/images/chives.webp"
+    },
+    {
+      "id": "neem-leaves",
+      "name": "Neem Leaves",
+      "slug": "neem-leaves",
+      "category": "Culinary & Healing Herbs",
+      "botanicalName": "Azadirachta indica",
+      "commonNames": [
+        "Neem Leaves",
+        "Veppilai",
+        "Nimba"
+      ],
+      "description": "Traditional bitter culinary and Ayurvedic leaves containing quercetin, bitter triterpenoids, and calcium when consumed in small culinary portions.",
+      "nutrition": {
+        "basis": "per 100 g edible portion",
+        "calories_kcal": 105,
+        "carbohydrates_g": 22.9,
+        "fiber_g": 6,
+        "protein_g": 7.1,
+        "fat_g": 1,
+        "sugars_g": 0.8,
+        "vitaminC_mg": 18.5,
+        "potassium_mg": 460
+      },
+      "healthBenefits": [
+        "Antioxidant bitter polyphenols",
+        "Traditional digestive bitters",
+        "Skin & oral wellness heritage"
+      ],
+      "cautions": [
+        "Consume only in tiny traditional culinary portions (2 to 4 tender leaves occasionally); avoid large daily quantities or concentrated extracts.",
+        "Avoid during pregnancy, breastfeeding, when trying to conceive, and in infants or young children.",
+        "Never consume neem seed oil internally; use caution with diabetes medication or liver, kidney, or autoimmune conditions."
+      ],
+      "servingSuggestions": "Pan-fry a few tender young leaves briefly with eggplant (Neem Begun) or crisp-temper sparingly in seasonal dishes.",
+      "selectionTips": "Select fresh, tender, bright-green young shoots free from dust, spots, or mold.",
+      "storageTips": "Use fresh within 2 to 3 days refrigerated, or shade-dry crisp leaves in a clean airtight jar.",
+      "season": "Spring & Year-round",
+      "images": {
+        "thumbnail": "/spices/images/neem-leaves.webp",
+        "hero": "/spices/images/neem-leaves.webp"
+      },
+      "seo": {
+        "title": "Neem Leaves - Nutrition, Health Score & Safety Guidance",
+        "description": "Culinary uses, nutrition, health rating, and safety cautions for fresh Neem Leaves (Azadirachta indica).",
+        "keywords": "neem leaves, edible neem leaf, neem begun, azadirachta indica"
+      },
+      "sources": [
+        "Compiled Public Nutrition & Food Safety References"
+      ],
+      "published": true,
+      "image": "/spices/images/neem-leaves.webp"
     }
   ]
 }

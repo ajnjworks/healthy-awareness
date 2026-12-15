@@ -322521,5 +322521,219 @@
         "answer": "Once boiled or roasted and peeled, jackfruit seeds have a creamy, nutty, subtly sweet chestnut-like flavor and texture."
       }
     ]
+  },
+  "neem-leaves": {
+    "id": "neem-leaves",
+    "name": "Neem Leaves",
+    "category": "Spices & Herbs",
+    "subCategory": "Culinary & Healing Herbs",
+    "botanicalName": "Azadirachta indica",
+    "commonNames": [
+      "Neem Leaves",
+      "Veppilai",
+      "Nimba"
+    ],
+    "originClimate": "South Asian Tropical & Subtropical Herb",
+    "badge": "Traditional Bitter Herb · Small Dose",
+    "badgeType": "organic",
+    "views": "12.4k views",
+    "score": 7.9,
+    "rating": 7.9,
+    "image": "/spices/images/neem-leaves.webp",
+    "description": "Neem Leaves (Azadirachta indica) are intensely bitter traditional South Asian leaves used sparingly in seasonal culinary dishes (like Neem Begun) and folk remedies. Packed with antioxidant quercetin, nimbin triterpenoids, calcium, and fiber, they are strictly a micro-portion culinary bitter rather than a bulk leafy green.",
+    "type": "Spices & Herbs",
+    "origin": "South Asian Traditional Herb",
+    "calories": "105 kcal (per 100g)",
+    "hasHealthRisk": true,
+    "bestFor": "Micro-portion culinary bitters, polyphenols & traditional skin/oral care",
+    "benefits": [
+      {
+        "id": "immunity",
+        "title": "Bitter Antioxidant Polyphenols",
+        "description": "Contains quercetin, catechin, and bitter triterpenoids that help combat oxidative stress when used sparingly.",
+        "icon": "Shield",
+        "badgeColor": "bg-emerald-100 text-emerald-600 dark:bg-emerald-950/80 dark:text-emerald-300",
+        "textColor": "text-emerald-900 dark:text-emerald-200",
+        "borderColor": "border-emerald-200/60 dark:border-emerald-900/40",
+        "bgColor": "bg-emerald-50/50 dark:bg-emerald-950/20"
+      },
+      {
+        "id": "digestion",
+        "title": "Traditional Culinary Bitters",
+        "description": "Lightly pan-fried tender leaves serve as a seasonal bitter appetizer in traditional regional cuisine.",
+        "icon": "Leaf",
+        "badgeColor": "bg-amber-100 text-amber-600 dark:bg-amber-950/80 dark:text-amber-300",
+        "textColor": "text-amber-900 dark:text-amber-200",
+        "borderColor": "border-amber-200/60 dark:border-amber-900/40",
+        "bgColor": "bg-amber-50/50 dark:bg-amber-950/20"
+      },
+      {
+        "id": "skin",
+        "title": "Skin & Oral Wellness Heritage",
+        "description": "Long valued in traditional wellness systems for antimicrobial bitter compounds and gentle oral freshness.",
+        "icon": "Sparkles",
+        "badgeColor": "bg-sky-100 text-sky-600 dark:bg-sky-950/80 dark:text-sky-300",
+        "textColor": "text-sky-900 dark:text-sky-200",
+        "borderColor": "border-sky-200/60 dark:border-sky-900/40",
+        "bgColor": "bg-sky-50/50 dark:bg-sky-950/20"
+      }
+    ],
+    "nutrition": {
+      "basis": "per 100 g edible portion",
+      "calories_kcal": 105,
+      "carbohydrates_g": 22.9,
+      "fiber_g": 6,
+      "protein_g": 7.1,
+      "fat_g": 1,
+      "sugars_g": 0.8,
+      "vitaminC_mg": 18.5,
+      "potassium_mg": 460
+    },
+    "nutritionRings": [
+      {
+        "label": "Energy / Cal",
+        "amount": "105 kcal",
+        "percentage": 26,
+        "color": "#d97706"
+      },
+      {
+        "label": "Protein",
+        "amount": "7.1 g",
+        "percentage": 47,
+        "color": "#16a34a"
+      },
+      {
+        "label": "Fiber",
+        "amount": "6.0 g",
+        "percentage": 42,
+        "color": "#16a34a"
+      },
+      {
+        "label": "Potassium",
+        "amount": "460 mg",
+        "percentage": 46,
+        "color": "#16a34a"
+      }
+    ],
+    "quickNutrients": [
+      {
+        "label": "Calories",
+        "value": "105 kcal"
+      },
+      {
+        "label": "Carbs",
+        "value": "22.9 g"
+      },
+      {
+        "label": "Protein",
+        "value": "7.1 g"
+      },
+      {
+        "label": "Fiber",
+        "value": "6.0 g"
+      },
+      {
+        "label": "Vitamin C",
+        "value": "18.5 mg"
+      },
+      {
+        "label": "Potassium",
+        "value": "460 mg"
+      }
+    ],
+    "bestTime": {
+      "morning": "If eaten traditionally, stick to 2–3 tender leaves occasionally before or with lunch rather than on an empty stomach if sensitive.",
+      "afternoon": "Best enjoyed as a tiny crispy garnish in midday dishes like Neem Begun alongside warm rice and vegetables."
+    },
+    "healthScore": {
+      "overall": 7.9,
+      "ratingText": "Moderate",
+      "breakdown": {
+        "heart": 7.8,
+        "brain": 7.6,
+        "energy": 7.7,
+        "immunity": 8.4,
+        "skin": 8.2
+      }
+    },
+    "howToEat": {
+      "recommendedDose": "Strictly tiny culinary amounts: 2 to 4 tender young leaves occasionally, never bulk salads or daily concentrated extracts.",
+      "bullets": [
+        "Lightly fry crisp tender young leaves in a drop of mustard oil or ghee and crumble over sauteed eggplant (Neem Begun).",
+        "Pair in tiny pinches with sweet-sour tamarind/jaggery balance in festive seasonal chutneys.",
+        "Wash leaves thoroughly before cooking and discard tough bitter woody stems.",
+        "Never consume neem seed oil internally — only minimal culinary leaf or blossom amounts are food-safe for healthy adults."
+      ],
+      "image": "/spices/images/neem-leaves.webp"
+    },
+    "cautions": [
+      "Consume only in tiny traditional culinary portions (2 to 4 tender leaves occasionally); large daily doses or concentrated extracts can stress the liver or kidneys.",
+      "Avoid during pregnancy, breastfeeding, when trying to conceive, and in infants or young children.",
+      "Never ingest neem seed oil internally; monitor blood sugar if taking diabetes medications and consult a doctor if you have autoimmune conditions."
+    ],
+    "comparison": {
+      "target": {
+        "id": "neem-leaves",
+        "name": "Neem Leaves",
+        "serving": "Per 100g (micro-portion herb)",
+        "image": "/spices/images/neem-leaves.webp",
+        "calories": 105,
+        "protein": "7.1 g",
+        "fiber": "6.0 g",
+        "omega3": "18.5mg Vit C",
+        "bestFor": "Micro-portion bitter herb"
+      },
+      "competitor": {
+        "id": "tulsi",
+        "name": "Tulsi (Holy Basil)",
+        "serving": "Per 100g",
+        "image": "/spices/images/tulsi.webp",
+        "calories": 23,
+        "protein": "3.2 g",
+        "fiber": "1.6 g",
+        "omega3": "Adaptogen Herb",
+        "bestFor": "Gentle daily tea & wellness"
+      }
+    },
+    "didYouKnow": {
+      "fact": "Young spring neem leaves are paired with cubed eggplant in classic Bengali \"Neem Begun\" — gently frying them tames the intense bitterness while preserving crispness.",
+      "image": "/spices/images/neem-leaves.webp"
+    },
+    "similarFoods": [
+      {
+        "id": "tulsi",
+        "name": "Tulsi (Holy Basil)",
+        "score": 9.7,
+        "image": "/spices/images/tulsi.webp"
+      },
+      {
+        "id": "curry-leaves",
+        "name": "Curry Leaves",
+        "score": 9.7,
+        "image": "/spices/images/curry-leaves.webp"
+      },
+      {
+        "id": "kaffir-lime-leaves",
+        "name": "Kaffir Lime Leaves",
+        "score": 9.5,
+        "image": "/spices/images/kaffir-lime-leaves.webp"
+      },
+      {
+        "id": "turmeric",
+        "name": "Turmeric",
+        "score": 9.3,
+        "image": "/spices/images/turmeric.webp"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are neem leaves safe to eat every day?",
+        "answer": "Neem leaves are best kept to occasional, tiny culinary amounts (2 to 4 tender leaves). Eating large quantities daily or taking concentrated extracts is not recommended, especially during pregnancy, for children, or with liver/kidney or blood-sugar medications."
+      },
+      {
+        "question": "Is neem leaf different from neem oil?",
+        "answer": "Yes. Fresh tender neem leaves are used in tiny culinary portions, whereas neem seed oil is toxic when swallowed and should strictly be avoided for internal consumption."
+      }
+    ]
   }
 }
