@@ -21,8 +21,8 @@ import {
   Shield,
   Utensils,
   Sun,
-  Star,
   Share2,
+  Download,
   ChevronLeft,
   ChevronRight,
   ArrowRight,
@@ -35,11 +35,23 @@ import {
   LayoutGrid,
   List as ListIcon,
   Sparkles,
-  Bookmark,
   X,
 } from 'lucide-react';
 
 import healthyTipsData from '../../data/healthyTipsData.json';
+import { withBasePath } from '../../utils/shareUtils';
+import { ShareFoodModal } from '../../components/modals/ShareFoodModal';
+
+interface StatusTipTarget {
+  title: string;
+  description: string;
+  imageSrc: string;
+  category: string;
+  tags: string[];
+  cardLabel: string;
+  modalTitle: string;
+  sharePath: string;
+}
 
 interface TipItem {
   id: string;
@@ -75,10 +87,9 @@ export default function HealthyTipsPage() {
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Healthy Tips');
   const [activeCategory, setActiveCategory] = useState('All Tips');
-  const [showSavedOnly, setShowSavedOnly] = useState(false);
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [savedTips, setSavedTips] = useState<string[]>([]);
   const [selectedTip, setSelectedTip] = useState<TipItem | null>(null);
+  const [statusTipTarget, setStatusTipTarget] = useState<StatusTipTarget | null>(null);
   const [tipOfDayIndex, setTipOfDayIndex] = useState(0);
 
   // Newsletter State
@@ -91,7 +102,7 @@ export default function HealthyTipsPage() {
   useEffect(() => {
     if (!selectedTip) return;
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
+      if (e.key === 'Escape' && !statusTipTarget) {
         setSelectedTip(null);
       }
     };
@@ -101,13 +112,7 @@ export default function HealthyTipsPage() {
       document.body.style.overflow = '';
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [selectedTip]);
-
-  const toggleSaveTip = (id: string) => {
-    setSavedTips((prev) =>
-      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
-    );
-  };
+  }, [selectedTip, statusTipTarget]);
 
   const handleShareTip = (tip: TipItem) => {
     if (typeof window !== 'undefined') {
@@ -116,6 +121,36 @@ export default function HealthyTipsPage() {
       setCopiedShareId(tip.id);
       setTimeout(() => setCopiedShareId(null), 2500);
     }
+  };
+
+  const openTipStatusCard = (tip: TipItem) => {
+    setStatusTipTarget({
+      title: tip.title,
+      description: tip.keyAction
+        ? `${tip.description} Key habit: ${tip.keyAction}`
+        : tip.description,
+      imageSrc: tip.image,
+      category: tip.category,
+      tags: [tip.category, tip.benefitTag, tip.readTime].filter(Boolean) as string[],
+      cardLabel: 'HEALTHY TIP',
+      modalTitle: 'WhatsApp / Instagram / Facebook Tip Status Card',
+      sharePath: `/healthy-tips/#tip-${tip.id}`,
+    });
+  };
+
+  const openTipOfDayStatusCard = () => {
+    const quote = healthyTipsData.tipsOfDay[tipOfDayIndex]?.quote || '';
+    const visualTip = dailyTips[tipOfDayIndex % dailyTips.length];
+    setStatusTipTarget({
+      title: 'Tip of the Day',
+      description: quote,
+      imageSrc: visualTip?.image || '/images/tips/tip-10-post-meal-walk.webp',
+      category: visualTip?.category || 'Daily Habit',
+      tags: ['Tip of the Day', visualTip?.category || 'Daily Habit', 'Healthy Living'],
+      cardLabel: 'TIP OF THE DAY',
+      modalTitle: 'WhatsApp / Instagram / Facebook Tip Status Card',
+      sharePath: '/healthy-tips/',
+    });
   };
 
   const handleNewsletterSubmit = (e: React.FormEvent) => {
@@ -179,11 +214,10 @@ export default function HealthyTipsPage() {
 
   const filteredTips = useMemo(() => {
     return dailyTips.filter((tip) => {
-      if (showSavedOnly && !savedTips.includes(tip.id)) return false;
       if (activeCategory === 'All Tips') return true;
       return tip.category.toLowerCase() === activeCategory.toLowerCase();
     });
-  }, [dailyTips, activeCategory, showSavedOnly, savedTips]);
+  }, [dailyTips, activeCategory]);
 
   const {
     visibleCount,
@@ -199,7 +233,7 @@ export default function HealthyTipsPage() {
 
   useEffect(() => {
     resetCount();
-  }, [activeCategory, showSavedOnly, resetCount]);
+  }, [activeCategory, resetCount]);
 
   useEffect(() => {
     const quotes = healthyTipsData.tipsOfDay;
@@ -281,24 +315,9 @@ export default function HealthyTipsPage() {
 
         {/* 3. BROWSE TIPS BY CATEGORY */}
         <div className="space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white tracking-tight">
-              Browse Tips by Category
-            </h2>
-
-            <button
-              type="button"
-              onClick={() => setShowSavedOnly((prev) => !prev)}
-              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-extrabold border transition-all cursor-pointer ${
-                showSavedOnly
-                  ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
-                  : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-amber-300'
-              }`}
-            >
-              <Bookmark className={`w-3.5 h-3.5 ${showSavedOnly ? 'fill-white' : 'text-amber-500'}`} />
-              <span>Saved ({savedTips.length})</span>
-            </button>
-          </div>
+          <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Browse Tips by Category
+          </h2>
 
           <div className="flex flex-wrap items-center gap-2">
             {healthyTipsData.categories.map((cat) => {
@@ -307,24 +326,19 @@ export default function HealthyTipsPage() {
               return (
                 <button
                   key={cat.id}
-                  onClick={() => {
-                    setActiveCategory(cat.id);
-                    setShowSavedOnly(false);
-                  }}
-                  className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
-                    isActive
+                  onClick={() => setActiveCategory(cat.id)}
+                  className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer ${isActive
                       ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/20'
                       : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800'
-                  }`}
+                    }`}
                 >
                   {getCategoryIcon(cat.icon)}
                   <span>{cat.label}</span>
                   <span
-                    className={`px-1.5 py-0.5 rounded-full text-[10px] font-black ${
-                      isActive
+                    className={`px-1.5 py-0.5 rounded-full text-[10px] font-black ${isActive
                         ? 'bg-white/20 text-white'
                         : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
-                    }`}
+                      }`}
                   >
                     {count}
                   </span>
@@ -341,7 +355,7 @@ export default function HealthyTipsPage() {
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
                 <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                  {showSavedOnly ? 'Saved Healthy Tips' : activeCategory === 'All Tips' ? 'Daily Healthy Tips' : `${activeCategory} Tips`}
+                  {activeCategory === 'All Tips' ? 'Daily Healthy Tips' : `${activeCategory} Tips`}
                 </h2>
                 <span className="px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] font-extrabold text-slate-600 dark:text-slate-300">
                   {filteredTips.length} {filteredTips.length === 1 ? 'tip' : 'tips'}
@@ -354,11 +368,10 @@ export default function HealthyTipsPage() {
                   type="button"
                   onClick={() => setViewMode('grid')}
                   aria-label="Card grid view"
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${
-                    viewMode === 'grid'
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${viewMode === 'grid'
                       ? 'bg-emerald-600 text-white shadow-xs'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                  }`}
+                    }`}
                 >
                   <LayoutGrid className="w-3.5 h-3.5" />
                   <span>Cards</span>
@@ -367,11 +380,10 @@ export default function HealthyTipsPage() {
                   type="button"
                   onClick={() => setViewMode('list')}
                   aria-label="List view"
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${
-                    viewMode === 'list'
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${viewMode === 'list'
                       ? 'bg-emerald-600 text-white shadow-xs'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                  }`}
+                    }`}
                 >
                   <ListIcon className="w-3.5 h-3.5" />
                   <span>List</span>
@@ -381,21 +393,16 @@ export default function HealthyTipsPage() {
 
             {filteredTips.length === 0 ? (
               <div className="bg-white dark:bg-slate-900 rounded-3xl p-10 border border-slate-200/90 dark:border-slate-800 text-center space-y-3">
-                <Bookmark className="w-9 h-9 text-slate-300 dark:text-slate-600 mx-auto" />
+                <Sparkles className="w-9 h-9 text-slate-300 dark:text-slate-600 mx-auto" />
                 <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                  {showSavedOnly ? 'No saved tips yet' : 'No tips in this category'}
+                  No tips in this category
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                  {showSavedOnly
-                    ? 'Tap the star on any tip card to bookmark your favorite daily habits here.'
-                    : 'Try selecting All Tips to explore all wellness guides.'}
+                  Try selecting All Tips to explore all wellness guides.
                 </p>
                 <button
                   type="button"
-                  onClick={() => {
-                    setShowSavedOnly(false);
-                    setActiveCategory('All Tips');
-                  }}
+                  onClick={() => setActiveCategory('All Tips')}
                   className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors cursor-pointer"
                 >
                   Show All {dailyTips.length} Tips
@@ -410,7 +417,6 @@ export default function HealthyTipsPage() {
                 }
               >
                 {filteredTips.slice(0, visibleCount).map((tip) => {
-                  const isSaved = savedTips.includes(tip.id);
                   const badgeStyle = CATEGORY_BADGE_STYLE[tip.category] || 'bg-emerald-600 text-white';
 
                   return (
@@ -427,26 +433,24 @@ export default function HealthyTipsPage() {
                           setSelectedTip(tip);
                         }
                       }}
-                      className={`bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-xs hover:shadow-lg hover:-translate-y-0.5 hover:border-emerald-300/80 dark:hover:border-emerald-700/70 transition-all duration-200 overflow-hidden cursor-pointer flex group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-                        viewMode === 'grid'
+                      className={`bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-xs hover:shadow-lg hover:-translate-y-0.5 hover:border-emerald-300/80 dark:hover:border-emerald-700/70 transition-all duration-200 overflow-hidden cursor-pointer flex group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${viewMode === 'grid'
                           ? 'flex-col h-full'
                           : 'flex-row items-center p-3 gap-3.5'
-                      }`}
+                        }`}
                     >
                       {/* Compact Thumbnail */}
                       <div
-                        className={`relative overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0 ${
-                          viewMode === 'grid'
+                        className={`relative overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0 ${viewMode === 'grid'
                             ? 'h-32 w-full'
                             : 'w-20 h-20 sm:w-24 sm:h-24 rounded-xl'
-                        }`}
+                          }`}
                       >
                         <img
-                          src={tip.image}
+                          src={withBasePath(tip.image)}
                           alt={tip.title}
                           loading="lazy"
                           onError={(e) => {
-                            (e.target as HTMLImageElement).src = '/images/categories/fruits.webp';
+                            (e.target as HTMLImageElement).src = withBasePath('/images/categories/fruits.webp');
                           }}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
@@ -456,31 +460,12 @@ export default function HealthyTipsPage() {
                         <span className={`absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-extrabold shadow-xs ${badgeStyle}`}>
                           {tip.category}
                         </span>
-
-                        {/* Top-right Save Star */}
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            toggleSaveTip(tip.id);
-                          }}
-                          aria-label={isSaved ? `Unsave ${tip.title}` : `Save ${tip.title}`}
-                          aria-pressed={isSaved}
-                          className={`absolute top-2 right-2 w-7 h-7 rounded-full backdrop-blur-md flex items-center justify-center transition-all shadow-xs cursor-pointer z-10 ${
-                            isSaved
-                              ? 'bg-amber-500 text-white'
-                              : 'bg-white/90 dark:bg-slate-900/90 text-slate-600 dark:text-slate-300 hover:scale-110'
-                          }`}
-                        >
-                          <Star className={`w-3.5 h-3.5 ${isSaved ? 'fill-white' : ''}`} />
-                        </button>
                       </div>
 
                       {/* Compact Body */}
                       <div
-                        className={`flex-1 flex flex-col justify-between min-w-0 ${
-                          viewMode === 'grid' ? 'p-3.5 space-y-2.5' : 'space-y-1.5'
-                        }`}
+                        className={`flex-1 flex flex-col justify-between min-w-0 ${viewMode === 'grid' ? 'p-3.5 space-y-2.5' : 'space-y-1.5'
+                          }`}
                       >
                         <div className="space-y-1">
                           <h3 className="text-sm font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors leading-snug line-clamp-2">
@@ -492,16 +477,32 @@ export default function HealthyTipsPage() {
                         </div>
 
                         {/* Compact Footer */}
-                        <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-[11px]">
+                        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800 text-[11px]">
                           <span className="inline-flex items-center gap-1 font-semibold text-slate-400">
                             <Clock className="w-3 h-3" />
                             <span>{tip.readTime}</span>
                           </span>
 
-                          <span className="inline-flex items-center gap-1 font-extrabold text-emerald-600 dark:text-emerald-400 group-hover:underline">
-                            <span>View Tip</span>
-                            <ArrowRight className="w-3 h-3 transition-transform group-hover:translate-x-0.5" />
-                          </span>
+                          <div className="flex items-center gap-2">
+                            <button
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                openTipStatusCard(tip);
+                              }}
+                              title="WhatsApp / Instagram / Facebook Tip Status Card"
+                              aria-label={`Download Tip Status Card for ${tip.title}`}
+                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-bold hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
+                            >
+                              <Download className="w-3 h-3" aria-hidden="true" />
+                              <span>Tip Status Card</span>
+                            </button>
+
+                            <span className="inline-flex items-center gap-1 font-extrabold text-emerald-600 dark:text-emerald-400 group-hover:underline">
+                              <span>View Tip</span>
+                              <ArrowRight className="w-3 h-3 transition-transform group-hover:translate-x-0.5" />
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </article>
@@ -543,10 +544,10 @@ export default function HealthyTipsPage() {
 
                     <div className="w-12 h-12 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
                       <img
-                        src={pop.image}
+                        src={withBasePath(pop.image)}
                         alt={pop.title}
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src = '/images/categories/fruits.webp';
+                          (e.target as HTMLImageElement).src = withBasePath('/images/categories/fruits.webp');
                         }}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform"
                       />
@@ -566,10 +567,7 @@ export default function HealthyTipsPage() {
 
               <div className="pt-2 text-center border-t border-slate-100 dark:border-slate-800">
                 <button
-                  onClick={() => {
-                    setShowSavedOnly(false);
-                    setActiveCategory('All Tips');
-                  }}
+                  onClick={() => setActiveCategory('All Tips')}
                   className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
                   <span>View All {dailyTips.length} Tips</span>
@@ -579,10 +577,31 @@ export default function HealthyTipsPage() {
             </div>
 
             {/* Sidebar 2: Tip of the Day */}
-            <div className="bg-[#f7f9f2] dark:bg-slate-900 rounded-3xl p-5 border border-emerald-100/60 dark:border-slate-800 shadow-xs space-y-4 relative overflow-hidden">
-              <div className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
-                <Sun className="w-4 h-4" />
-                <h3 className="text-xs font-extrabold uppercase tracking-wider">Tip of the Day</h3>
+            <div className="bg-[#f7f9f2] dark:bg-slate-900 rounded-3xl p-5 border border-emerald-100/60 dark:border-slate-800 shadow-xs space-y-4 relative">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
+                  <Sun className="w-4 h-4" />
+                  <h3 className="text-xs font-extrabold uppercase tracking-wider">Tip of the Day</h3>
+                </div>
+
+                <div className="relative group/totdstatus shrink-0">
+                  <button
+                    type="button"
+                    onClick={openTipOfDayStatusCard}
+                    aria-label="Download WhatsApp, Instagram & Facebook Tip of the Day Status Card"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-800/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
+                  >
+                    <Download className="w-3 h-3" aria-hidden="true" />
+                    <span>Tip Status Card</span>
+                  </button>
+
+                  <div
+                    role="tooltip"
+                    className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/totdstatus:opacity-100 group-hover/totdstatus:translate-y-0 group-focus-within/totdstatus:opacity-100 group-focus-within/totdstatus:translate-y-0 transition-all duration-150 z-30"
+                  >
+                    WhatsApp / Instagram / Facebook Tip Status Card
+                  </div>
+                </div>
               </div>
 
               <div className="grid grid-cols-12 gap-3 items-center">
@@ -594,10 +613,10 @@ export default function HealthyTipsPage() {
                 <div className="col-span-4 flex justify-end">
                   <div className="w-16 h-16 rounded-2xl overflow-hidden border border-emerald-100 dark:border-slate-800">
                     <img
-                      src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=300&q=80"
-                      alt="Walking in park"
+                      src={withBasePath(dailyTips[tipOfDayIndex % dailyTips.length]?.image || '/images/tips/tip-10-post-meal-walk.webp')}
+                      alt={dailyTips[tipOfDayIndex % dailyTips.length]?.title || 'Daily wellness habit'}
                       onError={(e) => {
-                        (e.target as HTMLImageElement).src = '/images/categories/fruits.webp';
+                        (e.target as HTMLImageElement).src = withBasePath('/images/categories/fruits.webp');
                       }}
                       className="w-full h-full object-cover"
                     />
@@ -687,10 +706,10 @@ export default function HealthyTipsPage() {
             {/* Modal Image Banner */}
             <div className="relative h-56 sm:h-64 w-full bg-slate-100 dark:bg-slate-800">
               <img
-                src={selectedTip.image}
+                src={withBasePath(selectedTip.image)}
                 alt={selectedTip.title}
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = '/images/categories/fruits.webp';
+                  (e.target as HTMLImageElement).src = withBasePath('/images/categories/fruits.webp');
                 }}
                 className="w-full h-full object-cover"
               />
@@ -707,13 +726,9 @@ export default function HealthyTipsPage() {
 
               <div className="absolute bottom-4 left-5 right-5 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="px-2.5 py-1 rounded-full bg-white/95 dark:bg-slate-900/95 text-slate-900 dark:text-white text-xs font-black">
-                    Tip #{selectedTip.id}
-                  </span>
                   <span
-                    className={`px-3 py-1 rounded-full text-xs font-extrabold ${
-                      CATEGORY_BADGE_STYLE[selectedTip.category] || 'bg-emerald-600 text-white'
-                    }`}
+                    className={`px-3 py-1 rounded-full text-xs font-extrabold ${CATEGORY_BADGE_STYLE[selectedTip.category] || 'bg-emerald-600 text-white'
+                      }`}
                   >
                     {selectedTip.category}
                   </span>
@@ -783,22 +798,15 @@ export default function HealthyTipsPage() {
 
               {/* Modal Actions & Prev/Next Footer */}
               <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
-                    onClick={() => toggleSaveTip(selectedTip.id)}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-extrabold transition-colors cursor-pointer ${
-                      savedTips.includes(selectedTip.id)
-                        ? 'bg-amber-500 text-white border-amber-500'
-                        : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-amber-400'
-                    }`}
+                    onClick={() => openTipStatusCard(selectedTip)}
+                    aria-label={`Download Tip Status Card for ${selectedTip.title}`}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-extrabold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
                   >
-                    <Star
-                      className={`w-3.5 h-3.5 ${
-                        savedTips.includes(selectedTip.id) ? 'fill-white' : ''
-                      }`}
-                    />
-                    <span>{savedTips.includes(selectedTip.id) ? 'Saved' : 'Save Tip'}</span>
+                    <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Tip Status Card</span>
                   </button>
 
                   <button
@@ -819,9 +827,8 @@ export default function HealthyTipsPage() {
                         const prevIdx = (selectedIndex - 1 + filteredTips.length) % filteredTips.length;
                         setSelectedTip(filteredTips[prevIdx]);
                       }}
-                      className={`inline-flex items-center gap-1 px-3 py-2 rounded-xl border text-xs font-extrabold cursor-pointer ${
-                        CATEGORY_PILL_SOFT[selectedTip.category] || CATEGORY_PILL_SOFT.Nutrition
-                      }`}
+                      className={`inline-flex items-center gap-1 px-3 py-2 rounded-xl border text-xs font-extrabold cursor-pointer ${CATEGORY_PILL_SOFT[selectedTip.category] || CATEGORY_PILL_SOFT.Nutrition
+                        }`}
                     >
                       <ChevronLeft className="w-3.5 h-3.5" />
                       <span>Prev</span>
@@ -832,9 +839,8 @@ export default function HealthyTipsPage() {
                         const nextIdx = (selectedIndex + 1) % filteredTips.length;
                         setSelectedTip(filteredTips[nextIdx]);
                       }}
-                      className={`inline-flex items-center gap-1 px-3 py-2 rounded-xl border text-xs font-extrabold cursor-pointer ${
-                        CATEGORY_PILL_SOFT[selectedTip.category] || CATEGORY_PILL_SOFT.Nutrition
-                      }`}
+                      className={`inline-flex items-center gap-1 px-3 py-2 rounded-xl border text-xs font-extrabold cursor-pointer ${CATEGORY_PILL_SOFT[selectedTip.category] || CATEGORY_PILL_SOFT.Nutrition
+                        }`}
                     >
                       <span>Next</span>
                       <ChevronRight className="w-3.5 h-3.5" />
@@ -846,6 +852,23 @@ export default function HealthyTipsPage() {
           </div>
         </div>
       )}
+
+      <ShareFoodModal
+        isOpen={statusTipTarget !== null}
+        onClose={() => setStatusTipTarget(null)}
+        title={statusTipTarget?.title || 'Healthy Tip'}
+        description={statusTipTarget?.description || ''}
+        imageSrc={statusTipTarget?.imageSrc || '/images/tips/tip-10-post-meal-walk.webp'}
+        category={statusTipTarget?.category || 'Healthy Tips'}
+        tags={statusTipTarget?.tags || ['Healthy Tips']}
+        sharePath={statusTipTarget?.sharePath || '/healthy-tips/'}
+        useStatusCard
+        modalTitle={statusTipTarget?.modalTitle || 'WhatsApp / Instagram / Facebook Tip Status Card'}
+        cardLabel={statusTipTarget?.cardLabel || 'HEALTHY TIP'}
+        footerPrefix="For full tips visit - "
+        footerSubtext="Healthy Awareness • Daily wellness habits, steps & nutrition tips"
+        downloadLabel="Tip Status Card"
+      />
 
       <Footer />
     </div>

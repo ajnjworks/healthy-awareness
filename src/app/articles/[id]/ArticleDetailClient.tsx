@@ -1,7 +1,5 @@
 'use client';
 
-'use client';
-
 import { useTheme } from '@/utils/useTheme';
 
 import React, { useState } from 'react';
@@ -14,7 +12,6 @@ import { HeroBanner } from '../../../components/common/HeroBanner';
 import {
   Clock,
   Calendar,
-  Eye,
   CheckCircle2,
   ShieldCheck,
   Mail,
@@ -25,6 +22,8 @@ import {
   Leaf,
   MessageCircle,
   Copy,
+  Check,
+  Share2,
   Sparkles,
   HelpCircle,
   BookOpen,
@@ -33,6 +32,8 @@ import {
 
 import articlesRaw from '../../../data/articlesData.json';
 import { getArticleById, ArticleDetailData } from '../../../data/articleGuidesData';
+import { withBasePath } from '@/utils/shareUtils';
+import { ShareFoodModal } from '../../../components/modals/ShareFoodModal';
 
 export default function ArticleDetailClient() {
   const params = useParams();
@@ -40,6 +41,7 @@ export default function ArticleDetailClient() {
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Articles');
   const [copied, setCopied] = useState(false);
+  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
@@ -65,11 +67,14 @@ export default function ArticleDetailClient() {
     }
   };
 
-  const handleCopyLink = () => {
-    if (typeof window !== 'undefined') {
-      navigator.clipboard.writeText(window.location.href);
+  const handleCopyLink = async () => {
+    if (typeof window === 'undefined') return;
+    try {
+      await navigator.clipboard.writeText(window.location.href);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard blocked
     }
   };
 
@@ -83,34 +88,90 @@ export default function ArticleDetailClient() {
     }, 4000);
   };
 
+  // Look up matching card/popular entry if no rich guide exists yet
+  const matchedListItem = (articlesRaw.articleList || []).find(
+    (a) => a.id === articleKey || a.slug === articleKey
+  );
+  const matchedPopularItem = (articlesRaw.popularSidebar || []).find((p) => p.id === articleKey);
+  const isSuperfoodsGuide =
+    !guideData &&
+    (!matchedListItem && !matchedPopularItem
+      ? true
+      : articleKey === '10-superfoods' || articleKey === 'superfoods-for-immune-system');
+
   // Active article data
-  const article = guideData || {
-    id: '10-superfoods',
-    category: articlesRaw.articleDetail.category,
-    categorySlug: 'nutrition',
-    categoryColor: 'text-emerald-700 dark:text-emerald-400',
-    title: articlesRaw.articleDetail.title,
-    subtitle: articlesRaw.articleDetail.subtitle,
-    readTime: articlesRaw.articleDetail.readTime,
-    date: articlesRaw.articleDetail.date,
-    views: articlesRaw.articleDetail.views,
+  const article: ArticleDetailData = guideData || {
+    id: matchedListItem?.id || matchedPopularItem?.id || '10-superfoods',
+    category: matchedListItem?.category || articlesRaw.articleDetail.category,
+    categorySlug: matchedListItem?.categorySlug || 'nutrition',
+    categoryColor: matchedListItem?.categoryColor || 'text-emerald-700 dark:text-emerald-400',
+    title: matchedListItem?.title || matchedPopularItem?.title || articlesRaw.articleDetail.title,
+    subtitle:
+      matchedListItem?.description ||
+      (matchedPopularItem
+        ? `Practical, evidence-informed nutrition guidance on ${matchedPopularItem.title.toLowerCase()}.`
+        : articlesRaw.articleDetail.subtitle),
+    readTime: matchedListItem?.readTime || matchedPopularItem?.readTime || articlesRaw.articleDetail.readTime,
+    date: matchedListItem?.date || articlesRaw.articleDetail.date,
     author: articlesRaw.articleDetail.author,
-    heroImage: articlesRaw.articleDetail.heroImage,
-    intro: articlesRaw.articleDetail.intro,
-    sections: [],
+    heroImage: matchedListItem?.image || matchedPopularItem?.image || articlesRaw.articleDetail.heroImage,
+    intro: isSuperfoodsGuide
+      ? articlesRaw.articleDetail.intro
+      : `${matchedListItem?.description || matchedPopularItem?.title || ''} Explore whole-food habits, key micronutrients, and sustainable daily routines grounded in natural dietary balance.`.trim(),
+    sections: isSuperfoodsGuide
+      ? []
+      : [
+          {
+            number: 1,
+            title: 'Core Whole-Food Principles',
+            subtitle: 'Building nutrient density consistently every day',
+            content:
+              'Prioritize minimally processed whole ingredients—fresh seasonal produce, intact dietary fiber, natural healthy fats, and fermented or mineral-rich pantry staples. Small, consistent daily habits deliver stronger metabolic and cellular benefits than extreme short-term diets.',
+            bestPractice: 'Include a variety of colorful whole foods across every meal for synergistic micronutrient uptake.',
+          },
+          {
+            number: 2,
+            title: 'Practical Preparation & Timing',
+            subtitle: 'Maximizing absorption while preserving natural compounds',
+            content:
+              'Gentle cooking methods such as steaming, light sautéing, and soaking seeds or legumes unlock minerals while safeguarding heat-sensitive vitamins like Vitamin C and folate.',
+            bestPractice: 'Pair fat-soluble phytonutrients with cold-pressed oils, nuts, or seeds for optimal digestion.',
+          },
+        ],
     keyTakeaways: [
-      'Including a variety of nutrient-rich superfoods in your diet can naturally strengthen your immune system.',
-      'Whole food nutrients act synergistically to support longevity, cardiovascular integrity and gut vitality.',
+      'Prioritize intact whole foods rich in natural fiber, phytonutrients, and essential micronutrients.',
+      'Pair complementary ingredients (such as Vitamin C with plant iron, or healthy fats with fat-soluble carotenoids).',
+      'Stay consistent with balanced meal timing, hydration, and mindful preparation methods.',
     ],
     faqs: [],
     relatedFoods: [
       { name: 'Apple', url: '/healthy-foods/fruits/apple', image: '/fruits/images/apple.webp', tag: 'Fiber & Quercetin' },
-      { name: 'Banana', url: '/healthy-foods/fruits/banana', image: '/fruits/images/banana.webp', tag: 'Potassium & Energy' },
       { name: 'Orange', url: '/healthy-foods/fruits/orange', image: '/fruits/images/orange.webp', tag: 'Vitamin C & Bioflavonoids' },
+      { name: 'Banana', url: '/healthy-foods/fruits/banana', image: '/fruits/images/banana.webp', tag: 'Potassium & Energy' },
     ],
   };
 
-  const legacySuperfoods = articlesRaw.superfoodsDetail;
+  const legacySuperfoods = isSuperfoodsGuide ? articlesRaw.superfoodsDetail : [];
+
+  const formatHighlightTag = (raw: string, maxLen = 36): string => {
+    const cleaned = (raw || '')
+      .replace(/\s*\([^)]*\)?/g, '')
+      .split('—')[0]
+      .split(':')[0]
+      .split(',')[0]
+      .replace(/[.!?;:\-(\s]+$/, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (!cleaned) return '';
+    if (cleaned.length <= maxLen) return cleaned;
+    const cut = cleaned.slice(0, maxLen - 3).replace(/\s+\S*$/, '').replace(/[,;:\-(\s]+$/, '');
+    return `${cut || cleaned.slice(0, maxLen - 3)}...`;
+  };
+
+  const modalHighlightTags = [
+    article.readTime,
+    ...article.keyTakeaways.slice(0, 2).map((t) => formatHighlightTag(t)).filter(Boolean),
+  ];
 
   return (
     <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
@@ -152,29 +213,24 @@ export default function ArticleDetailClient() {
                 <Calendar className="w-3.5 h-3.5 text-emerald-600" />
                 <span>{article.date}</span>
               </div>
-              <div className="flex items-center gap-1.5">
-                <Eye className="w-3.5 h-3.5 text-emerald-600" />
-                <span>{article.views}</span>
-              </div>
 
               <div className="flex items-center gap-2 pl-2 border-l border-slate-200 dark:border-slate-700">
                 <img
-                  src={article.author.avatar}
+                  src={withBasePath(article.author.avatar)}
                   alt={article.author.name}
-                  className="w-6 h-6 rounded-full object-cover"
+                  className="w-6 h-6 rounded-full object-contain bg-emerald-50 dark:bg-emerald-950/60 p-0.5"
                 />
                 <span className="text-slate-900 dark:text-white font-bold">By {article.author.name}</span>
               </div>
             </div>
           }
           rightContent={
-            <div className="relative w-48 h-48 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-xl ring-4 sm:ring-8 ring-emerald-50 dark:ring-emerald-950/40 shrink-0 max-w-full">
+            <div className="relative w-48 h-48 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-xl ring-4 sm:ring-8 ring-emerald-50 dark:ring-emerald-950/40 shrink-0 max-w-full bg-slate-100 dark:bg-slate-800">
               <img
-                src={article.heroImage}
+                src={withBasePath(article.heroImage)}
                 alt={article.title}
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src =
-                    'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80';
+                  (e.target as HTMLImageElement).src = withBasePath('/images/articles/eat-fruits.webp');
                 }}
                 className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
               />
@@ -184,65 +240,102 @@ export default function ArticleDetailClient() {
 
         {/* SOCIAL SHARE & ACTION BAR */}
         <div className="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             <span className="text-xs font-bold text-slate-700 dark:text-slate-300">Share this guide</span>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <button
-                onClick={() =>
+                type="button"
+                onClick={() => {
+                  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
                   window.open(
-                    `https://facebook.com/sharer/sharer.php?u=${encodeURIComponent(
-                      typeof window !== 'undefined' ? window.location.href : ''
-                    )}`,
-                    '_blank'
-                  )
-                }
+                    `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(currentUrl)}`,
+                    '_blank',
+                    'noopener,noreferrer'
+                  );
+                }}
                 aria-label="Share on Facebook"
-                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
+                title="Share on Facebook"
+                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-sky-600 hover:text-white transition-colors cursor-pointer"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                 </svg>
               </button>
               <button
-                onClick={() =>
+                type="button"
+                onClick={() => {
+                  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+                  const tweetText = `${article.title} — ${article.subtitle}`;
                   window.open(
-                    `https://twitter.com/intent/tweet?url=${encodeURIComponent(
-                      typeof window !== 'undefined' ? window.location.href : ''
-                    )}`,
-                    '_blank'
-                  )
-                }
+                    `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(currentUrl)}`,
+                    '_blank',
+                    'noopener,noreferrer'
+                  );
+                }}
                 aria-label="Share on X"
-                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
+                title="Share on X"
+                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-900 hover:text-white transition-colors cursor-pointer"
               >
-                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                 </svg>
               </button>
               <button
-                onClick={() =>
+                type="button"
+                onClick={() => {
+                  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+                  const waText = `*${article.title}*\n${article.subtitle}\n${currentUrl}`;
                   window.open(
-                    `https://api.whatsapp.com/send?text=${encodeURIComponent(
-                      typeof window !== 'undefined' ? window.location.href : ''
-                    )}`,
-                    '_blank'
-                  )
-                }
+                    `https://wa.me/?text=${encodeURIComponent(waText)}`,
+                    '_blank',
+                    'noopener,noreferrer'
+                  );
+                }}
                 aria-label="Share on WhatsApp"
+                title="Share on WhatsApp"
                 className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
               >
                 <MessageCircle className="w-4 h-4" />
               </button>
               <button
+                type="button"
+                onClick={() => {
+                  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+                  const subject = `${article.title} — Healthy Awareness`;
+                  const body = `${article.title}\r\n\r\n${article.subtitle}\r\n\r\n${currentUrl}`;
+                  window.open(
+                    `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`,
+                    '_blank',
+                    'noopener,noreferrer'
+                  );
+                }}
+                aria-label="Share via Gmail"
+                title="Share via Gmail"
+                className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-rose-600 hover:text-white transition-colors cursor-pointer"
+              >
+                <Mail className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
                 onClick={handleCopyLink}
                 aria-label="Copy Link"
+                title="Copy guide link"
                 className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
               >
-                <Copy className="w-4 h-4" />
+                {copied ? <Check className="w-4 h-4 text-emerald-600 hover:text-white" /> : <Copy className="w-4 h-4" />}
               </button>
               {copied && <span className="text-[11px] font-bold text-emerald-600 animate-fade-in">Copied to clipboard!</span>}
             </div>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setIsShareModalOpen(true)}
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shrink-0"
+          >
+            <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Share Card Template</span>
+          </button>
         </div>
 
         {/* CONTENT GRID */}
@@ -257,9 +350,9 @@ export default function ArticleDetailClient() {
             </div>
 
             {/* Guide Sections */}
-            {guideData ? (
+            {article.sections.length > 0 && !isSuperfoodsGuide ? (
               <div className="space-y-10">
-                {guideData.sections.map((sec, idx) => (
+                {article.sections.map((sec, idx) => (
                   <article key={idx} className="space-y-4 pt-6 border-t border-slate-100 dark:border-slate-800 first:border-t-0 first:pt-0">
                     <div className="flex items-start gap-3.5">
                       {sec.number && (
@@ -287,8 +380,11 @@ export default function ArticleDetailClient() {
                     {sec.image && (
                       <div className="relative aspect-16/9 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shadow-xs">
                         <img
-                          src={sec.image}
+                          src={withBasePath(sec.image)}
                           alt={sec.title}
+                          onError={(e) => {
+                            (e.target as HTMLImageElement).src = withBasePath('/images/articles/eat-fruits.webp');
+                          }}
                           className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                         />
                       </div>
@@ -347,11 +443,14 @@ export default function ArticleDetailClient() {
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-start pt-1">
-                      <div className="sm:col-span-5 relative aspect-16/10 rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
+                      <div className="sm:col-span-5 relative aspect-16/10 rounded-2xl overflow-hidden bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-2 flex items-center justify-center shrink-0">
                         <img
-                          src={item.image}
+                          src={withBasePath(item.image)}
                           alt={item.name}
-                          className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                          onError={(e) => {
+                            (e.target as HTMLImageElement).src = withBasePath('/images/articles/immunity-superfoods.webp');
+                          }}
+                          className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal hover:scale-105 transition-transform duration-500"
                         />
                       </div>
 
@@ -459,15 +558,14 @@ export default function ArticleDetailClient() {
                       className="group flex items-center justify-between p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors border border-transparent hover:border-slate-100 dark:hover:border-slate-800"
                     >
                       <div className="flex items-center gap-3">
-                        <div className="w-11 h-11 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
+                        <div className="w-11 h-11 rounded-xl overflow-hidden bg-slate-100/70 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700/60 p-1 flex items-center justify-center shrink-0">
                           <img
-                            src={food.image}
+                            src={withBasePath(food.image)}
                             alt={food.name}
                             onError={(e) => {
-                              (e.target as HTMLImageElement).src =
-                                'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=200&q=80';
+                              (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
                             }}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                            className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-105 transition-transform"
                           />
                         </div>
                         <div>
@@ -553,6 +651,18 @@ export default function ArticleDetailClient() {
       </main>
 
       <Footer />
+
+      <ShareFoodModal
+        isOpen={isShareModalOpen}
+        onClose={() => setIsShareModalOpen(false)}
+        title={article.title}
+        description={article.subtitle || article.intro}
+        imageSrc={article.heroImage}
+        category={article.category}
+        tags={modalHighlightTags}
+        modalTitle="Share Guide"
+        cardLabel="HEALTH GUIDE"
+      />
     </div>
   );
 }

@@ -167,7 +167,7 @@ export default function ProductDetailClient() {
   const botanicalName = (foodData as any).botanicalName || (currentDetailRecord as any)?.botanicalName;
   const bestFor = (foodData as any).bestFor || (currentDetailRecord as any)?.bestFor;
   const isCoconut = foodData.id?.includes('coconut') || foodData.name?.toLowerCase().includes('coconut');
-  const coconutBanner = 'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=800&q=80';
+  const coconutBanner = '/fruits/images/coconut.webp';
 
   const safeDidYouKnow = {
     fact:

@@ -163,7 +163,7 @@ export function getArticleMetadata(rawId: string): Metadata {
     listItem?.description ||
     `Read ${title} — practical, research-backed nutrition guidance, healthy eating habits, and micronutrient insights.`;
 
-  const image = guide?.heroImage || listItem?.image || DEFAULT_OG_IMAGE;
+  const image = guide?.heroImage || listItem?.image || popItem?.image || DEFAULT_OG_IMAGE;
 
   return createPageMetadata({
     title,

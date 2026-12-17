@@ -38,6 +38,7 @@ import {
 } from 'lucide-react';
 
 import articlesRaw from '../../data/articlesData.json';
+import { withBasePath } from '../../utils/shareUtils';
 
 export default function ArticleListPage() {
   const router = useRouter();
@@ -45,7 +46,6 @@ export default function ArticleListPage() {
   const [activeNav, setActiveNav] = useState('Articles');
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [sortBy, setSortBy] = useState('newest');
-  const [currentPage, setCurrentPage] = useState(1);
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
 
@@ -144,7 +144,6 @@ export default function ArticleListPage() {
                   key={cat.id}
                   onClick={() => {
                     setSelectedCategory(cat.id);
-                    setCurrentPage(1);
                   }}
                   className={`px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer ${isSelected
                       ? 'bg-emerald-700 text-white shadow-xs'
@@ -198,11 +197,10 @@ export default function ArticleListPage() {
                       </span>
                     )}
                     <img
-                      src={art.image}
+                      src={withBasePath(art.image)}
                       alt={art.title}
                       onError={(e) => {
-                        (e.target as HTMLImageElement).src =
-                          'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=500&q=80';
+                        (e.target as HTMLImageElement).src = withBasePath('/images/articles/eat-fruits.webp');
                       }}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl"
                     />
@@ -235,49 +233,6 @@ export default function ArticleListPage() {
                 </div>
               ))}
             </div>
-
-            {/* Pagination Controls */}
-            <div className="flex items-center justify-center gap-1.5 pt-4">
-              <button
-                disabled={currentPage === 1}
-                onClick={() => setCurrentPage((prev) => Math.max(1, prev - 1))}
-                className="w-8 h-8 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-xs font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 cursor-pointer"
-              >
-                &lt;
-              </button>
-
-              {[1, 2, 3, 4].map((page) => (
-                <button
-                  key={page}
-                  onClick={() => setCurrentPage(page)}
-                  className={`w-8 h-8 rounded-full text-xs font-extrabold transition-all cursor-pointer ${currentPage === page
-                      ? 'bg-emerald-700 text-white shadow-xs'
-                      : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100'
-                    }`}
-                >
-                  {page}
-                </button>
-              ))}
-
-              <span className="text-xs text-slate-400 font-bold px-1">...</span>
-
-              <button
-                onClick={() => setCurrentPage(10)}
-                className={`w-8 h-8 rounded-full text-xs font-extrabold transition-all cursor-pointer ${currentPage === 10
-                    ? 'bg-emerald-700 text-white shadow-xs'
-                    : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100'
-                  }`}
-              >
-                10
-              </button>
-
-              <button
-                onClick={() => setCurrentPage((prev) => prev + 1)}
-                className="w-8 h-8 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-xs font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
-              >
-                &gt;
-              </button>
-            </div>
           </div>
 
           {/* Right Sidebar Column (4 Cols) */}
@@ -294,7 +249,6 @@ export default function ArticleListPage() {
                     key={cat.id}
                     onClick={() => {
                       setSelectedCategory(cat.id);
-                      setCurrentPage(1);
                     }}
                     className={`w-full flex items-center justify-between p-2.5 rounded-2xl text-xs font-bold transition-all text-left cursor-pointer ${selectedCategory === cat.id
                         ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300'
@@ -349,8 +303,11 @@ export default function ArticleListPage() {
                       {pop.number}
                     </div>
                     <img
-                      src={pop.image}
+                      src={withBasePath(pop.image)}
                       alt={pop.title}
+                      onError={(e) => {
+                        (e.target as HTMLImageElement).src = withBasePath('/images/articles/eat-fruits.webp');
+                      }}
                       className="w-12 h-12 rounded-xl object-cover shrink-0"
                     />
                     <div className="space-y-0.5 min-w-0">

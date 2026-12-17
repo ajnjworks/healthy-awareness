@@ -97,7 +97,7 @@ export default function LoginPage() {
             {/* Background Potted Plant Image Accent */}
             <div className="hidden lg:block absolute -left-12 -bottom-24 w-80 h-96 pointer-events-none opacity-40 dark:opacity-20 z-0">
               <img
-                src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=800&q=80"
+                src="/images/banners/greens.webp"
                 alt="Fresh house plant"
                 className="w-full h-full object-contain"
               />

@@ -15,7 +15,8 @@ import { HealthRatingBadge } from '../../components/ui/StarRating';
 
 const SEARCH_SORT_OPTIONS: SortOption[] = [
   { value: 'relevance', label: 'Relevance' },
-  { value: 'score', label: 'Score: High to Low' },
+  { value: 'score', label: 'Health Rating: High to Low' },
+  { value: 'score-asc', label: 'Health Rating: Low to High' },
   { value: 'name', label: 'Name: A to Z' },
   { value: 'name-desc', label: 'Name: Z to A' },
 ];
@@ -324,6 +325,8 @@ function SearchResultsContent() {
 
     if (sortBy === 'score') {
       list.sort((a, b) => b.score - a.score);
+    } else if (sortBy === 'score-asc') {
+      list.sort((a, b) => a.score - b.score);
     } else if (sortBy === 'name') {
       list.sort((a, b) => a.name.localeCompare(b.name));
     } else if (sortBy === 'name-desc') {

@@ -25,7 +25,7 @@ const GROCERY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Whole Oats',
     tag: 'Heart Healthy',
     description: 'Rich in soluble beta-glucan fiber that supports cardiovascular health',
-    image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=300&q=80',
+    image: '/groceries/images/oats.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -33,7 +33,7 @@ const GROCERY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Golden Turmeric',
     tag: 'Anti-Inflammatory',
     description: 'Active curcumin compound supporting immunity and cellular vitality',
-    image: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=300&q=80',
+    image: '/spices/images/turmeric.webp',
     tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
   {
@@ -41,7 +41,7 @@ const GROCERY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Toor Dal (Pigeon Pea)',
     tag: 'Plant Protein',
     description: 'Essential staple pulse packed with dietary fiber and clean amino acids',
-    image: 'https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=300&q=80',
+    image: '/groceries/images/toor-dal.webp',
     tagBg: 'bg-orange-200/60 text-orange-800 dark:bg-orange-900/80 dark:text-orange-300',
   },
   {
@@ -49,7 +49,7 @@ const GROCERY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Extra Virgin Olive Oil',
     tag: 'Healthy Fats',
     description: 'Pure cold-pressed oil with polyphenols that promote brain and vascular integrity',
-    image: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=300&q=80',
+    image: '/cooking-oils/images/olive-oil.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
 ];
@@ -188,6 +188,9 @@ export default function GroceriesListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

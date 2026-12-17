@@ -25,7 +25,7 @@ const GREENS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Spinach',
     tag: 'Iron & Vitamin K',
     description: 'Supreme leafy green supporting bone density, vitality & cellular health',
-    image: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=300&q=80',
+    image: '/greens/images/spinach.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -158,6 +158,9 @@ export default function GreensListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

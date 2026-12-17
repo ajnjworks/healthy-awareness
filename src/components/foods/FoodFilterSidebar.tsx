@@ -52,7 +52,7 @@ const DEFAULT_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Mango',
     tag: 'Summer Special',
     description: 'Rich in Vitamin A & antioxidants',
-    image: 'https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=300&q=80',
+    image: '/fruits/images/mango.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -60,7 +60,7 @@ const DEFAULT_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Watermelon',
     tag: 'Hydration Boost',
     description: '92% water content & lycopene',
-    image: 'https://images.unsplash.com/photo-1587049352847-4a222e784d38?auto=format&fit=crop&w=300&q=80',
+    image: '/fruits/images/watermelon.webp',
     tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },
   {
@@ -68,7 +68,7 @@ const DEFAULT_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Strawberry',
     tag: 'Spring Favorite',
     description: 'Loaded with Vitamin C & manganese',
-    image: 'https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=300&q=80',
+    image: '/fruits/images/strawberry.webp',
     tagBg: 'bg-red-200/60 text-red-800 dark:bg-red-900/80 dark:text-red-300',
   },
   {
@@ -76,7 +76,7 @@ const DEFAULT_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Pineapple',
     tag: 'Tropical Delight',
     description: 'Natural bromelain for digestion',
-    image: 'https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=300&q=80',
+    image: '/fruits/images/pineapple.webp',
     tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
 ];

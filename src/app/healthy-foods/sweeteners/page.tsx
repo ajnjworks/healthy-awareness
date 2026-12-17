@@ -108,6 +108,9 @@ export default function SweetenersListingPage() {
     if (sortBy === 'rating') {
       return b.score - a.score;
     }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
+    }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);
     }

@@ -178,7 +178,7 @@ export function buildComparedFood(rawKey: string, portion: '100g' | 'serving' = 
     name: data.name || 'Selected Food',
     localName: data.botanicalName ? `(${data.botanicalName})` : '',
     category: data.category || 'Healthy Food',
-    image: data.image || 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80',
+    image: data.image || '/images/almonds-bowl.webp',
     score,
     description: data.description || '',
     servingSizes,
@@ -239,4 +239,48 @@ export function getAllUniqueFoods(): Array<{
     }
   }
   return Array.from(map.values()).sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export function buildComparisonVerdict(foodA: ComparedFoodData, foodB: ComparedFoodData): string {
+  const higherProtein = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA : foodB;
+  const lowerCal = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA : foodB;
+
+  if (higherProtein.id === lowerCal.id) {
+    return `Both foods offer exceptional nutritional density. ${higherProtein.name} provides superior protein (${higherProtein.metrics.protein.formatted}) with lower overall caloric density, while ${higherProtein.id === foodA.id ? foodB.name : foodA.name} shines in complementary micronutrients and bioavailable plant lipids.`;
+  }
+
+  return `Choose ${higherProtein.name} if your primary health goal is sustained muscle repair and higher dietary fiber (${higherProtein.metrics.fiber.formatted}). Opt for ${lowerCal.name} if you are seeking a lighter caloric profile (${lowerCal.metrics.calories.formatted}) or distinct phytonutrients. Incorporating both into your weekly diet ensures optimal nutritional balance.`;
+}
+
+export function buildComparedFoodWithOverrides(summary: {
+  id?: string;
+  name?: string;
+  image?: string;
+  calories?: number;
+  protein?: string;
+  fiber?: string;
+}): ComparedFoodData {
+  const lookupKey = summary.id && !['target', 'competitor'].includes(summary.id)
+    ? summary.id
+    : summary.name || 'almonds';
+  const base = buildComparedFood(lookupKey, '100g');
+
+  const calRaw = typeof summary.calories === 'number' && Number.isFinite(summary.calories)
+    ? summary.calories
+    : base.metrics.calories.raw;
+  const proteinRaw = summary.protein ? parseFirstNumber(summary.protein) : base.metrics.protein.raw;
+  const fiberRaw = summary.fiber ? parseFirstNumber(summary.fiber) : base.metrics.fiber.raw;
+
+  return {
+    ...base,
+    id: summary.id && !['target', 'competitor'].includes(summary.id) ? summary.id : base.id,
+    name: summary.name || base.name,
+    image: summary.image || base.image,
+    metrics: {
+      ...base.metrics,
+      calories: { raw: calRaw, formatted: `${calRaw} kcal` },
+      protein: { raw: proteinRaw, formatted: summary.protein || `${proteinRaw} g` },
+      fiber: { raw: fiberRaw, formatted: summary.fiber || `${fiberRaw} g` },
+    },
+  };
 }

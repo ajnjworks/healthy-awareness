@@ -26,7 +26,7 @@ const FISHES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Wild Salmon',
     tag: 'Omega-3 EPA/DHA',
     description: 'Premier marine source of anti-inflammatory docosahexaenoic acid and astaxanthin',
-    image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=300&q=80',
+    image: '/fishes/images/salmon.webp',
     tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },
   {
@@ -34,7 +34,7 @@ const FISHES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Coastal Prawns',
     tag: 'Zinc & Selenium',
     description: 'Succulent crustacean delivering lean amino acids, iodine and cellular antioxidant minerals',
-    image: 'https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=300&q=80',
+    image: '/fishes/images/prawn.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -42,7 +42,7 @@ const FISHES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Silver Pomfret',
     tag: 'Lean Protein',
     description: 'Delicate, easily digestible white fish loaded with natural vitamin D and B-complex',
-    image: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=300&q=80',
+    image: '/fishes/images/silver-pomfret.webp',
     tagBg: 'bg-sky-200/60 text-sky-800 dark:bg-sky-900/80 dark:text-sky-300',
   },
   {
@@ -146,6 +146,9 @@ export default function FishesListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

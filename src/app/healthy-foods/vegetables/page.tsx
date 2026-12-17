@@ -25,7 +25,7 @@ const VEG_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Bitter Gourd (Karela)',
     tag: 'Blood Sugar Balance',
     description: 'Traditional gourd supporting insulin sensitivity and metabolism',
-    image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=300&q=80',
+    image: '/vegetables/images/bitter-gourd.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -33,7 +33,7 @@ const VEG_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Broccoli',
     tag: 'Sulforaphane Rich',
     description: 'Cruciferous powerhouse packed with Vitamin C & fiber',
-    image: 'https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=300&q=80',
+    image: '/vegetables/images/broccoli.webp',
     tagBg: 'bg-green-200/60 text-green-800 dark:bg-green-900/80 dark:text-green-300',
   },
   {
@@ -41,7 +41,7 @@ const VEG_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Carrot',
     tag: 'Vision & Skin',
     description: 'High beta-carotene for cellular defense and eye health',
-    image: 'https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=300&q=80',
+    image: '/vegetables/images/carrot.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -49,7 +49,7 @@ const VEG_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Beetroot',
     tag: 'Nitrate Power',
     description: 'Boosts natural stamina, blood flow and heart vitality',
-    image: 'https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=300&q=80',
+    image: '/vegetables/images/beetroot.webp',
     tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },
 ];
@@ -167,6 +167,9 @@ export default function VegetablesListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

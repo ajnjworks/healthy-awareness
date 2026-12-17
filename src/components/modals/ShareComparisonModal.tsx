@@ -6,9 +6,11 @@ import {
   Share2,
   Copy,
   Check,
+  Download,
   Link as LinkIcon,
   Star,
   ExternalLink,
+  Smartphone,
 } from 'lucide-react';
 import type { ComparedFoodData } from '../../utils/foodComparisonHelper';
 import {
@@ -18,6 +20,11 @@ import {
   getRatingTierInfo,
   copyHtmlTemplateAndText,
   resolveAbsoluteAssetUrl,
+  resolveTemplateImageSrc,
+  wrapCanvasText,
+  loadCanvasImage,
+  drawCanvasStar,
+  downloadBlobFile,
 } from '../../utils/shareUtils';
 
 interface ShareComparisonModalProps {
@@ -26,6 +33,8 @@ interface ShareComparisonModalProps {
   foodA: ComparedFoodData;
   foodB: ComparedFoodData;
   summaryText: string;
+  sharePath?: string;
+  useStatusCard?: boolean;
 }
 
 function buildComparisonTemplateHtml(opts: {
@@ -95,30 +104,440 @@ function buildComparisonTemplateHtml(opts: {
 </table>`;
 }
 
+export async function buildComparisonStatusCardBlob(opts: {
+  foodA: ComparedFoodData;
+  foodB: ComparedFoodData;
+  summaryText: string;
+  siteUrlLabel: string;
+}): Promise<Blob | null> {
+  if (typeof document === 'undefined') return null;
+
+  const { foodA, foodB, summaryText, siteUrlLabel } = opts;
+  const cleanSiteName = (siteUrlLabel || '').replace(/^https?:\/\//i, '').trim() || 'Healthy Awareness';
+
+  const canvas = document.createElement('canvas');
+  canvas.width = 1080;
+  canvas.height = 1920;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+
+  // Soft vertical wellness gradient background (9:16 Status / Story)
+  const bgGrad = ctx.createLinearGradient(0, 0, 0, 1920);
+  bgGrad.addColorStop(0, '#ecfdf5');
+  bgGrad.addColorStop(0.45, '#f8fafc');
+  bgGrad.addColorStop(1, '#dcfce7');
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, 1080, 1920);
+
+  // Subtle decorative botanical corner accents
+  ctx.fillStyle = 'rgba(16, 185, 129, 0.08)';
+  ctx.beginPath();
+  ctx.arc(980, 150, 250, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.arc(90, 1740, 270, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Top Header: Brand Logo + Name
+  const headerY = 82;
+  try {
+    const logoImg = await loadCanvasImage('/images/logo-icon.svg');
+    ctx.drawImage(logoImg, 72, headerY, 100, 100);
+  } catch {
+    // Skip if SVG fails to load
+  }
+
+  ctx.textAlign = 'left';
+  ctx.fillStyle = '#0f172a';
+  ctx.font = '800 42px system-ui, -apple-system, sans-serif';
+  ctx.fillText('Healthy', 192, headerY + 48);
+  ctx.fillStyle = '#059669';
+  ctx.font = '700 28px system-ui, -apple-system, sans-serif';
+  ctx.fillText('Awareness', 192, headerY + 86);
+
+  // Top-right badge pill
+  const topPill = 'FOOD COMPARISON';
+  ctx.font = 'bold 23px system-ui, -apple-system, sans-serif';
+  const topPillW = ctx.measureText(topPill).width + 44;
+  ctx.fillStyle = '#ffffff';
+  ctx.beginPath();
+  ctx.roundRect(1080 - 72 - topPillW, headerY + 23, topPillW, 52, 26);
+  ctx.fill();
+  ctx.strokeStyle = '#a7f3d0';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+  ctx.fillStyle = '#047857';
+  ctx.textAlign = 'center';
+  ctx.fillText(topPill, 1080 - 72 - topPillW / 2, headerY + 57);
+
+  // Main White Showcase Card
+  const cardX = 64;
+  const cardY = 224;
+  const cardW = 952;
+  const cardH = 1438;
+
+  ctx.save();
+  ctx.shadowColor = 'rgba(15, 23, 42, 0.08)';
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 16;
+  ctx.fillStyle = '#ffffff';
+  ctx.beginPath();
+  ctx.roundRect(cardX, cardY, cardW, cardH, 48);
+  ctx.fill();
+  ctx.restore();
+
+  ctx.strokeStyle = '#e2e8f0';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.roundRect(cardX, cardY, cardW, cardH, 48);
+  ctx.stroke();
+
+  // Dual Food VS Cards Row
+  const [imgA, imgB] = await Promise.all([
+    loadCanvasImage(foodA.image || '/fruits/images/apple.webp').catch(() => null),
+    loadCanvasImage(foodB.image || '/fruits/images/apple.webp').catch(() => null),
+  ]);
+
+  const drawFoodCard = (
+    food: ComparedFoodData,
+    img: HTMLImageElement | null,
+    boxX: number,
+    accentHex: string
+  ) => {
+    const boxY = 262;
+    const boxW = 412;
+    const boxH = 504;
+    const cx = boxX + boxW / 2;
+
+    ctx.fillStyle = '#f8fafc';
+    ctx.beginPath();
+    ctx.roundRect(boxX, boxY, boxW, boxH, 34);
+    ctx.fill();
+    ctx.strokeStyle = '#e2e8f0';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Image Container
+    const imgSize = 200;
+    const imgX = cx - imgSize / 2;
+    const imgY = boxY + 26;
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath();
+    ctx.roundRect(imgX, imgY, imgSize, imgSize, 28);
+    ctx.fill();
+    ctx.strokeStyle = '#e2e8f0';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    if (img) {
+      const scale = Math.min((imgSize - 32) / img.width, (imgSize - 32) / img.height);
+      const dw = img.width * scale;
+      const dh = img.height * scale;
+      ctx.drawImage(img, imgX + (imgSize - dw) / 2, imgY + (imgSize - dh) / 2, dw, dh);
+    }
+
+    // Category label
+    ctx.textAlign = 'center';
+    ctx.fillStyle = accentHex;
+    ctx.font = '800 19px system-ui, -apple-system, sans-serif';
+    ctx.fillText((food.category || 'WHOLE FOOD').toUpperCase(), cx, imgY + imgSize + 36, boxW - 36);
+
+    // Food Name (up to 2 lines)
+    ctx.fillStyle = '#0f172a';
+    ctx.font = '900 34px system-ui, -apple-system, sans-serif';
+    wrapCanvasText(ctx, food.name, cx, imgY + imgSize + 82, boxW - 36, 40, 2, 'center');
+
+    // Compact Health Rating Pill
+    const tier = getRatingTierInfo(food.score);
+    const scoreStr = food.score.toFixed(1);
+    const scoreFont = '800 22px system-ui, -apple-system, sans-serif';
+    const tierFont = '800 18px system-ui, -apple-system, sans-serif';
+
+    ctx.font = scoreFont;
+    const scoreW = ctx.measureText(scoreStr).width;
+    ctx.font = tierFont;
+    const tierW = ctx.measureText(tier.label).width + 24;
+    const starW = 22;
+    const pillW = Math.min(boxW - 28, 20 + starW + 8 + scoreW + 12 + tierW + 14);
+    const pillH = 50;
+    const pillX = cx - pillW / 2;
+    const pillY = boxY + boxH - 68;
+
+    ctx.fillStyle = tier.pillBgHex;
+    ctx.beginPath();
+    ctx.roundRect(pillX, pillY, pillW, pillH, pillH / 2);
+    ctx.fill();
+    ctx.strokeStyle = tier.pillBorderHex;
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    let rx = pillX + 18;
+    drawCanvasStar(ctx, rx + starW / 2, pillY + pillH / 2 - 1, 11, 5, '#eab308');
+    rx += starW + 8;
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#0f172a';
+    ctx.font = scoreFont;
+    ctx.fillText(scoreStr, rx, pillY + 33);
+    rx += scoreW + 12;
+
+    ctx.fillStyle = tier.tierBgHex;
+    ctx.beginPath();
+    ctx.roundRect(rx, pillY + 7, tierW, pillH - 14, (pillH - 14) / 2);
+    ctx.fill();
+
+    ctx.fillStyle = '#ffffff';
+    ctx.textAlign = 'center';
+    ctx.font = tierFont;
+    ctx.fillText(tier.label, rx + tierW / 2, pillY + 31);
+  };
+
+  drawFoodCard(foodA, imgA, 96, '#059669');
+  drawFoodCard(foodB, imgB, 572, '#0284c7');
+
+  // Center VS Badge
+  ctx.save();
+  ctx.fillStyle = '#059669';
+  ctx.beginPath();
+  ctx.arc(540, 445, 38, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 6;
+  ctx.stroke();
+  ctx.fillStyle = '#ffffff';
+  ctx.textAlign = 'center';
+  ctx.font = '900 24px system-ui, -apple-system, sans-serif';
+  ctx.fillText('VS', 540, 454);
+  ctx.restore();
+
+  // Basic Nutrition Comparison Section
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#64748b';
+  ctx.font = '800 21px system-ui, -apple-system, sans-serif';
+  ctx.fillText('BASIC NUTRITION COMPARISON', 540, 816);
+
+  const metricRows = [
+    {
+      label: 'Calories',
+      valA: foodA.metrics.calories.formatted,
+      valB: foodB.metrics.calories.formatted,
+      winner:
+        foodA.metrics.calories.raw < foodB.metrics.calories.raw
+          ? 'A'
+          : foodB.metrics.calories.raw < foodA.metrics.calories.raw
+          ? 'B'
+          : 'TIE',
+    },
+    {
+      label: 'Protein',
+      valA: foodA.metrics.protein.formatted,
+      valB: foodB.metrics.protein.formatted,
+      winner:
+        foodA.metrics.protein.raw > foodB.metrics.protein.raw
+          ? 'A'
+          : foodB.metrics.protein.raw > foodA.metrics.protein.raw
+          ? 'B'
+          : 'TIE',
+    },
+    {
+      label: 'Dietary Fiber',
+      valA: foodA.metrics.fiber.formatted,
+      valB: foodB.metrics.fiber.formatted,
+      winner:
+        foodA.metrics.fiber.raw > foodB.metrics.fiber.raw
+          ? 'A'
+          : foodB.metrics.fiber.raw > foodA.metrics.fiber.raw
+          ? 'B'
+          : 'TIE',
+    },
+    {
+      label: 'Total Carbs',
+      valA: foodA.metrics.carbs.formatted,
+      valB: foodB.metrics.carbs.formatted,
+      winner:
+        foodA.metrics.carbs.raw < foodB.metrics.carbs.raw
+          ? 'A'
+          : foodB.metrics.carbs.raw < foodA.metrics.carbs.raw
+          ? 'B'
+          : 'TIE',
+    },
+    {
+      label: 'Healthy Fats',
+      valA: foodA.metrics.fat.formatted,
+      valB: foodB.metrics.fat.formatted,
+      winner: 'TIE',
+    },
+  ];
+
+  metricRows.forEach((row, idx) => {
+    const ry = 842 + idx * 78;
+    const rh = 66;
+    ctx.fillStyle = idx % 2 === 0 ? '#f8fafc' : '#ffffff';
+    ctx.beginPath();
+    ctx.roundRect(96, ry, 888, rh, 20);
+    ctx.fill();
+    ctx.strokeStyle = '#e2e8f0';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    // Left value (Food A)
+    ctx.textAlign = 'left';
+    ctx.fillStyle = row.winner === 'A' ? '#047857' : '#334155';
+    ctx.font = row.winner === 'A' ? '800 26px system-ui, -apple-system, sans-serif' : '700 25px system-ui, -apple-system, sans-serif';
+    ctx.fillText(row.winner === 'A' ? `✓ ${row.valA}` : row.valA, 130, ry + 42, 260);
+
+    // Center Metric Name
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#475569';
+    ctx.font = '700 23px system-ui, -apple-system, sans-serif';
+    ctx.fillText(row.label, 540, ry + 41, 250);
+
+    // Right value (Food B)
+    ctx.textAlign = 'right';
+    ctx.fillStyle = row.winner === 'B' ? '#0369a1' : '#334155';
+    ctx.font = row.winner === 'B' ? '800 26px system-ui, -apple-system, sans-serif' : '700 25px system-ui, -apple-system, sans-serif';
+    ctx.fillText(row.winner === 'B' ? `${row.valB} ✓` : row.valB, 950, ry + 42, 260);
+  });
+
+  // Top "Better For" Quick Winner Tags
+  const proteinWinner = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA.name : foodB.name;
+  const calWinner = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA.name : foodB.name;
+  const fiberWinner = foodA.metrics.fiber.raw >= foodB.metrics.fiber.raw ? foodA.name : foodB.name;
+
+  const highlightTags = [
+    `Muscle: ${proteinWinner}`,
+    `Lighter kcal: ${calWinner}`,
+    `Gut Fiber: ${fiberWinner}`,
+  ];
+  const tagFont = '700 22px system-ui, -apple-system, sans-serif';
+  ctx.font = tagFont;
+  const tagGap = 14;
+  const tagH = 52;
+  const measuredTags = highlightTags.map((t) => ({
+    text: t,
+    w: Math.min(286, ctx.measureText(t).width + 40),
+  }));
+  const totalTagsW =
+    measuredTags.reduce((acc, t) => acc + t.w, 0) + tagGap * (measuredTags.length - 1);
+  let tx = (1080 - totalTagsW) / 2;
+  const tagY = 1258;
+  for (const tag of measuredTags) {
+    ctx.fillStyle = '#f0fdf4';
+    ctx.beginPath();
+    ctx.roundRect(tx, tagY, tag.w, tagH, 26);
+    ctx.fill();
+    ctx.strokeStyle = '#bbf7d0';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    ctx.fillStyle = '#166534';
+    ctx.textAlign = 'center';
+    ctx.font = tagFont;
+    ctx.fillText(tag.text, tx + tag.w / 2, tagY + 33, tag.w - 22);
+    tx += tag.w + tagGap;
+  }
+
+  // Quick Verdict Summary Box
+  ctx.fillStyle = '#ecfdf5';
+  ctx.beginPath();
+  ctx.roundRect(96, 1340, 888, 286, 30);
+  ctx.fill();
+  ctx.strokeStyle = '#a7f3d0';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#047857';
+  ctx.font = '800 21px system-ui, -apple-system, sans-serif';
+  ctx.fillText('QUICK VERDICT', 540, 1388);
+
+  ctx.fillStyle = '#1e293b';
+  ctx.font = '500 28px system-ui, -apple-system, sans-serif';
+  wrapCanvasText(ctx, summaryText, 540, 1438, 820, 40, 4, 'center');
+
+  // Bottom Promotional Website Bar with Explicit Full Comparison CTA
+  const footerY = 1702;
+  const footerH = 148;
+  ctx.fillStyle = '#065f46';
+  ctx.beginPath();
+  ctx.roundRect(64, footerY, 952, footerH, 36);
+  ctx.fill();
+
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#ffffff';
+  ctx.font = '800 32px system-ui, -apple-system, sans-serif';
+  ctx.fillText(`For full comparison visit - ${cleanSiteName}`, 540, footerY + 62, 890);
+
+  ctx.fillStyle = '#a7f3d0';
+  ctx.font = '600 24px system-ui, -apple-system, sans-serif';
+  ctx.fillText(
+    `Healthy Awareness • Compare ${foodA.name} vs ${foodB.name} full nutrition & benefits`,
+    540,
+    footerY + 110,
+    890
+  );
+
+  return new Promise((resolve) => {
+    canvas.toBlob((blob) => resolve(blob), 'image/png');
+  });
+}
+
 export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
   isOpen,
   onClose,
   foodA,
   foodB,
   summaryText,
+  sharePath,
+  useStatusCard = false,
 }) => {
   const [copiedMode, setCopiedMode] = useState<'template' | 'link' | null>(null);
   const [supportsMobileShare, setSupportsMobileShare] = useState(false);
+  const [supportsFileShare, setSupportsFileShare] = useState(false);
   const [shareUrl, setShareUrl] = useState('');
   const [siteOrigin, setSiteOrigin] = useState('');
   const [siteUrlLabel, setSiteUrlLabel] = useState('');
+  const [templateImages, setTemplateImages] = useState<{ a: string; b: string } | null>(null);
+  const [isDownloading, setIsDownloading] = useState(false);
+  const [statusPreviewUrl, setStatusPreviewUrl] = useState<string | null>(null);
+  const [isRenderingPreview, setIsRenderingPreview] = useState(false);
+  const statusBlobRef = useRef<Blob | null>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!isOpen) return;
-    setShareUrl(window.location.href);
-    setSiteOrigin(window.location.origin);
+    const origin = window.location.origin;
+    const resolvedUrl = sharePath
+      ? `${origin}${withBasePath(sharePath)}`
+      : window.location.href;
+    setShareUrl(resolvedUrl);
+    setSiteOrigin(origin);
     setSiteUrlLabel(getSiteOriginLabel());
+
+    let cancelled = false;
+    Promise.all([
+      resolveTemplateImageSrc(foodA.image, origin),
+      resolveTemplateImageSrc(foodB.image, origin),
+    ]).then(([a, b]) => {
+      if (!cancelled) setTemplateImages({ a, b });
+    });
 
     const hasShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
     const isTouchDevice =
       ('ontouchstart' in window || navigator.maxTouchPoints > 0) && window.innerWidth < 1024;
     setSupportsMobileShare(hasShare && isTouchDevice);
+
+    let canFiles = false;
+    if (hasShare && typeof navigator.canShare === 'function') {
+      try {
+        canFiles = navigator.canShare({
+          files: [new File([''], 'comparison-status-card.png', { type: 'image/png' })],
+        });
+      } catch {
+        canFiles = false;
+      }
+    }
+    setSupportsFileShare(canFiles);
     setCopiedMode(null);
 
     const previousFocus = document.activeElement as HTMLElement | null;
@@ -132,18 +551,71 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
     window.addEventListener('keydown', onKeyDown);
 
     return () => {
+      cancelled = true;
       document.body.style.overflow = originalOverflow;
       window.removeEventListener('keydown', onKeyDown);
       previousFocus?.focus?.();
     };
-  }, [isOpen, onClose]);
-
-  if (!isOpen) return null;
+  }, [isOpen, onClose, sharePath, foodA.image, foodB.image]);
 
   const shortSummary =
     summaryText.length > 165 ? `${summaryText.slice(0, 165).replace(/\s+\S*$/, '')}...` : summaryText;
   const tierA = getRatingTierInfo(foodA.score);
   const tierB = getRatingTierInfo(foodB.score);
+
+  useEffect(() => {
+    if (!isOpen || !useStatusCard) {
+      statusBlobRef.current = null;
+      setStatusPreviewUrl((prev) => {
+        if (prev) URL.revokeObjectURL(prev);
+        return null;
+      });
+      return;
+    }
+
+    let cancelled = false;
+    let objectUrl: string | null = null;
+    setIsRenderingPreview(true);
+
+    buildComparisonStatusCardBlob({
+      foodA,
+      foodB,
+      summaryText: shortSummary,
+      siteUrlLabel,
+    })
+      .then((blob) => {
+        if (cancelled || !blob) return;
+        statusBlobRef.current = blob;
+        objectUrl = URL.createObjectURL(blob);
+        setStatusPreviewUrl((prev) => {
+          if (prev) URL.revokeObjectURL(prev);
+          return objectUrl;
+        });
+      })
+      .finally(() => {
+        if (!cancelled) setIsRenderingPreview(false);
+      });
+
+    return () => {
+      cancelled = true;
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
+    };
+  }, [isOpen, useStatusCard, foodA, foodB, shortSummary, siteUrlLabel]);
+
+  if (!isOpen) return null;
+
+  const cleanSiteName = (siteUrlLabel || '').replace(/^https?:\/\//i, '').trim() || 'Healthy Awareness';
+  const getStatusCardBlob = () => {
+    if (statusBlobRef.current) {
+      return Promise.resolve(statusBlobRef.current);
+    }
+    return buildComparisonStatusCardBlob({
+      foodA,
+      foodB,
+      summaryText: shortSummary,
+      siteUrlLabel,
+    });
+  };
 
   const plainComparisonText = [
     `${foodA.name} vs ${foodB.name} — Healthy Awareness Comparison`,
@@ -160,8 +632,8 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
     const html = buildComparisonTemplateHtml({
       foodA,
       foodB,
-      imgA: resolveAbsoluteAssetUrl(foodA.image, siteOrigin),
-      imgB: resolveAbsoluteAssetUrl(foodB.image, siteOrigin),
+      imgA: templateImages?.a || resolveAbsoluteAssetUrl(foodA.image, siteOrigin),
+      imgB: templateImages?.b || resolveAbsoluteAssetUrl(foodB.image, siteOrigin),
       summaryText: shortSummary,
       shareUrl,
       siteUrlLabel,
@@ -185,14 +657,44 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
 
   const handleNativeShare = async () => {
     if (typeof navigator === 'undefined' || typeof navigator.share !== 'function') return;
+    const shareTitle = `${foodA.name} vs ${foodB.name} — Nutrition Comparison`;
     try {
+      if (useStatusCard) {
+        const blob = await getStatusCardBlob();
+        if (blob && typeof navigator.canShare === 'function') {
+          const slug = `${foodA.id}-vs-${foodB.id}`.toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+          const file = new File([blob], `${slug}-status-card.png`, { type: 'image/png' });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              title: shareTitle,
+              text: `${foodA.name} vs ${foodB.name}\nFor full comparison visit - ${cleanSiteName}\n${shareUrl}`,
+              url: shareUrl,
+              files: [file],
+            });
+            return;
+          }
+        }
+      }
+
       await navigator.share({
-        title: `${foodA.name} vs ${foodB.name} — Nutrition Comparison`,
+        title: shareTitle,
         text: plainComparisonText,
         url: shareUrl,
       });
     } catch {
       // User cancelled share sheet
+    }
+  };
+
+  const handleDownloadStatusCard = async () => {
+    setIsDownloading(true);
+    try {
+      const blob = await getStatusCardBlob();
+      if (!blob) return;
+      const slug = `${foodA.id}-vs-${foodB.id}`.toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+      downloadBlobFile(blob, `${slug}-status-card.png`);
+    } finally {
+      setIsDownloading(false);
     }
   };
 
@@ -220,15 +722,19 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
         aria-labelledby="share-comparison-modal-title"
         tabIndex={-1}
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-lg bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden focus:outline-hidden my-auto"
+        className={`w-full ${useStatusCard ? 'max-w-md' : 'max-w-lg'} bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden focus:outline-hidden my-auto`}
       >
         <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-100 dark:border-slate-800">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-              <Share2 className="w-4 h-4" aria-hidden="true" />
+              {useStatusCard ? (
+                <Smartphone className="w-4 h-4" aria-hidden="true" />
+              ) : (
+                <Share2 className="w-4 h-4" aria-hidden="true" />
+              )}
             </div>
             <h2 id="share-comparison-modal-title" className="text-base font-extrabold text-slate-900 dark:text-white">
-              Share Food Comparison
+              {useStatusCard ? 'WhatsApp / Instagram / Facebook Compare Status Card' : 'Share Food Comparison'}
             </h2>
           </div>
           <button
@@ -242,7 +748,50 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
         </div>
 
         <div className="p-5 space-y-4">
-          {/* Rich Side-by-Side Comparison Card Template Preview */}
+          {useStatusCard ? (
+            <>
+              <div className="flex items-center justify-center bg-slate-50 dark:bg-slate-800/50 rounded-2xl p-3 border border-slate-200/70 dark:border-slate-800">
+                {statusPreviewUrl ? (
+                  <img
+                    src={statusPreviewUrl}
+                    alt={`${foodA.name} vs ${foodB.name} 9:16 Status Card preview`}
+                    className="h-auto max-h-[60vh] w-auto max-w-full aspect-[9/16] rounded-xl shadow-md border border-slate-200/80 dark:border-slate-700/80 object-contain"
+                  />
+                ) : (
+                  <div className="w-full max-w-[260px] aspect-[9/16] rounded-xl bg-emerald-50/70 dark:bg-slate-800 animate-pulse flex items-center justify-center text-xs font-bold text-emerald-700 dark:text-emerald-300">
+                    {isRenderingPreview ? 'Generating preview...' : 'Preparing Status Card...'}
+                  </div>
+                )}
+              </div>
+
+              <div className={`grid gap-2.5 ${supportsFileShare ? 'grid-cols-2' : 'grid-cols-1'}`}>
+                <button
+                  type="button"
+                  onClick={handleDownloadStatusCard}
+                  disabled={isDownloading || isRenderingPreview}
+                  aria-label="Download Compare Status Card"
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition-colors cursor-pointer disabled:opacity-60"
+                >
+                  <Download className="w-4 h-4" aria-hidden="true" />
+                  <span>{isDownloading ? 'Saving...' : 'Compare Status Card'}</span>
+                </button>
+
+                {supportsFileShare && (
+                  <button
+                    type="button"
+                    onClick={handleNativeShare}
+                    disabled={isRenderingPreview}
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-extrabold transition-colors cursor-pointer disabled:opacity-60"
+                  >
+                    <Share2 className="w-4 h-4" aria-hidden="true" />
+                    <span>Share</span>
+                  </button>
+                )}
+              </div>
+            </>
+          ) : (
+            <>
+              {/* Rich Side-by-Side Comparison Card Template Preview */}
           <div className="rounded-2xl bg-gradient-to-b from-emerald-50 via-slate-50 to-emerald-100/70 dark:from-slate-800 dark:via-slate-900 dark:to-emerald-950/40 border border-emerald-200/80 dark:border-slate-700 p-3 space-y-2.5">
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-1.5">
@@ -414,6 +963,8 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
               </a>
             </div>
           </div>
+            </>
+          )}
         </div>
       </div>
     </div>

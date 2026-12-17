@@ -2,7 +2,7 @@
   "searchQuery": "fruits",
   "totalResults": 764,
   "hero": {
-    "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80"
+    "graphic": "/images/banners/search.webp"
   },
   "categories": [
     {
@@ -184,7 +184,7 @@
   ],
   "didYouKnow": {
     "fact": "Eating a diverse variety of colorful whole fruits and vegetables provides essential phytochemicals, vitamins, and dietary fiber that naturally strengthen your immune system and protect against cellular oxidation.",
-    "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=400&q=80"
+    "image": "/images/articles/antioxidant-foods.webp"
   },
   "popularSearches": [
     "Fruits",

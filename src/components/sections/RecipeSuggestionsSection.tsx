@@ -61,7 +61,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
       `A delicious, nutrient-dense culinary recipe prepared with fresh ${displayName} for balanced daily energy, healthy digestion, and optimal cellular nourishment.`,
     image:
       r.image ||
-      'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=500&q=80',
+      '/images/articles/clean-eating-schedule.webp',
     badgeColor:
       r.badgeColor ||
       'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800',
@@ -108,7 +108,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                   alt={recipe.title}
                   onError={(e) => {
                     (e.target as HTMLImageElement).src =
-                      'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=500&q=80';
+                      '/images/articles/clean-eating-schedule.webp';
                   }}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

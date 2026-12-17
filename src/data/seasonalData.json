@@ -112,7 +112,7 @@
           "name": "Sweet Corn",
           "subtitle": "High in lutein and fiber. Great for digestion and energy.",
           "tag": "Fiber Rich",
-          "image": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=500&q=80"
+          "image": "/vegetables/images/corn-sweet.webp"
         },
         {
           "id": "ginger",
@@ -219,7 +219,7 @@
     {
       "name": "Sweet Corn",
       "season": "Monsoon",
-      "image": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=150&q=80"
+      "image": "/vegetables/images/corn-sweet.webp"
     },
     {
       "name": "Pomegranate",

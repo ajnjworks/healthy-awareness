@@ -146,7 +146,7 @@ export default function AboutUsPage() {
                   src={aboutData.purpose.graphic}
                   alt="Fresh vegetables bowl"
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80';
+                    (e.target as HTMLImageElement).src = '/images/tips/tip-2-rainbow-plants.webp';
                   }}
                   className="w-full h-full object-cover"
                 />
@@ -382,7 +382,7 @@ export default function AboutUsPage() {
                   src={aboutData.cta.graphic}
                   alt="Heart shaped fruit collection"
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80';
+                    (e.target as HTMLImageElement).src = '/images/articles/eat-fruits.webp';
                   }}
                   className="w-full h-full object-cover"
                 />

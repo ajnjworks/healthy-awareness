@@ -28,7 +28,7 @@
         "icon": "Moon"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
+    "image": "/images/banners/healthy-tips.webp"
   },
   "categories": [
     {
@@ -80,7 +80,7 @@
         "Squeeze half a fresh lemon or amla shot; skip added refined sugar.",
         "Rinse your mouth with plain water afterward to protect tooth enamel."
       ],
-      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-1-warm-lemon-water.webp",
       "readTime": "3 min read"
     },
     {
@@ -95,7 +95,7 @@
         "Add berries, pomegranate arils, or purple cabbage for deep anthocyanin antioxidants.",
         "Keep peels on scrubbed produce like apples and cucumbers for extra polyphenols."
       ],
-      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-2-rainbow-plants.webp",
       "readTime": "4 min read"
     },
     {
@@ -110,7 +110,7 @@
         "Wait at least 45–60 minutes after iron-rich meals before drinking tea or coffee.",
         "Cook acidic tomato-based gravies in seasoned cast-iron cookware occasionally."
       ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-3-iron-vitamin-c.webp",
       "readTime": "3 min read"
     },
     {
@@ -125,7 +125,7 @@
         "Discard bean soaking water and cook with fresh water plus a pinch of ginger or ajwain.",
         "Peel soaked almonds in the morning to remove bitter tannins in the thin brown skin."
       ],
-      "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-4-soak-grains-nuts.webp",
       "readTime": "4 min read"
     },
     {
@@ -140,7 +140,7 @@
         "Temper turmeric gently in oil or ghee for curries rather than scorching it dry.",
         "Stick to culinary daily amounts if taking blood-thinning medications."
       ],
-      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-5-turmeric-black-pepper.webp",
       "readTime": "3 min read"
     },
     {
@@ -155,7 +155,7 @@
         "Combine probiotics with prebiotic fibers like banana, garlic, onion, and oats.",
         "Rotate fermented staples such as dosa batter, buttermilk, and pickled beets."
       ],
-      "image": "https://images.unsplash.com/photo-1528750997573-59b89d66f4f7?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-6-gut-probiotics.webp",
       "readTime": "4 min read"
     },
     {
@@ -170,7 +170,7 @@
         "Let crushed garlic sit 10 minutes on the cutting board to maximize allicin formation.",
         "Stir into warm soups or sautéed greens during the last 2–3 minutes of cooking."
       ],
-      "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-7-crushed-garlic.webp",
       "readTime": "3 min read"
     },
     {
@@ -185,7 +185,7 @@
         "Consume freshly cut fruits within 20–30 minutes to minimize vitamin C oxidation.",
         "Pair amla or kiwi in mid-morning bowls with soaked pumpkin or sunflower seeds."
       ],
-      "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-8-vitamin-c-fruits.webp",
       "readTime": "4 min read"
     },
     {
@@ -200,7 +200,7 @@
         "Eat your dal, curd, paneer, egg, or fish next to trigger satiety hormones (GLP-1).",
         "Finish with measured portions of whole grains or millets like black rice or ragi."
       ],
-      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-9-fiber-first-plate.webp",
       "readTime": "4 min read"
     },
     {
@@ -215,7 +215,7 @@
         "Aim to start walking within 15–30 minutes of finishing your meal.",
         "Pair an evening walk with light stretching before winding down."
       ],
-      "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-10-post-meal-walk.webp",
       "readTime": "3 min read"
     },
     {
@@ -230,7 +230,7 @@
         "Add 1 tbsp hemp, chia, or roasted flaxseeds to morning bowls for extra protein and omega-3s.",
         "Avoid liquid sugar calories from sweetened teas, packaged juices, and sugary cereals."
       ],
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-11-breakfast-protein.webp",
       "readTime": "5 min read"
     },
     {
@@ -245,7 +245,7 @@
         "Save cold-pressed fruit juices for small 150ml portions paired with meals, never sweetened.",
         "Read beverage labels carefully to spot hidden syrups like agave or corn syrup."
       ],
-      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-12-whole-fruit-infusions.webp",
       "readTime": "3 min read"
     },
     {
@@ -260,7 +260,7 @@
         "Use stairs for 2–3 floors instead of the elevator whenever practical.",
         "Target 7,500–10,000 natural steps across errands, walks, and breaks."
       ],
-      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-13-hourly-movement-breaks.webp",
       "readTime": "4 min read"
     },
     {
@@ -275,7 +275,7 @@
         "Progress slowly with good form rather than rushing heavy loads.",
         "Refuel within 1–2 hours using whole protein foods like eggs, fish, paneer, or dal-rice."
       ],
-      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-14-strength-training.webp",
       "readTime": "5 min read"
     },
     {
@@ -290,7 +290,7 @@
         "Include deep slow nasal inhales while opening the chest and shoulders.",
         "Finish with a minute of single-leg balance to strengthen ankle stabilizers."
       ],
-      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-15-morning-stretching.webp",
       "readTime": "3 min read"
     },
     {
@@ -305,7 +305,7 @@
         "Or enjoy fresh coconut water alongside a potassium-rich banana after endurance training.",
         "Monitor urine color—pale straw yellow indicates healthy hydration."
       ],
-      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-16-natural-electrolytes.webp",
       "readTime": "3 min read"
     },
     {
@@ -320,7 +320,7 @@
         "Breathe smoothly through your nose into your lower ribs rather than shallow chest breaths.",
         "Use this right before stressful meetings or before dinner for smoother digestion."
       ],
-      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-17-cyclic-breathing.webp",
       "readTime": "4 min read"
     },
     {
@@ -335,7 +335,7 @@
         "Even on overcast mornings, outdoor brightness far exceeds indoor office lighting.",
         "Combine morning light with your hydration or gentle stretching routine."
       ],
-      "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-18-morning-sunlight.webp",
       "readTime": "3 min read"
     },
     {
@@ -350,7 +350,7 @@
         "Put your spoon or fork down between bites to slow your eating pace naturally.",
         "Stop at comfortable ~80% fullness (Hara Hachi Bu) rather than stuffed discomfort."
       ],
-      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-19-mindful-eating.webp",
       "readTime": "4 min read"
     },
     {
@@ -365,7 +365,7 @@
         "Enjoy soaked walnuts in the morning or chia pudding as clean plant ALA sources.",
         "If eating fish, favor small low-mercury species like sardines, mackerel, and wild salmon."
       ],
-      "image": "https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-20-omega-3-brain.webp",
       "readTime": "4 min read"
     },
     {
@@ -380,7 +380,7 @@
         "Reduce heavy fluids in the final 90 minutes before bed to avoid waking mid-sleep.",
         "Boost water intake naturally with cucumber, watermelon, bottle gourd, and clear soups."
       ],
-      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-21-consistent-hydration.webp",
       "readTime": "3 min read"
     },
     {
@@ -395,7 +395,7 @@
         "Enjoy warm spiced milk, chamomile, or tart cherry if hungry in the evening.",
         "Keep your bedroom cool, quiet, and consistently timed within a 30-minute sleep window."
       ],
-      "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-22-sleep-wind-down.webp",
       "readTime": "5 min read"
     },
     {
@@ -410,7 +410,7 @@
         "Keep dinner lighter—warm vegetable soups, moong dal khichdi, or steamed fish and greens.",
         "Brush your teeth shortly after dinner to signal clearly to your brain that eating is done."
       ],
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-23-early-light-dinner.webp",
       "readTime": "4 min read"
     },
     {
@@ -425,7 +425,7 @@
         "Match oil to heat: extra-virgin olive or walnut oil for low/raw; mustard, avocado, or ghee for medium-high sautéing.",
         "Discard leftover pan-frying oil instead of topping up and reheating the same batch."
       ],
-      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80",
+      "image": "/images/tips/tip-24-cold-pressed-oils.webp",
       "readTime": "4 min read"
     }
   ],
@@ -436,7 +436,7 @@
       "category": "Weight Management",
       "title": "Fiber-First Plate Order for Steady Blood Sugar",
       "readTime": "4 min read",
-      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/tips/tip-9-fiber-first-plate.webp"
     },
     {
       "id": "pop-2",
@@ -444,7 +444,7 @@
       "category": "Immunity",
       "title": "Turmeric + Black Pepper Absorption Hack",
       "readTime": "3 min read",
-      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/tips/tip-5-turmeric-black-pepper.webp"
     },
     {
       "id": "pop-3",
@@ -452,7 +452,7 @@
       "category": "Lifestyle",
       "title": "The 3-2-1 Rule for Deep Restorative Sleep",
       "readTime": "5 min read",
-      "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/tips/tip-22-sleep-wind-down.webp"
     },
     {
       "id": "pop-4",
@@ -460,7 +460,7 @@
       "category": "Nutrition",
       "title": "Morning Warm Water & Lemon Ritual",
       "readTime": "3 min read",
-      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/tips/tip-1-warm-lemon-water.webp"
     },
     {
       "id": "pop-5",
@@ -468,7 +468,7 @@
       "category": "Weight Management",
       "title": "Why 10-Minute Post-Meal Walks Work Wonders",
       "readTime": "3 min read",
-      "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=300&q=80"
+      "image": "/images/tips/tip-10-post-meal-walk.webp"
     }
   ],
   "tipsOfDay": [

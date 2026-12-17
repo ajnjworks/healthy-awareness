@@ -26,7 +26,7 @@
         "icon": "Users"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=1200&q=80"
+    "image": "/images/banners/about-us.webp"
   },
   "purpose": {
     "tag": "OUR PURPOSE",
@@ -34,7 +34,7 @@
     "description1": "Our purpose is simple yet powerful - to help everyone make informed food choices through clear, reliable and easy-to-understand information.",
     "description2": "We believe that the right knowledge about food can prevent disease, improve well-being and add years to life. By knowing what we eat and how it affects our body, we can build a healthier today and a disease-free tomorrow.",
     "highlight": "Everyone deserves to be healthy, live longer and enjoy life to the fullest. Be aware. Eat smart. Live long. Live healthy.",
-    "graphic": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+    "graphic": "/images/tips/tip-2-rainbow-plants.webp",
     "features": [
       {
         "id": "know",
@@ -126,7 +126,7 @@
     "titleHighlight": "Healthy Life Forever.",
     "subtitle": "Your health is your greatest wealth. Let's build a healthy lifestyle together and inspire the next generations to do the same.",
     "buttonText": "Start Your Healthy Journey",
-    "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80",
+    "graphic": "/images/articles/eat-fruits.webp",
     "pills": [
       {
         "label": "Eat Healthy",

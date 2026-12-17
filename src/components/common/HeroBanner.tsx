@@ -1,4 +1,5 @@
 import React from 'react';
+import { withBasePath } from '../../utils/shareUtils';
 
 interface HeroBannerProps {
   badge?: React.ReactNode;
@@ -32,7 +33,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
       {heroImage && (
         <div className="absolute inset-0 hidden md:block pointer-events-none rounded-3xl overflow-hidden">
           <img
-            src={heroImage}
+            src={withBasePath(heroImage)}
             alt={heroAlt}
             className={
               imageFit === 'cover'

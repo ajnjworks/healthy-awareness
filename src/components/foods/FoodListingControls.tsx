@@ -7,7 +7,8 @@ import { SortDropdown, SortOption } from '../ui/SortDropdown';
 
 const FOOD_SORT_OPTIONS: SortOption[] = [
   { value: 'popular', label: 'Popular' },
-  { value: 'rating', label: 'Highest Rated' },
+  { value: 'rating', label: 'Health Rating: High to Low' },
+  { value: 'rating-asc', label: 'Health Rating: Low to High' },
   { value: 'name', label: 'Name: A to Z' },
   { value: 'name-desc', label: 'Name: Z to A' },
 ];

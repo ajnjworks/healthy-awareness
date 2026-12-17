@@ -19,6 +19,7 @@ import {
   Moon,
   ChevronDown,
   ChevronRight,
+  Download,
   Share2,
   Lightbulb,
   Info,
@@ -33,6 +34,7 @@ import {
 import { useTheme } from '@/utils/useTheme';
 import {
   buildComparedFood,
+  buildComparisonVerdict,
   getAllUniqueFoods,
   POPULAR_COMPARISONS,
   ComparedFoodData,
@@ -57,7 +59,7 @@ function CompareFoodsContent() {
   const [portionB, setPortionB] = useState<'100g' | 'serving'>('100g');
 
   const [modalTarget, setModalTarget] = useState<'A' | 'B' | null>(null);
-  const [isShareOpen, setIsShareOpen] = useState(false);
+  const [shareModalMode, setShareModalMode] = useState<'share' | 'status' | null>(null);
   const [activeNav, setActiveNav] = useState('Compare');
 
   // Load all unique foods from productDetailsData.json
@@ -99,7 +101,7 @@ function CompareFoodsContent() {
   };
 
   const handleShare = () => {
-    setIsShareOpen(true);
+    setShareModalMode('share');
   };
 
   const handleNavClick = (navItem: string) => {
@@ -254,16 +256,10 @@ function CompareFoodsContent() {
   ];
 
   // Dynamic recommendation synthesis
-  const recommendationSynthesis = useMemo(() => {
-    const higherProtein = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA : foodB;
-    const lowerCal = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA : foodB;
-
-    if (higherProtein.id === lowerCal.id) {
-      return `Both foods offer exceptional nutritional density. ${higherProtein.name} provides superior protein (${higherProtein.metrics.protein.formatted}) with lower overall caloric density, while ${higherProtein.id === foodA.id ? foodB.name : foodA.name} shines in complementary micronutrients and bioavailable plant lipids.`;
-    }
-
-    return `Choose ${higherProtein.name} if your primary health goal is sustained muscle repair and higher dietary fiber (${higherProtein.metrics.fiber.formatted}). Opt for ${lowerCal.name} if you are seeking a lighter caloric profile (${lowerCal.metrics.calories.formatted}) or distinct phytonutrients. Incorporating both into your weekly diet ensures optimal nutritional balance.`;
-  }, [foodA, foodB]);
+  const recommendationSynthesis = useMemo(
+    () => buildComparisonVerdict(foodA, foodB),
+    [foodA, foodB]
+  );
 
   // Related foods from the same categories
   const relatedFoods = useMemo(() => {
@@ -357,8 +353,7 @@ function CompareFoodsContent() {
                     src={foodA.image}
                     alt={foodA.name}
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src =
-                        'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=400&q=80';
+                      (e.target as HTMLImageElement).src = '/images/almonds-bowl.webp';
                     }}
                     className="max-h-full max-w-full object-contain hover:scale-105 transition-transform duration-300 drop-shadow-sm"
                   />
@@ -403,8 +398,7 @@ function CompareFoodsContent() {
                     src={foodB.image}
                     alt={foodB.name}
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src =
-                        'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=400&q=80';
+                      (e.target as HTMLImageElement).src = '/images/walnuts-bowl.webp';
                     }}
                     className="max-h-full max-w-full object-contain hover:scale-105 transition-transform duration-300 drop-shadow-sm"
                   />
@@ -527,7 +521,26 @@ function CompareFoodsContent() {
               </a>
             </div>
 
-            <div className="pt-2">
+            <div className="pt-2 space-y-2">
+              <div className="relative group/status">
+                <button
+                  type="button"
+                  onClick={() => setShareModalMode('status')}
+                  aria-label={`Download WhatsApp, Instagram & Facebook Compare Status Card for ${foodA.name} vs ${foodB.name}`}
+                  className="w-full py-2.5 rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
+                >
+                  <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Compare Status Card</span>
+                </button>
+
+                <div
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 translate-y-1 group-hover/status:opacity-100 group-hover/status:translate-y-0 group-focus-within/status:opacity-100 group-focus-within/status:translate-y-0 transition-all duration-150 z-30"
+                >
+                  WhatsApp / Instagram / Facebook Compare Status Card
+                </div>
+              </div>
+
               <button
                 type="button"
                 onClick={handleShare}
@@ -810,8 +823,7 @@ function CompareFoodsContent() {
                     src={item.image}
                     alt={item.name}
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src =
-                        'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=200&q=80';
+                      (e.target as HTMLImageElement).src = '/images/almonds-bowl.webp';
                     }}
                     className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
                   />
@@ -853,13 +865,14 @@ function CompareFoodsContent() {
         }}
       />
 
-      {/* Rich Comparison Share Modal */}
+      {/* Rich Comparison Share & Status Card Modal */}
       <ShareComparisonModal
-        isOpen={isShareOpen}
-        onClose={() => setIsShareOpen(false)}
+        isOpen={shareModalMode !== null}
+        onClose={() => setShareModalMode(null)}
         foodA={foodA}
         foodB={foodB}
         summaryText={recommendationSynthesis}
+        useStatusCard={shareModalMode === 'status'}
       />
     </div>
   );

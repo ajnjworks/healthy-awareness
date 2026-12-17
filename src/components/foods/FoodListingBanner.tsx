@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import { withBasePath } from '../../utils/shareUtils';
 import {
   Apple,
   Award,
@@ -194,10 +195,10 @@ export const FoodListingBanner: React.FC<FoodListingBannerProps> = ({
       {/* Full-Width White-Merged Right-Subject Banner */}
       <div className="absolute inset-0 hidden md:block pointer-events-none overflow-hidden">
         <img
-          src={activeHeroImage}
+          src={withBasePath(activeHeroImage)}
           alt={`${categoryTitle} banner`}
           onError={(e) => {
-            (e.target as HTMLImageElement).src = '/images/banners/fruits.webp';
+            (e.target as HTMLImageElement).src = withBasePath('/images/banners/fruits.webp');
           }}
           className="w-full h-full object-cover object-right opacity-100 dark:opacity-35"
         />

@@ -24,7 +24,7 @@ const DAIRY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Fresh Paneer',
     tag: 'Protein & Calcium',
     description: 'Fresh Indian cottage cheese delivering 18g high-quality protein per 100g and bone-building minerals',
-    image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=300&q=80',
+    image: '/dairy/images/paneer.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -32,7 +32,7 @@ const DAIRY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Probiotic Curd (Dahi)',
     tag: 'Live Cultures',
     description: 'Traditional cultured milk rich in gut-supportive probiotics, gentle protein and easily digestible calcium',
-    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=300&q=80',
+    image: '/dairy/images/plain-curd.webp',
     tagBg: 'bg-cyan-200/60 text-cyan-800 dark:bg-cyan-900/80 dark:text-cyan-300',
   },
   {
@@ -40,7 +40,7 @@ const DAIRY_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Plain Greek Yogurt',
     tag: 'Strained Protein Power',
     description: 'Thick, creamy strained yogurt containing over 10g pure protein with zero added sugar and low fat',
-    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=300&q=80',
+    image: '/dairy/images/plain-greek-yogurt.webp',
     tagBg: 'bg-blue-200/60 text-blue-800 dark:bg-blue-900/80 dark:text-blue-300',
   },
 ];
@@ -97,6 +97,9 @@ export default function DairyListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

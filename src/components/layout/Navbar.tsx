@@ -318,6 +318,20 @@ export const Navbar: React.FC<NavbarProps> = ({
     },
   ];
 
+  const renderThemeToggleButton = () => (
+    <button
+      type="button"
+      onClick={onToggleDarkMode}
+      title="Switch light / dark mode"
+      aria-label="Toggle theme"
+      aria-pressed={darkMode}
+      className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-slate-100 dark:bg-slate-800 border border-slate-300/90 dark:border-slate-700 text-slate-800 dark:text-amber-300 hover:bg-emerald-50 hover:border-emerald-300 dark:hover:bg-slate-700 dark:hover:border-emerald-600 shadow-xs transition-all cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+    >
+      <Sun aria-hidden="true" className="w-5 h-5 text-amber-400 fill-amber-400/25 hidden dark:block" />
+      <Moon aria-hidden="true" className="w-5 h-5 text-slate-800 fill-slate-800/15 block dark:hidden" />
+    </button>
+  );
+
   return (
     <header className="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/90 dark:border-slate-800 shadow-xs transition-colors">
       {/* Dimmed backdrop overlay to clearly separate navigation from the page below */}
@@ -582,16 +596,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             {renderGlobalSearchForm('shrink-0', 'pl-8 pr-8 py-1.5 text-xs w-40 xl:w-56')}
 
             {/* Dark/Light mode toggle */}
-            <button
-              type="button"
-              onClick={onToggleDarkMode}
-              aria-label="Toggle theme"
-              aria-pressed={darkMode}
-              className="p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
-            >
-              <Sun aria-hidden="true" className="w-4 h-4 text-amber-400 fill-amber-400/20 hidden dark:block" />
-              <Moon aria-hidden="true" className="w-4 h-4 text-slate-700 dark:text-slate-300 block dark:hidden" />
-            </button>
+            {renderThemeToggleButton()}
           </div>
 
           {/* Tablet inline global search (768px - 1023px) */}
@@ -601,16 +606,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Mobile & Tablet menu (hamburger + dark mode button - always visible on < 1024px including landscape phones) */}
           <div className="flex lg:hidden items-center gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={onToggleDarkMode}
-              aria-label="Toggle theme"
-              aria-pressed={darkMode}
-              className="p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
-            >
-              <Sun aria-hidden="true" className="w-5 h-5 text-amber-400 hidden dark:block" />
-              <Moon aria-hidden="true" className="w-5 h-5 text-slate-700 dark:text-slate-300 block dark:hidden" />
-            </button>
+            {renderThemeToggleButton()}
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}

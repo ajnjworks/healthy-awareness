@@ -67,7 +67,7 @@ export const HealthBenefitsGrid: React.FC<HealthBenefitsGridProps> = ({ benefits
   const count = benefits.length;
   const gridColsClass =
     count === 1
-      ? 'grid-cols-1 max-w-md'
+      ? 'grid-cols-1'
       : count === 2
       ? 'grid-cols-1 sm:grid-cols-2'
       : count === 3

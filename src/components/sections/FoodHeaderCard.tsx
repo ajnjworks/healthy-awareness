@@ -7,6 +7,7 @@ import { StarRating } from '../ui/StarRating';
 import { FoodItem } from '../../types/food';
 import { ImageLightboxModal } from '../modals/ImageLightboxModal';
 import { ShareFoodModal } from '../modals/ShareFoodModal';
+import { withBasePath } from '../../utils/shareUtils';
 
 interface FoodHeaderCardProps {
   food: FoodItem;
@@ -52,10 +53,10 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
           aria-label={`Enlarge ${food.name} image`}
         >
           <img
-            src={food.image}
+            src={withBasePath(food.image)}
             alt={food.name}
             onError={(e) => {
-              (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
+              (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
             }}
             className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal group-hover:scale-102 transition-transform duration-300"
           />
@@ -77,33 +78,31 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({ food, hideAction
 
         {/* Right Info */}
         <div className="md:col-span-7 space-y-4">
-          <div className="flex items-start justify-between gap-3">
+          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight min-w-0">
               {food.name}
             </h1>
 
             {!hideActions && (
-              <div className="flex flex-wrap items-center justify-end gap-2 shrink-0 mt-1">
-                {food.id === 'apple' && (
-                  <div className="relative group/status">
-                    <button
-                      type="button"
-                      onClick={() => setShareModalMode('status')}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
-                      aria-label={`Download WhatsApp & Instagram Status Card for ${food.name}`}
-                    >
-                      <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Mobile Status Card</span>
-                    </button>
+              <div className="flex flex-wrap items-center sm:justify-end gap-2 shrink-0 sm:mt-1">
+                <div className="relative group/status">
+                  <button
+                    type="button"
+                    onClick={() => setShareModalMode('status')}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
+                    aria-label={`Download WhatsApp, Instagram & Facebook Food Status Card for ${food.name}`}
+                  >
+                    <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Food Status Card</span>
+                  </button>
 
-                    <div
-                      role="tooltip"
-                      className="pointer-events-none absolute bottom-full right-0 sm:right-auto sm:left-1/2 sm:-translate-x-1/2 mb-2 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 translate-y-1 group-hover/status:opacity-100 group-hover/status:translate-y-0 group-focus-within/status:opacity-100 group-focus-within/status:translate-y-0 transition-all duration-150 z-30"
-                    >
-                      WhatsApp / Instagram Status Card
-                    </div>
+                  <div
+                    role="tooltip"
+                    className="pointer-events-none absolute bottom-full left-0 sm:left-1/2 sm:-translate-x-1/2 mb-2 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 translate-y-1 group-hover/status:opacity-100 group-hover/status:translate-y-0 group-focus-within/status:opacity-100 group-focus-within/status:translate-y-0 transition-all duration-150 z-30"
+                  >
+                    WhatsApp / Instagram / Facebook Food Status Card
                   </div>
-                )}
+                </div>
 
                 <button
                   type="button"

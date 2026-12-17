@@ -24,7 +24,7 @@ const SEEDS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Raw Chia Seeds',
     tag: 'Omega-3 ALA & Fiber',
     description: 'Ancient Aztec powerhouse delivering over 34g dietary fiber and rich alpha-linolenic plant omega-3s',
-    image: 'https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=300&q=80',
+    image: '/seeds/images/chia-seeds.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -32,7 +32,7 @@ const SEEDS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Golden Flax Seeds',
     tag: 'Lignans & Cellular Health',
     description: 'Nutrient-packed seeds abundant in lignan polyphenols, soluble mucilage fiber and heart-healthy lipids',
-    image: 'https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=300&q=80',
+    image: '/seeds/images/flax-seeds.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -40,7 +40,7 @@ const SEEDS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Pepitas (Pumpkin Seeds)',
     tag: 'Zinc & Magnesium Champion',
     description: 'Protein-dense green kernels providing 30g protein per 100g, bioavailable zinc and natural restorative fats',
-    image: 'https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=300&q=80',
+    image: '/seeds/images/pumpkin-seeds.webp',
     tagBg: 'bg-green-200/60 text-green-800 dark:bg-green-900/80 dark:text-green-300',
   },
 ];
@@ -98,6 +98,9 @@ export default function SeedsListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

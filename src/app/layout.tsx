@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/utils/seoBase";
 import siteStats from "@/data/siteStats.json";
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: DEFAULT_OG_IMAGE,
+        url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
         width: 1200,
         height: 630,
         alt: "Healthy Awareness nutritional encyclopedia banner",
@@ -75,8 +76,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Healthy Awareness — Explore Nutrition & Health Benefits of Foods",
     description:
-      "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, and superfoods.",
-    images: [DEFAULT_OG_IMAGE],
+      "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, millets, and superfoods.",
+    images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
   },
 };
 
@@ -92,14 +93,10 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`,
-          }}
-        />
-      </head>
       <body className="min-h-full flex flex-col">
+        <Script id="theme-init" strategy="beforeInteractive">
+          {`(function(){try{var t=localStorage.getItem('theme');if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`}
+        </Script>
         {children}
       </body>
     </html>

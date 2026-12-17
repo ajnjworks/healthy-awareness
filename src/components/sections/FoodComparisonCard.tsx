@@ -1,10 +1,15 @@
 'use client';
 
-import React from 'react';
+import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, Download } from 'lucide-react';
 import { FoodComparison } from '../../types/food';
 import i18n from '../../data/i18n/en.json';
+import {
+  buildComparedFoodWithOverrides,
+  buildComparisonVerdict,
+} from '../../utils/foodComparisonHelper';
+import { ShareComparisonModal } from '../modals/ShareComparisonModal';
 
 interface FoodComparisonCardProps {
   target: FoodComparison;
@@ -15,7 +20,7 @@ const defaultTarget: FoodComparison = {
   id: 'target',
   name: 'Current Food',
   serving: 'Per 100g',
-  image: 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80',
+  image: '/images/almonds-bowl.webp',
   calories: 52,
   protein: '0.3 g',
   fiber: '2.4 g',
@@ -27,7 +32,7 @@ const defaultCompetitor: FoodComparison = {
   id: 'competitor',
   name: 'Comparison Food',
   serving: 'Per 100g',
-  image: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=300&q=80',
+  image: '/dairy/images/whole-milk.webp',
   calories: 60,
   protein: '3.2 g',
   fiber: '0.0 g',
@@ -41,7 +46,7 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
     id: 'walnuts',
     name: 'Walnuts',
     serving: 'Per 100g raw',
-    image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=300&q=80',
+    image: '/images/walnuts-bowl.webp',
     calories: 654,
     protein: '15.2 g',
     fiber: '6.7 g',
@@ -52,7 +57,7 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
     id: 'almonds',
     name: 'Almonds',
     serving: 'Per 100g raw',
-    image: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=300&q=80',
+    image: '/images/almonds-bowl.webp',
     calories: 579,
     protein: '21.2 g',
     fiber: '12.5 g',
@@ -63,7 +68,7 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
     id: 'spinach',
     name: 'Spinach',
     serving: 'Per 100g raw',
-    image: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=300&q=80',
+    image: '/greens/images/spinach.webp',
     calories: 23,
     protein: '2.9 g',
     fiber: '2.2 g',
@@ -74,7 +79,7 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
     id: 'salmon',
     name: 'Salmon',
     serving: 'Per 100g raw',
-    image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=300&q=80',
+    image: '/fishes/images/salmon.webp',
     calories: 208,
     protein: '20.4 g',
     fiber: '0 g',
@@ -85,7 +90,7 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
     id: 'oats',
     name: 'Oats',
     serving: 'Per 100g',
-    image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=300&q=80',
+    image: '/groceries/images/oats.webp',
     calories: 389,
     protein: '16.9 g',
     fiber: '10.6 g',
@@ -98,6 +103,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
   target,
   competitor,
 }) => {
+  const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const t = { ...defaultTarget, ...target };
   let comp = { ...defaultCompetitor, ...competitor };
 
@@ -119,19 +125,55 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
     }
   }
 
+  const comparePath = `/compare-foods?foodA=${encodeURIComponent(t.id || 'almonds')}&foodB=${encodeURIComponent(comp.id || 'walnuts')}`;
+
+  const comparedA = useMemo(
+    () => buildComparedFoodWithOverrides(t),
+    [t.id, t.name, t.image, t.calories, t.protein, t.fiber]
+  );
+  const comparedB = useMemo(
+    () => buildComparedFoodWithOverrides(comp),
+    [comp.id, comp.name, comp.image, comp.calories, comp.protein, comp.fiber]
+  );
+  const comparisonVerdict = useMemo(
+    () => buildComparisonVerdict(comparedA, comparedB),
+    [comparedA, comparedB]
+  );
+
   return (
     <section id="compare" className="scroll-mt-24 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
       {/* Header */}
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
           {i18n.comparison.title}
         </h3>
-        <Link
-          href={`/compare-foods?foodA=${t.id || 'almonds'}&foodB=${comp.id || 'walnuts'}`}
-          className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
-        >
-          View all <ChevronRight className="w-3.5 h-3.5" />
-        </Link>
+        <div className="flex items-center gap-2.5">
+          <div className="relative group/comparestatus">
+            <button
+              type="button"
+              onClick={() => setIsStatusCardOpen(true)}
+              aria-label={`Download WhatsApp, Instagram & Facebook Compare Status Card comparing ${t.name} vs ${comp.name}`}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
+            >
+              <Download className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Compare Status Card</span>
+            </button>
+
+            <div
+              role="tooltip"
+              className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/comparestatus:opacity-100 group-hover/comparestatus:translate-y-0 group-focus-within/comparestatus:opacity-100 group-focus-within/comparestatus:translate-y-0 transition-all duration-150 z-30"
+            >
+              WhatsApp / Instagram / Facebook Compare Status Card
+            </div>
+          </div>
+
+          <Link
+            href={comparePath}
+            className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
+          >
+            Full Comparison <ChevronRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </div>
 
       {/* Side by side food header with VS badge aligned with table columns below */}
@@ -213,6 +255,16 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
           <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{comp.bestFor}</span>
         </div>
       </div>
+
+      <ShareComparisonModal
+        isOpen={isStatusCardOpen}
+        onClose={() => setIsStatusCardOpen(false)}
+        foodA={comparedA}
+        foodB={comparedB}
+        summaryText={comparisonVerdict}
+        sharePath={comparePath}
+        useStatusCard
+      />
     </section>
   );
 };

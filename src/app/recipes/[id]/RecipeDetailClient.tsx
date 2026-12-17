@@ -127,8 +127,7 @@ export default function RecipeDetailClient() {
                   src={recipe.image}
                   alt={recipe.title}
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src =
-                      'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=800&q=80';
+                    (e.target as HTMLImageElement).src = '/images/articles/clean-eating-schedule.webp';
                   }}
                   className="w-full h-full object-cover"
                 />

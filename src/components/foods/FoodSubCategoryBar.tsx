@@ -78,7 +78,7 @@ export const FoodSubCategoryBar: React.FC<FoodSubCategoryBarProps> = ({
                   alt=""
                   aria-hidden="true"
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=200&q=80';
+                    (e.target as HTMLImageElement).src = withBasePath('/images/categories/fruits.webp');
                   }}
                   className="w-full h-full object-cover"
                 />

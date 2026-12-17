@@ -1,8 +1,22 @@
 import type { Metadata } from 'next';
 
-export const SITE_URL = 'https://healthylife.app';
+const isGithubActions = process.env.GITHUB_ACTIONS === 'true';
+const repoFullName = process.env.GITHUB_REPOSITORY || 'ajnjworks/healthy-awareness';
+const [repoOwner = 'ajnjworks', repoName = 'healthy-awareness'] = repoFullName.split('/');
+const deployBasePath = process.env.NEXT_PUBLIC_BASE_PATH || (isGithubActions ? `/${repoName}` : '');
+
+const serverSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (isGithubActions
+    ? `https://${repoOwner}.github.io${deployBasePath}`
+    : `http://localhost:${process.env.PORT || '3000'}`);
+
+export const SITE_URL =
+  typeof window !== 'undefined'
+    ? `${window.location.origin}${deployBasePath}`
+    : serverSiteUrl;
 export const SITE_NAME = 'Healthy Awareness';
-export const DEFAULT_OG_IMAGE = '/images/hero-banner.png';
+export const DEFAULT_OG_IMAGE = '/images/hero-banner.webp';
 
 export interface PageSeoInput {
   title: string;

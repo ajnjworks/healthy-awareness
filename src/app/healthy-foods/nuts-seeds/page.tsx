@@ -25,7 +25,7 @@ const NUTS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Raw Almonds',
     tag: 'Vitamin E Rich',
     description: 'Supreme brain food packed with healthy fats, magnesium and antioxidants',
-    image: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=300&q=80',
+    image: '/nuts-seeds/images/almonds.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -33,7 +33,7 @@ const NUTS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Walnuts',
     tag: 'Omega-3 ALA',
     description: 'Crucial nut for neuro-protection, cognitive sharpness and cardiovascular health',
-    image: 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80',
+    image: '/nuts-seeds/images/walnuts.webp',
     tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
   {
@@ -41,7 +41,7 @@ const NUTS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Chia Seeds',
     tag: 'Fiber & Calcium',
     description: 'Tiny ancient super-seeds that absorb water and foster prolonged digestive satiety',
-    image: 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80',
+    image: '/seeds/images/chia-seeds.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -49,7 +49,7 @@ const NUTS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Flax Seeds',
     tag: 'Lignan Powerhouse',
     description: 'Dense in soluble mucilage fiber and alpha-linolenic acid for total body harmony',
-    image: 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=300&q=80',
+    image: '/seeds/images/flax-seeds.webp',
     tagBg: 'bg-orange-200/60 text-orange-800 dark:bg-orange-900/80 dark:text-orange-300',
   },
 ];
@@ -168,6 +168,9 @@ export default function NutsSeedsListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

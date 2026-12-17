@@ -25,7 +25,7 @@ const SPICES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Curcumin Turmeric (Haldi)',
     tag: 'Bioactive Curcuminoids',
     description: 'Golden medicinal rhizome containing 22.7g fiber, natural curcuminoids and anti-inflammatory compounds',
-    image: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=300&q=80',
+    image: '/spices/images/turmeric.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -33,7 +33,7 @@ const SPICES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Black Pepper (Piperine)',
     tag: 'Bioavailability Enhancer',
     description: 'The King of Spices! Contains piperine which substantially boosts the cellular absorption of curcumin and nutrients',
-    image: 'https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=300&q=80',
+    image: '/spices/images/black-pepper.webp',
     tagBg: 'bg-stone-200/60 text-stone-800 dark:bg-stone-900/80 dark:text-stone-300',
   },
   {
@@ -41,7 +41,7 @@ const SPICES_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Fresh Ginger (Adrak)',
     tag: 'Digestive Gingerols',
     description: 'Aromatic therapeutic root loaded with active gingerols to soothe digestion and stimulate gentle immunity',
-    image: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=300&q=80',
+    image: '/spices/images/ginger.webp',
     tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
 ];
@@ -139,6 +139,9 @@ export default function SpicesListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

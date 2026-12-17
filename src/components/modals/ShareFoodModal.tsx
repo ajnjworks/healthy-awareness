@@ -17,6 +17,12 @@ import {
   getSiteOriginLabel,
   withBasePath,
   resolveAbsoluteAssetUrl,
+  resolveTemplateImageSrc,
+  getShortDescription,
+  wrapCanvasText,
+  loadCanvasImage,
+  drawCanvasStar,
+  downloadBlobFile,
 } from '../../utils/shareUtils';
 
 export interface ShareFoodModalProps {
@@ -25,11 +31,16 @@ export interface ShareFoodModalProps {
   title: string;
   description: string;
   imageSrc: string;
-  healthRating: number;
+  healthRating?: number;
   category?: string;
   tags?: string[];
   sharePath?: string;
   useStatusCard?: boolean;
+  modalTitle?: string;
+  cardLabel?: string;
+  footerPrefix?: string;
+  footerSubtext?: string;
+  downloadLabel?: string;
 }
 
 function escapeHtml(raw: string): string {
@@ -45,14 +56,17 @@ function buildShareTemplateHtml(opts: {
   title: string;
   shortDesc: string;
   imageUrl: string;
-  score: number;
+  score?: number;
   category?: string;
   tags: string[];
   shareUrl: string;
   siteUrlLabel: string;
+  cardLabel?: string;
 }): string {
-  const isDanger = opts.score < 6;
-  const isModerate = opts.score >= 6 && opts.score < 8;
+  const hasScore = typeof opts.score === 'number' && Number.isFinite(opts.score);
+  const safeScore = hasScore ? opts.score! : 8.5;
+  const isDanger = safeScore < 6;
+  const isModerate = safeScore >= 6 && safeScore < 8;
   const tierLabel = isDanger ? 'Poor' : isModerate ? 'Moderate' : 'Excellent';
   const tierBg = isDanger ? '#dc2626' : isModerate ? '#d97706' : '#059669';
   const pillBorder = isDanger ? '#fecdd3' : isModerate ? '#fde68a' : '#a7f3d0';
@@ -61,6 +75,14 @@ function buildShareTemplateHtml(opts: {
   const catHtml = opts.category
     ? `<span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:#f1f5f9;border:1px solid #cbd5e1;color:#334155;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;margin-right:6px;">${escapeHtml(opts.category)}</span>`
     : '';
+
+  const scoreHtml = hasScore
+    ? `<span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:${pillBg};border:1px solid ${pillBorder};font-size:11px;font-weight:700;color:#334155;">Health Rating <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${safeScore.toFixed(1)}/10</strong> <span style="display:inline-block;padding:2px 8px;border-radius:999px;background-color:${tierBg};color:#ffffff;font-size:10px;font-weight:800;margin-left:4px;">${tierLabel}</span></span>`
+    : '';
+
+  const imgStyle = hasScore
+    ? 'display:block;margin:0 auto 12px;width:136px;height:136px;object-fit:contain;border-radius:14px;background-color:#f8fafc;border:1px solid #e2e8f0;padding:8px;'
+    : 'display:block;margin:0 auto 12px;width:240px;height:140px;object-fit:cover;border-radius:14px;border:1px solid #e2e8f0;';
 
   const tagsHtml = opts.tags.slice(0, 4).length
     ? `<div style="margin-top:12px;">${opts.tags
@@ -82,7 +104,7 @@ function buildShareTemplateHtml(opts: {
             <span style="font-size:13px;font-weight:700;color:#059669;margin-left:4px;">Awareness</span>
           </td>
           <td style="text-align:right;vertical-align:middle;">
-            <span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:#ffffff;border:1px solid #a7f3d0;color:#047857;font-size:10px;font-weight:800;letter-spacing:0.6px;">FOOD FACT CARD</span>
+            <span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:#ffffff;border:1px solid #a7f3d0;color:#047857;font-size:10px;font-weight:800;letter-spacing:0.6px;">${escapeHtml(opts.cardLabel || (hasScore ? 'FOOD FACT CARD' : 'HEALTH GUIDE'))}</span>
           </td>
         </tr>
       </table>
@@ -90,12 +112,12 @@ function buildShareTemplateHtml(opts: {
         <tr>
           <td style="padding:18px;text-align:center;">
             <a href="${escapeHtml(opts.shareUrl)}" style="text-decoration:none;display:inline-block;">
-              <img src="${escapeHtml(opts.imageUrl)}" alt="${escapeHtml(opts.title)}" width="136" height="136" style="display:block;margin:0 auto 12px;width:136px;height:136px;object-fit:contain;border-radius:14px;background-color:#f8fafc;border:1px solid #e2e8f0;padding:8px;" />
+              <img src="${escapeHtml(opts.imageUrl)}" alt="${escapeHtml(opts.title)}" style="${imgStyle}" />
             </a>
             <div style="margin-bottom:10px;line-height:1.6;">
-              ${catHtml}<span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:${pillBg};border:1px solid ${pillBorder};font-size:11px;font-weight:700;color:#334155;">Health Rating <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${opts.score.toFixed(1)}/10</strong> <span style="display:inline-block;padding:2px 8px;border-radius:999px;background-color:${tierBg};color:#ffffff;font-size:10px;font-weight:800;margin-left:4px;">${tierLabel}</span></span>
+              ${catHtml}${scoreHtml}
             </div>
-            <h2 style="margin:0 0 8px;font-size:22px;font-weight:900;color:#0f172a;line-height:1.2;">${escapeHtml(opts.title)}</h2>
+            <h2 style="margin:0 0 8px;font-size:20px;font-weight:900;color:#0f172a;line-height:1.25;">${escapeHtml(opts.title)}</h2>
             <p style="margin:0;font-size:13px;line-height:1.55;color:#475569;">${escapeHtml(opts.shortDesc)}</p>
             ${tagsHtml}
           </td>
@@ -105,70 +127,13 @@ function buildShareTemplateHtml(opts: {
         <tr>
           <td style="padding:12px 16px;text-align:center;">
             <a href="${escapeHtml(opts.shareUrl)}" style="color:#ffffff;text-decoration:none;font-size:14px;font-weight:800;display:block;">${escapeHtml(opts.siteUrlLabel)}</a>
-            <div style="color:#a7f3d0;font-size:11px;font-weight:600;margin-top:2px;">Discover ${escapeHtml(opts.title)} &amp; 1,000+ whole food nutrition guides &rarr;</div>
+            <div style="color:#a7f3d0;font-size:11px;font-weight:600;margin-top:2px;">${hasScore ? `Discover ${escapeHtml(opts.title)} &amp; whole food nutrition guides &rarr;` : `Read more... ${escapeHtml(opts.title)} on Healthy Awareness &rarr;`}</div>
           </td>
         </tr>
       </table>
     </td>
   </tr>
 </table>`;
-}
-
-function getShortDescription(raw: string, maxLen = 130): string {
-  const clean = (raw || '').replace(/\s+/g, ' ').trim();
-  if (!clean) return 'Whole food nutrition facts, health rating, and culinary tips on Healthy Awareness.';
-  if (clean.length <= maxLen) return clean;
-  const sliced = clean.slice(0, maxLen).replace(/\s+\S*$/, '');
-  return `${sliced}...`;
-}
-
-function wrapCanvasText(
-  ctx: CanvasRenderingContext2D,
-  text: string,
-  x: number,
-  y: number,
-  maxWidth: number,
-  lineHeight: number,
-  maxLines: number,
-  align: CanvasTextAlign = 'left'
-): number {
-  ctx.textAlign = align;
-  const words = text.split(/\s+/);
-  let line = '';
-  let currentY = y;
-  let linesRendered = 0;
-
-  for (let i = 0; i < words.length; i++) {
-    const testLine = line ? `${line} ${words[i]}` : words[i];
-    const { width } = ctx.measureText(testLine);
-    if (width > maxWidth && line) {
-      linesRendered += 1;
-      if (linesRendered >= maxLines) {
-        ctx.fillText(`${line}...`, x, currentY);
-        return currentY + lineHeight;
-      }
-      ctx.fillText(line, x, currentY);
-      line = words[i];
-      currentY += lineHeight;
-    } else {
-      line = testLine;
-    }
-  }
-  if (line && linesRendered < maxLines) {
-    ctx.fillText(line, x, currentY);
-    currentY += lineHeight;
-  }
-  return currentY;
-}
-
-function loadCanvasImage(src: string): Promise<HTMLImageElement> {
-  return new Promise((resolve, reject) => {
-    const img = new Image();
-    img.crossOrigin = 'anonymous';
-    img.onload = () => resolve(img);
-    img.onerror = () => reject(new Error(`Failed to load ${src}`));
-    img.src = withBasePath(src);
-  });
 }
 
 async function buildThumbnailPngBlob(imageSrc: string): Promise<Blob | null> {
@@ -192,40 +157,28 @@ async function buildThumbnailPngBlob(imageSrc: string): Promise<Blob | null> {
   }
 }
 
-function drawCanvasStar(
-  ctx: CanvasRenderingContext2D,
-  cx: number,
-  cy: number,
-  outerRadius: number,
-  innerRadius: number,
-  fill: string
-) {
-  ctx.save();
-  ctx.beginPath();
-  for (let i = 0; i < 10; i++) {
-    const r = i % 2 === 0 ? outerRadius : innerRadius;
-    const angle = -Math.PI / 2 + (i * Math.PI) / 5;
-    const x = cx + Math.cos(angle) * r;
-    const y = cy + Math.sin(angle) * r;
-    if (i === 0) ctx.moveTo(x, y);
-    else ctx.lineTo(x, y);
-  }
-  ctx.closePath();
-  ctx.fillStyle = fill;
-  ctx.fill();
-  ctx.restore();
-}
-
 async function buildStatusCardBlob(opts: {
   title: string;
   shortDesc: string;
   imageSrc: string;
-  score: number;
+  score?: number;
   category?: string;
   tags: string[];
   siteUrlLabel: string;
+  cardLabel?: string;
+  footerPrefix?: string;
+  footerSubtext?: string;
 }): Promise<Blob | null> {
   if (typeof document === 'undefined') return null;
+
+  const upperLabel = (opts.cardLabel || '').toUpperCase();
+  const isDidYouKnow = upperLabel.includes('DID YOU KNOW');
+  const isTipCard = upperLabel.includes('TIP');
+  const isWarmCard = isDidYouKnow || upperLabel.includes('TIP OF THE DAY');
+  const hasScore = typeof opts.score === 'number' && Number.isFinite(opts.score);
+  const safeScore = hasScore ? opts.score! : 8.5;
+  const cleanSiteName =
+    (opts.siteUrlLabel || '').replace(/^https?:\/\//i, '').trim() || 'Healthy Awareness';
 
   const canvas = document.createElement('canvas');
   canvas.width = 1080;
@@ -235,17 +188,24 @@ async function buildStatusCardBlob(opts: {
 
   // Soft vertical wellness gradient background (9:16 Status / Story)
   const bgGrad = ctx.createLinearGradient(0, 0, 0, 1920);
-  bgGrad.addColorStop(0, '#ecfdf5');
-  bgGrad.addColorStop(0.45, '#f8fafc');
-  bgGrad.addColorStop(1, '#dcfce7');
+  if (isWarmCard) {
+    bgGrad.addColorStop(0, '#fffbeb');
+    bgGrad.addColorStop(0.5, '#fefce8');
+    bgGrad.addColorStop(1, '#ecfdf5');
+  } else {
+    bgGrad.addColorStop(0, '#ecfdf5');
+    bgGrad.addColorStop(0.45, '#f8fafc');
+    bgGrad.addColorStop(1, '#dcfce7');
+  }
   ctx.fillStyle = bgGrad;
   ctx.fillRect(0, 0, 1080, 1920);
 
   // Subtle decorative botanical circles
-  ctx.fillStyle = 'rgba(16, 185, 129, 0.08)';
+  ctx.fillStyle = isWarmCard ? 'rgba(245, 158, 11, 0.10)' : 'rgba(16, 185, 129, 0.08)';
   ctx.beginPath();
   ctx.arc(980, 160, 260, 0, Math.PI * 2);
   ctx.fill();
+  ctx.fillStyle = 'rgba(16, 185, 129, 0.08)';
   ctx.beginPath();
   ctx.arc(80, 1740, 280, 0, Math.PI * 2);
   ctx.fill();
@@ -269,16 +229,16 @@ async function buildStatusCardBlob(opts: {
 
   // Top-right badge pill
   ctx.font = 'bold 24px system-ui, -apple-system, sans-serif';
-  const topPill = 'FOOD FACT CARD';
+  const topPill = (opts.cardLabel || (hasScore ? 'FOOD FACT CARD' : 'HEALTH GUIDE')).toUpperCase();
   const topPillW = ctx.measureText(topPill).width + 44;
-  ctx.fillStyle = '#ffffff';
+  ctx.fillStyle = isWarmCard ? '#fef3c7' : '#ffffff';
   ctx.beginPath();
   ctx.roundRect(1080 - 84 - topPillW, headerY + 26, topPillW, 54, 27);
   ctx.fill();
-  ctx.strokeStyle = '#a7f3d0';
+  ctx.strokeStyle = isWarmCard ? '#fcd34d' : '#a7f3d0';
   ctx.lineWidth = 2;
   ctx.stroke();
-  ctx.fillStyle = '#047857';
+  ctx.fillStyle = isWarmCard ? '#b45309' : '#047857';
   ctx.textAlign = 'center';
   ctx.fillText(topPill, 1080 - 84 - topPillW / 2, headerY + 62);
 
@@ -298,21 +258,22 @@ async function buildStatusCardBlob(opts: {
   ctx.fill();
   ctx.restore();
 
-  ctx.strokeStyle = '#e2e8f0';
+  ctx.strokeStyle = isWarmCard ? '#fde68a' : '#e2e8f0';
   ctx.lineWidth = 2;
   ctx.beginPath();
   ctx.roundRect(cardX, cardY, cardW, cardH, 52);
   ctx.stroke();
 
-  // Product Image Showcase Box
-  const imgBoxSize = 540;
-  const imgBoxX = (1080 - imgBoxSize) / 2;
-  const imgBoxY = cardY + 64;
-  ctx.fillStyle = '#f8fafc';
+  // Image Showcase Box (wider cover crop for landscape Healthy Tip photos, square contain for food cutouts)
+  const imgBoxW = isTipCard ? 780 : isDidYouKnow ? 460 : 540;
+  const imgBoxH = isTipCard ? 430 : isDidYouKnow ? 460 : 540;
+  const imgBoxX = (1080 - imgBoxW) / 2;
+  const imgBoxY = cardY + (isDidYouKnow || isTipCard ? 54 : 64);
+  ctx.fillStyle = isWarmCard ? '#fffbeb' : '#f8fafc';
   ctx.beginPath();
-  ctx.roundRect(imgBoxX, imgBoxY, imgBoxSize, imgBoxSize, 40);
+  ctx.roundRect(imgBoxX, imgBoxY, imgBoxW, imgBoxH, 40);
   ctx.fill();
-  ctx.strokeStyle = '#e2e8f0';
+  ctx.strokeStyle = isWarmCard ? '#fde68a' : '#e2e8f0';
   ctx.lineWidth = 2;
   ctx.stroke();
 
@@ -320,18 +281,18 @@ async function buildStatusCardBlob(opts: {
     const prodImg = await loadCanvasImage(opts.imageSrc || '/fruits/images/apple.webp');
     ctx.save();
     ctx.beginPath();
-    ctx.roundRect(imgBoxX + 18, imgBoxY + 18, imgBoxSize - 36, imgBoxSize - 36, 30);
+    const pad = isTipCard ? 0 : 18;
+    ctx.roundRect(imgBoxX + pad, imgBoxY + pad, imgBoxW - pad * 2, imgBoxH - pad * 2, isTipCard ? 40 : 30);
     ctx.clip();
-    const scale = Math.min(
-      (imgBoxSize - 56) / prodImg.width,
-      (imgBoxSize - 56) / prodImg.height
-    );
+    const scale = isTipCard
+      ? Math.max(imgBoxW / prodImg.width, imgBoxH / prodImg.height)
+      : Math.min((imgBoxW - 56) / prodImg.width, (imgBoxH - 56) / prodImg.height);
     const dw = prodImg.width * scale;
     const dh = prodImg.height * scale;
     ctx.drawImage(
       prodImg,
-      imgBoxX + (imgBoxSize - dw) / 2,
-      imgBoxY + (imgBoxSize - dh) / 2,
+      imgBoxX + (imgBoxW - dw) / 2,
+      imgBoxY + (imgBoxH - dh) / 2,
       dw,
       dh
     );
@@ -341,15 +302,15 @@ async function buildStatusCardBlob(opts: {
   }
 
   // Category + Health Rating Badges row
-  const isDanger = opts.score < 6;
-  const isModerate = opts.score >= 6 && opts.score < 8;
+  const isDanger = safeScore < 6;
+  const isModerate = safeScore >= 6 && safeScore < 8;
   const tierLabel = isDanger ? 'Poor' : isModerate ? 'Moderate' : 'Excellent';
   const tierBg = isDanger ? '#dc2626' : isModerate ? '#d97706' : '#059669';
   const pillBorder = isDanger ? '#fecdd3' : isModerate ? '#fde68a' : '#a7f3d0';
   const pillBg = isDanger ? '#fff1f2' : isModerate ? '#fffbeb' : '#ecfdf5';
 
   const labelText = 'Health Rating';
-  const scoreText = `${opts.score.toFixed(1)}/10`;
+  const scoreText = `${safeScore.toFixed(1)}/10`;
 
   const labelFont = '700 22px system-ui, -apple-system, sans-serif';
   const scoreFont = '800 24px system-ui, -apple-system, sans-serif';
@@ -372,15 +333,15 @@ async function buildStatusCardBlob(opts: {
 
   const pillH = 56;
   const drawCategoryPill = (x: number, y: number) => {
-    ctx.fillStyle = '#f1f5f9';
+    ctx.fillStyle = isWarmCard ? '#fef3c7' : '#f1f5f9';
     ctx.beginPath();
     ctx.roundRect(x, y, catW, pillH, pillH / 2);
     ctx.fill();
-    ctx.strokeStyle = '#cbd5e1';
+    ctx.strokeStyle = isWarmCard ? '#fcd34d' : '#cbd5e1';
     ctx.lineWidth = 2;
     ctx.stroke();
 
-    ctx.fillStyle = '#334155';
+    ctx.fillStyle = isWarmCard ? '#92400e' : '#334155';
     ctx.textAlign = 'center';
     ctx.font = catFont;
     ctx.fillText(catLabel, x + catW / 2, y + 36);
@@ -421,35 +382,52 @@ async function buildStatusCardBlob(opts: {
     ctx.fillText(tierLabel, cx + tierPillW / 2, y + 35);
   };
 
-  let rowY = imgBoxY + imgBoxSize + 52;
-  const totalBadgeW = catW + 16 + ratingW;
-
-  if (totalBadgeW > 840) {
+  let rowY = imgBoxY + imgBoxH + (isDidYouKnow || isTipCard ? 40 : 52);
+  if (!hasScore) {
     drawCategoryPill((1080 - catW) / 2, rowY);
-    rowY += 66;
-    drawHealthRatingPill((1080 - ratingW) / 2, rowY);
   } else {
-    const badgeStartX = (1080 - totalBadgeW) / 2;
-    drawCategoryPill(badgeStartX, rowY);
-    drawHealthRatingPill(badgeStartX + catW + 16, rowY);
+    const totalBadgeW = catW + 16 + ratingW;
+    if (totalBadgeW > 840) {
+      drawCategoryPill((1080 - catW) / 2, rowY);
+      rowY += 66;
+      drawHealthRatingPill((1080 - ratingW) / 2, rowY);
+    } else {
+      const badgeStartX = (1080 - totalBadgeW) / 2;
+      drawCategoryPill(badgeStartX, rowY);
+      drawHealthRatingPill(badgeStartX + catW + 16, rowY);
+    }
   }
 
   // Title
+  const isLongCopyCard = isDidYouKnow || isTipCard;
   ctx.fillStyle = '#0f172a';
-  ctx.font = '900 72px system-ui, -apple-system, sans-serif';
-  const afterTitleY = wrapCanvasText(ctx, opts.title, 540, rowY + 144, 820, 82, 2, 'center');
+  ctx.font = isLongCopyCard
+    ? '900 54px system-ui, -apple-system, sans-serif'
+    : '900 72px system-ui, -apple-system, sans-serif';
+  const afterTitleY = wrapCanvasText(
+    ctx,
+    opts.title,
+    540,
+    rowY + (isLongCopyCard ? 124 : 144),
+    820,
+    isLongCopyCard ? 64 : 82,
+    2,
+    'center'
+  );
 
-  // Short Description (3-4 lines for Status Card readability)
-  ctx.fillStyle = '#475569';
-  ctx.font = '500 33px system-ui, -apple-system, sans-serif';
+  // Short Description (longer readability for Did You Know & Healthy Tip cards)
+  ctx.fillStyle = '#334155';
+  ctx.font = isLongCopyCard
+    ? '500 35px system-ui, -apple-system, sans-serif'
+    : '500 33px system-ui, -apple-system, sans-serif';
   const afterDescY = wrapCanvasText(
     ctx,
     opts.shortDesc,
     540,
     afterTitleY + 18,
     800,
-    46,
-    4,
+    isLongCopyCard ? 48 : 46,
+    isLongCopyCard ? 6 : 4,
     'center'
   );
 
@@ -494,15 +472,15 @@ async function buildStatusCardBlob(opts: {
         row.reduce((acc, t) => acc + t.w, 0) + tagGap * Math.max(0, row.length - 1);
       let tx = (1080 - rowWidth) / 2;
       for (const tag of row) {
-        ctx.fillStyle = '#f0fdf4';
+        ctx.fillStyle = isWarmCard ? '#fffbeb' : '#f0fdf4';
         ctx.beginPath();
         ctx.roundRect(tx, tagY, tag.w, tagH, 30);
         ctx.fill();
-        ctx.strokeStyle = '#bbf7d0';
+        ctx.strokeStyle = isWarmCard ? '#fde68a' : '#bbf7d0';
         ctx.lineWidth = 2;
         ctx.stroke();
 
-        ctx.fillStyle = '#166534';
+        ctx.fillStyle = isWarmCard ? '#92400e' : '#166534';
         ctx.font = tagFont;
         ctx.textAlign = 'center';
         ctx.fillText(tag.text, tx + tag.w / 2, tagY + 40);
@@ -522,12 +500,20 @@ async function buildStatusCardBlob(opts: {
 
   ctx.textAlign = 'center';
   ctx.fillStyle = '#ffffff';
-  ctx.font = '800 34px system-ui, -apple-system, sans-serif';
-  ctx.fillText(opts.siteUrlLabel, 540, footerY + 58, 860);
+  ctx.font = '800 33px system-ui, -apple-system, sans-serif';
+  const footerHeadline = opts.footerPrefix
+    ? `${opts.footerPrefix}${cleanSiteName}`
+    : opts.siteUrlLabel;
+  ctx.fillText(footerHeadline, 540, footerY + 58, 880);
 
   ctx.fillStyle = '#a7f3d0';
   ctx.font = '600 24px system-ui, -apple-system, sans-serif';
-  ctx.fillText(`Discover ${opts.title} & 1,000+ whole food nutrition guides`, 540, footerY + 98, 860);
+  ctx.fillText(
+    opts.footerSubtext || `Discover ${opts.title} & 1,000+ whole food nutrition guides`,
+    540,
+    footerY + 98,
+    880
+  );
 
   return new Promise((resolve) => {
     canvas.toBlob((blob) => resolve(blob), 'image/png');
@@ -545,6 +531,11 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   tags = [],
   sharePath,
   useStatusCard = false,
+  modalTitle,
+  cardLabel,
+  footerPrefix,
+  footerSubtext,
+  downloadLabel,
 }) => {
   const [copiedMode, setCopiedMode] = useState<'template' | 'link' | null>(null);
   const [supportsMobileShare, setSupportsMobileShare] = useState(false);
@@ -555,18 +546,27 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   const [isDownloading, setIsDownloading] = useState(false);
   const [statusPreviewUrl, setStatusPreviewUrl] = useState<string | null>(null);
   const [isRenderingPreview, setIsRenderingPreview] = useState(false);
+  const [templateImgSrc, setTemplateImgSrc] = useState('');
   const statusBlobRef = useRef<Blob | null>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
-  const numericScore = Number.isFinite(healthRating) ? healthRating : 8.5;
+  const hasHealthRating = typeof healthRating === 'number' && Number.isFinite(healthRating);
+  const numericScore = hasHealthRating ? healthRating : 8.5;
   const isDanger = numericScore < 6;
   const isModerate = numericScore >= 6 && numericScore < 8;
   const tierLabel = isDanger ? 'Poor' : isModerate ? 'Moderate' : 'Excellent';
-  const shortDescription = getShortDescription(description, 210);
+  const isDidYouKnowCard = (cardLabel || '').toUpperCase().includes('DID YOU KNOW');
+  const isTipCard = (cardLabel || '').toUpperCase().includes('TIP');
+  const shortDescription = getShortDescription(description, isDidYouKnowCard || isTipCard ? 310 : 210);
+  const resolvedDownloadLabel =
+    downloadLabel ||
+    (isDidYouKnowCard ? 'Fact Status Card' : isTipCard ? 'Tip Status Card' : 'Food Status Card');
   const displayTags = tags.filter(Boolean).slice(0, 4);
   const tagsKey = displayTags.join('|');
 
-  const shareTextSummary = `${title} — Health Rating: ${numericScore.toFixed(1)}/10 (${tierLabel})\n\n${shortDescription}`;
+  const shareTextSummary = hasHealthRating
+    ? `${title} — Health Rating: ${numericScore.toFixed(1)}/10 (${tierLabel})\n\n${shortDescription}`
+    : `${title}\n\n${shortDescription}`;
 
   useEffect(() => {
     if (!isOpen) return;
@@ -605,12 +605,20 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
     };
     window.addEventListener('keydown', onKeyDown);
 
+    let cancelled = false;
+    const origin = window.location.origin;
+    setTemplateImgSrc(resolveAbsoluteAssetUrl(imageSrc, origin));
+    resolveTemplateImageSrc(imageSrc, origin).then((resolved) => {
+      if (!cancelled) setTemplateImgSrc(resolved);
+    });
+
     return () => {
+      cancelled = true;
       document.body.style.overflow = originalOverflow;
       window.removeEventListener('keydown', onKeyDown);
       previousFocus?.focus?.();
     };
-  }, [isOpen, onClose, sharePath]);
+  }, [isOpen, onClose, sharePath, imageSrc]);
 
   useEffect(() => {
     if (!isOpen || !useStatusCard) {
@@ -630,10 +638,13 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       title,
       shortDesc: shortDescription,
       imageSrc,
-      score: numericScore,
+      score: hasHealthRating ? numericScore : undefined,
       category,
       tags: displayTags,
       siteUrlLabel,
+      cardLabel,
+      footerPrefix,
+      footerSubtext,
     })
       .then((blob) => {
         if (cancelled || !blob) return;
@@ -653,15 +664,18 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isOpen, useStatusCard, title, shortDescription, imageSrc, numericScore, category, tagsKey, siteUrlLabel]);
+  }, [isOpen, useStatusCard, title, shortDescription, imageSrc, numericScore, hasHealthRating, cardLabel, category, tagsKey, siteUrlLabel, footerPrefix, footerSubtext]);
 
   if (!isOpen) return null;
 
   const tagsLine = displayTags.length > 0 ? `\nHighlights: ${displayTags.join(' • ')}` : '';
-  const fullShareText = `${shareTextSummary}${tagsLine}\n\n${shareUrl}`;
-  const fullEmailBody = `${title} — Health Rating: ${numericScore.toFixed(1)}/10 (${tierLabel})\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\nHighlights: ${displayTags.join(' • ')}` : ''}\r\n\r\n${shareUrl}`;
+  const readMorePrefix = hasHealthRating ? '' : 'Read more... ';
+  const fullShareText = `${shareTextSummary}${tagsLine}\n\n${readMorePrefix}${shareUrl}`;
+  const fullEmailBody = hasHealthRating
+    ? `${title} — Health Rating: ${numericScore.toFixed(1)}/10 (${tierLabel})\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\nHighlights: ${displayTags.join(' • ')}` : ''}\r\n\r\n${shareUrl}`
+    : `${title}\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\nHighlights: ${displayTags.join(' • ')}` : ''}\r\n\r\nRead more... ${shareUrl}`;
 
-  const absoluteImageUrl = resolveAbsoluteAssetUrl(imageSrc, siteOrigin);
+  const absoluteImageUrl = templateImgSrc || resolveAbsoluteAssetUrl(imageSrc, siteOrigin);
 
   const getStatusCardBlob = () => {
     if (statusBlobRef.current) {
@@ -671,10 +685,13 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       title,
       shortDesc: shortDescription,
       imageSrc,
-      score: numericScore,
+      score: hasHealthRating ? numericScore : undefined,
       category,
       tags: displayTags,
       siteUrlLabel,
+      cardLabel,
+      footerPrefix,
+      footerSubtext,
     });
   };
 
@@ -683,11 +700,12 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       title,
       shortDesc: shortDescription,
       imageUrl: absoluteImageUrl,
-      score: numericScore,
+      score: hasHealthRating ? numericScore : undefined,
       category,
       tags: displayTags,
       shareUrl,
       siteUrlLabel,
+      cardLabel,
     });
 
     try {
@@ -726,7 +744,9 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   const handleNativeShare = async () => {
     if (typeof navigator === 'undefined' || typeof navigator.share !== 'function') return;
 
-    const shareTitle = `${title} (${numericScore.toFixed(1)}/10 Health Rating)`;
+    const shareTitle = hasHealthRating
+      ? `${title} (${numericScore.toFixed(1)}/10 Health Rating)`
+      : title;
 
     try {
       const safeSlug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -786,15 +806,8 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
     try {
       const blob = await getStatusCardBlob();
       if (!blob) return;
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
       const safeSlug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-      a.href = url;
-      a.download = `${safeSlug || 'food'}-status-card.png`;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
+      downloadBlobFile(blob, `${safeSlug || 'food'}-status-card.png`);
     } finally {
       setIsDownloading(false);
     }
@@ -812,10 +825,16 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
     ? 'bg-amber-50 border-amber-200 dark:bg-amber-950/60 dark:border-amber-800/80'
     : 'bg-emerald-50 border-emerald-200 dark:bg-emerald-950/60 dark:border-emerald-800/80';
 
-  const emailSubject = `${title} (${numericScore.toFixed(1)}/10 Health Rating) — Healthy Awareness`;
-  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(`*${title}* (Health Rating: ${numericScore.toFixed(1)}/10)\n${shortDescription}\n${shareUrl}`)}`;
+  const emailSubject = hasHealthRating
+    ? `${title} (${numericScore.toFixed(1)}/10 Health Rating) — Healthy Awareness`
+    : `${title} — Healthy Awareness`;
+  const whatsappHref = hasHealthRating
+    ? `https://wa.me/?text=${encodeURIComponent(`*${title}* (Health Rating: ${numericScore.toFixed(1)}/10)\n${shortDescription}\n${shareUrl}`)}`
+    : `https://wa.me/?text=${encodeURIComponent(`*${title}*\n${shortDescription}\n${shareUrl}`)}`;
   const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(fullEmailBody)}`;
-  const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title} — Health Rating: ${numericScore.toFixed(1)}/10\n${shortDescription}`)}&url=${encodeURIComponent(shareUrl)}`;
+  const xHref = hasHealthRating
+    ? `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title} — Health Rating: ${numericScore.toFixed(1)}/10\n${shortDescription}`)}&url=${encodeURIComponent(shareUrl)}`
+    : `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title}\n${shortDescription}`)}&url=${encodeURIComponent(shareUrl)}`;
   const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
 
   return (
@@ -843,7 +862,12 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
               )}
             </div>
             <h2 id="share-food-modal-title" className="text-base font-extrabold text-slate-900 dark:text-white">
-              {useStatusCard ? 'WhatsApp / Instagram Status Card' : 'Share Food Details'}
+              {useStatusCard
+                ? modalTitle ||
+                  (isDidYouKnowCard
+                    ? 'WhatsApp / Instagram / Facebook Fact Status Card'
+                    : 'WhatsApp / Instagram / Facebook Food Status Card')
+                : modalTitle || (hasHealthRating ? 'Share Food Details' : 'Share Guide')}
             </h2>
           </div>
           <button
@@ -879,11 +903,11 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                   type="button"
                   onClick={handleDownloadCard}
                   disabled={isDownloading || isRenderingPreview}
-                  aria-label="Download Mobile Status Card"
+                  aria-label={`Download ${resolvedDownloadLabel}`}
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition-colors cursor-pointer disabled:opacity-60"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
-                  <span>{isDownloading ? 'Saving...' : 'Mobile Status Card'}</span>
+                  <span>{isDownloading ? 'Saving...' : resolvedDownloadLabel}</span>
                 </button>
 
                 {supportsFileShare && (
@@ -909,19 +933,27 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                     <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">Awareness</span>
                   </div>
                   <span className="px-2 py-0.5 rounded-full bg-white dark:bg-slate-800 border border-emerald-200 dark:border-slate-700 text-[9px] font-extrabold tracking-wider text-emerald-700 dark:text-emerald-300">
-                    FOOD FACT CARD
+                    {cardLabel || (hasHealthRating ? 'FOOD FACT CARD' : 'HEALTH GUIDE')}
                   </span>
                 </div>
 
                 <div className="rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 p-3 text-center space-y-2 shadow-2xs">
-                  <div className="w-20 h-20 mx-auto rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 p-1.5 flex items-center justify-center">
+                  <div
+                    className={`mx-auto rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 overflow-hidden flex items-center justify-center ${
+                      hasHealthRating ? 'w-20 h-20 p-1.5' : 'w-44 h-28'
+                    }`}
+                  >
                     <img
                       src={withBasePath(imageSrc)}
                       alt={title}
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = withBasePath('/fruits/images/apple.webp');
                       }}
-                      className="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal"
+                      className={
+                        hasHealthRating
+                          ? 'w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal'
+                          : 'w-full h-full object-cover'
+                      }
                     />
                   </div>
 
@@ -931,14 +963,16 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                         {category}
                       </span>
                     )}
-                    <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold text-slate-700 dark:text-slate-200 ${ratingPillTintClass}`}>
-                      <span>Health Rating</span>
-                      <Star className="w-2.5 h-2.5 text-yellow-500 fill-yellow-500" aria-hidden="true" />
-                      <strong className="text-slate-900 dark:text-white">{numericScore.toFixed(1)}/10</strong>
-                      <span className={`px-1.5 py-0.5 rounded-full text-[9px] font-extrabold leading-none ${tierBadgeClass}`}>
-                        {tierLabel}
+                    {hasHealthRating && (
+                      <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold text-slate-700 dark:text-slate-200 ${ratingPillTintClass}`}>
+                        <span>Health Rating</span>
+                        <Star className="w-2.5 h-2.5 text-yellow-500 fill-yellow-500" aria-hidden="true" />
+                        <strong className="text-slate-900 dark:text-white">{numericScore.toFixed(1)}/10</strong>
+                        <span className={`px-1.5 py-0.5 rounded-full text-[9px] font-extrabold leading-none ${tierBadgeClass}`}>
+                          {tierLabel}
+                        </span>
                       </span>
-                    </span>
+                    )}
                   </div>
 
                   <h3 className="text-base font-black text-slate-900 dark:text-white leading-tight">
@@ -966,7 +1000,9 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                 <div className="rounded-xl bg-emerald-800 dark:bg-emerald-900 px-3 py-2 text-center">
                   <div className="text-xs font-extrabold text-white">{siteUrlLabel}</div>
                   <div className="text-[10px] font-medium text-emerald-200 truncate">
-                    Discover {title} &amp; 1,000+ whole food nutrition guides &rarr;
+                    {hasHealthRating
+                      ? `Discover ${title} & 1,000+ whole food nutrition guides →`
+                      : `Read more... ${title} on Healthy Awareness →`}
                   </div>
                 </div>
               </div>

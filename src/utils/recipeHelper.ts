@@ -261,7 +261,7 @@ function enrichRecipeRecord(
   const image =
     raw.image ||
     fallbackFood?.image ||
-    'https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=800&q=80';
+    '/images/articles/clean-eating-schedule.webp';
 
   const badgeColor =
     raw.badgeColor ||

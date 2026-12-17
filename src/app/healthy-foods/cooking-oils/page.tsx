@@ -24,7 +24,7 @@ const COOKINGOILS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Extra Virgin Olive Oil',
     tag: 'Monounsaturated Fatty Acids',
     description: 'Cold-pressed Mediterranean staple loaded with oleic acid, polyphenols and cardiovascular protection',
-    image: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=300&q=80',
+    image: '/cooking-oils/images/olive-oil.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -32,7 +32,7 @@ const COOKINGOILS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Cold-Pressed Groundnut Oil',
     tag: 'High Smoke Point',
     description: 'Traditional wood-pressed peanut oil ideal for high-heat cooking with balanced unsaturated fats',
-    image: 'https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=300&q=80',
+    image: '/cooking-oils/images/groundnut-oil.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -40,7 +40,7 @@ const COOKINGOILS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Gingelly Sesame Oil',
     tag: 'Sesamol & Lignans',
     description: 'Fragrant South Indian specialty packed with sesamin, sesamol and natural lipid antioxidants',
-    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=300&q=80',
+    image: '/cooking-oils/images/sesame-oil.webp',
     tagBg: 'bg-yellow-200/60 text-yellow-800 dark:bg-yellow-900/80 dark:text-yellow-300',
   },
 ];
@@ -98,6 +98,9 @@ export default function CookingOilsListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

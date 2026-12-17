@@ -3,13 +3,14 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Lightbulb, ArrowRight, Sparkles, RotateCw } from 'lucide-react';
+import { Lightbulb, ArrowRight, Sparkles, RotateCw, Download } from 'lucide-react';
 import {
   getFactsForCategory,
   getDailyFactIndex,
   normalizeCategoryKey,
   DidYouKnowFact,
 } from '../../data/didYouKnowData';
+import { ShareFoodModal } from '../modals/ShareFoodModal';
 
 interface DidYouKnowCardProps {
   category?: string;
@@ -37,6 +38,7 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
   const [factIndex, setFactIndex] = useState<number>(() => {
     return getDailyFactIndex(facts.length);
   });
+  const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
 
   // Pick a fresh random fact every time user visits, refreshes, or changes category
   useEffect(() => {
@@ -82,11 +84,35 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
           </button>
         </div>
 
-        {/* Subtle pill for featured food */}
-        <span className="inline-flex items-center gap-1 text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-white dark:bg-slate-900 text-emerald-800 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/80 shadow-2xs max-w-[140px] truncate">
-          <Sparkles className="w-2.5 h-2.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
-          <span className="truncate">{currentFact.foodName}</span>
-        </span>
+        {/* Subtle pill for featured food + Status Card button */}
+        <div className="flex items-center gap-1.5 shrink-0">
+          <span className="inline-flex items-center gap-1 text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-white dark:bg-slate-900 text-emerald-800 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/80 shadow-2xs max-w-[115px] truncate">
+            <Sparkles className="w-2.5 h-2.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+            <span className="truncate">{currentFact.foodName}</span>
+          </span>
+
+          <div className="relative group/dykbtn">
+            <button
+              type="button"
+              onClick={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                setIsStatusCardOpen(true);
+              }}
+              aria-label={`Download WhatsApp, Instagram & Facebook Fact Status Card for ${currentFact.foodName}`}
+              className="p-1.5 rounded-full bg-white dark:bg-slate-900 text-amber-700 dark:text-amber-300 border border-amber-200/90 dark:border-amber-800/80 hover:bg-amber-50 dark:hover:bg-amber-950/60 transition-colors shadow-2xs cursor-pointer flex items-center justify-center"
+            >
+              <Download className="w-3 h-3" aria-hidden="true" />
+            </button>
+
+            <div
+              role="tooltip"
+              className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[10px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/dykbtn:opacity-100 group-hover/dykbtn:translate-y-0 group-focus-within/dykbtn:opacity-100 group-focus-within/dykbtn:translate-y-0 transition-all duration-150 z-30"
+            >
+              WhatsApp / Instagram / Facebook Fact Status Card
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* Fact Text */}
@@ -125,6 +151,19 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
           />
         )}
       </div>
+      <ShareFoodModal
+        isOpen={isStatusCardOpen}
+        onClose={() => setIsStatusCardOpen(false)}
+        title={`${currentFact.foodName} — Did You Know?`}
+        description={currentFact.fact}
+        imageSrc={currentFact.image}
+        category={currentFact.badge || 'Food Fact'}
+        tags={[currentFact.foodName, currentFact.badge || 'Nutrition Fact', 'Natural Health']}
+        sharePath={currentFact.foodUrl}
+        useStatusCard
+        modalTitle="WhatsApp / Instagram / Facebook Fact Status Card"
+        cardLabel="DID YOU KNOW?"
+      />
     </div>
   );
 };

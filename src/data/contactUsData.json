@@ -21,7 +21,7 @@
         "icon": "Heart"
       }
     ],
-    "graphic": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80"
+    "graphic": "/images/banners/contact-us.webp"
   },
   "form": {
     "title": "Send Us a Message",

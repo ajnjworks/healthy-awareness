@@ -44,7 +44,7 @@ export const TrendingCard: React.FC<TrendingCardProps> = ({
         src={image}
         alt={name}
         onError={(e) => {
-          (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=500&q=80';
+          (e.target as HTMLImageElement).src = '/images/categories/fruits.webp';
         }}
         className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
       />

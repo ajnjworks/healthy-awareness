@@ -9,6 +9,7 @@ import { CategoryGrid } from '../components/sections/CategoryGrid';
 import { TrendingAndPickSection } from '../components/sections/TrendingAndPickSection';
 import { FoodDetailSection } from '../components/sections/FoodDetailSection';
 import { AboutUsSection } from '../components/sections/AboutUsSection';
+import { StatusCardsShowcaseSection } from '../components/sections/StatusCardsShowcaseSection';
 import { Footer } from '../components/layout/Footer';
 
 import { useRouter } from 'next/navigation';
@@ -164,6 +165,9 @@ export default function Home() {
 
         {/* About Us Overview Section */}
         <AboutUsSection />
+
+        {/* Shareable WhatsApp & Instagram Status Cards Feature Spotlight */}
+        <StatusCardsShowcaseSection />
 
         {/* Trending Today & Daily Pick Spotlight */}
         <TrendingAndPickSection

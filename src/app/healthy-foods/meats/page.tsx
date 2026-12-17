@@ -26,7 +26,7 @@ const MEATS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Skinless Chicken Breast',
     tag: 'Lean Protein',
     description: 'Gold-standard athletic fuel offering ultra-low fat, high leucine and complete amino acids',
-    image: 'https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=300&q=80',
+    image: '/meats/images/chicken-breast.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -34,7 +34,7 @@ const MEATS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Chicken Liver',
     tag: 'Vitamin B12 & Iron',
     description: 'Nature’s premier bioavailable multivitamin packed with active folate, choline and vitamin A',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=300&q=80',
+    image: '/meats/images/chicken-liver.webp',
     tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },
   {
@@ -42,7 +42,7 @@ const MEATS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Pasture Mutton',
     tag: 'Bioavailable Iron',
     description: 'Rich in easily absorbed heme iron, zinc, and co-factors supporting red blood cell stamina',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=300&q=80',
+    image: '/meats/images/mutton.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -50,7 +50,7 @@ const MEATS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Turkey Breast',
     tag: 'Tryptophan & B6',
     description: 'Lean poultry cut supporting positive mood regulation, sound sleep cycles and muscular rebuild',
-    image: 'https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=300&q=80',
+    image: '/meats/images/turkey-breast.webp',
     tagBg: 'bg-sky-200/60 text-sky-800 dark:bg-sky-900/80 dark:text-sky-300',
   },
 ];
@@ -145,6 +145,9 @@ export default function MeatsListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

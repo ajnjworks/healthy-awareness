@@ -226,8 +226,7 @@ export default function SeasonalFoodsDesignPage() {
                         src={food.image}
                         alt={food.name}
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src =
-                            'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=500&q=80';
+                          (e.target as HTMLImageElement).src = '/images/categories/fruits.webp';
                         }}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
@@ -303,7 +302,7 @@ export default function SeasonalFoodsDesignPage() {
                 </div>
 
                 <img
-                  src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=200&q=80"
+                  src="/images/tips/tip-2-rainbow-plants.webp"
                   alt="Seasonal Salad"
                   className="w-16 h-16 rounded-2xl object-cover shrink-0"
                 />
@@ -472,7 +471,7 @@ export default function SeasonalFoodsDesignPage() {
           </div>
 
           <img
-            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80"
+            src="/images/tips/tip-8-vitamin-c-fruits.webp"
             alt="Fresh Peppers & Produce"
             className="w-48 h-28 object-cover rounded-2xl shrink-0"
           />

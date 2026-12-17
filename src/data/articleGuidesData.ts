@@ -33,7 +33,6 @@ export interface ArticleDetailData {
   subtitle: string;
   readTime: string;
   date: string;
-  views: string;
   author: {
     name: string;
     avatar: string;
@@ -56,14 +55,13 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
     title: 'How to Eat Fruits for Maximum Nutrition: Timing, Pairings & Best Practices',
     subtitle: 'An evidence-based guide to optimal fruit timing, whole fruit fiber dynamics, nutrient pairing rules, and preserving delicate antioxidants without blood sugar spikes.',
     readTime: '6 min read',
-    date: 'Nov 20, 2026',
-    views: '24.8K views',
+    date: 'Dec 16, 2026',
     author: {
-      name: 'Dr. Ananya Roy, Clinical Nutritionist',
-      avatar: 'https://images.unsplash.com/photo-1594824813627-02bf78e72288?auto=format&fit=crop&w=150&q=80',
-      role: 'Metabolic Health Specialist & Nutritional Biochemist',
+      name: 'Healthy Awareness Editorial Team',
+      avatar: '/images/logo-icon.svg',
+      role: 'Whole Food Nutrition & Research Team',
     },
-    heroImage: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80',
+    heroImage: '/images/articles/eat-fruits.webp',
     intro: 'Fruits are nature’s most bioavailable functional foods—packed with essential vitamins, minerals, prebiotic pectin fiber, and protective polyphenols. However, many people fail to unlock their full health benefits due to poor meal timing, excessive juicing, or improper food combinations. Understanding how your digestive tract metabolizes fructose, how cellular fiber regulates glycemic absorption, and when your body is primed for fruit intake can transform your energy, gut microbiome, and cellular vitality.',
     sections: [
       {
@@ -71,7 +69,7 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
         title: 'The Golden Window: Optimal Timing for Eating Fruits',
         subtitle: 'Why eating fruits on an empty stomach or between meals optimizes gastric emptying',
         content: 'Fruits are primarily composed of structured water, simple monosaccharides (fructose and glucose), and water-soluble micronutrients that exit the stomach in just 20 to 40 minutes. When eaten immediately after a heavy, protein-rich or high-fat meal, fruit sugars become trapped behind slow-digesting meats, oils, and starches. This delay promotes gastric fermentation, causing digestive discomfort, bloating, and oxidation of delicate heat-labile vitamins.',
-        image: 'https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=500&q=80',
+        image: '/images/articles/eat-fruits.webp',
         bestPractice: 'Consume fresh fruits first thing in the morning on an empty stomach, or as a standalone mid-morning/afternoon snack at least 2 hours after your main meal.',
         bullets: [
           'Morning Rehydration: Replenishes glycogen stores with cellular electrolytes (potassium, magnesium) after overnight fasting.',
@@ -88,7 +86,7 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
         title: 'Whole Fruits vs. Strained Juices: The Fiber Matrix Advantage',
         subtitle: 'Why drinking your fruits bypasses natural metabolic satiety and spikes insulin',
         content: 'When you drink strained fruit juice, you discard the cellular wall—stripping away insoluble cellulose and soluble pectin. Without this structural fiber matrix, liquid fructose rushes straight into the portal vein and overloads liver glycolysis, stimulating de novo lipogenesis (visceral fat accumulation) and sharp glycemic spikes followed by reactive energy crashes. In contrast, whole fruits require mastication, which triggers gastric satiety hormones and slows intestinal glucose absorption.',
-        image: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=80',
+        image: '/images/articles/fruit-vs-juice.webp',
         bestPractice: 'Always eat the whole fruit intact. If preparing a smoothie, keep the whole fruit with its pulp, seeds, and edible peel—never strain out the pulp.',
         bullets: [
           'Pectin Gel Matrix: Soluble fiber forms a viscous gel in the small intestine that delays carbohydrate breakdown and feeds healthy Bifidobacteria.',
@@ -101,7 +99,7 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
         title: 'Eat the Skin Whenever Edible: Maximizing Polyphenol Density',
         subtitle: 'Up to 70% of protective bioflavonoids reside in the fruit peel',
         content: 'In fruits with edible skins—such as apples, pears, plums, grapes, guava, and berries—the outer peel acts as the plant’s biological shield against intense solar UV radiation and environmental pathogens. Consequently, the peel synthesizes dramatically higher concentrations of protective antioxidants, including quercetin, anthocyanins, resveratrol, and Vitamin C, than the inner watery pulp.',
-        image: 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=500&q=80',
+        image: '/images/articles/eat-the-skin.webp',
         bestPractice: 'Rinse thoroughly under cool flowing water and gently rub the skin. Avoid peeling apples, pears, or stone fruits whenever possible.',
         bullets: [
           'Apples: Apple skin contains up to 5 times more quercetin and twice the insoluble fiber of the inner white flesh.',
@@ -114,7 +112,7 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
         title: 'Strategic Food Pairings: Balancing Blood Sugar & Nutrient Synergy',
         subtitle: 'How smart combinations elevate micronutrient absorption by up to 300%',
         content: 'Pairing high-glycemic tropical fruits with healthy fats, proteins, or plant-based iron dramatically improves their metabolic impact. Fats and proteins slow the rate of gastric emptying, providing a gradual, sustained energy curve rather than a sugar spike. Simultaneously, the organic acids in fruits facilitate the absorption of essential minerals from co-ingested plant foods.',
-        image: 'https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&w=500&q=80',
+        image: '/images/articles/nuts-and-seeds.webp',
         bestPractice: 'Pair higher-sugar fruits (like bananas, mangoes, or dates) with a handful of raw nuts, seeds, or unsweetened Greek yogurt.',
         bullets: [
           'Vitamin C + Non-Heme Plant Iron: Consuming citrus, kiwis, or berries alongside lentils, spinach, or pumpkin seeds triples non-heme iron bioavailability.',
@@ -131,7 +129,7 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
         title: 'Eat the Rainbow: Diversity of Protective Pigments',
         subtitle: 'Rotate through distinct color categories to cover all cellular pathways',
         content: 'Each vibrant pigment in whole fruits corresponds to a specific family of bioactive phytochemicals with targeted physiological benefits. Relying on a single fruit variety limits your antioxidant spectrum. Aim for at least 3 distinct pigment colors every day across your seasonal fruit selections.',
-        image: 'https://images.unsplash.com/photo-1546768292-fb12f6c92568?auto=format&fit=crop&w=500&q=80',
+        image: '/images/articles/rainbow-fruits.webp',
         bestPractice: 'Incorporate one deep red/pink fruit, one orange/yellow fruit, and one purple/blue fruit into your daily routine.',
         bullets: [
           'Deep Red / Pink (Lycopene & Ellagic Acid): Watermelon, pomegranate, strawberries — protects vascular endothelia and combats oxidative stress.',
@@ -145,7 +143,7 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
         title: 'Storage, Freshness & Temperature Guidelines',
         subtitle: 'Protect delicate heat-sensitive Vitamin C from oxidative loss',
         content: 'Fruits continue cellular respiration even after harvest. Once cut, fruit tissues are exposed to atmospheric oxygen, and ascorbic acid oxidase enzymes rapidly degrade Vitamin C and polyphenols within hours. Storing whole fruits properly and slicing them only immediately before serving ensures maximum nutritional potency.',
-        image: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=500&q=80',
+        image: '/images/articles/antioxidant-foods.webp',
         bestPractice: 'Consume sliced fruits within 15–20 minutes of cutting. Store whole tropical fruits at cool room temperature until ripe, and refrigerate berries and stone fruits in breathable containers.',
         bullets: [
           'Room Temperature First: Bananas, mangoes, papayas, and avocados lose their aroma and develop chill injury if refrigerated before fully ripening.',
@@ -215,14 +213,13 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
     title: 'The Science of Cooking Vegetables: Preserving Heat-Sensitive Nutrients',
     subtitle: 'Steaming, blanching, sautéing, and roasting: learn how each cooking method impacts vitamins, minerals, and sulforaphane bioavailability.',
     readTime: '6 min read',
-    date: 'Nov 18, 2026',
-    views: '19.2K views',
+    date: 'Dec 16, 2026',
     author: {
-      name: 'Dr. Marcus Vance, Food Scientist',
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80',
-      role: 'Culinary Biochemist',
+      name: 'Healthy Awareness Editorial Team',
+      avatar: '/images/logo-icon.svg',
+      role: 'Whole Food Nutrition & Research Team',
     },
-    heroImage: 'https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=800&q=80',
+    heroImage: '/images/articles/cooking-vegetables.webp',
     intro: 'Vegetables are our primary source of alkalizing minerals, prebiotic fiber, carotenoids, and glucosinolates. However, the cooking technique you select can either double the bioavailability of certain antioxidants (like lycopene in tomatoes) or destroy up to 80% of delicate water-soluble vitamins (like folate and Vitamin C in leafy greens). Here is the scientific guide to preparing vegetables for peak nutritional value.',
     sections: [
       {
@@ -269,14 +266,13 @@ export const GUIDE_ARTICLES: Record<string, ArticleDetailData> = {
     title: 'The Ultimate Guide to Eggs: Biological Value, Cooking Methods & Heart Health',
     subtitle: 'Debunking the cholesterol myth: discover why eggs are nature’s gold-standard protein and how cooking affects lutein and choline bioavailability.',
     readTime: '6 min read',
-    date: 'Nov 17, 2026',
-    views: '22.1K views',
+    date: 'Dec 16, 2026',
     author: {
-      name: 'Dr. Sarah Jenkins, Preventive Cardiologist',
-      avatar: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=150&q=80',
-      role: 'Cardiometabolic Specialist',
+      name: 'Healthy Awareness Editorial Team',
+      avatar: '/images/logo-icon.svg',
+      role: 'Whole Food Nutrition & Research Team',
     },
-    heroImage: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80',
+    heroImage: '/images/articles/eggs-nutrition.webp',
     intro: 'With a Biological Value (BV) score of 100, whole eggs are the scientific benchmark against which all dietary protein is measured. Packed with brain-boosting choline, retinal lutein, Vitamin D, and all 9 essential amino acids, eggs are among the most nutrient-dense foods on earth.',
     sections: [
       {

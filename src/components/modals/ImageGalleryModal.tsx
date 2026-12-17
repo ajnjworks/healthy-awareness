@@ -29,12 +29,12 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
       desc: 'Selected premium quality, optimal ripeness and density.',
     },
     {
-      url: 'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=1200&q=85',
+      url: '/images/articles/eat-fruits.webp',
       title: `${foodName} - Harvest & Natural Form`,
       desc: 'Sustainably farmed and harvested for maximum bio-available nutrient retention.',
     },
     {
-      url: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=1200&q=85',
+      url: '/images/articles/antioxidant-foods.webp',
       title: `${foodName} - Culinary Preparation`,
       desc: 'Ready for whole consumption, culinary pairings, or nutritional blending.',
     },
@@ -116,8 +116,7 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
             src={currentItem.url}
             alt={currentItem.title}
             onError={(e) => {
-              (e.target as HTMLImageElement).src =
-                'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=1200&q=85';
+              (e.target as HTMLImageElement).src = '/images/articles/eat-fruits.webp';
             }}
             className="max-h-[62vh] max-w-full object-contain rounded-lg transition-transform duration-300"
           />
@@ -166,8 +165,7 @@ export const ImageGalleryModal: React.FC<ImageGalleryModalProps> = ({
                   src={item.url}
                   alt={`Thumbnail ${idx + 1}`}
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src =
-                      'https://images.unsplash.com/photo-1543208541-0961a29a8c3d?auto=format&fit=crop&w=200&q=80';
+                    (e.target as HTMLImageElement).src = '/images/articles/eat-fruits.webp';
                   }}
                   className="w-full h-full object-cover"
                 />

@@ -64,7 +64,7 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
         </h4>
         <div className="relative w-full aspect-16/9 rounded-2xl overflow-hidden shadow-xs border border-emerald-200 dark:border-emerald-800">
           <img
-            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80"
+            src="/images/tips/tip-2-rainbow-plants.webp"
             alt="Healthy fresh veggies bowl"
             className="w-full h-full object-cover"
           />

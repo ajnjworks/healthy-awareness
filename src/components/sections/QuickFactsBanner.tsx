@@ -42,7 +42,7 @@ export const QuickFactsBanner: React.FC = () => {
                 src={didYouKnow.image}
                 alt="Almonds photo"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=300&q=80';
+                  (e.target as HTMLImageElement).src = '/images/walnuts-bowl.webp';
                 }}
                 className="w-full h-full object-cover"
               />

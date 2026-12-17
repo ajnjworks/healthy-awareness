@@ -26,7 +26,7 @@ const EGGS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Whole Chicken Egg',
     tag: 'Gold Standard (100)',
     description: 'Perfect biological protein benchmark delivering brain-nourishing choline and retinal lutein',
-    image: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=300&q=80',
+    image: '/eggs/images/chicken-egg.webp',
     tagBg: 'bg-amber-200/60 text-amber-800 dark:bg-amber-900/80 dark:text-amber-300',
   },
   {
@@ -34,7 +34,7 @@ const EGGS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Egg Whites',
     tag: 'Pure Albumin',
     description: 'Fat-free, cholesterol-free pure protein building blocks for lean muscle repair and satiety',
-    image: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=300&q=80',
+    image: '/eggs/images/chicken-egg-white.webp',
     tagBg: 'bg-sky-200/60 text-sky-800 dark:bg-sky-900/80 dark:text-sky-300',
   },
   {
@@ -42,7 +42,7 @@ const EGGS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Desi Country Egg',
     tag: 'Heritage Free-Range',
     description: 'Pasture-foraged hen egg with vibrant golden yolk higher in omega-3 fats, carotenoids and vitamin D',
-    image: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=300&q=80',
+    image: '/eggs/images/desi-chicken-egg.webp',
     tagBg: 'bg-emerald-200/60 text-emerald-800 dark:bg-emerald-900/80 dark:text-emerald-300',
   },
   {
@@ -50,7 +50,7 @@ const EGGS_SEASONAL_PICKS: SeasonalPickItem[] = [
     name: 'Quail Egg',
     tag: 'Micro-Nutrient Dense',
     description: 'Bite-sized nutrient jewels offering concentrated iron, vitamin B12 and essential amino acids',
-    image: 'https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=300&q=80',
+    image: '/eggs/images/quail-egg.webp',
     tagBg: 'bg-rose-200/60 text-rose-800 dark:bg-rose-900/80 dark:text-rose-300',
   },
 ];
@@ -145,6 +145,9 @@ export default function EggsListingPage() {
   const sortedAndFilteredItems = [...filteredItems].sort((a, b) => {
     if (sortBy === 'rating') {
       return b.score - a.score;
+    }
+    if (sortBy === 'rating-asc') {
+      return a.score - b.score;
     }
     if (sortBy === 'name') {
       return a.name.localeCompare(b.name);

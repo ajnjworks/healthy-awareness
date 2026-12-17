@@ -1,8 +1,9 @@
 'use client';
 
-import React from 'react';
-import { AlertTriangle, CheckCircle2, Lightbulb, Sparkles } from 'lucide-react';
+import React, { useState } from 'react';
+import { AlertTriangle, CheckCircle2, Download, Lightbulb, Sparkles } from 'lucide-react';
 import { getCategorySlug } from '../../utils/foodUrl';
+import { ShareFoodModal } from '../modals/ShareFoodModal';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const withBasePath = (src: string) =>
@@ -29,23 +30,23 @@ interface HowToEatSectionProps {
 }
 
 const CATEGORY_BANNER_IMAGES: Record<string, string> = {
-  greens: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=600&q=80',
-  groceries: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80',
-  vegetables: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80',
-  fruits: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80',
-  'grains-cereals': 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80',
-  'cooking-oils': 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80',
-  'nuts-seeds': 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',
-  seeds: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',
-  spices: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80',
-  fishes: 'https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=600&q=80',
-  meats: 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=600&q=80',
-  dairy: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80',
-  eggs: 'https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=600&q=80',
-  pulses: 'https://images.unsplash.com/photo-1585994192701-f1a505c817ea?auto=format&fit=crop&w=600&q=80',
-  millets: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80',
-  beverages: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=80',
-  sweeteners: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80',
+  greens: '/images/banners/greens.webp',
+  groceries: '/images/banners/groceries.webp',
+  vegetables: '/images/banners/vegetables.webp',
+  fruits: '/images/banners/fruits.webp',
+  'grains-cereals': '/images/banners/grains-cereals.webp',
+  'cooking-oils': '/images/banners/cooking-oils.webp',
+  'nuts-seeds': '/images/banners/nuts-seeds.webp',
+  seeds: '/images/banners/seeds.webp',
+  spices: '/images/banners/spices.webp',
+  fishes: '/images/banners/fishes.webp',
+  meats: '/images/banners/meats.webp',
+  dairy: '/images/banners/dairy.webp',
+  eggs: '/images/banners/eggs.webp',
+  pulses: '/images/banners/pulses.webp',
+  millets: '/images/banners/millets.webp',
+  beverages: '/images/banners/beverages.webp',
+  sweeteners: '/images/banners/sweeteners.webp',
 };
 
 const getCategoryDefaultBullets = (slug: string, name?: string) => {
@@ -136,6 +137,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
   foodImage,
   isWarning = false,
 }) => {
+  const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const catSlug = getCategorySlug(category);
   const defaultCategoryBanner = CATEGORY_BANNER_IMAGES[catSlug] || CATEGORY_BANNER_IMAGES.groceries;
 
@@ -251,20 +253,41 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
           className="pointer-events-none select-none absolute inset-0 overflow-hidden flex items-center justify-center"
         >
           <img
-            src={withBasePath('/images/did-you-know-bulb.jpg')}
+            src={withBasePath('/images/did-you-know-bulb.webp')}
             alt=""
             className="w-full h-full object-cover object-center opacity-20 dark:opacity-10 mix-blend-multiply"
           />
         </div>
 
         <div className="relative z-10 space-y-3">
-          <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-xl bg-amber-100/90 dark:bg-amber-950/60 text-amber-600 dark:text-amber-300">
-              <Lightbulb className="w-5 h-5 fill-amber-400" />
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5">
+              <div className="p-2 rounded-xl bg-amber-100/90 dark:bg-amber-950/60 text-amber-600 dark:text-amber-300">
+                <Lightbulb className="w-5 h-5 fill-amber-400" />
+              </div>
+              <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
+                Did You Know?
+              </h3>
             </div>
-            <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-              Did You Know?
-            </h3>
+
+            <div className="relative group/dykstatus shrink-0">
+              <button
+                type="button"
+                onClick={() => setIsStatusCardOpen(true)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-900/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
+                aria-label={`Download WhatsApp, Instagram & Facebook Fact Status Card for ${foodName || 'this food'}`}
+              >
+                <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Fact Status Card</span>
+              </button>
+
+              <div
+                role="tooltip"
+                className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/dykstatus:opacity-100 group-hover/dykstatus:translate-y-0 group-focus-within/dykstatus:opacity-100 group-focus-within/dykstatus:translate-y-0 transition-all duration-150 z-30"
+              >
+                WhatsApp / Instagram / Facebook Fact Status Card
+              </div>
+            </div>
           </div>
 
           <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
@@ -286,6 +309,19 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
           </div>
         </div>
       </div>
+
+      <ShareFoodModal
+        isOpen={isStatusCardOpen}
+        onClose={() => setIsStatusCardOpen(false)}
+        title={foodName ? `${foodName} — Did You Know?` : 'Did You Know?'}
+        description={didYouKnowFact}
+        imageSrc={didYouKnowImage}
+        category={category || 'Food Fact'}
+        tags={[category || 'Food Fact', 'Nutrition Trivia', 'Natural Health']}
+        useStatusCard
+        modalTitle="WhatsApp / Instagram / Facebook Fact Status Card"
+        cardLabel="DID YOU KNOW?"
+      />
     </div>
   );
 };
