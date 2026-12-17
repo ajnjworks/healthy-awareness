@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -33,6 +34,7 @@ import {
 import articlesRaw from '../../../data/articlesData.json';
 import { getArticleById, ArticleDetailData } from '../../../data/articleGuidesData';
 import { withBasePath } from '@/utils/shareUtils';
+import { buildAbsoluteSiteUrl, buildBreadcrumbJsonLd, SITE_NAME } from '@/utils/seoBase';
 import { ShareFoodModal } from '../../../components/modals/ShareFoodModal';
 
 export default function ArticleDetailClient() {
@@ -173,8 +175,44 @@ export default function ArticleDetailClient() {
     ...article.keyTakeaways.slice(0, 2).map((t) => formatHighlightTag(t)).filter(Boolean),
   ];
 
+  const articlePath = `/articles/${article.id}`;
+
   return (
     <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+      {/* Schema.org Article + Breadcrumb JSON-LD */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Article',
+                headline: article.title,
+                description: article.subtitle,
+                image: buildAbsoluteSiteUrl(article.heroImage),
+                articleSection: article.category,
+                url: buildAbsoluteSiteUrl(articlePath),
+                author: {
+                  '@type': 'Organization',
+                  name: SITE_NAME,
+                },
+                publisher: {
+                  '@type': 'Organization',
+                  name: SITE_NAME,
+                  url: buildAbsoluteSiteUrl('/'),
+                },
+              },
+              buildBreadcrumbJsonLd([
+                { name: 'Home', path: '/' },
+                { name: 'Articles', path: '/articles' },
+                { name: article.title, path: articlePath },
+              ]),
+            ],
+          }),
+        }}
+      />
+
       {/* Top Navbar */}
       <Navbar
         darkMode={darkMode}
@@ -613,6 +651,7 @@ export default function ArticleDetailClient() {
             </div>
 
             {/* Newsletter Card */}
+            {SHOW_NEWSLETTER && (
             <div className="bg-emerald-600 text-white rounded-3xl p-6 space-y-3 shadow-md">
               <div className="w-10 h-10 rounded-2xl bg-white/20 flex items-center justify-center">
                 <Mail className="w-5 h-5 text-white" />
@@ -646,6 +685,7 @@ export default function ArticleDetailClient() {
                 </form>
               )}
             </div>
+            )}
           </div>
         </div>
       </main>

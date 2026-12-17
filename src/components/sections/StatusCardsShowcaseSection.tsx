@@ -164,7 +164,6 @@ export const StatusCardsShowcaseSection: React.FC = () => {
   return (
     <section
       aria-labelledby="home-status-cards-heading"
-      className="py-3 sm:py-5"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">
@@ -197,21 +196,11 @@ export const StatusCardsShowcaseSection: React.FC = () => {
                 id="home-status-cards-heading"
                 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 dark:text-white tracking-tight"
               >
-                Share Healthy Knowledge on{' '}
-                <span className="text-emerald-600 dark:text-emerald-400">WhatsApp</span>,{' '}
-                <span className="bg-gradient-to-r from-amber-500 via-pink-600 to-purple-600 dark:from-amber-400 dark:via-pink-400 dark:to-purple-400 bg-clip-text text-transparent">
-                  Instagram
-                </span>
-                ,{' '}
-                <span className="text-[#1877F2] dark:text-sky-400">Facebook</span>{' '}
-                &amp; More
+                Share Healthy Knowledge on WhatsApp, Instagram, Facebook &amp; More
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                Every food guide, healthy tip, and comparison includes 4 ready-to-post 9:16 mobile image cards — download as PNG or share directly to{' '}
-                <strong className="text-emerald-700 dark:text-emerald-300 font-bold">WhatsApp</strong>,{' '}
-                <strong className="text-pink-700 dark:text-pink-300 font-bold">Instagram</strong>,{' '}
-                <strong className="text-[#1877F2] dark:text-sky-300 font-bold">Facebook</strong>, etc.
+                Every food guide, healthy tip, and comparison includes 4 ready-to-post 9:16 mobile image cards — download as PNG or share directly to WhatsApp, Instagram, Facebook, etc.
               </p>
             </div>
 

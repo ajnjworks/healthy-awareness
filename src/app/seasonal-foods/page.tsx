@@ -1,6 +1,8 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -106,7 +108,7 @@ export default function SeasonalFoodsDesignPage() {
             '@type': 'CollectionPage',
             name: 'Seasonal Foods Guide',
             description: seasonalRaw.hero.description,
-            url: 'https://healthylife.app/seasonal-foods',
+            url: buildAbsoluteSiteUrl('/seasonal-foods'),
           }),
         }}
       />
@@ -120,7 +122,7 @@ export default function SeasonalFoodsDesignPage() {
       />
 
       {/* Main Container */}
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Seasonal Foods' }]} />
 
@@ -416,6 +418,7 @@ export default function SeasonalFoodsDesignPage() {
             </div>
 
             {/* Card 4: Stay Updated! */}
+            {SHOW_NEWSLETTER && (
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600">
@@ -456,6 +459,7 @@ export default function SeasonalFoodsDesignPage() {
                 No spam. Unsubscribe anytime.
               </p>
             </div>
+            )}
           </div>
         </div>
 

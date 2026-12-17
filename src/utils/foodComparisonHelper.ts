@@ -1,47 +1,21 @@
-import productDetailsRaw from '../data/productDetailsData.json';
+import foodComparisonCatalog from '../data/foodComparisonCatalog.json';
+import {
+  buildComparisonVerdict,
+  parseFirstNumber,
+  type ComparedFoodData,
+  type FoodComparisonMetrics,
+  type FoodMetric,
+} from './comparisonVerdict';
 
-export interface FoodMetric {
-  raw: number;
-  formatted: string;
-}
+export { buildComparisonVerdict, parseFirstNumber };
+export type { ComparedFoodData, FoodComparisonMetrics, FoodMetric };
 
-export interface FoodComparisonMetrics {
-  calories: FoodMetric;
-  protein: FoodMetric;
-  fiber: FoodMetric;
-  carbs: FoodMetric;
-  netCarbs: FoodMetric;
-  fat: FoodMetric;
-  potassium: FoodMetric;
-  calcium: FoodMetric;
-  iron: FoodMetric;
-  healthScore: FoodMetric;
-}
-
-export interface ComparedFoodData {
-  id: string;
-  name: string;
-  localName?: string;
-  category: string;
-  image: string;
-  score: number;
-  description: string;
-  servingSizes: string[];
-  metrics: FoodComparisonMetrics;
-  benefits: Array<{ title: string; desc: string; icon: string }>;
-  bestTime: { morning?: string; afternoon?: string; evening?: string; night?: string; avoid?: string };
-  didYouKnow?: string;
-}
-
-const detailsMap = productDetailsRaw as Record<string, any>;
-
-// Parse primary number from string or number
-export function parseFirstNumber(val: any): number {
-  if (typeof val === 'number') return val;
-  if (!val) return 0;
-  const match = String(val).match(/(\d+(\.\d+)?)/);
-  return match ? parseFloat(match[0]) : 0;
-}
+const catalogData = foodComparisonCatalog as {
+  records: Record<string, any>;
+  aliases: Record<string, string>;
+};
+const detailsMap = catalogData.records;
+const aliasMap = catalogData.aliases;
 
 // Find nutrient from quickNutrients or nutritionRings
 function findNutrientValue(item: any, patterns: string[]): number | null {
@@ -64,14 +38,21 @@ function findNutrientValue(item: any, patterns: string[]): number | null {
   return null;
 }
 
-// Normalize key to find in productDetailsData.json
+const fallbackRecord =
+  detailsMap['almonds'] ||
+  (aliasMap['almonds'] ? detailsMap[aliasMap['almonds']] : undefined) ||
+  Object.values(detailsMap)[0];
+
+// Normalize key to find in compact comparison catalog
 export function getFoodDetails(rawKey: string): any {
-  if (!rawKey) return detailsMap['almonds'];
+  if (!rawKey) return fallbackRecord;
   const key = rawKey.toLowerCase().trim();
   const singular = key.endsWith('s') && key.length > 2 ? key.slice(0, -1) : key;
   const hyphens = key.replace(/\s+/g, '-');
   const spaces = key.replace(/-/g, ' ');
 
+  const resolvedKey = aliasMap[key] || aliasMap[singular] || aliasMap[hyphens] || aliasMap[spaces];
+  if (resolvedKey && detailsMap[resolvedKey]) return detailsMap[resolvedKey];
   if (detailsMap[key]) return detailsMap[key];
   if (detailsMap[singular]) return detailsMap[singular];
   if (detailsMap[hyphens]) return detailsMap[hyphens];
@@ -92,7 +73,7 @@ export function getFoodDetails(rawKey: string): any {
     );
   });
 
-  return found || detailsMap['almonds'];
+  return found || fallbackRecord;
 }
 
 // Build complete compared food object with accurate metrics based on portion
@@ -239,48 +220,4 @@ export function getAllUniqueFoods(): Array<{
     }
   }
   return Array.from(map.values()).sort((a, b) => a.name.localeCompare(b.name));
-}
-
-export function buildComparisonVerdict(foodA: ComparedFoodData, foodB: ComparedFoodData): string {
-  const higherProtein = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA : foodB;
-  const lowerCal = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA : foodB;
-
-  if (higherProtein.id === lowerCal.id) {
-    return `Both foods offer exceptional nutritional density. ${higherProtein.name} provides superior protein (${higherProtein.metrics.protein.formatted}) with lower overall caloric density, while ${higherProtein.id === foodA.id ? foodB.name : foodA.name} shines in complementary micronutrients and bioavailable plant lipids.`;
-  }
-
-  return `Choose ${higherProtein.name} if your primary health goal is sustained muscle repair and higher dietary fiber (${higherProtein.metrics.fiber.formatted}). Opt for ${lowerCal.name} if you are seeking a lighter caloric profile (${lowerCal.metrics.calories.formatted}) or distinct phytonutrients. Incorporating both into your weekly diet ensures optimal nutritional balance.`;
-}
-
-export function buildComparedFoodWithOverrides(summary: {
-  id?: string;
-  name?: string;
-  image?: string;
-  calories?: number;
-  protein?: string;
-  fiber?: string;
-}): ComparedFoodData {
-  const lookupKey = summary.id && !['target', 'competitor'].includes(summary.id)
-    ? summary.id
-    : summary.name || 'almonds';
-  const base = buildComparedFood(lookupKey, '100g');
-
-  const calRaw = typeof summary.calories === 'number' && Number.isFinite(summary.calories)
-    ? summary.calories
-    : base.metrics.calories.raw;
-  const proteinRaw = summary.protein ? parseFirstNumber(summary.protein) : base.metrics.protein.raw;
-  const fiberRaw = summary.fiber ? parseFirstNumber(summary.fiber) : base.metrics.fiber.raw;
-
-  return {
-    ...base,
-    id: summary.id && !['target', 'competitor'].includes(summary.id) ? summary.id : base.id,
-    name: summary.name || base.name,
-    image: summary.image || base.image,
-    metrics: {
-      ...base.metrics,
-      calories: { raw: calRaw, formatted: `${calRaw} kcal` },
-      protein: { raw: proteinRaw, formatted: summary.protein || `${proteinRaw} g` },
-      fiber: { raw: fiberRaw, formatted: summary.fiber || `${fiberRaw} g` },
-    },
-  };
 }

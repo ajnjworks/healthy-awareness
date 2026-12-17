@@ -2,12 +2,13 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { useParams, useRouter } from 'next/navigation';
+import { useRouter } from 'next/navigation';
 import { useTheme } from '@/utils/useTheme';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { Breadcrumb } from '@/components/common/Breadcrumb';
-import { getRecipeById } from '@/utils/recipeHelper';
+import type { EnrichedRecipe } from '@/utils/recipeHelper';
+import { buildAbsoluteSiteUrl, buildBreadcrumbJsonLd, SITE_NAME } from '@/utils/seoBase';
 import {
   Clock,
   Flame,
@@ -25,14 +26,16 @@ import {
   ExternalLink,
 } from 'lucide-react';
 
-export default function RecipeDetailClient() {
-  const params = useParams();
+export default function RecipeDetailClient({
+  initialRecipe = null,
+}: {
+  initialRecipe?: EnrichedRecipe | null;
+}) {
   const router = useRouter();
   const { darkMode, toggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Healthy Recipes');
 
-  const rawId = (params?.id as string) || '';
-  const recipe = getRecipeById(rawId);
+  const recipe = initialRecipe;
 
   // Interactive Checklist states
   const [checkedIngredients, setCheckedIngredients] = useState<Record<number, boolean>>({});
@@ -97,8 +100,51 @@ export default function RecipeDetailClient() {
     { label: recipe.title },
   ];
 
+  const recipePath = `/recipes/${recipe.id}`;
+
   return (
     <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+      {/* Schema.org Recipe + Breadcrumb JSON-LD */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Recipe',
+                name: recipe.title,
+                description: recipe.description,
+                image: buildAbsoluteSiteUrl(recipe.image),
+                recipeCategory: recipe.category,
+                recipeYield: recipe.servings,
+                url: buildAbsoluteSiteUrl(recipePath),
+                author: {
+                  '@type': 'Organization',
+                  name: SITE_NAME,
+                },
+                recipeIngredient: recipe.ingredients,
+                recipeInstructions: recipe.instructions.map((step) => ({
+                  '@type': 'HowToStep',
+                  position: step.stepNumber,
+                  name: step.title,
+                  text: step.instruction,
+                })),
+                nutrition: {
+                  '@type': 'NutritionInformation',
+                  calories: recipe.calories,
+                },
+              },
+              buildBreadcrumbJsonLd([
+                { name: 'Home', path: '/' },
+                { name: 'Healthy Recipes', path: '/recipes' },
+                { name: recipe.title, path: recipePath },
+              ]),
+            ],
+          }),
+        }}
+      />
+
       {/* Sticky Header Navbar */}
       <Navbar
         darkMode={darkMode}
@@ -113,7 +159,7 @@ export default function RecipeDetailClient() {
       />
 
       {/* Main Container */}
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb Navigation */}
         <Breadcrumb items={breadcrumbItems} />
 

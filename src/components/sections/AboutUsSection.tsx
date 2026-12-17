@@ -20,7 +20,6 @@ export const AboutUsSection: React.FC = () => {
   return (
     <section
       aria-labelledby="home-about-heading"
-      className="py-4 sm:py-6"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">

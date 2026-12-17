@@ -1,6 +1,8 @@
-import productDetailsRaw from '../data/productDetailsData.json';
+import homeShowcaseRaw from '../data/homeShowcaseData.json';
 import { ALMONDS_DATA } from '../data/foodsData';
 import { FoodItem } from '../types/food';
+
+const productDetailsRaw = homeShowcaseRaw as Record<string, any>;
 
 export interface CategoryMeta {
   slug: string;

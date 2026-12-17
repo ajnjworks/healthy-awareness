@@ -1,6 +1,8 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
@@ -90,7 +92,7 @@ export default function ThankYouPage() {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Thank You - Healthy Awareness',
-            url: 'https://healthylife.app/thank-you',
+            url: buildAbsoluteSiteUrl('/thank-you'),
             description:
               'Thank you for your submission. We appreciate you and will get back to you as soon as possible.',
           }),
@@ -106,7 +108,7 @@ export default function ThankYouPage() {
       />
 
       {/* Main Content */}
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-10">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Thank You' }]} />
 
@@ -193,6 +195,7 @@ export default function ThankYouPage() {
         </section>
 
         {/* 3. STAY UPDATED NEWSLETTER BANNER */}
+        {SHOW_NEWSLETTER && (
         <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             {/* Left Mail Envelope Graphic */}
@@ -248,6 +251,7 @@ export default function ThankYouPage() {
             </div>
           </div>
         </section>
+        )}
       </main>
 
       {/* Footer */}

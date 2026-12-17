@@ -1,6 +1,8 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
@@ -62,7 +64,7 @@ export default function MaintenancePage() {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Maintenance - Healthy Awareness',
-            url: 'https://healthylife.app/maintenance',
+            url: buildAbsoluteSiteUrl('/maintenance'),
             description:
               "We're currently performing some updates and improvements to serve you better.",
           }),
@@ -104,7 +106,7 @@ export default function MaintenancePage() {
       </header>
 
       {/* Main Content Layout Container */}
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         {/* 1. MAIN HERO MAINTENANCE SECTION */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column Text Content */}
@@ -334,7 +336,7 @@ export default function MaintenancePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
             {/* Brand */}
-            <div className="md:col-span-4 space-y-2">
+            <div className={`${SHOW_NEWSLETTER ? 'md:col-span-4' : 'md:col-span-8'} space-y-2`}>
               <div className="flex items-center gap-2">
                 <BrandLogoMark className="w-[58px] h-[58px]" />
                 <span className="text-base font-bold text-slate-900 dark:text-white pt-0.5">
@@ -347,6 +349,7 @@ export default function MaintenancePage() {
             </div>
 
             {/* Newsletter */}
+            {SHOW_NEWSLETTER && (
             <div className="md:col-span-5 space-y-2">
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white">
                 Stay Updated
@@ -374,9 +377,10 @@ export default function MaintenancePage() {
               )}
               <p className="text-[10px] text-slate-400">No spam. Unsubscribe anytime.</p>
             </div>
+            )}
 
             {/* Need Help */}
-            <div className="md:col-span-3 space-y-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <div className={`${SHOW_NEWSLETTER ? 'md:col-span-3' : 'md:col-span-4'} space-y-1.5 text-xs text-slate-600 dark:text-slate-400`}>
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white">
                 Need Help?
               </h4>

@@ -1,6 +1,8 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
@@ -97,7 +99,7 @@ export default function TermsAndConditionsPage() {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Terms and Conditions - Healthy Awareness',
-            url: 'https://healthylife.app/terms-and-conditions',
+            url: buildAbsoluteSiteUrl('/terms-and-conditions'),
             description: terms.subtitle,
           }),
         }}
@@ -227,6 +229,7 @@ export default function TermsAndConditionsPage() {
             </div>
 
             {/* Card 3: Stay Updated */}
+            {SHOW_NEWSLETTER && (
             <div className="bg-[#f0f3eb] dark:bg-slate-900 rounded-[28px] p-6 border border-emerald-100/80 dark:border-slate-800 shadow-xs space-y-3">
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
@@ -267,6 +270,7 @@ export default function TermsAndConditionsPage() {
                 No spam. Unsubscribe anytime.
               </p>
             </div>
+            )}
 
             {/* Card 4: Quick Links */}
             <div className="bg-white dark:bg-slate-900 rounded-[28px] p-6 border border-slate-200/70 dark:border-slate-800 shadow-xs space-y-3">

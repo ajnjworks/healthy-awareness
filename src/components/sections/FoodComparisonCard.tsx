@@ -6,14 +6,17 @@ import { ChevronRight, Download } from 'lucide-react';
 import { FoodComparison } from '../../types/food';
 import i18n from '../../data/i18n/en.json';
 import {
-  buildComparedFoodWithOverrides,
+  buildComparedFoodFromSummary,
   buildComparisonVerdict,
-} from '../../utils/foodComparisonHelper';
+  type ComparedFoodData,
+} from '../../utils/comparisonVerdict';
 import { ShareComparisonModal } from '../modals/ShareComparisonModal';
 
 interface FoodComparisonCardProps {
   target: FoodComparison;
   competitor: FoodComparison;
+  comparedTarget?: ComparedFoodData;
+  comparedCompetitor?: ComparedFoodData;
 }
 
 const defaultTarget: FoodComparison = {
@@ -102,6 +105,8 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
 export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
   target,
   competitor,
+  comparedTarget,
+  comparedCompetitor,
 }) => {
   const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const t = { ...defaultTarget, ...target };
@@ -128,12 +133,12 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
   const comparePath = `/compare-foods?foodA=${encodeURIComponent(t.id || 'almonds')}&foodB=${encodeURIComponent(comp.id || 'walnuts')}`;
 
   const comparedA = useMemo(
-    () => buildComparedFoodWithOverrides(t),
-    [t.id, t.name, t.image, t.calories, t.protein, t.fiber]
+    () => comparedTarget || buildComparedFoodFromSummary(t),
+    [comparedTarget, t.id, t.name, t.image, t.calories, t.protein, t.fiber, t.bestFor]
   );
   const comparedB = useMemo(
-    () => buildComparedFoodWithOverrides(comp),
-    [comp.id, comp.name, comp.image, comp.calories, comp.protein, comp.fiber]
+    () => comparedCompetitor || buildComparedFoodFromSummary(comp),
+    [comparedCompetitor, comp.id, comp.name, comp.image, comp.calories, comp.protein, comp.fiber, comp.bestFor]
   );
   const comparisonVerdict = useMemo(
     () => buildComparisonVerdict(comparedA, comparedB),

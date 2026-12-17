@@ -42,7 +42,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
   };
 
   return (
-    <section className="py-1 sm:py-1.5">
+    <section>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative group/slider">
           {/* Left Slider Arrow */}

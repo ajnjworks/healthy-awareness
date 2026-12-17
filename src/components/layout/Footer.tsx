@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Send, Check } from 'lucide-react';
 import i18n from '../../data/i18n/en.json';
 import { BrandLogoMark } from '../common/BrandLogoMark';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
 
 export const Footer: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -25,7 +26,7 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Brand Column */}
-          <div className="md:col-span-4 space-y-4">
+          <div className={`${SHOW_NEWSLETTER ? 'md:col-span-4' : 'md:col-span-6'} space-y-4`}>
             <div className="flex items-center gap-2">
               <BrandLogoMark className="w-[58px] h-[58px]" />
               <div className="flex flex-col justify-center pt-0.5">
@@ -43,7 +44,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Quick Links */}
-          <div className="md:col-span-2 space-y-3">
+          <div className={`${SHOW_NEWSLETTER ? 'md:col-span-2' : 'md:col-span-3'} space-y-3`}>
             <h2 className="text-sm font-bold text-white tracking-wider uppercase">{i18n.footer.explore}</h2>
             <ul className="space-y-2 text-xs text-slate-300">
               <li><Link href="/" className="hover:text-emerald-400 transition-colors">{i18n.nav.home}</Link></li>
@@ -57,7 +58,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Popular Categories */}
-          <div className="md:col-span-2 space-y-3">
+          <div className={`${SHOW_NEWSLETTER ? 'md:col-span-2' : 'md:col-span-3'} space-y-3`}>
             <h2 className="text-sm font-bold text-white tracking-wider uppercase">{i18n.footer.categories}</h2>
             <ul className="space-y-2 text-xs text-slate-300">
               <li><Link href="/healthy-foods/fruits" className="hover:text-emerald-400 transition-colors">Fruits</Link></li>
@@ -71,6 +72,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Newsletter Box */}
+          {SHOW_NEWSLETTER && (
           <div className="md:col-span-4 space-y-3">
             <h2 className="text-sm font-bold text-white tracking-wider uppercase">{i18n.footer.stayUpdated}</h2>
             <p className="text-xs text-slate-300">
@@ -106,6 +108,7 @@ export const Footer: React.FC = () => {
               </form>
             )}
           </div>
+          )}
         </div>
 
         {/* Bottom Copyright & Legal Links */}

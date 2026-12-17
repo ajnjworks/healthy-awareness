@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -511,6 +512,7 @@ export default function RecipesPage() {
             </div>
 
             {/* Sidebar 3: Newsletter Box */}
+            {SHOW_NEWSLETTER && (
             <div className="bg-emerald-50/50 dark:bg-emerald-950/30 rounded-3xl p-5 border border-emerald-100 dark:border-emerald-900/60 shadow-xs space-y-4">
               <div className="flex items-center gap-2.5 text-emerald-800 dark:text-emerald-300">
                 <div className="w-9 h-9 rounded-full bg-emerald-100 dark:bg-emerald-900/80 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
@@ -547,6 +549,7 @@ export default function RecipesPage() {
                 No spam. Unsubscribe anytime.
               </span>
             </div>
+            )}
           </div>
         </div>
 

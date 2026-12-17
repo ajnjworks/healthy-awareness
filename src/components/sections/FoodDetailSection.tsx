@@ -35,7 +35,7 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
 
   if (!foodData) {
     return (
-      <section className="py-8 sm:py-12 border-t border-slate-200/60 dark:border-slate-800">
+      <section>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="h-16 rounded-2xl shimmer-box border border-slate-200/80 dark:border-slate-800" />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -65,7 +65,7 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   };
 
   return (
-    <section className="py-8 sm:py-12 border-t border-slate-200/60 dark:border-slate-800">
+    <section>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Spotlight Category Navigation Banner */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-emerald-50/80 via-white to-slate-50 dark:from-slate-900/90 dark:via-slate-900 dark:to-slate-800/80 border border-emerald-100/80 dark:border-slate-800 shadow-2xs mb-6">

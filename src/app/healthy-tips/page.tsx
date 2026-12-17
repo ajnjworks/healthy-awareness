@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
 
 import React, { useState, useEffect, useMemo } from 'react';
 import { Navbar } from '../../components/layout/Navbar';
@@ -258,7 +259,7 @@ export default function HealthyTipsPage() {
         onNavClick={(item) => setActiveNav(item)}
       />
 
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-hidden">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* 1. TOP BREADCRUMB */}
         <Breadcrumb items={[{ label: 'Healthy Tips' }]} />
 
@@ -626,6 +627,7 @@ export default function HealthyTipsPage() {
             </div>
 
             {/* Sidebar 3: Newsletter Box */}
+            {SHOW_NEWSLETTER && (
             <div className="bg-emerald-50/50 dark:bg-emerald-950/30 rounded-3xl p-5 border border-emerald-100 dark:border-emerald-900/60 shadow-xs space-y-4">
               <div className="flex items-center gap-2.5 text-emerald-800 dark:text-emerald-300">
                 <div className="w-9 h-9 rounded-full bg-emerald-100 dark:bg-emerald-900/80 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
@@ -662,6 +664,7 @@ export default function HealthyTipsPage() {
                 No spam. Unsubscribe anytime.
               </span>
             </div>
+            )}
           </div>
         </div>
 

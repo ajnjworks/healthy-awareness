@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
@@ -95,7 +96,7 @@ export default function DisclaimerPage() {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: 'Disclaimer - Healthy Awareness',
-            url: 'https://healthylife.app/disclaimer',
+            url: buildAbsoluteSiteUrl('/disclaimer'),
             description:
               'The information provided on Healthy Awareness is for general informational and educational purposes only.',
           }),

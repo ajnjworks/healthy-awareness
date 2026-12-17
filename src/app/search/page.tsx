@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect, useMemo, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
@@ -384,7 +385,7 @@ function SearchResultsContent() {
             '@context': 'https://schema.org',
             '@type': 'SearchResultsPage',
             name: `Search Results for "${query}" - Healthy Awareness`,
-            url: `https://healthylife.app/search?q=${encodeURIComponent(query)}`,
+            url: buildAbsoluteSiteUrl(`/search/?q=${encodeURIComponent(query)}`),
           }),
         }}
       />

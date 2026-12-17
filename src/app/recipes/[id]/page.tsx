@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import RecipeDetailClient from './RecipeDetailClient';
-import { getAllRecipeIds } from '@/utils/recipeHelper';
+import { getAllRecipeIds, getRecipeById } from '@/utils/recipeHelper';
 import { getRecipeMetadata } from '@/utils/seoMetadata';
 
 export function generateStaticParams() {
@@ -16,6 +16,12 @@ export async function generateMetadata({
   return getRecipeMetadata(id);
 }
 
-export default function RecipeDetailPage() {
-  return <RecipeDetailClient />;
+export default async function RecipeDetailPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const recipe = getRecipeById(decodeURIComponent(id || ''));
+  return <RecipeDetailClient initialRecipe={recipe} />;
 }

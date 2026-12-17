@@ -20,10 +20,11 @@ import { RecipeSuggestionsSection } from '../../../components/sections/RecipeSug
 import { SimilarFoodsCarousel } from '../../../components/sections/SimilarFoodsCarousel';
 import { FaqAccordionSection } from '../../../components/sections/FaqAccordionSection';
 
-import productDetailsRaw from '../../../data/productDetailsData.json';
 import { ALMONDS_DATA } from '../../../data/foodsData';
 import { FoodItem } from '../../../types/food';
-import { getCategorySlug } from '../../../utils/foodUrl';
+import { buildAbsoluteSiteUrl, buildBreadcrumbJsonLd } from '@/utils/seoBase';
+import type { ComparedFoodData } from '@/utils/comparisonVerdict';
+import type { SimilarFoodSummary } from '@/utils/foodDetailResolver';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
@@ -50,26 +51,32 @@ const normalizeLocalImagePaths = (value: unknown): unknown => {
   return value;
 };
 
-export default function ProductDetailClient() {
+interface ProductDetailClientProps {
+  foodKeyProp?: string;
+  initialDetailRecord?: Record<string, any>;
+  initialSimilarFoods?: SimilarFoodSummary[];
+  initialComparedTarget?: ComparedFoodData;
+  initialComparedCompetitor?: ComparedFoodData;
+}
+
+export default function ProductDetailClient({
+  foodKeyProp,
+  initialDetailRecord,
+  initialSimilarFoods,
+  initialComparedTarget,
+  initialComparedCompetitor,
+}: ProductDetailClientProps) {
   const params = useParams();
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Foods');
   const [activeSidebarSection, setActiveSidebarSection] = useState('overview');
 
-  const rawId = (params?.id as string) || 'apple';
+  const rawId = foodKeyProp || (params?.id as string) || 'apple';
   const foodKey = decodeURIComponent(rawId).toLowerCase().trim();
 
-  // Load food data record dynamically from JSON dataset
-  const currentDetailRecord =
-    (productDetailsRaw as Record<string, any>)[foodKey] ||
-    Object.values(productDetailsRaw as Record<string, any>).find(
-      (item: any) =>
-        item.id === foodKey ||
-        item.name.toLowerCase() === foodKey ||
-        item.id.replace(/-/g, '') === foodKey.replace(/-/g, '')
-    ) ||
-    (productDetailsRaw as Record<string, any>)['apple'];
+  // Single food record resolved on the server (avoids bundling 11.5 MB productDetailsData into client JS)
+  const currentDetailRecord = initialDetailRecord || (ALMONDS_DATA as Record<string, any>);
 
   const normalizedDetailRecord = normalizeLocalImagePaths(currentDetailRecord) as Record<string, any>;
 
@@ -85,54 +92,12 @@ export default function ProductDetailClient() {
   const safeQuickNutrients = Array.isArray(foodData.quickNutrients) ? foodData.quickNutrients : (Array.isArray(ALMONDS_DATA.quickNutrients) ? ALMONDS_DATA.quickNutrients : []);
   const safeFaqs = Array.isArray(normalizedDetailRecord?.faqs) ? normalizedDetailRecord.faqs : [];
   const safeRecipes = Array.isArray(normalizedDetailRecord?.recipes) ? normalizedDetailRecord.recipes : [];
-  const rawSimilarFoods = Array.isArray(normalizedDetailRecord?.similarFoods) ? normalizedDetailRecord.similarFoods : [];
-  const safeSimilarFoods = (() => {
-    const targetCount = 6;
-    const result: Array<{ id: string; name: string; rating: number; image: string }> = [];
-    const seenIds = new Set<string>([foodKey, String(foodData.id || '').toLowerCase()]);
-    const seenNames = new Set<string>([String(foodData.name || '').toLowerCase().trim()]);
-
-    for (const item of rawSimilarFoods) {
-      if (!item?.id || !item?.name) continue;
-      const idKey = String(item.id).toLowerCase();
-      const nameKey = String(item.name).toLowerCase().trim();
-      if (seenIds.has(idKey) || seenNames.has(nameKey)) continue;
-      seenIds.add(idKey);
-      seenNames.add(nameKey);
-      result.push({
-        id: item.id,
-        name: item.name,
-        rating: Number(item.rating ?? item.score ?? 8.5),
-        image: item.image || '/fruits/images/apple.webp',
-      });
-      if (result.length >= targetCount) return result;
-    }
-
-    const currentCatSlug = getCategorySlug(foodData.category);
-    const sameCategoryCandidates = Object.entries(productDetailsRaw as Record<string, any>)
-      .map(([entryKey, rec]) => ({ entryKey, rec }))
-      .filter(({ rec }) => rec && rec.id && rec.name && rec.image && getCategorySlug(rec.category) === currentCatSlug)
-      .sort((a, b) => Number(b.rec.rating ?? b.rec.score ?? 0) - Number(a.rec.rating ?? a.rec.score ?? 0));
-
-    for (const { entryKey, rec } of sameCategoryCandidates) {
-      const idKey = String(rec.id || entryKey).toLowerCase();
-      const keyLower = entryKey.toLowerCase();
-      const nameKey = String(rec.name).toLowerCase().trim();
-      if (seenIds.has(idKey) || seenIds.has(keyLower) || seenNames.has(nameKey)) continue;
-      seenIds.add(idKey);
-      seenIds.add(keyLower);
-      seenNames.add(nameKey);
-      result.push({
-        id: entryKey,
-        name: rec.name,
-        rating: Number(rec.rating ?? rec.score ?? 8.5),
-        image: (normalizeLocalImagePaths(rec.image) as string) || '/fruits/images/apple.webp',
-      });
-      if (result.length >= targetCount) break;
-    }
-
-    return result;
-  })();
+  const safeSimilarFoods: SimilarFoodSummary[] = Array.isArray(initialSimilarFoods)
+    ? initialSimilarFoods.map((item) => ({
+        ...item,
+        image: (normalizeLocalImagePaths(item.image) as string) || '/fruits/images/apple.webp',
+      }))
+    : [];
 
   // Normalize howToEat from data (which may have .bullets, .tips, or be a string)
   const rawHowToEat = currentDetailRecord?.howToEat;
@@ -309,6 +274,34 @@ export default function ProductDetailClient() {
     foodData.category = categoryInfo.label;
   }
 
+  const findQuickNutrientValue = (patterns: string[]): string | undefined => {
+    for (const item of safeQuickNutrients) {
+      const lbl = String((item as any)?.label || '').toLowerCase();
+      if (patterns.some((p) => lbl.includes(p)) && (item as any)?.value) {
+        return String((item as any).value);
+      }
+    }
+    for (const ring of safeNutritionRings) {
+      const lbl = String((ring as any)?.label || '').toLowerCase();
+      if (patterns.some((p) => lbl.includes(p)) && (ring as any)?.amount) {
+        return String((ring as any).amount);
+      }
+    }
+    return undefined;
+  };
+
+  const foodCanonicalPath = `${categoryInfo.path}/${foodData.id || foodKey}`;
+  const nutritionLd: Record<string, unknown> = {
+    '@type': 'NutritionInformation',
+    servingSize: foodData.type || 'Per 100g',
+    ...(foodData.calories ? { calories: foodData.calories } : {}),
+    ...(findQuickNutrientValue(['protein']) ? { proteinContent: findQuickNutrientValue(['protein']) } : {}),
+    ...(findQuickNutrientValue(['fiber', 'fibre']) ? { fiberContent: findQuickNutrientValue(['fiber', 'fibre']) } : {}),
+    ...(findQuickNutrientValue(['carb']) ? { carbohydrateContent: findQuickNutrientValue(['carb']) } : {}),
+    ...(findQuickNutrientValue(['fat']) ? { fatContent: findQuickNutrientValue(['fat']) } : {}),
+    ...(findQuickNutrientValue(['sugar']) ? { sugarContent: findQuickNutrientValue(['sugar']) } : {}),
+  };
+
   return (
     <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* SEO JSON-LD Structured Data for Product Detail Page */}
@@ -317,10 +310,22 @@ export default function ProductDetailClient() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'WebPage',
-            name: `${foodData.name} Nutrition Facts & Health Benefits`,
-            image: foodData.image,
-            description: foodData.description,
+            '@graph': [
+              {
+                '@type': 'WebPage',
+                url: buildAbsoluteSiteUrl(foodCanonicalPath),
+                name: `${foodData.name} Nutrition Facts & Health Benefits`,
+                image: buildAbsoluteSiteUrl(foodData.image),
+                description: foodData.description,
+                mainEntity: nutritionLd,
+              },
+              buildBreadcrumbJsonLd([
+                { name: 'Home', path: '/' },
+                { name: 'Healthy Foods', path: '/healthy-foods' },
+                { name: categoryInfo.label, path: categoryInfo.path },
+                { name: foodData.name, path: foodCanonicalPath },
+              ]),
+            ],
           }),
         }}
       />
@@ -495,6 +500,8 @@ export default function ProductDetailClient() {
             <FoodComparisonCard
               target={safeComparison.target}
               competitor={safeComparison.competitor}
+              comparedTarget={initialComparedTarget}
+              comparedCompetitor={initialComparedCompetitor}
             />
             <RecipeSuggestionsSection
               foodName={foodData.name}

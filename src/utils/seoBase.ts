@@ -11,12 +11,49 @@ const serverSiteUrl =
     ? `https://${repoOwner}.github.io${deployBasePath}`
     : `http://localhost:${process.env.PORT || '3000'}`);
 
+export const SERVER_SITE_URL = serverSiteUrl;
+
 export const SITE_URL =
   typeof window !== 'undefined'
     ? `${window.location.origin}${deployBasePath}`
     : serverSiteUrl;
 export const SITE_NAME = 'Healthy Awareness';
 export const DEFAULT_OG_IMAGE = '/images/hero-banner.webp';
+
+/**
+ * Builds a deterministic absolute URL using the configured build-time site URL
+ * so SSR and client hydration always match byte-for-byte in JSON-LD and metadata.
+ */
+export function buildAbsoluteSiteUrl(path = '/'): string {
+  if (!path) return serverSiteUrl;
+  if (/^https?:\/\//i.test(path)) return path;
+  const [pathnamePart, queryPart] = path.split('?');
+  const normalized = pathnamePart.startsWith('/') ? pathnamePart : `/${pathnamePart}`;
+  const hasExtension = /\.[a-z0-9]+$/i.test(normalized);
+  const routePath =
+    normalized === '/'
+      ? '/'
+      : hasExtension
+      ? normalized
+      : `${normalized.replace(/\/$/, '')}/`;
+  const base = serverSiteUrl.replace(/\/$/, '');
+  const full = routePath === '/' && !queryPart ? serverSiteUrl : `${base}${routePath}`;
+  return queryPart ? `${full}?${queryPart}` : full;
+}
+
+export function buildBreadcrumbJsonLd(
+  items: Array<{ name: string; path: string }>
+): Record<string, unknown> {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: item.name,
+      item: buildAbsoluteSiteUrl(item.path),
+    })),
+  };
+}
 
 export interface PageSeoInput {
   title: string;

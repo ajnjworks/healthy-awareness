@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
@@ -130,7 +131,7 @@ export default function NotFoundPage() {
             '@context': 'https://schema.org',
             '@type': 'WebPage',
             name: '404 - Page Not Found - Healthy Awareness',
-            url: 'https://healthylife.app/404',
+            url: buildAbsoluteSiteUrl('/404'),
             description: "The page you're looking for doesn't exist or has been moved.",
           }),
         }}
@@ -145,7 +146,7 @@ export default function NotFoundPage() {
       />
 
       {/* Main Content Layout Container */}
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-12">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* 1. HERO 404 SECTION */}
         <HeroBanner
           className="lg:min-h-[380px] xl:min-h-[400px]"

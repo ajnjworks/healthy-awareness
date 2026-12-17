@@ -1,6 +1,8 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -106,7 +108,7 @@ export default function ArticleListPage() {
             '@type': 'CollectionPage',
             name: 'Health Articles',
             description: 'Expert-backed articles to help you make better food and lifestyle choices.',
-            url: 'https://healthylife.app/articles',
+            url: buildAbsoluteSiteUrl('/articles'),
           }),
         }}
       />
@@ -120,7 +122,7 @@ export default function ArticleListPage() {
       />
 
       {/* Main Container */}
-      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8 w-full min-w-0 overflow-x-clip">
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb items={[{ label: 'Health Articles' }]} />
 
@@ -332,6 +334,7 @@ export default function ArticleListPage() {
             </div>
 
             {/* Card 3: Stay Healthy, Stay Informed! */}
+            {SHOW_NEWSLETTER && (
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600">
@@ -372,6 +375,7 @@ export default function ArticleListPage() {
                 No spam. Unsubscribe anytime.
               </p>
             </div>
+            )}
           </div>
         </div>
 

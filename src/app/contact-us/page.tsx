@@ -1,6 +1,7 @@
 'use client';
 
 import { useTheme } from '@/utils/useTheme';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
@@ -122,7 +123,7 @@ export default function ContactUsPage() {
             '@context': 'https://schema.org',
             '@type': 'ContactPage',
             name: 'Contact Us - Healthy Awareness',
-            url: 'https://healthylife.app/contact-us',
+            url: buildAbsoluteSiteUrl('/contact-us'),
             description: contactData.hero.subtitle,
           }),
         }}

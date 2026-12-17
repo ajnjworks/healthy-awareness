@@ -53,7 +53,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onSearch, activeQuery 
 
   return (
     <section
-      className="relative py-3 sm:py-5 lg:py-6"
+      className="relative"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onFocusCapture={() => setIsPaused(true)}
