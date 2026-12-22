@@ -2348,7 +2348,7 @@
       "servingSuggestions": [
         "Peel thick waxy rind and scoop out central seed pith; cut flesh into translucent white cubes.",
         "Juice raw with a dash of lime juice and black pepper for famous morning detox juice.",
-        "Simmer in yogurt gravy with coconut and green chilies for traditional South Indian Mor Kuzhambu."
+        "Simmer in yogurt gravy with coconut and green chilies for traditional South Indian buttermilk curry."
       ],
       "selectionTips": "Choose heavy, firm melons with intact white chalky powdery wax coating.",
       "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
@@ -2499,7 +2499,7 @@
       "servingSuggestions": [
         "Peel dark green skin; shred pale white flesh into crisp matchsticks.",
         "Toss with lime juice, chili, and garlic for authentic Som Tum green papaya salad.",
-        "Simmer into light South Indian kootu or Bengali dalna with mild cumin and ginger."
+        "Simmer into light South Indian lentil stew or Bengali dalna with mild cumin and ginger."
       ],
       "selectionTips": "Choose firm, rock-hard dark green fruits with zero yellow blush or softening.",
       "storageTips": "Store in a cool, well-ventilated space or refrigerated in a perforated crisper drawer for optimal freshness.",
@@ -2624,7 +2624,7 @@
         "German Turnip",
         "Ganth Gobi"
       ],
-      "description": "Kohlrabi (Brassica oleracea var. gongylodes), widely loved across India as Knol Khol or Noolkol, is a swollen bulbous cruciferous stem prized for its juicy, sweet, apple-crisp texture. Validated by USDA FoodData Central (FDC ID: 169248), it supplies 62 mg of Vitamin C per 100g—exceeding an entire orange—alongside 350 mg of potassium and cancer-protective glucosinolates at only 27 calories.",
+      "description": "Kohlrabi (Brassica oleracea var. gongylodes), widely loved across India as Knol Khol , is a swollen bulbous cruciferous stem prized for its juicy, sweet, apple-crisp texture. Validated by USDA FoodData Central (FDC ID: 169248), it supplies 62 mg of Vitamin C per 100g—exceeding an entire orange—alongside 350 mg of potassium and cancer-protective glucosinolates at only 27 calories.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 27,
@@ -2648,7 +2648,7 @@
       ],
       "servingSuggestions": [
         "Peel the tough fibrous outer skin completely with a paring knife until pale translucent flesh is exposed.",
-        "Cut into cubes and cook into traditional Noolkol Sambar or coconut poriyal.",
+        "Cut into cubes and cook into traditional Kohlrabi Sambar or coconut stir-fry.",
         "Slice thinly and eat raw with a pinch of sea salt, chaat masala, or dip."
       ],
       "selectionTips": "Select small to medium globes (2-3 inches wide); very large bulbs can be overly woody and fibrous.",
@@ -2776,7 +2776,7 @@
         "Field Beans",
         "Val Papdi"
       ],
-      "description": "Hyacinth Beans (Lablab purpureus), celebrated as Avarekai in Karnataka, Mochai in Tamil Nadu, and Surti Papdi in Gujarat, is an iconic winter culinary pulse. Whether cooked with tender pods or peeled into fresh beans (Hitikida Avarebele), it delivers 3.2g of plant protein, complex carbohydrates, and 3.4g of fiber that sustain steady metabolic satiety.",
+      "description": "Hyacinth Beans (Lablab purpureus), celebrated as Avarekai in Karnataka, Field Beans in South India, and Surti Papdi in Gujarat, is an iconic winter culinary pulse. Whether cooked with tender pods or peeled into fresh beans (Hitikida Avarebele), it delivers 3.2g of plant protein, complex carbohydrates, and 3.4g of fiber that sustain steady metabolic satiety.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 46,
@@ -2800,7 +2800,7 @@
       ],
       "servingSuggestions": [
         "De-string side fibrous seams; snap flat tender pods into pieces or shell fresh beans.",
-        "Cook into authentic Avarekai Saaru or spiced Mochai Kuzhambu with garlic and tamarind.",
+        "Cook into authentic Avarekai Saaru or spiced Spiced Hyacinth Beans Curry with garlic and tamarind.",
         "Key essential vegetable in authentic Gujarati winter Undhiyu alongside root vegetables."
       ],
       "selectionTips": "Look for crisp, flat, plump pods with vibrant green color and fresh fragrance.",
@@ -2811,8 +2811,8 @@
         "hero": "/vegetables/images/hyacinth-beans.webp"
       },
       "seo": {
-        "title": "Hyacinth Beans (Avarekai / Mochai) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
-        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Hyacinth Beans (Avarekai / Mochai) (Lablab purpureus). Verified against USDA FoodData Central.",
+        "title": "Hyacinth Beans (Avarekai / Hyacinth Beans) - Nutrition, Health Benefits & Culinary Preparation | Healthy Awareness",
+        "description": "Comprehensive nutrition facts, health benefits, and culinary guide for Hyacinth Beans (Avarekai / Hyacinth Beans) (Lablab purpureus). Verified against USDA FoodData Central.",
         "keywords": [
           "hyacinth-beans",
           "hyacinth beans (avarekai / mochai)",
@@ -4655,7 +4655,7 @@
         "Pea Eggplant",
         "Bhurat"
       ],
-      "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+      "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & traditional spiced stews",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 36,
@@ -4683,7 +4683,7 @@
       },
       "seo": {
         "title": "Turkey Berry (Wild Pea Eggplant) - Health Benefits & Nutrition",
-        "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+        "description": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & traditional spiced stews",
         "keywords": "Turkey Berry, Turkey Berry, Turkey Berry, Pea Eggplant, Bhurat"
       },
       "sources": [],
@@ -4813,7 +4813,7 @@
       },
       "healthBenefits": [
         "Quercetin & Kaempferol Flavonoids: Supports healthy endothelial nitric oxide signaling, joint comfort, and cellular longevity.",
-        "Classical Siddha Vitality & Tonic Action: Traditionally prepared as Moringa Flowers Paal or ghee poriyal to nourish strength, immunity, and restful vitality.",
+        "Classical Siddha Vitality & Tonic Action: Traditionally prepared as Moringa Flowers Paal or ghee stir-fry to nourish strength, immunity, and restful vitality.",
         "55mg Vitamin C & Plant Amino Acids: Delivers dense floral ascorbic acid alongside 3.2g protein and soluble fiber per 100g."
       ],
       "cautions": [
@@ -4821,7 +4821,7 @@
         "Pregnant women should stick strictly to normal small culinary portions and avoid concentrated medicinal moringa flower or root extracts."
       ],
       "servingSuggestions": [
-        "Lightly sauté cleaned Moringa Flowers in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Moringa Flowers Poriyal).",
+        "Lightly sauté cleaned Moringa Flowers in cold-pressed sesame oil or ghee with shallots, cumin, crushed black pepper, and fresh grated coconut (Moringa Flowers Stir-Fry).",
         "Traditional Siddha Milk Tonic: simmer a handful of fresh moringa flowers gently in milk with cracked pepper, turmeric, and palm jaggery."
       ],
       "selectionTips": "Choose fresh, fragrant, creamy ivory-white intact blossoms without dark browning, damp wilt, or tiny insects.",
@@ -5534,6 +5534,164 @@
       ],
       "published": true,
       "image": "/vegetables/images/teasel-gourd.webp"
+    },
+    {
+      "id": "brinjal-long-green",
+      "name": "Long Green Brinjal",
+      "slug": "brinjal-long-green",
+      "category": "Nightshades",
+      "botanicalName": "Solanum melongena 'Long Green'",
+      "originClimate": "South India & Southeast Asia",
+      "commonNames": [
+        "Long Green Brinjal",
+        "Green Kathirikai",
+        "Slender Green Eggplant",
+        "Hara Baingan"
+      ],
+      "description": "Long Green Brinjal features elongated pale-to-emerald skin, sparse seeds, and sweet tender flesh that absorbs spices cleanly without needing heavy oil—ideal for sambar, stir-fries, and roasted chutneys.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 5.5,
+        "fiber_g": 2.9,
+        "protein_g": 1,
+        "fat_g": 0.16,
+        "sugars_g": 3,
+        "vitaminC_mg": 3.8,
+        "potassium_mg": 225
+      },
+      "healthBenefits": [
+        "Gentle Prebiotic Fiber",
+        "Cholesterol & Electrolyte Balance",
+        "Cellular Phytonutrients"
+      ],
+      "cautions": [
+        "Cook thoroughly for optimal starch/fiber digestibility; wash fresh produce cleanly."
+      ],
+      "servingSuggestions": [
+        "Slit lengthwise or chop into rounds and soak briefly in salted water to prevent browning before cooking.",
+        "Lightly sauté with mustard seeds, curry leaves, turmeric, and grated coconut for authentic South Indian stir-fry.",
+        "Roast or grill brushed thinly with cold-pressed sesame or groundnut oil—low oil absorption keeps meals light."
+      ],
+      "selectionTips": "Pick fresh, tight-skinned Long Green Brinjal without soft bruises or insect bore marks.",
+      "storageTips": "Keep refrigerated in a breathable cloth or produce drawer and cook within 3–4 days.",
+      "season": [
+        "Year-round",
+        "Summer",
+        "Monsoon"
+      ],
+      "images": {
+        "thumbnail": "/vegetables/images/brinjal-long-green.webp",
+        "hero": "/vegetables/images/brinjal-long-green.webp"
+      },
+      "seo": {
+        "title": "Long Green Brinjal - Health Benefits, Nutrition & Uses",
+        "description": "Long Green Brinjal features elongated pale-to-emerald skin, sparse seeds, and sweet tender flesh that absorbs spices cleanly without needing heavy oil—ideal for sambar, stir-fries, and roasted chutneys.",
+        "keywords": [
+          "brinjal-long-green",
+          "Long Green Brinjal (Kathirikai)",
+          "Long Green Brinjal",
+          "Green Kathirikai",
+          "Slender Green Eggplant",
+          "Hara Baingan",
+          "brinjal",
+          "long green brinjal",
+          "kathirikai",
+          "green eggplant",
+          "vegetable"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/brinjal-long-green.webp"
+    },
+    {
+      "id": "field-corn",
+      "name": "Field Corn (Desi / Normal Corn)",
+      "slug": "field-corn",
+      "category": "Starchy Vegetables",
+      "botanicalName": "Zea mays var. indurata",
+      "originClimate": "India, Americas & Warm Temperate Belts",
+      "commonNames": [
+        "Normal Corn",
+        "Desi Corn",
+        "Field Corn",
+        "Makka Cholam",
+        "Bhutta",
+        "Flint Corn"
+      ],
+      "description": "Field Corn (Desi / Flint Corn) is the traditional firm, milky-nutty corn cob roasted as monsoon street Bhutta or steamed whole. Unlike modern high-sugar sweet corn, Desi corn is far lower in free sugars (~1.8 g/100 g), richer in slow-release complex starch, plant protein, and lutein eye carotenoids.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 112,
+        "carbohydrates_g": 24.5,
+        "fiber_g": 3.6,
+        "protein_g": 3.8,
+        "fat_g": 1.6,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 6,
+        "potassium_mg": 287
+      },
+      "healthBenefits": [
+        "Slow-Release Starchy Energy",
+        "Lutein & Zeaxanthin Eyesight",
+        "Insoluble Bran Fiber"
+      ],
+      "cautions": [
+        "Cook thoroughly for optimal starch/fiber digestibility; wash fresh produce cleanly."
+      ],
+      "servingSuggestions": [
+        "Roast whole cobs directly over glowing embers or gas flame and rub with fresh lime juice, chili powder, and rock salt (Monsoon Bhutta).",
+        "Pressure-cook or boil firm desi kernels with a pinch of turmeric and toss with tempered mustard seeds and coconut.",
+        "Avoid dousing boiled corn in excess refined butter or cheese sauces so calories stay clean."
+      ],
+      "selectionTips": "Pick fresh, tight-skinned Field Corn (Desi / Normal Corn) without soft bruises or insect bore marks.",
+      "storageTips": "Keep refrigerated in a breathable cloth or produce drawer and cook within 3–4 days.",
+      "season": [
+        "Monsoon",
+        "Late Summer"
+      ],
+      "images": {
+        "thumbnail": "/vegetables/images/field-corn.webp",
+        "hero": "/vegetables/images/field-corn.webp"
+      },
+      "seo": {
+        "title": "Field Corn (Desi / Normal Corn) - Health Benefits, Nutrition & Uses",
+        "description": "Field Corn (Desi / Flint Corn) is the traditional firm, milky-nutty corn cob roasted as monsoon street Bhutta or steamed whole. Unlike modern high-sugar sweet corn, Desi corn is far lower in free sugars (~1.8 g/100 g), richer in slow-release complex starch, plant protein, and lutein eye carotenoids.",
+        "keywords": [
+          "field-corn",
+          "Normal Corn / Desi Corn (Field Corn / Makka Cholam)",
+          "Normal Corn",
+          "Desi Corn",
+          "Field Corn",
+          "Makka Cholam",
+          "Bhutta",
+          "Flint Corn",
+          "normal corn",
+          "desi corn",
+          "field corn",
+          "bhutta",
+          "makka cholam",
+          "maize cob"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/vegetables/images/field-corn.webp"
     }
   ]
 }

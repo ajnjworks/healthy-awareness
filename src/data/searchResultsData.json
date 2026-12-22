@@ -1519,13 +1519,15 @@
     {
       "id": "pomelo",
       "name": "Pomelo",
-      "subtitle": "Nutrient-rich fruit promoting daily vitality & wellness",
+      "subtitle": "Pomelo / Bablimas / Chakotra — giant citrus rich in Vitamin C, potassium & naringin antioxidants",
       "category": "FRUITS",
       "categoryId": "fruits",
       "type": "food",
-      "score": 8.5,
+      "score": 8.9,
       "benefits": [
-        "brain"
+        "immunity",
+        "heart",
+        "digestion"
       ],
       "foodType": "raw",
       "dietTypes": [
@@ -1537,9 +1539,17 @@
       "actionText": "View Details",
       "botanicalName": "Citrus maxima",
       "nutrients": [
-        "Antioxidants"
+        "Vit C: 61mg",
+        "Potassium: 216mg",
+        "Naringin Flavonoids"
       ],
-      "tags": []
+      "tags": [
+        "pomelo",
+        "pomelo",
+        "citrus",
+        "chakotra",
+        "fruit"
+      ]
     },
     {
       "id": "persimmon",
@@ -13672,7 +13682,7 @@
       ],
       "image": "/fruits/images/nendran-banana.webp",
       "actionText": "View Details",
-      "botanicalName": "Musa paradisiaca 'Nendran'",
+      "botanicalName": "Musa paradisiaca 'Kerala Plantain'",
       "nutrients": [
         "Resistant Starch: High",
         "Potassium: 420mg",
@@ -13705,7 +13715,7 @@
       ],
       "image": "/fruits/images/yelakki-banana.webp",
       "actionText": "View Details",
-      "botanicalName": "Musa acuminata 'Ney Poovan'",
+      "botanicalName": "Musa acuminata 'Ney Mysore Banana'",
       "nutrients": [
         "Vit B6: 0.38mg",
         "Potassium: 360mg",
@@ -13738,7 +13748,7 @@
       ],
       "image": "/fruits/images/rasthali-banana.webp",
       "actionText": "View Details",
-      "botanicalName": "Musa acuminata 'Rasthali'",
+      "botanicalName": "Musa acuminata 'Silk Banana'",
       "nutrients": [
         "Prebiotics: Dense",
         "Potassium: 350mg",
@@ -13771,7 +13781,7 @@
       ],
       "image": "/fruits/images/poovan-banana.webp",
       "actionText": "View Details",
-      "botanicalName": "Musa acuminata 'Poovan'",
+      "botanicalName": "Musa acuminata 'Mysore Banana'",
       "nutrients": [
         "Soluble Fiber: 2.8g",
         "Potassium: 345mg",
@@ -14984,7 +14994,7 @@
     {
       "id": "turkey-berry",
       "name": "Turkey Berry (Wild Pea Eggplant)",
-      "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+      "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & traditional spiced stews",
       "category": "VEGETABLES",
       "categoryId": "vegetables",
       "type": "food",
@@ -18383,7 +18393,7 @@
     {
       "id": "gundu-dried-chilli",
       "name": "Round Fat Dried Chilli",
-      "subtitle": "Plump crimson Ramnad Gundu dried chilli rich in capsaicin & carotenoids",
+      "subtitle": "Plump crimson Ramnad round dried chilli rich in capsaicin & carotenoids",
       "category": "SPICES & HERBS",
       "categoryId": "spices",
       "type": "food",
@@ -18401,7 +18411,7 @@
       ],
       "image": "/spices/images/gundu-dried-chilli.webp",
       "actionText": "View Details",
-      "botanicalName": "Capsicum annuum (Ramnad Gundu Fat Dried Chilly)",
+      "botanicalName": "Capsicum annuum (Ramnad Ramnad Round Fat Dried Chilly)",
       "nutrients": [
         "27.2g Fiber",
         "Vitamin A"
@@ -18463,14 +18473,14 @@
       ],
       "image": "/vegetables/images/kanthari-chilli.webp",
       "actionText": "View Details",
-      "botanicalName": "Capsicum frutescens (Kanthari Mulagu Mini Green Chilli)",
+      "botanicalName": "Capsicum frutescens (Bird's Eye Chilli Mulagu Mini Green Chilli)",
       "nutrients": [
         "144mg Vitamin C",
         "High Capsaicin"
       ],
       "tags": [
         "mini green chilli",
-        "kanthari",
+        "bird's eye chilli",
         "birds eye chilli"
       ]
     },
@@ -22144,7 +22154,7 @@
       "tags": [
         "dried anchovies",
         "dry anchovy",
-        "dried nethili",
+        "dried Indian anchovy",
         "small dried fish"
       ]
     },
@@ -22408,6 +22418,321 @@
       "tags": [
         "neem leaves",
         "azadirachta indica"
+      ]
+    },
+    {
+      "id": "navel-orange",
+      "name": "Navel Orange",
+      "subtitle": "Easy-to-peel seedless sweet orange prized for Vitamin C, hesperidin & juicy wedges",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "immunity",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/navel-orange.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrus × sinensis 'Washington Navel'",
+      "nutrients": [
+        "Vit C: 59mg",
+        "Fiber: 2.2g",
+        "Hesperidin"
+      ],
+      "tags": [
+        "orange",
+        "navel",
+        "citrus",
+        "seedless",
+        "vitamin c"
+      ]
+    },
+    {
+      "id": "cara-cara-orange",
+      "name": "Cara Cara Orange (Pink Navel)",
+      "subtitle": "Sweet ruby-pink seedless navel orange bursting with lycopene, beta-carotene & low acidity",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.5,
+      "benefits": [
+        "immunity",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/cara-cara-orange.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrus × sinensis 'Cara Cara'",
+      "nutrients": [
+        "Lycopene Rich",
+        "Vit C: 64mg",
+        "Fiber: 2.4g"
+      ],
+      "tags": [
+        "cara cara",
+        "orange",
+        "pink orange",
+        "citrus",
+        "lycopene"
+      ]
+    },
+    {
+      "id": "nagpur-orange",
+      "name": "Nagpur Orange (Santra)",
+      "subtitle": "Fragrant loose-skinned Indian Santra orange balanced in sweet-tangy juice & nobiletin",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "immunity",
+        "heart",
+        "digestion"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/nagpur-orange.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrus reticulata 'Nagpur'",
+      "nutrients": [
+        "Beta-Cryptoxanthin",
+        "Vit C: 32mg",
+        "Potassium: 160mg"
+      ],
+      "tags": [
+        "nagpur orange",
+        "santra",
+        "mandarin",
+        "orange",
+        "citrus"
+      ]
+    },
+    {
+      "id": "narthangai",
+      "name": "Citron",
+      "subtitle": "Fragrant South Indian citron rich in aromatic rind oils, pectin fiber & digestive acids",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.1,
+      "benefits": [
+        "digestion",
+        "immunity",
+        "energy"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/narthangai.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrus medica",
+      "nutrients": [
+        "Limonene & Vit C",
+        "Fiber: 2.6g",
+        "Low Sugar: 1.8g"
+      ],
+      "tags": [
+        "citron",
+        "citron",
+        "citrus medica",
+        "heralekai",
+        "pickle fruit"
+      ]
+    },
+    {
+      "id": "seedless-watermelon",
+      "name": "Seedless Watermelon",
+      "subtitle": "Crisp seed-free red watermelon loaded with 91% water, L-citrulline & lycopene",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "energy",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/seedless-watermelon.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrullus lanatus",
+      "nutrients": [
+        "91% Hydration",
+        "L-Citrulline",
+        "Lycopene"
+      ],
+      "tags": [
+        "watermelon",
+        "seedless watermelon",
+        "melon",
+        "summer fruit"
+      ]
+    },
+    {
+      "id": "sugar-baby-watermelon",
+      "name": "Sugar Baby Watermelon (Icebox)",
+      "subtitle": "Compact dark-rind icebox watermelon celebrated for dense, deeply crimson sweet flesh",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "heart",
+        "energy",
+        "immunity"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/sugar-baby-watermelon.webp",
+      "actionText": "View Details",
+      "botanicalName": "Citrullus lanatus 'Sugar Baby'",
+      "nutrients": [
+        "Crimson Lycopene",
+        "L-Citrulline",
+        "Potassium: 118mg"
+      ],
+      "tags": [
+        "watermelon",
+        "sugar baby",
+        "icebox watermelon",
+        "dark watermelon"
+      ]
+    },
+    {
+      "id": "brinjal-long-green",
+      "name": "Long Green Brinjal",
+      "subtitle": "Slender glossy green South Indian brinjal prized for low-seed tenderness, fiber & quick curries",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.2,
+      "benefits": [
+        "digestion",
+        "heart",
+        "immunity"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/brinjal-long-green.webp",
+      "actionText": "View Details",
+      "botanicalName": "Solanum melongena 'Long Green'",
+      "nutrients": [
+        "Fiber: 2.9g",
+        "Potassium: 225mg",
+        "Low Acidity"
+      ],
+      "tags": [
+        "brinjal",
+        "long green brinjal",
+        "long green brinjal",
+        "green eggplant",
+        "vegetable"
+      ]
+    },
+    {
+      "id": "field-corn",
+      "name": "Field Corn (Desi / Normal Corn)",
+      "subtitle": "Traditional firm nutty Indian Bhutta / Desi corn with 60% less sugar & slower-digesting starch than sweet corn",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 8.9,
+      "benefits": [
+        "energy",
+        "immunity",
+        "digestion"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/field-corn.webp",
+      "actionText": "View Details",
+      "botanicalName": "Zea mays var. indurata",
+      "nutrients": [
+        "Fiber: 3.6g",
+        "Low Sugar: 1.8g",
+        "Protein: 3.8g"
+      ],
+      "tags": [
+        "normal corn",
+        "desi corn",
+        "field corn",
+        "bhutta",
+        "field corn",
+        "maize cob"
+      ]
+    },
+    {
+      "id": "kadalpasi",
+      "name": "Agar-Agar (Seaweed Jelly / China Grass)",
+      "subtitle": "Cooling plant-based red-algae jelly & China grass rich in prebiotic galactan fiber & calcium",
+      "category": "GROCERIES & PANTRY",
+      "categoryId": "groceries",
+      "type": "food",
+      "score": 9.3,
+      "benefits": [
+        "digestion",
+        "weight",
+        "immunity"
+      ],
+      "foodType": "organic",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/groceries/images/kadalpasi.webp",
+      "actionText": "View Details",
+      "botanicalName": "Gelidium amansii / Gracilaria",
+      "nutrients": [
+        "Vegan Plant Gel",
+        "Calcium: 625mg/100g dry",
+        "Zero Sugar"
+      ],
+      "tags": [
+        "agar-agar",
+        "agar",
+        "agar-agar",
+        "china grass",
+        "kanten",
+        "cooling jelly"
       ]
     }
   ]

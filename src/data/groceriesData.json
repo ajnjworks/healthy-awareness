@@ -5759,7 +5759,7 @@
       ],
       "calories_kcal": 282,
       "calories": 282,
-      "botanicalName": "Capsicum annuum (Ramnad Mundu)",
+      "botanicalName": "Capsicum annuum",
       "originClimate": "Tamil Nadu (Ramnad), South India"
     },
     {
@@ -6047,6 +6047,59 @@
       },
       "calories_kcal": 345,
       "calories": 345
+    },
+    {
+      "id": "kadalpasi",
+      "name": "Agar-Agar (Seaweed Jelly / China Grass)",
+      "score": 9.3,
+      "subtitle": "Cooling red-algae plant gelatin alternative rich in prebiotic galactan fiber, calcium & trace minerals",
+      "category": "pantry-staples",
+      "botanicalName": "Gelidium amansii / Gracilaria",
+      "originClimate": "Coastal Asia & Indian Ocean",
+      "nutrients": [
+        {
+          "label": "Calcium: 625mg/100g dry",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "Iron: 21.4mg/100g dry",
+          "icon": "Heart"
+        },
+        {
+          "label": "Vegan Cooling Gel",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/groceries/images/kadalpasi.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Prebiotic & Cooling Gel"
+        },
+        {
+          "id": "weight",
+          "name": "High-Satiety Low-Calorie"
+        },
+        {
+          "id": "immunity",
+          "name": "Ocean Trace Minerals"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g dried agar strips (~26 kcal per 100g prepared hydrated gel)",
+        "calories_kcal": 306,
+        "carbohydrates_g": 80.9,
+        "fiber_g": 7.7,
+        "protein_g": 6.2,
+        "fat_g": 0.3,
+        "sugars_g": 0,
+        "vitaminC_mg": 0,
+        "potassium_mg": 1125
+      },
+      "badge": "Vegan Plant Jelly & Fiber",
+      "badgeType": "superfood",
+      "calories_kcal": 306,
+      "calories": 306
     }
   ]
 }

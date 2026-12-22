@@ -69,7 +69,7 @@ export function getAllRecipeIds(): string[] {
   for (const item of Object.values(products)) {
     if (Array.isArray(item.recipes)) {
       for (const r of item.recipes as RawRecipeItem[]) {
-        if (r.id) {
+        if (r && r.id && typeof r.id === 'string') {
           ids.add(r.id.trim());
         }
       }
@@ -140,6 +140,45 @@ function buildIngredients(title: string, foodName: string): string[] {
     ];
   }
 
+  if (lower.includes('pudding') || lower.includes('jelly') || lower.includes('kadalpasi') || lower.includes('agar')) {
+    return [
+      `1 serving pure ${foodName} (soaked/prepped per guide)`,
+      '1.5 cups almond milk, light coconut milk, or filtered water',
+      '1 to 2 teaspoons pure raw honey, soaked date paste, or jaggery',
+      '1/4 teaspoon freshly crushed green cardamom',
+      'Fresh diced seasonal berries, mango, or rose petals for topping',
+    ];
+  }
+
+  if (lower.includes('egg') || lower.includes('omelette') || lower.includes('boiled') || lower.includes('poached')) {
+    return [
+      `2 fresh ${foodName} (room temperature)`,
+      '1 cup fresh baby spinach or mixed herbs (chopped)',
+      '1 teaspoon cold-pressed olive oil or pure grass-fed butter',
+      '1/4 teaspoon crushed black pepper and pinch of pink salt',
+      'Whole-grain sourdough or millet toast alongside',
+    ];
+  }
+
+  if (lower.includes('elixir') || lower.includes('tea') || lower.includes('infusion') || lower.includes('ushnodaka') || lower.includes('water')) {
+    return [
+      `1 tablespoon fresh or lightly crushed ${foodName}`,
+      '1.5 cups warm or gently simmered filtered water',
+      '1/2 inch fresh ginger coin & 2-3 tulsi or mint leaves',
+      '1/2 teaspoon fresh lemon juice (added after steeping)',
+    ];
+  }
+
+  if (lower.includes('dressing') || lower.includes('vinaigrette')) {
+    return [
+      `1.5 tablespoons pure ${foodName}`,
+      '1 tablespoon freshly squeezed lemon juice or apple cider vinegar',
+      '2 cups crisp mixed seasonal greens & shredded carrots',
+      '1 teaspoon toasted sesame or sunflower seeds',
+      'Pinch of sea salt and freshly ground black pepper',
+    ];
+  }
+
   // Default wholesome bowl / breakfast preparation
   return [
     `1 cup wholesome ${foodName} (finely sliced, grated, or gently flaked)`,
@@ -176,7 +215,67 @@ function buildInstructions(title: string, foodName: string): Array<{ stepNumber:
     ];
   }
 
-  if (lower.includes('salad') || lower.includes('toss')) {
+  if (lower.includes('pudding') || lower.includes('jelly') || lower.includes('kadalpasi') || lower.includes('agar')) {
+    return [
+      {
+        stepNumber: 1,
+        title: 'Hydrate & Dissolve Gently',
+        instruction: `Soak or hydrate ${foodName} briefly, then simmer gently in light coconut milk or filtered water until silky and completely blended.`,
+      },
+      {
+        stepNumber: 2,
+        title: 'Infuse Aromatics & Chill',
+        instruction: 'Whisk in cardamom and natural sweetener off the heat. Pour into serving bowls and chill until delicately set.',
+      },
+      {
+        stepNumber: 3,
+        title: 'Top & Serve Chilled',
+        instruction: 'Garnish with fresh berries, sliced fruit, or chopped pistachios and enjoy cool as a light prebiotic dessert.',
+      },
+    ];
+  }
+
+  if (lower.includes('egg') || lower.includes('omelette') || lower.includes('boiled') || lower.includes('poached')) {
+    return [
+      {
+        stepNumber: 1,
+        title: 'Gentle Temperature Cook',
+        instruction: `Prepare ${foodName} gently over low-to-medium heat (soft-boiled 6.5 mins, poached, or softly folded) to keep lipids unoxidized and delicate proteins tender.`,
+      },
+      {
+        stepNumber: 2,
+        title: 'Pair with Greens & Herbs',
+        instruction: 'Plate beside lightly sautéed spinach, diced tomatoes, or fresh chives drizzled with a touch of olive oil.',
+      },
+      {
+        stepNumber: 3,
+        title: 'Season & Enjoy Warm',
+        instruction: 'Finish with freshly cracked black pepper, sea salt, and whole-grain toast or steamed sweet potato.',
+      },
+    ];
+  }
+
+  if (lower.includes('elixir') || lower.includes('tea') || lower.includes('infusion') || lower.includes('ushnodaka') || lower.includes('water')) {
+    return [
+      {
+        stepNumber: 1,
+        title: 'Heat Water Cleanly',
+        instruction: 'Bring filtered water just to a gentle simmer (do not violently boil delicate botanical compounds).',
+      },
+      {
+        stepNumber: 2,
+        title: 'Steep Covered',
+        instruction: `Pour over prepared ${foodName} and aromatics, cover with a lid, and steep for 4 to 7 minutes to trap volatile essential oils.`,
+      },
+      {
+        stepNumber: 3,
+        title: 'Strain & Sip Mindfully',
+        instruction: 'Strain into a warm glass cup, add a squeeze of lemon once comfortably warm, and sip slowly.',
+      },
+    ];
+  }
+
+  if (lower.includes('salad') || lower.includes('toss') || lower.includes('dressing')) {
     return [
       {
         stepNumber: 1,
@@ -259,9 +358,10 @@ function enrichRecipeRecord(
     `A delicious, nutrient-dense culinary creation celebrating wholesome ${foodName}. Carefully balanced with complementary whole foods for sustained daily energy, gentle digestion, and cellular nourishment.`;
 
   const image =
-    raw.image ||
-    fallbackFood?.image ||
-    '/images/articles/clean-eating-schedule.webp';
+    raw.image &&
+    (raw.image.startsWith('/recipes/images/') || raw.image.startsWith('/beverages/images/'))
+      ? raw.image
+      : '/recipes/images/healthy-recipes-placeholder.webp';
 
   const badgeColor =
     raw.badgeColor ||
@@ -344,15 +444,22 @@ export function getRecipeById(rawId: string): EnrichedRecipe | null {
   const strippedId = targetId.replace(/^recipe-/, '');
   for (const [prodKey, prod] of Object.entries(products)) {
     if (prodKey.toLowerCase() === strippedId || prodKey.toLowerCase() === targetId) {
-      if (Array.isArray(prod.recipes) && prod.recipes.length > 0) {
-        return enrichRecipeRecord(prod.recipes[0], {
-          id: prodKey,
-          name: prod.name || prodKey,
-          image: prod.image,
-          category: prod.category,
-        });
+      const scoreVal = Number(prod.healthScore?.overall ?? prod.score ?? prod.rating ?? 8.5);
+      if (prod.badgeType === 'danger' || prod.badgeType === 'warning' || scoreVal < 7.5) {
+        return null;
       }
-      // Synthesize a recipe for this food if requested directly
+      if (Array.isArray(prod.recipes) && prod.recipes.length > 0) {
+        const firstValid = (prod.recipes as RawRecipeItem[]).find((r) => r && r.id && r.title);
+        if (firstValid) {
+          return enrichRecipeRecord(firstValid, {
+            id: prodKey,
+            name: prod.name || prodKey,
+            image: prod.image,
+            category: prod.category,
+          });
+        }
+      }
+      // Synthesize a recipe for healthy foods if requested directly
       return enrichRecipeRecord(
         {
           id: `recipe-${prodKey}-1`,
@@ -361,7 +468,7 @@ export function getRecipeById(rawId: string): EnrichedRecipe | null {
           servings: '2 servings',
           calories: '210 kcal',
           difficulty: 'Easy',
-          image: prod.image,
+          image: '/recipes/images/healthy-recipes-placeholder.webp',
         },
         {
           id: prodKey,
@@ -371,11 +478,6 @@ export function getRecipeById(rawId: string): EnrichedRecipe | null {
         }
       );
     }
-  }
-
-  // 4. Fallback to first recipe in recipesData
-  if (recipesRaw && recipesRaw.length > 0) {
-    return enrichRecipeRecord(recipesRaw[0] as RawRecipeItem);
   }
 
   return null;

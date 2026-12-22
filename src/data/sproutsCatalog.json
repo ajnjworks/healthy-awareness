@@ -30,7 +30,7 @@
         "calories_kcal": 30,
         "carbohydrates_g": 5.9,
         "fiber_g": 1.8,
-        "protein_g": 3.0,
+        "protein_g": 3,
         "fat_g": 0.2,
         "sugars_g": 4.1,
         "vitaminC_mg": 13.2,
@@ -92,7 +92,7 @@
         "protein_g": 8.9,
         "fat_g": 2.6,
         "sugars_g": 4.8,
-        "vitaminC_mg": 15.0,
+        "vitaminC_mg": 15,
         "potassium_mg": 429
       },
       "healthBenefits": [
@@ -106,7 +106,7 @@
       ],
       "servingSuggestions": [
         "Blend raw sprouted chickpeas with tahini, lemon juice, garlic, and olive oil for enzyme-rich living raw hummus.",
-        "Steam lightly and sauté with cumin, ginger, and turmeric for a high-protein breakfast sundal."
+        "Steam lightly and sauté with cumin, ginger, and turmeric for a high-protein breakfast spiced tempered bean stir-fry."
       ],
       "selectionTips": [
         "Choose whole unbroken Kabuli chickpeas with clean creamy skins.",
@@ -147,7 +147,7 @@
         "calories_kcal": 23,
         "carbohydrates_g": 2.1,
         "fiber_g": 1.9,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 0.7,
         "sugars_g": 0.2,
         "vitaminC_mg": 8.2,
@@ -206,7 +206,7 @@
         "calories_kcal": 106,
         "carbohydrates_g": 22.1,
         "fiber_g": 3.1,
-        "protein_g": 9.0,
+        "protein_g": 9,
         "fat_g": 0.5,
         "sugars_g": 2.2,
         "vitaminC_mg": 16.5,
@@ -263,12 +263,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 110,
-        "carbohydrates_g": 20.0,
+        "carbohydrates_g": 20,
         "fiber_g": 4.2,
         "protein_g": 8.5,
         "fat_g": 0.6,
-        "sugars_g": 2.0,
-        "vitaminC_mg": 12.0,
+        "sugars_g": 2,
+        "vitaminC_mg": 12,
         "potassium_mg": 350
       },
       "healthBenefits": [
@@ -381,12 +381,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 155,
-        "carbohydrates_g": 25.0,
+        "carbohydrates_g": 25,
         "fiber_g": 8.2,
         "protein_g": 9.2,
         "fat_g": 2.4,
-        "sugars_g": 3.0,
-        "vitaminC_mg": 16.0,
+        "sugars_g": 3,
+        "vitaminC_mg": 16,
         "potassium_mg": 410
       },
       "healthBenefits": [
@@ -441,7 +441,7 @@
         "calories_kcal": 23,
         "carbohydrates_g": 2.1,
         "fiber_g": 1.9,
-        "protein_g": 4.0,
+        "protein_g": 4,
         "fat_g": 0.7,
         "sugars_g": 0.2,
         "vitaminC_mg": 8.2,
@@ -499,11 +499,11 @@
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 35,
         "carbohydrates_g": 5.2,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 3.2,
         "fat_g": 0.5,
         "sugars_g": 1.5,
-        "vitaminC_mg": 51.0,
+        "vitaminC_mg": 51,
         "potassium_mg": 295
       },
       "healthBenefits": [
@@ -617,11 +617,11 @@
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 32,
         "carbohydrates_g": 4.7,
-        "fiber_g": 2.0,
+        "fiber_g": 2,
         "protein_g": 3.2,
         "fat_g": 0.4,
         "sugars_g": 1.4,
-        "vitaminC_mg": 35.0,
+        "vitaminC_mg": 35,
         "potassium_mg": 270
       },
       "healthBenefits": [
@@ -679,7 +679,7 @@
         "protein_g": 2.2,
         "fat_g": 0.2,
         "sugars_g": 3.8,
-        "vitaminC_mg": 60.0,
+        "vitaminC_mg": 60,
         "potassium_mg": 243
       },
       "healthBenefits": [
@@ -737,7 +737,7 @@
         "protein_g": 3.4,
         "fat_g": 0.3,
         "sugars_g": 2.2,
-        "vitaminC_mg": 85.0,
+        "vitaminC_mg": 85,
         "potassium_mg": 389
       },
       "healthBenefits": [
@@ -850,12 +850,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 180,
-        "carbohydrates_g": 38.0,
+        "carbohydrates_g": 38,
         "fiber_g": 6.5,
         "protein_g": 6.8,
         "fat_g": 1.2,
-        "sugars_g": 5.0,
-        "vitaminC_mg": 3.0,
+        "sugars_g": 5,
+        "vitaminC_mg": 3,
         "potassium_mg": 220
       },
       "healthBenefits": [
@@ -913,7 +913,7 @@
         "protein_g": 4.4,
         "fat_g": 1.9,
         "sugars_g": 0.9,
-        "vitaminC_mg": 4.0,
+        "vitaminC_mg": 4,
         "potassium_mg": 172
       },
       "healthBenefits": [
@@ -967,12 +967,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 140,
-        "carbohydrates_g": 28.0,
+        "carbohydrates_g": 28,
         "fiber_g": 3.5,
-        "protein_g": 5.0,
-        "fat_g": 1.0,
+        "protein_g": 5,
+        "fat_g": 1,
         "sugars_g": 0.5,
-        "vitaminC_mg": 5.0,
+        "vitaminC_mg": 5,
         "potassium_mg": 180
       },
       "healthBenefits": [
@@ -1026,12 +1026,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 85,
-        "carbohydrates_g": 12.0,
-        "fiber_g": 6.0,
-        "protein_g": 7.0,
+        "carbohydrates_g": 12,
+        "fiber_g": 6,
+        "protein_g": 7,
         "fat_g": 1.2,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 12.0,
+        "sugars_g": 1,
+        "vitaminC_mg": 12,
         "potassium_mg": 280
       },
       "healthBenefits": [
@@ -1084,12 +1084,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 55,
-        "carbohydrates_g": 4.0,
+        "carbohydrates_g": 4,
         "fiber_g": 2.5,
         "protein_g": 4.5,
-        "fat_g": 3.0,
-        "sugars_g": 1.0,
-        "vitaminC_mg": 16.0,
+        "fat_g": 3,
+        "sugars_g": 1,
+        "vitaminC_mg": 16,
         "potassium_mg": 180
       },
       "healthBenefits": [
@@ -1143,12 +1143,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 31,
-        "carbohydrates_g": 5.0,
-        "fiber_g": 2.0,
+        "carbohydrates_g": 5,
+        "fiber_g": 2,
         "protein_g": 3.5,
         "fat_g": 0.4,
         "sugars_g": 2.5,
-        "vitaminC_mg": 38.0,
+        "vitaminC_mg": 38,
         "potassium_mg": 260
       },
       "healthBenefits": [
@@ -1203,11 +1203,11 @@
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 45,
         "carbohydrates_g": 4.5,
-        "fiber_g": 3.0,
+        "fiber_g": 3,
         "protein_g": 3.5,
         "fat_g": 2.5,
         "sugars_g": 0.2,
-        "vitaminC_mg": 10.0,
+        "vitaminC_mg": 10,
         "potassium_mg": 160
       },
       "healthBenefits": [
@@ -1261,12 +1261,12 @@
       "nutrition": {
         "basis": "per 100 g edible portion; fresh raw sprouts/microgreens unless stated otherwise",
         "calories_kcal": 65,
-        "carbohydrates_g": 5.0,
-        "fiber_g": 4.0,
+        "carbohydrates_g": 5,
+        "fiber_g": 4,
         "protein_g": 3.8,
         "fat_g": 4.5,
         "sugars_g": 0.3,
-        "vitaminC_mg": 6.0,
+        "vitaminC_mg": 6,
         "potassium_mg": 190
       },
       "healthBenefits": [
@@ -1322,10 +1322,10 @@
         "calories_kcal": 38,
         "carbohydrates_g": 7.5,
         "fiber_g": 2.2,
-        "protein_g": 2.0,
+        "protein_g": 2,
         "fat_g": 0.3,
         "sugars_g": 3.5,
-        "vitaminC_mg": 20.0,
+        "vitaminC_mg": 20,
         "potassium_mg": 170
       },
       "healthBenefits": [
@@ -1384,7 +1384,7 @@
         "protein_g": 2.8,
         "fat_g": 0.2,
         "sugars_g": 0.4,
-        "vitaminC_mg": 54.0,
+        "vitaminC_mg": 54,
         "potassium_mg": 330
       },
       "healthBenefits": [

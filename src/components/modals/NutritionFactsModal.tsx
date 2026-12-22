@@ -82,15 +82,24 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
     return null;
   };
 
-  // Base 100g values
+  // Base 100g values (preserve explicit 0 kcal foods without falling back to 150)
   let cal100 = 0;
-  if (rawCalories) {
+  let hasExplicitCalories = false;
+  if (rawCalories !== undefined && rawCalories !== null && String(rawCalories).trim() !== '') {
     const parsed = typeof rawCalories === 'number' ? rawCalories : parseFloat(String(rawCalories).replace(/[^0-9.]/g, ''));
-    if (!isNaN(parsed)) cal100 = parsed;
+    if (!isNaN(parsed)) {
+      cal100 = parsed;
+      hasExplicitCalories = true;
+    }
   }
-  if (!cal100) {
+  if (!hasExplicitCalories) {
     const qCal = findNutrient(['cal', 'energy']);
-    cal100 = qCal || 150;
+    if (qCal !== null) {
+      cal100 = qCal;
+      hasExplicitCalories = true;
+    } else {
+      cal100 = 150;
+    }
   }
 
   const carbs100 = findNutrient(['carb', 'carbohydrate']) ?? Math.round(cal100 * 0.15);

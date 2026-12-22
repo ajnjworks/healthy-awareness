@@ -472,6 +472,13 @@ export default function ProductDetailClient({
                 category={foodData.category}
                 servingSize={foodData.type}
                 calories={foodData.calories}
+                isWarning={
+                  isDangerItem ||
+                  isLowScoreWarning ||
+                  ['danger', 'warning'].includes(
+                    String((normalizedDetailRecord as any)?.badgeType || foodData.badgeType || '').toLowerCase()
+                  )
+                }
               />
             </div>
             <div className="lg:col-span-3 flex">
@@ -506,6 +513,13 @@ export default function ProductDetailClient({
             <RecipeSuggestionsSection
               foodName={foodData.name}
               recipes={safeRecipes}
+              isWarning={
+                isDangerItem ||
+                isLowScoreWarning ||
+                ['danger', 'warning'].includes(
+                  String((normalizedDetailRecord as any)?.badgeType || foodData.badgeType || '').toLowerCase()
+                )
+              }
             />
           </div>
 

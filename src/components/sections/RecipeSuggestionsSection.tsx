@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Clock, ArrowUpRight, ChefHat } from 'lucide-react';
+import { Clock, ArrowUpRight, ChefHat, AlertTriangle } from 'lucide-react';
 
 import recipesRaw from '../../data/recipesData.json';
 
@@ -37,15 +37,73 @@ interface NormalizedRecipe {
 interface RecipeSuggestionsSectionProps {
   foodName?: string;
   recipes?: RawRecipe[];
+  isWarning?: boolean;
 }
 
 export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> = ({
   foodName,
   recipes: customRecipes,
+  isWarning = false,
 }) => {
   const displayName = foodName || 'Healthy Foods';
 
-  const rawList: RawRecipe[] = (customRecipes && customRecipes.length > 0) ? customRecipes : (recipesRaw as RawRecipe[]);
+  const validCustomRecipes = (customRecipes || []).filter(
+    (r): r is RawRecipe => Boolean(r && typeof r === 'object' && r.id && r.title)
+  );
+
+  if (isWarning) {
+    return (
+      <section
+        id="recipes"
+        className="scroll-mt-24 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-rose-200/80 dark:border-rose-900/50 shadow-sm space-y-5 w-full flex flex-col justify-between"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <div className="p-2 rounded-xl bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300">
+              <ChefHat className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
+                Healthy Recipes with {displayName}
+              </h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
+                Culinary nutrition &amp; health guidance
+              </p>
+            </div>
+          </div>
+          <Link
+            href="/recipes"
+            className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
+          >
+            Explore All Recipes <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        <div className="flex-1 rounded-2xl border border-rose-200/70 dark:border-rose-900/40 bg-rose-50/60 dark:bg-rose-950/20 p-6 flex flex-col items-center justify-center text-center space-y-3">
+          <div className="w-11 h-11 rounded-full bg-rose-100 dark:bg-rose-950/80 text-rose-600 dark:text-rose-400 flex items-center justify-center">
+            <AlertTriangle className="w-5 h-5" />
+          </div>
+          <div className="space-y-1 max-w-md">
+            <p className="text-sm font-extrabold text-slate-900 dark:text-white">
+              Sorry, no healthy recipes are recommended with {displayName}.
+            </p>
+            <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
+              This item carries a health, refinement, or moderation warning. Choose whole, minimally processed alternatives from our recipe directory instead.
+            </p>
+          </div>
+          <Link
+            href="/recipes"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors shadow-xs"
+          >
+            <span>Browse Healthy Recipes</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+      </section>
+    );
+  }
+
+  const rawList: RawRecipe[] = validCustomRecipes.length > 0 ? validCustomRecipes : (recipesRaw as RawRecipe[]);
 
   // Normalize fields across both dataset structures
   const normalizedRecipes: NormalizedRecipe[] = rawList.slice(0, 3).map((r, idx) => ({
@@ -60,8 +118,10 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
       r.description ||
       `A delicious, nutrient-dense culinary recipe prepared with fresh ${displayName} for balanced daily energy, healthy digestion, and optimal cellular nourishment.`,
     image:
-      r.image ||
-      '/images/articles/clean-eating-schedule.webp',
+      r.image &&
+      (r.image.startsWith('/recipes/images/') || r.image.startsWith('/beverages/images/'))
+        ? r.image
+        : '/recipes/images/healthy-recipes-placeholder.webp',
     badgeColor:
       r.badgeColor ||
       'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800',
@@ -102,15 +162,21 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
           >
             <div className="space-y-3">
               {/* Recipe Image Thumbnail */}
-              <div className="relative h-36 w-full rounded-xl overflow-hidden shadow-xs bg-slate-100 dark:bg-slate-800">
+              <div className="relative h-36 w-full rounded-xl overflow-hidden shadow-xs bg-white dark:bg-slate-900">
                 <img
                   src={recipe.image}
                   alt={recipe.title}
                   onError={(e) => {
                     (e.target as HTMLImageElement).src =
-                      '/images/articles/clean-eating-schedule.webp';
+                      '/recipes/images/healthy-recipes-placeholder.webp';
                   }}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className={`w-full h-full ${
+                    recipe.image === '/recipes/images/healthy-recipes-placeholder.webp' ||
+                    recipe.image.startsWith('/beverages/images/') ||
+                    recipe.image.startsWith('/groceries/images/')
+                      ? 'object-contain p-1.5 bg-white'
+                      : 'object-cover'
+                  } group-hover:scale-105 transition-transform duration-500`}
                 />
                 <span className={`absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full text-[11px] font-bold shadow-xs border ${recipe.badgeColor}`}>
                   {recipe.category}

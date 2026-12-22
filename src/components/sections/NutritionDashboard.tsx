@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, AlertTriangle, Sparkles } from 'lucide-react';
 import { ProgressRing } from '../ui/ProgressRing';
 import { NutritionRing, QuickNutrient } from '../../types/food';
 import { NutritionFactsModal } from '../modals/NutritionFactsModal';
@@ -15,6 +15,7 @@ interface NutritionDashboardProps {
   category?: string;
   servingSize?: string;
   calories?: string | number;
+  isWarning?: boolean;
 }
 
 const NUTRITION_RING_COLOR = '#16a34a';
@@ -26,8 +27,34 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
   category,
   servingSize,
   calories,
+  isWarning = false,
 }) => {
   const [showNutritionModal, setShowNutritionModal] = useState(false);
+
+  const safeRings = Array.isArray(nutritionRings) ? nutritionRings : [];
+  const safeQuick = Array.isArray(quickNutrients) ? quickNutrients : [];
+  const allZeroRings =
+    safeRings.length === 0 || safeRings.every((r) => Number(r.percentage || 0) <= 0);
+
+  const ringsGridClass =
+    safeRings.length <= 1
+      ? 'grid-cols-1'
+      : safeRings.length === 2
+      ? 'grid-cols-2'
+      : safeRings.length === 3
+      ? 'grid-cols-3'
+      : 'grid-cols-2 sm:grid-cols-4';
+
+  const quickGridClass =
+    safeQuick.length <= 2
+      ? 'grid-cols-2'
+      : safeQuick.length === 3
+      ? 'grid-cols-1 sm:grid-cols-3'
+      : safeQuick.length === 4
+      ? 'grid-cols-2 sm:grid-cols-4'
+      : safeQuick.length === 5
+      ? 'grid-cols-2 sm:grid-cols-3 lg:grid-cols-5'
+      : 'grid-cols-2 sm:grid-cols-3 lg:grid-cols-6';
 
   return (
     <>
@@ -46,32 +73,86 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
           </button>
         </div>
 
-        {/* 4 Circular Percentage Progress Gauges */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 py-2 border-b border-slate-100 dark:border-slate-800 pb-5">
-          {nutritionRings.map((ring, idx) => (
-            <ProgressRing
-              key={idx}
-              percentage={ring.percentage}
-              label={ring.label}
-              amount={ring.amount}
-              color={NUTRITION_RING_COLOR}
-              size={98}
-            />
-          ))}
-        </div>
+        {/* Circular Percentage Progress Gauges or Zero-Nutrition Profile */}
+        {allZeroRings ? (
+          <div
+            className={`rounded-2xl border p-4 sm:p-5 space-y-3 ${
+              isWarning
+                ? 'bg-rose-50/70 dark:bg-rose-950/25 border-rose-200/80 dark:border-rose-900/50'
+                : 'bg-emerald-50/70 dark:bg-emerald-950/25 border-emerald-200/80 dark:border-emerald-900/50'
+            }`}
+          >
+            <div className="flex items-start gap-3">
+              <div
+                className={`p-2 rounded-xl shrink-0 ${
+                  isWarning
+                    ? 'bg-rose-100 dark:bg-rose-900/60 text-rose-600 dark:text-rose-300'
+                    : 'bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-300'
+                }`}
+              >
+                {isWarning ? <AlertTriangle className="w-5 h-5" /> : <Sparkles className="w-5 h-5" />}
+              </div>
+              <div className="space-y-1">
+                <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                  {isWarning
+                    ? 'Zero Nutritional Value (Non-Nutritive / Synthetic)'
+                    : 'Zero-Calorie & Sugar-Free Botanical Profile'}
+                </h3>
+                <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                  {isWarning
+                    ? `${foodName || 'This item'} provides 0 kcal energy, 0 g protein, and 0 g dietary fiber—no vitamins or essential macro nourishment.`
+                    : `${foodName || 'This botanical extract'} naturally contains 0 kcal and 0 g sugars per serving while supplying plant phytonutrients without spiking blood glucose.`}
+                </p>
+              </div>
+            </div>
+
+            {safeRings.length > 0 && (
+              <div className={`grid ${ringsGridClass} gap-2 pt-1`}>
+                {safeRings.map((ring, idx) => (
+                  <div
+                    key={idx}
+                    className="bg-white/90 dark:bg-slate-900/70 rounded-xl px-3 py-2 border border-slate-200/70 dark:border-slate-700/60 text-center"
+                  >
+                    <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                      {ring.label}
+                    </span>
+                    <span className="text-sm font-black text-slate-900 dark:text-white">
+                      {ring.amount}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        ) : (
+          <div className={`grid ${ringsGridClass} gap-3 py-2 border-b border-slate-100 dark:border-slate-800 pb-5`}>
+            {safeRings.map((ring, idx) => (
+              <ProgressRing
+                key={idx}
+                percentage={ring.percentage}
+                label={ring.label}
+                amount={ring.amount}
+                color={NUTRITION_RING_COLOR}
+                size={98}
+              />
+            ))}
+          </div>
+        )}
 
         {/* Quick Nutrients Grid Pills */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
-          {quickNutrients.map((item, idx) => (
-            <div
-              key={idx}
-              className="bg-slate-50 dark:bg-slate-800/50 p-2.5 rounded-2xl border border-slate-100 dark:border-slate-700/60 flex flex-col items-center justify-center text-center space-y-0.5"
-            >
-              <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">{item.label}</span>
-              <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{item.value}</span>
-            </div>
-          ))}
-        </div>
+        {safeQuick.length > 0 && (
+          <div className={`grid ${quickGridClass} gap-2`}>
+            {safeQuick.map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-slate-50 dark:bg-slate-800/50 p-2.5 rounded-2xl border border-slate-100 dark:border-slate-700/60 flex flex-col items-center justify-center text-center space-y-0.5 min-w-0"
+              >
+                <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 break-words">{item.label}</span>
+                <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white break-words">{item.value}</span>
+              </div>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* Interactive Nutrition Facts Modal */}

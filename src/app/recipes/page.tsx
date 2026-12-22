@@ -10,7 +10,6 @@ import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
-import { InfiniteScrollSentinel } from '../../components/foods/InfiniteScrollSentinel';
 import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
 
 const RECIPE_SORT_OPTIONS: SortOption[] = [
@@ -18,13 +17,15 @@ const RECIPE_SORT_OPTIONS: SortOption[] = [
   { value: 'Fastest Prep', label: 'Fastest Prep' },
   { value: 'Popular', label: 'Most Popular' },
 ];
-import { useInfiniteScroll } from '../../utils/useInfiniteScroll';
+const RECIPES_PER_PAGE = 12;
+
 import {
   Search,
   Clock,
   Heart,
   ChevronDown,
-  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
   Shield,
   Sparkles,
   Users,
@@ -42,18 +43,31 @@ import {
   BarChart3
 } from 'lucide-react';
 
-import recipesRaw from '../../data/recipesData.json';
+import recipesRaw from '../../data/allRecipesIndex.json';
 
 interface Recipe {
   id: string;
   title: string;
   category: string;
+  subCategory?: string;
   prepTime: string;
+  prepMinutes?: number;
+  calories?: string;
+  difficulty?: string;
   tag: string;
   description: string;
   image: string;
   badgeColor: string;
+  foodId?: string;
+  foodName?: string;
+  dietTags?: string[];
+  goalTags?: string[];
+  score?: number;
+  featured?: boolean;
+  hasCustomImage?: boolean;
 }
+
+const ALL_RECIPES: Recipe[] = recipesRaw as Recipe[];
 
 export default function RecipesPage() {
   const router = useRouter();
@@ -61,9 +75,11 @@ export default function RecipesPage() {
   const [activeNav, setActiveNav] = useState('Healthy Recipes');
   const [activeCategory, setActiveCategory] = useState('All Recipes');
   const [sortOrder, setSortOrder] = useState('Newest First');
+  const [currentPage, setCurrentPage] = useState(1);
   const [favorites, setFavorites] = useState<string[]>([]);
 
-  // Sidebar Filters State
+  // Sidebar Filters & Search State
+  const [searchQuery, setSearchQuery] = useState('');
   const [filterMeal, setFilterMeal] = useState('All');
   const [filterDiet, setFilterDiet] = useState('All');
   const [filterTime, setFilterTime] = useState('All');
@@ -83,13 +99,25 @@ export default function RecipesPage() {
   };
 
   const handleResetFilters = () => {
+    setSearchQuery('');
     setFilterMeal('All');
     setFilterDiet('All');
     setFilterTime('All');
     setFilterGoal('All');
     setFilterIngredient('All');
     setActiveCategory('All Recipes');
+    setSortOrder('Newest First');
+    setCurrentPage(1);
   };
+
+  const hasActiveFilters =
+    activeCategory !== 'All Recipes' ||
+    filterMeal !== 'All' ||
+    filterDiet !== 'All' ||
+    filterTime !== 'All' ||
+    filterGoal !== 'All' ||
+    filterIngredient !== 'All' ||
+    searchQuery.trim().length > 0;
 
   const handleNewsletterSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -110,36 +138,86 @@ export default function RecipesPage() {
     { id: 'Desserts', label: 'Desserts', icon: <Cake className="w-4 h-4 text-pink-500" /> },
   ];
 
-  // Filter recipes based on category & sidebar filter
-  let filteredRecipes = recipesRaw.filter((recipe) => {
+  // Filter & sort all recipes based on search, category chips & sidebar filters
+  const qLower = searchQuery.trim().toLowerCase();
+  const filteredRecipes = ALL_RECIPES.filter((recipe) => {
     if (activeCategory !== 'All Recipes' && recipe.category !== activeCategory) {
       return false;
     }
     if (filterMeal !== 'All' && recipe.category.toLowerCase() !== filterMeal.toLowerCase()) {
       return false;
     }
+    if (filterDiet !== 'All') {
+      const diets = recipe.dietTags || [];
+      if (!diets.includes(filterDiet)) return false;
+    }
+    if (filterTime !== 'All') {
+      const maxMins = parseInt(filterTime, 10);
+      const mins = recipe.prepMinutes ?? 15;
+      if (!Number.isNaN(maxMins) && mins > maxMins) return false;
+    }
+    if (filterGoal !== 'All') {
+      const goals = recipe.goalTags || [];
+      if (!goals.includes(filterGoal)) return false;
+    }
+    if (filterIngredient !== 'All') {
+      const ing = filterIngredient.toLowerCase();
+      const hay = `${recipe.title} ${recipe.foodName || ''} ${recipe.description} ${recipe.id}`.toLowerCase();
+      if (!hay.includes(ing)) return false;
+    }
+    if (qLower) {
+      const hay = `${recipe.title} ${recipe.foodName || ''} ${recipe.category} ${recipe.subCategory || ''} ${recipe.tag} ${recipe.description} ${recipe.id}`.toLowerCase();
+      if (!hay.includes(qLower)) return false;
+    }
     return true;
+  }).sort((a, b) => {
+    if (sortOrder === 'Fastest Prep') {
+      return (a.prepMinutes ?? 15) - (b.prepMinutes ?? 15);
+    }
+    if (sortOrder === 'Popular') {
+      const diff = (b.score ?? 9.0) - (a.score ?? 9.0);
+      if (Math.abs(diff) > 0.01) return diff;
+    }
+    if (a.featured !== b.featured) {
+      return a.featured ? -1 : 1;
+    }
+    return 0;
   });
 
-  // Infinite Scroll / Lazy Load on Scroll
-  const {
-    visibleCount,
-    resetCount,
-    sentinelRef,
-    isLoadingMore,
-    hasMore,
-  } = useInfiniteScroll(filteredRecipes.length, {
-    initialCount: 9,
-    batchSize: 6,
-    rootMargin: '300px',
-  });
+  // Pagination calculations
+  const totalPages = Math.max(1, Math.ceil(filteredRecipes.length / RECIPES_PER_PAGE));
+  const safePage = Math.min(currentPage, totalPages);
+  const startIdx = (safePage - 1) * RECIPES_PER_PAGE;
+  const paginatedRecipes = filteredRecipes.slice(startIdx, startIdx + RECIPES_PER_PAGE);
 
   useEffect(() => {
-    resetCount();
-  }, [activeCategory, filterMeal, sortOrder, resetCount]);
+    setCurrentPage(1);
+  }, [activeCategory, filterMeal, filterDiet, filterTime, filterGoal, filterIngredient, searchQuery, sortOrder]);
+
+  const handlePageChange = (nextPage: number) => {
+    const clamped = Math.max(1, Math.min(totalPages, nextPage));
+    setCurrentPage(clamped);
+    if (typeof document !== 'undefined') {
+      document.getElementById('recipes-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const getPageNumbers = (): (number | 'ellipsis')[] => {
+    if (totalPages <= 7) {
+      return Array.from({ length: totalPages }, (_, i) => i + 1);
+    }
+    const pages: (number | 'ellipsis')[] = [1];
+    if (safePage > 3) pages.push('ellipsis');
+    const rangeStart = Math.max(2, safePage - 1);
+    const rangeEnd = Math.min(totalPages - 1, safePage + 1);
+    for (let i = rangeStart; i <= rangeEnd; i++) pages.push(i);
+    if (safePage < totalPages - 2) pages.push('ellipsis');
+    pages.push(totalPages);
+    return pages;
+  };
 
   // Top 5 Popular List
-  const popularTop5 = recipesRaw.slice(0, 5);
+  const popularTop5 = ALL_RECIPES.slice(0, 5);
 
   return (
     <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
@@ -230,26 +308,53 @@ export default function RecipesPage() {
         </div>
 
         {/* 3. MAIN DUAL-COLUMN GRID (Popular Recipes 8 Cols vs Sidebars 4 Cols) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div id="recipes-grid" className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* LEFT 8 COLS: Popular Recipes Grid */}
           <div className="lg:col-span-8 space-y-6">
-            <div className="flex items-center justify-between">
-              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                Popular Recipes
-              </h2>
-              <button
-                onClick={() => setActiveCategory('All Recipes')}
-                className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1 cursor-pointer"
-              >
-                <span>View All Recipes</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </button>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                  {activeCategory === 'All Recipes' ? 'All Healthy Recipes' : `${activeCategory} Recipes`}
+                  <span className="ml-2 text-sm font-bold text-emerald-600 dark:text-emerald-400">
+                    ({filteredRecipes.length})
+                  </span>
+                </h2>
+                {filteredRecipes.length > 0 && (
+                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">
+                    Showing {startIdx + 1}–{Math.min(startIdx + RECIPES_PER_PAGE, filteredRecipes.length)} of {filteredRecipes.length} recipes
+                  </p>
+                )}
+              </div>
+              {hasActiveFilters && (
+                <button
+                  onClick={handleResetFilters}
+                  className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1.5 cursor-pointer"
+                >
+                  <RotateCcw className="w-3.5 h-3.5" />
+                  <span>Reset Filters</span>
+                </button>
+              )}
             </div>
 
-            {/* 3x3 Recipe Cards Grid */}
+            {filteredRecipes.length === 0 ? (
+              <div className="bg-white dark:bg-slate-900 rounded-3xl p-10 text-center border border-slate-200/90 dark:border-slate-800 space-y-3">
+                <p className="text-sm font-bold text-slate-700 dark:text-slate-300">
+                  No recipes matched your current search or filter selection.
+                </p>
+                <button
+                  onClick={handleResetFilters}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold cursor-pointer transition-colors"
+                >
+                  <RotateCcw className="w-3.5 h-3.5" />
+                  <span>Reset Filters &amp; Show All {ALL_RECIPES.length} Recipes</span>
+                </button>
+              </div>
+            ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
-              {filteredRecipes.slice(0, visibleCount).map((recipe) => {
+              {paginatedRecipes.map((recipe) => {
                 const isFav = favorites.includes(recipe.id);
+                const isPlaceholder = recipe.image === '/recipes/images/healthy-recipes-placeholder.webp';
+                const isScenePhoto = recipe.image.startsWith('/recipes/images/') && !isPlaceholder;
                 return (
                   <div
                     key={recipe.id}
@@ -257,12 +362,13 @@ export default function RecipesPage() {
                   >
                     <div className="space-y-3">
                       {/* Image Thumbnail */}
-                      <div className="relative h-44 w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+                      <div className={`relative h-44 w-full overflow-hidden ${isScenePhoto ? 'bg-slate-100 dark:bg-slate-800' : 'bg-white'}`}>
                         <Link href={`/recipes/${recipe.id}`} className="block w-full h-full">
                           <img
                             src={recipe.image}
                             alt={recipe.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            loading="lazy"
+                            className={`w-full h-full ${isScenePhoto ? 'object-cover' : 'object-contain p-2'} group-hover:scale-105 transition-transform duration-500`}
                           />
                         </Link>
 
@@ -311,19 +417,62 @@ export default function RecipesPage() {
                       </span>
                     </div>
                   </div>
-                );
-              })}
+              );
+            })}
             </div>
+            )}
 
-            {/* Infinite Scroll / Lazy Load Sentinel */}
-            <InfiniteScrollSentinel
-              sentinelRef={sentinelRef}
-              hasMore={hasMore}
-              isLoadingMore={isLoadingMore}
-              totalItems={filteredRecipes.length}
-              variant="recipe"
-              itemTypeLabel="recipes"
-            />
+            {/* Pagination Bar */}
+            {filteredRecipes.length > RECIPES_PER_PAGE && (
+              <nav aria-label="Recipes pagination" className="pt-2 flex flex-wrap items-center justify-between gap-4">
+                <span className="text-xs font-bold text-slate-500 dark:text-slate-400">
+                  Page {safePage} of {totalPages}
+                </span>
+
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    onClick={() => handlePageChange(safePage - 1)}
+                    disabled={safePage === 1}
+                    aria-label="Previous page"
+                    className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">Prev</span>
+                  </button>
+
+                  {getPageNumbers().map((item, idx) =>
+                    item === 'ellipsis' ? (
+                      <span key={`e-${idx}`} className="px-2 text-xs font-bold text-slate-400">
+                        …
+                      </span>
+                    ) : (
+                      <button
+                        key={item}
+                        onClick={() => handlePageChange(item)}
+                        aria-current={item === safePage ? 'page' : undefined}
+                        className={`min-w-9 h-9 px-2.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${
+                          item === safePage
+                            ? 'bg-emerald-600 text-white shadow-sm shadow-emerald-600/20'
+                            : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800'
+                        }`}
+                      >
+                        {item}
+                      </button>
+                    )
+                  )}
+
+                  <button
+                    onClick={() => handlePageChange(safePage + 1)}
+                    disabled={safePage === totalPages}
+                    aria-label="Next page"
+                    className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
+                  >
+                    <span className="hidden sm:inline">Next</span>
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              </nav>
+            )}
           </div>
 
           {/* RIGHT 4 COLS: Sidebars */}
@@ -336,6 +485,22 @@ export default function RecipesPage() {
               </h3>
 
               <div className="space-y-3">
+                {/* Search Input */}
+                <div className="space-y-1">
+                  <label htmlFor="recipe-search-input" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Search Keyword</label>
+                  <div className="relative">
+                    <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                    <input
+                      id="recipe-search-input"
+                      type="text"
+                      value={searchQuery}
+                      onChange={(e) => setSearchQuery(e.target.value)}
+                      placeholder="e.g. apple, oats, smoothie..."
+                      className="w-full bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2.5 pl-9 pr-3 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+                    />
+                  </div>
+                </div>
+
                 {/* Meal Type */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-meal-type" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">Meal Type</label>
@@ -432,10 +597,24 @@ export default function RecipesPage() {
                       className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
                       <option value="All">All Ingredients</option>
+                      <option value="Apple">Apple</option>
+                      <option value="Banana">Banana</option>
+                      <option value="Mango">Mango</option>
                       <option value="Quinoa">Quinoa</option>
                       <option value="Oats">Oats</option>
+                      <option value="Spinach">Spinach</option>
                       <option value="Paneer">Paneer</option>
                       <option value="Chickpeas">Chickpeas</option>
+                      <option value="Salmon">Salmon</option>
+                      <option value="Almonds">Almonds</option>
+                      <option value="Egg">Egg</option>
+                      <option value="Chia">Chia</option>
+                      <option value="Turmeric">Turmeric</option>
+                      <option value="Ginger">Ginger</option>
+                      <option value="Lemon">Lemon</option>
+                      <option value="Agar-Agar">Agar-Agar</option>
+                      <option value="Brinjal">Brinjal</option>
+                      <option value="Corn">Corn</option>
                     </select>
                     <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
@@ -469,8 +648,9 @@ export default function RecipesPage() {
 
               <div className="space-y-3">
                 {popularTop5.map((item, idx) => (
-                  <div
+                  <Link
                     key={item.id}
+                    href={`/recipes/${item.id}`}
                     className="flex items-center gap-3 p-1 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors cursor-pointer group"
                   >
                     {/* Green Circular Rank Number Badge */}
@@ -479,7 +659,7 @@ export default function RecipesPage() {
                     </div>
 
                     {/* Thumbnail */}
-                    <div className="w-12 h-12 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
+                    <div className="w-12 h-12 rounded-xl overflow-hidden bg-white dark:bg-slate-800 shrink-0">
                       <img
                         src={item.image}
                         alt={item.title}
@@ -496,18 +676,8 @@ export default function RecipesPage() {
                         {item.prepTime}
                       </span>
                     </div>
-                  </div>
+                  </Link>
                 ))}
-              </div>
-
-              <div className="pt-2 text-center border-t border-slate-100 dark:border-slate-800">
-                <button
-                  onClick={() => setActiveCategory('All Recipes')}
-                  className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
-                >
-                  <span>View All Recipes</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </button>
               </div>
             </div>
 

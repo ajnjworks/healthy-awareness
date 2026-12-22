@@ -137,7 +137,7 @@
         "Pasalai Keerai",
         "English Spinach"
       ],
-      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Leafy Greens, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
+      "description": "Palak (Spinacia oleracea), also known internationally as Spinach is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 23,
@@ -161,7 +161,7 @@
         "People with a history of calcium oxalate kidney stones may need individualized dietary advice."
       ],
       "servingSuggestions": [
-        "Cook into authentic Indian dishes like Palak Paneer, Palak Dal, or Palak Kootu.",
+        "Cook into authentic Indian dishes like Palak Paneer, Palak Dal, or Spinach Lentil Stew.",
         "Toss young tender baby leaves raw in fresh salads with olive oil and lemon.",
         "Blend into refreshing morning green smoothies alongside cucumber and ginger."
       ],
@@ -708,7 +708,7 @@
       "servingSuggestions": [
         "Pluck tender leaves and soft apical stems; discard fibrous woody stalk segments.",
         "Sauté gently with mild shallots, cumin, and a spoonful of clarified butter (ghee) to unlock fat-soluble carotenoids.",
-        "Simmer into traditional dal kootu with split yellow moong lentils for complete plant-protein synergy."
+        "Simmer into traditional lentil stew with split yellow moong lentils for complete plant-protein synergy."
       ],
       "selectionTips": "Look for crisp, lush emerald leaves without yellow blemishes or thick woody stems.",
       "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
@@ -936,7 +936,7 @@
       ],
       "servingSuggestions": [
         "Enjoy tender leaves and fleshy young stems raw in fresh salads with olive oil and lemon juice.",
-        "Simmer gently with yellow moong dal, shallots, and garlic into soothing Common Purslane Greens Masiyal.",
+        "Simmer gently with yellow moong dal, shallots, and garlic into soothing Common Purslane Greens Lentil Mash.",
         "Avoid overboiling; flash steam or sauté briefly to preserve delicate ALA omega-3 fatty acids."
       ],
       "selectionTips": "Select firm, succulent reddish-green stems with crisp plump leaves; avoid limp or wilted bunches.",
@@ -1052,7 +1052,7 @@
     },
     {
       "id": "agathi-keerai",
-      "name": "Vegetable Hummingbird Leaves (Agati)",
+      "name": "Vegetable Hummingbird Leaves",
       "slug": "agathi-keerai",
       "category": "Spinach & Greens",
       "botanicalName": "Sesbania grandiflora",
@@ -1088,7 +1088,7 @@
       "servingSuggestions": [
         "Strip the pinnate leaflets from central midribs; discard tough fibrous stems.",
         "Sauté gently with mustard seeds, shallots, garlic, and freshly grated coconut to temper its mild natural bitterness.",
-        "Traditional dietary wisdom advises consuming Agathi once every 10 to 14 days for optimal system cleansing."
+        "Traditional dietary wisdom advises consuming Vegetable Hummingbird Leaves once every 10 to 14 days for optimal system cleansing."
       ],
       "selectionTips": "Select fresh, tender pale-green pinnate leaves without yellowing or insect damage.",
       "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
@@ -1163,7 +1163,7 @@
         "Pregnant women should consult their obstetrician before consuming concentrated extracts."
       ],
       "servingSuggestions": [
-        "Grind fresh leaves with roasted urad dal, pepper, ginger, tamarind, and coconut into famous Vallarai Thuvaiyal.",
+        "Grind fresh leaves with roasted urad dal, pepper, ginger, tamarind, and coconut into Gotu Kola herb chutney.",
         "Brew dried or fresh leaves into a memory-invigorating morning herbal tea with honey.",
         "Mix fresh chutney with hot steamed rice and a teaspoon of cow's ghee for optimal nootropic absorption."
       ],
@@ -1216,7 +1216,7 @@
         "Jyotishmati",
         "Modakkathan"
       ],
-      "description": "Balloon Vine Leaves (Cardiospermum halicacabum), celebrated as Balloon Vine or Heartseed, is the quintessential anti-arthritic botanical of South Indian medicine. Known etymologically as 'Mudakku-aruthan' (the vanquisher of joint stiffness), it contains apigenin, luteolin, and procyanidin bioflavonoids that suppress COX-2 inflammatory pathways, lubricate synovial joints, and relieve chronic stiffness.",
+      "description": "Balloon Vine Leaves (Cardiospermum halicacabum), celebrated as Balloon Vine or Heartseed, is the quintessential anti-arthritic botanical of South Indian medicine. Traditionally revered as a natural joint-stiffness reliever, it contains apigenin, luteolin, and procyanidin bioflavonoids that suppress COX-2 inflammatory pathways, lubricate synovial joints, and relieve chronic stiffness.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 61,
@@ -1318,7 +1318,7 @@
       "servingSuggestions": [
         "Carefully snip off the tiny sharp thorns on the leaf underside and stems with kitchen shears.",
         "Sauté leaves in ghee with cumin, garlic, and freshly crushed peppercorns, then simmer into comforting Climbing Nightshade Leaves Rasam.",
-        "Grind sautéed leaves with roasted lentils and ginger into a delicious thick thuvaiyal."
+        "Grind sautéed leaves with roasted lentils and ginger into a savory herb chutney."
       ],
       "selectionTips": "Select fresh thorny green climbing leaves with vibrant texture; remove prickly thorns during prep.",
       "storageTips": "Store fresh unwashed greens in a breathable container or produce bag in the refrigerator crisper drawer at 2-4°C. Consume within 3-5 days for peak vitality.",
@@ -1369,7 +1369,7 @@
         "Kesharaja",
         "Bhrangaraja"
       ],
-      "description": "False Daisy Leaves (Eclipta prostrata / Eclipta alba), heralded as Bhringraj ('King of Hair') in Ayurveda and Karisalanganni in Siddha, is one of the supreme Kayakalpa (rejuvenating) herbs of the indigenous flora. Packed with wedelolactone, demethylwedelolactone, and 290 mg of calcium per 100g, it demonstrates extraordinary clinical capacity to protect hepatocytes, enhance melanin synthesis, and arrest premature hair fall.",
+      "description": "False Daisy Leaves (Eclipta prostrata / Eclipta alba), heralded as Bhringraj ('King of Hair') in Ayurveda and in Siddha traditions, is one of the supreme Kayakalpa (rejuvenating) herbs of the indigenous flora. Packed with wedelolactone, demethylwedelolactone, and 290 mg of calcium per 100g, it demonstrates extraordinary clinical capacity to protect hepatocytes, enhance melanin synthesis, and arrest premature hair fall.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 54,
@@ -1393,7 +1393,7 @@
         "Consume cooked rather than raw for optimal digestive ease."
       ],
       "servingSuggestions": [
-        "Sauté fresh leaves with sesame oil, shallots, cumin, and garlic; simmer into flavorful False Daisy Leaves Thokku.",
+        "Sauté fresh leaves with sesame oil, shallots, cumin, and garlic; simmer into flavorful False Daisy Leaves Relish.",
         "Cook with yellow moong dal or toor dal to temper its earthy therapeutic bitterness.",
         "Both white-flowered and yellow-flowered varieties are equally celebrated for culinary and medicinal preparation."
       ],
@@ -1976,7 +1976,7 @@
         "Pasalai Keerai",
         "English Spinach"
       ],
-      "description": "Palak (Spinacia oleracea), also known internationally as Spinach or Pasalai Leafy Greens, is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
+      "description": "Palak (Spinacia oleracea), also known internationally as Spinach is a premier nutrient-dense green celebrated across global and Indian cuisines. Packed with 483 mcg of Vitamin K, 194 mcg of folate, bioavailable plant iron, and potent lutein-zeaxanthin carotenoids, it supports robust bone mineralization, cardiovascular elasticity, and ocular vitality.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 23,
@@ -2000,7 +2000,7 @@
         "People with a history of calcium oxalate kidney stones may need individualized dietary advice."
       ],
       "servingSuggestions": [
-        "Cook into authentic Indian dishes like Palak Paneer, Palak Dal, or Palak Kootu.",
+        "Cook into authentic Indian dishes like Palak Paneer, Palak Dal, or Spinach Lentil Stew.",
         "Toss young tender baby leaves raw in fresh salads with olive oil and lemon.",
         "Blend into refreshing morning green smoothies alongside cucumber and ginger."
       ],
@@ -2275,7 +2275,7 @@
       "id": "stinging-nettle",
       "name": "Stinging Nettle Greens (Blanched)",
       "slug": "stinging-nettle",
-      "category": "Traditional Keeraigal",
+      "category": "Traditional Greens",
       "botanicalName": "Urtica dioica",
       "commonNames": [
         "Stinging Nettle Greens (Blanched)"

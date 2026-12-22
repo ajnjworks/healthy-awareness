@@ -1400,7 +1400,7 @@
         "Hard, compact grain kernel; mandatory soaking for at least 6 to 8 hours (or overnight) before cooking.",
         "Seasonal and rare; ensure purchase from authentic tribal cooperative sources to avoid adulteration."
       ],
-      "servingSuggestions": "Pressure-cook with twice the water for soft rice bowls, or simmer into sweet bamboo payasam, porridge (kanji), and nutritious breakfast idlis.",
+      "servingSuggestions": "Pressure-cook with twice the water for soft rice bowls, or simmer into sweet bamboo sweet pudding, porridge (kanji), and nutritious breakfast idlis.",
       "selectionTips": "Look for small, plump, greenish-brown seeds resembling miniature wheat berries with a fresh earthy forest fragrance.",
       "storageTips": "Keep in an airtight container with a couple of cloves to deter pantry weevils.",
       "season": "Year-round",
@@ -1422,7 +1422,7 @@
     },
     {
       "id": "grain-cereal-kattuyanam-rice",
-      "name": "Traditional Kattuyanam Rice",
+      "name": "Heirloom Forest Red Rice",
       "slug": "kattuyanam-rice",
       "category": "Grains & Cereals",
       "botanicalName": "Oryza sativa",
@@ -1431,7 +1431,7 @@
         "Wild Elephant Rice",
         "Kaatuyanam"
       ],
-      "description": "Towering ancient heritage red rice variety whose stalks grow so tall they can conceal an elephant ('Kaattu-Yaanam'); renowned in traditional Siddha medicine for reversing metabolic syndrome and enhancing deep gut resilience.",
+      "description": "Towering ancient heritage red rice variety whose stalks grow so tall they can conceal an elephant ; renowned in traditional Siddha medicine for reversing metabolic syndrome and enhancing deep gut resilience.",
       "nutrition": {
         "basis": "per 100 g edible portion; representative reference value unless stated otherwise",
         "calories_kcal": 355,
@@ -1461,8 +1461,8 @@
         "hero": "/grains-cereals/images/kattuyanam-rice.webp"
       },
       "seo": {
-        "title": "Traditional Kattuyanam Rice nutrition, benefits and health information",
-        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Traditional Kattuyanam Rice.",
+        "title": "Heirloom Forest Red Rice nutrition, benefits and health information",
+        "description": "Verified nutrition, glycemic index, health benefits, and culinary uses for Heirloom Forest Red Rice.",
         "keywords": null
       },
       "sources": [

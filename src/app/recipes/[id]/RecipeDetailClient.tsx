@@ -7,6 +7,7 @@ import { useTheme } from '@/utils/useTheme';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { Breadcrumb } from '@/components/common/Breadcrumb';
+import { ShareFoodModal } from '@/components/modals/ShareFoodModal';
 import type { EnrichedRecipe } from '@/utils/recipeHelper';
 import { buildAbsoluteSiteUrl, buildBreadcrumbJsonLd, SITE_NAME } from '@/utils/seoBase';
 import {
@@ -24,6 +25,9 @@ import {
   Lightbulb,
   ShieldCheck,
   ExternalLink,
+  MessageCircle,
+  Mail,
+  Copy,
 } from 'lucide-react';
 
 export default function RecipeDetailClient({
@@ -41,6 +45,7 @@ export default function RecipeDetailClient({
   const [checkedIngredients, setCheckedIngredients] = useState<Record<number, boolean>>({});
   const [completedSteps, setCompletedSteps] = useState<Record<number, boolean>>({});
   const [copied, setCopied] = useState(false);
+  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
 
   const toggleIngredient = (idx: number) => {
     setCheckedIngredients((prev) => ({ ...prev, [idx]: !prev[idx] }));
@@ -168,14 +173,20 @@ export default function RecipeDetailClient({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left: Recipe Hero Image */}
             <div className="lg:col-span-5 relative">
-              <div className="relative h-64 sm:h-80 w-full rounded-2xl overflow-hidden shadow-md bg-slate-100 dark:bg-slate-800">
+              <div className={`relative h-64 sm:h-80 w-full rounded-2xl overflow-hidden shadow-md ${recipe.image === '/recipes/images/healthy-recipes-placeholder.webp' || recipe.image.startsWith('/beverages/images/') ? 'bg-white' : 'bg-white dark:bg-slate-900'}`}>
                 <img
                   src={recipe.image}
                   alt={recipe.title}
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = '/images/articles/clean-eating-schedule.webp';
+                    (e.target as HTMLImageElement).src = '/recipes/images/healthy-recipes-placeholder.webp';
                   }}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full ${
+                    recipe.image === '/recipes/images/healthy-recipes-placeholder.webp' ||
+                    recipe.image.startsWith('/beverages/images/') ||
+                    recipe.image.startsWith('/groceries/images/')
+                      ? 'object-contain p-3'
+                      : 'object-cover'
+                  }`}
                 />
                 <span className={`absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold shadow-sm border ${recipe.badgeColor}`}>
                   {recipe.category}
@@ -195,15 +206,78 @@ export default function RecipeDetailClient({
                   {recipe.tag}
                 </span>
 
-                {/* Share Button */}
-                <div className="flex items-center gap-2">
+                {/* Share Actions */}
+                <div className="flex flex-wrap items-center gap-1.5">
                   <button
-                    onClick={handleShare}
-                    className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 hover:border-emerald-300 transition-all cursor-pointer flex items-center gap-1.5 text-xs font-bold"
-                    title="Share recipe"
+                    type="button"
+                    onClick={() => {
+                      const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+                      const waText = `*${recipe.title}* (${recipe.prepTime} • ${recipe.calories})\n${recipe.description}\n${currentUrl}`;
+                      window.open(
+                        `https://wa.me/?text=${encodeURIComponent(waText)}`,
+                        '_blank',
+                        'noopener,noreferrer'
+                      );
+                    }}
+                    aria-label="Share on WhatsApp"
+                    title="Share on WhatsApp"
+                    className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
                   >
-                    {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Share2 className="w-4 h-4" />}
-                    <span>{copied ? 'Copied!' : 'Share'}</span>
+                    <MessageCircle className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+                      window.open(
+                        `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(currentUrl)}`,
+                        '_blank',
+                        'noopener,noreferrer'
+                      );
+                    }}
+                    aria-label="Share on Facebook"
+                    title="Share on Facebook"
+                    className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-sky-600 hover:text-white transition-colors cursor-pointer"
+                  >
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M13.5 9H16l-.5 3h-2v9h-3v-9H9V9h1.5V7.5C10.5 5.6 11.7 4 14.2 4H16v3h-1.5c-.7 0-1 .4-1 1V9z" />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+                      const subject = `${recipe.title} — ${SITE_NAME}`;
+                      const body = `${recipe.title} (${recipe.prepTime} • ${recipe.calories})\r\n\r\n${recipe.description}\r\n\r\n${currentUrl}`;
+                      window.open(
+                        `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`,
+                        '_blank',
+                        'noopener,noreferrer'
+                      );
+                    }}
+                    aria-label="Share via Gmail"
+                    title="Share via Gmail"
+                    className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-rose-600 hover:text-white transition-colors cursor-pointer"
+                  >
+                    <Mail className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleShare}
+                    aria-label="Copy Recipe Link"
+                    title="Copy recipe link"
+                    className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
+                  >
+                    {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4" />}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setIsShareModalOpen(true)}
+                    className="px-3 py-2 rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold"
+                    title="Share recipe card & status card"
+                  >
+                    <Share2 className="w-3.5 h-3.5" />
+                    <span>Share Card</span>
                   </button>
                 </div>
               </div>
@@ -518,6 +592,21 @@ export default function RecipeDetailClient({
 
       {/* Footer */}
       <Footer />
+
+      <ShareFoodModal
+        isOpen={isShareModalOpen}
+        onClose={() => setIsShareModalOpen(false)}
+        title={recipe.title}
+        description={recipe.description}
+        imageSrc={recipe.image}
+        category={recipe.category}
+        tags={[recipe.prepTime, recipe.calories, recipe.difficulty, recipe.servings].filter(Boolean)}
+        sharePath={recipePath}
+        useStatusCard={true}
+        modalTitle="Share Recipe"
+        cardLabel="HEALTHY RECIPE"
+        downloadLabel="Download Recipe Status Card (WhatsApp, Instagram, Facebook)"
+      />
     </div>
   );
 }

@@ -11,6 +11,7 @@ import { TrendingAndPickSection } from '../components/sections/TrendingAndPickSe
 import { FoodDetailSection } from '../components/sections/FoodDetailSection';
 import { AboutUsSection } from '../components/sections/AboutUsSection';
 import { StatusCardsShowcaseSection } from '../components/sections/StatusCardsShowcaseSection';
+import { HomeRecipesSection } from '../components/sections/HomeRecipesSection';
 import { Footer } from '../components/layout/Footer';
 
 import { useRouter } from 'next/navigation';
@@ -166,6 +167,9 @@ export default function HomeClient({
 
         {/* Shareable WhatsApp & Instagram Status Cards Feature Spotlight */}
         <StatusCardsShowcaseSection />
+
+        {/* Featured Healthy Recipes Section */}
+        <HomeRecipesSection />
 
         {/* Trending Today & Daily Pick Spotlight */}
         <TrendingAndPickSection
