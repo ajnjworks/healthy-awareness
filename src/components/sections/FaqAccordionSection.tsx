@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { HelpCircle, ChevronDown } from 'lucide-react';
+import type { SupportedLocale } from '../../i18n/config';
 
 interface FaqItem {
   question: string;
@@ -10,9 +11,10 @@ interface FaqItem {
 
 interface FaqAccordionSectionProps {
   faqs?: FaqItem[];
+  locale?: SupportedLocale;
 }
 
-const defaultFaqs: FaqItem[] = [
+const defaultFaqsEn: FaqItem[] = [
   {
     question: 'How should this food be stored for maximum freshness?',
     answer: 'Store in an airtight container or breathable crisper drawer in a cool, dry place to maintain peak flavor, texture, and nutritional value.',
@@ -27,10 +29,32 @@ const defaultFaqs: FaqItem[] = [
   },
 ];
 
+const defaultFaqsEs: FaqItem[] = [
+  {
+    question: '¿Cómo conservar este alimento para mantener su frescura?',
+    answer: 'Guárdalo en un recipiente hermético o en un lugar fresco y seco (o refrigerado según el alimento) para preservar mejor sus vitaminas, textura y sabor natural.',
+  },
+  {
+    question: '¿Cuál es el mejor momento del día para consumirlo?',
+    answer: 'Incluir alimentos naturales en el desayuno o dentro de comidas principales equilibradas favorece una mejor absorción y energía sostenida.',
+  },
+  {
+    question: '¿Ayuda a la digestión y al bienestar diario?',
+    answer: 'Sí. Aporta micronutrientes esenciales, antioxidantes y fibra natural que respaldan la microbiota intestinal y la salud general.',
+  },
+];
+
 export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
   faqs: customFaqs,
+  locale = 'en',
 }) => {
-  const faqs = (customFaqs && customFaqs.length > 0) ? customFaqs : defaultFaqs;
+  const isEs = locale === 'es';
+  const faqs =
+    customFaqs && customFaqs.length > 0
+      ? customFaqs
+      : isEs
+      ? defaultFaqsEs
+      : defaultFaqsEn;
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   const toggleFaq = (idx: number) => {
@@ -44,7 +68,7 @@ export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
           <HelpCircle className="w-5 h-5" />
         </div>
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-          Frequently Asked Questions
+          {isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
         </h3>
       </div>
 

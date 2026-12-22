@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Daily Healthy Tips — Practical Habits for Longevity',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-tips',
   keywords: ['healthy tips', 'nutrition habits', 'food pairing'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-tips/`,
+    es: `${SITE_URL}/es/healthy-tips/`,
+    'x-default': `${SITE_URL}/healthy-tips/`,
+  },
 });
 
 export default function RouteLayout({

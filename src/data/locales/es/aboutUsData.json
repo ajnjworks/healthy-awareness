@@ -1,0 +1,171 @@
+{
+  "hero": {
+    "tag": "SOBRE NOSOTROS",
+    "title": "Conoce tu Alimento.",
+    "titleHighlight": "Vive Más Tiempo y Mejor.",
+    "subtitle": "Trabajamos para construir un mañana más sano, consciente y fuerte para ti y para las futuras generaciones.",
+    "badges": [
+      {
+        "id": "trusted",
+        "label": "Información Confiable",
+        "icon": "Leaf"
+      },
+      {
+        "id": "science",
+        "label": "Basado en Ciencia",
+        "icon": "ShieldCheck"
+      },
+      {
+        "id": "health",
+        "label": "Salud Cada Día",
+        "icon": "Heart"
+      },
+      {
+        "id": "future",
+        "label": "Para Toda tu Familia",
+        "icon": "Users"
+      }
+    ],
+    "image": "/images/banners/about-us.webp"
+  },
+  "purpose": {
+    "tag": "NUESTRO PROPÓSITO",
+    "title": "Mejor Conocimiento. Mejores Decisiones. Mejor Vida.",
+    "description1": "Nuestro propósito es claro: ayudar a cada persona a elegir mejor lo que come mediante información nutricional transparente, verificada y fácil de entender.",
+    "description2": "Creemos que conocer lo que ponemos en la mesa previene enfermedades, eleva el bienestar y suma años de vida saludable. Saber qué comemos y cómo actúa en el cuerpo transforma nuestro presente.",
+    "highlight": "Todas las personas merecen vivir con salud, energía y plenitud. Infórmate, elige mejor y disfruta de una vida larga y saludable.",
+    "graphic": "/images/tips/tip-2-rainbow-plants.webp",
+    "features": [
+      {
+        "id": "know",
+        "title": "Conoce Cada Alimento",
+        "description": "Descubre beneficios, nutrientes, precauciones y la mejor forma de consumir cada alimento.",
+        "icon": "Apple"
+      },
+      {
+        "id": "protect",
+        "title": "Protege tu Salud",
+        "description": "Las buenas decisiones diarias en la mesa ayudan a prevenir problemas de salud futuros.",
+        "icon": "Heart"
+      },
+      {
+        "id": "care",
+        "title": "Cuida el Futuro Familiar",
+        "description": "Difundimos educación clara para que niños, adultos y mayores vivan más sanos y felices.",
+        "icon": "Users"
+      }
+    ]
+  },
+  "pillars": {
+    "mission": {
+      "tag": "NUESTRA MISIÓN",
+      "title": "Acercar a todas las personas el conocimiento nutricional real para una vida más saludable.",
+      "description": "Reunimos datos precisos y comprensibles sobre frutas, verduras, frutos secos, semillas, legumbres, carnes y pescados para facilitar mejores decisiones en familia."
+    },
+    "vision": {
+      "tag": "NUESTRA VISIÓN",
+      "title": "Un mundo donde cada persona disfrute una vida larga, saludable y plena.",
+      "description": "Soñamos con un futuro donde cuidar la salud esté al alcance de todos. A través de educación clara y práctica, impulsamos una comunidad que elige bienestar cada día."
+    },
+    "values": {
+      "tag": "NUESTROS VALORES",
+      "items": [
+        {
+          "title": "Confianza y Transparencia",
+          "description": "Compartimos únicamente datos verificados, claros y responsables."
+        },
+        {
+          "title": "La Salud Primero",
+          "description": "Tu bienestar real y sostenible es siempre nuestra prioridad."
+        },
+        {
+          "title": "Claridad y Sencillez",
+          "description": "Convertimos la nutrición compleja en guías prácticas para cada día."
+        },
+        {
+          "title": "Cuidado Cercano",
+          "description": "Pensamos en ti, en tu familia y en las generaciones que vienen."
+        }
+      ]
+    }
+  },
+  "whatWeProvide": [
+    {
+      "id": "info",
+      "title": "Fichas de Alimentos",
+      "description": "Beneficios, calorías, vitaminas, ventajas, precauciones y porción diaria.",
+      "icon": "BookOpen"
+    },
+    {
+      "id": "awareness",
+      "title": "Educación en Salud",
+      "description": "Consejos, guías y artículos claros para cuidar a toda tu familia.",
+      "icon": "Lightbulb"
+    },
+    {
+      "id": "guidance",
+      "title": "Guía Práctica Diaria",
+      "description": "Formas simples de sumar alimentos reales a tu rutina diaria.",
+      "icon": "ClipboardList"
+    },
+    {
+      "id": "compare",
+      "title": "Comparar Alimentos",
+      "description": "Compara nutrientes y beneficios lado a lado para elegir mejor.",
+      "icon": "Scale"
+    },
+    {
+      "id": "recipes",
+      "title": "Recetas Saludables",
+      "description": "Recetas sabrosas y equilibradas con ingredientes frescos y naturales.",
+      "icon": "Utensils"
+    }
+  ],
+  "cta": {
+    "title": "Pequeños Cambios Hoy,",
+    "titleHighlight": "Salud Para Toda la Vida.",
+    "subtitle": "Tu salud es tu mayor riqueza. Construyamos juntos hábitos sencillos que inspiren también a quienes te rodean.",
+    "buttonText": "Comienza tu Camino Saludable",
+    "graphic": "/images/articles/eat-fruits.webp",
+    "pills": [
+      {
+        "label": "Come Sano",
+        "icon": "Apple"
+      },
+      {
+        "label": "Mantente Activo",
+        "icon": "Activity"
+      },
+      {
+        "label": "Mente Positiva",
+        "icon": "Smile"
+      },
+      {
+        "label": "Vive Mejor",
+        "icon": "Heart"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "number": "10K+",
+      "label": "Visitantes Satisfechos",
+      "icon": "Users"
+    },
+    {
+      "number": "450+",
+      "label": "Alimentos Analizados",
+      "icon": "BookOpen"
+    },
+    {
+      "number": "500+",
+      "label": "Guías y Consejos",
+      "icon": "FileText"
+    },
+    {
+      "number": "Nuestra Meta",
+      "label": "Generaciones Más Sanas",
+      "icon": "Heart"
+    }
+  ]
+}

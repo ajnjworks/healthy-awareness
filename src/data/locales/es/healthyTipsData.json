@@ -1,0 +1,540 @@
+{
+  "hero": {
+    "title": "Consejos Saludables",
+    "subtitle": "Hábitos diarios sencillos y respaldados por la ciencia para fortalecer defensas, mejorar la digestión y mantener energía duradera.",
+    "badges": [
+      {
+        "id": "eat-smart",
+        "title": "Come Mejor",
+        "desc": "Elige alimentos reales y naturales.",
+        "icon": "Leaf"
+      },
+      {
+        "id": "stay-active",
+        "title": "Mantente Activo",
+        "desc": "Mueve tu cuerpo, suma energía.",
+        "icon": "Activity"
+      },
+      {
+        "id": "stay-hydrated",
+        "title": "Hidrátate Bien",
+        "desc": "Toma suficiente agua cada día.",
+        "icon": "Droplets"
+      },
+      {
+        "id": "sleep-well",
+        "title": "Duerme Profundo",
+        "desc": "Un buen descanso renueva tu cuerpo.",
+        "icon": "Moon"
+      }
+    ],
+    "image": "/images/banners/healthy-tips.webp"
+  },
+  "categories": [
+    {
+      "id": "All Tips",
+      "label": "Todos",
+      "icon": "Utensils"
+    },
+    {
+      "id": "Nutrition",
+      "label": "Nutrición",
+      "icon": "Apple"
+    },
+    {
+      "id": "Immunity",
+      "label": "Inmunidad",
+      "icon": "Shield"
+    },
+    {
+      "id": "Weight Management",
+      "label": "Control de Peso",
+      "icon": "Scale"
+    },
+    {
+      "id": "Fitness",
+      "label": "Fitness",
+      "icon": "Dumbbell"
+    },
+    {
+      "id": "Mind & Body",
+      "label": "Mente y Cuerpo",
+      "icon": "Brain"
+    },
+    {
+      "id": "Lifestyle",
+      "label": "Estilo de Vida",
+      "icon": "Leaf"
+    }
+  ],
+  "dailyTips": [
+    {
+      "id": "1",
+      "title": "Empieza el Día con Agua Tibia y Limón",
+      "description": "Rehidratarte suavemente tras 7–8 horas de sueño activa el tránsito digestivo, estimula la bilis hepática y aporta vitamina C antes del café.",
+      "category": "Nutrition",
+      "benefitTag": "Hidratación Matinal",
+      "keyAction": "Bebe 250 ml de agua tibia con medio limón fresco 20 min antes del desayuno.",
+      "steps": [
+        "Usa agua tibia (no hirviendo) para conservar intacta la vitamina C.",
+        "Exprime medio limón fresco o fruta rica en vitamina C; evita añadir azúcar refinada.",
+        "Enjuaga tu boca con agua natural después para proteger el esmalte dental."
+      ],
+      "image": "/images/tips/tip-1-warm-lemon-water.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "2",
+      "title": "Llena tu Plato con Colores Naturales Variados",
+      "description": "Cada pigmento natural aporta fitonutrientes únicos: licopeno en tomates rojos, antocianinas en frutos rojos o col morada, y luteína en hojas verdes.",
+      "category": "Nutrition",
+      "benefitTag": "Variedad Antioxidante",
+      "keyAction": "Incluye al menos 3 colores naturales distintos de verduras o frutas en cada comida principal.",
+      "steps": [
+        "Combina hojas verdes oscuras (espinaca o acelga) con zanahoria o pimiento rojo.",
+        "Suma arándanos, granada o col morada para obtener antocianinas antioxidantes.",
+        "Conserva la piel bien lavada de manzanas y pepinos para aprovechar más polifenoles."
+      ],
+      "image": "/images/tips/tip-2-rainbow-plants.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "3",
+      "title": "Combina Hierro Vegetal con Vitamina C",
+      "description": "El hierro no hemo de espinacas, lentejas y cereales integrales se absorbe mucho mejor cuando se acompaña con vitamina C de limón, naranja o pimiento.",
+      "category": "Nutrition",
+      "benefitTag": "Hierro y Oxígeno",
+      "keyAction": "Exprime jugo de limón fresco sobre lentejas, garbanzos o espinacas justo antes de servir.",
+      "steps": [
+        "Añade el limón al final sobre verduras o legumbres cocidas en lugar de hervirlo.",
+        "Espera entre 45 y 60 minutos después de comidas ricas en hierro antes de tomar té o café.",
+        "Alterna preparaciones con salsa natural de tomate para favorecer la absorción mineral."
+      ],
+      "image": "/images/tips/tip-3-iron-vitamin-c.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "4",
+      "title": "Remoja Granos, Legumbres y Frutos Secos Toda la Noche",
+      "description": "El remojo activa enzimas naturales que reducen el ácido fítico, disminuyen la pesadez digestiva y mejoran la absorción de zinc y magnesio.",
+      "category": "Nutrition",
+      "benefitTag": "Mejor Digestión",
+      "keyAction": "Remoja almendras 8 horas (pélalas) y remoja legumbres o avena 4–6 horas antes de cocinar.",
+      "steps": [
+        "Enjuaga bien los granos y legumbres antes y después del remojo.",
+        "Desecha el agua del remojo de las legumbres y cocínalas en agua limpia con jengibre o comino.",
+        "Pela las almendras remojadas por la mañana para retirar los taninos amargos de la piel."
+      ],
+      "image": "/images/tips/tip-4-soak-grains-nuts.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "5",
+      "title": "Potencia la Cúrcuma con Pimienta Negra y Grasa Saludable",
+      "description": "La curcumina sola se absorbe poco, pero la piperina de la pimienta negra multiplica su aprovechamiento y una grasa sana facilita su paso al organismo.",
+      "category": "Immunity",
+      "benefitTag": "Antiinflamatorio",
+      "keyAction": "Combina siempre una pizca de pimienta negra recién molida y aceite de oliva con la cúrcuma.",
+      "steps": [
+        "Calienta ¼ cucharadita de cúrcuma con una pizca de pimienta negra en leche tibia o caldo.",
+        "Sofríe la cúrcuma suavemente en aceite de oliva virgen extra o ghee sin quemarla.",
+        "Mantén dosis culinarias diarias si tomas medicamentos anticoagulantes."
+      ],
+      "image": "/images/tips/tip-5-turmeric-black-pepper.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "6",
+      "title": "Alimenta tu Microbiota con Probióticos Naturales",
+      "description": "Alrededor del 70 % de las células inmunitarias habitan en el intestino. Los alimentos fermentados nutren bacterias beneficiosas clave para tus defensas.",
+      "category": "Immunity",
+      "benefitTag": "Eje Intestino-Defensas",
+      "keyAction": "Incluye 1 porción de yogur natural sin azúcar, kéfir o vegetales fermentados en tu almuerzo.",
+      "steps": [
+        "Toma los probióticos a temperatura ambiente o templada sin mezclarlos con líquidos hirviendo.",
+        "Acompáñalos con fibra prebiótica como plátano, ajo, cebolla y avena.",
+        "Alterna fuentes fermentadas como yogur casero, kéfir o chucrut natural sin pasteurizar."
+      ],
+      "image": "/images/tips/tip-6-gut-probiotics.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "7",
+      "title": "Machaca el Ajo y Déjalo Reposar 10 Minutos",
+      "description": "Picar o machacar el ajo activa la enzima aliinasa para formar alicina antimicrobiana; esperar 10 minutos conserva gran parte de sus compuestos al cocinar.",
+      "category": "Immunity",
+      "benefitTag": "Defensa Natural",
+      "keyAction": "Pica el ajo al inicio de tu preparación y añádelo en los últimos minutos de cocción.",
+      "steps": [
+        "Pica o machaca los dientes de ajo con la hoja del cuchillo antes de calentar la sartén.",
+        "Deja reposar el ajo picado 10 minutos sobre la tabla para formar máxima alicina.",
+        "Incorpóralo a sopas tibias o salteados durante los últimos 2–3 minutos."
+      ],
+      "image": "/images/tips/tip-7-crushed-garlic.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "8",
+      "title": "Suma Vitamina C Diaria con Guayaba, Kiwi y Cítricos",
+      "description": "La vitamina C es hidrosoluble y no se almacena en grandes reservas; un aporte diario desde frutas enteras protege tus defensas frente al estrés oxidativo.",
+      "category": "Immunity",
+      "benefitTag": "Escudo Inmune",
+      "keyAction": "Come 1 guayaba, naranja o kiwi entero a media mañana.",
+      "steps": [
+        "Prefiere la fruta entera antes que el jugo colado para conservar la fibra natural.",
+        "Consume la fruta recién cortada dentro de los 20–30 minutos para evitar pérdida vitamínica.",
+        "Combina kiwi o cítricos con semillas de calabaza o girasol para mayor saciedad."
+      ],
+      "image": "/images/tips/tip-8-vitamin-c-fruits.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "9",
+      "title": "Aplica el Orden de Fibra Primero en Cada Comida",
+      "description": "Comer ensalada o verduras antes del arroz, pan o pasta protege la mucosa digestiva y reduce hasta en un 30 % los picos de glucosa e insulina tras comer.",
+      "category": "Weight Management",
+      "benefitTag": "Control Glucémico",
+      "keyAction": "Comienza el almuerzo y la cena con ensalada verde + proteína antes de los carbohidratos.",
+      "steps": [
+        "Llena la mitad del plato con verduras salteadas o ensalada crujiente de pepino y hojas verdes.",
+        "Come después tu porción de legumbres, huevo, pescado, yogur o carne para activar saciedad.",
+        "Deja al final una porción medida de cereales integrales como avena, quinoa o arroz integral."
+      ],
+      "image": "/images/tips/tip-9-fiber-first-plate.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "10",
+      "title": "Camina 10–15 Minutos Justo Después de Comer",
+      "description": "El movimiento suave de las piernas ayuda a que tus músculos absorban glucosa circulante de inmediato sin exigir un pico extra de insulina.",
+      "category": "Weight Management",
+      "benefitTag": "Metabolismo Post-Comida",
+      "keyAction": "Da un paseo tranquilo de 10 minutos a ritmo cómodo después del almuerzo y la cena.",
+      "steps": [
+        "Mantén un ritmo suave y conversacional; no necesitas correr ni esforzarte de más.",
+        "Intenta empezar a caminar entre 15 y 30 minutos después de terminar tu plato.",
+        "Acompaña la caminata nocturna con estiramientos suaves antes de descansar."
+      ],
+      "image": "/images/tips/tip-10-post-meal-walk.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "11",
+      "title": "Prioriza 20–30 g de Proteína Completa en el Desayuno",
+      "description": "Comenzar el día con buena proteína en lugar de bollería o pan dulce reduce la hormona del hambre y frena los antojos de media tarde.",
+      "category": "Weight Management",
+      "benefitTag": "Saciedad Todo el Día",
+      "keyAction": "Incluye huevos, yogur griego natural, queso fresco o legumbres como base del desayuno.",
+      "steps": [
+        "Combina cereales integrales con una fuente clara de proteína en tu primera comida.",
+        "Añade 1 cucharada de chía, cáñamo o linaza molida para sumar proteína y omega-3.",
+        "Evita calorías líquidas de tés azucarados, jugos envasados y cereales refinados."
+      ],
+      "image": "/images/tips/tip-11-breakfast-protein.webp",
+      "readTime": "5 min"
+    },
+    {
+      "id": "12",
+      "title": "Cambia Bebidas Azucaradas por Fruta Entera e Infusiones",
+      "description": "Los azúcares líquidos evitan las señales de masticación y favorecen grasa hepática, mientras que masticar fruta entera activa saciedad natural.",
+      "category": "Weight Management",
+      "benefitTag": "Menos Azúcar Añadido",
+      "keyAction": "Sustituye refrescos y bebidas embotelladas por fruta fresca, agua con limón o té sin azúcar.",
+      "steps": [
+        "Hidrátate con agua natural, agua con gas y menta o té verde sin edulcorantes.",
+        "Limita los jugos prensados a porciones pequeñas de 150 ml junto con comidas reales.",
+        "Revisa etiquetas para detectar jarabes ocultos como fructosa, glucosa o jarabe de maíz."
+      ],
+      "image": "/images/tips/tip-12-whole-fruit-infusions.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "13",
+      "title": "Muévete Cada Hora con Pausas Activas de 3 Minutos",
+      "description": "Aunque entrenes al día, pasar 4 horas seguidas sentado entumece caderas y reduce la sensibilidad a la insulina. Micro-pausas activan tu circulación.",
+      "category": "Fitness",
+      "benefitTag": "Circulación Activa",
+      "keyAction": "Levántate cada 50–60 minutos para caminar 2–3 minutos o mover hombros y pantorrillas.",
+      "steps": [
+        "Atiende llamadas telefónicas de pie o caminando suavemente por tu espacio.",
+        "Elige escaleras para 2 o 3 pisos siempre que te resulte práctico.",
+        "Apunta a acumular entre 7.500 y 10.000 pasos diarios entre recados y caminatas."
+      ],
+      "image": "/images/tips/tip-13-hourly-movement-breaks.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "14",
+      "title": "Fortalece tus Músculos 2 Veces por Semana con Fuerza",
+      "description": "El tejido muscular actúa como la mayor reserva de glucosa del cuerpo y protege articulaciones, densidad ósea y metabolismo activo con los años.",
+      "category": "Fitness",
+      "benefitTag": "Fuerza y Longevidad",
+      "keyAction": "Realiza 2–3 sesiones semanales de 30 minutos con sentadillas, flexiones o pesas ligeras.",
+      "steps": [
+        "Prioriza ejercicios compuestos: sentadillas, zancadas, remos, flexiones y planchas.",
+        "Progresa con buena técnica y control antes de aumentar el peso.",
+        "Recupérate dentro de las 2 horas siguientes con proteína real: huevos, pescado o legumbres."
+      ],
+      "image": "/images/tips/tip-14-strength-training.webp",
+      "readTime": "5 min"
+    },
+    {
+      "id": "15",
+      "title": "Cuida tu Movilidad con 10 Minutos de Estiramiento Matinal",
+      "description": "Giros suaves de columna, movilidad de cadera y círculos de tobillo lubrican el cartílago articular y alivian la rigidez lumbar por el escritorio.",
+      "category": "Fitness",
+      "benefitTag": "Flexibilidad Articular",
+      "keyAction": "Dedica 8–10 minutos al despertar a movilidad de espalda, rotaciones suaves y estiramiento.",
+      "steps": [
+        "Entra en cada estiramiento de forma gradual sin rebotes ni dolor agudo.",
+        "Acompaña con inhalaciones nasales lentas al abrir pecho y hombros.",
+        "Termina con un minuto de equilibrio sobre una pierna para fortalecer tobillos."
+      ],
+      "image": "/images/tips/tip-15-morning-stretching.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "16",
+      "title": "Rehidrátate con Electrolitos Naturales Tras Sudar Mucho",
+      "description": "Reponer sodio, potasio y magnesio después de ejercicio intenso o calor estival previene calambres musculares y fatiga posterior.",
+      "category": "Fitness",
+      "benefitTag": "Recuperación Mineral",
+      "keyAction": "Bebe agua de coco natural o agua con limón y una pizca de sal marina en lugar de bebidas artificiales.",
+      "steps": [
+        "Mezcla 300 ml de agua con medio limón, una pizca de sal y semillas de chía hidratadas.",
+        "También puedes tomar agua de coco fresca junto con un plátano rico en potasio.",
+        "Observa la hidratación: un tono amarillo claro indica buen equilibrio hídrico."
+      ],
+      "image": "/images/tips/tip-16-natural-electrolytes.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "17",
+      "title": "Practica 5 Minutos de Respiración Lenta y Exhalación Larga",
+      "description": "Alargar suavemente la exhalación frente a la inhalación activa el nervio vago, reduce el cortisol y calma el ritmo cardíaco en pocos minutos.",
+      "category": "Mind & Body",
+      "benefitTag": "Control del Estrés",
+      "keyAction": "Inhala 4 segundos, haz una pausa breve y exhala despacio durante 6–8 segundos por 5 minutos.",
+      "steps": [
+        "Siéntate con la espalda recta y los hombros relajados lejos de las orejas.",
+        "Respira por la nariz llevando el aire hacia la parte baja de las costillas.",
+        "Úsalo antes de reuniones exigentes o justo antes de cenar para digerir mejor."
+      ],
+      "image": "/images/tips/tip-17-cyclic-breathing.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "18",
+      "title": "Recibe 10 Minutos de Luz Natural Matinal al Despertar",
+      "description": "La luz natural exterior en la primera hora del día sincroniza tu reloj biológico, eleva el estado de alerta diurno y prepara la melatonina nocturna.",
+      "category": "Mind & Body",
+      "benefitTag": "Ritmo Circadiano",
+      "keyAction": "Sal al balcón o da una caminata de 10 minutos al aire libre antes de revisar pantallas.",
+      "steps": [
+        "Evita gafas oscuras durante esos 10 minutos (nunca mires directamente al sol).",
+        "Incluso en mañanas nubladas, la luz exterior supera por mucho la iluminación interior.",
+        "Combina este momento con tu vaso de agua o estiramientos suaves."
+      ],
+      "image": "/images/tips/tip-18-morning-sunlight.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "19",
+      "title": "Mastica Bien y Come Sin Pantallas ni Distracciones",
+      "description": "Comer mirando el móvil reduce las enzimas digestivas iniciales y retrasa las señales de saciedad entre 15 y 20 minutos, facilitando comer de más.",
+      "category": "Mind & Body",
+      "benefitTag": "Digestión Consciente",
+      "keyAction": "Deja el teléfono boca abajo en las comidas y mastica cada bocado con calma.",
+      "steps": [
+        "Presta atención a aromas, texturas y sabores en los primeros tres bocados.",
+        "Apoya el tenedor entre bocados para ralentizar tu ritmo de forma natural.",
+        "Detente al sentir un ~80 % de plenitud cómoda antes de sentir pesadez."
+      ],
+      "image": "/images/tips/tip-19-mindful-eating.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "20",
+      "title": "Nutre tu Cerebro con Omega-3 de Nueces, Linaza y Pescado Azul",
+      "description": "Las membranas neuronales dependen de grasas omega-3; su consumo regular respalda la memoria, el equilibrio emocional y la claridad mental.",
+      "category": "Mind & Body",
+      "benefitTag": "Salud Cognitiva",
+      "keyAction": "Consume 2–3 nueces + 1 cucharada de linaza recién molida al día, o pescado azul 2 veces por semana.",
+      "steps": [
+        "Muele linaza cruda en lotes semanales y guárdala en frasco hermético dentro del refrigerador.",
+        "Disfruta nueces remojadas o pudín de chía como fuente vegetal limpia de ALA.",
+        "Si comes pescado, prefiere especies pequeñas bajas en mercurio como sardina o caballa."
+      ],
+      "image": "/images/tips/tip-20-omega-3-brain.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "21",
+      "title": "Mantén una Hidratación Constante Durante Todo el Día",
+      "description": "Incluso una deshidratación leve del 1–2 % reduce la concentración, despierta falso apetito por la tarde y vuelve más lento el tránsito intestinal.",
+      "category": "Lifestyle",
+      "benefitTag": "Energía Diaria",
+      "keyAction": "Ten a la vista una botella reutilizable de 750 ml y bebe a sorbos regulares sin esperar sed intensa.",
+      "steps": [
+        "Toma 1–2 vasos en los primeros 30 minutos al despertar y 1 vaso 20 minutos antes de comer.",
+        "Reduce líquidos abundantes en los últimos 90 minutos antes de dormir para descansar sin pausas.",
+        "Suma agua natural desde pepino, sandía, caldos claros e infusiones suaves."
+      ],
+      "image": "/images/tips/tip-21-consistent-hydration.webp",
+      "readTime": "3 min"
+    },
+    {
+      "id": "22",
+      "title": "Protege tu Sueño Profundo con la Regla Nocturna 3-2-1",
+      "description": "Evitar comidas pesadas 3 horas antes de dormir, trabajo 2 horas antes y pantallas brillantes 1 hora antes permite un sueño profundo verdaderamente reparador.",
+      "category": "Lifestyle",
+      "benefitTag": "Descanso Reparador",
+      "keyAction": "Termina la cena 2,5–3 horas antes de acostarte y atenúa luces azules después de las 9 PM.",
+      "steps": [
+        "Limita el café, matcha y té negro fuerte antes de las 2:00 PM.",
+        "Opta por infusión de manzanilla o leche tibia especiada si necesitas algo ligero.",
+        "Mantén tu habitación fresca, silenciosa y con horarios regulares de descanso."
+      ],
+      "image": "/images/tips/tip-22-sleep-wind-down.webp",
+      "readTime": "5 min"
+    },
+    {
+      "id": "23",
+      "title": "Cena Ligero y Temprano para Apoyar la Reparación Digestiva",
+      "description": "Dar al sistema digestivo un reposo nocturno de unas 12 horas (por ejemplo de 8 PM a 8 AM) favorece la reparación celular y energía matinal.",
+      "category": "Lifestyle",
+      "benefitTag": "Descanso Digestivo",
+      "keyAction": "Elige una cena ligera y evita picar snacks ultraprocesados tarde por la noche.",
+      "steps": [
+        "Concentra comidas más contundentes en el desayuno y el almuerzo cuando la digestión rinde más.",
+        "Prefiere cenas suaves: sopas de verduras, cremas ligeras o pescado al vapor con hojas verdes.",
+        "Cepíllate los dientes poco después de cenar como señal clara de cierre de cocina."
+      ],
+      "image": "/images/tips/tip-23-early-light-dinner.webp",
+      "readTime": "4 min"
+    },
+    {
+      "id": "24",
+      "title": "Mejora tus Aceites de Cocina y Nunca Reutilices Frituras",
+      "description": "Recalentar aceites vegetales poliinsaturados genera compuestos oxidativos dañinos. Los aceites prensados en frío cuidan la salud vascular.",
+      "category": "Lifestyle",
+      "benefitTag": "Cuidado Cardiovascular",
+      "keyAction": "Usa aceite de oliva virgen extra, aguacate o sésamo prensado en frío sin recalentar sobras.",
+      "steps": [
+        "Guarda los aceites en botellas oscuras lejos del calor de los fogones para evitar oxidación.",
+        "Ajusta el aceite al calor: oliva virgen extra en crudo o cocción suave; aguacate o ghee en salteados.",
+        "Desecha siempre el aceite usado en frituras en lugar de rellenar y volver a calentar."
+      ],
+      "image": "/images/tips/tip-24-cold-pressed-oils.webp",
+      "readTime": "4 min"
+    }
+  ],
+  "popularTips": [
+    {
+      "id": "pop-1",
+      "tipId": "9",
+      "category": "Weight Management",
+      "title": "Orden de Fibra Primero para Estabilizar Glucosa",
+      "readTime": "4 min",
+      "image": "/images/tips/tip-9-fiber-first-plate.webp"
+    },
+    {
+      "id": "pop-2",
+      "tipId": "5",
+      "category": "Immunity",
+      "title": "Truco de Cúrcuma + Pimienta Negra",
+      "readTime": "3 min",
+      "image": "/images/tips/tip-5-turmeric-black-pepper.webp"
+    },
+    {
+      "id": "pop-3",
+      "tipId": "22",
+      "category": "Lifestyle",
+      "title": "La Regla 3-2-1 para un Sueño Reparador",
+      "readTime": "5 min",
+      "image": "/images/tips/tip-22-sleep-wind-down.webp"
+    },
+    {
+      "id": "pop-4",
+      "tipId": "1",
+      "category": "Nutrition",
+      "title": "Ritual Matinal de Agua Tibia con Limón",
+      "readTime": "3 min",
+      "image": "/images/tips/tip-1-warm-lemon-water.webp"
+    },
+    {
+      "id": "pop-5",
+      "tipId": "10",
+      "category": "Weight Management",
+      "title": "Por Qué Caminar 10 Minutos Tras Comer Funciona",
+      "readTime": "3 min",
+      "image": "/images/tips/tip-10-post-meal-walk.webp"
+    }
+  ],
+  "tipsOfDay": [
+    {
+      "id": "totd-1",
+      "quote": "Camina 10 minutos a paso suave justo después de almorzar y cenar: tus músculos aprovechan la glucosa sin esfuerzo."
+    },
+    {
+      "id": "totd-2",
+      "quote": "Come primero tus verduras y proteína antes del arroz o pan para reducir picos de azúcar hasta en un 30 %."
+    },
+    {
+      "id": "totd-3",
+      "quote": "Remoja almendras, granos y lentejas durante la noche para reducir el ácido fítico y liberar zinc, hierro y magnesio."
+    },
+    {
+      "id": "totd-4",
+      "quote": "Deja reposar el ajo picado 10 minutos antes de cocinarlo para que forme máxima alicina natural."
+    },
+    {
+      "id": "totd-5",
+      "quote": "Acompaña siempre la cúrcuma con una pizca de pimienta negra y grasa saludable para multiplicar su absorción."
+    },
+    {
+      "id": "totd-6",
+      "quote": "Sal 10 minutos a recibir luz natural por la mañana para regular tu energía de día y dormir mejor de noche."
+    },
+    {
+      "id": "totd-7",
+      "quote": "Evita café y té fuerte después de las 2:00 PM: la cafeína tarda entre 6 y 8 horas en despejarse del organismo."
+    },
+    {
+      "id": "totd-8",
+      "quote": "Apaga luces blancas brillantes y pantallas 45 minutos antes de acostarte para elevar la melatonina naturalmente."
+    }
+  ],
+  "moreWays": [
+    {
+      "id": "sleep",
+      "title": "Duerme lo Suficiente",
+      "desc": "Dormir entre 7 y 8 horas de calidad es esencial para tu cuerpo y mente.",
+      "icon": "Moon"
+    },
+    {
+      "id": "meals",
+      "title": "Planifica tus Comidas",
+      "desc": "Organiza tu semana, come equilibrado y evita elecciones improvisadas.",
+      "icon": "ClipboardList"
+    },
+    {
+      "id": "whole-foods",
+      "title": "Elige Comida Real",
+      "desc": "Prioriza alimentos frescos y naturales frente a ultraprocesados.",
+      "icon": "Leaf"
+    },
+    {
+      "id": "stress",
+      "title": "Gestiona el Estrés",
+      "desc": "Haz pausas breves, respira profundo y dedica tiempo a lo que disfrutas.",
+      "icon": "Heart"
+    },
+    {
+      "id": "consistency",
+      "title": "Sé Constante",
+      "desc": "La constancia diaria es la clave para sostener hábitos saludables a largo plazo.",
+      "icon": "Users"
+    }
+  ]
+}

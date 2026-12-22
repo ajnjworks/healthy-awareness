@@ -13,18 +13,23 @@ import { FoodComparisonCard } from './FoodComparisonCard';
 import { RecipeSuggestionsSection } from './RecipeSuggestionsSection';
 import { QuickFactsBanner } from './QuickFactsBanner';
 import { getShowcaseFood, getCategoryMeta } from '../../utils/dynamicHomeData';
+import type { SupportedLocale } from '../../i18n/config';
+import { getDictionary } from '../../i18n/getDictionary';
 
 interface FoodDetailSectionProps {
   foodId?: string | null;
   onSelectFood: (foodId: string) => void;
   hideActions?: boolean;
+  locale?: SupportedLocale;
 }
 
 export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   foodId,
   onSelectFood,
   hideActions = true,
+  locale = 'en',
 }) => {
+  const dict = getDictionary(locale);
   const [activeSection, setActiveSection] = useState('overview');
 
   // Dynamically resolve showcase food record based on foodId
@@ -55,6 +60,15 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   }
 
   const categoryMeta = getCategoryMeta(foodData.category);
+  const categoryNames =
+    locale === 'es' && 'categoryNames' in dict
+      ? (dict as { categoryNames: Record<string, string> }).categoryNames
+      : undefined;
+  const localizedCategoryName = categoryNames?.[categoryMeta.slug] ?? categoryMeta.name;
+  const spotlightCopy =
+    locale === 'es' && 'spotlight' in dict
+      ? (dict as { spotlight: { badge: string; viewAllPrefix: string; itemsLabel: string } }).spotlight
+      : { badge: 'Featured Spotlight Food', viewAllPrefix: 'View all', itemsLabel: 'items' };
 
   const handleSectionClick = (sectionId: string) => {
     setActiveSection(sectionId);
@@ -75,10 +89,10 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
             </div>
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                Featured Spotlight Food
+                {spotlightCopy.badge}
               </span>
               <p className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {foodData.name} <span className="font-medium text-slate-500 dark:text-slate-400">• {categoryMeta.name}</span>
+                {foodData.name} <span className="font-medium text-slate-500 dark:text-slate-400">• {localizedCategoryName}</span>
               </p>
             </div>
           </div>
@@ -86,7 +100,9 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
             href={`/healthy-foods/${categoryMeta.slug}`}
             className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 hover:border-emerald-500 transition-colors shadow-2xs group"
           >
-            <span>View all {categoryMeta.name} ({categoryMeta.count} items)</span>
+            <span>
+              {spotlightCopy.viewAllPrefix} {localizedCategoryName} ({categoryMeta.count} {spotlightCopy.itemsLabel})
+            </span>
             <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </div>
@@ -97,6 +113,7 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
             <FoodSidebarNav
               activeSection={activeSection}
               onSectionClick={handleSectionClick}
+              locale={locale}
             />
           </div>
 
@@ -104,7 +121,7 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
           <div className="lg:col-span-9 space-y-8">
             {/* Header & Overview */}
             <div id="overview" className="scroll-mt-24">
-              <FoodHeaderCard food={foodData} hideActions={hideActions} />
+              <FoodHeaderCard food={foodData} hideActions={hideActions} locale={locale} />
             </div>
 
             {/* Health Benefits Grid */}
@@ -126,13 +143,14 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
                 category={foodData.category}
                 servingSize={foodData.type}
                 calories={foodData.calories}
+                locale={locale}
               />
             </div>
             <div className="lg:col-span-3 flex">
-              <BestTimeSection bestTime={foodData.bestTime} />
+              <BestTimeSection bestTime={foodData.bestTime} locale={locale} />
             </div>
             <div className="lg:col-span-3 flex">
-              <HealthScoreCard score={foodData.healthScore} />
+              <HealthScoreCard score={foodData.healthScore} locale={locale} />
             </div>
           </div>
 
@@ -142,10 +160,11 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
               <FoodComparisonCard
                 target={foodData.comparison.target}
                 competitor={foodData.comparison.competitor}
+                locale={locale}
               />
             </div>
             <div className="lg:col-span-6 flex">
-              <RecipeSuggestionsSection />
+              <RecipeSuggestionsSection locale={locale} />
             </div>
           </div>
 
@@ -153,26 +172,34 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
           <div className="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-emerald-600 via-teal-600 to-emerald-800 text-white shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="space-y-1 text-center sm:text-left">
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">
-                Explore More Whole Foods
+                {locale === 'es' ? 'Explora Más Alimentos Naturales' : 'Explore More Whole Foods'}
               </span>
               <h4 className="text-lg sm:text-xl font-extrabold tracking-tight">
-                Looking for more in {categoryMeta.name}?
+                {locale === 'es'
+                  ? `¿Buscas más opciones en ${localizedCategoryName}?`
+                  : `Looking for more in ${categoryMeta.name}?`}
               </h4>
               <p className="text-xs sm:text-sm text-emerald-100 max-w-xl">
-                Explore our complete directory of {categoryMeta.count} verified {categoryMeta.name.toLowerCase()} with research-backed nutrition facts, health scores, and dietary recommendations.
+                {locale === 'es'
+                  ? `Explora nuestro directorio completo de ${categoryMeta.count} opciones de ${localizedCategoryName.toLowerCase()} con datos nutricionales, puntuaciones de salud y recomendaciones prácticas.`
+                  : `Explore our complete directory of ${categoryMeta.count} verified ${categoryMeta.name.toLowerCase()} with research-backed nutrition facts, health scores, and dietary recommendations.`}
               </p>
             </div>
             <Link
               href={`/healthy-foods/${categoryMeta.slug}`}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-emerald-800 font-bold text-xs sm:text-sm hover:bg-emerald-50 transition-colors shadow-sm shrink-0"
             >
-              <span>Browse all {categoryMeta.name}</span>
+              <span>
+                {locale === 'es'
+                  ? `Ver todos en ${localizedCategoryName}`
+                  : `Browse all ${categoryMeta.name}`}
+              </span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
 
           {/* Quick Facts Banner */}
-          <QuickFactsBanner />
+          <QuickFactsBanner locale={locale} />
         </div>
       </div>
     </section>

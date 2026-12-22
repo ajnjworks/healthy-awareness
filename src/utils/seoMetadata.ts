@@ -4,6 +4,7 @@ import articlesRaw from '@/data/articlesData.json';
 import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
 import { getCategorySlug } from '@/utils/foodUrl';
 import { getRecipeById } from '@/utils/recipeHelper';
+import { isSpanishFoodPublished } from '@/utils/spanishFoodResolver';
 import {
   createPageMetadata,
   DEFAULT_OG_IMAGE,
@@ -113,6 +114,8 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
 
   const image = details?.image || fallback?.image || DEFAULT_OG_IMAGE;
 
+  const hasEsTranslation = isSpanishFoodPublished(id, categorySlug);
+
   return createPageMetadata({
     title: scoreVal !== undefined
       ? `${name} (${scoreVal}/10 Health Rating) — Nutrition Facts & Benefits`
@@ -128,6 +131,15 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
       'Healthy Awareness',
     ],
     image,
+    ...(hasEsTranslation
+      ? {
+          languages: {
+            en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
+            es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/`,
+            'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
+          },
+        }
+      : {}),
   });
 }
 

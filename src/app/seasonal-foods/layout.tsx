@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Seasonal Foods Calendar — Summer, Monsoon, Autumn & Winter Produce',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/seasonal-foods',
   keywords: ['seasonal foods', 'seasonal produce calendar'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/seasonal-foods/`,
+    es: `${SITE_URL}/es/seasonal-foods/`,
+    'x-default': `${SITE_URL}/seasonal-foods/`,
+  },
 });
 
 export default function RouteLayout({

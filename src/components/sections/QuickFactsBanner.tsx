@@ -2,8 +2,19 @@ import React from 'react';
 import { Lightbulb, Leaf, Sprout, Smile, Utensils } from 'lucide-react';
 
 import quickFactsRaw from '../../data/quickFactsData.json';
+import type { SupportedLocale } from '@/i18n/config';
 
-export const QuickFactsBanner: React.FC = () => {
+const ES_TRUST_FEATURES = [
+  { title: '100 % Natural', subtitle: 'Sin aditivos dañinos', iconName: 'Leaf' },
+  { title: 'Rico en Nutrientes', subtitle: 'Vitaminas y minerales', iconName: 'Sprout' },
+  { title: 'Salud Digestiva', subtitle: 'Fibra prebiótica real', iconName: 'Utensils' },
+  { title: 'Uso Versátil', subtitle: 'Fácil en cada comida', iconName: 'Smile' },
+];
+
+export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
+  locale = 'en',
+}) => {
+  const isEs = locale === 'es';
   const getIcon = (iconName: string) => {
     switch (iconName) {
       case 'Leaf':
@@ -18,8 +29,14 @@ export const QuickFactsBanner: React.FC = () => {
     }
   };
 
-  const didYouKnow = quickFactsRaw.didYouKnow;
-  const trustFeatures = quickFactsRaw.trustFeatures;
+  const didYouKnow = isEs
+    ? {
+        title: '¿Sabías Que?',
+        fact: 'Las almendras tienen una piel ligeramente amarga con taninos que reducen la absorción mineral; remojarlas 8 horas y pelarlas optimiza sus nutrientes.',
+        image: quickFactsRaw.didYouKnow.image,
+      }
+    : quickFactsRaw.didYouKnow;
+  const trustFeatures = isEs ? ES_TRUST_FEATURES : quickFactsRaw.trustFeatures;
 
   return (
     <section className="pt-2">

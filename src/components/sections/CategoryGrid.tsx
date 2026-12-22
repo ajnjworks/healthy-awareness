@@ -4,16 +4,25 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { CATEGORIES } from '../../data/foodsData';
 import { CategoryCard } from './CategoryCard';
+import type { SupportedLocale } from '../../i18n/config';
+import { getDictionary } from '../../i18n/getDictionary';
 
 interface CategoryGridProps {
   selectedCategory: string;
   onSelectCategory: (id: string) => void;
+  locale?: SupportedLocale;
 }
 
 export const CategoryGrid: React.FC<CategoryGridProps> = ({
   selectedCategory,
   onSelectCategory,
+  locale = 'en',
 }) => {
+  const dict = getDictionary(locale);
+  const categoryNames =
+    locale === 'es' && 'categoryNames' in dict
+      ? (dict as { categoryNames: Record<string, string> }).categoryNames
+      : undefined;
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
@@ -49,7 +58,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
           <button
             type="button"
             onClick={() => scrollByAmount('left')}
-            aria-label="Scroll categories left"
+            aria-label={locale === 'es' ? 'Desplazar categorías a la izquierda' : 'Scroll categories left'}
             disabled={!canScrollLeft}
             className={`absolute -left-2 sm:-left-4 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-100 shadow-lg border border-slate-200/90 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 hover:text-emerald-600 dark:hover:text-emerald-400 transition-all duration-200 cursor-pointer ${
               canScrollLeft
@@ -72,7 +81,10 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
                 className="w-[138px] sm:w-[152px] lg:w-[162px] shrink-0 snap-start"
               >
                 <CategoryCard
-                  category={category}
+                  category={{
+                    ...category,
+                    name: categoryNames?.[category.id] ?? category.name,
+                  }}
                   isSelected={selectedCategory === category.id}
                   onSelect={onSelectCategory}
                 />
@@ -84,7 +96,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
           <button
             type="button"
             onClick={() => scrollByAmount('right')}
-            aria-label="Scroll categories right"
+            aria-label={locale === 'es' ? 'Desplazar categorías a la derecha' : 'Scroll categories right'}
             disabled={!canScrollRight}
             className={`absolute -right-2 sm:-right-4 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-100 shadow-lg border border-slate-200/90 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 hover:text-emerald-600 dark:hover:text-emerald-400 transition-all duration-200 cursor-pointer ${
               canScrollRight

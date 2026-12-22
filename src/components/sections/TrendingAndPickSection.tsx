@@ -6,8 +6,8 @@ import { Flame, Star, CheckCircle2, ArrowRight, Sparkles, ChevronRight, RotateCw
 import { TrendingCard } from './TrendingCard';
 import { Button } from '../ui/Button';
 import { DailyPickItem, DynamicTrendingItem } from '../../utils/dynamicHomeData';
-
-import i18n from '../../data/i18n/en.json';
+import type { SupportedLocale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/getDictionary';
 
 interface TrendingAndPickSectionProps {
   onSelectFood: (foodId: string) => void;
@@ -15,6 +15,7 @@ interface TrendingAndPickSectionProps {
   trendingFoods?: DynamicTrendingItem[] | null;
   onRefreshPick?: () => void;
   onRefreshTrending?: () => void;
+  locale?: SupportedLocale;
 }
 
 export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
@@ -23,7 +24,9 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
   trendingFoods,
   onRefreshPick,
   onRefreshTrending,
+  locale = 'en',
 }) => {
+  const dict = getDictionary(locale);
   const pick = dailyPick;
   const trendingList = trendingFoods;
 
@@ -37,7 +40,7 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
               <div className="flex items-center gap-2">
                 <Flame className="w-5 h-5 text-orange-500 fill-orange-500" />
                 <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight">
-                  {i18n.trending.title}
+                  {dict.trending.title}
                 </h2>
               </div>
               <div className="flex items-center gap-2">
@@ -55,7 +58,7 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                   href="/healthy-foods"
                   className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
                 >
-                  {i18n.trending.viewAll} <ChevronRight className="w-4 h-4" />
+                  {dict.trending.viewAll} <ChevronRight className="w-4 h-4" />
                 </Link>
               </div>
             </div>
@@ -94,7 +97,7 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
               <div className="flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-amber-500 fill-amber-500" />
                 <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight">
-                  {i18n.trending.dailyPick}
+                  {dict.trending.dailyPick}
                 </h2>
               </div>
               <div className="flex items-center gap-2">
@@ -180,7 +183,7 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                     icon={<ArrowRight className="w-4 h-4 ml-1" />}
                     className="bg-emerald-600 hover:bg-emerald-700 font-bold text-xs px-3 py-2 cursor-pointer shadow-xs"
                   >
-                    {i18n.trending.learnMore}
+                    {dict.trending.learnMore}
                   </Button>
                   <Link
                     href={`/healthy-foods/${pick.categorySlug}`}

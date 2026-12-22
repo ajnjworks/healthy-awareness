@@ -2,6 +2,7 @@
 
 import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 import { useTheme } from '@/utils/useTheme';
+import type { SupportedLocale } from '@/i18n/config';
 
 import React, { useState } from 'react';
 import { Navbar } from '../components/layout/Navbar';
@@ -24,11 +25,13 @@ import {
 interface HomeClientProps {
   initialDailyPick: DailyPickItem;
   initialTrendingFoods: DynamicTrendingItem[];
+  locale?: SupportedLocale;
 }
 
 export default function HomeClient({
   initialDailyPick,
   initialTrendingFoods,
+  locale = 'en',
 }: HomeClientProps) {
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
@@ -122,7 +125,7 @@ export default function HomeClient({
   };
 
   return (
-    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* SEO WebSite Structured Data */}
       <script
         type="application/ld+json"
@@ -148,24 +151,26 @@ export default function HomeClient({
         onToggleDarkMode={handleToggleDarkMode}
         activeNav={activeNav}
         onNavClick={handleNavClick}
+        locale={locale}
       />
 
       {/* Main Content Area */}
       <main id="main-content" tabIndex={-1} className="flex-1 pt-4 pb-8 sm:pt-5 sm:pb-10 space-y-6 w-full min-w-0 max-w-full overflow-hidden">
         {/* Hero Section with Search & Banner */}
-        <HeroSection onSearch={handleSearch} activeQuery={searchQuery} />
+        <HeroSection onSearch={handleSearch} activeQuery={searchQuery} locale={locale} />
 
         {/* Horizontal Category Cards */}
         <CategoryGrid
           selectedCategory={selectedCategory}
           onSelectCategory={handleSelectCategory}
+          locale={locale}
         />
 
         {/* About Us Overview Section */}
-        <AboutUsSection />
+        <AboutUsSection locale={locale} />
 
         {/* Shareable WhatsApp & Instagram Status Cards Feature Spotlight */}
-        <StatusCardsShowcaseSection />
+        <StatusCardsShowcaseSection locale={locale} />
 
         {/* Trending Today & Daily Pick Spotlight */}
         <TrendingAndPickSection
@@ -174,6 +179,7 @@ export default function HomeClient({
           trendingFoods={trendingFoods}
           onRefreshPick={handleRefreshPick}
           onRefreshTrending={handleRefreshTrending}
+          locale={locale}
         />
 
         {/* Detailed Food Exploration Module */}
@@ -181,12 +187,13 @@ export default function HomeClient({
           <FoodDetailSection
             foodId={selectedFoodId}
             onSelectFood={handleSelectFood}
+            locale={locale}
           />
         </div>
       </main>
 
       {/* Footer */}
-      <Footer />
+      <Footer locale={locale} />
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Compare Foods Side-by-Side — Macros, Vitamins & Health Score',
@@ -8,6 +8,11 @@ export const metadata: Metadata = createPageMetadata({
   image: '/images/banners/compare-foods.webp',
   keywords: ['compare foods', 'food comparison tool', 'nutrition comparison'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/compare-foods/`,
+    es: `${SITE_URL}/es/compare-foods/`,
+    'x-default': `${SITE_URL}/compare-foods/`,
+  },
 });
 
 export default function RouteLayout({

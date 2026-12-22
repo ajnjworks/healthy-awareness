@@ -3,11 +3,17 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { Send, Check } from 'lucide-react';
-import i18n from '../../data/i18n/en.json';
 import { BrandLogoMark } from '../common/BrandLogoMark';
 import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/getDictionary';
 
-export const Footer: React.FC = () => {
+interface FooterProps {
+  locale?: SupportedLocale;
+}
+
+export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
+  const dict = getDictionary(locale);
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
 
@@ -39,27 +45,27 @@ export const Footer: React.FC = () => {
               </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
-              {i18n.footer.brandDescription}
+              {dict.footer.brandDescription}
             </p>
           </div>
 
           {/* Quick Links */}
           <div className={`${SHOW_NEWSLETTER ? 'md:col-span-2' : 'md:col-span-3'} space-y-3`}>
-            <h2 className="text-sm font-bold text-white tracking-wider uppercase">{i18n.footer.explore}</h2>
+            <h2 className="text-sm font-bold text-white tracking-wider uppercase">{dict.footer.explore}</h2>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/" className="hover:text-emerald-400 transition-colors">{i18n.nav.home}</Link></li>
-              <li><Link href="/healthy-foods" className="hover:text-emerald-400 transition-colors">{i18n.nav.foods}</Link></li>
-              <li><Link href="/healthy-tips" className="hover:text-emerald-400 transition-colors">{i18n.nav.healthyTips}</Link></li>
-              <li><Link href="/recipes" className="hover:text-emerald-400 transition-colors">{i18n.nav.recipes}</Link></li>
-              <li><Link href="/about-us" className="hover:text-emerald-400 transition-colors">{i18n.nav.aboutUs}</Link></li>
-              <li><Link href="/faqs" className="hover:text-emerald-400 transition-colors">{i18n.nav.faqs}</Link></li>
-              <li><Link href="/contact-us" className="hover:text-emerald-400 transition-colors">{i18n.nav.contactUs}</Link></li>
+              <li><Link href={locale === 'en' ? '/' : `/${locale}`} className="hover:text-emerald-400 transition-colors">{dict.nav.home}</Link></li>
+              <li><Link href={localizePath('/healthy-foods', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.foods}</Link></li>
+              <li><Link href={localizePath('/healthy-tips', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.healthyTips}</Link></li>
+              <li><Link href={localizePath('/recipes', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.recipes}</Link></li>
+              <li><Link href={localizePath('/about-us', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.aboutUs}</Link></li>
+              <li><Link href={localizePath('/faqs', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.faqs}</Link></li>
+              <li><Link href={localizePath('/contact-us', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.contactUs}</Link></li>
             </ul>
           </div>
 
           {/* Popular Categories */}
           <div className={`${SHOW_NEWSLETTER ? 'md:col-span-2' : 'md:col-span-3'} space-y-3`}>
-            <h2 className="text-sm font-bold text-white tracking-wider uppercase">{i18n.footer.categories}</h2>
+            <h2 className="text-sm font-bold text-white tracking-wider uppercase">{dict.footer.categories}</h2>
             <ul className="space-y-2 text-xs text-slate-300">
               <li><Link href="/healthy-foods/fruits" className="hover:text-emerald-400 transition-colors">Fruits</Link></li>
               <li><Link href="/healthy-foods/vegetables" className="hover:text-emerald-400 transition-colors">Vegetables</Link></li>
@@ -74,9 +80,9 @@ export const Footer: React.FC = () => {
           {/* Newsletter Box */}
           {SHOW_NEWSLETTER && (
           <div className="md:col-span-4 space-y-3">
-            <h2 className="text-sm font-bold text-white tracking-wider uppercase">{i18n.footer.stayUpdated}</h2>
+            <h2 className="text-sm font-bold text-white tracking-wider uppercase">{dict.footer.stayUpdated}</h2>
             <p className="text-xs text-slate-300">
-              {i18n.footer.newsletterSubtitle}
+              {dict.footer.newsletterSubtitle}
             </p>
             {subscribed ? (
               <div
@@ -93,14 +99,14 @@ export const Footer: React.FC = () => {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder={i18n.footer.emailPlaceholder}
+                  placeholder={dict.footer.emailPlaceholder}
                   aria-label="Email address for nutrition updates"
                   required
                   className="w-full min-w-0 px-4 py-2.5 rounded-full bg-slate-800 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 />
                 <button
                   type="submit"
-                  aria-label={i18n.footer.subscribe}
+                  aria-label={dict.footer.subscribe}
                   className="p-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shrink-0 cursor-pointer transition-colors"
                 >
                   <Send aria-hidden="true" className="w-4 h-4" />
@@ -113,11 +119,11 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Copyright & Legal Links */}
         <div className="pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© {new Date().getFullYear()} {i18n.footer.copyright}</p>
+          <p>© {new Date().getFullYear()} {dict.footer.copyright}</p>
           <div className="flex items-center gap-3 sm:gap-4 text-slate-300 flex-wrap">
-            <Link href="/privacy-policy" className="hover:text-emerald-400 transition-colors">{i18n.nav.privacyPolicy}</Link>
+            <Link href="/privacy-policy" className="hover:text-emerald-400 transition-colors">{dict.nav.privacyPolicy}</Link>
             <span aria-hidden="true">|</span>
-            <Link href="/terms-and-conditions" className="hover:text-emerald-400 transition-colors">{i18n.nav.termsAndConditions}</Link>
+            <Link href="/terms-and-conditions" className="hover:text-emerald-400 transition-colors">{dict.nav.termsAndConditions}</Link>
             <span aria-hidden="true">|</span>
             <Link href="/disclaimer" className="hover:text-emerald-400 transition-colors">Disclaimer</Link>
             <span aria-hidden="true">|</span>

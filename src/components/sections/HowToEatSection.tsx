@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { AlertTriangle, CheckCircle2, Download, Lightbulb, Sparkles } from 'lucide-react';
 import { getCategorySlug } from '../../utils/foodUrl';
+import type { SupportedLocale } from '../../i18n/config';
 import { ShareFoodModal } from '../modals/ShareFoodModal';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
@@ -27,6 +28,7 @@ interface HowToEatSectionProps {
   foodName?: string;
   foodImage?: string;
   isWarning?: boolean;
+  locale?: SupportedLocale;
 }
 
 const CATEGORY_BANNER_IMAGES: Record<string, string> = {
@@ -136,7 +138,9 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
   foodName,
   foodImage,
   isWarning = false,
+  locale = 'en',
 }) => {
+  const isEs = locale === 'es';
   const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const catSlug = getCategorySlug(category);
   const defaultCategoryBanner = CATEGORY_BANNER_IMAGES[catSlug] || CATEGORY_BANNER_IMAGES.groceries;
@@ -184,7 +188,13 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
       >
         <div className="space-y-4">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-            {isWarning ? 'What to Watch Out For & Better Swaps' : 'How to Eat'}
+            {isWarning
+              ? isEs
+                ? 'Precauciones y Mejores Alternativas'
+                : 'What to Watch Out For & Better Swaps'
+              : isEs
+              ? 'Cómo Comerlo'
+              : 'How to Eat'}
           </h3>
 
           <div className="flex flex-col sm:flex-row items-center gap-5">
@@ -236,7 +246,13 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 isWarning ? 'text-rose-950 dark:text-rose-200' : 'text-emerald-950 dark:text-emerald-200'
               }`}
             >
-              {isWarning ? 'Consumption Caution' : 'Recommended Daily Intake'}
+              {isWarning
+                ? isEs
+                  ? 'Precaución de Consumo'
+                  : 'Consumption Caution'
+                : isEs
+                ? 'Porción Diaria Recomendada'
+                : 'Recommended Daily Intake'}
             </h4>
             <p className="text-slate-700 dark:text-slate-300 font-medium">
               {recommendedDose}
@@ -266,7 +282,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 <Lightbulb className="w-5 h-5 fill-amber-400" />
               </div>
               <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-                Did You Know?
+                {isEs ? '¿Sabías Que?' : 'Did You Know?'}
               </h3>
             </div>
 
@@ -275,17 +291,23 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 type="button"
                 onClick={() => setIsStatusCardOpen(true)}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-900/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
-                aria-label={`Download WhatsApp, Instagram & Facebook Fact Status Card for ${foodName || 'this food'}`}
+                aria-label={
+                  isEs
+                    ? `Descargar Tarjeta de Dato Curioso para ${foodName || 'este alimento'}`
+                    : `Download WhatsApp, Instagram & Facebook Fact Status Card for ${foodName || 'this food'}`
+                }
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Fact Status Card</span>
+                <span>{isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}</span>
               </button>
 
               <div
                 role="tooltip"
                 className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/dykstatus:opacity-100 group-hover/dykstatus:translate-y-0 group-focus-within/dykstatus:opacity-100 group-focus-within/dykstatus:translate-y-0 transition-all duration-150 z-30"
               >
-                WhatsApp / Instagram / Facebook Fact Status Card
+                {isEs
+                  ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
+                  : 'WhatsApp / Instagram / Facebook Fact Status Card'}
               </div>
             </div>
           </div>
@@ -313,14 +335,29 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
       <ShareFoodModal
         isOpen={isStatusCardOpen}
         onClose={() => setIsStatusCardOpen(false)}
-        title={foodName ? `${foodName} — Did You Know?` : 'Did You Know?'}
+        title={
+          foodName
+            ? `${foodName} — ${isEs ? '¿Sabías Que?' : 'Did You Know?'}`
+            : isEs
+            ? '¿Sabías Que?'
+            : 'Did You Know?'
+        }
         description={didYouKnowFact}
         imageSrc={didYouKnowImage}
-        category={category || 'Food Fact'}
-        tags={[category || 'Food Fact', 'Nutrition Trivia', 'Natural Health']}
+        category={category || (isEs ? 'Dato Curioso' : 'Food Fact')}
+        tags={
+          isEs
+            ? [category || 'Dato Curioso', 'Nutrición Real', 'Salud Natural']
+            : [category || 'Food Fact', 'Nutrition Trivia', 'Natural Health']
+        }
         useStatusCard
-        modalTitle="WhatsApp / Instagram / Facebook Fact Status Card"
-        cardLabel="DID YOU KNOW?"
+        modalTitle={
+          isEs
+            ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
+            : 'WhatsApp / Instagram / Facebook Fact Status Card'
+        }
+        cardLabel={isEs ? '¿SABÍAS QUE?' : 'DID YOU KNOW?'}
+        downloadLabel={isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}
       />
     </div>
   );

@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbCurrent": "Contáctanos",
+    "title": "Contáctanos",
+    "subtitle": "Nos encantará escucharte. Si tienes preguntas, sugerencias o propuestas de colaboración, nuestro equipo está listo para ayudarte.",
+    "badges": [
+      {
+        "id": "help",
+        "label": "Estamos aquí para ayudar",
+        "icon": "Headphones"
+      },
+      {
+        "id": "response",
+        "label": "Respuestas rápidas",
+        "icon": "Clock"
+      },
+      {
+        "id": "health",
+        "label": "Tu bienestar es prioridad",
+        "icon": "Heart"
+      }
+    ],
+    "graphic": "/images/banners/contact-us.webp"
+  },
+  "form": {
+    "title": "Envíanos un Mensaje",
+    "subtitle": "Completa el formulario y te responderemos lo antes posible.",
+    "fullNamePlaceholder": "Nombre Completo *",
+    "emailPlaceholder": "Correo Electrónico *",
+    "subjectPlaceholder": "Selecciona un asunto",
+    "subjects": [
+      "Consulta General",
+      "Sugerencia de Contenido",
+      "Comentarios y Soporte",
+      "Alianzas y Colaboración",
+      "Publicidad",
+      "Envío de Receta",
+      "Envío de Artículo"
+    ],
+    "messagePlaceholder": "Escribe tu mensaje aquí...",
+    "agreeText": "Acepto la Política de Privacidad y los Términos y Condiciones.",
+    "buttonText": "Enviar Mensaje"
+  },
+  "info": {
+    "title": "Información de Contacto",
+    "subtitle": "Comunícate con nosotros a través de cualquiera de estos medios.",
+    "email": {
+      "title": "Escríbenos por Correo",
+      "address": "ajnjworks@gmail.com",
+      "subtext": "Respondemos habitualmente en menos de 24 horas."
+    },
+    "call": {
+      "title": "Llámanos",
+      "number": "+91 98765 43210",
+      "subtext": "Lun – Vie, 9:00 AM – 6:00 PM (IST)"
+    },
+    "address": {
+      "title": "Nuestra Ubicación",
+      "location": "Healthy Awareness, 3rd Floor, Green View Building, Anna Nagar, Chennai – 600040, India"
+    },
+    "socialsTitle": "Síguenos"
+  },
+  "helpSection": {
+    "title": "Estamos Aquí para Ayudar",
+    "subtitle": "¿Tienes dudas sobre nuestras fichas de alimentos, recetas o hábitos diarios? Escríbenos y nuestro equipo estará encantado de orientarte.",
+    "checkpoints": [
+      "Consultas generales",
+      "Sugerencias de contenido",
+      "Comentarios y soporte",
+      "Oportunidades de colaboración"
+    ]
+  },
+  "otherWays": {
+    "title": "Otras Formas de Conectar",
+    "cards": [
+      {
+        "id": "help-center",
+        "title": "Centro de Ayuda",
+        "subtitle": "Encuentra respuestas rápidas a las dudas más frecuentes.",
+        "linkText": "Ir al Centro de Ayuda",
+        "icon": "HelpCircle"
+      },
+      {
+        "id": "feedback",
+        "title": "Comentarios",
+        "subtitle": "Tu opinión nos ayuda a mejorar cada guía del sitio.",
+        "linkText": "Enviar Comentario",
+        "icon": "MessageSquare"
+      },
+      {
+        "id": "suggestions",
+        "title": "Sugerir un Tema",
+        "subtitle": "¿Hay algún alimento o guía que te gustaría ver? Cuéntanos.",
+        "linkText": "Proponer un Tema",
+        "icon": "Lightbulb"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "Preguntas Frecuentes",
+    "items": [
+      {
+        "question": "¿Cuánto tardan en responder?",
+        "answer": "Nuestro equipo responde normalmente en menos de 24 horas hábiles."
+      },
+      {
+        "question": "¿Puedo aportar un artículo o receta?",
+        "answer": "¡Claro! Colaboramos con nutricionistas, cocineros y redactores. Elige 'Envío de Receta' o 'Sugerencia de Contenido' en el formulario."
+      },
+      {
+        "question": "¿Ofrecen planes dietéticos personalizados?",
+        "answer": "Compartimos información nutricional respaldada por evidencia y comparaciones prácticas. Para dietas clínicas personalizadas, consulta siempre a un nutricionista certificado."
+      },
+      {
+        "question": "¿Cómo reporto un dato incorrecto?",
+        "answer": "Si detectas algún error en un perfil nutricional o guía, escríbenos a hello@healthyawareness.com o usa el formulario superior."
+      },
+      {
+        "question": "¿Puedo colaborar con Healthy Awareness?",
+        "answer": "Sí. Trabajamos con proyectos de salud, divulgación nutricional e investigadores mediante nuestra opción de alianzas."
+      }
+    ],
+    "viewAllText": "Ver todas las preguntas"
+  }
+}

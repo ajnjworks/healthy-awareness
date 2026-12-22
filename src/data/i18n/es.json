@@ -1,0 +1,250 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "foods": "Alimentos",
+    "discover": "Descubrir",
+    "articles": "Artículos",
+    "healthyTips": "Consejos",
+    "recipes": "Recetas Saludables",
+    "compare": "Comparar",
+    "seasonalFoods": "Alimentos de Temporada",
+    "compareFoods": "Comparar Alimentos",
+    "privacyPolicy": "Política de Privacidad",
+    "termsAndConditions": "Términos y Condiciones",
+    "faqs": "Preguntas Frecuentes",
+    "aboutUs": "Sobre Nosotros",
+    "contactUs": "Contáctanos",
+    "loginSignUp": "Iniciar Sesión",
+    "language": "Idioma",
+    "searchPlaceholder": "Buscar frutas, verduras, granos, etc...",
+    "explorePrefix": "Explora más de",
+    "exploreSuffix": "alimentos cotidianos basados en referencias nutricionales confiables",
+    "seasonalProduce": "Productos de Temporada",
+    "subtitles": {
+      "articles": "Guías basadas en evidencia y resúmenes nutricionales",
+      "healthyTips": "Hábitos diarios para una mejor digestión e inmunidad",
+      "recipes": "Platos nutritivos con ingredientes naturales",
+      "seasonalFoods": "Frutas y verduras según cada estación",
+      "faqs": "Respuestas claras sobre nutrición y salud",
+      "aboutUs": "Nuestra misión, fuentes editoriales y propósito",
+      "contactUs": "Escríbenos con tus dudas o sugerencias"
+    }
+  },
+  "categoriesList": {
+    "fruits": "Frutas",
+    "vegetables": "Verduras y Hojas",
+    "nutsSeeds": "Frutos Secos y Semillas",
+    "dairy": "Lácteos",
+    "spices": "Especias y Hierbas"
+  },
+  "breadcrumb": {
+    "home": "Inicio",
+    "healthyFoods": "Alimentos Saludables"
+  },
+  "bestTime": {
+    "title": "Mejor Momento para Comer",
+    "morning": "Mañana",
+    "afternoon": "Mediodía / Almuerzo",
+    "evening": "Tarde / Cena",
+    "night": "Noche / Antes de dormir",
+    "avoid": "Cuándo Evitar"
+  },
+  "healthScore": {
+    "title": "Puntuación de Salud",
+    "overall": "Puntuación General",
+    "excellent": "Excelente",
+    "breakdown": {
+      "heart": "Corazón",
+      "brain": "Cerebro",
+      "energy": "Energía",
+      "immunity": "Inmunidad",
+      "skin": "Piel"
+    }
+  },
+  "nutrition": {
+    "title": "Panel Nutricional",
+    "perServing": "Por Porción de 28g",
+    "quickFacts": "Datos Nutricionales Rápidos"
+  },
+  "comparison": {
+    "title": "Comparar Alimentos",
+    "vs": "VS",
+    "serving": "Tamaño de Porción",
+    "calories": "Calorías",
+    "protein": "Proteína",
+    "fiber": "Fibra",
+    "omega3": "Omega-3",
+    "bestFor": "Ideal Para"
+  },
+  "recipes": {
+    "title": "Formas Deliciosas de Disfrutar",
+    "subtitle": "Recetas rápidas, nutritivas y fáciles para tu dieta diaria",
+    "exploreAll": "Explorar Todas las Recetas"
+  },
+  "quickFacts": {
+    "title": "¿Sabías Que?"
+  },
+  "listing": {
+    "filterTitle": "Filtrar Alimentos",
+    "showingPrefix": "Mostrando",
+    "of": "de",
+    "items": "alimentos",
+    "sortBy": "Ordenar por:",
+    "loadMore": "Cargar Más",
+    "tip": "Consejo: Consume una variedad de alimentos naturales cada día para nutrir tu organismo."
+  },
+  "footer": {
+    "brandDescription": "Impulsando tu bienestar diario con datos nutricionales respaldados por la ciencia, comparaciones claras y guías prácticas para una vida más saludable.",
+    "explore": "Descubrir",
+    "categories": "Categorías",
+    "stayUpdated": "Mantente al Día",
+    "newsletterSubtitle": "Recibe consejos semanales de nutrición y novedades sobre alimentos saludables.",
+    "emailPlaceholder": "Ingresa tu correo...",
+    "subscribe": "Suscribirse",
+    "copyright": "Healthy Awareness. Todos los derechos reservados.",
+    "disclaimer": "Aviso Legal",
+    "sitemap": "Mapa del Sitio"
+  },
+  "search": {
+    "placeholder": "Busca cualquier alimento...",
+    "popularPrefix": "Populares:",
+    "search": "Buscar"
+  },
+  "trending": {
+    "title": "Tendencias de Hoy",
+    "viewAll": "Ver todo",
+    "dailyPick": "Selección Saludable del Día",
+    "learnMore": "Ver Detalles"
+  },
+  "homeHero": {
+    "popularCats": "Categorías Populares",
+    "slides": [
+      {
+        "categoryLabel": "Alimentos Saludables • 18 Categorías",
+        "titlePart1": "Nutrición Real",
+        "titlePart2": "Para Cada ",
+        "titleHighlight": "Mesa",
+        "subtitle": "Descubre calorías, vitaminas, puntuaciones de salud y beneficios comprobados de más de 450 alimentos naturales."
+      },
+      {
+        "categoryLabel": "Comparar Alimentos Lado a Lado",
+        "titlePart1": "Elige Mejor",
+        "titlePart2": "Cada ",
+        "titleHighlight": "Día",
+        "subtitle": "Compara proteínas, fibra, minerales y beneficios entre dos alimentos al instante para tomar decisiones más sanas."
+      },
+      {
+        "categoryLabel": "Consejos y Recetas Diarias",
+        "titlePart1": "Hábitos Simples",
+        "titlePart2": "Bienestar ",
+        "titleHighlight": "Duradero",
+        "subtitle": "Explora consejos prácticos de salud, alimentos de temporada y guías nutricionales pensadas para toda la familia."
+      }
+    ]
+  },
+  "homeAbout": {
+    "title": "Por Qué Creamos Healthy Awareness",
+    "description1": "La información nutricional suele estar dispersa, confusa o llena de exageraciones. Healthy Awareness reúne datos claros, verificados y fáciles de entender sobre alimentos naturales.",
+    "description2": "Ya sea que busques fortalecer defensas, cuidar el corazón, equilibrar el azúcar en sangre o planificar comidas familiares, te ofrecemos cifras reales y consejos prácticos sin complicaciones.",
+    "badges": ["Datos Verificados", "18 Categorías", "Comparación Clara", "Guías Familiares"],
+    "ctaBrowse": "Explorar 18 Categorías de Alimentos",
+    "visionTag": "Nuestra Visión",
+    "visionTitle": "Un mundo donde cada persona disfrute una vida larga, saludable y plena.",
+    "visionDesc": "Creemos que la buena salud es un derecho de todos. A través de educación nutricional clara y accesible, ayudamos a tomar mejores decisiones cada día.",
+    "visionCta": "Conoce Más Sobre Nosotros",
+    "features": [
+      {
+        "id": "science",
+        "title": "Nutrición Clara y Real",
+        "description": "Calorías, macronutrientes, vitaminas y minerales explicados de forma sencilla para cualquier persona."
+      },
+      {
+        "id": "wellness",
+        "title": "Bienestar para Toda la Familia",
+        "description": "Guías equilibradas y seguras pensadas para niños, adultos y personas mayores."
+      },
+      {
+        "id": "community",
+        "title": "Conocimiento Listo para Compartir",
+        "description": "Tarjetas visuales de alimentos, datos curiosos y comparaciones para difundir hábitos saludables."
+      }
+    ]
+  },
+  "homeStatusCards": {
+    "waPill": "Estado de WhatsApp",
+    "igPill": "Historias de Instagram",
+    "fbPill": "Historias de Facebook",
+    "pngPill": "PNG 9:16 • etc.",
+    "heading": "Comparte Conocimiento Saludable en WhatsApp, Instagram, Facebook y Más",
+    "subtitle": "Cada guía de alimentos, consejo saludable y comparación incluye 4 tarjetas móviles en formato 9:16 listas para descargar en PNG o compartir en WhatsApp, Instagram, Facebook, etc.",
+    "ctaFoods": "Explorar Tarjetas de Alimentos",
+    "ctaCompare": "Comparar Alimentos",
+    "cards": [
+      {
+        "id": "food-status-card",
+        "badge": "RESUMEN DE ALIMENTO",
+        "title": "Tarjeta de Alimento",
+        "description": "Guarda una tarjeta 9:16 con la foto del alimento, su calificación de salud, nutrientes clave y enlace directo.",
+        "highlights": ["Foto y Calificación", "Nutrientes Clave"],
+        "ctaLabel": "Probar en Manzana"
+      },
+      {
+        "id": "fact-status-card",
+        "badge": "¿SABÍAS QUE?",
+        "title": "Tarjeta de Dato Curioso",
+        "description": "Descarga datos botánicos y curiosidades nutricionales breves de la sección ¿Sabías Que? para tu estado diario.",
+        "highlights": ["Curiosidad Botánica", "Dato Compartible"],
+        "ctaLabel": "Probar Dato Curioso"
+      },
+      {
+        "id": "compare-status-card",
+        "badge": "DUELO LADO A LADO",
+        "title": "Tarjeta de Comparación",
+        "description": "Convierte cualquier comparación entre dos alimentos en un resumen visual con calorías, proteínas, fibra y veredicto.",
+        "highlights": ["Calorías y Proteína", "Veredicto Rápido"],
+        "ctaLabel": "Comparar Dos Alimentos"
+      },
+      {
+        "id": "tip-status-card",
+        "badge": "CONSEJOS DIARIOS",
+        "title": "Tarjeta de Consejo",
+        "description": "Descarga hábitos diarios de bienestar y el Consejo del Día con fotografía nítida y enlace a la guía completa.",
+        "highlights": ["Consejo del Día", "Hábitos Diarios"],
+        "ctaLabel": "Explorar Consejos"
+      }
+    ]
+  },
+  "spotlight": {
+    "badge": "Alimento Destacado",
+    "viewAllPrefix": "Ver todos en",
+    "itemsLabel": "elementos"
+  },
+  "categoryNames": {
+    "fruits": "Frutas",
+    "vegetables": "Verduras",
+    "greens": "Hojas Verdes",
+    "nuts-seeds": "Frutos Secos",
+    "seeds": "Semillas",
+    "sprouts": "Brotes",
+    "millets": "Mijos",
+    "pulses": "Legumbres",
+    "grains-cereals": "Cereales",
+    "fishes": "Pescados y Mariscos",
+    "meats": "Carnes",
+    "eggs": "Huevos",
+    "dairy": "Lácteos",
+    "cooking-oils": "Aceites",
+    "beverages": "Bebidas",
+    "spices": "Especias y Hierbas",
+    "sweeteners": "Endulzantes",
+    "groceries": "Despensa"
+  },
+  "popularSearchTags": [
+    { "label": "Almendras", "query": "Almonds" },
+    { "label": "Huevo", "query": "Egg" },
+    { "label": "Plátano", "query": "Banana" },
+    { "label": "Avena", "query": "Oats" },
+    { "label": "Pollo", "query": "Chicken" },
+    { "label": "Espinaca", "query": "Spinach" }
+  ]
+}

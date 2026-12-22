@@ -1,0 +1,29 @@
+import type { Metadata } from 'next';
+import RecipesClient from '../../recipes/RecipesClient';
+import esRecipesData from '../../../data/locales/es/recipesData.json';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
+
+export const metadata: Metadata = createPageMetadata({
+  title: 'Recetas Saludables — Platos Naturales, Batidos y Bowls',
+  description:
+    'Explora recetas nutritivas, rápidas y equilibradas filtradas por tipo de comida, preferencias y objetivos de bienestar.',
+  path: '/es/recipes',
+  locale: 'es_ES',
+  keywords: [
+    'recetas saludables',
+    'recetas nutritivas',
+    'comidas sanas',
+    'batidos verdes',
+    'Healthy Awareness',
+  ],
+  noIndex: false,
+  languages: {
+    en: `${SITE_URL}/recipes/`,
+    es: `${SITE_URL}/es/recipes/`,
+    'x-default': `${SITE_URL}/recipes/`,
+  },
+});
+
+export default function SpanishRecipesPage() {
+  return <RecipesClient recipesRaw={esRecipesData} locale="es" />;
+}

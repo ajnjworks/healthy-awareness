@@ -1,0 +1,182 @@
+{
+  "articleCategories": [
+    { "id": "all", "name": "Todos los Artículos", "count": 120 },
+    { "id": "nutrition", "name": "Nutrición", "count": 28, "icon": "Shield" },
+    { "id": "lifestyle", "name": "Estilo de Vida", "count": 24, "icon": "Activity" },
+    { "id": "weight-management", "name": "Control de Peso", "count": 18, "icon": "Scale" },
+    { "id": "heart-health", "name": "Salud Cardíaca", "count": 16, "icon": "Heart" },
+    { "id": "diabetes", "name": "Diabetes", "count": 14, "icon": "Droplet" },
+    { "id": "immunity", "name": "Inmunidad", "count": 12, "icon": "ShieldCheck" },
+    { "id": "superfoods", "name": "Superalimentos", "count": 10, "icon": "Sparkles" },
+    { "id": "digestive-health", "name": "Salud Digestiva", "count": 8, "icon": "Leaf" }
+  ],
+  "articleList": [
+    {
+      "id": "how-to-eat-fruits",
+      "slug": "how-to-eat-fruits",
+      "featured": true,
+      "category": "Nutrición",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-amber-700 dark:text-amber-400",
+      "title": "Cómo Comer Frutas para Aprovechar Mejor sus Nutrientes",
+      "description": "Guía práctica sobre horarios ideales, fibra natural de la fruta entera, combinaciones nutritivas y cómo cuidar tus picos de glucosa.",
+      "readTime": "6 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/eat-fruits.webp"
+    },
+    {
+      "id": "10-superfoods",
+      "slug": "10-superfoods-immunity",
+      "featured": true,
+      "category": "Nutrición",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-emerald-700 dark:text-emerald-400",
+      "title": "10 Superalimentos para Fortalecer tus Defensas de Forma Natural",
+      "description": "Incluye estos alimentos ricos en antioxidantes y micronutrientes esenciales para reforzar tu sistema inmunológico cada día.",
+      "readTime": "6 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/immunity-superfoods.webp"
+    },
+    {
+      "id": "clean-eating-schedule",
+      "slug": "how-to-eat-clean-busy-schedule",
+      "featured": false,
+      "category": "Estilo de Vida",
+      "categorySlug": "lifestyle",
+      "categoryColor": "text-sky-700 dark:text-sky-400",
+      "title": "Cómo Comer Sano con una Agenda Apretada",
+      "description": "Consejos simples de preparación semanal y elecciones rápidas para mantener una alimentación real incluso con poco tiempo.",
+      "readTime": "5 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/clean-eating-schedule.webp"
+    },
+    {
+      "id": "healthy-heart-foods",
+      "slug": "foods-that-support-healthy-heart",
+      "featured": false,
+      "category": "Salud Cardíaca",
+      "categorySlug": "heart-health",
+      "categoryColor": "text-rose-700 dark:text-rose-400",
+      "title": "Alimentos Clave para Cuidar la Salud del Corazón",
+      "description": "Descubre grasas saludables, fibra soluble y alimentos cardioprotectores que ayudan a mantener equilibrado el colesterol.",
+      "readTime": "7 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/heart-healthy-foods.webp"
+    },
+    {
+      "id": "high-fiber-weight-loss",
+      "slug": "high-fiber-foods-weight-loss",
+      "featured": false,
+      "category": "Control de Peso",
+      "categorySlug": "weight-management",
+      "categoryColor": "text-amber-700 dark:text-amber-400",
+      "title": "Alimentos Ricos en Fibra que Favorecen la Saciedad",
+      "description": "Cómo la fibra natural prolonga la plenitud tras comer y facilita mantener un peso saludable sin pasar hambre.",
+      "readTime": "6 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/high-fiber-foods.webp"
+    },
+    {
+      "id": "herbal-teas-immunity",
+      "slug": "herbal-teas-improve-immunity-digestion",
+      "featured": false,
+      "category": "Inmunidad",
+      "categorySlug": "immunity",
+      "categoryColor": "text-teal-700 dark:text-teal-400",
+      "title": "Infusiones Herbales para Mejorar Defensas y Digestión",
+      "description": "Plantas e infusiones tradicionales como jengibre, menta, cúrcuma y manzanilla para calmar el estómago y reforzar defensas.",
+      "readTime": "4 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/herbal-teas.webp"
+    },
+    {
+      "id": "diabetes-management-foods",
+      "slug": "best-foods-diabetes-management",
+      "featured": false,
+      "category": "Diabetes",
+      "categorySlug": "diabetes",
+      "categoryColor": "text-purple-700 dark:text-purple-400",
+      "title": "Mejores Alimentos para Controlar el Azúcar en Sangre",
+      "description": "Opciones de bajo índice glucémico, fibra y proteínas limpias que ayudan a estabilizar la glucosa diaria.",
+      "readTime": "8 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/diabetes-management-foods.webp"
+    },
+    {
+      "id": "sleep-health-weight",
+      "slug": "how-sleep-affects-health-weight",
+      "featured": false,
+      "category": "Estilo de Vida",
+      "categorySlug": "lifestyle",
+      "categoryColor": "text-sky-700 dark:text-sky-400",
+      "title": "Cómo Influye el Buen Descanso en tu Peso y Energía",
+      "description": "La relación directa entre las horas de sueño profundo, las hormonas del apetito y tu metabolismo diario.",
+      "readTime": "6 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/sleep-nutrition.webp"
+    },
+    {
+      "id": "calcium-rich-foods",
+      "slug": "top-calcium-rich-foods-strong-bones",
+      "featured": false,
+      "category": "Nutrición",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-emerald-700 dark:text-emerald-400",
+      "title": "Alimentos Ricos en Calcio para Huesos y Dientes Fuertes",
+      "description": "Fuentes lácteas y vegetales ricas en calcio y vitamina D para proteger tu densidad ósea en cada etapa.",
+      "readTime": "5 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/calcium-rich-foods.webp"
+    },
+    {
+      "id": "antioxidant-foods-aging",
+      "slug": "antioxidant-rich-foods-fight-aging",
+      "featured": false,
+      "category": "Superalimentos",
+      "categorySlug": "superfoods",
+      "categoryColor": "text-indigo-700 dark:text-indigo-400",
+      "title": "Alimentos Antioxidantes que Protegen tus Células",
+      "description": "Polifenoles, frutos rojos, hojas verdes y especias naturales frente al estrés oxidativo diario.",
+      "readTime": "7 min",
+      "date": "16 dic 2026",
+      "image": "/images/articles/antioxidant-foods.webp"
+    }
+  ],
+  "popularSidebar": [
+    {
+      "number": 1,
+      "id": "10-superfoods",
+      "title": "10 Superalimentos para Fortalecer Defensas",
+      "readTime": "6 min",
+      "image": "/images/articles/immunity-superfoods.webp"
+    },
+    {
+      "number": 2,
+      "id": "clean-eating-schedule",
+      "title": "Cómo Comer Sano con Agenda Apretada",
+      "readTime": "5 min",
+      "image": "/images/articles/clean-eating-schedule.webp"
+    },
+    {
+      "number": 3,
+      "id": "12-nuts-seeds",
+      "title": "12 Frutos Secos y Semillas para Comer Cada Día",
+      "readTime": "7 min",
+      "image": "/images/articles/nuts-and-seeds.webp"
+    },
+    {
+      "number": 4,
+      "id": "morning-drinks",
+      "title": "Mejores Bebidas Matinales para Empezar Bien el Día",
+      "readTime": "4 min",
+      "image": "/images/articles/morning-drinks.webp"
+    },
+    {
+      "number": 5,
+      "id": "omega-3-benefits",
+      "title": "Alimentos Ricos en Omega-3 y sus Beneficios",
+      "readTime": "6 min",
+      "image": "/images/articles/heart-healthy-foods.webp"
+    }
+  ]
+}

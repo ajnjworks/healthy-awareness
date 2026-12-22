@@ -5,6 +5,9 @@ import Link from 'next/link';
 import { Clock, ArrowUpRight, ChefHat } from 'lucide-react';
 
 import recipesRaw from '../../data/recipesData.json';
+import esRecipesRaw from '../../data/locales/es/recipesData.json';
+import { localizePath, type SupportedLocale } from '../../i18n/config';
+import { getDictionary } from '../../i18n/getDictionary';
 
 interface RawRecipe {
   id: string;
@@ -37,15 +40,22 @@ interface NormalizedRecipe {
 interface RecipeSuggestionsSectionProps {
   foodName?: string;
   recipes?: RawRecipe[];
+  locale?: SupportedLocale;
 }
 
 export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> = ({
   foodName,
   recipes: customRecipes,
+  locale = 'en',
 }) => {
-  const displayName = foodName || 'Healthy Foods';
+  const dict = getDictionary(locale);
+  const isEs = locale === 'es';
+  const displayName = foodName || (isEs ? 'Alimentos Saludables' : 'Healthy Foods');
 
-  const rawList: RawRecipe[] = (customRecipes && customRecipes.length > 0) ? customRecipes : (recipesRaw as RawRecipe[]);
+  const rawList: RawRecipe[] =
+    customRecipes && customRecipes.length > 0
+      ? customRecipes
+      : ((isEs ? esRecipesRaw : recipesRaw) as RawRecipe[]);
 
   // Normalize fields across both dataset structures
   const normalizedRecipes: NormalizedRecipe[] = rawList.slice(0, 3).map((r, idx) => ({
@@ -77,18 +87,18 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
           </div>
           <div>
             <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-              Delicious Ways to Enjoy {displayName}
+              {dict.recipes.title} {displayName}
             </h3>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-              Quick, nutritious, and easy recipes for your daily diet
+              {dict.recipes.subtitle}
             </p>
           </div>
         </div>
         <Link
-          href="/recipes"
+          href={localizePath('/recipes', locale)}
           className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
         >
-          Explore All Recipes <ArrowUpRight className="w-3.5 h-3.5" />
+          {dict.recipes.exploreAll} <ArrowUpRight className="w-3.5 h-3.5" />
         </Link>
       </div>
 

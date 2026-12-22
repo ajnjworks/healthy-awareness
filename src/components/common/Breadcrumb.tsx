@@ -12,15 +12,21 @@ export interface BreadcrumbItem {
 
 interface BreadcrumbProps {
   items: BreadcrumbItem[];
+  homeLabel?: string;
+  homeHref?: string;
 }
 
-export const Breadcrumb: React.FC<BreadcrumbProps> = ({ items }) => {
+export const Breadcrumb: React.FC<BreadcrumbProps> = ({
+  items,
+  homeLabel = 'Home',
+  homeHref = '/',
+}) => {
   return (
     <nav aria-label="Breadcrumb" className="min-w-0 max-w-full">
       <ol className="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300 min-w-0 max-w-full list-none p-0 m-0">
         <li>
-          <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
-            Home
+          <Link href={homeHref} className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+            {homeLabel}
           </Link>
         </li>
         {items.map((item, index) => {

@@ -6,7 +6,8 @@ import { ProgressRing } from '../ui/ProgressRing';
 import { NutritionRing, QuickNutrient } from '../../types/food';
 import { NutritionFactsModal } from '../modals/NutritionFactsModal';
 
-import i18n from '../../data/i18n/en.json';
+import type { SupportedLocale } from '../../i18n/config';
+import { getDictionary } from '../../i18n/getDictionary';
 
 interface NutritionDashboardProps {
   nutritionRings: NutritionRing[];
@@ -15,6 +16,7 @@ interface NutritionDashboardProps {
   category?: string;
   servingSize?: string;
   calories?: string | number;
+  locale?: SupportedLocale;
 }
 
 const NUTRITION_RING_COLOR = '#16a34a';
@@ -26,7 +28,10 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
   category,
   servingSize,
   calories,
+  locale = 'en',
 }) => {
+  const dict = getDictionary(locale);
+  const isEs = locale === 'es';
   const [showNutritionModal, setShowNutritionModal] = useState(false);
 
   return (
@@ -35,14 +40,14 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
         {/* Header & View Full Link */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-            {i18n.nutrition.title} <span className="text-xs font-normal text-slate-500">({i18n.nutrition.perServing})</span>
+            {dict.nutrition.title} <span className="text-xs font-normal text-slate-500">({dict.nutrition.perServing})</span>
           </h2>
           <button
             onClick={() => setShowNutritionModal(true)}
-            aria-label="View Full Detailed Nutritional Table"
+            aria-label={isEs ? 'Ver tabla nutricional detallada completa' : 'View Full Detailed Nutritional Table'}
             className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
           >
-            View Full Nutrition <ChevronRight className="w-3.5 h-3.5" />
+            {isEs ? 'Ver Nutrición Completa' : 'View Full Nutrition'} <ChevronRight className="w-3.5 h-3.5" />
           </button>
         </div>
 

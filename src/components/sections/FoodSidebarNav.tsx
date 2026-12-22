@@ -12,24 +12,29 @@ import {
   HelpCircle,
 } from 'lucide-react';
 
+import type { SupportedLocale } from '@/i18n/config';
+
 interface FoodSidebarNavProps {
   activeSection: string;
   onSectionClick: (id: string) => void;
+  locale?: SupportedLocale;
 }
 
 export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
   activeSection,
   onSectionClick,
+  locale = 'en',
 }) => {
+  const isEs = locale === 'es';
   const navItems = [
-    { id: 'overview', label: 'Overview', icon: <Home className="w-4 h-4" /> },
-    { id: 'nutrition', label: 'Nutrition', icon: <PieChart className="w-4 h-4" /> },
-    { id: 'benefits', label: 'Benefits', icon: <Shield className="w-4 h-4" /> },
-    { id: 'best-time', label: 'Best Time', icon: <Clock className="w-4 h-4" /> },
-    { id: 'how-to-eat', label: 'How to Eat', icon: <Utensils className="w-4 h-4" /> },
-    { id: 'recipes', label: 'Recipes', icon: <BookOpen className="w-4 h-4" /> },
-    { id: 'compare', label: 'Compare', icon: <GitCompare className="w-4 h-4" /> },
-    { id: 'faqs', label: 'FAQs', icon: <HelpCircle className="w-4 h-4" /> },
+    { id: 'overview', label: isEs ? 'Resumen' : 'Overview', icon: <Home className="w-4 h-4" /> },
+    { id: 'nutrition', label: isEs ? 'Nutrición' : 'Nutrition', icon: <PieChart className="w-4 h-4" /> },
+    { id: 'benefits', label: isEs ? 'Beneficios' : 'Benefits', icon: <Shield className="w-4 h-4" /> },
+    { id: 'best-time', label: isEs ? 'Mejor Hora' : 'Best Time', icon: <Clock className="w-4 h-4" /> },
+    { id: 'how-to-eat', label: isEs ? 'Cómo Comerlo' : 'How to Eat', icon: <Utensils className="w-4 h-4" /> },
+    { id: 'recipes', label: isEs ? 'Recetas' : 'Recipes', icon: <BookOpen className="w-4 h-4" /> },
+    { id: 'compare', label: isEs ? 'Comparar' : 'Compare', icon: <GitCompare className="w-4 h-4" /> },
+    { id: 'faqs', label: isEs ? 'Preguntas' : 'FAQs', icon: <HelpCircle className="w-4 h-4" /> },
   ];
 
   return (
@@ -60,12 +65,14 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
       {/* Promotional Sidebar Card Widget */}
       <div className="bg-gradient-to-br from-emerald-50 to-green-100 dark:from-emerald-950/40 dark:to-slate-900 rounded-3xl p-5 border border-emerald-200 dark:border-emerald-800/60 shadow-xs relative overflow-hidden space-y-3">
         <h4 className="text-sm sm:text-base font-extrabold text-emerald-950 dark:text-emerald-200 leading-tight">
-          Eat healthy today for a better tomorrow
+          {isEs
+            ? 'Come sano hoy para un mejor mañana'
+            : 'Eat healthy today for a better tomorrow'}
         </h4>
         <div className="relative w-full aspect-16/9 rounded-2xl overflow-hidden shadow-xs border border-emerald-200 dark:border-emerald-800">
           <img
             src="/images/tips/tip-2-rainbow-plants.webp"
-            alt="Healthy fresh veggies bowl"
+            alt={isEs ? 'Tazón de verduras frescas saludables' : 'Healthy fresh veggies bowl'}
             className="w-full h-full object-cover"
           />
         </div>

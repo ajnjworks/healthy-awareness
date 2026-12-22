@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Frequently Asked Questions (FAQs)',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/faqs',
   keywords: ['nutrition faqs', 'health score explained'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/faqs/`,
+    es: `${SITE_URL}/es/faqs/`,
+    'x-default': `${SITE_URL}/faqs/`,
+  },
 });
 
 export default function RouteLayout({

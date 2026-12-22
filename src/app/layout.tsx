@@ -43,6 +43,11 @@ export const metadata: Metadata = {
   publisher: SITE_NAME,
   alternates: {
     canonical: SITE_URL,
+    languages: {
+      en: SITE_URL,
+      es: `${SITE_URL}/es/`,
+      'x-default': SITE_URL,
+    },
   },
   robots: {
     index: true,

@@ -6,6 +6,8 @@ import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { FoodSearchBar } from './FoodSearchBar';
 
 import heroSlidesRaw from '../../data/heroData.json';
+import type { SupportedLocale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/getDictionary';
 
 interface HeroSlide {
   id: string;
@@ -22,14 +24,27 @@ interface HeroSlide {
 interface HeroSectionProps {
   onSearch: (query: string) => void;
   activeQuery: string;
+  locale?: SupportedLocale;
 }
 
 const AUTO_ADVANCE_MS = 5000;
 
-export const HeroSection: React.FC<HeroSectionProps> = ({ onSearch, activeQuery }) => {
+export const HeroSection: React.FC<HeroSectionProps> = ({
+  onSearch,
+  activeQuery,
+  locale = 'en',
+}) => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const heroSlides = heroSlidesRaw as HeroSlide[];
+  const baseSlides = heroSlidesRaw as HeroSlide[];
+  const dict = getDictionary(locale) as any;
+  const localizedSlides = locale !== 'en' && Array.isArray(dict?.homeHero?.slides)
+    ? baseSlides.map((s, idx) => ({
+        ...s,
+        ...(dict.homeHero.slides[idx] || {}),
+      }))
+    : baseSlides;
+  const heroSlides = localizedSlides;
 
   useEffect(() => {
     if (heroSlides.length <= 1 || isPaused || activeQuery.trim().length > 0) {
@@ -170,7 +185,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onSearch, activeQuery 
             </div>
 
             {/* Interactive Search Component */}
-            <FoodSearchBar onSearch={onSearch} activeQuery={activeQuery} />
+            <FoodSearchBar onSearch={onSearch} activeQuery={activeQuery} locale={locale} />
 
             {/* Carousel Controls & Dots */}
             <div className="flex items-center gap-3 pt-1">

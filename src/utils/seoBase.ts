@@ -63,6 +63,8 @@ export interface PageSeoInput {
   image?: string;
   type?: 'website' | 'article';
   noIndex?: boolean;
+  locale?: string;
+  languages?: Record<string, string>;
 }
 
 export function createPageMetadata({
@@ -73,6 +75,8 @@ export function createPageMetadata({
   image = DEFAULT_OG_IMAGE,
   type = 'website',
   noIndex = false,
+  locale = 'en_US',
+  languages,
 }: PageSeoInput): Metadata {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
   const canonicalUrl =
@@ -87,6 +91,7 @@ export function createPageMetadata({
     keywords,
     alternates: {
       canonical: canonicalUrl,
+      ...(languages ? { languages } : {}),
     },
     robots: noIndex
       ? { index: false, follow: true }
@@ -106,7 +111,7 @@ export function createPageMetadata({
       description,
       url: canonicalUrl,
       siteName: SITE_NAME,
-      locale: 'en_US',
+      locale,
       type,
       images: [
         {

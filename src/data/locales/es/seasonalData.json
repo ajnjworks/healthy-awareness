@@ -1,0 +1,240 @@
+{
+  "hero": {
+    "title": "Alimentos de Temporada",
+    "subtitle": "Come en sintonía con cada estación y cuida tu salud todo el año.",
+    "description": "Los alimentos de temporada son más frescos, conservan mejor sus nutrientes y acompañan el ritmo natural de tu cuerpo. Descubre qué conviene elegir en cada época.",
+    "badges": [
+      {
+        "id": "nutrients",
+        "label": "Más Nutrientes",
+        "desc": "Mayor densidad de vitaminas y minerales",
+        "icon": "Sprout"
+      },
+      {
+        "id": "immunity",
+        "label": "Mejores Defensas",
+        "desc": "Fortalece el sistema inmune",
+        "icon": "ShieldCheck"
+      },
+      {
+        "id": "budget",
+        "label": "Mejor Precio",
+        "desc": "Más frescos, locales y económicos",
+        "icon": "ShoppingBag"
+      },
+      {
+        "id": "planet",
+        "label": "Cuida el Planeta",
+        "desc": "Reduce la huella ambiental",
+        "icon": "Globe"
+      }
+    ]
+  },
+  "seasons": [
+    {
+      "id": "summer",
+      "name": "Verano",
+      "months": "Mar – Jun",
+      "icon": "Sun",
+      "title": "Qué Comer en Verano",
+      "description": "Los alimentos de verano ayudan a mantener tu cuerpo fresco, hidratado y con energía ligera.",
+      "tagline": "Alimentos frescos e hidratantes",
+      "foods": [
+        {
+          "id": "watermelon",
+          "name": "Sandía",
+          "subtitle": "Altamente hidratante y rica en licopeno; ideal para días de calor.",
+          "tag": "Hidratante",
+          "image": "/fruits/images/watermelon.webp"
+        },
+        {
+          "id": "cucumber",
+          "name": "Pepino",
+          "subtitle": "Rico en agua natural; facilita la digestión y refresca el organismo.",
+          "tag": "Refrescante",
+          "image": "/vegetables/images/cucumber.webp"
+        },
+        {
+          "id": "mango",
+          "name": "Mango",
+          "subtitle": "Fuente natural de vitaminas A y C que protege defensas y piel.",
+          "tag": "Rico en Vitaminas",
+          "image": "/fruits/images/mango.webp"
+        },
+        {
+          "id": "buttermilk",
+          "name": "Suero de Leche",
+          "subtitle": "Bebida fermentada ligera que hidrata y cuida la flora intestinal.",
+          "tag": "Probiótico",
+          "image": "/dairy/images/buttermilk.webp"
+        },
+        {
+          "id": "coconut-water",
+          "name": "Agua de Coco",
+          "subtitle": "Bebida rica en electrolitos naturales para rehidratarse al instante.",
+          "tag": "Electrolitos",
+          "image": "/beverages/images/coconut-water.webp"
+        },
+        {
+          "id": "mint-leaves",
+          "name": "Hojas de Menta",
+          "subtitle": "Ayudan a refrescar, aliviar la digestión pesada y aromatizar comidas.",
+          "tag": "Digestivo",
+          "image": "/vegetables/images/mint-leaves.webp"
+        },
+        {
+          "id": "muskmelon",
+          "name": "Melón",
+          "subtitle": "Aporta agua, fibra y dulzor suave con pocas calorías.",
+          "tag": "Hidratante",
+          "image": "/fruits/images/musk-melon.webp"
+        },
+        {
+          "id": "lemon",
+          "name": "Limón",
+          "subtitle": "Fuente concentrada de vitamina C que estimula la digestión y absorción de hierro.",
+          "tag": "Vitamina C",
+          "image": "/fruits/images/lemon.webp"
+        }
+      ]
+    },
+    {
+      "id": "monsoon",
+      "name": "Lluvias / Otoño",
+      "months": "Jul – Oct",
+      "icon": "CloudRain",
+      "title": "Qué Comer en Época de Lluvias",
+      "description": "Ingredientes reconfortantes que refuerzan las defensas, protegen el estómago y mantienen el calor interno.",
+      "tagline": "Refuerzo inmunitario y digestivo",
+      "foods": [
+        {
+          "id": "sweet-corn",
+          "name": "Maíz Dulce",
+          "subtitle": "Rico en luteína y fibra para energía sostenida y buena digestión.",
+          "tag": "Rico en Fibra",
+          "image": "/vegetables/images/corn-sweet.webp"
+        },
+        {
+          "id": "ginger",
+          "name": "Jengibre",
+          "subtitle": "Raíz antiinflamatoria natural ideal contra resfriados estacionales.",
+          "tag": "Defensas",
+          "image": "/vegetables/images/ginger.webp"
+        },
+        {
+          "id": "garlic",
+          "name": "Ajo",
+          "subtitle": "Alimento antimicrobiano clásico que respalda defensas y corazón.",
+          "tag": "Antimicrobiano",
+          "image": "/vegetables/images/garlic.webp"
+        },
+        {
+          "id": "turmeric",
+          "name": "Cúrcuma",
+          "subtitle": "Especia dorada rica en curcumina con fuerte efecto antiinflamatorio.",
+          "tag": "Antiinflamatorio",
+          "image": "/spices/images/turmeric.webp"
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Invierno",
+      "months": "Nov – Feb",
+      "icon": "Snowflake",
+      "title": "Qué Comer en Invierno",
+      "description": "Alimentos nutritivos que aportan energía duradera, fortalecen el sistema inmune y nutren en profundidad.",
+      "tagline": "Alimentos cálidos y nutritivos",
+      "foods": [
+        {
+          "id": "amla",
+          "name": "Amla (Grosella India)",
+          "subtitle": "Fruto con altísima vitamina C natural para defensas y piel radiante.",
+          "tag": "Alta Vitamina C",
+          "image": "/fruits/images/amla.webp"
+        },
+        {
+          "id": "spinach",
+          "name": "Espinaca",
+          "subtitle": "Hoja verde rica en hierro, folatos y antioxidantes esenciales.",
+          "tag": "Rica en Hierro",
+          "image": "/vegetables/images/spinach.webp"
+        },
+        {
+          "id": "pomegranate",
+          "name": "Granada",
+          "subtitle": "Granos ricos en polifenoles que cuidan circulación y salud cardíaca.",
+          "tag": "Antioxidante",
+          "image": "/fruits/images/pomegranate.webp"
+        },
+        {
+          "id": "sweet-potato",
+          "name": "Batata / Boniato",
+          "subtitle": "Fuente de betacarotenos y energía compleja reconfortante.",
+          "tag": "Energía Estable",
+          "image": "/vegetables/images/sweet-potato.webp"
+        }
+      ]
+    }
+  ],
+  "whyEatSeasonal": [
+    {
+      "id": "fresh",
+      "title": "Fresco y Natural",
+      "desc": "Cosechado en su punto óptimo de maduración.",
+      "icon": "Leaf"
+    },
+    {
+      "id": "benefits",
+      "title": "Máximos Beneficios",
+      "desc": "Mayor valor nutricional y mejor sabor real.",
+      "icon": "BarChart3"
+    },
+    {
+      "id": "farmers",
+      "title": "Apoya lo Local",
+      "desc": "Impulsa a productores locales y cultivos cercanos.",
+      "icon": "Store"
+    },
+    {
+      "id": "health",
+      "title": "Mejor para tu Salud",
+      "desc": "Responde a lo que tu cuerpo necesita en cada clima.",
+      "icon": "HeartPulse"
+    }
+  ],
+  "topBenefits": [
+    "Mejora la digestión diaria",
+    "Refuerza el sistema inmunitario",
+    "Aporta vitaminas en su pico natural",
+    "Ayuda a mantener un peso saludable",
+    "Favorece el bienestar integral"
+  ],
+  "popularFoods": [
+    {
+      "name": "Amla",
+      "season": "Invierno",
+      "image": "/fruits/images/amla.webp"
+    },
+    {
+      "name": "Maíz Dulce",
+      "season": "Lluvias / Otoño",
+      "image": "/vegetables/images/corn-sweet.webp"
+    },
+    {
+      "name": "Granada",
+      "season": "Invierno",
+      "image": "/fruits/images/pomegranate.webp"
+    },
+    {
+      "name": "Espinaca",
+      "season": "Invierno",
+      "image": "/vegetables/images/spinach.webp"
+    },
+    {
+      "name": "Calabaza Larga",
+      "season": "Verano",
+      "image": "/vegetables/images/bottle-gourd.webp"
+    }
+  ]
+}

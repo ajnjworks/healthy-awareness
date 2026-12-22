@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 import siteStats from '@/data/siteStats.json';
 
 export const metadata: Metadata = createPageMetadata({
@@ -8,6 +8,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods',
   keywords: ['healthy foods', 'nutrition guide', 'food categories', 'superfoods'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/`,
+    es: `${SITE_URL}/es/healthy-foods/`,
+    'x-default': `${SITE_URL}/healthy-foods/`,
+  },
 });
 
 export default function RouteLayout({

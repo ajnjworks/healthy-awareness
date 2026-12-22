@@ -11,6 +11,8 @@ import {
   Smartphone,
   Sparkles,
 } from 'lucide-react';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/getDictionary';
 
 const WhatsAppBrandIcon: React.FC<{ className?: string }> = ({ className = 'w-4 h-4' }) => (
   <svg
@@ -160,7 +162,23 @@ const STATUS_CARD_FEATURES: StatusCardFeatureItem[] = [
   },
 ];
 
-export const StatusCardsShowcaseSection: React.FC = () => {
+export const StatusCardsShowcaseSection: React.FC<{ locale?: SupportedLocale }> = ({
+  locale = 'en',
+}) => {
+  const dict = getDictionary(locale) as any;
+  const sc = locale !== 'en' ? dict?.homeStatusCards : null;
+  const cards: StatusCardFeatureItem[] = STATUS_CARD_FEATURES.map((item, idx) => ({
+    ...item,
+    href: item.href.startsWith('/') ? localizePath(item.href, locale) : item.href,
+    badge: String(sc?.cards?.[idx]?.badge || item.badge),
+    title: String(sc?.cards?.[idx]?.title || item.title),
+    description: String(sc?.cards?.[idx]?.description || item.description),
+    highlights: Array.isArray(sc?.cards?.[idx]?.highlights)
+      ? (sc.cards[idx].highlights as string[])
+      : item.highlights,
+    ctaLabel: String(sc?.cards?.[idx]?.ctaLabel || item.ctaLabel),
+  }));
+
   return (
     <section
       aria-labelledby="home-status-cards-heading"
@@ -173,22 +191,22 @@ export const StatusCardsShowcaseSection: React.FC = () => {
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#25D366]/12 dark:bg-[#25D366]/20 border border-[#25D366]/40 text-[11px] font-extrabold text-emerald-800 dark:text-emerald-200 shadow-2xs">
                   <WhatsAppBrandIcon className="w-4 h-4 shrink-0" />
-                  <span>WhatsApp Status</span>
+                  <span>{sc?.waPill || 'WhatsApp Status'}</span>
                 </span>
 
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gradient-to-r from-amber-500/10 via-pink-500/12 to-purple-500/12 dark:from-amber-500/20 dark:via-pink-500/20 dark:to-purple-500/20 border border-pink-300/70 dark:border-pink-700/60 text-[11px] font-extrabold text-pink-700 dark:text-pink-200 shadow-2xs">
                   <InstagramBrandIcon className="w-4 h-4 shrink-0" />
-                  <span>Instagram Stories</span>
+                  <span>{sc?.igPill || 'Instagram Stories'}</span>
                 </span>
 
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1877F2]/10 dark:bg-[#1877F2]/20 border border-[#1877F2]/35 text-[11px] font-extrabold text-[#1877F2] dark:text-sky-300 shadow-2xs">
                   <FacebookBrandIcon className="w-4 h-4 shrink-0" />
-                  <span>Facebook Stories</span>
+                  <span>{sc?.fbPill || 'Facebook Stories'}</span>
                 </span>
 
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/80 dark:border-emerald-800/80 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
                   <Smartphone className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>9:16 PNG • etc.</span>
+                  <span>{sc?.pngPill || '9:16 PNG • etc.'}</span>
                 </span>
               </div>
 
@@ -196,27 +214,28 @@ export const StatusCardsShowcaseSection: React.FC = () => {
                 id="home-status-cards-heading"
                 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 dark:text-white tracking-tight"
               >
-                Share Healthy Knowledge on WhatsApp, Instagram, Facebook &amp; More
+                {sc?.heading || 'Share Healthy Knowledge on WhatsApp, Instagram, Facebook & More'}
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                Every food guide, healthy tip, and comparison includes 4 ready-to-post 9:16 mobile image cards — download as PNG or share directly to WhatsApp, Instagram, Facebook, etc.
+                {sc?.subtitle ||
+                  'Every food guide, healthy tip, and comparison includes 4 ready-to-post 9:16 mobile image cards — download as PNG or share directly to WhatsApp, Instagram, Facebook, etc.'}
               </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-2.5 shrink-0">
               <Link
-                href="/healthy-foods"
+                href={localizePath('/healthy-foods', locale)}
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition-colors"
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Explore Food Cards</span>
+                <span>{sc?.ctaFoods || 'Explore Food Cards'}</span>
               </Link>
               <Link
-                href="/compare-foods"
+                href={localizePath('/compare-foods', locale)}
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition-colors"
               >
-                <span>Compare Foods</span>
+                <span>{sc?.ctaCompare || 'Compare Foods'}</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
               </Link>
             </div>
@@ -224,7 +243,7 @@ export const StatusCardsShowcaseSection: React.FC = () => {
 
           {/* 4 Card Types Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {STATUS_CARD_FEATURES.map((item) => (
+            {cards.map((item) => (
               <div
                 key={item.id}
                 className={`rounded-2xl p-5 border flex flex-col justify-between space-y-4 transition-shadow hover:shadow-md ${item.cardClass}`}

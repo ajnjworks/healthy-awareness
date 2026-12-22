@@ -1,0 +1,1425 @@
+{
+  "almonds": {
+    "categorySlug": "nuts-seeds",
+    "name": "Almendras",
+    "badge": "Alta Proteína",
+    "type": "Frutos Secos",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Equilibrio Digestivo, Defensa Celular y Vitalidad Diaria",
+    "description": "Las almendras (Prunus dulcis) destacan como un fruto seco rico en vitamina E, grasas monoinsaturadas saludables, fibra prebiótica y minerales esenciales como magnesio y calcio para el corazón y el cerebro.",
+    "benefits": [
+      {
+        "title": "Ricas en Vitamina E Antioxidante",
+        "desc": "Una porción diaria aporta cerca de la mitad de la vitamina E necesaria para proteger membranas celulares y cuidar la piel."
+      },
+      {
+        "title": "Salud Cardíaca y Colesterol",
+        "desc": "Sus ácidos grasos monoinsaturados, fitoesteroles y magnesio favorecen el equilibrio lipídico y la elasticidad vascular."
+      },
+      {
+        "title": "Saciedad y Control Glucémico",
+        "desc": "Su combinación de proteína vegetal, fibra y grasas saludables frena la absorción rápida de carbohidratos y estabiliza la energía."
+      }
+    ],
+    "bestTime": {
+      "morning": "Remojadas y peladas por la mañana aportan energía constante, magnesio y saciedad prolongada.",
+      "afternoon": "Un pequeño puñado entre comidas evita antojos dulces a media tarde.",
+      "avoid": "Evita exceder 30–35 g al día si buscas controlar calorías estrictamente o en niños pequeños sin triturar."
+    },
+    "howToEat": {
+      "title": "Consumo ideal diario: 20 a 28 g (aprox. 18–23 almendras remojadas).",
+      "bullets": [
+        "Remoja un puñado en agua limpia durante 8 horas por la noche y retira la piel fina antes de comer.",
+        "Añádelas picadas a tu avena matinal, yogur natural, batidos o ensaladas crujientes.",
+        "Mastícalas muy bien para liberar mejor sus lípidos saludables y facilitar la digestión.",
+        "Guárdalas en frasco hermético en un lugar fresco o refrigeradas para evitar rancidez."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La piel marrón fina de la almendra contiene taninos y ácido fítico que dificultan la absorción mineral; remojarlas 8 horas y pelarlas desbloquea su zinc, magnesio y digestibilidad."
+    },
+    "faqs": [
+      {
+        "question": "¿Es mejor comer almendras remojadas o secas?",
+        "answer": "Remojarlas toda la noche suaviza su textura, activa enzimas digestivas y reduce taninos amargos, facilitando la digestión y absorción de minerales."
+      },
+      {
+        "question": "¿Cuántas almendras conviene comer al día?",
+        "answer": "Para la mayoría de adultos saludables, entre 15 y 23 almendras diarias (unos 25–30 g) aportan beneficios óptimos sin exceso calórico."
+      }
+    ],
+    "comparisonBestFor": "Vitamina E, Proteína y Fibra"
+  },
+  "apple": {
+    "categorySlug": "fruits",
+    "name": "Manzana",
+    "badge": "Superalimento",
+    "type": "Fruta",
+    "origin": "Regiones Templadas",
+    "bestFor": "Salud Digestiva, Energía Sostenida y Corazón",
+    "description": "La manzana (Malus domestica) es una fruta crujiente y refrescante rica en fibra soluble pectina y polifenoles antioxidantes como la quercetina que apoyan la microbiota intestinal y la salud cardiovascular.",
+    "benefits": [
+      {
+        "title": "Fibra Pectina Prebiótica",
+        "desc": "Su fibra soluble alimenta bacterias intestinales beneficiosas y ayuda a regular el tránsito digestivo de forma suave."
+      },
+      {
+        "title": "Apoyo Cardiovascular",
+        "desc": "Polifenoles como la quercetina y epicatequinas colaboran en el equilibrio del colesterol LDL y la presión arterial."
+      },
+      {
+        "title": "Control Glucémico Natural",
+        "desc": "Comerla entera con piel libera sus azúcares naturales gradualmente gracias a su matriz intacta de fibra."
+      },
+      {
+        "title": "Hidratación y Saciedad Ligera",
+        "desc": "Con más de 85 % de agua y unas 52 kcal por cada 100 g, resulta ideal como colación saciante."
+      },
+      {
+        "title": "Defensa Antioxidante",
+        "desc": "Su cáscara concentra flavonoides y vitamina C frente al estrés oxidativo cotidiano."
+      }
+    ],
+    "bestTime": {
+      "morning": "Excelente en el desayuno o a media mañana para aportar energía limpia e hidratación.",
+      "afternoon": "Muy recomendable como snack de tarde con un puñado pequeño de almendras o nueces.",
+      "night": "Evita porciones grandes justo antes de acostarte si tienes digestión sensible."
+    },
+    "howToEat": {
+      "title": "1 a 2 manzanas enteras al día bien lavadas y con su piel.",
+      "bullets": [
+        "Lávala cuidadosamente y cómela entera con cáscara para aprovechar la mayor parte de la quercetina.",
+        "Combina rebanadas de manzana con crema natural de cacahuete o almendras para estabilizar la saciedad.",
+        "Espolvorea un toque de canela sobre gajos frescos como postre ligero sin azúcar.",
+        "Prefiere la fruta entera antes que el jugo colado para conservar toda la fibra."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Cerca de la mitad de los antioxidantes y polifenoles totales de una manzana se concentran directamente en su piel exterior y justo debajo de ella."
+    },
+    "faqs": [
+      {
+        "question": "¿Conviene pelar la manzana o comerla con cáscara?",
+        "answer": "Siempre que esté bien lavada, comerla con piel conserva la quercetina antioxidante y gran parte de la fibra insoluble."
+      },
+      {
+        "question": "¿Las personas con diabetes pueden comer manzana?",
+        "answer": "Sí, en porciones enteras moderadas y preferiblemente junto a proteína o frutos secos para evitar picos rápidos de glucosa."
+      },
+      {
+        "question": "¿Por qué se oxida la manzana al cortarla?",
+        "answer": "El contacto con el oxígeno activa enzimas polifenol oxidasas naturales; unas gotas de limón evitan el oscurecimiento."
+      }
+    ],
+    "comparisonBestFor": "Fibra Pectina y Saciedad Ligera"
+  },
+  "banana": {
+    "categorySlug": "fruits",
+    "name": "Plátano",
+    "badge": "Energía Natural",
+    "type": "Fruta",
+    "origin": "Regiones Tropicales",
+    "bestFor": "Energía Rápida, Potasio Muscular y Digestión Suave",
+    "description": "El plátano (Musa paradisiaca) es una fruta energética rica en potasio, vitamina B6 y fibra prebiótica, ideal antes del ejercicio, para recuperar electrolitos y cuidar la mucosa digestiva.",
+    "benefits": [
+      {
+        "title": "Potasio para Músculos y Corazón",
+        "desc": "Favorece la función muscular normal, ayuda a prevenir calambres y apoya el equilibrio saludable de líquidos y presión."
+      },
+      {
+        "title": "Energía Limpia y Vitamina B6",
+        "desc": "Su vitamina B6 participa en el metabolismo energético y la síntesis normal de neurotransmisores."
+      },
+      {
+        "title": "Suave con el Estómago",
+        "desc": "Aporta almidón resistente (en punto firme) y pectina que protegen la mucosa digestiva."
+      }
+    ],
+    "bestTime": {
+      "morning": "Ideal antes de entrenar o en el desayuno combinado con avena y semillas de chía.",
+      "afternoon": "Excelente merienda rápida de recuperación física y mental.",
+      "avoid": "En control estricto de glucosa, prefiere plátanos menos maduros acompañados de frutos secos."
+    },
+    "howToEat": {
+      "title": "1 plátano mediano al día como snack natural o pre-entreno.",
+      "bullets": [
+        "Cómelo solo 30 minutos antes de hacer ejercicio o caminar para tener energía disponible.",
+        "Combínalo con yogur natural, nueces o chía para suavizar la respuesta glucémica.",
+        "Úsalo en punto ligeramente verde-amarillo si buscas más almidón resistente prebiótico."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Un plátano menos maduro (con puntas aún verdosas) es mucho más rico en almidón resistente prebiótico, mientras que al madurar se vuelve más dulce y rápido de digerir."
+    },
+    "faqs": [
+      {
+        "question": "¿El plátano engorda si estoy cuidando el peso?",
+        "answer": "Un plátano mediano ronda apenas las 95–105 kcal y aporta fibra saciante; dentro de una dieta equilibrada ayuda a evitar snacks ultraprocesados."
+      },
+      {
+        "question": "¿Conviene comerlo antes o después de entrenar?",
+        "answer": "Funciona muy bien en ambos momentos: antes aporta carbohidratos limpios y después repone glucógeno y potasio."
+      }
+    ],
+    "comparisonBestFor": "Potasio y Energía Rápida"
+  },
+  "chicken-egg": {
+    "categorySlug": "eggs",
+    "name": "Huevo Entero",
+    "badge": "Proteína Completa",
+    "type": "Huevos",
+    "origin": "Granjas y Pastura",
+    "bestFor": "Masa Muscular, Colina Cerebral y Visión",
+    "description": "El huevo entero ofrece una de las proteínas de mayor valor biológico disponibles, junto con colina esencial para la memoria, luteína para la vista y vitamina D natural en la yema.",
+    "benefits": [
+      {
+        "title": "Proteína Completa Biodisponible",
+        "desc": "Contiene todos los aminoácidos esenciales necesarios para reparar tejidos y conservar masa muscular."
+      },
+      {
+        "title": "Rico en Colina Cerebral",
+        "desc": "La yema es una de las fuentes más ricas en colina, clave para memoria, sistema nervioso e hígado."
+      },
+      {
+        "title": "Protección Visual con Luteína",
+        "desc": "La luteína y zeaxantina de la yema ayudan a proteger la retina frente a la luz azul cotidiana."
+      }
+    ],
+    "bestTime": {
+      "morning": "Desayunar huevos mejora la saciedad durante horas y reduce los antojos de media mañana.",
+      "afternoon": "Excelente opción proteica rápida tras entrenar o en ensaladas completas."
+    },
+    "howToEat": {
+      "title": "1 a 2 huevos enteros al día dentro de comidas ricas en verduras.",
+      "bullets": [
+        "Prepáralos cocidos, pasados por agua, escalfados o revueltos a fuego suave con aceite de oliva.",
+        "Consume tanto la clara como la yema: en la yema están las vitaminas liposolubles, luteína y colina.",
+        "Acompáñalos con espinacas, tomate o aguacate para crear un plato sumamente completo."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Más del 90 % de la colina, vitamina D, vitamina A y antioxidantes luteína/zeaxantina del huevo residen exclusivamente en la yema, no en la clara."
+    },
+    "faqs": [
+      {
+        "question": "¿Es mejor comer huevos cocidos o fritos?",
+        "answer": "Cocidos, escalfados o revueltos a fuego bajo con poca grasa conservan mejor las proteínas sin oxidar los lípidos."
+      },
+      {
+        "question": "¿La proteína está solo en la clara?",
+        "answer": "No: alrededor del 40 % de la proteína del huevo se encuentra precisamente en la yema."
+      }
+    ],
+    "comparisonBestFor": "Proteína Completa y Colina"
+  },
+  "spinach": {
+    "categorySlug": "greens",
+    "name": "Espinaca",
+    "badge": "Hoja Verde Top",
+    "type": "Hojas Verdes",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Hierro Vegetal, Salud Ocular y Folato",
+    "description": "La espinaca (Spinacia oleracea) es una hoja verde muy baja en calorías rica en hierro no hemo, vitamina K, ácido fólico, luteína y nitratos naturales beneficiosos para la circulación.",
+    "benefits": [
+      {
+        "title": "Rica en Hierro y Folato",
+        "desc": "Aporta nutrientes clave para la formación normal de glóbulos rojos y energía diaria."
+      },
+      {
+        "title": "Nitratos Vasculares Naturales",
+        "desc": "Ayudan a mantener la elasticidad arterial y favorecen un flujo sanguíneo saludable."
+      },
+      {
+        "title": "Luteína para la Visión",
+        "desc": "Sus carotenoides antioxidantes protegen la mácula ocular y combaten el estrés oxidativo."
+      }
+    ],
+    "bestTime": {
+      "morning": "En tortillas verdes o batidos suaves junto con fruta rica en vitamina C.",
+      "afternoon": "Salteada brevemente o en ensaladas tibias durante el almuerzo."
+    },
+    "howToEat": {
+      "title": "1 a 2 tazas de espinaca fresca o ½ taza cocida al día.",
+      "bullets": [
+        "Lávala cuidadosamente hoja por hoja bajo agua corriente fresca.",
+        "Saltéala brevemente al vapor o con aceite de oliva y ajo para reducir oxalatos y liberar luteína.",
+        "Exprime limón fresco justo al servir para multiplicar la absorción de su hierro vegetal."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Saltear suavemente la espinaca un par de minutos con limón y aceite de oliva aumenta la disponibilidad de luteína y hierro frente a comerla completamente cruda en exceso."
+    },
+    "faqs": [
+      {
+        "question": "¿Conviene comer espinaca cruda o cocida?",
+        "answer": "Ambas formas aportan nutrientes valiosos: cruda conserva mejor la vitamina C y cocida suavemente facilita absorber betacarotenos y hierro."
+      },
+      {
+        "question": "¿Por qué añadir limón a la espinaca?",
+        "answer": "La vitamina C del limón transforma el hierro vegetal en una forma mucho más fácil de absorber en el intestino."
+      }
+    ],
+    "comparisonBestFor": "Hierro, Vitamina K y Folato"
+  },
+  "oats": {
+    "categorySlug": "grains-cereals",
+    "name": "Avena Integral",
+    "badge": "Fibra Beta-Glucano",
+    "type": "Cereales",
+    "origin": "Granos Integrales",
+    "bestFor": "Colesterol Saludable, Energía Estable y Saciedad",
+    "description": "La avena (Avena sativa) es un cereal integral reconocido por su fibra soluble beta-glucano, que ayuda a reducir el colesterol LDL, estabilizar la glucosa post-comida y nutrir la flora intestinal.",
+    "benefits": [
+      {
+        "title": "Fibra Beta-Glucano Cardioprotectora",
+        "desc": "Forma un gel natural en el intestino que ayuda a disminuir la absorción de colesterol LDL."
+      },
+      {
+        "title": "Energía Lenta sin Picos",
+        "desc": "Libera carbohidratos complejos de manera progresiva, ideal para desayunos saciantes."
+      },
+      {
+        "title": "Avenantramidas Antioxidantes",
+        "desc": "Polifenoles exclusivos de la avena con propiedades calmantes y protectoras vasculares."
+      }
+    ],
+    "bestTime": {
+      "morning": "Excelente base para un desayuno completo junto con proteína y frutos secos.",
+      "afternoon": "Adecuada antes de actividades físicas o caminatas largas."
+    },
+    "howToEat": {
+      "title": "30 a 50 g de copos de avena integral o cortada al acero al día.",
+      "bullets": [
+        "Remoja los copos toda la noche o cocínalos suavemente en agua o leche durante 5–8 minutos.",
+        "Combínala siempre con proteína y grasa sana (chía, almendras o yogur griego) para mayor saciedad.",
+        "Evita mezclas instantáneas con azúcares o saborizantes añadidos."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La avena contiene avenantramidas, un grupo único de antioxidantes fenólicos que prácticamente no se encuentran en ningún otro cereal común."
+    },
+    "faqs": [
+      {
+        "question": "¿Es mejor la avena tradicional o la instantánea?",
+        "answer": "Los copos tradicionales o la avena cortada al acero conservan su estructura íntegra y generan una respuesta glucémica más estable."
+      },
+      {
+        "question": "¿Con qué combinar la avena para un desayuno completo?",
+        "answer": "Acompáñala con frutos rojos, semillas de chía o linaza y yogur natural o nueces para sumar proteína y omega-3."
+      }
+    ],
+    "comparisonBestFor": "Beta-Glucano y Energía Estable"
+  },
+  "walnuts": {
+    "categorySlug": "nuts-seeds",
+    "name": "Nueces",
+    "badge": "Omega-3 Vegetal",
+    "type": "Frutos Secos",
+    "origin": "Regiones Templadas",
+    "bestFor": "Salud Cerebral, Omega-3 ALA y Corazón",
+    "description": "Las nueces (Juglans regia) son el fruto seco con mayor proporción de ácidos grasos omega-3 de origen vegetal (ALA), además de polifenoles y trazas naturales de melatonina beneficiosas para el cerebro y el descanso.",
+    "benefits": [
+      {
+        "title": "Campeonas en Omega-3 ALA",
+        "desc": "Cada puñado ofrece una fuente destacada de omega-3 vegetal antiinflamatorio para el cerebro."
+      },
+      {
+        "title": "Respaldo Cardiovascular",
+        "desc": "Polifenoles y grasas poliinsaturadas apoyan la función endotelial y salud arterial."
+      },
+      {
+        "title": "Aliadas del Descanso y Microbiota",
+        "desc": "Contienen melatonina natural y compuestos que nutren bacterias intestinales protectoras."
+      }
+    ],
+    "bestTime": {
+      "morning": "Excelentes remojadas o trituradas en ensaladas y desayunos de avena.",
+      "evening": "3 a 4 mitades por la tarde ayudan al descanso nocturno por su melatonina y magnesio."
+    },
+    "howToEat": {
+      "title": "20 a 28 g diarios (aprox. 5–7 mitades de nuez).",
+      "bullets": [
+        "Elige nueces crudas sin sal ni aceites añadidos; remójalas unas horas si prefieres digestión más suave.",
+        "Guárdalas en frasco hermético dentro del refrigerador para proteger sus delicados omega-3.",
+        "Agrégalas al final sobre ensaladas, cremas de verduras o tazones de yogur."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Las nueces son prácticamente el único fruto seco que aporta cantidades abundantes de ácido alfa-linolénico (omega-3 vegetal ALA), más de 2,5 g por cada 28 g."
+    },
+    "faqs": [
+      {
+        "question": "¿Por qué conviene refrigerar las nueces?",
+        "answer": "Su alto contenido de ácidos grasos poliinsaturados omega-3 se oxida con el calor; en refrigeración conservan todo su frescor y propiedades."
+      },
+      {
+        "question": "¿Almendras o nueces: cuál es mejor?",
+        "answer": "Las almendras destacan en vitamina E, proteína y fibra; las nueces sobresalen en omega-3 vegetal y polifenoles cerebrales. Lo ideal es alternarlas."
+      }
+    ],
+    "comparisonBestFor": "Omega-3 Vegetal y Función Cerebral"
+  },
+  "avocado": {
+    "categorySlug": "fruits",
+    "name": "Aguacate",
+    "badge": "Grasas Saludables",
+    "type": "Fruta",
+    "origin": "América Central y Mundial",
+    "bestFor": "Grasas Monoinsaturadas, Absorción de Vitaminas y Saciedad",
+    "description": "El aguacate (Persea americana) es una fruta única rica en ácido oleico monoinsaturado, potasio superior al plátano y fibra suave que multiplica la absorción de vitaminas A, D, E y K de tus ensaladas.",
+    "benefits": [
+      {
+        "title": "Grasas Cardio-Saludables",
+        "desc": "Su ácido oleico ayuda a mantener niveles saludables de colesterol HDL y protege el sistema cardiovascular."
+      },
+      {
+        "title": "Multiplica la Absorción Nutritiva",
+        "desc": "Sus grasas naturales mejoran notablemente la captación de carotenoides de zanahorias, tomate y espinacas."
+      },
+      {
+        "title": "Alto Potasio y Fibra Saciante",
+        "desc": "Aporta gran cantidad de potasio y fibra cremosa que mantiene la saciedad estable sin elevar glucosa."
+      }
+    ],
+    "bestTime": {
+      "morning": "Ideal en tostadas integrales con huevo o semillas para un desayuno sin picos de azúcar.",
+      "afternoon": "Excelente en ensaladas completas o guacamole natural durante el almuerzo."
+    },
+    "howToEat": {
+      "title": "½ aguacate mediano al día junto con vegetales frescos.",
+      "bullets": [
+        "Añade limón fresco tras cortarlo para evitar la oxidación y conservar su color verde vivo.",
+        "Úsalo para reemplazar mantequillas, cremas o aderezos ultraprocesados en sándwiches y salsas.",
+        "Combínalo con tomate, cilantro, cebolla y aceite de oliva para aprovechar al máximo sus carotenoides."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Añadir medio aguacate a una ensalada de verduras coloridas puede aumentar varias veces la absorción intestinal de betacaroteno y luteína liposolubles."
+    },
+    "faqs": [
+      {
+        "question": "¿El aguacate sube el colesterol?",
+        "answer": "Al contrario: no contiene colesterol y sus grasas monoinsaturadas saludables ayudan a mejorar el perfil lipídico."
+      },
+      {
+        "question": "¿Cuánto aguacate conviene comer al día?",
+        "answer": "Medio aguacate mediano al día es una porción equilibrada para aprovechar sus grasas buenas, potasio y fibra."
+      }
+    ],
+    "comparisonBestFor": "Ácido Oleico y Absorción Vitamínica"
+  },
+  "salmon": {
+    "categorySlug": "fishes",
+    "name": "Salmón",
+    "badge": "Rico en Omega-3",
+    "type": "Pescados y Mariscos",
+    "origin": "Aguas Frías",
+    "bestFor": "Omega-3 EPA/DHA, Proteína Magra y Vitamina D",
+    "description": "El salmón es un pescado azul de alto valor nutricional cargado de ácidos grasos marinos EPA y DHA, proteína completa de fácil digestión, vitamina D natural y el antioxidante astaxantina.",
+    "benefits": [
+      {
+        "title": "EPA y DHA Cardioprotectores",
+        "desc": "Formas activas de omega-3 esenciales para la salud cardiovascular, cerebral y control de la inflamación."
+      },
+      {
+        "title": "Fuente Natural de Vitamina D y B12",
+        "desc": "Aporta nutrientes fundamentales para huesos fuertes, sistema inmune y energía neuronal."
+      },
+      {
+        "title": "Proteína Completa y Astaxantina",
+        "desc": "Proteína limpia ideal para recuperación muscular junto al pigmento antioxidante natural astaxantina."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "Ideal en almuerzos equilibrados con verduras verdes al vapor o quinoa.",
+      "evening": "Excelente cena ligera al horno o a la plancha por su fácil digestión."
+    },
+    "howToEat": {
+      "title": "2 porciones por semana (120–150 g) cocinadas a fuego suave.",
+      "bullets": [
+        "Prepáralo al horno, al vapor o a la plancha suave para proteger los frágiles ácidos EPA y DHA.",
+        "Evita frituras prolongadas en aceite abundante que oxidan sus grasas beneficiosas.",
+        "Acompáñalo con limón, brócoli o espárragos y perejil fresco."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "El característico tono rosado natural del salmón proviene de la astaxantina, un potente carotenoide antioxidante de origen marino."
+    },
+    "faqs": [
+      {
+        "question": "¿Cuál es la mejor cocción para el salmón?",
+        "answer": "Al horno a temperatura moderada, en papillote o al vapor conserva intactos los ácidos omega-3 EPA y DHA."
+      },
+      {
+        "question": "¿Cuántas veces a la semana conviene comer pescado azul?",
+        "answer": "Consumir pescado azul rico en omega-3 al menos 2 veces por semana es una pauta nutricional ampliamente recomendada."
+      }
+    ],
+    "comparisonBestFor": "Omega-3 EPA/DHA y Proteína"
+  },
+  "turmeric": {
+    "categorySlug": "spices",
+    "name": "Cúrcuma",
+    "badge": "Antiinflamatoria",
+    "type": "Especias y Hierbas",
+    "origin": "Asia Meridional",
+    "bestFor": "Defensa Antiinflamatoria, Articulaciones y Digestión",
+    "description": "La cúrcuma (Curcuma longa) es una raíz dorada rica en curcumina, un compuesto bioactivo con destacada acción antioxidante y antiinflamatoria cuya absorción se dispara al combinarse con pimienta negra y grasa saludable.",
+    "benefits": [
+      {
+        "title": "Curcumina Antiinflamatoria",
+        "desc": "Ayuda a modular vías inflamatorias cotidianas y protege articulaciones y tejidos."
+      },
+      {
+        "title": "Respaldo Digestivo y Hepático",
+        "desc": "Estimula suavemente la función biliar y acompaña comidas ricas en fibra y legumbres."
+      },
+      {
+        "title": "Sinergia con Pimienta Negra",
+        "desc": "La piperina de la pimienta negra multiplica drásticamente el aprovechamiento de la curcumina."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "En guisos, sopas y salteados de verduras junto a una pizca de pimienta negra y aceite de oliva.",
+      "night": "Una pizca en leche tibia o bebida vegetal especiada antes de descansar."
+    },
+    "howToEat": {
+      "title": "¼ a ½ cucharadita culinaria diaria combinada con pimienta negra.",
+      "bullets": [
+        "Añade siempre una pizca de pimienta negra recién molida junto a la cúrcuma.",
+        "Cocínala brevemente en grasa saludable como aceite de oliva virgen extra o ghee sin quemarla.",
+        "Modera suplementos concentrados si tomas anticoagulantes y consulta siempre a tu médico."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La piperina presente en una simple pizca de pimienta negra puede aumentar hasta en un 2.000 % la biodisponibilidad de la curcumina."
+    },
+    "faqs": [
+      {
+        "question": "¿Por qué siempre recomiendan mezclar cúrcuma con pimienta negra?",
+        "answer": "Sin piperina, gran parte de la curcumina se degrada rápido en el hígado; la pimienta negra frena esa degradación y facilita su paso a la sangre."
+      },
+      {
+        "question": "¿Es mejor cúrcuma fresca o en polvo?",
+        "answer": "Ambas son excelentes en cocina; la raíz fresca ofrece aceites esenciales aromáticos adicionales, mientras el polvo resulta práctico a diario."
+      }
+    ],
+    "comparisonBestFor": "Curcumina y Acción Antioxidante"
+  },
+  "chia-seeds": {
+    "categorySlug": "seeds",
+    "name": "Semillas de Chía",
+    "badge": "Fibra y Omega-3",
+    "type": "Semillas",
+    "origin": "México y América Central",
+    "bestFor": "Tránsito Intestinal, Omega-3 ALA y Calcio Vegetal",
+    "description": "Las semillas de chía (Salvia hispanica) concentran casi 10 g de fibra por onza junto con omega-3 vegetal ALA, proteínas y calcio, formando un gel mucilaginoso hidratante ideal para el intestino.",
+    "benefits": [
+      {
+        "title": "Riqueza Excepcional en Fibra",
+        "desc": "Forma un gel suave al hidratarse que regula el tránsito intestinal y prolonga la saciedad."
+      },
+      {
+        "title": "Omega-3 Vegetal y Proteína",
+        "desc": "Aporta ácido alfa-linolénico antiinflamatorio junto a aminoácidos de origen vegetal."
+      },
+      {
+        "title": "Calcio, Magnesio y Fósforo",
+        "desc": "Minerales esenciales para fortaleza ósea en dietas basadas en plantas o mixtas."
+      }
+    ],
+    "bestTime": {
+      "morning": "Hidratadas durante al menos 20 minutos en agua, pudín o yogur matinal.",
+      "afternoon": "En limonadas naturales o tazones de fruta fresca."
+    },
+    "howToEat": {
+      "title": "1 a 2 cucharadas (15–25 g) siempre hidratadas previamente.",
+      "bullets": [
+        "Hidrata siempre las semillas en agua, leche o yogur durante al menos 20 minutos antes de tomarlas.",
+        "Prepara pudín de chía nocturno con frutos rojos y un toque de canela.",
+        "Acompaña con buena hidratación diaria dado su altísimo aporte de fibra soluble."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Las semillas de chía pueden absorber hasta 10 o 12 veces su propio peso en líquido, creando un gel prebiótico muy suave para la mucosa intestinal."
+    },
+    "faqs": [
+      {
+        "question": "¿Se pueden comer semillas de chía secas sin remojar?",
+        "answer": "Es mucho más recomendable hidratarlas primero en líquido o yogur para que expandan antes de tragarlas y aprovechar mejor su fibra."
+      },
+      {
+        "question": "¿Es necesario moler la chía como la linaza?",
+        "answer": "A diferencia de la linaza, el cuerpo puede digerir la chía entera si está hidratada, aunque molerla también facilita absorber aún más omega-3."
+      }
+    ],
+    "comparisonBestFor": "Fibra Soluble y Calcio Vegetal"
+  },
+  "broccoli": {
+    "categorySlug": "vegetables",
+    "name": "Brócoli",
+    "badge": "Sulforafano",
+    "type": "Verduras",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Defensa Celular, Vitamina C y Salud Intestinal",
+    "description": "El brócoli (Brassica oleracea) es una hortaliza crucífera destacada por su riqueza en sulforafano protector, vitamina C, vitamina K y fibra con muy bajas calorías.",
+    "benefits": [
+      {
+        "title": "Rico en Sulforafano Activo",
+        "desc": "Compuesto bioactivo de las crucíferas estudiado por su respaldo a la protección celular y hepática."
+      },
+      {
+        "title": "Alta Vitamina C y K",
+        "desc": "Supera en vitamina C a muchas frutas cítricas por 100 g y refuerza el sistema inmunitario y óseo."
+      },
+      {
+        "title": "Bajas Calorías y Alta Fibra",
+        "desc": "Ideal en la regla de empezar las comidas con verduras para frenar picos de glucosa."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "Al vapor ligero o salteado como primer acompañamiento en el almuerzo.",
+      "evening": "Excelente en cremas tibias o cenas ligeras cocido suavemente."
+    },
+    "howToEat": {
+      "title": "1 a 2 tazas de ramilletes al vapor suave (3–4 minutos).",
+      "bullets": [
+        "Corta los ramilletes y déjalos reposar 15–30 minutos antes de cocinar para activar mirosinasa.",
+        "Cocínalo al vapor breve (3–4 min) en lugar de hervirlo largo tiempo para conservar el verde intenso y la vitamina C.",
+        "Añade un chorrito de aceite de oliva virgen extra, ajo picado y limón al servir."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Picar el brócoli y dejarlo reposar unos minutos antes de cocinar al vapor permite que la enzima mirosinasa forme abundante sulforafano natural."
+    },
+    "faqs": [
+      {
+        "question": "¿Cuál es la mejor forma de cocinar el brócoli?",
+        "answer": "Al vapor ligero durante 3 a 4 minutos mantiene su textura crujiente, color brillante y evita perder vitamina C en el agua."
+      },
+      {
+        "question": "¿Se puede aprovechar también el tallo del brócoli?",
+        "answer": "Sí: pelando ligeramente la capa exterior del tallo, su interior tierno es igual de nutritivo y delicioso en sopas o salteados."
+      }
+    ],
+    "comparisonBestFor": "Sulforafano y Vitamina C"
+  },
+  "garlic": {
+    "categorySlug": "spices",
+    "name": "Ajo",
+    "badge": "Antimicrobiano",
+    "type": "Especias y Hierbas",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Defensas Naturales, Circulación y Presión Arterial",
+    "description": "El ajo (Allium sativum) es un bulbo culinario rico en alicina y compuestos azufrados que fortalecen la respuesta inmunitaria, cuidan la salud cardiovascular y actúan como prebiótico intestinal.",
+    "benefits": [
+      {
+        "title": "Alicina Antimicrobiana Natural",
+        "desc": "Al picarlo o machacarlo libera compuestos azufrados bioactivos que respaldan las defensas frente a infecciones estacionales."
+      }
+    ],
+    "bestTime": {
+      "morning": "Medio diente crudo picado en comidas o con agua tibia si buscas efecto digestivo suave.",
+      "afternoon": "Añadido en los últimos minutos de guisos y salteados de almuerzo."
+    },
+    "howToEat": {
+      "title": "1 a 2 dientes frescos al día tras dejarlos reposar 10 minutos picados.",
+      "bullets": [
+        "Machaca o pica el ajo y déjalo reposar 10 minutos sobre la tabla antes de cocinarlo.",
+        "Incorpóralo durante los últimos 2–3 minutos de cocción para conservar mejor la alicina.",
+        "Combínalo con aceite de oliva virgen extra en verduras, legumbres y sopas."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Picar o triturar el ajo activa la enzima aliinasa para formar alicina; esperar 10 minutos antes de llevarlo al calor preserva gran parte de este compuesto protector."
+    },
+    "faqs": [
+      {
+        "question": "¿Por qué conviene esperar 10 minutos tras picar el ajo?",
+        "answer": "Ese reposo da tiempo a la enzima aliinasa para generar alicina estable antes de que el calor de la sartén la inactive."
+      }
+    ],
+    "comparisonBestFor": "Alicina y Defensas Naturales"
+  },
+  "ginger": {
+    "categorySlug": "spices",
+    "name": "Jengibre",
+    "badge": "Digestivo Clásico",
+    "type": "Especias y Hierbas",
+    "origin": "Asia Tropical",
+    "bestFor": "Alivio Digestivo, Antiinflamatorio y Calidez Interna",
+    "description": "El jengibre (Zingiber officinale) aporta gingeroles bioactivos reconocidos por aliviar náuseas leves, acelerar el vaciamiento gástrico y calmar la inflamación muscular.",
+    "benefits": [
+      {
+        "title": "Alivio Digestivo Rápido",
+        "desc": "Estimula suavemente las enzimas digestivas y ayuda a disminuir pesadez estomacal y gases."
+      },
+      {
+        "title": "Gingeroles Antiinflamatorios",
+        "desc": "Compuestos naturales útiles frente a molestias articulares, garganta irritada y frío estacional."
+      }
+    ],
+    "bestTime": {
+      "morning": "En infusión tibia con limón para despertar el estómago y aliviar congestión.",
+      "afternoon": "Rallado fresco sobre salteados o sopas ligeras."
+    },
+    "howToEat": {
+      "title": "2 a 4 g de raíz fresca rallada o en infusión tibia cada día.",
+      "bullets": [
+        "Ralla un trocito fresco de 1–2 cm en agua caliente con unas gotas de limón.",
+        "Úsalo recién cortado en caldos, verduras salteadas o pescados al horno.",
+        "Modera su consumo si tomas medicación anticoagulante o tienes reflujo intenso."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "El gingerol del jengibre fresco se transforma parcialmente en shogaoles al deshidratarse o cocinarse suavemente, ofreciendo distintos matices picantes y antioxidantes."
+    },
+    "faqs": [
+      {
+        "question": "¿Es mejor el jengibre fresco o en polvo?",
+        "answer": "La raíz fresca conserva más aceites esenciales y gingeroles volátiles, ideal para infusiones y cocina salada; el polvo funciona bien en horneados e infusiones rápidas."
+      }
+    ],
+    "comparisonBestFor": "Gingeroles y Bienestar Digestivo"
+  },
+  "blueberry": {
+    "categorySlug": "fruits",
+    "name": "Arándanos Azules",
+    "badge": "Antioxidante Top",
+    "type": "Fruta",
+    "origin": "América del Norte y Europa",
+    "bestFor": "Memoria Cerebral, Antocianinas y Salud Vascular",
+    "description": "Los arándanos azules destacan entre todas las frutas por su densidad de antocianinas antioxidantes, vitamina K y fibra suave, favoreciendo la memoria, la vista y un envejecimiento celular saludable.",
+    "benefits": [
+      {
+        "title": "Antocianinas Neuroprotectoras",
+        "desc": "Pigmentos azul-morados que cruzan la barrera hematoencefálica y respaldan memoria y concentración."
+      },
+      {
+        "title": "Bajo Índice Glucémico",
+        "desc": "Aportan dulzor natural equilibrado sin provocar picos bruscos de azúcar en sangre."
+      },
+      {
+        "title": "Cuidado Endotelial y Cardíaco",
+        "desc": "Favorecen la dilatación vascular saludable y protegen contra el estrés oxidativo."
+      },
+      {
+        "title": "Fibra Suave para la Microbiota",
+        "desc": "Sus polifenoles actúan junto a la fibra como prebióticos para bacterias benéficas."
+      },
+      {
+        "title": "Salud Visual y Cutánea",
+        "desc": "Vitaminas C y E naturales que colaboran en la síntesis de colágeno y protección ocular."
+      }
+    ],
+    "bestTime": {
+      "morning": "En tazones de avena o yogur griego para potenciar el enfoque mental durante la mañana.",
+      "afternoon": "Excelente merienda fresca sin azúcares añadidos."
+    },
+    "howToEat": {
+      "title": "½ a 1 taza (75–150 g) de arándanos frescos o congelados al natural.",
+      "bullets": [
+        "Disfrútalos enteros y bien lavados como snack o sobre pudín de chía y avena.",
+        "Los arándanos congelados sin azúcar añadido conservan prácticamente intactas sus antocianinas.",
+        "Combínalos con nueces o yogur para un desayuno rico en antioxidantes."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Congelar arándanos justo tras la cosecha puede facilitar incluso la liberación de sus antocianinas antioxidantes sin perder valor nutricional."
+    },
+    "faqs": [
+      {
+        "question": "¿Los arándanos congelados pierden propiedades?",
+        "answer": "Al congelarse frescos poco después de la recolección, mantienen casi intactos sus polifenoles y vitamina C."
+      }
+    ],
+    "comparisonBestFor": "Antocianinas y Memoria"
+  },
+  "quinoa": {
+    "categorySlug": "grains-cereals",
+    "name": "Quinoa Tricolor",
+    "badge": "Proteína Completa",
+    "type": "Cereales y Granos",
+    "origin": "Los Andes",
+    "bestFor": "Proteína Vegetal Completa, Fibra y Sin Gluten",
+    "description": "La quinoa es un pseudocereal andino naturalmente libre de gluten que contiene los nueve aminoácidos esenciales, además de hierro, magnesio y fibra saciante.",
+    "benefits": [
+      {
+        "title": "Los 9 Aminoácidos Esenciales",
+        "desc": "Pocas fuentes vegetales aportan una proteína completa con buen contenido de lisina."
+      },
+      {
+        "title": "Naturalmente Libre de Gluten",
+        "desc": "Alternativa versátil al arroz blanco refinado con menor impacto glucémico."
+      },
+      {
+        "title": "Rica en Magnesio y Hierro",
+        "desc": "Minerales esenciales para la función muscular, nerviosa y energética diaria."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "Ideal como base de bowls tibios en el almuerzo junto con verduras y aguacate.",
+      "morning": "En versión dulce tibia con canela, manzana y frutos secos."
+    },
+    "howToEat": {
+      "title": "½ a 1 taza cocida por comida, siempre bien enjuagada antes de cocer.",
+      "bullets": [
+        "Lava la quinoa en un colador fino bajo chorro de agua 30 segundos para retirar saponinas amargas.",
+        "Cuece 1 parte de quinoa por 2 de agua o caldo suave unos 15 minutos hasta abrir el grano.",
+        "Mézclala en ensaladas tibias con pimientos, cilantro, garbanzos y jugo de limón."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Enjuagar la quinoa cruda elimina las saponinas naturales de su cubierta externa, quitando el sabor amargo y facilitando una digestión mucho más ligera."
+    },
+    "faqs": [
+      {
+        "question": "¿Por qué hay que lavar la quinoa antes de cocinarla?",
+        "answer": "Su cáscara posee saponinas naturales de sabor ligeramente jabonoso que se van fácilmente al enjuagarla bajo agua fría."
+      }
+    ],
+    "comparisonBestFor": "Proteína Completa Sin Gluten"
+  },
+  "flax-seeds": {
+    "categorySlug": "seeds",
+    "name": "Semillas de Linaza",
+    "badge": "Lignanos y ALA",
+    "type": "Semillas",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Tránsito Intestinal, Omega-3 ALA y Equilibrio Hormonal",
+    "description": "La linaza (Linum usitatissimum) es la mayor fuente vegetal de lignanos antioxidantes y una fuente sobresaliente de omega-3 ALA y mucílagos protectores para la digestión.",
+    "benefits": [
+      {
+        "title": "Fuente Líder de Lignanos",
+        "desc": "Polifenoles protectores que apoyan la salud cardiovascular y equilibrio metabólico."
+      },
+      {
+        "title": "Omega-3 ALA y Fibra Mucílago",
+        "desc": "Suaviza el tránsito intestinal y cuida la mucosa gástrica de forma natural."
+      }
+    ],
+    "bestTime": {
+      "morning": "1 cucharada recién molida en avena, yogur natural o batidos.",
+      "afternoon": "Espolvoreada sobre ensaladas o cremas de verduras."
+    },
+    "howToEat": {
+      "title": "1 cucharada diaria (10–12 g) molida al momento o semanalmente.",
+      "bullets": [
+        "Muele las semillas enteras en molinillo antes de consumirlas: si van enteras atraviesan el intestino sin digerirse.",
+        "Guarda la linaza molida en frasco oscuro hermético dentro del refrigerador.",
+        "Bebe suficiente agua durante el día al consumir linaza."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Las semillas de linaza enteras tienen una cubierta tan resistente que casi pasan intactas; molerlas libera hasta un 300 % más de su omega-3 ALA y lignanos."
+    },
+    "faqs": [
+      {
+        "question": "¿Linaza entera o molida?",
+        "answer": "Siempre molida (o triturada en casa y refrigerada), para poder aprovechar su omega-3 vegetal y antioxidantes lignanos."
+      }
+    ],
+    "comparisonBestFor": "Omega-3 ALA y Lignanos"
+  },
+  "pomegranate": {
+    "categorySlug": "fruits",
+    "name": "Granada",
+    "badge": "Punicalaginas",
+    "type": "Fruta",
+    "origin": "Mediterráneo y Oriente",
+    "bestFor": "Circulación Sanguínea, Corazón y Antioxidantes",
+    "description": "La granada (Punica granatum) destaca por sus punicalaginas y ácido elágico antioxidantes que protegen los vasos sanguíneos, apoyan la recuperación física y aportan vitamina C y potasio.",
+    "benefits": [
+      {
+        "title": "Antioxidantes Punicalaginas",
+        "desc": "Potentes polifenoles que superan al té verde en capacidad antioxidante in vitro."
+      },
+      {
+        "title": "Salud Arterial y Flujo Sanguíneo",
+        "desc": "Apoya la producción saludable de óxido nítrico y presión arterial equilibrada."
+      },
+      {
+        "title": "Recuperación Deportiva",
+        "desc": "Sus polifenoles ayudan a reducir estrés oxidativo tras entrenamientos intensos."
+      },
+      {
+        "title": "Fibra en los Granos Enteros",
+        "desc": "Comer los arilos enteros aporta fibra insoluble beneficiosa ausente en el jugo colado."
+      },
+      {
+        "title": "Vitaminas C y K",
+        "desc": "Micronutrientes esenciales para defensas y salud ósea."
+      }
+    ],
+    "bestTime": {
+      "morning": "Como grano fresco a media mañana o sobre ensaladas de desayuno.",
+      "afternoon": "Ideal antes o después de entrenar para recuperación antioxidante."
+    },
+    "howToEat": {
+      "title": "½ a 1 taza de granos frescos enteros al día.",
+      "bullets": [
+        "Prefiere comer los arilos (granos) enteros antes que jugo industrializado.",
+        "Espolvorea granos de granada sobre ensaladas verdes con nueces, yogur natural o quinoa.",
+        "Combínala con limón y hojas de menta como postre refrescante."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La actividad antioxidante de la granada se concentra especialmente en sus polifenoles punicalaginas, que la microbiota intestinal transforma en urolitina A renovadora."
+    },
+    "faqs": [
+      {
+        "question": "¿Es mejor comer los granos de granada o beber su jugo?",
+        "answer": "Comer los granos enteros aporta fibra saciante y evita una absorción rápida de azúcares."
+      }
+    ],
+    "comparisonBestFor": "Punicalaginas y Circulación"
+  },
+  "sweet-potato": {
+    "categorySlug": "vegetables",
+    "name": "Batata / Boniato",
+    "badge": "Betacaroteno",
+    "type": "Verduras",
+    "origin": "América y Cultivo Mundial",
+    "bestFor": "Visión, Energía Sostenida y Prebióticos",
+    "description": "La batata o boniato (Ipomoea batatas) ofrece carbohidratos complejos de liberación lenta junto con altísimas dosis de betacarotenos (vitamina A), vitamina C, potasio y fibra.",
+    "benefits": [
+      {
+        "title": "Fuente Sobresaliente de Vitamina A",
+        "desc": "Una sola batata naranja cubre con creces los requerimientos diarios de betacaroteno ocular y cutáneo."
+      },
+      {
+        "title": "Energía Limpia y Potasio",
+        "desc": "Carbohidratos complejos suaves ideales para deportistas y comidas equilibradas."
+      },
+      {
+        "title": "Almidón Resistente al Enfriar",
+        "desc": "Si se cocina y se deja enfriar parcialmente, forma almidón prebiótico amigo del intestino."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "Horneada o al vapor como guarnición saciante en el almuerzo.",
+      "evening": "Excelente en cenas ligeras combinada con aceite de oliva y verduras verdes."
+    },
+    "howToEat": {
+      "title": "1 batata mediana (130–180 g) cocida al horno o al vapor con piel limpia.",
+      "bullets": [
+        "Ásala o cuécela al vapor con su piel bien lavada y un poco de aceite de oliva para absorber mejor el betacaroteno.",
+        "Evita freírla en exceso o cubrirla con jarabes y azúcares añadidos.",
+        "Espolvorea romero, comino o un toque de canela natural."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Como el betacaroteno de la batata es liposoluble, añadir una cucharadita de aceite de oliva virgen extra al servir multiplica su conversión en vitamina A."
+    },
+    "faqs": [
+      {
+        "question": "¿La batata es más saludable que la papa frita o puré procesado?",
+        "answer": "Al horno o al vapor con piel aporta mucha más fibra, vitamina A y menor respuesta glucémica frente a preparaciones fritas."
+      }
+    ],
+    "comparisonBestFor": "Betacaroteno y Energía Estable"
+  },
+  "mango": {
+    "categorySlug": "fruits",
+    "name": "Mango",
+    "badge": "Vitaminas A y C",
+    "type": "Fruta",
+    "origin": "Asia Meridional y Trópicos",
+    "bestFor": "Defensas, Piel Radiante y Enzimas Digestivas",
+    "description": "El mango (Mangifera indica) aporta abundante vitamina C, betacarotenos, polifenoles como mangiferina y enzimas amilasas naturales que facilitan la digestión.",
+    "benefits": [
+      {
+        "title": "Impulso de Vitaminas C y A",
+        "desc": "Fortalece defensas naturales, protege la vista y apoya la formación de colágeno."
+      },
+      {
+        "title": "Mangiferina Antioxidante",
+        "desc": "Polifenol característico del mango estudiado por su efecto protector celular."
+      },
+      {
+        "title": "Enzimas Digestivas Amilasas",
+        "desc": "Ayudan a descomponer almidones complejos de forma suave tras las comidas."
+      },
+      {
+        "title": "Folato y Cobre Esenciales",
+        "desc": "Respaldan la formación sanguínea normal y energía cotidiana."
+      },
+      {
+        "title": "Fibra Tropical Hidratante",
+        "desc": "Dulzor natural acompañado de fibra soluble y alto contenido hídrico."
+      }
+    ],
+    "bestTime": {
+      "morning": "Excelente fruta fresca de mañana o a media mañana.",
+      "afternoon": "En ensaladas frescas con aguacate, limón y cilantro."
+    },
+    "howToEat": {
+      "title": "1 taza de cubos de mango fresco (aprox. ½ a 1 pieza mediana) en porción moderada.",
+      "bullets": [
+        "Cómelo en trozos frescos en lugar de licuados azucarados para aprovechar toda su fibra.",
+        "Combínalo con yogur griego o semillas de chía si deseas moderar la carga glucémica.",
+        "Guárdalo a temperatura ambiente hasta madurar y luego refrigéralo."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "El mango contiene mangiferina y lupeol, antioxidantes naturales junto a enzimas amilasas que aumentan conforme la fruta alcanza su madurez."
+    },
+    "faqs": [
+      {
+        "question": "¿Cuál es la mejor porción diaria de mango?",
+        "answer": "Alrededor de 1 taza (150 g) de mango fresco cortado ofrece abundante vitamina C y sabor con una carga calórica ligera."
+      }
+    ],
+    "comparisonBestFor": "Vitamina C y Mangiferina"
+  },
+  "plain-greek-yogurt": {
+    "categorySlug": "dairy",
+    "name": "Yogur Griego Natural",
+    "badge": "Probiótico Top",
+    "type": "Leche y Lácteos",
+    "origin": "Tradición Mediterránea",
+    "bestFor": "Proteína Saciante, Probióticos y Calcio",
+    "description": "El yogur griego natural sin azúcar es filtrado para concentrar hasta el doble de proteína que el yogur tradicional, conservando cultivos probióticos vivos y calcio altamente biodisponible.",
+    "benefits": [
+      {
+        "title": "Alta Proteína y Saciedad",
+        "desc": "Contiene caseína y suero lácteo ideales para mantener masa muscular y evitar hambre entre horas."
+      },
+      {
+        "title": "Cultivos Probióticos Vivos",
+        "desc": "Ayudan a equilibrar la microbiota intestinal y reforzar las defensas digestivas."
+      },
+      {
+        "title": "Calcio, Yodo y Vitamina B12",
+        "desc": "Nutrientes clave para huesos fuertes, tiroides y metabolismo energético."
+      }
+    ],
+    "bestTime": {
+      "morning": "Desayuno proteico perfecto junto con frutos rojos, avena o nueces.",
+      "afternoon": "Merienda saciante natural o base cremosa para aderezos con pepino y hierbas."
+    },
+    "howToEat": {
+      "title": "150 a 200 g de yogur griego natural sin azúcares añadidos al día.",
+      "bullets": [
+        "Revisa siempre los ingredientes: elige solo leche y fermentos lácticos, sin jarabes ni almidones.",
+        "Endulza naturalmente con arándanos, fresas o canela en lugar de miel en exceso o azúcar blanco.",
+        "Úsalo también en salsas tipo tzatziki con pepino, ajo y menta."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "El proceso de colado tradicional del yogur griego elimina gran parte del suero líquido y lactosa libre, concentrando su textura cremosa y aporte proteico."
+    },
+    "faqs": [
+      {
+        "question": "¿El yogur griego suele tolerarse mejor si soy sensible a la lactosa?",
+        "answer": "Al perder parte del suero durante el colado y contener bacterias que pre-digieren lactosa, muchas personas lo digieren más fácilmente que la leche entera."
+      }
+    ],
+    "comparisonBestFor": "Proteína Láctea y Probióticos"
+  },
+  "olive-oil": {
+    "categorySlug": "cooking-oils",
+    "name": "Aceite de Oliva Virgen Extra",
+    "badge": "Grasa Mediterránea",
+    "type": "Aceites y Grasas",
+    "origin": "Cuenca del Mediterráneo",
+    "bestFor": "Polifenoles Cardio-Saludables y Ácido Oleico",
+    "description": "El aceite de oliva virgen extra obtenido en frío es la piedra angular de la dieta mediterránea gracias a su ácido oleico monoinsaturado y polifenoles antioxidantes como el oleocantal.",
+    "benefits": [
+      {
+        "title": "Oleocantal Antiinflamatorio",
+        "desc": "Polifenol natural responsable del ligero picor en garganta, con efecto antiinflamatorio protector."
+      },
+      {
+        "title": "Cuidado Cardiovascular Comprobado",
+        "desc": "Protege lípidos sanguíneos frente a la oxidación y favorece la función arterial."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "En crudo sobre ensaladas, verduras al vapor, pescados y legumbres.",
+      "morning": "Una cucharada en tostadas integrales con tomate natural."
+    },
+    "howToEat": {
+      "title": "1 a 2 cucharadas diarias (15–30 ml) principalmente en crudo o cocción suave.",
+      "bullets": [
+        "Elige siempre aceite de oliva virgen extra en botella de vidrio oscuro lejos del calor de la cocina.",
+        "Úsalo en crudo al finalizar sopas, verduras o legumbres para conservar al máximo sus polifenoles.",
+        "No reutilices aceites recalentados ni los lleves a humo intenso."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Ese ligero picor agradable al probar aceite de oliva virgen extra fresco indica alta presencia de oleocantal, un polifenol natural con actividad antiinflamatoria."
+    },
+    "faqs": [
+      {
+        "question": "¿Se puede cocinar con aceite de oliva virgen extra?",
+        "answer": "Sí, resiste bien cocciones suaves y salteados moderados gracias a sus grasas monoinsaturadas estables, aunque en crudo conserva el 100 % de sus polifenoles."
+      }
+    ],
+    "comparisonBestFor": "Ácido Oleico y Oleocantal"
+  },
+  "chickpeas": {
+    "categorySlug": "pulses",
+    "name": "Garbanzos",
+    "badge": "Fibra y Proteína",
+    "type": "Legumbres y Lentejas",
+    "origin": "Mediterráneo y Oriente",
+    "bestFor": "Proteína Vegetal, Fibra Prebiótica y Saciedad",
+    "description": "Los garbanzos (Cicer arietinum) combinan proteína vegetal de buena digestibilidad con fibra soluble, folatos, hierro y minerales que regulan la glucosa y nutren la flora intestinal.",
+    "benefits": [
+      {
+        "title": "Energía Estable y Control Glucémico",
+        "desc": "Su equilibrio de fibra soluble y almidón lento evita subidas bruscas de azúcar tras las comidas."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "Ideales en potajes suaves, ensaladas mediterráneas o hummus durante el almuerzo.",
+      "evening": "En porciones moderadas bien cocidos o en crema tibia."
+    },
+    "howToEat": {
+      "title": "½ a 1 taza cocida al día tras remojo nocturno de 8–12 horas.",
+      "bullets": [
+        "Remoja los garbanzos secos toda la noche, desecha esa agua y cuécelos con laurel, comino o jengibre.",
+        "Prepara hummus casero con aceite de oliva virgen extra, limón fresco y semillas de sésamo.",
+        "Tuéstalos en el horno con cúrcuma y pimienta negra como snack crujiente saludable."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Remojar las legumbres 12 horas y cocinarlas con comino o una hoja de laurel reduce notablemente los oligosacáridos fermentables que causan pesadez."
+    },
+    "faqs": [
+      {
+        "question": "¿Cómo evitar gases al comer garbanzos?",
+        "answer": "Remojarlos 10–12 horas cambiando el agua, cocerlos bien hasta ablandar y condimentar con comino o jengibre mejora mucho su digestión."
+      }
+    ],
+    "comparisonBestFor": "Proteína Vegetal y Fibra"
+  },
+  "green-tea": {
+    "categorySlug": "beverages",
+    "name": "Té Verde",
+    "badge": "Catequinas EGCG",
+    "type": "Bebidas",
+    "origin": "Asia Oriental",
+    "bestFor": "Concentración Serena, Antioxidantes y Metabolismo",
+    "description": "El té verde sin fermentar conserva altas concentraciones de catequinas EGCG antioxidantes y L-teanina, un aminoácido relajante que equilibra la cafeína natural para brindar alerta tranquila.",
+    "benefits": [
+      {
+        "title": "Catequinas EGCG Antioxidantes",
+        "desc": "Polifenoles protectores para el metabolismo celular y la salud cardiovascular."
+      },
+      {
+        "title": "Sinergia L-Teanina + Cafeína Suave",
+        "desc": "Favorece la claridad mental sostenida sin el nerviosismo típico del café fuerte."
+      },
+      {
+        "title": "Cero Calorías Naturales",
+        "desc": "Alternativa saludable a refrescos y bebidas azucaradas."
+      }
+    ],
+    "bestTime": {
+      "morning": "A media mañana entre comidas para favorecer alerta mental limpia.",
+      "avoid": "Evita tomarlo justo después de comidas ricas en hierro vegetal o después de las 4 PM."
+    },
+    "howToEat": {
+      "title": "1 a 2 tazas diarias sin azúcar, infusionadas a 75–80 °C.",
+      "bullets": [
+        "No uses agua hirviendo a borbotones: 75–80 °C durante 2–3 minutos evita amargor y protege catequinas.",
+        "Añade unas gotas de jugo de limón fresco para mejorar la absorción de las catequinas.",
+        "Espera 45 minutos tras comidas ricas en hierro antes de beber té verde."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Unas gotas de limón en tu taza de té verde estabilizan las catequinas EGCG durante la digestión, mejorando notablemente su aprovechamiento intestinal."
+    },
+    "faqs": [
+      {
+        "question": "¿Por qué no hervir el agua directamente sobre el té verde?",
+        "answer": "El agua a 100 °C libera exceso de taninos astringentes y da sabor amargo; entre 75 y 80 °C resulta suave y dulce al paladar."
+      }
+    ],
+    "comparisonBestFor": "EGCG y Concentración Serena"
+  },
+  "carrot": {
+    "categorySlug": "vegetables",
+    "name": "Zanahoria",
+    "badge": "Rica en Betacaroteno",
+    "type": "Verduras",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Salud Visual, Piel y Fibra Digestiva",
+    "description": "La zanahoria (Daucus carota) aporta altísimas reservas de alfa y betacarotenos antioxidantes precursores de la vitamina A, junto con fibra saludable y textura crujiente baja en calorías.",
+    "benefits": [
+      {
+        "title": "Protección de la Vista",
+        "desc": "Sus betacarotenos y luteína ayudan a mantener la visión nocturna y salud retiniana."
+      },
+      {
+        "title": "Cuidado de Piel y Mucosas",
+        "desc": "La vitamina A favorece la renovación celular normal de la piel."
+      },
+      {
+        "title": "Fibra Saciente Ligera",
+        "desc": "Ideal cruda como palitos crujientes o cocida en guisos tradicionales."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "En ensaladas con aceite de oliva o palitos crujientes con hummus.",
+      "evening": "Suave en cremas tibias de verduras para cenar ligero."
+    },
+    "howToEat": {
+      "title": "1 a 2 zanahorias medianas al día crudas o ligeramente cocidas con aceite sano.",
+      "bullets": [
+        "Acompaña siempre la zanahoria con aceite de oliva, aguacate o hummus para absorber sus carotenoides.",
+        "Lávala bien o raspa suavemente sin pelar en exceso para conservar fitonutrientes cercanos a la piel.",
+        "Combínala con jengibre y lentejas en cremas tibias nutritivas."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Cocinar ligeramente la zanahoria con un chorrito de aceite de oliva rompe sus paredes celulares rígidas y permite absorber mucho más betacaroteno que cruda sin grasa."
+    },
+    "faqs": [
+      {
+        "question": "¿Cruda o cocida aporta más vitamina A?",
+        "answer": "Cruda aporta fibra masticable y frescor; cocida brevemente junto a aceite saludable aumenta la disponibilidad de betacaroteno."
+      }
+    ],
+    "comparisonBestFor": "Betacarotenos y Salud Ocular"
+  },
+  "orange": {
+    "categorySlug": "fruits",
+    "name": "Naranja",
+    "badge": "Vitamina C Pura",
+    "type": "Fruta",
+    "origin": "Regiones Subtropicales",
+    "bestFor": "Defensas, Hesperidina y Absorción de Hierro",
+    "description": "La naranja entera aporta dosis generosas de vitamina C, flavonoides cítricos como la hesperidina en su parte blanca interior y fibra pectina hidratante.",
+    "benefits": [
+      {
+        "title": "Escudo de Vitamina C",
+        "desc": "Una pieza mediana cubre cerca del 100 % del requerimiento diario antioxidante."
+      },
+      {
+        "title": "Hesperidina Vascular",
+        "desc": "Flavonoide cítrico beneficioso para la circulación y elasticidad capilar."
+      },
+      {
+        "title": "Multiplica el Hierro Vegetal",
+        "desc": "Acompañar legumbres o espinacas con gajos de naranja mejora su absorción mineral."
+      },
+      {
+        "title": "Hidratación y Potasio",
+        "desc": "Refrescante aporte hídrico junto a fibra natural si se come entera."
+      },
+      {
+        "title": "Folato y Fitonutrientes",
+        "desc": "Respalda la renovación celular cotidiana."
+      }
+    ],
+    "bestTime": {
+      "morning": "En gajos enteros a media mañana para hidratación y vitalidad.",
+      "afternoon": "Como postre cítrico tras platos de lentejas o verduras verdes."
+    },
+    "howToEat": {
+      "title": "1 naranja entera al día conservando parte del albedo blanco interno.",
+      "bullets": [
+        "Cómela en gajos enteros en lugar de jugo exprimido para mantener la fibra y evitar picos glucémicos.",
+        "No retires por completo la tela blanca (albedo): allí abunda la hesperidina antioxidante.",
+        "Úsala rallada ligeramente sobre ensaladas o pescado al horno."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La fina capa blanca entre la cáscara y los gajos de la naranja concentra flavonas y hesperidina antioxidantes que suelen perderse al colar el jugo."
+    },
+    "faqs": [
+      {
+        "question": "¿Por qué es preferible comer la naranja entera antes que en jugo?",
+        "answer": "Al masticar los gajos enteros, la fibra intacta ralentiza la absorción de fructosa natural y aporta mucha mayor saciedad."
+      }
+    ],
+    "comparisonBestFor": "Vitamina C y Hesperidina"
+  },
+  "strawberry": {
+    "categorySlug": "fruits",
+    "name": "Fresa",
+    "badge": "Bajas Calorías",
+    "type": "Fruta",
+    "origin": "Cultivo Mundial",
+    "bestFor": "Colágeno, Vitamina C y Control Calórico",
+    "description": "Las fresas son frutos rojos aromáticos con bajísimo aporte calórico (~32 kcal por 100 g), altísima vitamina C, ácido elágico y antocianinas antioxidantes ideales para piel y corazón.",
+    "benefits": [
+      {
+        "title": "Más Vitamina C que Muchos Cítricos",
+        "desc": "Favorece la síntesis natural de colágeno cutáneo y la defensa inmunológica."
+      },
+      {
+        "title": "Muy Bajas en Azúcar y Calorías",
+        "desc": "Excelente opción frutal dulce para planes de control calórico y glucémico."
+      },
+      {
+        "title": "Ácido Elágico y Antocianinas",
+        "desc": "Polifenoles protectores frente al estrés oxidativo."
+      },
+      {
+        "title": "Manganeso y Folato",
+        "desc": "Micronutrientes clave para el metabolismo antioxidante celular."
+      },
+      {
+        "title": "Fibra Suave Hidratante",
+        "desc": "Aporta volumen saciante con gran contenido de agua."
+      }
+    ],
+    "bestTime": {
+      "morning": "En yogur natural, pudín de chía o copos de avena.",
+      "afternoon": "Merienda fresca y ligera sin azúcar añadido."
+    },
+    "howToEat": {
+      "title": "1 taza (150 g) de fresas frescas lavadas justo antes de consumir.",
+      "bullets": [
+        "Lávalas enteras con su pedúnculo verde y retíralo después para que no absorban agua en exceso.",
+        "Combínalas con yogur griego o nueces en lugar de cremas azucaradas.",
+        "Consume las fresas pronto tras comprarlas para aprovechar intacta su vitamina C."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Por cada 100 g, las fresas frescas suelen superar en contenido de vitamina C a muchas naranjas medianas con apenas un tercio de calorías."
+    },
+    "faqs": [
+      {
+        "question": "¿Conviene quitar el tallito verde antes o después de lavar las fresas?",
+        "answer": "Siempre después de lavarlas bajo chorro frío, evitando que entre humedad al interior y conserve su aroma."
+      }
+    ],
+    "comparisonBestFor": "Vitamina C y Bajas Calorías"
+  },
+  "tomato": {
+    "categorySlug": "vegetables",
+    "name": "Tomate",
+    "badge": "Rico en Licopeno",
+    "type": "Verduras",
+    "origin": "América y Mediterráneo",
+    "bestFor": "Licopeno Antioxidante, Piel y Salud Cardíaca",
+    "description": "El tomate (Solanum lycopersicum) es la principal fuente alimentaria de licopeno, un carotenoide protector cardiovascular cuya absorción mejora notablemente al cocinarse ligeramente con aceite de oliva.",
+    "benefits": [
+      {
+        "title": "Licopeno Cardio y Celular",
+        "desc": "Antioxidante liposoluble que protege frente al estrés oxidativo vascular y solar."
+      },
+      {
+        "title": "Potasio y Vitamina C",
+        "desc": "Apoya el equilibrio hídrico y defensas cotidianas con muy pocas calorías."
+      },
+      {
+        "title": "Versatilidad Cruda y Cocida",
+        "desc": "Aporta beneficios complementarios en ensaladas frescas o sofritos suaves caseros."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "En ensaladas mediterráneas o salsa casera natural sobre verduras y proteínas.",
+      "morning": "Rallado fresco sobre pan integral con aceite de oliva virgen extra."
+    },
+    "howToEat": {
+      "title": "1 a 2 tomates maduros diarios combinados con aceite de oliva virgen extra.",
+      "bullets": [
+        "No los guardes en el rincón más frío de la nevera si aún maduran: a temperatura fresca conservan mejor aroma y dulzor.",
+        "Cocina salsas caseras lentas con aceite de oliva para liberar hasta 3 veces más licopeno biodisponible.",
+        "Combínalo con albahaca, aguacate u orégano fresco."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Calentar suavemente el tomate con aceite de oliva virgen extra transforma su licopeno natural a una forma cis que el cuerpo absorbe con mucha mayor eficacia."
+    },
+    "faqs": [
+      {
+        "question": "¿El tomate aporta más licopeno crudo o cocido con aceite?",
+        "answer": "Crudo aporta más vitamina C intacta, mientras que cocido suavemente con aceite de oliva multiplica la absorción de licopeno."
+      }
+    ],
+    "comparisonBestFor": "Licopeno y Salud Vascular"
+  },
+  "pistachios": {
+    "categorySlug": "nuts-seeds",
+    "name": "Pistachos",
+    "badge": "Proteína y Luteína",
+    "type": "Frutos Secos",
+    "origin": "Oriente Medio y Mediterráneo",
+    "bestFor": "Proteína Vegetal, Luteína Ocular y Saciedad Visual",
+    "description": "Los pistachos (Pistacia vera) ofrecen proteínas con todos los aminoácidos esenciales, fibra, potasio y su característico color verde rico en luteína, zeaxantina y clorofila.",
+    "benefits": [
+      {
+        "title": "Luteína para Visión y Antioxidación",
+        "desc": "Único fruto seco con abundantes carotenoides verdes y morados protectores de la mácula."
+      },
+      {
+        "title": "Control Natural de Porciones",
+        "desc": "Comerlos con cáscara ralentiza el ritmo de ingesta y activa antes la saciedad."
+      },
+      {
+        "title": "Vitamina B6 y Potasio",
+        "desc": "Apoyan el metabolismo energético y salud cardiovascular."
+      }
+    ],
+    "bestTime": {
+      "afternoon": "25–30 pistachos sin sal como snack saciante de media tarde.",
+      "evening": "Contienen melatonina natural en cantidades significativas."
+    },
+    "howToEat": {
+      "title": "25 a 30 g diarios (aprox. 40–45 pistachos) al natural y sin sal añadida.",
+      "bullets": [
+        "Elige pistachos tostados en seco o crudos sin sal ni aceites refinados.",
+        "Pelarlos manualmente uno a uno ayuda a controlar la porción sin esfuerzo.",
+        "Pícalos sobre yogur griego, ensaladas de rúcula o platos de quinoa."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Las cáscaras vacías actúan como señal visual natural: estudios muestran que pelarlos uno a uno ayuda a sentir saciedad comiendo menos calorías totales."
+    },
+    "faqs": [
+      {
+        "question": "¿Los pistachos son buenos en planes de control de peso?",
+        "answer": "Sí, en porción medida (~28 g) son de los frutos secos con menor densidad calórica por unidad y mayor aporte de proteína y fibra."
+      }
+    ],
+    "comparisonBestFor": "Luteína y Saciedad Consciente"
+  },
+  "pumpkin-seeds": {
+    "categorySlug": "seeds",
+    "name": "Semillas de Calabaza",
+    "badge": "Zinc y Magnesio",
+    "type": "Semillas",
+    "origin": "América y Cultivo Mundial",
+    "bestFor": "Magnesio, Zinc Inmunitario y Descanso Nocturno",
+    "description": "Las pepitas o semillas de calabaza destacan entre los alimentos vegetales más ricos en zinc, magnesio, hierro y aminoácido triptófano precursor de serotonina y sueño reparador.",
+    "benefits": [
+      {
+        "title": "Riqueza en Zinc y Magnesio",
+        "desc": "Minerales esenciales para el sistema inmunitario, salud prostática, huesos y relajación muscular."
+      },
+      {
+        "title": "Triptófano para el Buen Descanso",
+        "desc": "Apoya la síntesis nocturna de serotonina y melatonina junto con su magnesio relajante."
+      }
+    ],
+    "bestTime": {
+      "morning": "1 cucharada sobre avena, cremas o ensaladas.",
+      "night": "Un pequeño puñado por la tarde o cena ligera apoya la relajación nocturna."
+    },
+    "howToEat": {
+      "title": "15 a 30 g diarios (1–2 cucharadas) crudas o ligeramente tostadas sin sal.",
+      "bullets": [
+        "Tuéstalas suavemente en sartén seca 2 minutos o consúmelas crudas en ensaladas y sopas.",
+        "Combínalas con alimentos ricos en vitamina C (limón o kiwi) para potenciar su hierro vegetal.",
+        "Guárdalas en recipiente hermético fresco alejado de la luz."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Un pequeño puñado de 28 g de semillas de calabaza aporta cerca del 35–40 % del magnesio diario recomendado para la calma neuromuscular."
+    },
+    "faqs": [
+      {
+        "question": "¿Es mejor comer semillas de calabaza crudas o muy tostadas?",
+        "answer": "Crudas o tostadas muy suavemente en seco conservan mejor la vitamina E y grasas saludables sin oxidarse."
+      }
+    ],
+    "comparisonBestFor": "Zinc, Magnesio y Triptófano"
+  }
+}

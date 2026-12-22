@@ -25,6 +25,7 @@ import { FoodItem } from '../../../types/food';
 import { buildAbsoluteSiteUrl, buildBreadcrumbJsonLd } from '@/utils/seoBase';
 import type { ComparedFoodData } from '@/utils/comparisonVerdict';
 import type { SimilarFoodSummary } from '@/utils/foodDetailResolver';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
@@ -57,6 +58,7 @@ interface ProductDetailClientProps {
   initialSimilarFoods?: SimilarFoodSummary[];
   initialComparedTarget?: ComparedFoodData;
   initialComparedCompetitor?: ComparedFoodData;
+  locale?: SupportedLocale;
 }
 
 export default function ProductDetailClient({
@@ -65,7 +67,9 @@ export default function ProductDetailClient({
   initialSimilarFoods,
   initialComparedTarget,
   initialComparedCompetitor,
+  locale = 'en',
 }: ProductDetailClientProps) {
+  const isEs = locale === 'es';
   const params = useParams();
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
@@ -221,14 +225,17 @@ export default function ProductDetailClient({
   };
 
 
+  const homePath = localizePath('/', locale);
+  const foodsPath = localizePath('/healthy-foods', locale);
+
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') {
-      router.push('/');
+      router.push(homePath);
     } else if (navItem === 'Foods') {
-      router.push('/healthy-foods');
+      router.push(foodsPath);
     } else {
-      router.push('/');
+      router.push(homePath);
     }
   };
 
@@ -242,30 +249,33 @@ export default function ProductDetailClient({
 
   const getCategoryInfo = (cat: string) => {
     const c = (cat || '').toLowerCase();
-    if (c.includes('spice') || c.includes('herb')) return { label: 'Spices & Herbs', path: '/healthy-foods/spices' };
-    if (c.includes('dairy') || c.includes('milk')) return { label: 'Milk & Dairy', path: '/healthy-foods/dairy' };
-    if (c.includes('millet')) return { label: 'Millets', path: '/healthy-foods/millets' };
-    if (c.includes('pulse') || c.includes('dal') || c.includes('legume')) return { label: 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' };
-    if (c === 'seeds' || c.includes('seed')) return { label: 'Seeds', path: '/healthy-foods/seeds' };
-    if (c.includes('sweetener') || c.includes('sugar')) return { label: 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' };
-    if (c.includes('beverage') || c.includes('drink')) return { label: 'Beverages', path: '/healthy-foods/beverages' };
-    if (c.includes('oil') || c.includes('fat')) return { label: 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' };
-    if (c.includes('grain') || c.includes('cereal') || c.includes('flour') || c.includes('rice')) return { label: 'Grains & Cereals', path: '/healthy-foods/grains-cereals' };
-    if (c.includes('fish') || c.includes('seafood')) return { label: 'Fish & Seafood', path: '/healthy-foods/fishes' };
-    if (c.includes('meat') || c.includes('poultry')) return { label: 'Meat & Poultry', path: '/healthy-foods/meats' };
-    if (c.includes('egg')) return { label: 'Eggs', path: '/healthy-foods/eggs' };
-    if (c.includes('green') || c.includes('spinach') || c.includes('keerai') || c.includes('leaf')) return { label: 'Spinach & Greens', path: '/healthy-foods/greens' };
-    if (c.includes('veg')) return { label: 'Vegetables', path: '/healthy-foods/vegetables' };
-    if (c.includes('groc')) return { label: 'Groceries', path: '/healthy-foods/groceries' };
-    if (c.includes('nut')) return { label: 'Nuts & Seeds', path: '/healthy-foods/nuts-seeds' };
-    return { label: 'Fruits', path: '/healthy-foods/fruits' };
+    if (c.includes('spice') || c.includes('herb')) return { label: isEs ? 'Especias y Hierbas' : 'Spices & Herbs', path: '/healthy-foods/spices' };
+    if (c.includes('dairy') || c.includes('milk') || c.includes('lácteo')) return { label: isEs ? 'Leche y Lácteos' : 'Milk & Dairy', path: '/healthy-foods/dairy' };
+    if (c.includes('millet') || c.includes('mijo')) return { label: isEs ? 'Mijos' : 'Millets', path: '/healthy-foods/millets' };
+    if (c.includes('pulse') || c.includes('dal') || c.includes('legume') || c.includes('legumbre')) return { label: isEs ? 'Legumbres y Lentejas' : 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' };
+    if (c === 'seeds' || c.includes('seed') || c.includes('semilla')) return { label: isEs ? 'Semillas' : 'Seeds', path: '/healthy-foods/seeds' };
+    if (c.includes('sweetener') || c.includes('sugar') || c.includes('endulzante')) return { label: isEs ? 'Endulzantes' : 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' };
+    if (c.includes('beverage') || c.includes('drink') || c.includes('bebida')) return { label: isEs ? 'Bebidas' : 'Beverages', path: '/healthy-foods/beverages' };
+    if (c.includes('oil') || c.includes('fat') || c.includes('aceite')) return { label: isEs ? 'Aceites y Grasas' : 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' };
+    if (c.includes('grain') || c.includes('cereal') || c.includes('flour') || c.includes('rice')) return { label: isEs ? 'Cereales y Granos' : 'Grains & Cereals', path: '/healthy-foods/grains-cereals' };
+    if (c.includes('fish') || c.includes('seafood') || c.includes('pescado')) return { label: isEs ? 'Pescados y Mariscos' : 'Fish & Seafood', path: '/healthy-foods/fishes' };
+    if (c.includes('meat') || c.includes('poultry') || c.includes('carne')) return { label: isEs ? 'Carnes y Aves' : 'Meat & Poultry', path: '/healthy-foods/meats' };
+    if (c.includes('egg') || c.includes('huevo')) return { label: isEs ? 'Huevos' : 'Eggs', path: '/healthy-foods/eggs' };
+    if (c.includes('green') || c.includes('spinach') || c.includes('keerai') || c.includes('leaf') || c.includes('hoja')) return { label: isEs ? 'Hojas Verdes' : 'Spinach & Greens', path: '/healthy-foods/greens' };
+    if (c.includes('veg') || c.includes('verdura')) return { label: isEs ? 'Verduras' : 'Vegetables', path: '/healthy-foods/vegetables' };
+    if (c.includes('groc') || c.includes('despensa')) return { label: isEs ? 'Despensa' : 'Groceries', path: '/healthy-foods/groceries' };
+    if (c.includes('nut') || c.includes('fruto seco')) return { label: isEs ? 'Frutos Secos' : 'Nuts & Seeds', path: '/healthy-foods/nuts-seeds' };
+    return { label: isEs ? 'Frutas' : 'Fruits', path: '/healthy-foods/fruits' };
   };
 
   const pathname = usePathname() || '';
   const pathParts = pathname.split('/').filter(Boolean);
-  // Detect category from URL (e.g. /healthy-foods/groceries/cloves -> 'groceries')
   const urlCategorySlug =
-    pathParts[0] === 'healthy-foods' && pathParts.length >= 3 ? pathParts[1] : undefined;
+    pathParts[0] === 'es' && pathParts[1] === 'healthy-foods' && pathParts.length >= 4
+      ? pathParts[2]
+      : pathParts[0] === 'healthy-foods' && pathParts.length >= 3
+      ? pathParts[1]
+      : undefined;
 
   const categoryInfo = getCategoryInfo(urlCategorySlug || foodData.category);
 
@@ -290,7 +300,7 @@ export default function ProductDetailClient({
     return undefined;
   };
 
-  const foodCanonicalPath = `${categoryInfo.path}/${foodData.id || foodKey}`;
+  const foodCanonicalPath = `${isEs ? '/es' : ''}${categoryInfo.path}/${foodData.id || foodKey}`;
   const nutritionLd: Record<string, unknown> = {
     '@type': 'NutritionInformation',
     servingSize: foodData.type || 'Per 100g',
@@ -336,14 +346,17 @@ export default function ProductDetailClient({
         onToggleDarkMode={handleToggleDarkMode}
         activeNav={activeNav}
         onNavClick={handleNavClick}
+        locale={locale}
       />
 
       {/* Main Content Layout Container */}
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb
+          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeHref={homePath}
           items={[
-            { label: 'Healthy Foods', path: '/healthy-foods' },
+            { label: isEs ? 'Alimentos Saludables' : 'Healthy Foods', path: foodsPath },
             { label: categoryInfo.label, path: categoryInfo.path },
             { label: foodData.name },
           ]}
@@ -356,6 +369,7 @@ export default function ProductDetailClient({
             <FoodSidebarNav
               activeSection={activeSidebarSection}
               onSectionClick={handleSectionScroll}
+              locale={locale}
             />
           </div>
 
@@ -369,6 +383,7 @@ export default function ProductDetailClient({
                   rating: safeHealthScore.overall,
                   healthScore: safeHealthScore,
                 }}
+                locale={locale}
               />
             </div>
 
@@ -472,18 +487,19 @@ export default function ProductDetailClient({
                 category={foodData.category}
                 servingSize={foodData.type}
                 calories={foodData.calories}
+                locale={locale}
               />
             </div>
             <div className="lg:col-span-3 flex">
-              <BestTimeSection bestTime={safeBestTime} />
+              <BestTimeSection bestTime={safeBestTime} locale={locale} />
             </div>
             <div className="lg:col-span-3 flex">
-              <HealthScoreCard score={safeHealthScore} />
+              <HealthScoreCard score={safeHealthScore} locale={locale} />
             </div>
           </div>
 
           {/* 4. Top Health Benefits Ribbon (12 Columns) */}
-          <TopHealthBenefitsRibbon />
+          <TopHealthBenefitsRibbon locale={locale} />
 
           {/* 5. How to Eat & Did You Know Section (12 Columns) */}
           <HowToEatSection
@@ -493,6 +509,7 @@ export default function ProductDetailClient({
             foodName={foodData.name}
             foodImage={foodData.image}
             isWarning={isDangerItem}
+            locale={locale}
           />
 
           {/* 6. Compare With & Popular Recipes Dual Grid (12 Columns: 50% / 50%) */}
@@ -502,23 +519,25 @@ export default function ProductDetailClient({
               competitor={safeComparison.competitor}
               comparedTarget={initialComparedTarget}
               comparedCompetitor={initialComparedCompetitor}
+              locale={locale}
             />
             <RecipeSuggestionsSection
               foodName={foodData.name}
               recipes={safeRecipes}
+              locale={locale}
             />
           </div>
 
           {/* 7. Similar Foods You May Like Carousel (12 Columns) */}
-          <SimilarFoodsCarousel similarFoods={safeSimilarFoods} />
+          <SimilarFoodsCarousel similarFoods={safeSimilarFoods} locale={locale} />
 
           {/* 8. Frequently Asked Questions Accordions (12 Columns) */}
-          <FaqAccordionSection faqs={safeFaqs} />
+          <FaqAccordionSection faqs={safeFaqs} locale={locale} />
         </div>
       </main>
 
       {/* Footer */}
-      <Footer />
+      <Footer locale={locale} />
     </div>
   );
 }

@@ -1,7 +1,8 @@
 import React from 'react';
 import { Star } from 'lucide-react';
 import { ProgressBar } from '../ui/ProgressBar';
-import i18n from '../../data/i18n/en.json';
+import type { SupportedLocale } from '../../i18n/config';
+import { getDictionary } from '../../i18n/getDictionary';
 
 import { HealthScoreBreakdown } from '../../types/food';
 
@@ -11,9 +12,12 @@ interface HealthScoreCardProps {
     ratingText?: string;
     breakdown?: HealthScoreBreakdown | Record<string, any>;
   };
+  locale?: SupportedLocale;
 }
 
-export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
+export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score, locale = 'en' }) => {
+  const dict = getDictionary(locale);
+  const isEs = locale === 'es';
   const overallNum =
     typeof score?.overall === 'number'
       ? score.overall > 10
@@ -27,11 +31,17 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
   const ratingText =
     score?.ratingText ||
     (overallNum >= 9
-      ? 'Exceptional'
+      ? isEs
+        ? 'Excepcional'
+        : 'Exceptional'
       : overallNum >= 8
-      ? 'Excellent'
+      ? dict.healthScore.excellent
       : overallNum >= 6
-      ? 'Moderate / Limit'
+      ? isEs
+        ? 'Moderado / Limitar'
+        : 'Moderate / Limit'
+      : isEs
+      ? 'Limitar / Evitar'
       : 'Limit / Avoid');
 
   const starCount = Math.max(1, Math.min(5, Math.round(overallNum / 2)));
@@ -90,7 +100,7 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
       }`}
     >
       <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-        {i18n.healthScore.title}
+        {dict.healthScore.title}
       </h3>
 
       <div className="flex items-center gap-4">
@@ -123,7 +133,7 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score }) => {
         {/* Individual Breakdown Bars */}
         <div className="flex-1 space-y-2">
           {itemsToRender.map(([key, val]) => {
-            const i18nLabel = (i18n.healthScore.breakdown as Record<string, string>)[key];
+            const i18nLabel = (dict.healthScore.breakdown as Record<string, string>)[key];
             const label = i18nLabel || (key.charAt(0).toUpperCase() + key.slice(1));
             const numVal = typeof val === 'number' ? (val > 10 ? val / 10 : val) : 8.0;
             return (

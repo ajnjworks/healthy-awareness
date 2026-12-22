@@ -27,21 +27,34 @@ import {
   Sparkles,
   Coffee,
   Milk,
-  Sprout
+  Sprout,
+  Globe,
+  Check
 } from 'lucide-react';
 import { useRouter, usePathname } from 'next/navigation';
 import Link from 'next/link';
 
-import i18n from '../../data/i18n/en.json';
 import siteStats from '../../data/siteStats.json';
 import { SearchAutocomplete } from '../search/SearchAutocomplete';
 import { BrandLogoMark } from '../common/BrandLogoMark';
+import {
+  SUPPORTED_LOCALES,
+  LOCALE_META,
+  getLocaleFromPathname,
+  getLocaleSwitchHref,
+  localizePath,
+  stripLocalePrefix,
+  type SupportedLocale,
+} from '@/i18n/config';
+import { getDictionary } from '@/i18n/getDictionary';
+import enDict from '../../data/i18n/en.json';
 
 interface NavbarProps {
   darkMode: boolean;
   onToggleDarkMode: () => void;
   activeNav: string;
   onNavClick: (navItem: string) => void;
+  locale?: SupportedLocale;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -49,14 +62,26 @@ export const Navbar: React.FC<NavbarProps> = ({
   onToggleDarkMode,
   activeNav,
   onNavClick,
+  locale,
 }) => {
   const router = useRouter();
   const pathname = usePathname();
+  const activeLocale = locale || getLocaleFromPathname(pathname);
+  const dict = getDictionary(activeLocale);
+  const navDict = dict.nav as typeof enDict.nav & {
+    searchPlaceholder?: string;
+    explorePrefix?: string;
+    exploreSuffix?: string;
+    seasonalProduce?: string;
+  };
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [categoriesDropdownOpen, setCategoriesDropdownOpen] = useState(false);
   const [exploreDropdownOpen, setExploreDropdownOpen] = useState(false);
   const [mobileExploreOpen, setMobileExploreOpen] = useState(false);
   const [mobileFoodsOpen, setMobileFoodsOpen] = useState(false);
+  const [languageMenuOpen, setLanguageMenuOpen] = useState<'desktop' | 'mobile' | null>(null);
+  const desktopLanguageRef = useRef<HTMLDivElement | null>(null);
+  const mobileLanguageRef = useRef<HTMLDivElement | null>(null);
 
   const renderGlobalSearchForm = (
     formClassName: string,
@@ -66,7 +91,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     <SearchAutocomplete
       inputName="navSearch"
       ariaLabel="Search fruits, vegetables, groceries, meats, and more"
-      placeholder="Search fruits, vegetables, groceries, meats, etc..."
+      placeholder={navDict.searchPlaceholder || 'Search fruits, vegetables, groceries, meats, etc...'}
       inputWrapperClassName={formClassName}
       formClassName="relative flex items-center w-full"
       iconClassName="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 absolute left-3 pointer-events-none"
@@ -86,7 +111,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const exploreTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
-    if (!categoriesDropdownOpen && !exploreDropdownOpen && !mobileMenuOpen) {
+    if (!categoriesDropdownOpen && !exploreDropdownOpen && !mobileMenuOpen && !languageMenuOpen) {
       return;
     }
     const onKeyDown = (e: KeyboardEvent) => {
@@ -94,11 +119,25 @@ export const Navbar: React.FC<NavbarProps> = ({
         setCategoriesDropdownOpen(false);
         setExploreDropdownOpen(false);
         setMobileMenuOpen(false);
+        setLanguageMenuOpen(null);
+      }
+    };
+    const onPointerDown = (e: MouseEvent) => {
+      if (!languageMenuOpen) return;
+      const target = e.target as Node;
+      const inDesktop = desktopLanguageRef.current?.contains(target);
+      const inMobile = mobileLanguageRef.current?.contains(target);
+      if (!inDesktop && !inMobile) {
+        setLanguageMenuOpen(null);
       }
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [categoriesDropdownOpen, exploreDropdownOpen, mobileMenuOpen]);
+    document.addEventListener('mousedown', onPointerDown);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('mousedown', onPointerDown);
+    };
+  }, [categoriesDropdownOpen, exploreDropdownOpen, mobileMenuOpen, languageMenuOpen]);
 
   const handleMouseEnter = (type: 'foods' | 'explore') => {
     if (type === 'foods') {
@@ -123,12 +162,12 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   const navLinks = [
-    { id: 'Home', label: i18n.nav.home, path: '/' },
-    { id: 'Foods', label: i18n.nav.foods, path: '/healthy-foods', hasSubmenu: true, submenuType: 'foods' },
-    { id: 'Explore', label: i18n.nav.discover, hasSubmenu: true, submenuType: 'explore' },
-    { id: 'Healthy Tips', label: i18n.nav.healthyTips, path: '/healthy-tips' },
-    { id: 'About Us', label: i18n.nav.aboutUs, path: '/about-us' },
-    { id: 'Contact Us', label: i18n.nav.contactUs, path: '/contact-us' },
+    { id: 'Home', label: dict.nav.home, path: activeLocale === 'en' ? '/' : LOCALE_META[activeLocale].pathPrefix },
+    { id: 'Foods', label: dict.nav.foods, path: localizePath('/healthy-foods', activeLocale), hasSubmenu: true, submenuType: 'foods' },
+    { id: 'Explore', label: dict.nav.discover, hasSubmenu: true, submenuType: 'explore' },
+    { id: 'Healthy Tips', label: dict.nav.healthyTips, path: localizePath('/healthy-tips', activeLocale) },
+    { id: 'About Us', label: dict.nav.aboutUs, path: localizePath('/about-us', activeLocale) },
+    { id: 'Contact Us', label: dict.nav.contactUs, path: localizePath('/contact-us', activeLocale) },
   ];
 
   const categorySubmenu = [
@@ -263,31 +302,31 @@ export const Navbar: React.FC<NavbarProps> = ({
   const exploreSubmenu = [
     {
       id: 'seasonal-foods',
-      label: 'Seasonal Foods',
-      subtitle: 'Discover fresh & in-season produce',
+      label: dict.nav.seasonalFoods,
+      subtitle: activeLocale === 'es' ? 'Frutas y verduras frescas de cada estación' : 'Discover fresh & in-season produce',
       icon: <Calendar className="w-4 h-4 text-emerald-500" />,
-      path: '/seasonal-foods',
+      path: localizePath('/seasonal-foods', activeLocale),
     },
     {
       id: 'compare-foods',
-      label: 'Compare Foods',
-      subtitle: 'Side-by-side nutritional comparison',
+      label: dict.nav.compareFoods,
+      subtitle: activeLocale === 'es' ? 'Comparación nutricional lado a lado' : 'Side-by-side nutritional comparison',
       icon: <ArrowLeftRight className="w-4 h-4 text-amber-500" />,
-      path: '/compare-foods',
+      path: localizePath('/compare-foods', activeLocale),
     },
     {
       id: 'articles',
-      label: 'Health Articles',
-      subtitle: 'Science-backed nutrition guides & tips',
+      label: dict.nav.articles,
+      subtitle: activeLocale === 'es' ? 'Guías y consejos basados en ciencia' : 'Science-backed nutrition guides & tips',
       icon: <BookOpen className="w-4 h-4 text-sky-500" />,
-      path: '/articles',
+      path: localizePath('/articles', activeLocale),
     },
     {
       id: 'recipes',
-      label: i18n.nav.recipes,
-      subtitle: 'Wholesome bowls, smoothies & clean meals',
+      label: dict.nav.recipes,
+      subtitle: activeLocale === 'es' ? 'Platos, batidos y comidas saludables' : 'Wholesome bowls, smoothies & clean meals',
       icon: <Utensils className="w-4 h-4 text-rose-500" />,
-      path: '/recipes',
+      path: localizePath('/recipes', activeLocale),
     },
   ];
 
@@ -317,6 +356,92 @@ export const Navbar: React.FC<NavbarProps> = ({
       ids: ['nuts-seeds', 'seeds', 'spices', 'cooking-oils', 'sweeteners'],
     },
   ];
+
+  const renderLanguageDropdown = (slot: 'desktop' | 'mobile') => {
+    const isOpen = languageMenuOpen === slot;
+    const activeMeta = LOCALE_META[activeLocale];
+
+    return (
+      <div
+        ref={slot === 'desktop' ? desktopLanguageRef : mobileLanguageRef}
+        className="relative shrink-0"
+      >
+        <button
+          type="button"
+          onClick={() => setLanguageMenuOpen(isOpen ? null : slot)}
+          aria-label={`${dict.nav.language}: ${activeMeta.nativeLabel}`}
+          aria-haspopup="menu"
+          aria-expanded={isOpen}
+          title={`${dict.nav.language} (${activeMeta.nativeLabel})`}
+          className="h-9 sm:h-10 px-2.5 sm:px-3 rounded-full inline-flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 border border-slate-300/90 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:bg-emerald-50 hover:border-emerald-300 dark:hover:bg-slate-700 dark:hover:border-emerald-600 shadow-xs text-xs font-extrabold transition-all cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+        >
+          <Globe className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-600 dark:text-emerald-400 shrink-0" aria-hidden="true" />
+          <span className="tracking-wide">{activeMeta.shortLabel}</span>
+          <ChevronDown
+            className={`w-3.5 h-3.5 text-slate-500 dark:text-slate-400 transition-transform duration-150 ${
+              isOpen ? 'rotate-180' : ''
+            }`}
+            aria-hidden="true"
+          />
+        </button>
+
+        {isOpen && (
+          <div
+            role="menu"
+            aria-label={dict.nav.language}
+            className="absolute right-0 mt-2 w-48 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl py-1.5 z-50"
+          >
+            <div className="px-3.5 py-1.5 border-b border-slate-100 dark:border-slate-800">
+              <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                {dict.nav.language}
+              </span>
+            </div>
+            <div className="p-1.5 space-y-0.5">
+              {SUPPORTED_LOCALES.map((loc) => {
+                const isCurrent = activeLocale === loc;
+                const meta = LOCALE_META[loc];
+                return (
+                  <Link
+                    key={loc}
+                    role="menuitemradio"
+                    aria-checked={isCurrent}
+                    href={getLocaleSwitchHref(loc, pathname)}
+                    lang={meta.htmlLang}
+                    hrefLang={meta.htmlLang}
+                    onClick={() => {
+                      setLanguageMenuOpen(null);
+                      setMobileMenuOpen(false);
+                    }}
+                    className={`flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-xs font-bold transition-colors ${
+                      isCurrent
+                        ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
+                        : 'text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800/80'
+                    }`}
+                  >
+                    <span className="flex items-center gap-2">
+                      <span
+                        className={`inline-flex items-center justify-center w-6 h-5 rounded-md text-[10px] font-black ${
+                          isCurrent
+                            ? 'bg-emerald-600 text-white'
+                            : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
+                        }`}
+                      >
+                        {meta.shortLabel}
+                      </span>
+                      <span>{meta.nativeLabel}</span>
+                    </span>
+                    {isCurrent && (
+                      <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" aria-hidden="true" />
+                    )}
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  };
 
   const renderThemeToggleButton = () => (
     <button
@@ -368,15 +493,16 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Desktop Navigation Links (Visible on Large screens >= 1024px) */}
           <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => {
+              const canonicalPath = stripLocalePrefix(pathname);
               const isActive =
                 activeNav === link.id ||
-                (link.path === '/' && pathname === '/') ||
-                (link.submenuType === 'foods' && (pathname?.startsWith('/healthy-foods') || activeNav === 'Foods')) ||
+                (link.id === 'Home' && canonicalPath === '/') ||
+                (link.submenuType === 'foods' && (canonicalPath.startsWith('/healthy-foods') || activeNav === 'Foods')) ||
                 (link.submenuType === 'explore' &&
-                  (['/seasonal-foods', '/compare-foods', '/articles', '/recipes'].some((p) => pathname?.startsWith(p)) ||
+                  (['/seasonal-foods', '/compare-foods', '/articles', '/recipes'].some((p) => canonicalPath.startsWith(p)) ||
                     ['Compare', 'Articles', 'Seasonal Foods', 'Healthy Recipes', 'Recipes'].includes(activeNav))) ||
                 (activeNav === 'AboutUs' && link.id === 'About Us') ||
-                (Boolean(link.path) && link.path !== '/' && Boolean(pathname?.startsWith(link.path!)));
+                (Boolean(link.path) && link.id !== 'Home' && Boolean(pathname?.startsWith(link.path!)));
 
               if (link.hasSubmenu) {
                 const isFoods = link.submenuType === 'foods';
@@ -514,19 +640,19 @@ export const Navbar: React.FC<NavbarProps> = ({
                                 </div>
                                 <div className="flex items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
                                   <Link
-                                    href="/compare-foods"
+                                    href={localizePath('/compare-foods', activeLocale)}
                                     onClick={() => setIsOpen(false)}
                                     className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
                                   >
-                                    Compare Foods
+                                    {dict.nav.compareFoods}
                                   </Link>
                                   <span>•</span>
                                   <Link
-                                    href="/seasonal-foods"
+                                    href={localizePath('/seasonal-foods', activeLocale)}
                                     onClick={() => setIsOpen(false)}
                                     className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
                                   >
-                                    Seasonal Produce
+                                    {navDict.seasonalProduce || 'Seasonal Produce'}
                                   </Link>
                                 </div>
                               </div>
@@ -590,10 +716,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             })}
           </nav>
 
-          {/* Right Action Utilities (Search Input + Theme) */}
-          <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
+          {/* Right Action Utilities (Search Input + Language + Theme) */}
+          <div className="hidden lg:flex items-center gap-2 xl:gap-2.5 shrink-0">
             {/* Top Search Bar */}
-            {renderGlobalSearchForm('shrink-0', 'pl-8 pr-8 py-1.5 text-xs w-40 xl:w-56')}
+            {renderGlobalSearchForm('shrink-0', 'pl-8 pr-8 py-1.5 text-xs w-40 xl:w-52')}
+
+            {/* Language dropdown */}
+            {renderLanguageDropdown('desktop')}
 
             {/* Dark/Light mode toggle */}
             {renderThemeToggleButton()}
@@ -604,8 +733,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             {renderGlobalSearchForm('w-full', 'w-full pl-8 pr-9 py-1.5 text-xs')}
           </div>
 
-          {/* Mobile & Tablet menu (hamburger + dark mode button - always visible on < 1024px including landscape phones) */}
-          <div className="flex lg:hidden items-center gap-2 shrink-0">
+          {/* Mobile & Tablet menu (language + theme + hamburger) */}
+          <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
+            {renderLanguageDropdown('mobile')}
             {renderThemeToggleButton()}
             <button
               type="button"

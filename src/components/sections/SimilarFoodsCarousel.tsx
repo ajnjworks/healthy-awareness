@@ -5,6 +5,8 @@ import { Star } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { getFoodUrl } from '../../utils/foodUrl';
 
+import { localizePath, type SupportedLocale } from '../../i18n/config';
+
 interface SimilarFoodItem {
   id: string;
   name: string;
@@ -14,9 +16,11 @@ interface SimilarFoodItem {
 
 interface SimilarFoodsCarouselProps {
   similarFoods?: SimilarFoodItem[];
+  locale?: SupportedLocale;
 }
 
 export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
+  locale = 'en',
   similarFoods = [
     {
       id: 'banana',
@@ -57,6 +61,7 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
   ],
 }) => {
   const router = useRouter();
+  const isEs = locale === 'es';
 
   if (!similarFoods || similarFoods.length === 0) {
     return null;
@@ -67,23 +72,29 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between">
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-          Similar Foods You May Like
+          {isEs ? 'Alimentos Similares que Podrían Gustarte' : 'Similar Foods You May Like'}
         </h3>
       </div>
 
       {/* 6-Column Grid Layout matching 12-column full page width */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
-        {similarFoods.map((item) => (
+        {similarFoods.map((item) => {
+          const itemPath = localizePath(getFoodUrl(item.id), locale);
+          return (
           <div
             key={item.id}
             role="link"
             tabIndex={0}
-            aria-label={`View ${item.name} nutrition details`}
-            onClick={() => router.push(getFoodUrl(item.id))}
+            aria-label={
+              isEs
+                ? `Ver detalles nutricionales de ${item.name}`
+                : `View ${item.name} nutrition details`
+            }
+            onClick={() => router.push(itemPath)}
             onKeyDown={(e) => {
               if (e.key === 'Enter' || e.key === ' ') {
                 e.preventDefault();
-                router.push(getFoodUrl(item.id));
+                router.push(itemPath);
               }
             }}
             className="group bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-lg hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-1 transition-all duration-300 w-full cursor-pointer text-center space-y-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
@@ -109,7 +120,8 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
               </div>
             </div>
           </div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );

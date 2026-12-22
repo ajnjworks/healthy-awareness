@@ -1,0 +1,164 @@
+{
+  "hero": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Encuentra respuestas claras sobre alimentación saludable, nutrición diaria y cómo aprovechar nuestro sitio.",
+    "searchPlaceholder": "Busca tu pregunta...",
+    "graphic": "/images/banners/faqs.webp"
+  },
+  "items": [
+    {
+      "id": "faq-1",
+      "topicId": "general",
+      "category": "General",
+      "question": "¿Qué es Healthy Awareness?",
+      "answer": "Healthy Awareness es una plataforma confiable que ofrece información respaldada por evidencia sobre alimentos, nutrición, consejos saludables, recetas y comparaciones. Nuestro objetivo es ayudarte a tomar mejores decisiones alimentarias para vivir más y mejor.",
+      "icon": "Sprout",
+      "badgeColor": "bg-emerald-100 text-emerald-700 border-emerald-200"
+    },
+    {
+      "id": "faq-2",
+      "topicId": "nutrition",
+      "category": "Alimentos y Nutrición",
+      "question": "¿Cómo encuentro la información nutricional de un alimento?",
+      "answer": "Puedes usar el buscador superior o explorar la sección de Alimentos Saludables por categoría. Cada ficha muestra macronutrientes, vitaminas, minerales, puntuación de salud y guía de consumo.",
+      "icon": "Apple",
+      "badgeColor": "bg-green-100 text-green-700 border-green-200"
+    },
+    {
+      "id": "faq-3",
+      "topicId": "health",
+      "category": "Condiciones de Salud",
+      "question": "¿Sus recomendaciones ayudan en condiciones médicas?",
+      "answer": "Nuestro contenido se basa en investigación nutricional y destaca alimentos beneficiosos para defensas, corazón, digestión y control glucémico. Aun así, consulta siempre a un médico o nutricionista clínico para tratamientos específicos.",
+      "icon": "Heart",
+      "badgeColor": "bg-rose-100 text-rose-700 border-rose-200"
+    },
+    {
+      "id": "faq-4",
+      "topicId": "recipes",
+      "category": "Recetas",
+      "question": "¿Las recetas del sitio son saludables?",
+      "answer": "Sí. Todas nuestras recetas están pensadas con ingredientes naturales y ricos en nutrientes, sin azúcares refinados innecesarios y con información clara de calorías y proteínas.",
+      "icon": "Utensils",
+      "badgeColor": "bg-amber-100 text-amber-700 border-amber-200"
+    },
+    {
+      "id": "faq-5",
+      "topicId": "tips",
+      "category": "Consejos Saludables",
+      "question": "¿Con qué frecuencia publican consejos y guías nuevas?",
+      "answer": "Actualizamos y ampliamos semanalmente nuestras guías de bienestar, hábitos estacionales y consejos diarios basados en nutrición práctica.",
+      "icon": "Leaf",
+      "badgeColor": "bg-emerald-100 text-emerald-700 border-emerald-200"
+    },
+    {
+      "id": "faq-6",
+      "topicId": "seasonal",
+      "category": "Alimentos de Temporada",
+      "question": "¿Por qué conviene comer alimentos de temporada?",
+      "answer": "Elegir frutas y verduras de temporada garantiza mayor concentración de nutrientes, mejor sabor natural, menor huella ambiental y mejor precio en el mercado.",
+      "icon": "Calendar",
+      "badgeColor": "bg-sky-100 text-sky-700 border-sky-200"
+    },
+    {
+      "id": "faq-7",
+      "topicId": "compare",
+      "category": "Comparar",
+      "question": "¿Cómo funciona el comparador de alimentos?",
+      "answer": "Nuestra herramienta de comparación te permite enfrentar dos alimentos lado a lado para analizar al instante calorías, proteínas, fibra, vitaminas, perfil glucémico y puntuación de salud.",
+      "icon": "ArrowLeftRight",
+      "badgeColor": "bg-purple-100 text-purple-700 border-purple-200"
+    },
+    {
+      "id": "faq-8",
+      "topicId": "account",
+      "category": "Cuenta y Sitio Web",
+      "question": "¿Necesito crear una cuenta para usar el sitio?",
+      "answer": "No necesitas registrarte. Puedes acceder libremente a todas las guías, datos nutricionales, tarjetas de estado 9:16, comparaciones y consejos saludables.",
+      "icon": "User",
+      "badgeColor": "bg-teal-100 text-teal-700 border-teal-200"
+    },
+    {
+      "id": "faq-9",
+      "topicId": "privacy",
+      "category": "Privacidad y Datos",
+      "question": "¿Mi información personal está segura con ustedes?",
+      "answer": "Sí, respetamos tu privacidad. Nunca vendemos datos personales. Puedes consultar todos los detalles en nuestra Política de Privacidad.",
+      "icon": "Lock",
+      "badgeColor": "bg-amber-100 text-amber-700 border-amber-200"
+    },
+    {
+      "id": "faq-10",
+      "topicId": "others",
+      "category": "Otros",
+      "question": "¿Cómo puedo contactar al equipo de Healthy Awareness?",
+      "answer": "Puedes escribirnos cuando lo necesites desde la página Contáctanos o enviarnos un correo directo a hello@healthyawareness.com.",
+      "icon": "HelpCircle",
+      "badgeColor": "bg-slate-100 text-slate-700 border-slate-200"
+    }
+  ],
+  "popularQuestions": [
+    "Healthy Awareness",
+    "comparador",
+    "recetas",
+    "temporada",
+    "nutricional"
+  ],
+  "topics": [
+    {
+      "id": "all",
+      "label": "Todos los Temas",
+      "icon": "Grid"
+    },
+    {
+      "id": "general",
+      "label": "General",
+      "icon": "Sprout"
+    },
+    {
+      "id": "nutrition",
+      "label": "Alimentos y Nutrición",
+      "icon": "Apple"
+    },
+    {
+      "id": "health",
+      "label": "Condiciones de Salud",
+      "icon": "Heart"
+    },
+    {
+      "id": "recipes",
+      "label": "Recetas",
+      "icon": "Utensils"
+    },
+    {
+      "id": "tips",
+      "label": "Consejos Saludables",
+      "icon": "Leaf"
+    },
+    {
+      "id": "seasonal",
+      "label": "Alimentos de Temporada",
+      "icon": "Calendar"
+    },
+    {
+      "id": "compare",
+      "label": "Comparar",
+      "icon": "ArrowLeftRight"
+    },
+    {
+      "id": "account",
+      "label": "Cuenta y Sitio Web",
+      "icon": "User"
+    },
+    {
+      "id": "privacy",
+      "label": "Privacidad y Datos",
+      "icon": "Lock"
+    },
+    {
+      "id": "others",
+      "label": "Otros",
+      "icon": "HelpCircle"
+    }
+  ]
+}
