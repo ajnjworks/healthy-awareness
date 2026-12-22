@@ -2017,8 +2017,8 @@
     {
       "id": "pomelo",
       "name": "Pomelo",
-      "score": 8.5,
-      "subtitle": "Nutrient-rich fruit promoting daily vitality & wellness",
+      "score": 8.9,
+      "subtitle": "Largest citrus fruit (Citrus maxima), crisp segments rich in Vitamin C & naringin",
       "category": "citrus",
       "botanicalName": "Citrus maxima",
       "originClimate": "Tropical",
@@ -2028,6 +2028,10 @@
           "icon": "Sun"
         },
         {
+          "label": "Potassium: 216mg",
+          "icon": "Zap"
+        },
+        {
           "label": "Fiber: 1.0g",
           "icon": "Droplets"
         }
@@ -2035,8 +2039,16 @@
       "image": "/fruits/images/pomelo.webp",
       "benefits": [
         {
-          "id": "brain",
-          "name": "Brain & Focus"
+          "id": "immunity",
+          "name": "Immune Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Heart & Vascular"
+        },
+        {
+          "id": "digestion",
+          "name": "Gentle Digestion"
         }
       ],
       "nutritionDetails": {
@@ -2050,8 +2062,8 @@
         "vitaminC_mg": 61,
         "potassium_mg": 216
       },
-      "calories_kcal": 50,
-      "calories": 50
+      "calories_kcal": 38,
+      "calories": 38
     },
     {
       "id": "persimmon",
@@ -4067,7 +4079,7 @@
       "score": 9.3,
       "subtitle": "High-potassium heritage plantain delivering sustained energy and gentle digestion",
       "category": "tropical",
-      "botanicalName": "Musa paradisiaca 'Nendran'",
+      "botanicalName": "Musa paradisiaca 'Kerala Plantain'",
       "originClimate": "Tropical",
       "nutrients": [
         {
@@ -4122,7 +4134,7 @@
       "score": 9.2,
       "subtitle": "Aromatic miniature dessert banana with delicate sweetness and easy digestibility",
       "category": "tropical",
-      "botanicalName": "Musa acuminata 'Ney Poovan'",
+      "botanicalName": "Musa acuminata 'Ney Mysore Banana'",
       "originClimate": "Tropical",
       "nutrients": [
         {
@@ -4173,7 +4185,7 @@
       "score": 9.1,
       "subtitle": "Silky melt-in-mouth dessert banana revered in traditional wellness for cooling digestive harmony",
       "category": "tropical",
-      "botanicalName": "Musa acuminata 'Rasthali'",
+      "botanicalName": "Musa acuminata 'Silk Banana'",
       "originClimate": "Tropical",
       "nutrients": [
         {
@@ -4224,7 +4236,7 @@
       "score": 9,
       "subtitle": "Classic sweet-tangy daily table banana packed with prebiotic soluble fiber and electrolytes",
       "category": "tropical",
-      "botanicalName": "Musa acuminata 'Poovan'",
+      "botanicalName": "Musa acuminata 'Mysore Banana'",
       "originClimate": "Tropical",
       "nutrients": [
         {
@@ -5925,6 +5937,324 @@
       },
       "calories_kcal": 53,
       "calories": 53
+    },
+    {
+      "id": "navel-orange",
+      "name": "Navel Orange",
+      "score": 9.3,
+      "subtitle": "Easy-to-peel seedless sweet orange prized for Vitamin C, hesperidin & juicy wedges",
+      "category": "citrus",
+      "botanicalName": "Citrus × sinensis 'Washington Navel'",
+      "originClimate": "Subtropical & Mediterranean",
+      "nutrients": [
+        {
+          "label": "Vit C: 59mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.2g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 166mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/navel-orange.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Vitamin C Shield"
+        },
+        {
+          "id": "heart",
+          "name": "Hesperidin Circulation"
+        },
+        {
+          "id": "digestion",
+          "name": "Gentle Pectin Fiber"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 49,
+        "carbohydrates_g": 12.5,
+        "fiber_g": 2.2,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 8.5,
+        "vitaminC_mg": 59,
+        "potassium_mg": 166
+      },
+      "badge": "Seedless Classic",
+      "badgeType": "immunity",
+      "calories_kcal": 49,
+      "calories": 49
+    },
+    {
+      "id": "cara-cara-orange",
+      "name": "Cara Cara Orange (Pink Navel)",
+      "score": 9.5,
+      "subtitle": "Sweet ruby-pink seedless navel orange bursting with lycopene, beta-carotene & low acidity",
+      "category": "citrus",
+      "botanicalName": "Citrus × sinensis 'Cara Cara'",
+      "originClimate": "Subtropical Regions (Venezuela / California)",
+      "nutrients": [
+        {
+          "label": "Vit C: 64mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.4g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 174mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/cara-cara-orange.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Dual Carotenoid & Vit C"
+        },
+        {
+          "id": "heart",
+          "name": "Lycopene Vascular Shield"
+        },
+        {
+          "id": "digestion",
+          "name": "Low-Acid Gentle Comfort"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 51,
+        "carbohydrates_g": 12.8,
+        "fiber_g": 2.4,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 9,
+        "vitaminC_mg": 64,
+        "potassium_mg": 174
+      },
+      "badge": "Lycopene & Vit C",
+      "badgeType": "superfood",
+      "calories_kcal": 51,
+      "calories": 51
+    },
+    {
+      "id": "nagpur-orange",
+      "name": "Nagpur Orange (Santra)",
+      "score": 9.2,
+      "subtitle": "Fragrant loose-skinned Indian Santra orange balanced in sweet-tangy juice & nobiletin",
+      "category": "citrus",
+      "botanicalName": "Citrus reticulata 'Nagpur'",
+      "originClimate": "Central India (Vidarbha / Nagpur)",
+      "nutrients": [
+        {
+          "label": "Vit C: 32mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 1.8g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 160mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/nagpur-orange.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Citrus Flavonoid Boost"
+        },
+        {
+          "id": "heart",
+          "name": "Metabolic Lipid Support"
+        },
+        {
+          "id": "digestion",
+          "name": "Appetite & Hydration"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 47,
+        "carbohydrates_g": 11.8,
+        "fiber_g": 1.8,
+        "protein_g": 0.8,
+        "fat_g": 0.2,
+        "sugars_g": 9.2,
+        "vitaminC_mg": 32,
+        "potassium_mg": 160
+      },
+      "badge": "Indian Winter Santra",
+      "badgeType": "popular",
+      "calories_kcal": 47,
+      "calories": 47
+    },
+    {
+      "id": "narthangai",
+      "name": "Citron",
+      "score": 9.1,
+      "subtitle": "Fragrant South Indian citron rich in aromatic rind oils, pectin fiber & digestive acids",
+      "category": "citrus",
+      "botanicalName": "Citrus medica",
+      "originClimate": "South India & Himalayan Foothills",
+      "nutrients": [
+        {
+          "label": "Vit C: 40mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.6g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 145mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/narthangai.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Bile & Appetite Support"
+        },
+        {
+          "id": "immunity",
+          "name": "Rind Bioflavonoids & Vit C"
+        },
+        {
+          "id": "energy",
+          "name": "Very Low Sugar Profile"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 7.8,
+        "fiber_g": 2.6,
+        "protein_g": 0.8,
+        "fat_g": 0.2,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 40,
+        "potassium_mg": 145
+      },
+      "badge": "Digestive Traditional Citrus",
+      "badgeType": "immunity",
+      "calories_kcal": 32,
+      "calories": 32
+    },
+    {
+      "id": "seedless-watermelon",
+      "name": "Seedless Watermelon",
+      "score": 9.2,
+      "subtitle": "Crisp seed-free red watermelon loaded with 91% water, L-citrulline & lycopene",
+      "category": "melons",
+      "botanicalName": "Citrullus lanatus",
+      "originClimate": "Tropical & Warm Temperate Climates",
+      "nutrients": [
+        {
+          "label": "Vit C: 8.1mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 0.4g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 112mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/seedless-watermelon.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Rapid Natural Hydration"
+        },
+        {
+          "id": "heart",
+          "name": "L-Citrulline & Lycopene"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Sun Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": 7.6,
+        "fiber_g": 0.4,
+        "protein_g": 0.6,
+        "fat_g": 0.2,
+        "sugars_g": 6.2,
+        "vitaminC_mg": 8.1,
+        "potassium_mg": 112
+      },
+      "badge": "Lycopene & Hydration",
+      "badgeType": "energy",
+      "calories_kcal": 30,
+      "calories": 30
+    },
+    {
+      "id": "sugar-baby-watermelon",
+      "name": "Sugar Baby Watermelon (Icebox)",
+      "score": 9.2,
+      "subtitle": "Compact dark-rind icebox watermelon celebrated for dense, deeply crimson sweet flesh",
+      "category": "melons",
+      "botanicalName": "Citrullus lanatus 'Sugar Baby'",
+      "originClimate": "Warm Temperate & Tropical Regions",
+      "nutrients": [
+        {
+          "label": "Vit C: 8.5mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 0.5g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 118mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/sugar-baby-watermelon.webp",
+      "benefits": [
+        {
+          "id": "heart",
+          "name": "Dense Crimson Lycopene"
+        },
+        {
+          "id": "energy",
+          "name": "Electrolyte Recovery"
+        },
+        {
+          "id": "immunity",
+          "name": "Natural Antioxidants"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 8.1,
+        "fiber_g": 0.5,
+        "protein_g": 0.7,
+        "fat_g": 0.2,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 8.5,
+        "potassium_mg": 118
+      },
+      "badge": "Concentrated Sweetness",
+      "badgeType": "popular",
+      "calories_kcal": 32,
+      "calories": 32
     }
   ]
 }

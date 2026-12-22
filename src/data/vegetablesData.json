@@ -4450,7 +4450,7 @@
       "id": "turkey-berry",
       "name": "Turkey Berry (Wild Pea Eggplant)",
       "score": 9.5,
-      "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & vatha kuzhambu",
+      "subtitle": "Nutrient-dense botanical berry renowned in Tamil cuisine for iron abundance, digestive health & traditional spiced stews",
       "category": "solanaceous",
       "botanicalName": "Solanum torvum",
       "originClimate": "Tropical & Subtropical",
@@ -4656,7 +4656,7 @@
       "score": 9.4,
       "subtitle": "Fiery tiny wild Bird's Eye chillies packed with potent capsaicin, Vitamin C & metabolism support",
       "category": "peppers",
-      "botanicalName": "Capsicum frutescens (Kanthari Mulagu)",
+      "botanicalName": "Capsicum frutescens",
       "originClimate": "Kerala, Northeast India & Southeast Asia",
       "nutrients": [
         {
@@ -5494,6 +5494,112 @@
       },
       "calories_kcal": 52,
       "calories": 52
+    },
+    {
+      "id": "brinjal-long-green",
+      "name": "Long Green Brinjal",
+      "score": 9.2,
+      "subtitle": "Slender glossy green South Indian brinjal prized for low-seed tenderness, fiber & quick curries",
+      "category": "nightshades",
+      "botanicalName": "Solanum melongena 'Long Green'",
+      "originClimate": "South India & Southeast Asia",
+      "nutrients": [
+        {
+          "label": "Fiber: 2.9g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 225mg",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 1g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/brinjal-long-green.webp",
+      "benefits": [
+        {
+          "id": "digestion",
+          "name": "Gentle Prebiotic Fiber"
+        },
+        {
+          "id": "heart",
+          "name": "Cholesterol & Electrolyte Balance"
+        },
+        {
+          "id": "immunity",
+          "name": "Cellular Phytonutrients"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 23,
+        "carbohydrates_g": 5.5,
+        "fiber_g": 2.9,
+        "protein_g": 1,
+        "fat_g": 0.16,
+        "sugars_g": 3,
+        "vitaminC_mg": 3.8,
+        "potassium_mg": 225
+      },
+      "badge": "Tender & Low-Seed",
+      "badgeType": "energy",
+      "calories_kcal": 23,
+      "calories": 23
+    },
+    {
+      "id": "field-corn",
+      "name": "Field Corn (Desi / Normal Corn)",
+      "score": 8.9,
+      "subtitle": "Traditional firm nutty Indian Bhutta / Desi corn with 60% less sugar & slower-digesting starch than sweet corn",
+      "category": "starchy-vegetables",
+      "botanicalName": "Zea mays var. indurata",
+      "originClimate": "India, Americas & Warm Temperate Belts",
+      "nutrients": [
+        {
+          "label": "Fiber: 3.6g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 287mg",
+          "icon": "Zap"
+        },
+        {
+          "label": "Protein: 3.8g",
+          "icon": "Leaf"
+        }
+      ],
+      "image": "/vegetables/images/field-corn.webp",
+      "benefits": [
+        {
+          "id": "energy",
+          "name": "Slow-Release Starchy Energy"
+        },
+        {
+          "id": "immunity",
+          "name": "Lutein & Zeaxanthin Eyesight"
+        },
+        {
+          "id": "digestion",
+          "name": "Insoluble Bran Fiber"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 112,
+        "carbohydrates_g": 24.5,
+        "fiber_g": 3.6,
+        "protein_g": 3.8,
+        "fat_g": 1.6,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 6,
+        "potassium_mg": 287
+      },
+      "badge": "Low-Sugar Whole Corn",
+      "badgeType": "energy",
+      "calories_kcal": 112,
+      "calories": 112
     }
   ]
 }

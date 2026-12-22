@@ -1882,18 +1882,18 @@
       "slug": "pomelo",
       "category": "Citrus",
       "botanicalName": "Citrus maxima",
-      "originClimate": "Tropical",
-      "description": null,
+      "originClimate": "Tropical & South Asia",
+      "description": "Pomelo (Citrus maxima) is the largest ancestral citrus fruit, offering crisp sweet-tart pink or pale segments dense in vitamin C, naringin flavonoids, and potassium.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
-        "calories_kcal": 50,
-        "carbohydrates_g": null,
-        "fiber_g": null,
-        "protein_g": null,
-        "fat_g": null,
-        "sugars_g": null,
-        "vitaminC_mg": null,
-        "potassium_mg": null
+        "calories_kcal": 38,
+        "carbohydrates_g": 9.6,
+        "fiber_g": 1,
+        "protein_g": 0.8,
+        "fat_g": 0.04,
+        "sugars_g": 8.6,
+        "vitaminC_mg": 61,
+        "potassium_mg": 216
       },
       "healthBenefits": null,
       "cautions": null,
@@ -1901,7 +1901,15 @@
       "selectionTips": null,
       "storageTips": null,
       "season": null,
-      "commonNames": null,
+      "commonNames": [
+        "Pomelo",
+        "Bublimas",
+        "Bablimas",
+        "Pummelo",
+        "Chakotra",
+        "Pamparamas",
+        "Shaddock"
+      ],
       "images": {
         "thumbnail": "/fruits/images/pomelo.webp",
         "hero": "/fruits/images/pomelo.webp"
@@ -4298,9 +4306,9 @@
       "name": "Cooking Plantain (Kerala Plantain)",
       "slug": "nendran-banana",
       "category": "Tropical",
-      "botanicalName": "Musa paradisiaca 'Nendran'",
+      "botanicalName": "Musa paradisiaca 'Kerala Plantain'",
       "originClimate": "Tropical",
-      "description": "Nendran Banana is the crown jewel of Kerala horticulture. Large, angular, and rich golden-yellow when ripe, Nendran is prized for its high resistant starch and dense potassium. Traditionally steamed as an easily digestible energy meal or sun-dried into baby weaning powder, it fuels healthy muscular tone and gut microflora.",
+      "description": "Cooking Plantain is the crown jewel of Kerala horticulture. Large, angular, and rich golden-yellow when ripe, Kerala Plantain is prized for its high resistant starch and dense potassium. Traditionally steamed as an easily digestible energy meal or sun-dried into baby weaning powder, it fuels healthy muscular tone and gut microflora.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 112,
@@ -4344,9 +4352,9 @@
       "name": "Baby Banana (Lady Finger)",
       "slug": "yelakki-banana",
       "category": "Tropical",
-      "botanicalName": "Musa acuminata 'Ney Poovan'",
+      "botanicalName": "Musa acuminata 'Ney Mysore Banana'",
       "originClimate": "Tropical",
-      "description": "Yelakki (also known as Elakki or Champa) is a miniature banana celebrated for its cardamon-tinged fragrance and thin papery yellow skin. Naturally portion-controlled and exceptionally easy on the stomach, it provides quick, clean electrolyte rehydration for active individuals and children.",
+      "description": "Baby Banana is a miniature banana celebrated for its cardamon-tinged fragrance and thin papery yellow skin. Naturally portion-controlled and exceptionally easy on the stomach, it provides quick, clean electrolyte rehydration for active individuals and children.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 88,
@@ -4390,9 +4398,9 @@
       "name": "Silk Banana",
       "slug": "rasthali-banana",
       "category": "Tropical",
-      "botanicalName": "Musa acuminata 'Rasthali'",
+      "botanicalName": "Musa acuminata 'Silk Banana'",
       "originClimate": "Tropical",
-      "description": "Rasthali (Silk Banana, known as Malbhog in North India) is celebrated for its exquisite silky texture and sweet aroma with hints of apple. In traditional Ayurvedic dietary principles, Rasthali is considered deeply cooling for Pitta dosha and restorative to gastrointestinal mucosa.",
+      "description": "Silk Banana is celebrated for its exquisite silky texture and sweet aroma with hints of apple. In traditional Ayurvedic dietary principles, Silk Banana is considered deeply cooling for Pitta dosha and restorative to gastrointestinal mucosa.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 92,
@@ -4436,9 +4444,9 @@
       "name": "Mysore Banana",
       "slug": "poovan-banana",
       "category": "Tropical",
-      "botanicalName": "Musa acuminata 'Poovan'",
+      "botanicalName": "Musa acuminata 'Mysore Banana'",
       "originClimate": "Tropical",
-      "description": "Poovan (Mysore Banana) is one of India's most widely consumed daily bananas. Featuring a distinct sub-acid, sweet-and-sour profile, its dense soluble pectin content makes it an exceptional prebiotic fruit for stimulating natural daily bowel regularity and digestive comfort.",
+      "description": "Mysore Banana is one of India's most widely consumed daily bananas. Featuring a distinct sub-acid, sweet-and-sour profile, its dense soluble pectin content makes it an exceptional prebiotic fruit for stimulating natural daily bowel regularity and digestive comfort.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 86,
@@ -4484,7 +4492,7 @@
       "category": "Tropical",
       "botanicalName": "Musa acuminata 'Pisang Awak'",
       "originClimate": "Tropical",
-      "description": "Karpooravalli is renowned as one of the sweetest bananas in the world. Distinguished by its subtle ash-colored bloom over thick yellow skin, this fruit has been prescribed for centuries in Siddha and Tamil traditional medicine for soothing dry coughs, calming throat irritation, and replenishing vitality.",
+      "description": "Ash Banana is renowned as one of the sweetest bananas in the world. Distinguished by its subtle ash-colored bloom over thick yellow skin, this fruit has been prescribed for centuries in Siddha and Tamil traditional medicine for soothing dry coughs, calming throat irritation, and replenishing vitality.",
       "nutrition": {
         "basis": "per 100 g edible portion, raw",
         "calories_kcal": 95,
@@ -5907,6 +5915,455 @@
       ],
       "published": true,
       "image": "/fruits/images/haskap-berry.webp"
+    },
+    {
+      "id": "navel-orange",
+      "name": "Navel Orange",
+      "slug": "navel-orange",
+      "category": "Citrus",
+      "botanicalName": "Citrus × sinensis 'Washington Navel'",
+      "originClimate": "Subtropical & Mediterranean",
+      "description": "Navel Orange (Citrus × sinensis) is recognizable by the small twin-fruit navel dimple at its blossom end. Naturally seedless with thick, easy-peel rind and sweet non-bitter flesh rich in hesperidin and Vitamin C.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 49,
+        "carbohydrates_g": 12.5,
+        "fiber_g": 2.2,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 8.5,
+        "vitaminC_mg": 59,
+        "potassium_mg": 166
+      },
+      "healthBenefits": [
+        "Vitamin C Shield",
+        "Hesperidin Circulation",
+        "Gentle Pectin Fiber"
+      ],
+      "cautions": [
+        "Consume fresh and thoroughly washed; moderate portion sizes if managing strict blood sugar limits."
+      ],
+      "servingSuggestions": [
+        "Peel fresh and eat whole segments (keep the soft white pith membrane for maximum hesperidin and fiber).",
+        "Section into arugula, fennel, and walnut salads for sweet citrus brightness.",
+        "Squeeze fresh segments over steamed fish, roasted carrots, or herbal teas after cooling."
+      ],
+      "selectionTips": "Choose firm, fragrant Navel Orange specimens that feel heavy for their size with unblemished rind.",
+      "storageTips": "Store whole at cool room temperature or refrigerate cut pieces airtight for up to 3 days.",
+      "season": [
+        "Winter",
+        "Early Spring"
+      ],
+      "commonNames": [
+        "Navel Orange",
+        "Washington Navel",
+        "Seedless Sweet Orange"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/navel-orange.webp",
+        "hero": "/fruits/images/navel-orange.webp"
+      },
+      "seo": {
+        "title": "Navel Orange - Health Benefits, Nutrition & Uses",
+        "description": "Navel Orange (Citrus × sinensis) is recognizable by the small twin-fruit navel dimple at its blossom end. Naturally seedless with thick, easy-peel rind and sweet non-bitter flesh rich in hesperidin and Vitamin C.",
+        "keywords": [
+          "navel-orange",
+          "Navel Orange",
+          "Navel Orange",
+          "Washington Navel",
+          "Seedless Sweet Orange",
+          "orange",
+          "navel",
+          "citrus",
+          "seedless",
+          "vitamin c"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/navel-orange.webp"
+    },
+    {
+      "id": "cara-cara-orange",
+      "name": "Cara Cara Orange (Pink Navel)",
+      "slug": "cara-cara-orange",
+      "category": "Citrus",
+      "botanicalName": "Citrus × sinensis 'Cara Cara'",
+      "originClimate": "Subtropical Regions (Venezuela / California)",
+      "description": "Cara Cara Orange is a prized pink-fleshed navel variety celebrated for its berry-kissed sweetness, low tartness, and rare dual carotenoid antioxidant payload combining lycopene with beta-carotene and Vitamin C.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 51,
+        "carbohydrates_g": 12.8,
+        "fiber_g": 2.4,
+        "protein_g": 0.9,
+        "fat_g": 0.2,
+        "sugars_g": 9,
+        "vitaminC_mg": 64,
+        "potassium_mg": 174
+      },
+      "healthBenefits": [
+        "Dual Carotenoid & Vit C",
+        "Lycopene Vascular Shield",
+        "Low-Acid Gentle Comfort"
+      ],
+      "cautions": [
+        "Consume fresh and thoroughly washed; moderate portion sizes if managing strict blood sugar limits."
+      ],
+      "servingSuggestions": [
+        "Eat raw as segmented wedges to enjoy its delicate cranberry-and-tangerine aroma intact.",
+        "Pair with avocado, goat cheese, or toasted pistachios—healthy fats amplify fat-soluble lycopene absorption.",
+        "Layer thinly sliced rounds over plain Greek yogurt or chia pudding."
+      ],
+      "selectionTips": "Choose firm, fragrant Cara Cara Orange (Pink Navel) specimens that feel heavy for their size with unblemished rind.",
+      "storageTips": "Store whole at cool room temperature or refrigerate cut pieces airtight for up to 3 days.",
+      "season": [
+        "Winter",
+        "Spring"
+      ],
+      "commonNames": [
+        "Cara Cara Orange",
+        "Pink Navel Orange",
+        "Red Navel"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/cara-cara-orange.webp",
+        "hero": "/fruits/images/cara-cara-orange.webp"
+      },
+      "seo": {
+        "title": "Cara Cara Orange (Pink Navel) - Health Benefits, Nutrition & Uses",
+        "description": "Cara Cara Orange is a prized pink-fleshed navel variety celebrated for its berry-kissed sweetness, low tartness, and rare dual carotenoid antioxidant payload combining lycopene with beta-carotene and Vitamin C.",
+        "keywords": [
+          "cara-cara-orange",
+          "Cara Cara Orange (Pink Navel)",
+          "Cara Cara Orange",
+          "Pink Navel Orange",
+          "Red Navel",
+          "cara cara",
+          "orange",
+          "pink orange",
+          "citrus",
+          "lycopene"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/cara-cara-orange.webp"
+    },
+    {
+      "id": "nagpur-orange",
+      "name": "Nagpur Orange (Santra)",
+      "slug": "nagpur-orange",
+      "category": "Citrus",
+      "botanicalName": "Citrus reticulata 'Nagpur'",
+      "originClimate": "Central India (Vidarbha / Nagpur)",
+      "description": "Nagpur Orange (Nagpuri Santra, Citrus reticulata) is a GI-tagged Indian mandarin cherished for its thin aromatic loose peel, sweet-tart balanced juice, and richness in nobiletin polymethoxylated flavones.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 47,
+        "carbohydrates_g": 11.8,
+        "fiber_g": 1.8,
+        "protein_g": 0.8,
+        "fat_g": 0.2,
+        "sugars_g": 9.2,
+        "vitaminC_mg": 32,
+        "potassium_mg": 160
+      },
+      "healthBenefits": [
+        "Citrus Flavonoid Boost",
+        "Metabolic Lipid Support",
+        "Appetite & Hydration"
+      ],
+      "cautions": [
+        "Consume fresh and thoroughly washed; moderate portion sizes if managing strict blood sugar limits."
+      ],
+      "servingSuggestions": [
+        "Peel off the loose fragrant skin and enjoy whole juicy segments with a pinch of roasted cumin or black salt.",
+        "Keep fresh sun-dried santra peel for steeping aromatic winter herbal infusions.",
+        "Avoid straining freshly pressed juice so pulp pectin stays intact."
+      ],
+      "selectionTips": "Choose firm, fragrant Nagpur Orange (Santra) specimens that feel heavy for their size with unblemished rind.",
+      "storageTips": "Store whole at cool room temperature or refrigerate cut pieces airtight for up to 3 days.",
+      "season": [
+        "Winter",
+        "Early Spring"
+      ],
+      "commonNames": [
+        "Nagpur Orange",
+        "Santra",
+        "Kamala Orange",
+        "Loose-Skin Orange"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/nagpur-orange.webp",
+        "hero": "/fruits/images/nagpur-orange.webp"
+      },
+      "seo": {
+        "title": "Nagpur Orange (Santra) - Health Benefits, Nutrition & Uses",
+        "description": "Nagpur Orange (Nagpuri Santra, Citrus reticulata) is a GI-tagged Indian mandarin cherished for its thin aromatic loose peel, sweet-tart balanced juice, and richness in nobiletin polymethoxylated flavones.",
+        "keywords": [
+          "nagpur-orange",
+          "Nagpur Orange (Santra)",
+          "Nagpur Orange",
+          "Santra",
+          "Kamala Orange",
+          "Loose-Skin Orange",
+          "nagpur orange",
+          "santra",
+          "mandarin",
+          "orange",
+          "citrus"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/nagpur-orange.webp"
+    },
+    {
+      "id": "narthangai",
+      "name": "Citron",
+      "slug": "narthangai",
+      "category": "Citrus",
+      "botanicalName": "Citrus medica",
+      "originClimate": "South India & Himalayan Foothills",
+      "description": "Citron (Citrus medica) is an ancient aromatic citrus native to India. Prized in Siddha and Ayurvedic home kitchens as sun-cured pickle or diluted juice, its thick fragrant rind and tart pulp support bile flow and appetite recovery.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 7.8,
+        "fiber_g": 2.6,
+        "protein_g": 0.8,
+        "fat_g": 0.2,
+        "sugars_g": 1.8,
+        "vitaminC_mg": 40,
+        "potassium_mg": 145
+      },
+      "healthBenefits": [
+        "Bile & Appetite Support",
+        "Rind Bioflavonoids & Vit C",
+        "Very Low Sugar Profile"
+      ],
+      "cautions": [
+        "Consume fresh and thoroughly washed; moderate portion sizes if managing strict blood sugar limits."
+      ],
+      "servingSuggestions": [
+        "Dilute 1 to 2 teaspoons of fresh citron juice in warm water or buttermilk with a pinch of rock salt.",
+        "Thinly slice whole citron (including its edible thick white pith) for home-cured fermented citron pickle.",
+        "Use grated fragrant green-yellow zest in South Indian rice dishes like Citron Sadam."
+      ],
+      "selectionTips": "Choose firm, fragrant Citron specimens that feel heavy for their size with unblemished rind.",
+      "storageTips": "Store whole at cool room temperature or refrigerate cut pieces airtight for up to 3 days.",
+      "season": [
+        "Monsoon",
+        "Winter"
+      ],
+      "commonNames": [
+        "Narthangai",
+        "Citron",
+        "Heralekai",
+        "Mahalunga",
+        "Bijora",
+        "Wild Lemon"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/narthangai.webp",
+        "hero": "/fruits/images/narthangai.webp"
+      },
+      "seo": {
+        "title": "Citron - Health Benefits, Nutrition & Uses",
+        "description": "Citron (Citrus medica) is an ancient aromatic citrus native to India. Prized in Siddha and Ayurvedic home kitchens as sun-cured pickle or diluted juice, its thick fragrant rind and tart pulp support bile flow and appetite recovery.",
+        "keywords": [
+          "narthangai",
+          "Narthangai (Citron)",
+          "Narthangai",
+          "Citron",
+          "Heralekai",
+          "Mahalunga",
+          "Bijora",
+          "Wild Lemon",
+          "narthangai",
+          "citron",
+          "citrus medica",
+          "heralekai",
+          "pickle fruit"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/narthangai.webp"
+    },
+    {
+      "id": "seedless-watermelon",
+      "name": "Seedless Watermelon",
+      "slug": "seedless-watermelon",
+      "category": "Melons",
+      "botanicalName": "Citrullus lanatus",
+      "originClimate": "Tropical & Warm Temperate Climates",
+      "description": "Seedless Watermelon is a naturally cross-bred triploid watermelon offering uniform crisp sweet crimson flesh free of hard black seeds—making hydration, pre-workout L-citrulline, and lycopene effortless to enjoy.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 30,
+        "carbohydrates_g": 7.6,
+        "fiber_g": 0.4,
+        "protein_g": 0.6,
+        "fat_g": 0.2,
+        "sugars_g": 6.2,
+        "vitaminC_mg": 8.1,
+        "potassium_mg": 112
+      },
+      "healthBenefits": [
+        "Rapid Natural Hydration",
+        "L-Citrulline & Lycopene",
+        "Cellular Sun Defense"
+      ],
+      "cautions": [
+        "Consume fresh and thoroughly washed; moderate portion sizes if managing strict blood sugar limits."
+      ],
+      "servingSuggestions": [
+        "Chill and enjoy freshly cubed wedges solo or tossed with fresh mint leaves and a squeeze of lime.",
+        "Cube into summer salads alongside cucumber, feta, and cracked black pepper.",
+        "Blend whole chunks briefly with no added sugar for a hydrating post-exercise drink."
+      ],
+      "selectionTips": "Choose firm, fragrant Seedless Watermelon specimens that feel heavy for their size with unblemished rind.",
+      "storageTips": "Store whole at cool room temperature or refrigerate cut pieces airtight for up to 3 days.",
+      "season": [
+        "Summer",
+        "Early Autumn"
+      ],
+      "commonNames": [
+        "Seedless Watermelon",
+        "Triploid Watermelon",
+        "Crisp Red Melon"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/seedless-watermelon.webp",
+        "hero": "/fruits/images/seedless-watermelon.webp"
+      },
+      "seo": {
+        "title": "Seedless Watermelon - Health Benefits, Nutrition & Uses",
+        "description": "Seedless Watermelon is a naturally cross-bred triploid watermelon offering uniform crisp sweet crimson flesh free of hard black seeds—making hydration, pre-workout L-citrulline, and lycopene effortless to enjoy.",
+        "keywords": [
+          "seedless-watermelon",
+          "Seedless Watermelon",
+          "Seedless Watermelon",
+          "Triploid Watermelon",
+          "Crisp Red Melon",
+          "watermelon",
+          "seedless watermelon",
+          "melon",
+          "summer fruit"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/seedless-watermelon.webp"
+    },
+    {
+      "id": "sugar-baby-watermelon",
+      "name": "Sugar Baby Watermelon (Icebox)",
+      "slug": "sugar-baby-watermelon",
+      "category": "Melons",
+      "botanicalName": "Citrullus lanatus 'Sugar Baby'",
+      "originClimate": "Warm Temperate & Tropical Regions",
+      "description": "Sugar Baby Watermelon is a compact heirloom \"icebox\" cultivar known for its deep near-black green rind and intensely sweet, firm ruby-red interior rich in lycopene and citrulline.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 8.1,
+        "fiber_g": 0.5,
+        "protein_g": 0.7,
+        "fat_g": 0.2,
+        "sugars_g": 6.8,
+        "vitaminC_mg": 8.5,
+        "potassium_mg": 118
+      },
+      "healthBenefits": [
+        "Dense Crimson Lycopene",
+        "Electrolyte Recovery",
+        "Natural Antioxidants"
+      ],
+      "cautions": [
+        "Consume fresh and thoroughly washed; moderate portion sizes if managing strict blood sugar limits."
+      ],
+      "servingSuggestions": [
+        "Slice cold and enjoy fresh; its compact 3-4 kg size fits whole into home refrigerators cleanly.",
+        "Save and dry-roast the small dark seeds for a crunchy zinc- and magnesium-rich snack.",
+        "Pair with basil or sabja (sweet basil) seeds for a cooling traditional summer bowl."
+      ],
+      "selectionTips": "Choose firm, fragrant Sugar Baby Watermelon (Icebox) specimens that feel heavy for their size with unblemished rind.",
+      "storageTips": "Store whole at cool room temperature or refrigerate cut pieces airtight for up to 3 days.",
+      "season": [
+        "Summer"
+      ],
+      "commonNames": [
+        "Sugar Baby Watermelon",
+        "Icebox Watermelon",
+        "Black-Rind Watermelon"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/sugar-baby-watermelon.webp",
+        "hero": "/fruits/images/sugar-baby-watermelon.webp"
+      },
+      "seo": {
+        "title": "Sugar Baby Watermelon (Icebox) - Health Benefits, Nutrition & Uses",
+        "description": "Sugar Baby Watermelon is a compact heirloom \"icebox\" cultivar known for its deep near-black green rind and intensely sweet, firm ruby-red interior rich in lycopene and citrulline.",
+        "keywords": [
+          "sugar-baby-watermelon",
+          "Sugar Baby Watermelon (Icebox)",
+          "Sugar Baby Watermelon",
+          "Icebox Watermelon",
+          "Black-Rind Watermelon",
+          "watermelon",
+          "sugar baby",
+          "icebox watermelon",
+          "dark watermelon"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/sugar-baby-watermelon.webp"
     }
   ]
 }

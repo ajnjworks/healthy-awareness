@@ -5001,6 +5001,71 @@
       ],
       "published": true,
       "image": "/groceries/images/meal-maker.webp"
+    },
+    {
+      "id": "kadalpasi",
+      "name": "Agar-Agar (Seaweed Jelly / China Grass)",
+      "slug": "kadalpasi",
+      "category": "Pantry staples",
+      "botanicalName": "Gelidium amansii / Gracilaria",
+      "commonNames": [
+        "Kadalpasi",
+        "Agar-Agar",
+        "China Grass",
+        "Kanten",
+        "Vegan Gelatin"
+      ],
+      "description": "Agar-Agar (Seaweed Jelly / China Grass) is a clean plant-based gelling fiber extracted from red marine algae (Gelidium & Gracilaria). Used across South Indian summer puddings, jellies, and cooling drinks, hydrated agar is nearly zero-calorie, sugar-free, rich in prebiotic soluble galactan fiber, calcium, and trace iron.",
+      "nutrition": {
+        "basis": "per 100 g dried strips (a 3g serving yields ~9 kcal & 2.4g soluble gel fiber once hydrated)",
+        "calories_kcal": 306,
+        "carbohydrates_g": 80.9,
+        "fiber_g": 7.7,
+        "protein_g": 6.2,
+        "fat_g": 0.3,
+        "calcium_mg": 625,
+        "iron_mg": 21.4,
+        "potassium_mg": 1125
+      },
+      "healthBenefits": [
+        "Body-Cooling Hydration",
+        "Zero-Sugar Prebiotic Gel",
+        "Plant Gelatin Alternative"
+      ],
+      "cautions": "Always soak and boil thoroughly until completely dissolved before chilling; drink plenty of water alongside dry agar fiber.",
+      "servingSuggestions": [
+        "Simmer 5g rinsed Agar-Agar strands in 500 ml water or coconut milk until fully dissolved, naturally sweeten with cardamom and dates, and chill to set.",
+        "Dice cooling agar jelly cubes into rose milk, badam pisin drinks, or fresh fruit bowls."
+      ],
+      "selectionTips": "Select unbleached translucent ivory Agar-Agar ribbons free from musty odor or artificial dyes.",
+      "storageTips": "Store dry strips in an airtight container in a cool, dark pantry away from kitchen steam.",
+      "season": "Available year-round",
+      "images": {
+        "thumbnail": "/groceries/images/kadalpasi.webp",
+        "hero": "/groceries/images/kadalpasi.webp"
+      },
+      "seo": {
+        "title": "Agar-Agar (Seaweed Jelly / China Grass) - Health Benefits, Nutrition & Uses",
+        "description": "Agar-Agar (Seaweed Jelly / China Grass) is a clean plant-based gelling fiber extracted from red marine algae (Gelidium & Gracilaria). Used across South Indian summer puddings, jellies, and cooling drinks, hydrated agar is nearly zero-calorie, sugar-free, rich in prebiotic soluble galactan fiber, calcium, and trace iron.",
+        "keywords": [
+          "kadalpasi",
+          "agar-agar",
+          "china grass",
+          "kanten",
+          "vegan gelatin",
+          "cooling summer food"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "ICMR - National Institute of Nutrition / USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/groceries/images/kadalpasi.webp"
     }
   ]
 }
