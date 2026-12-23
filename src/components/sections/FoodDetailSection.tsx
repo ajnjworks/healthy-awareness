@@ -13,7 +13,7 @@ import { FoodComparisonCard } from './FoodComparisonCard';
 import { RecipeSuggestionsSection } from './RecipeSuggestionsSection';
 import { QuickFactsBanner } from './QuickFactsBanner';
 import { getShowcaseFood, getCategoryMeta } from '../../utils/dynamicHomeData';
-import type { SupportedLocale } from '../../i18n/config';
+import { localizePath, type SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
 
 interface FoodDetailSectionProps {
@@ -61,12 +61,12 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
 
   const categoryMeta = getCategoryMeta(foodData.category);
   const categoryNames =
-    locale === 'es' && 'categoryNames' in dict
+    locale !== 'en' && 'categoryNames' in dict
       ? (dict as { categoryNames: Record<string, string> }).categoryNames
       : undefined;
   const localizedCategoryName = categoryNames?.[categoryMeta.slug] ?? categoryMeta.name;
   const spotlightCopy =
-    locale === 'es' && 'spotlight' in dict
+    locale !== 'en' && 'spotlight' in dict
       ? (dict as { spotlight: { badge: string; viewAllPrefix: string; itemsLabel: string } }).spotlight
       : { badge: 'Featured Spotlight Food', viewAllPrefix: 'View all', itemsLabel: 'items' };
 
@@ -172,26 +172,36 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
           <div className="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-emerald-600 via-teal-600 to-emerald-800 text-white shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="space-y-1 text-center sm:text-left">
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">
-                {locale === 'es' ? 'Explora Más Alimentos Naturales' : 'Explore More Whole Foods'}
+                {locale === 'es'
+                  ? 'Explora Más Alimentos Naturales'
+                  : locale === 'hi'
+                  ? 'अधिक प्राकृतिक आहार जानें'
+                  : 'Explore More Whole Foods'}
               </span>
               <h4 className="text-lg sm:text-xl font-extrabold tracking-tight">
                 {locale === 'es'
                   ? `¿Buscas más opciones en ${localizedCategoryName}?`
+                  : locale === 'hi'
+                  ? `${localizedCategoryName} में और विकल्प खोज रहे हैं?`
                   : `Looking for more in ${categoryMeta.name}?`}
               </h4>
               <p className="text-xs sm:text-sm text-emerald-100 max-w-xl">
                 {locale === 'es'
                   ? `Explora nuestro directorio completo de ${categoryMeta.count} opciones de ${localizedCategoryName.toLowerCase()} con datos nutricionales, puntuaciones de salud y recomendaciones prácticas.`
+                  : locale === 'hi'
+                  ? `पोषण तथ्यों, स्वास्थ्य स्कोर और व्यावहारिक सुझावों के साथ ${localizedCategoryName} के ${categoryMeta.count} खाद्य पदार्थों की पूरी निर्देशिका देखें।`
                   : `Explore our complete directory of ${categoryMeta.count} verified ${categoryMeta.name.toLowerCase()} with research-backed nutrition facts, health scores, and dietary recommendations.`}
               </p>
             </div>
             <Link
-              href={`/healthy-foods/${categoryMeta.slug}`}
+              href={localizePath(`/healthy-foods/${categoryMeta.slug}`, locale)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-emerald-800 font-bold text-xs sm:text-sm hover:bg-emerald-50 transition-colors shadow-sm shrink-0"
             >
               <span>
                 {locale === 'es'
                   ? `Ver todos en ${localizedCategoryName}`
+                  : locale === 'hi'
+                  ? `${localizedCategoryName} के सभी विकल्प देखें`
                   : `Browse all ${categoryMeta.name}`}
               </span>
               <ArrowRight className="w-4 h-4" />

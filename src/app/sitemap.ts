@@ -1,6 +1,10 @@
 import { MetadataRoute } from 'next';
 import { getAllCanonicalFoodSitemapEntries, SITE_URL } from '@/utils/seoMetadata';
 import { getSpanishFoodStaticParams } from '@/utils/spanishFoodResolver';
+import { getAllSpanishCategorySlugs } from '@/utils/spanishCategoryHelper';
+import { getHindiFoodStaticParams } from '@/utils/hindiFoodResolver';
+import { getAllHindiCategorySlugs } from '@/utils/hindiCategoryHelper';
+import { getAllSpanishRecipeIds, getAllSpanishArticleIds } from '@/utils/spanishContentResolver';
 import { getAllRecipeIds } from '@/utils/recipeHelper';
 import articlesRaw from '@/data/articlesData.json';
 import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
@@ -34,28 +38,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: Array<{ path: string; changeFrequency: 'daily' | 'weekly' | 'monthly'; priority: number }> = [
     { path: '/', changeFrequency: 'daily', priority: 1.0 },
     { path: '/es/', changeFrequency: 'daily', priority: 0.95 },
+    { path: '/hi/', changeFrequency: 'daily', priority: 0.95 },
     { path: '/healthy-foods/', changeFrequency: 'daily', priority: 0.95 },
     { path: '/es/healthy-foods/', changeFrequency: 'daily', priority: 0.92 },
+    { path: '/hi/healthy-foods/', changeFrequency: 'daily', priority: 0.92 },
     { path: '/healthy-tips/', changeFrequency: 'daily', priority: 0.9 },
     { path: '/es/healthy-tips/', changeFrequency: 'daily', priority: 0.88 },
+    { path: '/hi/healthy-tips/', changeFrequency: 'daily', priority: 0.88 },
     { path: '/recipes/', changeFrequency: 'daily', priority: 0.9 },
     { path: '/es/recipes/', changeFrequency: 'daily', priority: 0.88 },
+    { path: '/hi/recipes/', changeFrequency: 'daily', priority: 0.88 },
     { path: '/seasonal-foods/', changeFrequency: 'weekly', priority: 0.85 },
     { path: '/es/seasonal-foods/', changeFrequency: 'weekly', priority: 0.82 },
+    { path: '/hi/seasonal-foods/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/articles/', changeFrequency: 'weekly', priority: 0.85 },
     { path: '/es/articles/', changeFrequency: 'weekly', priority: 0.82 },
+    { path: '/hi/articles/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/compare-foods/', changeFrequency: 'weekly', priority: 0.85 },
     { path: '/es/compare-foods/', changeFrequency: 'weekly', priority: 0.82 },
+    { path: '/hi/compare-foods/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/faqs/', changeFrequency: 'weekly', priority: 0.8 },
     { path: '/es/faqs/', changeFrequency: 'weekly', priority: 0.78 },
+    { path: '/hi/faqs/', changeFrequency: 'weekly', priority: 0.78 },
     { path: '/about-us/', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/es/about-us/', changeFrequency: 'monthly', priority: 0.68 },
+    { path: '/hi/about-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/contact-us/', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/es/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
+    { path: '/hi/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/es/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/es/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/es/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
@@ -103,8 +120,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.75,
     }));
 
+  const esCategoryEntries: MetadataRoute.Sitemap = getAllSpanishCategorySlugs().map((slug) => ({
+    url: `${SITE_URL}/es/healthy-foods/${slug}/`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.85,
+  }));
+
   const esFoodEntries: MetadataRoute.Sitemap = getSpanishFoodStaticParams().map(({ category, id }) => ({
     url: `${SITE_URL}/es/healthy-foods/${category}/${id}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.78,
+  }));
+
+  const esArticleEntries: MetadataRoute.Sitemap = getAllSpanishArticleIds().map((id) => ({
+    url: `${SITE_URL}/es/articles/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
+  const esRecipeEntries: MetadataRoute.Sitemap = getAllSpanishRecipeIds().map((id) => ({
+    url: `${SITE_URL}/es/recipes/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
+  const hiCategoryEntries: MetadataRoute.Sitemap = getAllHindiCategorySlugs().map((slug) => ({
+    url: `${SITE_URL}/hi/healthy-foods/${slug}/`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.85,
+  }));
+
+  const hiFoodEntries: MetadataRoute.Sitemap = getHindiFoodStaticParams().map(({ category, id }) => ({
+    url: `${SITE_URL}/hi/healthy-foods/${category}/${id}/`,
     lastModified: now,
     changeFrequency: 'weekly',
     priority: 0.78,
@@ -113,9 +165,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticEntries,
     ...categoryEntries,
+    ...esCategoryEntries,
+    ...hiCategoryEntries,
     ...foodEntries,
     ...esFoodEntries,
+    ...hiFoodEntries,
     ...articleEntries,
+    ...esArticleEntries,
     ...recipeEntries,
+    ...esRecipeEntries,
   ];
 }

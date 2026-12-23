@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Terms and Conditions',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/terms-and-conditions',
   keywords: ['terms and conditions'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/terms-and-conditions/`,
+    es: `${SITE_URL}/es/terms-and-conditions/`,
+    'x-default': `${SITE_URL}/terms-and-conditions/`,
+  },
 });
 
 export default function RouteLayout({

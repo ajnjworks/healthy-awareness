@@ -1,0 +1,182 @@
+{
+  "articleCategories": [
+    { "id": "all", "name": "सभी लेख", "count": 120 },
+    { "id": "nutrition", "name": "पोषण", "count": 28, "icon": "Shield" },
+    { "id": "lifestyle", "name": "जीवनशैली", "count": 24, "icon": "Activity" },
+    { "id": "weight-management", "name": "वज़न नियंत्रण", "count": 18, "icon": "Scale" },
+    { "id": "heart-health", "name": "हृदय स्वास्थ्य", "count": 16, "icon": "Heart" },
+    { "id": "diabetes", "name": "मधुमेह", "count": 14, "icon": "Droplet" },
+    { "id": "immunity", "name": "प्रतिरक्षा", "count": 12, "icon": "ShieldCheck" },
+    { "id": "superfoods", "name": "सुपरफूड्स", "count": 10, "icon": "Sparkles" },
+    { "id": "digestive-health", "name": "पाचन स्वास्थ्य", "count": 8, "icon": "Leaf" }
+  ],
+  "articleList": [
+    {
+      "id": "how-to-eat-fruits",
+      "slug": "how-to-eat-fruits",
+      "featured": true,
+      "category": "पोषण",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-amber-700 dark:text-amber-400",
+      "title": "संपूर्ण पोषण के लिए फल खाने का सही समय और तरीका",
+      "description": "फलों से अधिकतम विटामिन, प्राकृतिक फाइबर और संतुलित ब्लड शुगर पाने के लिए सही समय व संयोजन की व्यावहारिक मार्गदर्शिका।",
+      "readTime": "6 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/eat-fruits.webp"
+    },
+    {
+      "id": "10-superfoods",
+      "slug": "10-superfoods-immunity",
+      "featured": true,
+      "category": "पोषण",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-emerald-700 dark:text-emerald-400",
+      "title": "रोग प्रतिरोधक क्षमता प्राकृतिक रूप से बढ़ाने वाले 10 सुपरफूड्स",
+      "description": "प्रतिदिन अपनी रोग प्रतिरोधक प्रणाली को मज़बूत रखने के लिए एंटीऑक्सीडेंट व सूक्ष्म पोषक तत्वों से भरपूर ये 10 प्राकृतिक आहार शामिल करें।",
+      "readTime": "6 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/immunity-superfoods.webp"
+    },
+    {
+      "id": "clean-eating-schedule",
+      "slug": "how-to-eat-clean-busy-schedule",
+      "featured": false,
+      "category": "जीवनशैली",
+      "categorySlug": "lifestyle",
+      "categoryColor": "text-sky-700 dark:text-sky-400",
+      "title": "व्यस्त दिनचर्या में भी स्वच्छ और पौष्टिक भोजन कैसे करें",
+      "description": "कम समय होने पर भी संतुलित आहार बनाए रखने के लिए आसान मील प्रेप टिप्स और समझदारी भरे विकल्प।",
+      "readTime": "5 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/clean-eating-schedule.webp"
+    },
+    {
+      "id": "healthy-heart-foods",
+      "slug": "foods-that-support-healthy-heart",
+      "featured": false,
+      "category": "हृदय स्वास्थ्य",
+      "categorySlug": "heart-health",
+      "categoryColor": "text-rose-700 dark:text-rose-400",
+      "title": "हृदय स्वास्थ्य को मज़बूत बनाए रखने वाले प्रमुख खाद्य पदार्थ",
+      "description": "स्वस्थ वसा, घुलनशील फाइबर और हृदय-सुरक्षात्मक आहार जानें जो कोलेस्ट्रॉल को संतुलित रखने में मदद करते हैं।",
+      "readTime": "7 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/heart-healthy-foods.webp"
+    },
+    {
+      "id": "high-fiber-weight-loss",
+      "slug": "high-fiber-foods-weight-loss",
+      "featured": false,
+      "category": "वज़न नियंत्रण",
+      "categorySlug": "weight-management",
+      "categoryColor": "text-amber-700 dark:text-amber-400",
+      "title": "फाइबर से भरपूर खाद्य पदार्थ जो तृप्ति व वज़न संतुलन बढ़ाते हैं",
+      "description": "प्राकृतिक फाइबर किस प्रकार भोजन के बाद लंबे समय तक पेट भरा रखता है और स्वस्थ वज़न प्रबंधन में मदद करता है।",
+      "readTime": "6 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/high-fiber-foods.webp"
+    },
+    {
+      "id": "herbal-teas-immunity",
+      "slug": "herbal-teas-improve-immunity-digestion",
+      "featured": false,
+      "category": "प्रतिरक्षा",
+      "categorySlug": "immunity",
+      "categoryColor": "text-teal-700 dark:text-teal-400",
+      "title": "पाचन और प्रतिरक्षा सुधारने वाली लाभकारी हर्बल चाय",
+      "description": "पेट को आराम देने और प्रतिरक्षा बढ़ाने के लिए अदरक, पुदीना, हल्दी, तुलसी और कैमोमाइल जैसे पारंपरिक काढ़े।",
+      "readTime": "4 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/herbal-teas.webp"
+    },
+    {
+      "id": "diabetes-management-foods",
+      "slug": "best-foods-diabetes-management",
+      "featured": false,
+      "category": "मधुमेह",
+      "categorySlug": "diabetes",
+      "categoryColor": "text-purple-700 dark:text-purple-400",
+      "title": "ब्लड शुगर संतुलित रखने के लिए सर्वश्रेष्ठ खाद्य पदार्थ",
+      "description": "कम ग्लाइसेमिक इंडेक्स, उच्च फाइबर और स्वच्छ प्रोटीन वाले आहार जो दैनिक शुगर स्तर को स्थिर रखने में सहायक हैं।",
+      "readTime": "8 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/diabetes-management-foods.webp"
+    },
+    {
+      "id": "sleep-health-weight",
+      "slug": "how-sleep-affects-health-weight",
+      "featured": false,
+      "category": "जीवनशैली",
+      "categorySlug": "lifestyle",
+      "categoryColor": "text-sky-700 dark:text-sky-400",
+      "title": "गहरी नींद आपके वज़न और दैनिक ऊर्जा को कैसे प्रभावित करती है",
+      "description": "अच्छी नींद के घंटों, भूख के हार्मोन और मेटाबॉलिज़्म के बीच सीधा वैज्ञानिक संबंध समझें।",
+      "readTime": "6 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/sleep-nutrition.webp"
+    },
+    {
+      "id": "calcium-rich-foods",
+      "slug": "top-calcium-rich-foods-strong-bones",
+      "featured": false,
+      "category": "पोषण",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-emerald-700 dark:text-emerald-400",
+      "title": "मज़बूत हड्डियों और दाँतों के लिए कैल्शियम से भरपूर आहार",
+      "description": "हर उम्र में हड्डियों का घनत्व बनाए रखने के लिए डेयरी व वनस्पति-आधारित कैल्शियम तथा विटामिन D स्रोत।",
+      "readTime": "5 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/calcium-rich-foods.webp"
+    },
+    {
+      "id": "antioxidant-foods-aging",
+      "slug": "antioxidant-rich-foods-fight-aging",
+      "featured": false,
+      "category": "सुपरफूड्स",
+      "categorySlug": "superfoods",
+      "categoryColor": "text-indigo-700 dark:text-indigo-400",
+      "title": "कोशिकाओं की रक्षा करने वाले एंटीऑक्सीडेंट युक्त खाद्य पदार्थ",
+      "description": "दैनिक ऑक्सीडेटिव तनाव से बचाव के लिए पॉलीफेनॉल्स, बेरी, हरी पत्तेदार सब्ज़ियाँ और प्राकृतिक मसाले।",
+      "readTime": "7 मिनट",
+      "date": "16 दिस 2026",
+      "image": "/images/articles/antioxidant-foods.webp"
+    }
+  ],
+  "popularSidebar": [
+    {
+      "number": 1,
+      "id": "10-superfoods",
+      "title": "प्रतिरक्षा बढ़ाने वाले 10 सुपरफूड्स",
+      "readTime": "6 मिनट",
+      "image": "/images/articles/immunity-superfoods.webp"
+    },
+    {
+      "number": 2,
+      "id": "clean-eating-schedule",
+      "title": "व्यस्त दिनचर्या में स्वस्थ खान-पान",
+      "readTime": "5 मिनट",
+      "image": "/images/articles/clean-eating-schedule.webp"
+    },
+    {
+      "number": 3,
+      "id": "12-nuts-seeds",
+      "title": "रोज़ खाने योग्य 12 मेवे और बीज",
+      "readTime": "7 मिनट",
+      "image": "/images/articles/nuts-and-seeds.webp"
+    },
+    {
+      "number": 4,
+      "id": "morning-drinks",
+      "title": "सुबह पीने योग्य सर्वश्रेष्ठ स्वास्थ्य पेय",
+      "readTime": "4 मिनट",
+      "image": "/images/articles/morning-drinks.webp"
+    },
+    {
+      "number": 5,
+      "id": "omega-3-benefits",
+      "title": "ओमेगा-3 युक्त आहार और उनके लाभ",
+      "readTime": "6 मिनट",
+      "image": "/images/articles/heart-healthy-foods.webp"
+    }
+  ]
+}

@@ -48,12 +48,24 @@ const PRESET_LABEL_ES: Record<string, string> = {
   'Chia Seeds vs Flax Seeds': 'Semillas de Chía vs Linaza',
 };
 
+const PRESET_LABEL_HI: Record<string, string> = {
+  'Almonds vs Walnuts': 'बादाम बनाम अखरोट',
+  'Egg vs Chicken Breast': 'अंडा बनाम चिकन ब्रेस्ट',
+  'Salmon vs Tuna': 'सैल्मन बनाम टूना',
+  'Spinach vs Broccoli': 'पालक बनाम ब्रोकली',
+  'Oats vs Quinoa': 'ओट्स बनाम क्विनोआ',
+  'Banana vs Apple': 'केला बनाम सेब',
+  'Greek Yogurt vs Paneer': 'ग्रीक योगर्ट बनाम पनीर',
+  'Chia Seeds vs Flax Seeds': 'चिया बीज बनाम अलसी बीज',
+};
+
 interface CompareFoodsContentProps {
   locale?: SupportedLocale;
 }
 
 function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const searchParams = useSearchParams();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
@@ -72,6 +84,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const [activeNav, setActiveNav] = useState('Compare');
 
   const homePath = localizePath('/', locale);
+  const foodsPath = localizePath('/healthy-foods', locale);
   const comparePath = localizePath('/compare-foods', locale);
 
   const allFoods = useMemo(() => getAllUniqueFoods(), []);
@@ -114,159 +127,169 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
     if (navItem === 'Home') router.push(homePath);
-    else if (navItem === 'Foods') router.push('/healthy-foods');
+    else if (navItem === 'Foods') router.push(foodsPath);
     else if (navItem === 'Compare') router.push(comparePath);
     else router.push(homePath);
   };
 
   const comparisonMetrics = [
     {
-      name: isEs ? 'Calorías' : 'Calories',
+      name: isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories',
       unit: 'kcal',
       valA: foodA.metrics.calories.formatted,
       rawA: foodA.metrics.calories.raw,
       valB: foodB.metrics.calories.formatted,
       rawB: foodB.metrics.calories.raw,
       advantage: foodA.metrics.calories.raw < foodB.metrics.calories.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Menor Densidad Calórica' : 'Lower Calorie Density',
+      advantageNote: isHi ? 'कम कैलोरी घनत्व' : isEs ? 'Menor Densidad Calórica' : 'Lower Calorie Density',
     },
     {
-      name: isEs ? 'Proteína' : 'Protein',
+      name: isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein',
       unit: 'g',
       valA: foodA.metrics.protein.formatted,
       rawA: foodA.metrics.protein.raw,
       valB: foodB.metrics.protein.formatted,
       rawB: foodB.metrics.protein.raw,
       advantage: foodA.metrics.protein.raw > foodB.metrics.protein.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Mayor Proteína' : 'Higher Protein',
+      advantageNote: isHi ? 'अधिक प्रोटीन' : isEs ? 'Mayor Proteína' : 'Higher Protein',
     },
     {
-      name: isEs ? 'Fibra Dietética' : 'Dietary Fiber',
+      name: isHi ? 'आहार फाइबर' : isEs ? 'Fibra Dietética' : 'Dietary Fiber',
       unit: 'g',
       valA: foodA.metrics.fiber.formatted,
       rawA: foodA.metrics.fiber.raw,
       valB: foodB.metrics.fiber.formatted,
       rawB: foodB.metrics.fiber.raw,
       advantage: foodA.metrics.fiber.raw > foodB.metrics.fiber.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Mayor Fibra' : 'Higher Fiber',
+      advantageNote: isHi ? 'अधिक फाइबर' : isEs ? 'Mayor Fibra' : 'Higher Fiber',
     },
     {
-      name: isEs ? 'Carbohidratos Totales' : 'Total Carbohydrates',
+      name: isHi ? 'कुल कार्बोहाइड्रेट' : isEs ? 'Carbohidratos Totales' : 'Total Carbohydrates',
       unit: 'g',
       valA: foodA.metrics.carbs.formatted,
       rawA: foodA.metrics.carbs.raw,
       valB: foodB.metrics.carbs.formatted,
       rawB: foodB.metrics.carbs.raw,
       advantage: foodA.metrics.carbs.raw < foodB.metrics.carbs.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Menos Carbohidratos' : 'Lower Carbs',
+      advantageNote: isHi ? 'कम कार्बोहाइड्रेट' : isEs ? 'Menos Carbohidratos' : 'Lower Carbs',
     },
     {
-      name: isEs ? 'Carbohidratos Netos' : 'Net Carbs',
+      name: isHi ? 'नेट कार्ब्स' : isEs ? 'Carbohidratos Netos' : 'Net Carbs',
       unit: 'g',
       valA: foodA.metrics.netCarbs.formatted,
       rawA: foodA.metrics.netCarbs.raw,
       valB: foodB.metrics.netCarbs.formatted,
       rawB: foodB.metrics.netCarbs.raw,
       advantage: foodA.metrics.netCarbs.raw < foodB.metrics.netCarbs.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Menos Carbos Netos' : 'Lower Net Carbs',
+      advantageNote: isHi ? 'कम नेट कार्ब्स' : isEs ? 'Menos Carbos Netos' : 'Lower Net Carbs',
     },
     {
-      name: isEs ? 'Grasas Saludables' : 'Healthy Fats',
+      name: isHi ? 'स्वस्थ वसा' : isEs ? 'Grasas Saludables' : 'Healthy Fats',
       unit: 'g',
       valA: foodA.metrics.fat.formatted,
       rawA: foodA.metrics.fat.raw,
       valB: foodB.metrics.fat.formatted,
       rawB: foodB.metrics.fat.raw,
       advantage: foodA.metrics.fat.raw > foodB.metrics.fat.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Más Lípidos' : 'Higher Lipids',
+      advantageNote: isHi ? 'अधिक स्वस्थ वसा' : isEs ? 'Más Lípidos' : 'Higher Lipids',
     },
     {
-      name: isEs ? 'Potasio' : 'Potassium',
+      name: isHi ? 'पोटैशियम' : isEs ? 'Potasio' : 'Potassium',
       unit: 'mg',
       valA: foodA.metrics.potassium.formatted,
       rawA: foodA.metrics.potassium.raw,
       valB: foodB.metrics.potassium.formatted,
       rawB: foodB.metrics.potassium.raw,
       advantage: foodA.metrics.potassium.raw > foodB.metrics.potassium.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Mayor Potasio' : 'Higher Potassium',
+      advantageNote: isHi ? 'अधिक पोटैशियम' : isEs ? 'Mayor Potasio' : 'Higher Potassium',
     },
     {
-      name: isEs ? 'Calcio' : 'Calcium',
+      name: isHi ? 'कैल्शियम' : isEs ? 'Calcio' : 'Calcium',
       unit: 'mg',
       valA: foodA.metrics.calcium.formatted,
       rawA: foodA.metrics.calcium.raw,
       valB: foodB.metrics.calcium.formatted,
       rawB: foodB.metrics.calcium.raw,
       advantage: foodA.metrics.calcium.raw > foodB.metrics.calcium.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Mayor Calcio' : 'Higher Calcium',
+      advantageNote: isHi ? 'अधिक कैल्शियम' : isEs ? 'Mayor Calcio' : 'Higher Calcium',
     },
     {
-      name: isEs ? 'Hierro' : 'Iron',
+      name: isHi ? 'आयरन' : isEs ? 'Hierro' : 'Iron',
       unit: 'mg',
       valA: foodA.metrics.iron.formatted,
       rawA: foodA.metrics.iron.raw,
       valB: foodB.metrics.iron.formatted,
       rawB: foodB.metrics.iron.raw,
       advantage: foodA.metrics.iron.raw > foodB.metrics.iron.raw ? 'A' : 'B',
-      advantageNote: isEs ? 'Mayor Hierro' : 'Higher Iron',
+      advantageNote: isHi ? 'अधिक आयरन' : isEs ? 'Mayor Hierro' : 'Higher Iron',
     },
     {
-      name: isEs ? 'Puntuación de Salud' : 'Health Score',
+      name: isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Score',
       unit: '',
       valA: `${foodA.score}`,
       rawA: foodA.score,
       valB: `${foodB.score}`,
       rawB: foodB.score,
       advantage: foodA.score >= foodB.score ? 'A' : 'B',
-      advantageNote: isEs ? 'Mayor Puntuación' : 'Higher Score',
+      advantageNote: isHi ? 'उच्च स्कोर' : isEs ? 'Mayor Puntuación' : 'Higher Score',
     },
   ];
 
   const whichIsBetter = [
     {
-      category: isEs ? 'Masa Muscular (Alta Proteína)' : 'Muscle Growth (High Protein)',
+      category: isHi ? 'मांसपेशी निर्माण (उच्च प्रोटीन)' : isEs ? 'Masa Muscular (Alta Proteína)' : 'Muscle Growth (High Protein)',
       icon: Dumbbell,
       iconColor: 'text-emerald-500',
       winner: foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA.name : foodB.name,
-      reason: isEs
-        ? `${Math.max(foodA.metrics.protein.raw, foodB.metrics.protein.raw)} g de proteína frente a ${Math.min(foodA.metrics.protein.raw, foodB.metrics.protein.raw)} g`
-        : `${Math.max(foodA.metrics.protein.raw, foodB.metrics.protein.raw)}g protein vs ${Math.min(foodA.metrics.protein.raw, foodB.metrics.protein.raw)}g`,
+      reason: isHi
+        ? `${Math.max(foodA.metrics.protein.raw, foodB.metrics.protein.raw)} ग्रा. प्रोटीन बनाम ${Math.min(foodA.metrics.protein.raw, foodB.metrics.protein.raw)} ग्रा.`
+        : isEs
+          ? `${Math.max(foodA.metrics.protein.raw, foodB.metrics.protein.raw)} g de proteína frente a ${Math.min(foodA.metrics.protein.raw, foodB.metrics.protein.raw)} g`
+          : `${Math.max(foodA.metrics.protein.raw, foodB.metrics.protein.raw)}g protein vs ${Math.min(foodA.metrics.protein.raw, foodB.metrics.protein.raw)}g`,
     },
     {
-      category: isEs ? 'Control Calórico y Peso' : 'Calorie Control & Weight Loss',
+      category: isHi ? 'कैलोरी नियंत्रण व वज़न संतुलन' : isEs ? 'Control Calórico y Peso' : 'Calorie Control & Weight Loss',
       icon: ScaleIcon,
       iconColor: 'text-sky-500',
       winner: foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA.name : foodB.name,
-      reason: isEs
-        ? `${Math.min(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal frente a ${Math.max(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal`
-        : `${Math.min(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal vs ${Math.max(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal`,
+      reason: isHi
+        ? `${Math.min(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal बनाम ${Math.max(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal`
+        : isEs
+          ? `${Math.min(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal frente a ${Math.max(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal`
+          : `${Math.min(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal vs ${Math.max(foodA.metrics.calories.raw, foodB.metrics.calories.raw)} kcal`,
     },
     {
-      category: isEs ? 'Salud Intestinal (Fibra)' : 'Gut Health & Digestion (Fiber)',
+      category: isHi ? 'पाचन और आंत स्वास्थ्य (फाइबर)' : isEs ? 'Salud Intestinal (Fibra)' : 'Gut Health & Digestion (Fiber)',
       icon: Sparkles,
       iconColor: 'text-amber-500',
       winner: foodA.metrics.fiber.raw >= foodB.metrics.fiber.raw ? foodA.name : foodB.name,
-      reason: isEs
-        ? `${Math.max(foodA.metrics.fiber.raw, foodB.metrics.fiber.raw)} g de fibra dietética`
-        : `${Math.max(foodA.metrics.fiber.raw, foodB.metrics.fiber.raw)}g dietary fiber`,
+      reason: isHi
+        ? `${Math.max(foodA.metrics.fiber.raw, foodB.metrics.fiber.raw)} ग्रा. आहार फाइबर`
+        : isEs
+          ? `${Math.max(foodA.metrics.fiber.raw, foodB.metrics.fiber.raw)} g de fibra dietética`
+          : `${Math.max(foodA.metrics.fiber.raw, foodB.metrics.fiber.raw)}g dietary fiber`,
     },
     {
-      category: isEs ? 'Electrolitos y Presión' : 'Electrolytes & Blood Pressure',
+      category: isHi ? 'इलेक्ट्रोलाइट्स व रक्तचाप' : isEs ? 'Electrolitos y Presión' : 'Electrolytes & Blood Pressure',
       icon: Heart,
       iconColor: 'text-rose-500',
       winner: foodA.metrics.potassium.raw >= foodB.metrics.potassium.raw ? foodA.name : foodB.name,
-      reason: isEs
-        ? `${Math.max(foodA.metrics.potassium.raw, foodB.metrics.potassium.raw)} mg de potasio`
-        : `${Math.max(foodA.metrics.potassium.raw, foodB.metrics.potassium.raw)}mg potassium`,
+      reason: isHi
+        ? `${Math.max(foodA.metrics.potassium.raw, foodB.metrics.potassium.raw)} मिग्रा. पोटैशियम`
+        : isEs
+          ? `${Math.max(foodA.metrics.potassium.raw, foodB.metrics.potassium.raw)} mg de potasio`
+          : `${Math.max(foodA.metrics.potassium.raw, foodB.metrics.potassium.raw)}mg potassium`,
     },
     {
-      category: isEs ? 'Calificación Nutricional Global' : 'Overall Nutritional Rating',
+      category: isHi ? 'समग्र पोषण रेटिंग' : isEs ? 'Calificación Nutricional Global' : 'Overall Nutritional Rating',
       icon: Star,
       iconColor: 'text-yellow-500 fill-yellow-500',
       winner: foodA.score >= foodB.score ? foodA.name : foodB.name,
-      reason: isEs
-        ? `Puntuación general de ${Math.max(foodA.score, foodB.score)} / 10`
-        : `Grade score of ${Math.max(foodA.score, foodB.score)} / 10`,
+      reason: isHi
+        ? `कुल स्कोर ${Math.max(foodA.score, foodB.score)} / 10`
+        : isEs
+          ? `Puntuación general de ${Math.max(foodA.score, foodB.score)} / 10`
+          : `Grade score of ${Math.max(foodA.score, foodB.score)} / 10`,
     },
   ];
 
@@ -296,20 +319,22 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? 'Comparar Alimentos' : 'Compare Foods' }]}
+          items={[{ label: isHi ? 'आहार तुलना' : isEs ? 'Comparar Alimentos' : 'Compare Foods' }]}
         />
 
         {/* 1. HERO HEADER SECTION */}
         <HeroBanner
-          title={isEs ? 'Comparar Alimentos' : 'Compare Foods'}
+          title={isHi ? 'आहार तुलना' : isEs ? 'Comparar Alimentos' : 'Compare Foods'}
           subtitle={
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed max-w-xl flex items-center gap-1.5">
               <span>
-                {isEs
-                  ? 'Comparación dinámica lado a lado de calorías, nutrientes, beneficios y puntuación de salud'
-                  : 'Dynamic side-by-side comparison of nutrition, benefits, and metrics'}
+                {isHi
+                  ? 'कैलोरी, पोषक तत्व, स्वास्थ्य लाभ और रेटिंग की सीधी तुलना'
+                  : isEs
+                    ? 'Comparación dinámica lado a lado de calorías, nutrientes, beneficios y puntuación de salud'
+                    : 'Dynamic side-by-side comparison of nutrition, benefits, and metrics'}
               </span>
               <span className="text-emerald-600">🌿</span>
             </p>
@@ -317,23 +342,29 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
           heroImage="/images/banners/compare-foods.webp"
           heroAlt={
-            isEs
-              ? 'Balanza comparando dos alimentos naturales lado a lado'
-              : 'Compare Foods Weighing Scale With Two Whole Food Bowls'
+            isHi
+              ? 'दो प्राकृतिक खाद्य पदार्थों की पोषण तुलना दर्शाता तराजू'
+              : isEs
+                ? 'Balanza comparando dos alimentos naturales lado a lado'
+                : 'Compare Foods Weighing Scale With Two Whole Food Bowls'
           }
         />
 
         {/* POPULAR COMPARISON CHIPS PRESETS */}
         <div className="space-y-2">
           <div className="flex items-center justify-between text-xs font-bold text-slate-600 dark:text-slate-400">
-            <span>{isEs ? 'Comparaciones Populares:' : 'Popular Comparisons:'}</span>
+            <span>{isHi ? 'लोकप्रिय तुलनाएँ:' : isEs ? 'Comparaciones Populares:' : 'Popular Comparisons:'}</span>
           </div>
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
             {POPULAR_COMPARISONS.map((preset) => {
               const isActive =
                 (foodAId === preset.foodA && foodBId === preset.foodB) ||
                 (foodAId === preset.foodB && foodBId === preset.foodA);
-              const presetLabel = isEs ? PRESET_LABEL_ES[preset.label] || preset.label : preset.label;
+              const presetLabel = isHi
+                ? PRESET_LABEL_HI[preset.label] || preset.label
+                : isEs
+                  ? PRESET_LABEL_ES[preset.label] || preset.label
+                  : preset.label;
               return (
                 <button
                   key={preset.label}
@@ -364,11 +395,11 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                 </div>
                 <button
                   onClick={handleSwap}
-                  title={isEs ? 'Intercambiar Alimento A y Alimento B' : 'Swap Food A and Food B'}
+                  title={isHi ? 'खाद्य A और खाद्य B की अदला-बदली करें' : isEs ? 'Intercambiar Alimento A y Alimento B' : 'Swap Food A and Food B'}
                   className="flex items-center gap-1 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-emerald-50 dark:hover:bg-emerald-950/60 hover:text-emerald-600 text-[11px] font-bold border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer shadow-2xs"
                 >
                   <ArrowLeftRight className="w-3 h-3 text-emerald-600" />
-                  <span>{isEs ? 'Intercambiar' : 'Swap'}</span>
+                  <span>{isHi ? 'बदलें' : isEs ? 'Intercambiar' : 'Swap'}</span>
                 </button>
               </div>
 
@@ -387,7 +418,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
 
                 <div className="space-y-1.5 w-full flex flex-col items-center text-center">
                   <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
-                    {isEs ? 'Alimento A' : 'Food A'}
+                    {isHi ? 'आहार A' : isEs ? 'Alimento A' : 'Food A'}
                   </span>
                   <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
                     {foodA.name}
@@ -403,7 +434,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                       <span>{foodA.score}</span>
                     </div>
                     <span className="text-xs font-semibold text-slate-500">
-                      {isEs ? 'Salud' : 'Health Score'}
+                      {isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Salud' : 'Health Score'}
                     </span>
                   </div>
 
@@ -411,7 +442,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                     onClick={() => setModalTarget('A')}
                     className="mt-3 w-full max-w-[200px] py-2 px-3 rounded-xl bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700/80 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-xs font-bold transition-all shadow-2xs flex items-center justify-center gap-1.5 cursor-pointer"
                   >
-                    <span>{isEs ? 'Cambiar Alimento A' : 'Change Food A'}</span>
+                    <span>{isHi ? 'आहार A बदलें' : isEs ? 'Cambiar Alimento A' : 'Change Food A'}</span>
                     <ChevronDown className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -432,7 +463,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
 
                 <div className="space-y-1.5 w-full flex flex-col items-center text-center">
                   <span className="text-[11px] font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">
-                    {isEs ? 'Alimento B' : 'Food B'}
+                    {isHi ? 'आहार B' : isEs ? 'Alimento B' : 'Food B'}
                   </span>
                   <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
                     {foodB.name}
@@ -448,7 +479,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                       <span>{foodB.score}</span>
                     </div>
                     <span className="text-xs font-semibold text-slate-500">
-                      {isEs ? 'Salud' : 'Health Score'}
+                      {isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Salud' : 'Health Score'}
                     </span>
                   </div>
 
@@ -456,7 +487,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                     onClick={() => setModalTarget('B')}
                     className="mt-3 w-full max-w-[200px] py-2 px-3 rounded-xl bg-white dark:bg-slate-800 border border-sky-300 dark:border-sky-700/80 text-sky-700 dark:text-sky-300 hover:bg-sky-50 dark:hover:bg-sky-950/50 text-xs font-bold transition-all shadow-2xs flex items-center justify-center gap-1.5 cursor-pointer"
                   >
-                    <span>{isEs ? 'Cambiar Alimento B' : 'Change Food B'}</span>
+                    <span>{isHi ? 'आहार B बदलें' : isEs ? 'Cambiar Alimento B' : 'Change Food B'}</span>
                     <ChevronDown className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -467,17 +498,17 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
               <div className="flex items-center gap-3">
                 <label className="text-xs font-bold text-slate-500 whitespace-nowrap shrink-0">
-                  {isEs ? `Porción (${foodA.name}):` : `${foodA.name} Portion:`}
+                  {isHi ? `मात्रा (${foodA.name}):` : isEs ? `Porción (${foodA.name}):` : `${foodA.name} Portion:`}
                 </label>
                 <div className="relative flex-1">
                   <select
-                    aria-label={isEs ? `Tamaño de porción de ${foodA.name}` : `${foodA.name} portion size`}
+                    aria-label={isHi ? `${foodA.name} की मात्रा का आकार` : isEs ? `Tamaño de porción de ${foodA.name}` : `${foodA.name} portion size`}
                     value={portionA}
                     onChange={(e) => setPortionA(e.target.value as '100g' | 'serving')}
                     className="w-full appearance-none bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2 pl-3 pr-8 rounded-xl shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                   >
-                    <option value="100g">{isEs ? '100 g (Referencia Estándar)' : '100g (Standard Reference)'}</option>
-                    <option value="serving">{isEs ? 'Porción Estándar' : 'Standard Serving'}</option>
+                    <option value="100g">{isHi ? '100 ग्राम (मानक संदर्भ)' : isEs ? '100 g (Referencia Estándar)' : '100g (Standard Reference)'}</option>
+                    <option value="serving">{isHi ? 'मानक परोसने की मात्रा' : isEs ? 'Porción Estándar' : 'Standard Serving'}</option>
                   </select>
                   <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                 </div>
@@ -485,17 +516,17 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
 
               <div className="flex items-center gap-3">
                 <label className="text-xs font-bold text-slate-500 whitespace-nowrap shrink-0">
-                  {isEs ? `Porción (${foodB.name}):` : `${foodB.name} Portion:`}
+                  {isHi ? `मात्रा (${foodB.name}):` : isEs ? `Porción (${foodB.name}):` : `${foodB.name} Portion:`}
                 </label>
                 <div className="relative flex-1">
                   <select
-                    aria-label={isEs ? `Tamaño de porción de ${foodB.name}` : `${foodB.name} portion size`}
+                    aria-label={isHi ? `${foodB.name} की मात्रा का आकार` : isEs ? `Tamaño de porción de ${foodB.name}` : `${foodB.name} portion size`}
                     value={portionB}
                     onChange={(e) => setPortionB(e.target.value as '100g' | 'serving')}
                     className="w-full appearance-none bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2 pl-3 pr-8 rounded-xl shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                   >
-                    <option value="100g">{isEs ? '100 g (Referencia Estándar)' : '100g (Standard Reference)'}</option>
-                    <option value="serving">{isEs ? 'Porción Estándar' : 'Standard Serving'}</option>
+                    <option value="100g">{isHi ? '100 ग्राम (मानक संदर्भ)' : isEs ? '100 g (Referencia Estándar)' : '100g (Standard Reference)'}</option>
+                    <option value="serving">{isHi ? 'मानक परोसने की मात्रा' : isEs ? 'Porción Estándar' : 'Standard Serving'}</option>
                   </select>
                   <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                 </div>
@@ -506,7 +537,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
           {/* Quick View & Share Sidebar */}
           <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
             <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-              {isEs ? 'Navegación Rápida' : 'Comparison Navigation'}
+              {isHi ? 'त्वरित तुलना नेविगेशन' : isEs ? 'Navegación Rápida' : 'Comparison Navigation'}
             </h3>
 
             <div className="space-y-2 text-xs font-semibold text-slate-700 dark:text-slate-300">
@@ -515,35 +546,35 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                 className="flex items-center gap-2 hover:text-emerald-600 transition-colors py-1"
               >
                 <span>📈</span>
-                <span>{isEs ? 'Nutrición Lado a Lado' : 'Nutritional Side-by-Side'}</span>
+                <span>{isHi ? 'पोषण आमने-सामने' : isEs ? 'Nutrición Lado a Lado' : 'Nutritional Side-by-Side'}</span>
               </a>
               <a
                 href="#health-benefits"
                 className="flex items-center gap-2 hover:text-emerald-600 transition-colors py-1"
               >
                 <span>🩺</span>
-                <span>{isEs ? 'Beneficios para la Salud' : 'Health Benefits'}</span>
+                <span>{isHi ? 'स्वास्थ्य लाभ' : isEs ? 'Beneficios para la Salud' : 'Health Benefits'}</span>
               </a>
               <a
                 href="#which-is-better"
                 className="flex items-center gap-2 hover:text-emerald-600 transition-colors py-1"
               >
                 <span>🏆</span>
-                <span>{isEs ? '¿Cuál Es Mejor Para?' : 'Which is Better For?'}</span>
+                <span>{isHi ? 'किसके लिए कौन बेहतर?' : isEs ? '¿Cuál Es Mejor Para?' : 'Which is Better For?'}</span>
               </a>
               <a
                 href="#recommendation"
                 className="flex items-center gap-2 hover:text-emerald-600 transition-colors py-1"
               >
                 <span>⏰</span>
-                <span>{isEs ? 'Mejor Hora y Veredicto' : 'Best Time & Verdict'}</span>
+                <span>{isHi ? 'सही समय और निष्कर्ष' : isEs ? 'Mejor Hora y Veredicto' : 'Best Time & Verdict'}</span>
               </a>
               <a
                 href="#similar-foods"
                 className="flex items-center gap-2 hover:text-emerald-600 transition-colors py-1"
               >
                 <span>🌱</span>
-                <span>{isEs ? 'Otros Alimentos Relacionados' : 'Related Healthy Foods'}</span>
+                <span>{isHi ? 'अन्य संबंधित आहार' : isEs ? 'Otros Alimentos Relacionados' : 'Related Healthy Foods'}</span>
               </a>
             </div>
 
@@ -553,23 +584,27 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                   type="button"
                   onClick={() => setShareModalMode('status')}
                   aria-label={
-                    isEs
-                      ? `Descargar Tarjeta de Comparación para ${foodA.name} vs ${foodB.name}`
-                      : `Download WhatsApp, Instagram & Facebook Compare Status Card for ${foodA.name} vs ${foodB.name}`
+                    isHi
+                      ? `${foodA.name} बनाम ${foodB.name} के लिए तुलना स्टेटस कार्ड डाउनलोड करें`
+                      : isEs
+                        ? `Descargar Tarjeta de Comparación para ${foodA.name} vs ${foodB.name}`
+                        : `Download WhatsApp, Instagram & Facebook Compare Status Card for ${foodA.name} vs ${foodB.name}`
                   }
                   className="w-full py-2.5 rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
                 >
                   <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>{isEs ? 'Tarjeta de Comparación' : 'Compare Status Card'}</span>
+                  <span>{isHi ? 'तुलना स्टेटस कार्ड' : isEs ? 'Tarjeta de Comparación' : 'Compare Status Card'}</span>
                 </button>
 
                 <div
                   role="tooltip"
                   className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 translate-y-1 group-hover/status:opacity-100 group-hover/status:translate-y-0 group-focus-within/status:opacity-100 group-focus-within/status:translate-y-0 transition-all duration-150 z-30"
                 >
-                  {isEs
-                    ? 'Tarjeta para WhatsApp / Instagram / Facebook'
-                    : 'WhatsApp / Instagram / Facebook Compare Status Card'}
+                  {isHi
+                    ? 'WhatsApp / Instagram / Facebook के लिए तुलना कार्ड'
+                    : isEs
+                      ? 'Tarjeta para WhatsApp / Instagram / Facebook'
+                      : 'WhatsApp / Instagram / Facebook Compare Status Card'}
                 </div>
               </div>
 
@@ -579,7 +614,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                 className="w-full py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-emerald-50 hover:border-emerald-200 hover:text-emerald-700 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 transition-colors cursor-pointer"
               >
                 <Share2 className="w-3.5 h-3.5 text-emerald-600" />
-                <span>{isEs ? 'Compartir Comparación' : 'Share Comparison'}</span>
+                <span>{isHi ? 'तुलना साझा करें' : isEs ? 'Compartir Comparación' : 'Share Comparison'}</span>
               </button>
             </div>
           </div>
@@ -591,12 +626,14 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
               <div>
                 <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-                  {isEs ? 'Desglose Nutricional' : 'Nutritional Breakdown'}
+                  {isHi ? 'पोषण विश्लेषण' : isEs ? 'Desglose Nutricional' : 'Nutritional Breakdown'}
                 </h2>
                 <p className="text-xs text-slate-500">
-                  {isEs
-                    ? 'Valores lado a lado según la porción elegida'
-                    : 'Side-by-side values per selected portion'}
+                  {isHi
+                    ? 'चयनित मात्रा के अनुसार आमने-सामने के मान'
+                    : isEs
+                      ? 'Valores lado a lado según la porción elegida'
+                      : 'Side-by-side values per selected portion'}
                 </p>
               </div>
 
@@ -660,12 +697,14 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
           >
             <div>
               <h3 className="text-sm font-extrabold text-emerald-800 dark:text-emerald-300">
-                {isEs ? '¿Cuál Es Mejor Para?' : 'Which is Better For?'}
+                {isHi ? 'किसके लिए कौन बेहतर?' : isEs ? '¿Cuál Es Mejor Para?' : 'Which is Better For?'}
               </h3>
               <p className="text-[11px] text-emerald-700 dark:text-emerald-400">
-                {isEs
-                  ? 'Resultado objetivo según macronutrientes y minerales'
-                  : 'Data-driven outcome based on macronutrients & minerals'}
+                {isHi
+                  ? 'मैक्रोन्यूट्रिएंट्स और खनिजों के आधार पर वस्तुनिष्ठ परिणाम'
+                  : isEs
+                    ? 'Resultado objetivo según macronutrientes y minerales'
+                    : 'Data-driven outcome based on macronutrients & minerals'}
               </p>
             </div>
 
@@ -703,7 +742,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-600" />
               <h3 className="text-base font-extrabold text-emerald-900 dark:text-emerald-200">
-                {isEs ? `Beneficios de ${foodA.name}` : `${foodA.name} Core Benefits`}
+                {isHi ? `${foodA.name} के प्रमुख लाभ` : isEs ? `Beneficios de ${foodA.name}` : `${foodA.name} Core Benefits`}
               </h3>
             </div>
 
@@ -731,7 +770,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-sky-600" />
               <h3 className="text-base font-extrabold text-sky-900 dark:text-sky-200">
-                {isEs ? `Beneficios de ${foodB.name}` : `${foodB.name} Core Benefits`}
+                {isHi ? `${foodB.name} के प्रमुख लाभ` : isEs ? `Beneficios de ${foodB.name}` : `${foodB.name} Core Benefits`}
               </h3>
             </div>
 
@@ -762,11 +801,15 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                   <Lightbulb className="w-4 h-4 fill-amber-400 text-amber-500" />
                 </div>
                 <h3 className="text-base font-extrabold text-slate-900 dark:text-white tracking-tight">
-                  {isEs ? 'Sinergia Nutricional' : 'Dietary Synergy'}
+                  {isHi ? 'पोषण तालमेल' : isEs ? 'Sinergia Nutricional' : 'Dietary Synergy'}
                 </h3>
               </div>
               <p className="text-xs text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
-                {isEs ? (
+                {isHi ? (
+                  <>
+                    <strong>{foodA.name}</strong> और <strong>{foodB.name}</strong> को मिलाकर खाने से जैव-उपलब्ध मैक्रोन्यूट्रिएंट्स और प्राकृतिक एंटीऑक्सीडेंट्स का संतुलित स्पेक्ट्रम मिलता है। सप्ताह भर इन्हें बारी-बारी से लेने से आंतों की विविधता और पोषण अवशोषण बेहतर होता है।
+                  </>
+                ) : isEs ? (
                   <>
                     Combinar <strong>{foodA.name}</strong> y <strong>{foodB.name}</strong> aporta un espectro más completo de macronutrientes y antioxidantes naturales. Alternarlos durante la semana favorece la diversidad de tu microbiota.
                   </>
@@ -781,12 +824,14 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             <div className="p-3 rounded-2xl bg-white/70 dark:bg-slate-900/60 border border-amber-200/50 dark:border-amber-900/40 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
               <div className="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                {isEs ? 'Valoración Nutricional Combinada' : 'Combined Nutritional Rating'}
+                {isHi ? 'संयुक्त पोषण रेटिंग' : isEs ? 'Valoración Nutricional Combinada' : 'Combined Nutritional Rating'}
               </div>
               <p>
-                {isEs
-                  ? 'Ambos alimentos destacan como opciones naturales de alto valor nutricional.'
-                  : 'Both foods rank in the top tier of whole food dietary choices.'}
+                {isHi
+                  ? 'दोनों खाद्य पदार्थ उच्च पोषण मूल्य वाले प्राकृतिक आहार की श्रेणी में आते हैं।'
+                  : isEs
+                    ? 'Ambos alimentos destacan como opciones naturales de alto valor nutricional.'
+                    : 'Both foods rank in the top tier of whole food dietary choices.'}
               </p>
             </div>
           </div>
@@ -800,7 +845,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             </div>
             <div className="space-y-1">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Veredicto y Recomendación' : 'Nutritional Verdict & Recommendation'}
+                {isHi ? 'पोषण निष्कर्ष और सिफ़ारिश' : isEs ? 'Veredicto y Recomendación' : 'Nutritional Verdict & Recommendation'}
               </h3>
               <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                 {recommendationSynthesis}
@@ -811,7 +856,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
           <div className="md:col-span-4 bg-emerald-50/70 dark:bg-emerald-950/40 p-4 rounded-2xl border border-emerald-100 dark:border-emerald-900/60 space-y-2">
             <div className="flex items-center gap-2 text-xs font-bold text-emerald-900 dark:text-emerald-200">
               <Utensils className="w-4 h-4 text-emerald-600" />
-              <span>{isEs ? 'Horario Recomendado' : 'Recommended Consumption Timing'}</span>
+              <span>{isHi ? 'सेवन का अनुशंसित समय' : isEs ? 'Horario Recomendado' : 'Recommended Consumption Timing'}</span>
             </div>
             <div className="text-[11px] text-slate-600 dark:text-slate-300 space-y-1">
               <div>
@@ -830,13 +875,13 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
         <div id="similar-foods" className="space-y-4 scroll-mt-24">
           <div className="flex items-center justify-between">
             <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
-              {isEs ? 'Comparar con Otros Alimentos' : 'Compare with Other Foods'}
+              {isHi ? 'अन्य खाद्य पदार्थों से तुलना करें' : isEs ? 'Comparar con Otros Alimentos' : 'Compare with Other Foods'}
             </h2>
             <Link
-              href="/healthy-foods"
+              href={foodsPath}
               className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5"
             >
-              {isEs ? 'Explorar más de 450 alimentos' : 'Browse all 450+ foods'} <ChevronRight className="w-3.5 h-3.5" />
+              {isHi ? 'सभी 450+ खाद्य पदार्थ देखें' : isEs ? 'Explorar más de 450 alimentos' : 'Browse all 450+ foods'} <ChevronRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
@@ -846,7 +891,13 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                 key={`${item.category || 'rel'}-${item.id}-${idx}`}
                 role="button"
                 tabIndex={0}
-                aria-label={isEs ? `Comparar ${foodA.name} con ${item.name}` : `Compare ${foodA.name} with ${item.name}`}
+                aria-label={
+                  isHi
+                    ? `${foodA.name} की तुलना ${item.name} से करें`
+                    : isEs
+                      ? `Comparar ${foodA.name} con ${item.name}`
+                      : `Compare ${foodA.name} with ${item.name}`
+                }
                 onClick={() => updateComparison(foodAId, item.id)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
@@ -854,7 +905,13 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                     updateComparison(foodAId, item.id);
                   }
                 }}
-                title={isEs ? `Comparar ${foodA.name} con ${item.name}` : `Compare ${foodA.name} with ${item.name}`}
+                title={
+                  isHi
+                    ? `${foodA.name} की तुलना ${item.name} से करें`
+                    : isEs
+                      ? `Comparar ${foodA.name} con ${item.name}`
+                      : `Compare ${foodA.name} with ${item.name}`
+                }
                 className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center space-y-3 cursor-pointer relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
               >
                 <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-[10px] font-black border border-emerald-200 dark:border-emerald-800">
@@ -880,7 +937,11 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                 </div>
 
                 <span className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 group-hover:underline">
-                  {isEs ? `Comparar con ${foodA.name} →` : `Compare with ${foodA.name} →`}
+                  {isHi
+                    ? `${foodA.name} से तुलना करें →`
+                    : isEs
+                      ? `Comparar con ${foodA.name} →`
+                      : `Compare with ${foodA.name} →`}
                 </span>
               </div>
             ))}
@@ -895,7 +956,13 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
       <FoodSelectModal
         isOpen={modalTarget !== null}
         onClose={() => setModalTarget(null)}
-        title={isEs ? `Elegir Alimento ${modalTarget || ''}` : `Select Food ${modalTarget || ''}`}
+        title={
+          isHi
+            ? `आहार ${modalTarget || ''} चुनें`
+            : isEs
+              ? `Elegir Alimento ${modalTarget || ''}`
+              : `Select Food ${modalTarget || ''}`
+        }
         currentFoodId={modalTarget === 'A' ? foodAId : foodBId}
         allFoods={allFoods}
         onSelect={(newFoodId) => {
@@ -923,12 +990,13 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
 
 export default function CompareFoodsClient({ locale = 'en' }: { locale?: SupportedLocale }) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   return (
     <Suspense
       fallback={
         <div className="min-h-screen flex items-center justify-center bg-[#eef2f6] dark:bg-slate-950">
           <div className="text-sm font-bold text-slate-600 dark:text-slate-300 animate-pulse">
-            {isEs ? 'Cargando comparación de alimentos...' : 'Loading food comparison...'}
+            {isHi ? 'आहार तुलना लोड हो रही है...' : isEs ? 'Cargando comparación de alimentos...' : 'Loading food comparison...'}
           </div>
         </div>
       }

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowRight, ChefHat, Clock, Flame, Utensils } from 'lucide-react';
 import recipesRaw from '../../data/recipesData.json';
 import esRecipesRaw from '../../data/locales/es/recipesData.json';
+import hiRecipesRaw from '../../data/locales/hi/recipesData.json';
 import { localizePath, type SupportedLocale } from '../../i18n/config';
 
 interface HomeRecipeItem {
@@ -26,8 +27,9 @@ interface HomeRecipesSectionProps {
 
 export const HomeRecipesSection: React.FC<HomeRecipesSectionProps> = ({ locale = 'en' }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const featuredRecipes: HomeRecipeItem[] = (
-    (isEs ? esRecipesRaw : recipesRaw) as HomeRecipeItem[]
+    (isEs ? esRecipesRaw : isHi ? hiRecipesRaw : recipesRaw) as HomeRecipeItem[]
   ).slice(0, 6);
   return (
     <section aria-labelledby="home-recipes-heading">
@@ -38,17 +40,25 @@ export const HomeRecipesSection: React.FC<HomeRecipesSectionProps> = ({ locale =
             <div className="space-y-1.5">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/70 border border-emerald-200/80 dark:border-emerald-800 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
                 <ChefHat aria-hidden="true" className="w-3.5 h-3.5" />
-                <span>{isEs ? 'Recetas de Alimentos Reales' : 'Whole-Food Recipes'}</span>
+                <span>
+                  {isEs ? 'Recetas de Alimentos Reales' : isHi ? 'प्राकृतिक आहार व्यंजन' : 'Whole-Food Recipes'}
+                </span>
               </div>
               <h2
                 id="home-recipes-heading"
                 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight"
               >
-                {isEs ? 'Recetas Saludables y Sencillas' : 'Healthy Recipes Made Simple'}
+                {isEs
+                  ? 'Recetas Saludables y Sencillas'
+                  : isHi
+                  ? 'सरल और पौष्टिक व्यंजन'
+                  : 'Healthy Recipes Made Simple'}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 font-medium max-w-2xl">
                 {isEs
                   ? 'Platos equilibrados, batidos, sopas y meriendas rápidas con ingredientes naturales.'
+                  : isHi
+                  ? 'ताज़ी व प्राकृतिक सामग्री से तैयार संतुलित बाउल, स्मूदी, सूप और हल्के स्नैक्स।'
                   : 'Quick, balanced bowls, smoothies, soups, and snacks crafted from whole natural ingredients.'}
               </p>
             </div>
@@ -57,7 +67,13 @@ export const HomeRecipesSection: React.FC<HomeRecipesSectionProps> = ({ locale =
               href={localizePath('/recipes', locale)}
               className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold shadow-xs transition-colors shrink-0"
             >
-              <span>{isEs ? 'Explorar Recetas Saludables' : 'Browse Healthy Recipes'}</span>
+              <span>
+                {isEs
+                  ? 'Explorar Recetas Saludables'
+                  : isHi
+                  ? 'सभी पौष्टिक व्यंजन देखें'
+                  : 'Browse Healthy Recipes'}
+              </span>
               <ArrowRight aria-hidden="true" className="w-4 h-4" />
             </Link>
           </div>
@@ -65,11 +81,11 @@ export const HomeRecipesSection: React.FC<HomeRecipesSectionProps> = ({ locale =
           {/* 6 Featured Recipe Cards Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {featuredRecipes.map((recipe) => {
-              const isScene = recipe.image.startsWith('/recipes/images/');
+              const isScene = recipe.image.startsWith('/recipes/images/') || recipe.image.startsWith('/images/');
               return (
                 <Link
                   key={recipe.id}
-                  href={`/recipes/${recipe.id}`}
+                  href={localizePath(`/recipes/${recipe.id}`, locale)}
                   className="group bg-slate-50/70 dark:bg-slate-800/40 rounded-2xl border border-slate-200/80 dark:border-slate-700/60 hover:border-emerald-300 dark:hover:border-emerald-700 overflow-hidden shadow-2xs hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>

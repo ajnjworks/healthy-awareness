@@ -8,7 +8,7 @@
     "difficulty": "Fácil",
     "tag": "Saludable",
     "description": "Batido refrescante rico en hojas verdes, fibra natural y antioxidantes.",
-    "image": "/images/tips/tip-21-consistent-hydration.webp",
+    "image": "/recipes/images/green-detox-smoothie.webp",
     "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800"
   },
   {
@@ -20,7 +20,7 @@
     "difficulty": "Superalimento",
     "tag": "Alta Fibra",
     "description": "Avena rica en betaglucanos con frutos rojos, nueces y semillas para empezar el día.",
-    "image": "/groceries/images/oats.webp",
+    "image": "/recipes/images/oats-berry-bowl.webp",
     "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800"
   },
   {
@@ -32,7 +32,7 @@
     "difficulty": "Rápida",
     "tag": "Alta Proteína",
     "description": "Quinoa rica en proteína completa con verduras asadas y aderezo ligero de limón.",
-    "image": "/images/articles/diabetes-management-foods.webp",
+    "image": "/recipes/images/quinoa-veggie-bowl.webp",
     "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800"
   },
   {
@@ -44,7 +44,7 @@
     "difficulty": "Fácil",
     "tag": "Digestiva",
     "description": "Crema tibia y reconfortante de legumbres suaves ideal para cuidar la digestión.",
-    "image": "/pulses/images/moong-dal.webp",
+    "image": "/recipes/images/moong-dal-soup.webp",
     "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800"
   },
   {
@@ -56,7 +56,7 @@
     "difficulty": "Media",
     "tag": "Alta Fibra",
     "description": "Pimientos horneados rellenos de verduras frescas, quinoa y especias naturales.",
-    "image": "/images/tips/tip-2-rainbow-plants.webp",
+    "image": "/recipes/images/stuffed-bell-peppers.webp",
     "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800"
   },
   {
@@ -68,7 +68,7 @@
     "difficulty": "Rápida",
     "tag": "Alta Proteína",
     "description": "Cubos de queso fresco ricos en proteína acompañados de salsa verde de menta.",
-    "image": "/dairy/images/paneer.webp",
+    "image": "/recipes/images/paneer-tikka.webp",
     "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800"
   },
   {
@@ -80,7 +80,7 @@
     "difficulty": "Fácil",
     "tag": "Alta Proteína",
     "description": "Aperitivo crujiente al horno con especias suaves y alto aporte de fibra y proteína.",
-    "image": "/pulses/images/chickpeas.webp",
+    "image": "/recipes/images/roasted-chickpeas.webp",
     "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800"
   },
   {
@@ -92,7 +92,7 @@
     "difficulty": "Superalimento",
     "tag": "Rica en Vitaminas",
     "description": "Mezcla fresca y vibrante de frutas de temporada con limón y un toque especiado.",
-    "image": "/images/articles/eat-fruits.webp",
+    "image": "/recipes/images/fruit-chaat.webp",
     "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800"
   },
   {
@@ -104,7 +104,7 @@
     "difficulty": "Fácil",
     "tag": "Rico en Omega-3",
     "description": "Postre natural de semillas de chía hidratadas con frutos rojos y miel pura.",
-    "image": "/seeds/images/chia-seeds.webp",
+    "image": "/recipes/images/chia-pudding.webp",
     "badgeColor": "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/80 dark:text-sky-300 dark:border-sky-800"
   }
 ]

@@ -1,0 +1,164 @@
+{
+  "hero": {
+    "title": "अक्सर पूछे जाने वाले प्रश्न (FAQs)",
+    "subtitle": "स्वस्थ आहार, दैनिक पोषण और हमारी वेबसाइट के उपयोग से जुड़े स्पष्ट उत्तर जानें।",
+    "searchPlaceholder": "अपना प्रश्न खोजें...",
+    "graphic": "/images/banners/faqs.webp"
+  },
+  "items": [
+    {
+      "id": "faq-1",
+      "topicId": "general",
+      "category": "सामान्य",
+      "question": "Healthy Awareness क्या है?",
+      "answer": "Healthy Awareness एक विश्वसनीय मंच है जो खाद्य पदार्थों, पोषण, दैनिक स्वास्थ्य सुझावों, पौष्टिक व्यंजनों और आहार तुलना पर प्रमाण-आधारित जानकारी प्रदान करता है ताकि आप लंबा और स्वस्थ जीवन जी सकें।",
+      "icon": "Sprout",
+      "badgeColor": "bg-emerald-100 text-emerald-700 border-emerald-200"
+    },
+    {
+      "id": "faq-2",
+      "topicId": "nutrition",
+      "category": "आहार और पोषण",
+      "question": "मैं किसी खाद्य पदार्थ की पोषण जानकारी कैसे देख सकता हूँ?",
+      "answer": "आप ऊपर दिए गए खोज बॉक्स का उपयोग कर सकते हैं या 'स्वस्थ आहार' अनुभाग में श्रेणी के अनुसार ब्राउज़ कर सकते हैं। प्रत्येक गाइड में कैलोरी, प्रोटीन, विटामिन, खनिज, स्वास्थ्य स्कोर और सेवन विधि मिलती है।",
+      "icon": "Apple",
+      "badgeColor": "bg-green-100 text-green-700 border-green-200"
+    },
+    {
+      "id": "faq-3",
+      "topicId": "health",
+      "category": "स्वास्थ्य स्थितियाँ",
+      "question": "क्या आपके सुझाव स्वास्थ्य समस्याओं में सहायक हैं?",
+      "answer": "हमारी सामग्री हृदय, पाचन, प्रतिरक्षा और ब्लड शुगर संतुलन के अनुकूल खाद्य पदार्थों की जानकारी देती है। फिर भी किसी रोग या चिकित्सकीय उपचार के लिए अपने डॉक्टर की सलाह अवश्य लें।",
+      "icon": "Heart",
+      "badgeColor": "bg-rose-100 text-rose-700 border-rose-200"
+    },
+    {
+      "id": "faq-4",
+      "topicId": "recipes",
+      "category": "पौष्टिक व्यंजन",
+      "question": "क्या इस वेबसाइट पर दिए गए व्यंजन स्वास्थ्यवर्धक हैं?",
+      "answer": "जी हाँ। हमारे सभी व्यंजन प्राकृतिक, पोषक तत्वों से भरपूर सामग्री और संतुलित कैलोरी के साथ तैयार किए जाते हैं, जिनमें अनावश्यक रिफ़ाइंड शक्कर से परहेज़ किया जाता है।",
+      "icon": "Utensils",
+      "badgeColor": "bg-amber-100 text-amber-700 border-amber-200"
+    },
+    {
+      "id": "faq-5",
+      "topicId": "tips",
+      "category": "स्वास्थ्य टिप्स",
+      "question": "नए स्वास्थ्य टिप्स और गाइड कितनी बार जोड़े जाते हैं?",
+      "answer": "हम हर सप्ताह व्यावहारिक पोषण, मौसमी खान-पान और दैनिक स्वास्थ्य आदतों से जुड़े नए सुझाव व गाइड अपडेट करते हैं।",
+      "icon": "Leaf",
+      "badgeColor": "bg-emerald-100 text-emerald-700 border-emerald-200"
+    },
+    {
+      "id": "faq-6",
+      "topicId": "seasonal",
+      "category": "मौसमी आहार",
+      "question": "मौसमी फल और सब्ज़ियाँ खाना क्यों फायदेमंद है?",
+      "answer": "मौसमी उपज प्राकृतिक रूप से पकती है, जिसमें अधिक विटामिन व एंटीऑक्सीडेंट होते हैं, स्वाद बेहतर मिलता है और लागत भी कम रहती है।",
+      "icon": "Calendar",
+      "badgeColor": "bg-sky-100 text-sky-700 border-sky-200"
+    },
+    {
+      "id": "faq-7",
+      "topicId": "compare",
+      "category": "आहार तुलना",
+      "question": "आहार तुलना टूल कैसे काम करता है?",
+      "answer": "हमारा तुलना टूल आपको किन्हीं दो खाद्य पदार्थों को एक साथ रखकर कैलोरी, प्रोटीन, फाइबर, ग्लाइसेमिक प्रभाव और समग्र स्वास्थ्य स्कोर देखने की सुविधा देता है।",
+      "icon": "ArrowLeftRight",
+      "badgeColor": "bg-purple-100 text-purple-700 border-purple-200"
+    },
+    {
+      "id": "faq-8",
+      "topicId": "account",
+      "category": "खाता और वेबसाइट",
+      "question": "क्या वेबसाइट उपयोग करने के लिए खाता बनाना ज़रूरी है?",
+      "answer": "नहीं, किसी पंजीकरण की आवश्यकता नहीं है। आप सभी खाद्य गाइड, पोषण तथ्य, 9:16 स्टेटस कार्ड, तुलना टूल और टिप्स निःशुल्क देख सकते हैं।",
+      "icon": "User",
+      "badgeColor": "bg-teal-100 text-teal-700 border-teal-200"
+    },
+    {
+      "id": "faq-9",
+      "topicId": "privacy",
+      "category": "गोपनीयता और डेटा",
+      "question": "क्या मेरी व्यक्तिगत जानकारी सुरक्षित है?",
+      "answer": "जी हाँ, हम आपकी गोपनीयता का सम्मान करते हैं और कोई भी व्यक्तिगत डेटा नहीं बेचते। अधिक विवरण के लिए हमारी गोपनीयता नीति देखें।",
+      "icon": "Lock",
+      "badgeColor": "bg-amber-100 text-amber-700 border-amber-200"
+    },
+    {
+      "id": "faq-10",
+      "topicId": "others",
+      "category": "अन्य",
+      "question": "मैं Healthy Awareness टीम से संपर्क कैसे कर सकता हूँ?",
+      "answer": "आप किसी भी समय 'संपर्क करें' पेज से संदेश भेज सकते हैं या ईमेल द्वारा हमसे जुड़ सकते हैं।",
+      "icon": "HelpCircle",
+      "badgeColor": "bg-slate-100 text-slate-700 border-slate-200"
+    }
+  ],
+  "popularQuestions": [
+    "Healthy Awareness",
+    "आहार तुलना",
+    "व्यंजन",
+    "मौसमी आहार",
+    "पोषण"
+  ],
+  "topics": [
+    {
+      "id": "all",
+      "label": "सभी विषय",
+      "icon": "Grid"
+    },
+    {
+      "id": "general",
+      "label": "सामान्य",
+      "icon": "Sprout"
+    },
+    {
+      "id": "nutrition",
+      "label": "आहार और पोषण",
+      "icon": "Apple"
+    },
+    {
+      "id": "health",
+      "label": "स्वास्थ्य स्थितियाँ",
+      "icon": "Heart"
+    },
+    {
+      "id": "recipes",
+      "label": "पौष्टिक व्यंजन",
+      "icon": "Utensils"
+    },
+    {
+      "id": "tips",
+      "label": "स्वास्थ्य टिप्स",
+      "icon": "Leaf"
+    },
+    {
+      "id": "seasonal",
+      "label": "मौसमी आहार",
+      "icon": "Calendar"
+    },
+    {
+      "id": "compare",
+      "label": "आहार तुलना",
+      "icon": "ArrowLeftRight"
+    },
+    {
+      "id": "account",
+      "label": "खाता और वेबसाइट",
+      "icon": "User"
+    },
+    {
+      "id": "privacy",
+      "label": "गोपनीयता और डेटा",
+      "icon": "Lock"
+    },
+    {
+      "id": "others",
+      "label": "अन्य",
+      "icon": "HelpCircle"
+    }
+  ]
+}

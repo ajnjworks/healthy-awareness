@@ -72,6 +72,7 @@ export default function ArticlesClient({
   locale = 'en',
 }: ArticlesClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Articles');
@@ -85,17 +86,23 @@ export default function ArticlesClient({
   const foodsPath = localizePath('/healthy-foods', locale);
   const seasonalPath = localizePath('/seasonal-foods', locale);
 
-  const ARTICLE_SORT_OPTIONS: SortOption[] = isEs
+  const ARTICLE_SORT_OPTIONS: SortOption[] = isHi
     ? [
-        { value: 'newest', label: 'Más Recientes' },
-        { value: 'popular', label: 'Más Populares' },
-        { value: 'oldest', label: 'Más Antiguos' },
+        { value: 'newest', label: 'नवीनतम पहले' },
+        { value: 'popular', label: 'सर्वाधिक लोकप्रिय' },
+        { value: 'oldest', label: 'सबसे पुराने पहले' },
       ]
-    : [
-        { value: 'newest', label: 'Newest First' },
-        { value: 'popular', label: 'Most Popular' },
-        { value: 'oldest', label: 'Oldest First' },
-      ];
+    : isEs
+      ? [
+          { value: 'newest', label: 'Más Recientes' },
+          { value: 'popular', label: 'Más Populares' },
+          { value: 'oldest', label: 'Más Antiguos' },
+        ]
+      : [
+          { value: 'newest', label: 'Newest First' },
+          { value: 'popular', label: 'Most Popular' },
+          { value: 'oldest', label: 'Oldest First' },
+        ];
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -149,10 +156,16 @@ export default function ArticlesClient({
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: isEs ? 'Artículos de Salud y Nutrición' : 'Health Articles',
-            description: isEs
-              ? 'Guías respaldadas por ciencia para ayudarte a elegir mejores alimentos y hábitos diarios.'
-              : 'Expert-backed articles to help you make better food and lifestyle choices.',
+            name: isHi
+              ? 'स्वास्थ्य एवं पोषण लेख'
+              : isEs
+                ? 'Artículos de Salud y Nutrición'
+                : 'Health Articles',
+            description: isHi
+              ? 'बेहतर भोजन और स्वस्थ जीवनशैली अपनाने के लिए शोध-समर्थित मार्गदर्शिकाएँ।'
+              : isEs
+                ? 'Guías respaldadas por ciencia para ayudarte a elegir mejores alimentos y hábitos diarios.'
+                : 'Expert-backed articles to help you make better food and lifestyle choices.',
             url: buildAbsoluteSiteUrl(articlesPath),
           }),
         }}
@@ -171,22 +184,24 @@ export default function ArticlesClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? 'Artículos de Salud' : 'Health Articles' }]}
+          items={[{ label: isHi ? 'स्वास्थ्य लेख' : isEs ? 'Artículos de Salud' : 'Health Articles' }]}
         />
 
         {/* 1. HERO HEADER SECTION */}
         <HeroBanner
-          title={isEs ? 'Artículos de Salud' : 'Health Articles'}
+          title={isHi ? 'स्वास्थ्य लेख' : isEs ? 'Artículos de Salud' : 'Health Articles'}
           subtitle={
-            isEs
-              ? 'Guías claras y respaldadas por evidencia científica para elegir mejores alimentos cada día.'
-              : 'Expert-backed articles to help you make better food and lifestyle choices.'
+            isHi
+              ? 'प्रतिदिन बेहतर आहार और स्वस्थ जीवनशैली चुनने में मदद करने वाले स्पष्ट और तथ्य-आधारित लेख।'
+              : isEs
+                ? 'Guías claras y respaldadas por evidencia científica para elegir mejores alimentos cada día.'
+                : 'Expert-backed articles to help you make better food and lifestyle choices.'
           }
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
           heroImage="/images/banners/articles.webp"
-          heroAlt={isEs ? 'Banner de Artículos de Salud y Nutrición' : 'Health Articles Banner'}
+          heroAlt={isHi ? 'स्वास्थ्य एवं पोषण लेख बैनर' : isEs ? 'Banner de Artículos de Salud y Nutrición' : 'Health Articles Banner'}
         />
 
         {/* 2. CATEGORY FILTERS & SORT CONTROLS BAR */}
@@ -214,8 +229,8 @@ export default function ArticlesClient({
               value={sortBy}
               onChange={setSortBy}
               options={ARTICLE_SORT_OPTIONS}
-              label={isEs ? 'Ordenar por:' : 'Sort by:'}
-              ariaLabel={isEs ? 'Ordenar artículos' : 'Sort articles'}
+              label={isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
+              ariaLabel={isHi ? 'लेख क्रमबद्ध करें' : isEs ? 'Ordenar artículos' : 'Sort articles'}
             />
           </div>
         </div>
@@ -230,12 +245,12 @@ export default function ArticlesClient({
                   key={art.id}
                   role="link"
                   tabIndex={0}
-                  aria-label={isEs ? `Leer artículo: ${art.title}` : `Read article: ${art.title}`}
-                  onClick={() => router.push(`/articles/${art.id}`)}
+                  aria-label={isHi ? `लेख पढ़ें: ${art.title}` : isEs ? `Leer artículo: ${art.title}` : `Read article: ${art.title}`}
+                  onClick={() => router.push(localizePath(`/articles/${art.id}`, locale))}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
-                      router.push(`/articles/${art.id}`);
+                      router.push(localizePath(`/articles/${art.id}`, locale));
                     }
                   }}
                   className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
@@ -243,7 +258,7 @@ export default function ArticlesClient({
                   <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
                     {art.featured && (
                       <span className="absolute top-2 left-2 z-10 px-2.5 py-1 rounded-full bg-emerald-800 text-white text-[10px] font-black uppercase tracking-wider shadow-sm">
-                        {isEs ? 'DESTACADO' : 'FEATURED'}
+                        {isHi ? 'प्रमुख' : isEs ? 'DESTACADO' : 'FEATURED'}
                       </span>
                     )}
                     <img
@@ -288,7 +303,7 @@ export default function ArticlesClient({
             {/* Card 1: Browse by Category */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Explorar por Categoría' : 'Browse by Category'}
+                {isHi ? 'श्रेणी के अनुसार देखें' : isEs ? 'Explorar por Categoría' : 'Browse by Category'}
               </h3>
 
               <div className="space-y-1">
@@ -317,7 +332,7 @@ export default function ArticlesClient({
                   onClick={() => setSelectedCategory('all')}
                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isEs ? 'Ver Todas las Categorías' : 'View All Categories'}</span>
+                  <span>{isHi ? 'सभी श्रेणियाँ देखें' : isEs ? 'Ver Todas las Categorías' : 'View All Categories'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -326,7 +341,7 @@ export default function ArticlesClient({
             {/* Card 2: Popular Articles */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Artículos Populares' : 'Popular Articles'}
+                {isHi ? 'लोकप्रिय लेख' : isEs ? 'Artículos Populares' : 'Popular Articles'}
               </h3>
 
               <div className="space-y-3">
@@ -335,12 +350,12 @@ export default function ArticlesClient({
                     key={pop.number}
                     role="link"
                     tabIndex={0}
-                    aria-label={isEs ? `Leer artículo popular: ${pop.title}` : `Read popular article: ${pop.title}`}
-                    onClick={() => router.push(`/articles/${pop.id}`)}
+                    aria-label={isHi ? `लोकप्रिय लेख पढ़ें: ${pop.title}` : isEs ? `Leer artículo popular: ${pop.title}` : `Read popular article: ${pop.title}`}
+                    onClick={() => router.push(localizePath(`/articles/${pop.id}`, locale))}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
-                        router.push(`/articles/${pop.id}`);
+                        router.push(localizePath(`/articles/${pop.id}`, locale));
                       }
                     }}
                     className="flex items-center gap-3 group cursor-pointer rounded-xl p-1 -m-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
@@ -371,7 +386,7 @@ export default function ArticlesClient({
                   onClick={() => setSelectedCategory('all')}
                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isEs ? 'Ver Todos los Artículos' : 'View All Popular Articles'}</span>
+                  <span>{isHi ? 'सभी लेख देखें' : isEs ? 'Ver Todos los Artículos' : 'View All Popular Articles'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -385,25 +400,27 @@ export default function ArticlesClient({
                   <Mail className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-emerald-700 dark:text-emerald-400">
-                  {isEs ? '¡Mantente Sano e Informado!' : 'Stay Healthy, Stay Informed!'}
+                  {isHi ? 'स्वस्थ रहें, जागरूक रहें!' : isEs ? '¡Mantente Sano e Informado!' : 'Stay Healthy, Stay Informed!'}
                 </h3>
               </div>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-                {isEs
-                  ? 'Recibe los últimos artículos, consejos y recetas saludables en tu correo.'
-                  : 'Get the latest health articles, tips and recipes straight to your inbox.'}
+                {isHi
+                  ? 'ताज़ा स्वास्थ्य लेख, सुझाव और पौष्टिक व्यंजन सीधे अपने इनबॉक्स में पाएँ।'
+                  : isEs
+                    ? 'Recibe los últimos artículos, consejos y recetas saludables en tu correo.'
+                    : 'Get the latest health articles, tips and recipes straight to your inbox.'}
               </p>
 
               {subscribed ? (
                 <div className="p-3 rounded-xl bg-emerald-50 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 text-xs font-bold text-center">
-                  {isEs ? '¡Gracias por suscribirte!' : 'Thank you for subscribing!'}
+                  {isHi ? 'सदस्यता लेने के लिए धन्यवाद!' : isEs ? '¡Gracias por suscribirte!' : 'Thank you for subscribing!'}
                 </div>
               ) : (
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
-                    aria-label={isEs ? 'Correo electrónico' : 'Email address for updates'}
-                    placeholder={isEs ? 'Ingresa tu correo' : 'Enter your email'}
+                    aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico' : 'Email address for updates'}
+                    placeholder={isHi ? 'अपना ईमेल दर्ज करें' : isEs ? 'Ingresa tu correo' : 'Enter your email'}
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
@@ -413,12 +430,12 @@ export default function ArticlesClient({
                     type="submit"
                     className="w-full py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-all shadow-xs cursor-pointer"
                   >
-                    {isEs ? 'Suscribirse' : 'Subscribe Now'}
+                    {isHi ? 'अभी सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe Now'}
                   </button>
                 </form>
               )}
               <p className="text-[11px] text-slate-400 text-center font-medium">
-                {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                {isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता समाप्त करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
               </p>
             </div>
             )}
@@ -433,12 +450,14 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Respaldo Profesional' : 'Expert Backed'}
+                {isHi ? 'विशेषज्ञ समर्थित' : isEs ? 'Respaldo Profesional' : 'Expert Backed'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Guías revisadas con rigor y enfoque nutricional claro.'
-                  : 'All articles are written and reviewed by health experts.'}
+                {isHi
+                  ? 'पोषण दृष्टिकोण से जाँची और सटीक रूप से संकलित स्वास्थ्य मार्गदर्शिकाएँ।'
+                  : isEs
+                    ? 'Guías revisadas con rigor y enfoque nutricional claro.'
+                    : 'All articles are written and reviewed by health experts.'}
               </p>
             </div>
           </div>
@@ -449,12 +468,14 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Basado en Evidencia' : 'Research Based'}
+                {isHi ? 'शोध-आधारित' : isEs ? 'Basado en Evidencia' : 'Research Based'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Contenido fundamentado en literatura científica actual.'
-                  : 'Our content is based on the latest scientific research.'}
+                {isHi
+                  ? 'हमारी सामग्री नवीनतम वैज्ञानिक और पोषण अध्ययनों पर आधारित है।'
+                  : isEs
+                    ? 'Contenido fundamentado en literatura científica actual.'
+                    : 'Our content is based on the latest scientific research.'}
               </p>
             </div>
           </div>
@@ -465,12 +486,14 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Fácil de Aplicar' : 'Easy to Understand'}
+                {isHi ? 'समझने में सरल' : isEs ? 'Fácil de Aplicar' : 'Easy to Understand'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Convertimos datos nutricionales complejos en consejos prácticos.'
-                  : 'We make health information simple and practical.'}
+                {isHi
+                  ? 'हम जटिल पोषण जानकारी को सरल और व्यावहारिक आदतों में बदलते हैं।'
+                  : isEs
+                    ? 'Convertimos datos nutricionales complejos en consejos prácticos.'
+                    : 'We make health information simple and practical.'}
               </p>
             </div>
           </div>
@@ -481,12 +504,14 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
+                {isHi ? 'आपका स्वास्थ्य सर्वोपरि' : isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Te acompañamos hacia una vida más larga, sana y activa.'
-                  : 'Helping you live a longer, healthier and happier life.'}
+                {isHi
+                  ? 'दीर्घायु, स्वस्थ और ऊर्जावान जीवन की ओर आपका विश्वसनीय साथी।'
+                  : isEs
+                    ? 'Te acompañamos hacia una vida más larga, sana y activa.'
+                    : 'Helping you live a longer, healthier and happier life.'}
               </p>
             </div>
           </div>

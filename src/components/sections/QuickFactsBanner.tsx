@@ -11,10 +11,18 @@ const ES_TRUST_FEATURES = [
   { title: 'Uso Versátil', subtitle: 'Fácil en cada comida', iconName: 'Smile' },
 ];
 
+const HI_TRUST_FEATURES = [
+  { title: '100% प्राकृतिक', subtitle: 'हानिकारक मिलावट से मुक्त', iconName: 'Leaf' },
+  { title: 'पोषक तत्वों से भरपूर', subtitle: 'विटामिन और खनिज युक्त', iconName: 'Sprout' },
+  { title: 'पाचन के अनुकूल', subtitle: 'प्राकृतिक फाइबर से समृद्ध', iconName: 'Utensils' },
+  { title: 'दैनिक उपयोग में सरल', subtitle: 'हर भोजन में आसान शामिल', iconName: 'Smile' },
+];
+
 export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const getIcon = (iconName: string) => {
     switch (iconName) {
       case 'Leaf':
@@ -35,8 +43,18 @@ export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
         fact: 'Las almendras tienen una piel ligeramente amarga con taninos que reducen la absorción mineral; remojarlas 8 horas y pelarlas optimiza sus nutrientes.',
         image: quickFactsRaw.didYouKnow.image,
       }
+    : isHi
+    ? {
+        title: 'क्या आप जानते हैं?',
+        fact: 'बादाम के भूरे छिलके में हल्का कड़वापन और टैनिन होते हैं जो खनिजों के अवशोषण को कम करते हैं; रात भर 8 घंटे भिगोकर छिलका उतारने से इसके पोषक तत्व और पाचन क्षमता बेहतर होती है।',
+        image: quickFactsRaw.didYouKnow.image,
+      }
     : quickFactsRaw.didYouKnow;
-  const trustFeatures = isEs ? ES_TRUST_FEATURES : quickFactsRaw.trustFeatures;
+  const trustFeatures = isEs
+    ? ES_TRUST_FEATURES
+    : isHi
+    ? HI_TRUST_FEATURES
+    : quickFactsRaw.trustFeatures;
 
   return (
     <section className="pt-2">

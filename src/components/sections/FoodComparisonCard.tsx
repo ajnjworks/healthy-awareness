@@ -113,6 +113,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
 }) => {
   const dict = getDictionary(locale);
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const t = { ...defaultTarget, ...target };
   let comp = { ...defaultCompetitor, ...competitor };
@@ -165,12 +166,16 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
               aria-label={
                 isEs
                   ? `Descargar Tarjeta de Comparación para ${t.name} vs ${comp.name}`
+                  : isHi
+                  ? `${t.name} बनाम ${comp.name} का तुलना स्टेटस कार्ड डाउनलोड करें`
                   : `Download WhatsApp, Instagram & Facebook Compare Status Card comparing ${t.name} vs ${comp.name}`
               }
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
             >
               <Download className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>{isEs ? 'Tarjeta de Comparación' : 'Compare Status Card'}</span>
+              <span>
+                {isEs ? 'Tarjeta de Comparación' : isHi ? 'तुलना स्टेटस कार्ड' : 'Compare Status Card'}
+              </span>
             </button>
 
             <div
@@ -179,6 +184,8 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
             >
               {isEs
                 ? 'Tarjeta de Comparación para WhatsApp / Instagram / Facebook'
+                : isHi
+                ? 'WhatsApp / Instagram / Facebook तुलना स्टेटस कार्ड'
                 : 'WhatsApp / Instagram / Facebook Compare Status Card'}
             </div>
           </div>
@@ -187,7 +194,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
             href={comparePath}
             className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
           >
-            {isEs ? 'Comparación Completa' : 'Full Comparison'} <ChevronRight className="w-3.5 h-3.5" />
+            {isEs ? 'Comparación Completa' : isHi ? 'पूरी तुलना देखें' : 'Full Comparison'} <ChevronRight className="w-3.5 h-3.5" />
           </Link>
         </div>
       </div>

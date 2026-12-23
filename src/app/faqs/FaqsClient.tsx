@@ -46,6 +46,7 @@ export default function FaqsClient({
   locale = 'en',
 }: FaqsClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('FAQs');
@@ -122,6 +123,8 @@ export default function FaqsClient({
             '@type': 'FAQPage',
             name: isEs
               ? 'Preguntas Frecuentes - Healthy Awareness'
+              : isHi
+              ? 'सामान्य प्रश्न - Healthy Awareness'
               : 'Frequently Asked Questions - Healthy Awareness',
             url: buildAbsoluteSiteUrl(faqsPath),
             mainEntity: faqsData.items.map((item) => ({
@@ -149,9 +152,9 @@ export default function FaqsClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isEs ? 'Inicio' : isHi ? 'होम' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? 'Preguntas Frecuentes' : 'FAQs' }]}
+          items={[{ label: isEs ? 'Preguntas Frecuentes' : isHi ? 'सामान्य प्रश्न' : 'FAQs' }]}
         />
 
         {/* 1. HERO HEADER BANNER */}
@@ -168,7 +171,10 @@ export default function FaqsClient({
                 <Search aria-hidden="true" className="w-5 h-5 text-slate-400 shrink-0" />
                 <input
                   type="search"
-                  aria-label={faqsData.hero.searchPlaceholder || (isEs ? 'Buscar preguntas frecuentes' : 'Search FAQs')}
+                  aria-label={
+                    faqsData.hero.searchPlaceholder ||
+                    (isEs ? 'Buscar preguntas frecuentes' : isHi ? 'प्रश्न खोजें' : 'Search FAQs')
+                  }
                   placeholder={faqsData.hero.searchPlaceholder}
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -178,7 +184,7 @@ export default function FaqsClient({
                   type="submit"
                   className="px-6 py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-xs transition-colors shrink-0 cursor-pointer"
                 >
-                  {isEs ? 'Buscar' : 'Search'}
+                  {isEs ? 'Buscar' : isHi ? 'खोजें' : 'Search'}
                 </button>
               </form>
             </div>
@@ -187,6 +193,8 @@ export default function FaqsClient({
           heroAlt={
             isEs
               ? 'Tetera de cristal con té verde, jengibre fresco, cúrcuma, limón y hojas de menta'
+              : isHi
+              ? 'हरी चाय, अदरक, हल्दी, नींबू और पुदीने की पत्तियों के साथ काँच की केतली'
               : 'Clear glass teapot of green tea, fresh ginger root, turmeric slice, lemon wedges, and mint leaves banner'
           }
         />
@@ -199,18 +207,20 @@ export default function FaqsClient({
               <div className="bg-white dark:bg-slate-900 rounded-[28px] p-8 border border-slate-200/70 dark:border-slate-800 text-center space-y-3">
                 <HelpCircle className="w-10 h-10 text-slate-400 mx-auto" />
                 <h3 className="text-base font-black text-slate-900 dark:text-white">
-                  {isEs ? 'No se encontraron preguntas' : 'No questions found'}
+                  {isEs ? 'No se encontraron preguntas' : isHi ? 'कोई प्रश्न नहीं मिला' : 'No questions found'}
                 </h3>
                 <p className="text-xs text-slate-500 font-medium">
                   {isEs
                     ? 'Prueba buscando con otras palabras o seleccionando "Todos los Temas".'
+                    : isHi
+                    ? 'अन्य शब्दों से खोजें या "सभी विषय" चुनकर पुनः प्रयास करें।'
                     : 'Try searching with different keywords or selecting "All Topics".'}
                 </p>
                 <button
                   onClick={() => { setSearchQuery(''); setSelectedTopic('all'); }}
                   className="px-4 py-2 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-bold cursor-pointer"
                 >
-                  {isEs ? 'Restablecer Filtros' : 'Reset Filters'}
+                  {isEs ? 'Restablecer Filtros' : isHi ? 'फ़िल्टर रीसेट करें' : 'Reset Filters'}
                 </button>
               </div>
             ) : (
@@ -276,7 +286,7 @@ export default function FaqsClient({
                   <Star className="w-4 h-4 fill-amber-500" />
                 </div>
                 <h3 className="text-sm font-black text-slate-900 dark:text-white tracking-tight">
-                  {isEs ? 'Temas Más Buscados' : 'Popular Questions'}
+                  {isEs ? 'Temas Más Buscados' : isHi ? 'लोकप्रिय विषय' : 'Popular Questions'}
                 </h3>
               </div>
 
@@ -299,7 +309,7 @@ export default function FaqsClient({
                   onClick={() => { setSearchQuery(''); setSelectedTopic('all'); }}
                   className="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isEs ? 'Ver todas las preguntas' : 'View all FAQs'}</span>
+                  <span>{isEs ? 'Ver todas las preguntas' : isHi ? 'सभी प्रश्न देखें' : 'View all FAQs'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -312,13 +322,15 @@ export default function FaqsClient({
                   <Headphones className="w-5 h-5 stroke-[2]" />
                 </div>
                 <h3 className="text-sm font-black text-slate-900 dark:text-white tracking-tight">
-                  {isEs ? '¿Aún tienes dudas?' : 'Still have questions?'}
+                  {isEs ? '¿Aún tienes dudas?' : isHi ? 'क्या अभी भी कोई प्रश्न है?' : 'Still have questions?'}
                 </h3>
               </div>
 
               <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                 {isEs
                   ? 'Estamos aquí para ayudarte. Escríbenos cuando lo necesites.'
+                  : isHi
+                  ? 'हम सहायता के लिए तैयार हैं! बेझिझक हमारी टीम से संपर्क करें।'
                   : "We're here to help! Reach out to our support team."}
               </p>
 
@@ -327,7 +339,7 @@ export default function FaqsClient({
                   onClick={() => router.push(contactPath)}
                   className="w-full py-2.5 px-4 rounded-xl border border-emerald-700 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 bg-white dark:bg-slate-800 font-extrabold text-xs shadow-2xs transition-colors cursor-pointer text-center"
                 >
-                  {isEs ? 'Contáctanos' : 'Contact Us'}
+                  {isEs ? 'Contáctanos' : isHi ? 'संपर्क करें' : 'Contact Us'}
                 </button>
               </div>
             </div>
@@ -335,7 +347,7 @@ export default function FaqsClient({
             {/* Card 3: Browse by Topic */}
             <div className="bg-white dark:bg-slate-900 rounded-[28px] p-6 border border-slate-200/70 dark:border-slate-800 shadow-xs space-y-3">
               <h3 className="text-xs font-black text-slate-900 dark:text-white uppercase tracking-wider">
-                {isEs ? 'Explorar por Tema' : 'Browse by Topic'}
+                {isEs ? 'Explorar por Tema' : isHi ? 'विषय के अनुसार देखें' : 'Browse by Topic'}
               </h3>
 
               <ul className="space-y-1.5 text-xs font-semibold">
@@ -414,11 +426,17 @@ export default function FaqsClient({
             {/* Left Body Column (7 cols) */}
             <div className="lg:col-span-7 space-y-3">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
-                {isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
+                {isEs
+                  ? '¿No encuentras lo que buscas?'
+                  : isHi
+                  ? 'जो आप खोज रहे हैं वह नहीं मिला?'
+                  : "Can't find what you're looking for?"}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                 {isEs
                   ? 'Explora nuestro centro de ayuda o ponte en contacto con nuestro equipo.'
+                  : isHi
+                  ? 'हमारा सहायता केंद्र देखें या हमारी सहायता टीम से सीधे संपर्क करें।'
                   : 'Browse our help center or contact our support team.'}
               </p>
 
@@ -427,14 +445,14 @@ export default function FaqsClient({
                   onClick={() => router.push(contactPath)}
                   className="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white font-extrabold text-xs shadow-2xs hover:bg-slate-50 transition-colors cursor-pointer"
                 >
-                  {isEs ? 'Centro de Ayuda' : 'Visit Help Center'}
+                  {isEs ? 'Centro de Ayuda' : isHi ? 'सहायता केंद्र' : 'Visit Help Center'}
                 </button>
 
                 <button
                   onClick={() => router.push(contactPath)}
                   className="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1.5 cursor-pointer px-2 py-1"
                 >
-                  <span>{isEs ? 'Contactar Soporte' : 'Contact Support'}</span>
+                  <span>{isEs ? 'Contactar Soporte' : isHi ? 'सहायता टीम से जुड़ें' : 'Contact Support'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>

@@ -67,13 +67,20 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
           <div className={`${SHOW_NEWSLETTER ? 'md:col-span-2' : 'md:col-span-3'} space-y-3`}>
             <h2 className="text-sm font-bold text-white tracking-wider uppercase">{dict.footer.categories}</h2>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/healthy-foods/fruits" className="hover:text-emerald-400 transition-colors">Fruits</Link></li>
-              <li><Link href="/healthy-foods/vegetables" className="hover:text-emerald-400 transition-colors">Vegetables</Link></li>
-              <li><Link href="/healthy-foods/greens" className="hover:text-emerald-400 transition-colors">Spinach &amp; Greens</Link></li>
-              <li><Link href="/healthy-foods/sprouts" className="hover:text-emerald-400 transition-colors">Sprouts &amp; Microgreens</Link></li>
-              <li><Link href="/healthy-foods/nuts-seeds" className="hover:text-emerald-400 transition-colors">Nuts &amp; Seeds</Link></li>
-              <li><Link href="/healthy-foods/fishes" className="hover:text-emerald-400 transition-colors">Fishes &amp; Seafood</Link></li>
-              <li><Link href="/healthy-foods/eggs" className="hover:text-emerald-400 transition-colors">Eggs</Link></li>
+              {(() => {
+                const catNames = 'categoryNames' in dict ? (dict.categoryNames as Record<string, string>) : undefined;
+                return (
+                  <>
+                    <li><Link href={localizePath('/healthy-foods/fruits', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['fruits'] || 'Fruits'}</Link></li>
+                    <li><Link href={localizePath('/healthy-foods/vegetables', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['vegetables'] || 'Vegetables'}</Link></li>
+                    <li><Link href={localizePath('/healthy-foods/greens', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['greens'] || 'Spinach & Greens'}</Link></li>
+                    <li><Link href={localizePath('/healthy-foods/sprouts', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['sprouts'] || 'Sprouts & Microgreens'}</Link></li>
+                    <li><Link href={localizePath('/healthy-foods/nuts-seeds', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['nuts-seeds'] || 'Nuts & Seeds'}</Link></li>
+                    <li><Link href={localizePath('/healthy-foods/fishes', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['fishes'] || 'Fishes & Seafood'}</Link></li>
+                    <li><Link href={localizePath('/healthy-foods/eggs', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['eggs'] || 'Eggs'}</Link></li>
+                  </>
+                );
+              })()}
             </ul>
           </div>
 
@@ -121,13 +128,13 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
         <div className="pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>© {new Date().getFullYear()} {dict.footer.copyright}</p>
           <div className="flex items-center gap-3 sm:gap-4 text-slate-300 flex-wrap">
-            <Link href="/privacy-policy" className="hover:text-emerald-400 transition-colors">{dict.nav.privacyPolicy}</Link>
+            <Link href={localizePath('/privacy-policy', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.privacyPolicy}</Link>
             <span aria-hidden="true">|</span>
-            <Link href="/terms-and-conditions" className="hover:text-emerald-400 transition-colors">{dict.nav.termsAndConditions}</Link>
+            <Link href={localizePath('/terms-and-conditions', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.termsAndConditions}</Link>
             <span aria-hidden="true">|</span>
-            <Link href="/disclaimer" className="hover:text-emerald-400 transition-colors">Disclaimer</Link>
+            <Link href={localizePath('/disclaimer', locale)} className="hover:text-emerald-400 transition-colors">{('disclaimer' in dict.footer ? (dict.footer as Record<string, string>).disclaimer : undefined) || 'Disclaimer'}</Link>
             <span aria-hidden="true">|</span>
-            <Link href="/sitemap" className="hover:text-emerald-400 transition-colors">Sitemap</Link>
+            <Link href="/sitemap" className="hover:text-emerald-400 transition-colors">{('sitemap' in dict.footer ? (dict.footer as Record<string, string>).sitemap : undefined) || 'Sitemap'}</Link>
           </div>
         </div>
       </div>

@@ -19,6 +19,7 @@ export const metadata: Metadata = createPageMetadata({
   languages: {
     en: `${SITE_URL}/seasonal-foods/`,
     es: `${SITE_URL}/es/seasonal-foods/`,
+    hi: `${SITE_URL}/hi/seasonal-foods/`,
     'x-default': `${SITE_URL}/seasonal-foods/`,
   },
 });

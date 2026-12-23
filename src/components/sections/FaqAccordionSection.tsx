@@ -44,17 +44,35 @@ const defaultFaqsEs: FaqItem[] = [
   },
 ];
 
+const defaultFaqsHi: FaqItem[] = [
+  {
+    question: 'ताज़गी बनाए रखने के लिए इस खाद्य पदार्थ को कैसे रखें?',
+    answer: 'स्वाद, बनावट और पोषक तत्व सुरक्षित रखने के लिए इसे एयरटाइट डिब्बे या ठंडी, सूखी जगह (या आवश्यकतानुसार फ्रिज) में रखें।',
+  },
+  {
+    question: 'इसे खाने का सबसे अच्छा समय कौन-सा है?',
+    answer: 'सुबह या संतुलित मुख्य भोजन के साथ प्राकृतिक खाद्य पदार्थ लेने से शरीर को लगातार ऊर्जा मिलती है और पोषक तत्वों का अवशोषण बेहतर होता है।',
+  },
+  {
+    question: 'क्या यह दैनिक पाचन और सेहत के लिए लाभकारी है?',
+    answer: 'जी हाँ। इसमें आवश्यक सूक्ष्म पोषक तत्व, विटामिन और प्राकृतिक फाइबर होते हैं जो पाचन तंत्र और संपूर्ण स्वास्थ्य को सहारा देते हैं।',
+  },
+];
+
 export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
   faqs: customFaqs,
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const faqs =
     customFaqs && customFaqs.length > 0
       ? customFaqs
-      : isEs
-      ? defaultFaqsEs
-      : defaultFaqsEn;
+      : isHi
+        ? defaultFaqsHi
+        : isEs
+          ? defaultFaqsEs
+          : defaultFaqsEn;
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   const toggleFaq = (idx: number) => {
@@ -68,7 +86,7 @@ export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
           <HelpCircle className="w-5 h-5" />
         </div>
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-          {isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
+          {isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
         </h3>
       </div>
 

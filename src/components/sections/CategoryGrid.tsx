@@ -20,7 +20,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
 }) => {
   const dict = getDictionary(locale);
   const categoryNames =
-    locale === 'es' && 'categoryNames' in dict
+    locale !== 'en' && 'categoryNames' in dict
       ? (dict as { categoryNames: Record<string, string> }).categoryNames
       : undefined;
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -58,7 +58,13 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
           <button
             type="button"
             onClick={() => scrollByAmount('left')}
-            aria-label={locale === 'es' ? 'Desplazar categorías a la izquierda' : 'Scroll categories left'}
+            aria-label={
+              locale === 'es'
+                ? 'Desplazar categorías a la izquierda'
+                : locale === 'hi'
+                ? 'श्रेणियाँ बाईं ओर स्क्रॉल करें'
+                : 'Scroll categories left'
+            }
             disabled={!canScrollLeft}
             className={`absolute -left-2 sm:-left-4 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-100 shadow-lg border border-slate-200/90 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 hover:text-emerald-600 dark:hover:text-emerald-400 transition-all duration-200 cursor-pointer ${
               canScrollLeft
@@ -96,7 +102,13 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
           <button
             type="button"
             onClick={() => scrollByAmount('right')}
-            aria-label={locale === 'es' ? 'Desplazar categorías a la derecha' : 'Scroll categories right'}
+            aria-label={
+              locale === 'es'
+                ? 'Desplazar categorías a la derecha'
+                : locale === 'hi'
+                ? 'श्रेणियाँ दाईं ओर स्क्रॉल करें'
+                : 'Scroll categories right'
+            }
             disabled={!canScrollRight}
             className={`absolute -right-2 sm:-right-4 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-100 shadow-lg border border-slate-200/90 dark:border-slate-700 flex items-center justify-center hover:bg-emerald-50 dark:hover:bg-slate-700 hover:text-emerald-600 dark:hover:text-emerald-400 transition-all duration-200 cursor-pointer ${
               canScrollRight

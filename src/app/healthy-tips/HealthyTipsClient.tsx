@@ -97,7 +97,8 @@ export default function HealthyTipsClient({
   locale = 'en',
 }: HealthyTipsClientProps) {
   const isEs = locale === 'es';
-  const baseTipsPath = isEs ? '/es/healthy-tips/' : '/healthy-tips/';
+  const isHi = locale === 'hi';
+  const baseTipsPath = isHi ? '/hi/healthy-tips/' : isEs ? '/es/healthy-tips/' : '/healthy-tips/';
 
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Healthy Tips');
@@ -154,15 +155,17 @@ export default function HealthyTipsClient({
     setStatusTipTarget({
       title: tip.title,
       description: tip.keyAction
-        ? `${tip.description} ${isEs ? 'Hábito clave:' : 'Key habit:'} ${tip.keyAction}`
+        ? `${tip.description} ${isHi ? 'मुख्य आदत:' : isEs ? 'Hábito clave:' : 'Key habit:'} ${tip.keyAction}`
         : tip.description,
       imageSrc: tip.image,
       category: catLabel,
       tags: [catLabel, tip.benefitTag, tip.readTime].filter(Boolean) as string[],
-      cardLabel: isEs ? 'CONSEJO SALUDABLE' : 'HEALTHY TIP',
-      modalTitle: isEs
-        ? 'Tarjeta de Consejo para WhatsApp / Instagram / Facebook'
-        : 'WhatsApp / Instagram / Facebook Tip Status Card',
+      cardLabel: isHi ? 'स्वास्थ्य सुझाव' : isEs ? 'CONSEJO SALUDABLE' : 'HEALTHY TIP',
+      modalTitle: isHi
+        ? 'WhatsApp / Instagram / Facebook के लिए स्वास्थ्य सुझाव कार्ड'
+        : isEs
+          ? 'Tarjeta de Consejo para WhatsApp / Instagram / Facebook'
+          : 'WhatsApp / Instagram / Facebook Tip Status Card',
       sharePath: `${baseTipsPath}#tip-${tip.id}`,
     });
   };
@@ -172,23 +175,27 @@ export default function HealthyTipsClient({
     const visualTip = dailyTips[tipOfDayIndex % dailyTips.length];
     const visualCat = visualTip?.category
       ? getLocalizedCategoryLabel(visualTip.category)
-      : isEs
-      ? 'Hábito Diario'
-      : 'Daily Habit';
+      : isHi
+        ? 'दैनिक आदत'
+        : isEs
+          ? 'Hábito Diario'
+          : 'Daily Habit';
     setStatusTipTarget({
-      title: isEs ? 'Consejo del Día' : 'Tip of the Day',
+      title: isHi ? 'आज का स्वास्थ्य सुझाव' : isEs ? 'Consejo del Día' : 'Tip of the Day',
       description: quote,
       imageSrc: visualTip?.image || '/images/tips/tip-10-post-meal-walk.webp',
       category: visualCat,
       tags: [
-        isEs ? 'Consejo del Día' : 'Tip of the Day',
+        isHi ? 'आज का स्वास्थ्य सुझाव' : isEs ? 'Consejo del Día' : 'Tip of the Day',
         visualCat,
-        isEs ? 'Vida Saludable' : 'Healthy Living',
+        isHi ? 'स्वस्थ जीवन' : isEs ? 'Vida Saludable' : 'Healthy Living',
       ],
-      cardLabel: isEs ? 'CONSEJO DEL DÍA' : 'TIP OF THE DAY',
-      modalTitle: isEs
-        ? 'Tarjeta del Consejo del Día para WhatsApp / Instagram / Facebook'
-        : 'WhatsApp / Instagram / Facebook Tip Status Card',
+      cardLabel: isHi ? 'आज का सुझाव' : isEs ? 'CONSEJO DEL DÍA' : 'TIP OF THE DAY',
+      modalTitle: isHi
+        ? 'WhatsApp / Instagram / Facebook के लिए आज का सुझाव कार्ड'
+        : isEs
+          ? 'Tarjeta del Consejo del Día para WhatsApp / Instagram / Facebook'
+          : 'WhatsApp / Instagram / Facebook Tip Status Card',
       sharePath: baseTipsPath,
     });
   };
@@ -302,10 +309,12 @@ export default function HealthyTipsClient({
     ? filteredTips.findIndex((t) => t.id === selectedTip.id)
     : -1;
 
-  const statusCardBtnLabel = isEs ? 'Tarjeta de Consejo' : 'Tip Status Card';
-  const statusCardTooltip = isEs
-    ? 'Tarjeta de Consejo para WhatsApp / Instagram / Facebook'
-    : 'WhatsApp / Instagram / Facebook Tip Status Card';
+  const statusCardBtnLabel = isHi ? 'सुझाव स्टेटस कार्ड' : isEs ? 'Tarjeta de Consejo' : 'Tip Status Card';
+  const statusCardTooltip = isHi
+    ? 'WhatsApp / Instagram / Facebook के लिए स्वास्थ्य सुझाव कार्ड'
+    : isEs
+      ? 'Tarjeta de Consejo para WhatsApp / Instagram / Facebook'
+      : 'WhatsApp / Instagram / Facebook Tip Status Card';
 
   return (
     <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
@@ -320,9 +329,9 @@ export default function HealthyTipsClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* 1. TOP BREADCRUMB */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
-          homeHref={isEs ? '/es' : '/'}
-          items={[{ label: isEs ? 'Consejos Saludables' : 'Healthy Tips' }]}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
+          homeHref={isHi ? '/hi' : isEs ? '/es' : '/'}
+          items={[{ label: isHi ? 'स्वास्थ्य सुझाव' : isEs ? 'Consejos Saludables' : 'Healthy Tips' }]}
         />
 
         {/* 2. HERO HEADER BANNER */}
@@ -349,16 +358,18 @@ export default function HealthyTipsClient({
           }
           heroImage="/images/banners/healthy-tips.webp"
           heroAlt={
-            isEs
-              ? 'Hidratación matinal y alimentos naturales para una vida saludable'
-              : 'Healthy tips morning hydration and whole food arrangement'
+            isHi
+              ? 'सुबह का जलपान और स्वस्थ जीवन के लिए प्राकृतिक आहार'
+              : isEs
+                ? 'Hidratación matinal y alimentos naturales para una vida saludable'
+                : 'Healthy tips morning hydration and whole food arrangement'
           }
         />
 
         {/* 3. BROWSE TIPS BY CATEGORY */}
         <div className="space-y-3">
           <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white tracking-tight">
-            {isEs ? 'Explorar Consejos por Categoría' : 'Browse Tips by Category'}
+            {isHi ? 'श्रेणी के अनुसार सुझाव देखें' : isEs ? 'Explorar Consejos por Categoría' : 'Browse Tips by Category'}
           </h2>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -398,22 +409,30 @@ export default function HealthyTipsClient({
               <div className="flex items-center gap-2.5">
                 <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
                   {activeCategory === 'All Tips'
-                    ? isEs
-                      ? 'Consejos Saludables Diarios'
-                      : 'Daily Healthy Tips'
-                    : isEs
-                    ? `Consejos de ${getLocalizedCategoryLabel(activeCategory)}`
-                    : `${activeCategory} Tips`}
+                    ? isHi
+                      ? 'दैनिक स्वास्थ्य सुझाव'
+                      : isEs
+                        ? 'Consejos Saludables Diarios'
+                        : 'Daily Healthy Tips'
+                    : isHi
+                      ? `${getLocalizedCategoryLabel(activeCategory)} सुझाव`
+                      : isEs
+                        ? `Consejos de ${getLocalizedCategoryLabel(activeCategory)}`
+                        : `${activeCategory} Tips`}
                 </h2>
                 <span className="px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] font-extrabold text-slate-600 dark:text-slate-300">
                   {filteredTips.length}{' '}
                   {filteredTips.length === 1
-                    ? isEs
-                      ? 'consejo'
-                      : 'tip'
-                    : isEs
-                    ? 'consejos'
-                    : 'tips'}
+                    ? isHi
+                      ? 'सुझाव'
+                      : isEs
+                        ? 'consejo'
+                        : 'tip'
+                    : isHi
+                      ? 'सुझाव'
+                      : isEs
+                        ? 'consejos'
+                        : 'tips'}
                 </span>
               </div>
 
@@ -422,26 +441,26 @@ export default function HealthyTipsClient({
                 <button
                   type="button"
                   onClick={() => setViewMode('grid')}
-                  aria-label={isEs ? 'Vista en tarjetas' : 'Card grid view'}
+                  aria-label={isHi ? 'कार्ड ग्रिड दृश्य' : isEs ? 'Vista en tarjetas' : 'Card grid view'}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${viewMode === 'grid'
                       ? 'bg-emerald-600 text-white shadow-xs'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                     }`}
                 >
                   <LayoutGrid className="w-3.5 h-3.5" />
-                  <span>{isEs ? 'Tarjetas' : 'Cards'}</span>
+                  <span>{isHi ? 'कार्ड' : isEs ? 'Tarjetas' : 'Cards'}</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setViewMode('list')}
-                  aria-label={isEs ? 'Vista en lista' : 'List view'}
+                  aria-label={isHi ? 'सूची दृश्य' : isEs ? 'Vista en lista' : 'List view'}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${viewMode === 'list'
                       ? 'bg-emerald-600 text-white shadow-xs'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                     }`}
                 >
                   <ListIcon className="w-3.5 h-3.5" />
-                  <span>{isEs ? 'Lista' : 'List'}</span>
+                  <span>{isHi ? 'सूची' : isEs ? 'Lista' : 'List'}</span>
                 </button>
               </div>
             </div>
@@ -450,19 +469,21 @@ export default function HealthyTipsClient({
               <div className="bg-white dark:bg-slate-900 rounded-3xl p-10 border border-slate-200/90 dark:border-slate-800 text-center space-y-3">
                 <Sparkles className="w-9 h-9 text-slate-300 dark:text-slate-600 mx-auto" />
                 <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                  {isEs ? 'No hay consejos en esta categoría' : 'No tips in this category'}
+                  {isHi ? 'इस श्रेणी में कोई सुझाव नहीं है' : isEs ? 'No hay consejos en esta categoría' : 'No tips in this category'}
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                  {isEs
-                    ? 'Prueba seleccionar Todos para explorar todas las guías.'
-                    : 'Try selecting All Tips to explore all wellness guides.'}
+                  {isHi
+                    ? 'सभी स्वास्थ्य मार्गदर्शिकाएँ देखने के लिए "सभी सुझाव" चुनें।'
+                    : isEs
+                      ? 'Prueba seleccionar Todos para explorar todas las guías.'
+                      : 'Try selecting All Tips to explore all wellness guides.'}
                 </p>
                 <button
                   type="button"
                   onClick={() => setActiveCategory('All Tips')}
                   className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors cursor-pointer"
                 >
-                  {isEs ? `Ver los ${dailyTips.length} Consejos` : `Show All ${dailyTips.length} Tips`}
+                  {isHi ? `सभी ${dailyTips.length} सुझाव देखें` : isEs ? `Ver los ${dailyTips.length} Consejos` : `Show All ${dailyTips.length} Tips`}
                 </button>
               </div>
             ) : (
@@ -482,7 +503,13 @@ export default function HealthyTipsClient({
                       key={tip.id}
                       role="button"
                       tabIndex={0}
-                      aria-label={isEs ? `Leer detalles de ${tip.title}` : `Read full details for ${tip.title}`}
+                      aria-label={
+                        isHi
+                          ? `${tip.title} का पूरा विवरण पढ़ें`
+                          : isEs
+                            ? `Leer detalles de ${tip.title}`
+                            : `Read full details for ${tip.title}`
+                      }
                       onClick={() => setSelectedTip(tip)}
                       onKeyDown={(e) => {
                         if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
@@ -549,9 +576,11 @@ export default function HealthyTipsClient({
                               }}
                               title={statusCardTooltip}
                               aria-label={
-                                isEs
-                                  ? `Descargar Tarjeta de Consejo para ${tip.title}`
-                                  : `Download Tip Status Card for ${tip.title}`
+                                isHi
+                                  ? `${tip.title} के लिए सुझाव स्टेटस कार्ड डाउनलोड करें`
+                                  : isEs
+                                    ? `Descargar Tarjeta de Consejo para ${tip.title}`
+                                    : `Download Tip Status Card for ${tip.title}`
                               }
                               className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-bold hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
                             >
@@ -560,7 +589,7 @@ export default function HealthyTipsClient({
                             </button>
 
                             <span className="inline-flex items-center gap-1 font-extrabold text-emerald-600 dark:text-emerald-400 group-hover:underline">
-                              <span>{isEs ? 'Ver Consejo' : 'View Tip'}</span>
+                              <span>{isHi ? 'सुझाव पढ़ें' : isEs ? 'Ver Consejo' : 'View Tip'}</span>
                               <ArrowRight className="w-3 h-3 transition-transform group-hover:translate-x-0.5" />
                             </span>
                           </div>
@@ -579,7 +608,7 @@ export default function HealthyTipsClient({
               isLoadingMore={isLoadingMore}
               totalItems={filteredTips.length}
               variant="tip"
-              itemTypeLabel={isEs ? 'consejos' : 'tips'}
+              itemTypeLabel={isHi ? 'सुझाव' : isEs ? 'consejos' : 'tips'}
             />
           </div>
 
@@ -588,7 +617,7 @@ export default function HealthyTipsClient({
             {/* Sidebar 1: Popular Tips Top 5 */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Consejos Populares' : 'Popular Tips'}
+                {isHi ? 'लोकप्रिय स्वास्थ्य सुझाव' : isEs ? 'Consejos Populares' : 'Popular Tips'}
               </h3>
 
               <div className="space-y-3">
@@ -632,7 +661,11 @@ export default function HealthyTipsClient({
                   className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
                   <span>
-                    {isEs ? `Ver los ${dailyTips.length} Consejos` : `View All ${dailyTips.length} Tips`}
+                    {isHi
+                      ? `सभी ${dailyTips.length} सुझाव देखें`
+                      : isEs
+                        ? `Ver los ${dailyTips.length} Consejos`
+                        : `View All ${dailyTips.length} Tips`}
                   </span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
@@ -645,7 +678,7 @@ export default function HealthyTipsClient({
                 <div className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
                   <Sun className="w-4 h-4" />
                   <h3 className="text-xs font-extrabold uppercase tracking-wider">
-                    {isEs ? 'Consejo del Día' : 'Tip of the Day'}
+                    {isHi ? 'आज का स्वास्थ्य सुझाव' : isEs ? 'Consejo del Día' : 'Tip of the Day'}
                   </h3>
                 </div>
 
@@ -654,9 +687,11 @@ export default function HealthyTipsClient({
                     type="button"
                     onClick={openTipOfDayStatusCard}
                     aria-label={
-                      isEs
-                        ? 'Descargar Tarjeta del Consejo del Día para WhatsApp, Instagram y Facebook'
-                        : 'Download WhatsApp, Instagram & Facebook Tip of the Day Status Card'
+                      isHi
+                        ? 'WhatsApp, Instagram और Facebook के लिए आज का सुझाव कार्ड डाउनलोड करें'
+                        : isEs
+                          ? 'Descargar Tarjeta del Consejo del Día para WhatsApp, Instagram y Facebook'
+                          : 'Download WhatsApp, Instagram & Facebook Tip of the Day Status Card'
                     }
                     className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-800/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
                   >
@@ -685,7 +720,7 @@ export default function HealthyTipsClient({
                       src={withBasePath(dailyTips[tipOfDayIndex % dailyTips.length]?.image || '/images/tips/tip-10-post-meal-walk.webp')}
                       alt={
                         dailyTips[tipOfDayIndex % dailyTips.length]?.title ||
-                        (isEs ? 'Hábito diario saludable' : 'Daily wellness habit')
+                        (isHi ? 'दैनिक स्वस्थ आदत' : isEs ? 'Hábito diario saludable' : 'Daily wellness habit')
                       }
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = withBasePath('/images/categories/fruits.webp');
@@ -705,23 +740,25 @@ export default function HealthyTipsClient({
                   <Mail className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold leading-snug">
-                  {isEs ? '¡Mantente Sano e Informado!' : 'Stay Healthy, Stay Informed!'}
+                  {isHi ? 'स्वस्थ रहें, जागरूक रहें!' : isEs ? '¡Mantente Sano e Informado!' : 'Stay Healthy, Stay Informed!'}
                 </h3>
               </div>
 
               <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                {isEs
-                  ? 'Recibe los mejores consejos, artículos y recetas saludables directo en tu correo.'
-                  : 'Get the best health tips, articles and recipes straight to your inbox.'}
+                {isHi
+                  ? 'सर्वोत्तम स्वास्थ्य सुझाव, लेख और पौष्टिक व्यंजन सीधे अपने ईमेल में पाएँ।'
+                  : isEs
+                    ? 'Recibe los mejores consejos, artículos y recetas saludables directo en tu correo.'
+                    : 'Get the best health tips, articles and recipes straight to your inbox.'}
               </p>
 
               <form onSubmit={handleNewsletterSubmit} className="space-y-2">
                 <input
                   type="email"
-                  aria-label={isEs ? 'Correo electrónico para novedades' : 'Email address for updates'}
+                  aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico para novedades' : 'Email address for updates'}
                   value={newsletterEmail}
                   onChange={(e) => setNewsletterEmail(e.target.value)}
-                  placeholder={isEs ? 'Ingresa tu correo' : 'Enter your email'}
+                  placeholder={isHi ? 'अपना ईमेल दर्ज करें' : isEs ? 'Ingresa tu correo' : 'Enter your email'}
                   required
                   className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
                 />
@@ -730,17 +767,21 @@ export default function HealthyTipsClient({
                   className="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors shadow-xs cursor-pointer"
                 >
                   {subscribed
-                    ? isEs
-                      ? '¡Suscrito!'
-                      : 'Subscribed!'
-                    : isEs
-                    ? 'Suscribirse Ahora'
-                    : 'Subscribe Now'}
+                    ? isHi
+                      ? 'सदस्यता सक्रिय!'
+                      : isEs
+                        ? '¡Suscrito!'
+                        : 'Subscribed!'
+                    : isHi
+                      ? 'अभी सदस्यता लें'
+                      : isEs
+                        ? 'Suscribirse Ahora'
+                        : 'Subscribe Now'}
                 </button>
               </form>
 
               <span className="text-[11px] font-semibold text-slate-400 block text-center">
-                {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                {isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता समाप्त करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
               </span>
             </div>
             )}
@@ -750,7 +791,7 @@ export default function HealthyTipsClient({
         {/* 5. BOTTOM FEATURE GRID: More Ways to Live Healthy */}
         <div className="space-y-4 pt-6 border-t border-slate-200/60 dark:border-slate-800/80">
           <h2 className="text-base font-extrabold text-slate-900 dark:text-white tracking-tight">
-            {isEs ? 'Más Formas de Vivir Saludable' : 'More Ways to Live Healthy'}
+            {isHi ? 'स्वस्थ जीवन जीने के और तरीके' : isEs ? 'Más Formas de Vivir Saludable' : 'More Ways to Live Healthy'}
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -799,7 +840,7 @@ export default function HealthyTipsClient({
 
               <button
                 type="button"
-                aria-label={isEs ? 'Cerrar detalle del consejo' : 'Close tip details'}
+                aria-label={isHi ? 'सुझाव विवरण बंद करें' : isEs ? 'Cerrar detalle del consejo' : 'Close tip details'}
                 onClick={() => setSelectedTip(null)}
                 className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/95 dark:bg-slate-900/95 text-slate-800 dark:text-white flex items-center justify-center shadow-md hover:scale-105 transition-transform cursor-pointer"
               >
@@ -848,7 +889,7 @@ export default function HealthyTipsClient({
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                   <div className="space-y-0.5">
                     <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-                      {isEs ? 'Hábito Diario Clave' : 'Daily Action Habit'}
+                      {isHi ? 'दैनिक प्रमुख आदत' : isEs ? 'Hábito Diario Clave' : 'Daily Action Habit'}
                     </span>
                     <p className="text-sm font-bold text-emerald-950 dark:text-emerald-100 leading-relaxed">
                       {selectedTip.keyAction}
@@ -860,7 +901,7 @@ export default function HealthyTipsClient({
               {selectedTip.steps && selectedTip.steps.length > 0 && (
                 <div className="space-y-3">
                   <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                    {isEs ? 'Cómo Ponerlo en Práctica' : 'How to Practice It'}
+                    {isHi ? 'अभ्यास कैसे करें' : isEs ? 'Cómo Ponerlo en Práctica' : 'How to Practice It'}
                   </h3>
                   <ul className="space-y-2.5">
                     {selectedTip.steps.map((step, sIdx) => (
@@ -885,9 +926,11 @@ export default function HealthyTipsClient({
                     type="button"
                     onClick={() => openTipStatusCard(selectedTip)}
                     aria-label={
-                      isEs
-                        ? `Descargar Tarjeta de Consejo para ${selectedTip.title}`
-                        : `Download Tip Status Card for ${selectedTip.title}`
+                      isHi
+                        ? `${selectedTip.title} के लिए सुझाव स्टेटस कार्ड डाउनलोड करें`
+                        : isEs
+                          ? `Descargar Tarjeta de Consejo para ${selectedTip.title}`
+                          : `Download Tip Status Card for ${selectedTip.title}`
                     }
                     className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-extrabold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
                   >
@@ -903,12 +946,16 @@ export default function HealthyTipsClient({
                     <Share2 className="w-3.5 h-3.5" />
                     <span>
                       {copiedShareId === selectedTip.id
-                        ? isEs
-                          ? '¡Enlace Copiado!'
-                          : 'Link Copied!'
-                        : isEs
-                        ? 'Compartir'
-                        : 'Share'}
+                        ? isHi
+                          ? 'लिंक कॉपी हो गया!'
+                          : isEs
+                            ? '¡Enlace Copiado!'
+                            : 'Link Copied!'
+                        : isHi
+                          ? 'साझा करें'
+                          : isEs
+                            ? 'Compartir'
+                            : 'Share'}
                     </span>
                   </button>
                 </div>
@@ -925,7 +972,7 @@ export default function HealthyTipsClient({
                         }`}
                     >
                       <ChevronLeft className="w-3.5 h-3.5" />
-                      <span>{isEs ? 'Anterior' : 'Prev'}</span>
+                      <span>{isHi ? 'पिछला' : isEs ? 'Anterior' : 'Prev'}</span>
                     </button>
                     <button
                       type="button"
@@ -936,7 +983,7 @@ export default function HealthyTipsClient({
                       className={`inline-flex items-center gap-1 px-3 py-2 rounded-xl border text-xs font-extrabold cursor-pointer ${CATEGORY_PILL_SOFT[selectedTip.category] || CATEGORY_PILL_SOFT.Nutrition
                         }`}
                     >
-                      <span>{isEs ? 'Siguiente' : 'Next'}</span>
+                      <span>{isHi ? 'अगला' : isEs ? 'Siguiente' : 'Next'}</span>
                       <ChevronRight className="w-3.5 h-3.5" />
                     </button>
                   </div>
@@ -950,20 +997,22 @@ export default function HealthyTipsClient({
       <ShareFoodModal
         isOpen={statusTipTarget !== null}
         onClose={() => setStatusTipTarget(null)}
-        title={statusTipTarget?.title || (isEs ? 'Consejo Saludable' : 'Healthy Tip')}
+        title={statusTipTarget?.title || (isHi ? 'स्वास्थ्य सुझाव' : isEs ? 'Consejo Saludable' : 'Healthy Tip')}
         description={statusTipTarget?.description || ''}
         imageSrc={statusTipTarget?.imageSrc || '/images/tips/tip-10-post-meal-walk.webp'}
-        category={statusTipTarget?.category || (isEs ? 'Consejos Saludables' : 'Healthy Tips')}
-        tags={statusTipTarget?.tags || [isEs ? 'Consejos Saludables' : 'Healthy Tips']}
+        category={statusTipTarget?.category || (isHi ? 'स्वास्थ्य सुझाव' : isEs ? 'Consejos Saludables' : 'Healthy Tips')}
+        tags={statusTipTarget?.tags || [isHi ? 'स्वास्थ्य सुझाव' : isEs ? 'Consejos Saludables' : 'Healthy Tips']}
         sharePath={statusTipTarget?.sharePath || baseTipsPath}
         useStatusCard
         modalTitle={statusTipTarget?.modalTitle || statusCardTooltip}
-        cardLabel={statusTipTarget?.cardLabel || (isEs ? 'CONSEJO SALUDABLE' : 'HEALTHY TIP')}
-        footerPrefix={isEs ? 'Más consejos en - ' : 'For full tips visit - '}
+        cardLabel={statusTipTarget?.cardLabel || (isHi ? 'स्वास्थ्य सुझाव' : isEs ? 'CONSEJO SALUDABLE' : 'HEALTHY TIP')}
+        footerPrefix={isHi ? 'अधिक सुझावों के लिए देखें - ' : isEs ? 'Más consejos en - ' : 'For full tips visit - '}
         footerSubtext={
-          isEs
-            ? 'Healthy Awareness • Hábitos diarios de bienestar y nutrición'
-            : 'Healthy Awareness • Daily wellness habits, steps & nutrition tips'
+          isHi
+            ? 'Healthy Awareness • दैनिक स्वस्थ आदतें और पोषण मार्गदर्शन'
+            : isEs
+              ? 'Healthy Awareness • Hábitos diarios de bienestar y nutrición'
+              : 'Healthy Awareness • Daily wellness habits, steps & nutrition tips'
         }
         downloadLabel={statusCardBtnLabel}
       />

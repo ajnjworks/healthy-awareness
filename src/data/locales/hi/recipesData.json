@@ -1,0 +1,110 @@
+[
+  {
+    "id": "green-detox-smoothie",
+    "title": "ताज़ा ग्रीन एंटीऑक्सीडेंट स्मूदी",
+    "category": "Breakfast",
+    "prepTime": "5 मिनट",
+    "calories": "110 kcal",
+    "difficulty": "आसान",
+    "tag": "स्वास्थ्यवर्धक",
+    "description": "हरी पत्तेदार सब्ज़ियों, प्राकृतिक फाइबर और एंटीऑक्सीडेंट्स से भरपूर ताज़गी भरा पेय।",
+    "image": "/recipes/images/green-detox-smoothie.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800"
+  },
+  {
+    "id": "oats-berry-bowl",
+    "title": "ओट्स और बेरी का पौष्टिक बाउल",
+    "category": "Breakfast",
+    "prepTime": "10 मिनट",
+    "calories": "210 kcal",
+    "difficulty": "सुपरफूड",
+    "tag": "उच्च फाइबर",
+    "description": "दिन की ऊर्जावान शुरुआत के लिए बीटा-ग्लूकन युक्त ओट्स, बेरी, अखरोट और बीज।",
+    "image": "/recipes/images/oats-berry-bowl.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800"
+  },
+  {
+    "id": "quinoa-veggie-bowl",
+    "title": "क्विनोआ और भुनी सब्ज़ियों का बाउल",
+    "category": "Lunch",
+    "prepTime": "20 मिनट",
+    "calories": "290 kcal",
+    "difficulty": "त्वरित",
+    "tag": "उच्च प्रोटीन",
+    "description": "नींबू और जैतून तेल की हल्की ड्रेसिंग के साथ पूर्ण प्रोटीन युक्त क्विनोआ व सब्ज़ियाँ।",
+    "image": "/recipes/images/quinoa-veggie-bowl.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800"
+  },
+  {
+    "id": "moong-dal-soup",
+    "title": "हल्का मूंग दाल सूप",
+    "category": "Lunch",
+    "prepTime": "5 मिनट",
+    "calories": "140 kcal",
+    "difficulty": "आसान",
+    "tag": "पाचन अनुकूल",
+    "description": "पाचन तंत्र को आराम देने वाला गरमागरम, सुपाच्य और प्रोटीन से भरपूर सूप।",
+    "image": "/recipes/images/moong-dal-soup.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800"
+  },
+  {
+    "id": "stuffed-bell-peppers",
+    "title": "क्विनोआ भरवां शिमला मिर्च",
+    "category": "Dinner",
+    "prepTime": "30 मिनट",
+    "calories": "240 kcal",
+    "difficulty": "मध्यम",
+    "tag": "उच्च फाइबर",
+    "description": "ताज़ी सब्ज़ियों, क्विनोआ और प्राकृतिक मसालों से भरी बेक्ड शिमला मिर्च।",
+    "image": "/recipes/images/stuffed-bell-peppers.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800"
+  },
+  {
+    "id": "paneer-tikka",
+    "title": "तवा मसाला पनीर टिक्का",
+    "category": "Dinner",
+    "prepTime": "25 मिनट",
+    "calories": "260 kcal",
+    "difficulty": "त्वरित",
+    "tag": "उच्च प्रोटीन",
+    "description": "ताज़ी पुदीना चटनी के साथ कम तेल में भुने प्रोटीन युक्त पनीर के टुकड़े।",
+    "image": "/recipes/images/paneer-tikka.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800"
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "कुरकुरे भुने काबुली चने",
+    "category": "Snacks",
+    "prepTime": "25 मिनट",
+    "calories": "180 kcal",
+    "difficulty": "आसान",
+    "tag": "उच्च प्रोटीन",
+    "description": "हल्के मसालों के साथ ओवन में भुने फाइबर व प्रोटीन से भरपूर सेहतमंद स्नैक्स।",
+    "image": "/recipes/images/roasted-chickpeas.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800"
+  },
+  {
+    "id": "fruit-chaat",
+    "title": "नींबू मसाला ताज़ा फ्रूट चाट",
+    "category": "Snacks",
+    "prepTime": "10 मिनट",
+    "calories": "130 kcal",
+    "difficulty": "सुपरफूड",
+    "tag": "विटामिन युक्त",
+    "description": "नींबू और भुने जीरे के हल्के स्वाद के साथ मौसमी फलों का ताज़ा मिश्रण।",
+    "image": "/recipes/images/fruit-chaat.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800"
+  },
+  {
+    "id": "chia-pudding",
+    "title": "चिया सीड्स और बेरी पुडिंग",
+    "category": "Desserts",
+    "prepTime": "15 मिनट",
+    "calories": "190 kcal",
+    "difficulty": "आसान",
+    "tag": "ओमेगा-3 युक्त",
+    "description": "भीगे चिया बीजों, ताज़ी बेरी और शुद्ध शहद से बना प्राकृतिक मीठा विकल्प।",
+    "image": "/recipes/images/chia-pudding.webp",
+    "badgeColor": "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/80 dark:text-sky-300 dark:border-sky-800"
+  }
+]

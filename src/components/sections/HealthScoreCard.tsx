@@ -18,6 +18,7 @@ interface HealthScoreCardProps {
 export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score, locale = 'en' }) => {
   const dict = getDictionary(locale);
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const overallNum =
     typeof score?.overall === 'number'
       ? score.overall > 10
@@ -33,15 +34,21 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score, locale 
     (overallNum >= 9
       ? isEs
         ? 'Excepcional'
+        : isHi
+        ? 'असाधारण'
         : 'Exceptional'
       : overallNum >= 8
       ? dict.healthScore.excellent
       : overallNum >= 6
       ? isEs
         ? 'Moderado / Limitar'
+        : isHi
+        ? 'संतुलित / सीमित'
         : 'Moderate / Limit'
       : isEs
       ? 'Limitar / Evitar'
+      : isHi
+      ? 'सीमित करें / बचें'
       : 'Limit / Avoid');
 
   const starCount = Math.max(1, Math.min(5, Math.round(overallNum / 2)));

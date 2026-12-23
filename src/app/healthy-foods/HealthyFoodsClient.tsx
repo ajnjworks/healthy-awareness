@@ -137,8 +137,84 @@ const ES_CATEGORY_TEXT: Record<string, { name: string; description: string }> = 
   },
 };
 
+const HI_CATEGORY_TEXT: Record<string, { name: string; description: string }> = {
+  fruits: {
+    name: 'फल',
+    description: 'विटामिन, घुलनशील फाइबर और एंटीऑक्सीडेंट से भरपूर ताज़े व स्वास्थ्यवर्धक फल।',
+  },
+  vegetables: {
+    name: 'सब्ज़ियाँ',
+    description: 'दैनिक पोषण के लिए जड़ वाली, पत्तेदार, बेल वाली और ताज़गी से भरपूर सब्ज़ियाँ।',
+  },
+  greens: {
+    name: 'हरी पत्तेदार सब्ज़ियाँ',
+    description: 'आयरन, फोलेट और क्लोरोफिल से भरपूर पालक, चौलाई, सहजन के पत्ते और मेथी साग।',
+  },
+  millets: {
+    name: 'मोटे अनाज (मिलेट्स)',
+    description: 'प्रीबायोटिक फाइबर, खनिज और धीमी ऊर्जा देने वाले रागी, बाजरा, ज्वार और कंगनी जैसे अनाज।',
+  },
+  pulses: {
+    name: 'दालें और फलियां',
+    description: 'वनस्पति प्रोटीन और पाचन-अनुकूल फाइबर से भरपूर दालें, चना, राजमा और लोबिया।',
+  },
+  dairy: {
+    name: 'दूध और डेयरी',
+    description: 'ताज़ा पनीर, प्रोबायोटिक दही, हल्की छाछ, दूध और कैल्शियम युक्त डेयरी विकल्प।',
+  },
+  seeds: {
+    name: 'बीज',
+    description: 'ओमेगा-3, जिंक और फाइबर से भरपूर चिया, अलसी, कद्दू, तिल और सूरजमुखी के बीज।',
+  },
+  sprouts: {
+    name: 'अंकुरित अनाज',
+    description: 'प्राकृतिक एंजाइम, सल्फोराफेन और सुपाच्य सूक्ष्म पोषक तत्वों से भरपूर जीवंत अंकुरण।',
+  },
+  'grains-cereals': {
+    name: 'अनाज और धान्य',
+    description: 'साबुत गेहूँ, ब्राउन राइस, ओट्स, क्विनोआ और पारंपरिक पौष्टिक अनाज।',
+  },
+  groceries: {
+    name: 'रसोई सामग्री',
+    description: 'साबुत आटा, दालें, सिरका, बेकिंग सामग्री और दैनिक सेहतमंद रसोई की ज़रूरी चीज़ें।',
+  },
+  'nuts-seeds': {
+    name: 'सूखे मेवे',
+    description: 'स्वस्थ वसा और विटामिन-E से भरपूर बादाम, अखरोट, पिस्ता, काजू और मखाना।',
+  },
+  fishes: {
+    name: 'मछली और समुद्री भोजन',
+    description: 'ओमेगा-3 से समृद्ध ताज़ी मछलियाँ और उच्च प्रोटीन वाले तटीय समुद्री खाद्य पदार्थ।',
+  },
+  meats: {
+    name: 'मांस और पोल्ट्री',
+    description: 'कम वसा वाले पोल्ट्री कट और पूर्ण प्रोटीन, आयरन व विटामिन B12 के स्रोत।',
+  },
+  eggs: {
+    name: 'अंडे',
+    description: 'कोलीन, ल्यूटिन और संपूर्ण अमीनो एसिड से भरपूर अंडे के विविध पोषक रूप।',
+  },
+  'cooking-oils': {
+    name: 'खाद्य तेल',
+    description: 'कच्ची घानी सरसों तेल, एक्स्ट्रा वर्जिन ऑलिव ऑयल, तिल और नारियल तेल जैसे शुद्ध विकल्प।',
+  },
+  beverages: {
+    name: 'स्वास्थ्यवर्धक पेय',
+    description: 'ताज़ा नारियल पानी, हर्बल काढ़े, ग्रीन टी, कोल्ड-प्रेस्ड जूस और प्राकृतिक पेय।',
+  },
+  sweeteners: {
+    name: 'मीठे विकल्प',
+    description: 'कच्चा शहद, खजूर गुड़, नारियल शक्कर और अपरिष्कृत प्राकृतिक मिठास के विकल्प।',
+  },
+  spices: {
+    name: 'मसाले और जड़ी-बूटियाँ',
+    description: 'हल्दी, जीरा, काली मिर्च, दालचीनी, अदरक और लहसुन जैसे औषधीय रसोई मसाले।',
+  },
+};
+
 export default function HealthyFoodsClient({ locale = 'en' }: { locale?: SupportedLocale }) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Foods');
@@ -149,19 +225,26 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
   const foodsPath = localizePath('/healthy-foods', locale);
   const contactPath = localizePath('/contact-us', locale);
 
-  const CATEGORY_SORT_OPTIONS: SortOption[] = isEs
+  const CATEGORY_SORT_OPTIONS: SortOption[] = isHi
     ? [
-        { value: 'popular', label: 'Populares' },
-        { value: 'items', label: 'Más Alimentos' },
-        { value: 'name', label: 'Nombre: A a Z' },
-        { value: 'name-desc', label: 'Nombre: Z a A' },
+        { value: 'popular', label: 'लोकप्रिय' },
+        { value: 'items', label: 'सर्वाधिक खाद्य पदार्थ' },
+        { value: 'name', label: 'नाम: क से ज्ञ / A से Z' },
+        { value: 'name-desc', label: 'नाम: उल्टा क्रम' },
       ]
-    : [
-        { value: 'popular', label: 'Popular' },
-        { value: 'items', label: 'Most Items' },
-        { value: 'name', label: 'Name: A to Z' },
-        { value: 'name-desc', label: 'Name: Z to A' },
-      ];
+    : isEs
+      ? [
+          { value: 'popular', label: 'Populares' },
+          { value: 'items', label: 'Más Alimentos' },
+          { value: 'name', label: 'Nombre: A a Z' },
+          { value: 'name-desc', label: 'Nombre: Z a A' },
+        ]
+      : [
+          { value: 'popular', label: 'Popular' },
+          { value: 'items', label: 'Most Items' },
+          { value: 'name', label: 'Name: A to Z' },
+          { value: 'name-desc', label: 'Name: Z to A' },
+        ];
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -339,13 +422,19 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
     },
   ];
 
-  const mainCategories: CategoryItem[] = isEs
+  const mainCategories: CategoryItem[] = isHi
     ? baseCategories.map((cat) => ({
         ...cat,
-        name: ES_CATEGORY_TEXT[cat.id]?.name || cat.name,
-        description: ES_CATEGORY_TEXT[cat.id]?.description || cat.description,
+        name: HI_CATEGORY_TEXT[cat.id]?.name || cat.name,
+        description: HI_CATEGORY_TEXT[cat.id]?.description || cat.description,
       }))
-    : baseCategories;
+    : isEs
+      ? baseCategories.map((cat) => ({
+          ...cat,
+          name: ES_CATEGORY_TEXT[cat.id]?.name || cat.name,
+          description: ES_CATEGORY_TEXT[cat.id]?.description || cat.description,
+        }))
+      : baseCategories;
 
   const filteredCategories = mainCategories.filter((cat) => {
     if (searchQuery.trim() !== '') {
@@ -383,22 +472,24 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb Navigation */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? 'Alimentos Saludables' : 'Healthy Foods' }]}
+          items={[{ label: isHi ? 'पौष्टिक आहार' : isEs ? 'Alimentos Saludables' : 'Healthy Foods' }]}
         />
 
         {/* Header Hero Section */}
         <HeroBanner
-          title={isEs ? 'Alimentos Saludables' : 'Healthy Foods'}
+          title={isHi ? 'पौष्टिक आहार निर्देशिका' : isEs ? 'Alimentos Saludables' : 'Healthy Foods'}
           subtitle={
-            isEs
-              ? 'Explora nuestras 18 categorías de alimentos naturales. Elige una categoría para descubrir beneficios, calorías, guías prácticas y consejos diarios.'
-              : 'Explore a wide range of healthy food categories. Choose a category to discover benefits, nutrition facts, meal ideas, tips and much more.'
+            isHi
+              ? 'हमारी 18 प्राकृतिक आहार श्रेणियों को देखें। किसी भी श्रेणी को चुनकर उसके लाभ, कैलोरी, पोषण जानकारी और दैनिक सुझाव जानें।'
+              : isEs
+                ? 'Explora nuestras 18 categorías de alimentos naturales. Elige una categoría para descubrir beneficios, calorías, guías prácticas y consejos diarios.'
+                : 'Explore a wide range of healthy food categories. Choose a category to discover benefits, nutrition facts, meal ideas, tips and much more.'
           }
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
           heroImage="/images/banners/healthy-foods.webp"
-          heroAlt={isEs ? 'Directorio de Alimentos Saludables' : 'Healthy Food Directory Banner'}
+          heroAlt={isHi ? 'पौष्टिक आहार निर्देशिका बैनर' : isEs ? 'Directorio de Alimentos Saludables' : 'Healthy Food Directory Banner'}
         />
 
         {/* Search & Sort Controls Toolbar */}
@@ -411,11 +502,13 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
             />
             <input
               type="text"
-              aria-label={isEs ? 'Buscar categorías de alimentos' : 'Search food categories'}
+              aria-label={isHi ? 'खाद्य श्रेणियाँ खोजें' : isEs ? 'Buscar categorías de alimentos' : 'Search food categories'}
               placeholder={
-                isEs
-                  ? 'Buscar categorías (ej. frutas, semillas, especias)...'
-                  : 'Search categories (e.g. fruits, millets, spices)...'
+                isHi
+                  ? 'श्रेणी खोजें (जैसे फल, मिलेट्स, मसाले)...'
+                  : isEs
+                    ? 'Buscar categorías (ej. frutas, semillas, especias)...'
+                    : 'Search categories (e.g. fruits, millets, spices)...'
               }
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -425,7 +518,7 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
-                aria-label={isEs ? 'Limpiar búsqueda de categorías' : 'Clear category search'}
+                aria-label={isHi ? 'श्रेणी खोज साफ़ करें' : isEs ? 'Limpiar búsqueda de categorías' : 'Clear category search'}
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 transition-colors cursor-pointer"
               >
                 <X className="w-4 h-4" />
@@ -436,15 +529,15 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
           {/* Count & Sort Dropdown */}
           <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
             <span className="text-xs font-bold text-slate-600 dark:text-slate-300 sm:hidden">
-              {sortedCategories.length} {isEs ? 'de' : 'of'} {mainCategories.length}{' '}
-              {isEs ? 'categorías' : 'categories'}
+              {sortedCategories.length} {isHi ? 'में से' : isEs ? 'de' : 'of'} {mainCategories.length}{' '}
+              {isHi ? 'श्रेणियाँ' : isEs ? 'categorías' : 'categories'}
             </span>
             <SortDropdown
               value={sortBy}
               onChange={setSortBy}
               options={CATEGORY_SORT_OPTIONS}
-              label={isEs ? 'Ordenar por:' : 'Sort by:'}
-              ariaLabel={isEs ? 'Ordenar categorías' : 'Sort categories'}
+              label={isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
+              ariaLabel={isHi ? 'श्रेणियाँ क्रमबद्ध करें' : isEs ? 'Ordenar categorías' : 'Sort categories'}
             />
           </div>
         </div>
@@ -454,16 +547,20 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
           <div id="categories-grid-header" className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 scroll-mt-24">
             <div>
               <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Todas las Categorías' : 'All Categories'}
+                {isHi ? 'सभी श्रेणियाँ' : isEs ? 'Todas las Categorías' : 'All Categories'}
               </h2>
               <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 {sortedCategories.length === 0
-                  ? isEs
-                    ? `No se encontraron categorías para "${searchQuery}"`
-                    : `No categories found matching "${searchQuery}"`
-                  : isEs
-                  ? `Mostrando 1-${sortedCategories.length} de ${mainCategories.length} categorías`
-                  : `Showing 1-${sortedCategories.length} of ${mainCategories.length} categories`}
+                  ? isHi
+                    ? `"${searchQuery}" के लिए कोई श्रेणी नहीं मिली`
+                    : isEs
+                      ? `No se encontraron categorías para "${searchQuery}"`
+                      : `No categories found matching "${searchQuery}"`
+                  : isHi
+                    ? `${mainCategories.length} में से 1-${sortedCategories.length} श्रेणियाँ दिखाई जा रही हैं`
+                    : isEs
+                      ? `Mostrando 1-${sortedCategories.length} de ${mainCategories.length} categorías`
+                      : `Showing 1-${sortedCategories.length} of ${mainCategories.length} categories`}
               </span>
             </div>
           </div>
@@ -471,16 +568,18 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
           {sortedCategories.length === 0 && (
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm text-center space-y-3">
               <p className="text-sm font-bold text-slate-800 dark:text-slate-200">
-                {isEs
-                  ? `Ninguna categoría coincidió con "${searchQuery}".`
-                  : `No food categories matched "${searchQuery}".`}
+                {isHi
+                  ? `"${searchQuery}" से कोई खाद्य श्रेणी मेल नहीं खाई।`
+                  : isEs
+                    ? `Ninguna categoría coincidió con "${searchQuery}".`
+                    : `No food categories matched "${searchQuery}".`}
               </p>
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-all cursor-pointer"
               >
-                {isEs ? 'Limpiar Búsqueda' : 'Clear Search'}
+                {isHi ? 'खोज साफ़ करें' : isEs ? 'Limpiar Búsqueda' : 'Clear Search'}
               </button>
             </div>
           )}
@@ -492,12 +591,12 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
                 key={cat.id}
                 role="link"
                 tabIndex={0}
-                aria-label={isEs ? `Explorar categoría ${cat.name}` : `Explore ${cat.name} category`}
-                onClick={() => router.push(cat.link)}
+                aria-label={isHi ? `${cat.name} श्रेणी देखें` : isEs ? `Explorar categoría ${cat.name}` : `Explore ${cat.name} category`}
+                onClick={() => router.push(localizePath(cat.link, locale))}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
-                    router.push(cat.link);
+                    router.push(localizePath(cat.link, locale));
                   }
                 }}
                 className="group bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer w-full max-w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
@@ -525,7 +624,7 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
                 <div className="pt-2">
                   <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-600 dark:text-emerald-400 group-hover:underline">
                     <span>
-                      {cat.count} {isEs ? 'elementos' : 'items'}
+                      {cat.count} {isHi ? 'खाद्य पदार्थ' : isEs ? 'elementos' : 'items'}
                     </span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                   </span>
@@ -541,12 +640,14 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
 
               <div className="space-y-1">
                 <h4 className="text-sm font-extrabold text-slate-900 dark:text-white leading-tight">
-                  {isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
+                  {isHi ? 'जो आप खोज रहे हैं वह नहीं मिला?' : isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
                 </h4>
                 <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                  {isEs
-                    ? '¡Escríbenos! Ampliamos continuamente nuestro directorio de alimentos.'
-                    : "Let us know! We're always adding new categories."}
+                  {isHi
+                    ? 'हमें बताएँ! हम अपनी खाद्य निर्देशिका में लगातार नए आइटम जोड़ रहे हैं।'
+                    : isEs
+                      ? '¡Escríbenos! Ampliamos continuamente nuestro directorio de alimentos.'
+                      : "Let us know! We're always adding new categories."}
                 </p>
               </div>
 
@@ -554,7 +655,7 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
                 onClick={() => router.push(contactPath)}
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-all shadow-xs cursor-pointer"
               >
-                <span>{isEs ? 'Contáctanos' : 'Contact Us'}</span>
+                <span>{isHi ? 'संपर्क करें' : isEs ? 'Contáctanos' : 'Contact Us'}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
@@ -569,12 +670,14 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Mejores Decisiones' : 'Better Choices'}
+                {isHi ? 'बेहतर विकल्प' : isEs ? 'Mejores Decisiones' : 'Better Choices'}
               </h4>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Encuentra los alimentos adecuados para tus metas de bienestar.'
-                  : 'Find the right foods for your body and health goals.'}
+                {isHi
+                  ? 'अपने शरीर और स्वास्थ्य लक्ष्यों के लिए सही आहार चुनें।'
+                  : isEs
+                    ? 'Encuentra los alimentos adecuados para tus metas de bienestar.'
+                    : 'Find the right foods for your body and health goals.'}
               </p>
             </div>
           </div>
@@ -585,12 +688,14 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Nutrición Equilibrada' : 'Balanced Nutrition'}
+                {isHi ? 'संतुलित पोषण' : isEs ? 'Nutrición Equilibrada' : 'Balanced Nutrition'}
               </h4>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Combina grupos de alimentos para cubrir nutrientes esenciales.'
-                  : 'Eat a variety of foods and get all essential nutrients.'}
+                {isHi
+                  ? 'सभी आवश्यक पोषक तत्व पाने के लिए विविध खाद्य समूह शामिल करें।'
+                  : isEs
+                    ? 'Combina grupos de alimentos para cubrir nutrientes esenciales.'
+                    : 'Eat a variety of foods and get all essential nutrients.'}
               </p>
             </div>
           </div>
@@ -601,12 +706,14 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Defensas Fuertes' : 'Stronger Immunity'}
+                {isHi ? 'मज़बूत प्रतिरक्षा' : isEs ? 'Defensas Fuertes' : 'Stronger Immunity'}
               </h4>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Los alimentos reales fortalecen tus defensas y energía diaria.'
-                  : 'Natural foods help boost your immunity and energy.'}
+                {isHi
+                  ? 'प्राकृतिक खाद्य पदार्थ आपकी रोग प्रतिरोधक क्षमता और ऊर्जा बढ़ाते हैं।'
+                  : isEs
+                    ? 'Los alimentos reales fortalecen tus defensas y energía diaria.'
+                    : 'Natural foods help boost your immunity and energy.'}
               </p>
             </div>
           </div>
@@ -617,12 +724,14 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Estilo de Vida Sano' : 'Healthy Lifestyle'}
+                {isHi ? 'स्वस्थ जीवनशैली' : isEs ? 'Estilo de Vida Sano' : 'Healthy Lifestyle'}
               </h4>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Elegir bien cada día impulsa una vida más activa y plena.'
-                  : 'Good food choices lead to a happy and healthy life.'}
+                {isHi
+                  ? 'प्रतिदिन सही भोजन चुनना सक्रिय और खुशहाल जीवन की नींव रखता है।'
+                  : isEs
+                    ? 'Elegir bien cada día impulsa una vida más activa y plena.'
+                    : 'Good food choices lead to a happy and healthy life.'}
               </p>
             </div>
           </div>

@@ -62,6 +62,7 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
 }) => {
   const router = useRouter();
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
 
   if (!similarFoods || similarFoods.length === 0) {
     return null;
@@ -72,7 +73,11 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between">
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-          {isEs ? 'Alimentos Similares que Podrían Gustarte' : 'Similar Foods You May Like'}
+          {isHi
+            ? 'समान खाद्य पदार्थ जो आपको पसंद आ सकते हैं'
+            : isEs
+              ? 'Alimentos Similares que Podrían Gustarte'
+              : 'Similar Foods You May Like'}
         </h3>
       </div>
 
@@ -86,9 +91,11 @@ export const SimilarFoodsCarousel: React.FC<SimilarFoodsCarouselProps> = ({
             role="link"
             tabIndex={0}
             aria-label={
-              isEs
-                ? `Ver detalles nutricionales de ${item.name}`
-                : `View ${item.name} nutrition details`
+              isHi
+                ? `${item.name} का पोषण विवरण देखें`
+                : isEs
+                  ? `Ver detalles nutricionales de ${item.name}`
+                  : `View ${item.name} nutrition details`
             }
             onClick={() => router.push(itemPath)}
             onKeyDown={(e) => {

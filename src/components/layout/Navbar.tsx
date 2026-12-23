@@ -303,28 +303,48 @@ export const Navbar: React.FC<NavbarProps> = ({
     {
       id: 'seasonal-foods',
       label: dict.nav.seasonalFoods,
-      subtitle: activeLocale === 'es' ? 'Frutas y verduras frescas de cada estación' : 'Discover fresh & in-season produce',
+      subtitle:
+        activeLocale === 'es'
+          ? 'Frutas y verduras frescas de cada estación'
+          : activeLocale === 'hi'
+          ? 'हर मौसम के अनुसार ताज़े फल और सब्ज़ियाँ'
+          : 'Discover fresh & in-season produce',
       icon: <Calendar className="w-4 h-4 text-emerald-500" />,
       path: localizePath('/seasonal-foods', activeLocale),
     },
     {
       id: 'compare-foods',
       label: dict.nav.compareFoods,
-      subtitle: activeLocale === 'es' ? 'Comparación nutricional lado a lado' : 'Side-by-side nutritional comparison',
+      subtitle:
+        activeLocale === 'es'
+          ? 'Comparación nutricional lado a lado'
+          : activeLocale === 'hi'
+          ? 'दो खाद्य पदार्थों की सीधी पोषण तुलना'
+          : 'Side-by-side nutritional comparison',
       icon: <ArrowLeftRight className="w-4 h-4 text-amber-500" />,
       path: localizePath('/compare-foods', activeLocale),
     },
     {
       id: 'articles',
       label: dict.nav.articles,
-      subtitle: activeLocale === 'es' ? 'Guías y consejos basados en ciencia' : 'Science-backed nutrition guides & tips',
+      subtitle:
+        activeLocale === 'es'
+          ? 'Guías y consejos basados en ciencia'
+          : activeLocale === 'hi'
+          ? 'शोध-आधारित पोषण लेख और मार्गदर्शिका'
+          : 'Science-backed nutrition guides & tips',
       icon: <BookOpen className="w-4 h-4 text-sky-500" />,
       path: localizePath('/articles', activeLocale),
     },
     {
       id: 'recipes',
       label: dict.nav.recipes,
-      subtitle: activeLocale === 'es' ? 'Platos, batidos y comidas saludables' : 'Wholesome bowls, smoothies & clean meals',
+      subtitle:
+        activeLocale === 'es'
+          ? 'Platos, batidos y comidas saludables'
+          : activeLocale === 'hi'
+          ? 'पौष्टिक कटोरे, स्मूदी और संतुलित व्यंजन'
+          : 'Wholesome bowls, smoothies & clean meals',
       icon: <Utensils className="w-4 h-4 text-rose-500" />,
       path: localizePath('/recipes', activeLocale),
     },

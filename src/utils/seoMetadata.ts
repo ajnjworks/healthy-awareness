@@ -5,6 +5,7 @@ import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
 import { getCategorySlug } from '@/utils/foodUrl';
 import { getRecipeById } from '@/utils/recipeHelper';
 import { isSpanishFoodPublished } from '@/utils/spanishFoodResolver';
+import { PUBLISHED_LOCALE_ROUTES } from '@/i18n/config';
 import {
   createPageMetadata,
   DEFAULT_OG_IMAGE,
@@ -177,6 +178,8 @@ export function getArticleMetadata(rawId: string): Metadata {
 
   const image = guide?.heroImage || listItem?.image || popItem?.image || DEFAULT_OG_IMAGE;
 
+  const hasEs = PUBLISHED_LOCALE_ROUTES.es.has(`/articles/${id}/`);
+
   return createPageMetadata({
     title,
     description: String(description).slice(0, 160),
@@ -184,6 +187,13 @@ export function getArticleMetadata(rawId: string): Metadata {
     type: 'article',
     keywords: [title, guide?.category || listItem?.category || 'Nutrition', 'Healthy Awareness'],
     image,
+    languages: hasEs
+      ? {
+          en: `${SITE_URL}/articles/${id}/`,
+          es: `${SITE_URL}/es/articles/${id}/`,
+          'x-default': `${SITE_URL}/articles/${id}/`,
+        }
+      : undefined,
   });
 }
 

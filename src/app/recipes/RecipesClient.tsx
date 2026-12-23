@@ -71,6 +71,7 @@ export default function RecipesClient({
   locale = 'en',
 }: RecipesClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Healthy Recipes');
   const [activeCategory, setActiveCategory] = useState('All Recipes');
@@ -92,17 +93,23 @@ export default function RecipesClient({
 
   const homePath = localizePath('/', locale);
 
-  const RECIPE_SORT_OPTIONS: SortOption[] = isEs
+  const RECIPE_SORT_OPTIONS: SortOption[] = isHi
     ? [
-        { value: 'Newest First', label: 'Más Recientes' },
-        { value: 'Fastest Prep', label: 'Preparación Rápida' },
-        { value: 'Popular', label: 'Más Populares' },
+        { value: 'Newest First', label: 'नवीनतम पहले' },
+        { value: 'Fastest Prep', label: 'सबसे तेज़ तैयारी' },
+        { value: 'Popular', label: 'सर्वाधिक लोकप्रिय' },
       ]
-    : [
-        { value: 'Newest First', label: 'Newest First' },
-        { value: 'Fastest Prep', label: 'Fastest Prep' },
-        { value: 'Popular', label: 'Most Popular' },
-      ];
+    : isEs
+      ? [
+          { value: 'Newest First', label: 'Más Recientes' },
+          { value: 'Fastest Prep', label: 'Preparación Rápida' },
+          { value: 'Popular', label: 'Más Populares' },
+        ]
+      : [
+          { value: 'Newest First', label: 'Newest First' },
+          { value: 'Fastest Prep', label: 'Fastest Prep' },
+          { value: 'Popular', label: 'Most Popular' },
+        ];
 
   const categoryLabelsEs: Record<string, string> = {
     Breakfast: 'Desayuno',
@@ -111,6 +118,15 @@ export default function RecipesClient({
     Snacks: 'Meriendas',
     Drinks: 'Bebidas',
     Desserts: 'Postres',
+  };
+
+  const categoryLabelsHi: Record<string, string> = {
+    Breakfast: 'नाश्ता',
+    Lunch: 'दोपहर का भोजन',
+    Dinner: 'रात्रि भोजन',
+    Snacks: 'हल्का-फुल्का नाश्ता',
+    Drinks: 'स्वास्थ्य पेय',
+    Desserts: 'मिठाइयाँ',
   };
 
   const toggleFavorite = (id: string, e: React.MouseEvent) => {
@@ -151,13 +167,13 @@ export default function RecipesClient({
   };
 
   const categories = [
-    { id: 'All Recipes', label: isEs ? 'Todas' : 'All Recipes', icon: <Utensils className="w-4 h-4" /> },
-    { id: 'Breakfast', label: isEs ? 'Desayuno' : 'Breakfast', icon: <Sun className="w-4 h-4 text-amber-500" /> },
-    { id: 'Lunch', label: isEs ? 'Almuerzo' : 'Lunch', icon: <Salad className="w-4 h-4 text-emerald-500" /> },
-    { id: 'Dinner', label: isEs ? 'Cena' : 'Dinner', icon: <Moon className="w-4 h-4 text-purple-500" /> },
-    { id: 'Snacks', label: isEs ? 'Meriendas' : 'Snacks', icon: <Cookie className="w-4 h-4 text-amber-600" /> },
-    { id: 'Drinks', label: isEs ? 'Bebidas' : 'Drinks', icon: <Coffee className="w-4 h-4 text-sky-500" /> },
-    { id: 'Desserts', label: isEs ? 'Postres' : 'Desserts', icon: <Cake className="w-4 h-4 text-pink-500" /> },
+    { id: 'All Recipes', label: isHi ? 'सभी व्यंजन' : isEs ? 'Todas' : 'All Recipes', icon: <Utensils className="w-4 h-4" /> },
+    { id: 'Breakfast', label: isHi ? 'नाश्ता' : isEs ? 'Desayuno' : 'Breakfast', icon: <Sun className="w-4 h-4 text-amber-500" /> },
+    { id: 'Lunch', label: isHi ? 'दोपहर का भोजन' : isEs ? 'Almuerzo' : 'Lunch', icon: <Salad className="w-4 h-4 text-emerald-500" /> },
+    { id: 'Dinner', label: isHi ? 'रात्रि भोजन' : isEs ? 'Cena' : 'Dinner', icon: <Moon className="w-4 h-4 text-purple-500" /> },
+    { id: 'Snacks', label: isHi ? 'हल्का-फुल्का' : isEs ? 'Meriendas' : 'Snacks', icon: <Cookie className="w-4 h-4 text-amber-600" /> },
+    { id: 'Drinks', label: isHi ? 'स्वास्थ्य पेय' : isEs ? 'Bebidas' : 'Drinks', icon: <Coffee className="w-4 h-4 text-sky-500" /> },
+    { id: 'Desserts', label: isHi ? 'मिठाइयाँ' : isEs ? 'Postres' : 'Desserts', icon: <Cake className="w-4 h-4 text-pink-500" /> },
   ];
 
   // Filter & sort all recipes
@@ -255,18 +271,20 @@ export default function RecipesClient({
       <main id="main-content" tabIndex={-1} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? 'Recetas Saludables' : 'Healthy Recipes' }]}
+          items={[{ label: isHi ? 'स्वास्थ्यवर्धक व्यंजन' : isEs ? 'Recetas Saludables' : 'Healthy Recipes' }]}
         />
 
         {/* 1. HERO BANNER HEADER */}
         <HeroBanner
-          title={isEs ? 'Recetas Saludables' : 'Healthy Recipes'}
+          title={isHi ? 'स्वास्थ्यवर्धक व्यंजन' : isEs ? 'Recetas Saludables' : 'Healthy Recipes'}
           subtitle={
-            isEs
-              ? 'Recetas deliciosas, equilibradas y fáciles de preparar para disfrutar en familia.'
-              : 'Delicious, easy-to-make and healthy recipes for a better you and your family.'
+            isHi
+              ? 'आपके और आपके परिवार के बेहतर स्वास्थ्य के लिए स्वादिष्ट, संतुलित और आसानी से बनने वाले व्यंजन।'
+              : isEs
+                ? 'Recetas deliciosas, equilibradas y fáciles de preparar para disfrutar en familia.'
+                : 'Delicious, easy-to-make and healthy recipes for a better you and your family.'
           }
           extraContent={
             <div className="pt-2 flex flex-wrap items-center gap-3">
@@ -275,9 +293,9 @@ export default function RecipesClient({
                   <Sparkles className="w-3.5 h-3.5" />
                 </div>
                 <div>
-                  <span className="block font-black">{isEs ? 'Nutritivas' : 'Nutritious'}</span>
+                  <span className="block font-black">{isHi ? 'पोषक तत्वों से भरपूर' : isEs ? 'Nutritivas' : 'Nutritious'}</span>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400 font-normal">
-                    {isEs ? 'Equilibradas y reales' : 'Balanced & wholesome'}
+                    {isHi ? 'संतुलित और प्राकृतिक' : isEs ? 'Equilibradas y reales' : 'Balanced & wholesome'}
                   </span>
                 </div>
               </div>
@@ -287,9 +305,9 @@ export default function RecipesClient({
                   <Clock className="w-3.5 h-3.5" />
                 </div>
                 <div>
-                  <span className="block font-black">{isEs ? 'Fáciles de Hacer' : 'Easy to Make'}</span>
+                  <span className="block font-black">{isHi ? 'बनाने में आसान' : isEs ? 'Fáciles de Hacer' : 'Easy to Make'}</span>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400 font-normal">
-                    {isEs ? 'Ingredientes simples' : 'Simple ingredients'}
+                    {isHi ? 'सरल रोज़मर्रा सामग्री' : isEs ? 'Ingredientes simples' : 'Simple ingredients'}
                   </span>
                 </div>
               </div>
@@ -299,16 +317,16 @@ export default function RecipesClient({
                   <Users className="w-3.5 h-3.5" />
                 </div>
                 <div>
-                  <span className="block font-black">{isEs ? 'Para Toda Familia' : 'Family Friendly'}</span>
+                  <span className="block font-black">{isHi ? 'पूरे परिवार के लिए' : isEs ? 'Para Toda Familia' : 'Family Friendly'}</span>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400 font-normal">
-                    {isEs ? 'Opciones para todos' : 'Loved by everyone'}
+                    {isHi ? 'सभी को पसंद आने वाले' : isEs ? 'Opciones para todos' : 'Loved by everyone'}
                   </span>
                 </div>
               </div>
             </div>
           }
           heroImage="/images/banners/recipes.webp"
-          heroAlt={isEs ? 'Bol de ensalada fresca y receta saludable' : 'Healthy Recipe Salad Bowl'}
+          heroAlt={isHi ? 'ताज़ा सलाद कटोरा और पौष्टिक व्यंजन' : isEs ? 'Bol de ensalada fresca y receta saludable' : 'Healthy Recipe Salad Bowl'}
         />
 
         {/* 2. CATEGORY FILTER CHIPS & SORT BAR */}
@@ -338,8 +356,8 @@ export default function RecipesClient({
               value={sortOrder}
               onChange={setSortOrder}
               options={RECIPE_SORT_OPTIONS}
-              label={isEs ? 'Ordenar por:' : 'Sort by:'}
-              ariaLabel={isEs ? 'Ordenar recetas' : 'Sort recipes'}
+              label={isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
+              ariaLabel={isHi ? 'व्यंजन क्रमबद्ध करें' : isEs ? 'Ordenar recetas' : 'Sort recipes'}
             />
           </div>
         </div>
@@ -352,21 +370,27 @@ export default function RecipesClient({
               <div>
                 <h2 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
                   {activeCategory === 'All Recipes'
-                    ? isEs
-                      ? 'Todas las Recetas Saludables'
-                      : 'All Healthy Recipes'
-                    : isEs
-                    ? `Recetas de ${categoryLabelsEs[activeCategory] || activeCategory}`
-                    : `${activeCategory} Recipes`}
+                    ? isHi
+                      ? 'सभी स्वास्थ्यवर्धक व्यंजन'
+                      : isEs
+                        ? 'Todas las Recetas Saludables'
+                        : 'All Healthy Recipes'
+                    : isHi
+                      ? `${categoryLabelsHi[activeCategory] || activeCategory} के व्यंजन`
+                      : isEs
+                        ? `Recetas de ${categoryLabelsEs[activeCategory] || activeCategory}`
+                        : `${activeCategory} Recipes`}
                   <span className="ml-2 text-sm font-bold text-emerald-600 dark:text-emerald-400">
                     ({filteredRecipes.length})
                   </span>
                 </h2>
                 {filteredRecipes.length > 0 && (
                   <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">
-                    {isEs
-                      ? `Mostrando ${startIdx + 1}–${Math.min(startIdx + RECIPES_PER_PAGE, filteredRecipes.length)} de ${filteredRecipes.length} recetas`
-                      : `Showing ${startIdx + 1}–${Math.min(startIdx + RECIPES_PER_PAGE, filteredRecipes.length)} of ${filteredRecipes.length} recipes`}
+                    {isHi
+                      ? `${filteredRecipes.length} में से ${startIdx + 1}–${Math.min(startIdx + RECIPES_PER_PAGE, filteredRecipes.length)} व्यंजन दिखाए जा रहे हैं`
+                      : isEs
+                        ? `Mostrando ${startIdx + 1}–${Math.min(startIdx + RECIPES_PER_PAGE, filteredRecipes.length)} de ${filteredRecipes.length} recetas`
+                        : `Showing ${startIdx + 1}–${Math.min(startIdx + RECIPES_PER_PAGE, filteredRecipes.length)} of ${filteredRecipes.length} recipes`}
                   </p>
                 )}
               </div>
@@ -376,7 +400,7 @@ export default function RecipesClient({
                   className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1.5 cursor-pointer"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
-                  <span>{isEs ? 'Restablecer Filtros' : 'Reset Filters'}</span>
+                  <span>{isHi ? 'फ़िल्टर रीसेट करें' : isEs ? 'Restablecer Filtros' : 'Reset Filters'}</span>
                 </button>
               )}
             </div>
@@ -384,9 +408,11 @@ export default function RecipesClient({
             {filteredRecipes.length === 0 ? (
               <div className="bg-white dark:bg-slate-900 rounded-3xl p-10 text-center border border-slate-200/90 dark:border-slate-800 space-y-3">
                 <p className="text-sm font-bold text-slate-700 dark:text-slate-300">
-                  {isEs
-                    ? 'No hay recetas que coincidan con tu búsqueda o filtros actuales.'
-                    : 'No recipes matched your current search or filter selection.'}
+                  {isHi
+                    ? 'आपकी वर्तमान खोज या फ़िल्टर से कोई व्यंजन मेल नहीं खाया।'
+                    : isEs
+                      ? 'No hay recetas que coincidan con tu búsqueda o filtros actuales.'
+                      : 'No recipes matched your current search or filter selection.'}
                 </p>
                 <button
                   onClick={handleResetFilters}
@@ -394,9 +420,11 @@ export default function RecipesClient({
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
                   <span>
-                    {isEs
-                      ? `Restablecer y Mostrar Todas (${recipesRaw.length})`
-                      : `Reset Filters & Show All ${recipesRaw.length} Recipes`}
+                    {isHi
+                      ? `फ़िल्टर रीसेट कर सभी ${recipesRaw.length} व्यंजन देखें`
+                      : isEs
+                        ? `Restablecer y Mostrar Todas (${recipesRaw.length})`
+                        : `Reset Filters & Show All ${recipesRaw.length} Recipes`}
                   </span>
                 </button>
               </div>
@@ -408,7 +436,12 @@ export default function RecipesClient({
                   const isScenePhoto =
                     (recipe.image.startsWith('/recipes/images/') || recipe.image.startsWith('/images/')) &&
                     !isPlaceholder;
-                  const displayCat = isEs ? categoryLabelsEs[recipe.category] || recipe.category : recipe.category;
+                  const displayCat = isHi
+                    ? categoryLabelsHi[recipe.category] || recipe.category
+                    : isEs
+                      ? categoryLabelsEs[recipe.category] || recipe.category
+                      : recipe.category;
+                  const recipeHref = localizePath(`/recipes/${recipe.id}`, locale);
 
                   return (
                     <div
@@ -417,7 +450,7 @@ export default function RecipesClient({
                     >
                       <div className="space-y-3">
                         <div className={`relative h-44 w-full overflow-hidden ${isScenePhoto ? 'bg-slate-100 dark:bg-slate-800' : 'bg-white'}`}>
-                          <Link href={`/recipes/${recipe.id}`} className="block w-full h-full">
+                          <Link href={recipeHref} className="block w-full h-full">
                             <img
                               src={recipe.image}
                               alt={recipe.title}
@@ -428,7 +461,7 @@ export default function RecipesClient({
 
                           <button
                             onClick={(e) => toggleFavorite(recipe.id, e)}
-                            aria-label={isEs ? 'Guardar receta' : 'Save Recipe'}
+                            aria-label={isHi ? 'व्यंजन सहेजें' : isEs ? 'Guardar receta' : 'Save Recipe'}
                             className="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-xs border border-slate-200/60 dark:border-slate-700/60 flex items-center justify-center text-slate-400 hover:text-red-500 shadow-sm transition-colors cursor-pointer"
                           >
                             <Heart className={`w-4 h-4 ${isFav ? 'fill-red-500 text-red-500' : ''}`} />
@@ -441,7 +474,7 @@ export default function RecipesClient({
                           </span>
 
                           <h3 className="text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors line-clamp-1">
-                            <Link href={`/recipes/${recipe.id}`} className="hover:underline">
+                            <Link href={recipeHref} className="hover:underline">
                               {recipe.title}
                             </Link>
                           </h3>
@@ -471,20 +504,20 @@ export default function RecipesClient({
 
             {/* Pagination Bar */}
             {filteredRecipes.length > RECIPES_PER_PAGE && (
-              <nav aria-label={isEs ? 'Paginación de recetas' : 'Recipes pagination'} className="pt-2 flex flex-wrap items-center justify-between gap-4">
+              <nav aria-label={isHi ? 'व्यंजन पृष्ठ संख्या' : isEs ? 'Paginación de recetas' : 'Recipes pagination'} className="pt-2 flex flex-wrap items-center justify-between gap-4">
                 <span className="text-xs font-bold text-slate-500 dark:text-slate-400">
-                  {isEs ? `Página ${safePage} de ${totalPages}` : `Page ${safePage} of ${totalPages}`}
+                  {isHi ? `पृष्ठ ${safePage} / ${totalPages}` : isEs ? `Página ${safePage} de ${totalPages}` : `Page ${safePage} of ${totalPages}`}
                 </span>
 
                 <div className="flex flex-wrap items-center gap-1.5">
                   <button
                     onClick={() => handlePageChange(safePage - 1)}
                     disabled={safePage === 1}
-                    aria-label={isEs ? 'Página anterior' : 'Previous page'}
+                    aria-label={isHi ? 'पिछला पृष्ठ' : isEs ? 'Página anterior' : 'Previous page'}
                     className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
                   >
                     <ChevronLeft className="w-3.5 h-3.5" />
-                    <span className="hidden sm:inline">{isEs ? 'Ant.' : 'Prev'}</span>
+                    <span className="hidden sm:inline">{isHi ? 'पिछला' : isEs ? 'Ant.' : 'Prev'}</span>
                   </button>
 
                   {getPageNumbers().map((item, idx) =>
@@ -511,10 +544,10 @@ export default function RecipesClient({
                   <button
                     onClick={() => handlePageChange(safePage + 1)}
                     disabled={safePage === totalPages}
-                    aria-label={isEs ? 'Página siguiente' : 'Next page'}
+                    aria-label={isHi ? 'अगला पृष्ठ' : isEs ? 'Página siguiente' : 'Next page'}
                     className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
                   >
-                    <span className="hidden sm:inline">{isEs ? 'Sig.' : 'Next'}</span>
+                    <span className="hidden sm:inline">{isHi ? 'अगला' : isEs ? 'Sig.' : 'Next'}</span>
                     <ChevronRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -528,14 +561,14 @@ export default function RecipesClient({
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
                 <SlidersHorizontal className="w-4 h-4 text-emerald-600" />
-                <span>{isEs ? 'Filtrar Recetas' : 'Find Recipes'}</span>
+                <span>{isHi ? 'व्यंजन फ़िल्टर करें' : isEs ? 'Filtrar Recetas' : 'Find Recipes'}</span>
               </h3>
 
               <div className="space-y-3">
                 {/* Search Input */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-search-input" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">
-                    {isEs ? 'Buscar Receta' : 'Search Keyword'}
+                    {isHi ? 'व्यंजन खोजें' : isEs ? 'Buscar Receta' : 'Search Keyword'}
                   </label>
                   <div className="relative">
                     <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -544,7 +577,7 @@ export default function RecipesClient({
                       type="text"
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
-                      placeholder={isEs ? 'ej. manzana, avena, batido...' : 'e.g. apple, oats, smoothie...'}
+                      placeholder={isHi ? 'जैसे सेब, ओट्स, स्मूदी...' : isEs ? 'ej. manzana, avena, batido...' : 'e.g. apple, oats, smoothie...'}
                       className="w-full bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 py-2.5 pl-9 pr-3 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
                     />
                   </div>
@@ -553,23 +586,23 @@ export default function RecipesClient({
                 {/* Meal Type */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-meal-type" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">
-                    {isEs ? 'Tipo de Comida' : 'Meal Type'}
+                    {isHi ? 'भोजन का प्रकार' : isEs ? 'Tipo de Comida' : 'Meal Type'}
                   </label>
                   <div className="relative">
                     <select
                       id="recipe-meal-type"
-                      aria-label={isEs ? 'Filtrar por tipo de comida' : 'Filter by meal type'}
+                      aria-label={isHi ? 'भोजन के प्रकार से फ़िल्टर करें' : isEs ? 'Filtrar por tipo de comida' : 'Filter by meal type'}
                       value={filterMeal}
                       onChange={(e) => setFilterMeal(e.target.value)}
                       className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
-                      <option value="All">{isEs ? 'Todas las Comidas' : 'All Meal Types'}</option>
-                      <option value="Breakfast">{isEs ? 'Desayuno' : 'Breakfast'}</option>
-                      <option value="Lunch">{isEs ? 'Almuerzo' : 'Lunch'}</option>
-                      <option value="Dinner">{isEs ? 'Cena' : 'Dinner'}</option>
-                      <option value="Snacks">{isEs ? 'Meriendas' : 'Snacks'}</option>
-                      <option value="Drinks">{isEs ? 'Bebidas' : 'Drinks'}</option>
-                      <option value="Desserts">{isEs ? 'Postres' : 'Desserts'}</option>
+                      <option value="All">{isHi ? 'सभी प्रकार के भोजन' : isEs ? 'Todas las Comidas' : 'All Meal Types'}</option>
+                      <option value="Breakfast">{isHi ? 'नाश्ता' : isEs ? 'Desayuno' : 'Breakfast'}</option>
+                      <option value="Lunch">{isHi ? 'दोपहर का भोजन' : isEs ? 'Almuerzo' : 'Lunch'}</option>
+                      <option value="Dinner">{isHi ? 'रात्रि भोजन' : isEs ? 'Cena' : 'Dinner'}</option>
+                      <option value="Snacks">{isHi ? 'हल्का-फुल्का' : isEs ? 'Meriendas' : 'Snacks'}</option>
+                      <option value="Drinks">{isHi ? 'पेय पदार्थ' : isEs ? 'Bebidas' : 'Drinks'}</option>
+                      <option value="Desserts">{isHi ? 'मिठाइयाँ' : isEs ? 'Postres' : 'Desserts'}</option>
                     </select>
                     <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
@@ -578,21 +611,21 @@ export default function RecipesClient({
                 {/* Diet Preference */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-diet-pref" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">
-                    {isEs ? 'Preferencia Alimentaria' : 'Diet Preference'}
+                    {isHi ? 'आहार प्राथमिकता' : isEs ? 'Preferencia Alimentaria' : 'Diet Preference'}
                   </label>
                   <div className="relative">
                     <select
                       id="recipe-diet-pref"
-                      aria-label={isEs ? 'Filtrar por dieta' : 'Filter by diet preference'}
+                      aria-label={isHi ? 'आहार के अनुसार फ़िल्टर करें' : isEs ? 'Filtrar por dieta' : 'Filter by diet preference'}
                       value={filterDiet}
                       onChange={(e) => setFilterDiet(e.target.value)}
                       className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
-                      <option value="All">{isEs ? 'Todas las Dietas' : 'All Diets'}</option>
-                      <option value="Vegetarian">{isEs ? 'Vegetariana' : 'Vegetarian'}</option>
-                      <option value="Vegan">{isEs ? 'Vegana' : 'Vegan'}</option>
-                      <option value="High-Protein">{isEs ? 'Alta en Proteína' : 'High-Protein'}</option>
-                      <option value="Low-Carb">{isEs ? 'Baja en Carbohidratos' : 'Low-Carb'}</option>
+                      <option value="All">{isHi ? 'सभी आहार' : isEs ? 'Todas las Dietas' : 'All Diets'}</option>
+                      <option value="Vegetarian">{isHi ? 'शाकाहारी' : isEs ? 'Vegetariana' : 'Vegetarian'}</option>
+                      <option value="Vegan">{isHi ? 'पूर्ण शाकाहारी (वीगन)' : isEs ? 'Vegana' : 'Vegan'}</option>
+                      <option value="High-Protein">{isHi ? 'उच्च प्रोटीन' : isEs ? 'Alta en Proteína' : 'High-Protein'}</option>
+                      <option value="Low-Carb">{isHi ? 'कम कार्बोहाइड्रेट' : isEs ? 'Baja en Carbohidratos' : 'Low-Carb'}</option>
                     </select>
                     <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
@@ -601,20 +634,20 @@ export default function RecipesClient({
                 {/* Cooking Time */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-cook-time" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">
-                    {isEs ? 'Tiempo de Preparación' : 'Cooking Time'}
+                    {isHi ? 'तैयारी का समय' : isEs ? 'Tiempo de Preparación' : 'Cooking Time'}
                   </label>
                   <div className="relative">
                     <select
                       id="recipe-cook-time"
-                      aria-label={isEs ? 'Filtrar por tiempo' : 'Filter by cooking time'}
+                      aria-label={isHi ? 'समय के अनुसार फ़िल्टर करें' : isEs ? 'Filtrar por tiempo' : 'Filter by cooking time'}
                       value={filterTime}
                       onChange={(e) => setFilterTime(e.target.value)}
                       className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
-                      <option value="All">{isEs ? 'Cualquier Duración' : 'Any Cooking Time'}</option>
-                      <option value="15">{isEs ? 'Menos de 15 min' : 'Under 15 Mins'}</option>
-                      <option value="30">{isEs ? 'Menos de 30 min' : 'Under 30 Mins'}</option>
-                      <option value="45">{isEs ? 'Menos de 45 min' : 'Under 45 Mins'}</option>
+                      <option value="All">{isHi ? 'कोई भी अवधि' : isEs ? 'Cualquier Duración' : 'Any Cooking Time'}</option>
+                      <option value="15">{isHi ? '15 मिनट से कम' : isEs ? 'Menos de 15 min' : 'Under 15 Mins'}</option>
+                      <option value="30">{isHi ? '30 मिनट से कम' : isEs ? 'Menos de 30 min' : 'Under 30 Mins'}</option>
+                      <option value="45">{isHi ? '45 मिनट से कम' : isEs ? 'Menos de 45 min' : 'Under 45 Mins'}</option>
                     </select>
                     <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
@@ -623,20 +656,20 @@ export default function RecipesClient({
                 {/* Health Goal */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-health-goal" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">
-                    {isEs ? 'Objetivo de Bienestar' : 'Health Goal'}
+                    {isHi ? 'स्वास्थ्य लक्ष्य' : isEs ? 'Objetivo de Bienestar' : 'Health Goal'}
                   </label>
                   <div className="relative">
                     <select
                       id="recipe-health-goal"
-                      aria-label={isEs ? 'Filtrar por objetivo' : 'Filter by health goal'}
+                      aria-label={isHi ? 'स्वास्थ्य लक्ष्य से फ़िल्टर करें' : isEs ? 'Filtrar por objetivo' : 'Filter by health goal'}
                       value={filterGoal}
                       onChange={(e) => setFilterGoal(e.target.value)}
                       className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
-                      <option value="All">{isEs ? 'Todos los Objetivos' : 'All Health Goals'}</option>
-                      <option value="Weight Loss">{isEs ? 'Control de Peso' : 'Weight Loss'}</option>
-                      <option value="Muscle Gain">{isEs ? 'Masa Muscular' : 'Muscle Gain'}</option>
-                      <option value="Energy Boost">{isEs ? 'Más Energía' : 'Energy Boost'}</option>
+                      <option value="All">{isHi ? 'सभी स्वास्थ्य लक्ष्य' : isEs ? 'Todos los Objetivos' : 'All Health Goals'}</option>
+                      <option value="Weight Loss">{isHi ? 'वज़न प्रबंधन' : isEs ? 'Control de Peso' : 'Weight Loss'}</option>
+                      <option value="Muscle Gain">{isHi ? 'मांसपेशी निर्माण' : isEs ? 'Masa Muscular' : 'Muscle Gain'}</option>
+                      <option value="Energy Boost">{isHi ? 'अधिक ऊर्जा' : isEs ? 'Más Energía' : 'Energy Boost'}</option>
                     </select>
                     <ChevronDown aria-hidden="true" className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
@@ -645,35 +678,35 @@ export default function RecipesClient({
                 {/* Ingredients */}
                 <div className="space-y-1">
                   <label htmlFor="recipe-ingredients" className="text-[11px] font-bold text-slate-500 dark:text-slate-400 block">
-                    {isEs ? 'Ingredientes' : 'Ingredients'}
+                    {isHi ? 'मुख्य सामग्री' : isEs ? 'Ingredientes' : 'Ingredients'}
                   </label>
                   <div className="relative">
                     <select
                       id="recipe-ingredients"
-                      aria-label={isEs ? 'Filtrar por ingredientes' : 'Filter by ingredients'}
+                      aria-label={isHi ? 'सामग्री से फ़िल्टर करें' : isEs ? 'Filtrar por ingredientes' : 'Filter by ingredients'}
                       value={filterIngredient}
                       onChange={(e) => setFilterIngredient(e.target.value)}
                       className="w-full appearance-none bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs font-extrabold text-slate-800 dark:text-slate-200 py-2.5 pl-3 pr-8 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
                     >
-                      <option value="All">{isEs ? 'Todos los Ingredientes' : 'All Ingredients'}</option>
-                      <option value="Apple">{isEs ? 'Manzana' : 'Apple'}</option>
-                      <option value="Banana">{isEs ? 'Plátano' : 'Banana'}</option>
-                      <option value="Mango">Mango</option>
-                      <option value="Quinoa">Quinoa</option>
-                      <option value="Oats">{isEs ? 'Avena' : 'Oats'}</option>
-                      <option value="Spinach">{isEs ? 'Espinaca' : 'Spinach'}</option>
-                      <option value="Paneer">{isEs ? 'Queso Fresco / Paneer' : 'Paneer'}</option>
-                      <option value="Chickpeas">{isEs ? 'Garbanzos' : 'Chickpeas'}</option>
-                      <option value="Salmon">{isEs ? 'Salmón' : 'Salmon'}</option>
-                      <option value="Almonds">{isEs ? 'Almendras' : 'Almonds'}</option>
-                      <option value="Egg">{isEs ? 'Huevo' : 'Egg'}</option>
-                      <option value="Chia">{isEs ? 'Chía' : 'Chia'}</option>
-                      <option value="Turmeric">{isEs ? 'Cúrcuma' : 'Turmeric'}</option>
-                      <option value="Ginger">{isEs ? 'Jengibre' : 'Ginger'}</option>
-                      <option value="Lemon">{isEs ? 'Limón' : 'Lemon'}</option>
-                      <option value="Agar-Agar">{isEs ? 'Agar-Agar' : 'Agar-Agar'}</option>
-                      <option value="Brinjal">{isEs ? 'Berenjena' : 'Brinjal'}</option>
-                      <option value="Corn">{isEs ? 'Maíz' : 'Corn'}</option>
+                      <option value="All">{isHi ? 'सभी सामग्री' : isEs ? 'Todos los Ingredientes' : 'All Ingredients'}</option>
+                      <option value="Apple">{isHi ? 'सेब' : isEs ? 'Manzana' : 'Apple'}</option>
+                      <option value="Banana">{isHi ? 'केला' : isEs ? 'Plátano' : 'Banana'}</option>
+                      <option value="Mango">{isHi ? 'आम' : 'Mango'}</option>
+                      <option value="Quinoa">{isHi ? 'क्विनोआ' : 'Quinoa'}</option>
+                      <option value="Oats">{isHi ? 'ओट्स' : isEs ? 'Avena' : 'Oats'}</option>
+                      <option value="Spinach">{isHi ? 'पालक' : isEs ? 'Espinaca' : 'Spinach'}</option>
+                      <option value="Paneer">{isHi ? 'पनीर' : isEs ? 'Queso Fresco / Paneer' : 'Paneer'}</option>
+                      <option value="Chickpeas">{isHi ? 'चना' : isEs ? 'Garbanzos' : 'Chickpeas'}</option>
+                      <option value="Salmon">{isHi ? 'सैल्मन मछली' : isEs ? 'Salmón' : 'Salmon'}</option>
+                      <option value="Almonds">{isHi ? 'बादाम' : isEs ? 'Almendras' : 'Almonds'}</option>
+                      <option value="Egg">{isHi ? 'अंडा' : isEs ? 'Huevo' : 'Egg'}</option>
+                      <option value="Chia">{isHi ? 'चिया बीज' : isEs ? 'Chía' : 'Chia'}</option>
+                      <option value="Turmeric">{isHi ? 'हल्दी' : isEs ? 'Cúrcuma' : 'Turmeric'}</option>
+                      <option value="Ginger">{isHi ? 'अदरक' : isEs ? 'Jengibre' : 'Ginger'}</option>
+                      <option value="Lemon">{isHi ? 'नींबू' : isEs ? 'Limón' : 'Lemon'}</option>
+                      <option value="Agar-Agar">{isHi ? 'अगर-अगर (समुद्री घास)' : isEs ? 'Agar-Agar' : 'Agar-Agar'}</option>
+                      <option value="Brinjal">{isHi ? 'बैंगन' : isEs ? 'Berenjena' : 'Brinjal'}</option>
+                      <option value="Corn">{isHi ? 'मक्का' : isEs ? 'Maíz' : 'Corn'}</option>
                     </select>
                     <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                   </div>
@@ -686,14 +719,14 @@ export default function RecipesClient({
                   className="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer"
                 >
                   <Search className="w-4 h-4" />
-                  <span>{isEs ? 'Buscar Recetas' : 'Search Recipes'}</span>
+                  <span>{isHi ? 'व्यंजन खोजें' : isEs ? 'Buscar Recetas' : 'Search Recipes'}</span>
                 </button>
                 <button
                   onClick={handleResetFilters}
                   className="w-full py-2 text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 text-xs font-bold flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
-                  <span>{isEs ? 'Restablecer Filtros' : 'Reset Filters'}</span>
+                  <span>{isHi ? 'फ़िल्टर रीसेट करें' : isEs ? 'Restablecer Filtros' : 'Reset Filters'}</span>
                 </button>
               </div>
             </div>
@@ -701,14 +734,14 @@ export default function RecipesClient({
             {/* Sidebar 2: Popular Recipes Top 5 List */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Recetas Más Populares' : 'Popular Recipes'}
+                {isHi ? 'सर्वाधिक लोकप्रिय व्यंजन' : isEs ? 'Recetas Más Populares' : 'Popular Recipes'}
               </h3>
 
               <div className="space-y-3">
                 {popularTop5.map((item, idx) => (
                   <Link
                     key={item.id}
-                    href={`/recipes/${item.id}`}
+                    href={localizePath(`/recipes/${item.id}`, locale)}
                     className="flex items-center gap-3 p-1 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors cursor-pointer group"
                   >
                     <div className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-black flex items-center justify-center shrink-0">
@@ -736,7 +769,11 @@ export default function RecipesClient({
               </div>
 
               <div className="pt-2 text-center border-t border-slate-100 dark:border-slate-800 text-[11px] font-semibold text-slate-400">
-                {isEs ? `Explora ${recipesRaw.length} recetas saludables` : `Explore all ${recipesRaw.length} healthy recipes above`}
+                {isHi
+                  ? `ऊपर सभी ${recipesRaw.length} पौष्टिक व्यंजन देखें`
+                  : isEs
+                    ? `Explora ${recipesRaw.length} recetas saludables`
+                    : `Explore all ${recipesRaw.length} healthy recipes above`}
               </div>
             </div>
 
@@ -748,23 +785,25 @@ export default function RecipesClient({
                     <Mail className="w-4 h-4" />
                   </div>
                   <h3 className="text-sm font-extrabold leading-snug">
-                    {isEs ? '¡Recetas Saludables en tu Correo!' : 'Get Healthy Recipes in Your Inbox!'}
+                    {isHi ? 'सीधे इनबॉक्स में पाएँ पौष्टिक व्यंजन!' : isEs ? '¡Recetas Saludables en tu Correo!' : 'Get Healthy Recipes in Your Inbox!'}
                   </h3>
                 </div>
 
                 <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                  {isEs
-                    ? 'Suscríbete para recibir nuevas recetas nutritivas, consejos y guías.'
-                    : 'Subscribe to get the latest healthy recipes, tips and updates.'}
+                  {isHi
+                    ? 'नए स्वास्थ्यवर्धक व्यंजन, सुझाव और अपडेट पाने के लिए सदस्यता लें।'
+                    : isEs
+                      ? 'Suscríbete para recibir nuevas recetas nutritivas, consejos y guías.'
+                      : 'Subscribe to get the latest healthy recipes, tips and updates.'}
                 </p>
 
                 <form onSubmit={handleNewsletterSubmit} className="space-y-2">
                   <input
                     type="email"
-                    aria-label={isEs ? 'Correo electrónico' : 'Email address for updates'}
+                    aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico' : 'Email address for updates'}
                     value={newsletterEmail}
                     onChange={(e) => setNewsletterEmail(e.target.value)}
-                    placeholder={isEs ? 'Ingresa tu correo' : 'Enter your email'}
+                    placeholder={isHi ? 'अपना ईमेल दर्ज करें' : isEs ? 'Ingresa tu correo' : 'Enter your email'}
                     required
                     className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
                   />
@@ -775,16 +814,16 @@ export default function RecipesClient({
                     {newsletterSuccess ? (
                       <>
                         <CheckCircle2 className="w-3.5 h-3.5" />
-                        <span>{isEs ? '¡Suscrito!' : 'Subscribed!'}</span>
+                        <span>{isHi ? 'सदस्यता सक्रिय!' : isEs ? '¡Suscrito!' : 'Subscribed!'}</span>
                       </>
                     ) : (
-                      <span>{isEs ? 'Suscribirse' : 'Subscribe Now'}</span>
+                      <span>{isHi ? 'अभी सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe Now'}</span>
                     )}
                   </button>
                 </form>
 
                 <span className="text-[11px] font-semibold text-slate-400 block text-center">
-                  {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                  {isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता समाप्त करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
                 </span>
               </div>
             )}
@@ -799,12 +838,14 @@ export default function RecipesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Nutritivas y Equilibradas' : 'Nutritious & Balanced'}
+                {isHi ? 'पौष्टिक और संतुलित' : isEs ? 'Nutritivas y Equilibradas' : 'Nutritious & Balanced'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Pensadas con ingredientes reales para aportar energía estable.'
-                  : 'Our recipes are designed by nutrition experts for your well-being.'}
+                {isHi
+                  ? 'दैनिक ऊर्जा और संतुलित पोषण के लिए प्राकृतिक सामग्री से तैयार।'
+                  : isEs
+                    ? 'Pensadas con ingredientes reales para aportar energía estable.'
+                    : 'Our recipes are designed by nutrition experts for your well-being.'}
               </p>
             </div>
           </div>
@@ -815,12 +856,14 @@ export default function RecipesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Rápidas y Sencillas' : 'Quick & Easy'}
+                {isHi ? 'झटपट और आसान' : isEs ? 'Rápidas y Sencillas' : 'Quick & Easy'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Pocos pasos e ingredientes cotidianos para el ritmo diario.'
-                  : 'Simple ingredients and quick steps for busy lifestyles.'}
+                {isHi
+                  ? 'व्यस्त दिनचर्या के लिए कम सामग्री और सरल तैयारी के चरण।'
+                  : isEs
+                    ? 'Pocos pasos e ingredientes cotidianos para el ritmo diario.'
+                    : 'Simple ingredients and quick steps for busy lifestyles.'}
               </p>
             </div>
           </div>
@@ -831,12 +874,14 @@ export default function RecipesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Bienestar Diario' : 'Healthy Living'}
+                {isHi ? 'स्वस्थ जीवनशैली' : isEs ? 'Bienestar Diario' : 'Healthy Living'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Comer mejor cada día transforma cómo te sientes.'
-                  : 'Eat healthy, feel better and live a longer life.'}
+                {isHi
+                  ? 'प्रतिदिन पौष्टिक खाएँ, बेहतर महसूस करें और स्वस्थ जीवन जिएँ।'
+                  : isEs
+                    ? 'Comer mejor cada día transforma cómo te sientes.'
+                    : 'Eat healthy, feel better and live a longer life.'}
               </p>
             </div>
           </div>
@@ -847,12 +892,14 @@ export default function RecipesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Para Toda la Familia' : 'Family Friendly'}
+                {isHi ? 'पूरे परिवार के लिए' : isEs ? 'Para Toda la Familia' : 'Family Friendly'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
-                  ? 'Platos sabrosos ideales para compartir en casa.'
-                  : 'Delicious recipes that your family will love.'}
+                {isHi
+                  ? 'स्वादिष्ट और स्वास्थ्यवर्धक व्यंजन जो घर में सभी को पसंद आएँ।'
+                  : isEs
+                    ? 'Platos sabrosos ideales para compartir en casa.'
+                    : 'Delicious recipes that your family will love.'}
               </p>
             </div>
           </div>

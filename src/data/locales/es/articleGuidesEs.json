@@ -1,0 +1,777 @@
+{
+  "how-to-eat-fruits": {
+    "id": "how-to-eat-fruits",
+    "category": "Nutrición de Frutas",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-amber-700 dark:text-amber-400",
+    "title": "Cómo Comer Frutas para Aprovechar Mejor sus Nutrientes: Horarios y Combinaciones",
+    "subtitle": "Guía práctica sobre el mejor horario para comer fruta entera, el papel de la fibra soluble y cómo combinarla con grasas sanas sin picos rápidos de glucosa.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/eat-fruits.webp",
+    "intro": "Las frutas enteras aportan vitaminas hidrosolubles, potasio, pectina prebiótica y polifenoles antioxidantes en una matriz de agua natural. Comerlas enteras, en el momento oportuno y combinadas de manera inteligente ayuda a proteger la digestión, estabilizar la glucosa y aprovechar al máximo cada nutriente.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Los Mejores Momentos del Día para Comer Fruta",
+        "subtitle": "Por qué entre comidas o en el desayuno favorece una digestión ligera",
+        "content": "La fruta fresca está compuesta mayoritariamente por agua estructurada, fibra y azúcares simples naturales que atraviesan el estómago con rapidez. Consumirla en el desayuno o como colación entre comidas principales permite absorber vitaminas y polifenoles sin causar sensación de pesadez.",
+        "image": "/images/articles/eat-fruits.webp",
+        "bestPractice": "Disfruta 1 a 2 porciones de fruta fresca en el desayuno o a media mañana/tarde, priorizando fruta de temporada.",
+        "bullets": [
+          "Desayuno hidratante: repone electrolitos como potasio tras el ayuno nocturno.",
+          "Antes del ejercicio: brinda combustible natural ligero 30 a 45 minutos antes de entrenar.",
+          "Porciones nocturnas moderadas: evita cargas grandes de fruta muy dulce justo antes de dormir."
+        ],
+        "highlightBox": {
+          "title": "Regla Práctica",
+          "text": "Consume frutas enteras como colación equilibrada o con desayunos completos en lugar de convertirlas en postres azucarados."
+        }
+      },
+      {
+        "number": 2,
+        "title": "Fruta Entera Frente a Jugos Colados",
+        "subtitle": "Cómo la fibra intacta protege tu respuesta glucémica",
+        "content": "Exprimir o colar la fruta descarta su fibra soluble e insoluble, acelerando la entrada de fructosa y glucosa a la sangre. En cambio, masticar la manzana con piel, la naranja en gajos o la papaya fresca frena la absorción y alimenta la microbiota intestinal.",
+        "bullets": [
+          "Mantiene la pectina prebiótica y polifenoles concentrados en la cáscara limpia.",
+          "Aporta mayor saciedad con muchas menos calorías que un vaso de jugo.",
+          "Cuida el metabolismo hepático al liberar los azúcares naturales gradualmente."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Combinaciones Inteligentes con Proteína y Grasas Sanas",
+        "subtitle": "Estabiliza tu energía por horas",
+        "content": "Acompañar gajos de manzana o frutos rojos con un puñado de almendras, nueces, semillas de chía o yogur griego natural suaviza la curva de glucosa y prolonga la saciedad hasta la siguiente comida.",
+        "bestPractice": "Combina fruta rica en vitamina C con hojas verdes o legumbres para multiplicar la absorción del hierro vegetal."
+      }
+    ],
+    "keyTakeaways": [
+      "Elige siempre fruta entera fresca en lugar de jugos colados o frutas en almíbar.",
+      "Combina la fruta con frutos secos, semillas o yogur natural para sostener la energía.",
+      "Lava bien la cáscara comestible de manzanas, peras y frutos rojos para conservar polifenoles."
+    ],
+    "faqs": [
+      {
+        "question": "¿Las personas que cuidan su glucosa pueden comer fruta?",
+        "answer": "Sí, en porciones enteras moderadas (como frutos rojos, manzana, kiwi o pera) y preferiblemente combinadas con fibra, proteína o frutos secos."
+      },
+      {
+        "question": "¿Cuántas porciones de fruta convienen al día?",
+        "answer": "Para la mayoría de adultos saludables, 2 a 3 porciones variadas de fruta entera fresca al día cubren micronutrientes clave sin exceso."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Manzana", "url": "/es/healthy-foods/fruits/apple/", "image": "/fruits/images/apple.webp", "tag": "Fibra Pectina y Quercetina" },
+      { "name": "Naranja", "url": "/es/healthy-foods/fruits/orange/", "image": "/fruits/images/orange.webp", "tag": "Vitamina C y Flavonoides" },
+      { "name": "Plátano", "url": "/es/healthy-foods/fruits/banana/", "image": "/fruits/images/banana.webp", "tag": "Potasio y Energía" }
+    ]
+  },
+  "10-superfoods": {
+    "id": "10-superfoods",
+    "category": "Nutrición e Inmunidad",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-emerald-700 dark:text-emerald-400",
+    "title": "10 Superalimentos para Fortalecer tus Defensas de Forma Natural",
+    "subtitle": "Alimentos integrales ricos en vitamina C, zinc, selenio, ácidos grasos omega-3 y fitoquímicos protectores para reforzar tu sistema inmunitario cada día.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/immunity-superfoods.webp",
+    "intro": "Un sistema inmunitario fuerte no depende de una sola píldora mágica, sino de la sinergia cotidiana entre vitaminas antioxidantes, minerales esenciales, prebióticos intestinales y compuestos antiinflamatorios presentes en alimentos reales.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Vitamina C y Polifenoles de Frutas y Verduras",
+        "subtitle": "Cítricos, kiwi, brócoli y frutos rojos en tu plato diario",
+        "content": "La vitamina C apoya directamente la función de los glóbulos blancos y protege las barreras epiteliales. Incorporar naranja, limón, kiwi, pimiento rojo y arándanos aporta defensas antioxidantes continuas.",
+        "image": "/images/articles/immunity-superfoods.webp",
+        "bullets": [
+          "Frutos cítricos (naranja, limón) y kiwi frescos en desayunos y colaciones.",
+          "Brócoli y pimiento rojo ligeramente cocidos o crudos para conservar vitaminas."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Especias Funcionales y Microbiota Intestinal",
+        "subtitle": "Cúrcuma, ajo, jengibre y alimentos fermentados",
+        "content": "Cerca del 70 % de las células inmunitarias interactúan con el intestino. Sumar yogur griego natural con probióticos vivos junto a ajo fresco, jengibre y cúrcuma con pimienta negra modula la respuesta inflamatoria.",
+        "bestPractice": "Tritura el ajo y déjalo reposar 5–10 minutos antes de cocinar para activar su alicina protectora."
+      },
+      {
+        "number": 3,
+        "title": "Grasas Saludables y Minerales Inmunomoduladores",
+        "subtitle": "Almendras, semillas de calabaza, salmón y té verde",
+        "content": "La vitamina E de las almendras, el zinc de las semillas de calabaza, el omega-3 EPA/DHA del salmón y las catequinas del té verde completan el escudo nutricional diario."
+      }
+    ],
+    "keyTakeaways": [
+      "Combina colores variados de verduras y frutas para cubrir vitaminas C, A y E.",
+      "Cuida tu microbiota intestinal con yogur probiótico y fibra prebiótica.",
+      "Usa especias reales como cúrcuma, jengibre y ajo en tu cocina cotidiana."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto tiempo tarda la alimentación en fortalecer las defensas?",
+        "answer": "La constancia semanal marca la diferencia: en pocas semanas de dieta rica en fibra, proteína limpia y micronutrientes mejora la energía y respuesta inmune."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Cúrcuma", "url": "/es/healthy-foods/spices/turmeric/", "image": "/spices/images/turmeric.webp", "tag": "Curcumina Antiinflamatoria" },
+      { "name": "Ajo", "url": "/es/healthy-foods/spices/garlic/", "image": "/spices/images/garlic.webp", "tag": "Alicina Natural" },
+      { "name": "Arándanos", "url": "/es/healthy-foods/fruits/blueberry/", "image": "/fruits/images/blueberry.webp", "tag": "Antocianinas" }
+    ]
+  },
+  "clean-eating-schedule": {
+    "id": "clean-eating-schedule",
+    "category": "Estilo de Vida",
+    "categorySlug": "lifestyle",
+    "categoryColor": "text-sky-700 dark:text-sky-400",
+    "title": "Cómo Comer Sano con una Agenda Apretada",
+    "subtitle": "Estrategias realistas de preparación semanal, despensa inteligente y comidas de 10 minutos para evitar ultraprocesados en días ocupados.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/clean-eating-schedule.webp",
+    "intro": "Tener poco tiempo no significa depender de comida rápida ultraprocesada. Con una base semanal sencilla de granos cocidos, legumbres listas y verduras frescas lavadas, preparar platos nutritivos toma menos de 10 minutos.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Prepara Bases Sencillas Dos Veces por Semana",
+        "subtitle": "Invierte 45 minutos para ahorrar horas entre semana",
+        "content": "Cocer una tanda de quinoa o arroz integral, dejar garbanzos listos y lavar hojas verdes para guardarlas secas en recipiente hermético te permite armar boles equilibrados en minutos.",
+        "image": "/images/articles/clean-eating-schedule.webp",
+        "bullets": [
+          "Deja huevos duros cocidos o yogur griego natural listos en el refrigerador.",
+          "Mantén frascos con almendras, nueces y semillas de chía o calabaza para colaciones rápidas."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "La Regla del Plato Equilibrado en 10 Minutos",
+        "subtitle": "Mitad verduras, un cuarto proteína y un cuarto grano integral",
+        "content": "No necesitas recetas complejas entre semana: combina espinaca fresca o brócoli al vapor con salmón o garbanzos y una porción de avena, quinoa o camote.",
+        "bestPractice": "Lleva siempre fruta entera y un pequeño puñado de frutos secos en tu mochila para evitar antojos de oficina."
+      }
+    ],
+    "keyTakeaways": [
+      "Prepara bases versátiles (quinoa, garbanzos, verduras lavadas) en tandas cortas.",
+      "Ten colaciones reales a mano: almendras, nueces, manzanas y yogur natural.",
+      "La constancia práctica vence a las dietas perfectas imposibles de sostener."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto duran las verduras lavadas y granos cocidos en refrigeración?",
+        "answer": "Los granos cocidos y legumbres en envase hermético se conservan bien 3 a 4 días a 4 °C; las hojas secas envueltas en papel duran 4 a 5 días."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Avena", "url": "/es/healthy-foods/grains-cereals/oats/", "image": "/groceries/images/oats.webp", "tag": "Desayuno en 5 Minutos" },
+      { "name": "Almendras", "url": "/es/healthy-foods/nuts-seeds/almonds/", "image": "/nuts-seeds/images/almonds.webp", "tag": "Snack Portátil" },
+      { "name": "Huevo de Gallina", "url": "/es/healthy-foods/eggs/chicken-egg/", "image": "/eggs/images/chicken-egg.webp", "tag": "Proteína Rápida" }
+    ]
+  },
+  "healthy-heart-foods": {
+    "id": "healthy-heart-foods",
+    "category": "Salud Cardíaca",
+    "categorySlug": "heart-health",
+    "categoryColor": "text-rose-700 dark:text-rose-400",
+    "title": "Alimentos Clave para Cuidar la Salud del Corazón",
+    "subtitle": "Cómo la fibra betaglucano, los ácidos grasos omega-3, el aceite de oliva virgen extra y el potasio protegen arterias y presión arterial.",
+    "readTime": "7 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/heart-healthy-foods.webp",
+    "intro": "Cuidar el corazón comienza en cada plato: sustituir grasas trans y harinas refinadas por pescados azules, frutos secos, legumbres, verduras ricas en nitratos y aceite de oliva virgen extra favorece la elasticidad arterial y niveles lipídicos saludables.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Grasas Cardioprotectoras: Omega-3 y Aceite de Oliva",
+        "subtitle": "EPA, DHA y ácido oleico ricos en polifenoles",
+        "content": "El aceite de oliva virgen extra aporta polifenoles antioxidantes y grasa monoinsaturada protectora, mientras que el salmón y las nueces brindan ácidos grasos omega-3 antiinflamatorios.",
+        "image": "/images/articles/heart-healthy-foods.webp",
+        "bullets": [
+          "Usa aceite de oliva virgen extra en crudo sobre ensaladas y verduras.",
+          "Incluye pescado azul 2 veces por semana o semillas de chía y linaza molidas a diario."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Fibra Soluble y Potasio para la Presión Arterial",
+        "subtitle": "Avena, garbanzos, espinaca, aguacate y remolacha",
+        "content": "Los betaglucanos de la avena y la fibra de los garbanzos ayudan a captar colesterol biliar en el intestino, mientras que el potasio de la espinaca y el aguacate equilibra el exceso de sodio.",
+        "bestPractice": "Reduce la sal refinada sazonando con ajo, limón, cúrcuma y pimienta negra."
+      }
+    ],
+    "keyTakeaways": [
+      "Prioriza aceite de oliva virgen extra, aguacate, nueces y pescado azul.",
+      "Consume avena, legumbres y semillas ricas en fibra soluble todos los días.",
+      "Equilibra el sodio con potasio proveniente de verduras, frutas y hojas verdes."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es la mejor grasa diaria para el corazón?",
+        "answer": "El aceite de oliva virgen extra prensado en frío acompañado de frutos secos al natural y pescado azul rico en omega-3."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Aceite de Oliva", "url": "/es/healthy-foods/cooking-oils/olive-oil/", "image": "/cooking-oils/images/olive-oil.webp", "tag": "Ácido Oleico" },
+      { "name": "Salmón", "url": "/es/healthy-foods/fishes/salmon/", "image": "/fishes/images/salmon.webp", "tag": "Omega-3 EPA/DHA" },
+      { "name": "Nueces", "url": "/es/healthy-foods/nuts-seeds/walnuts/", "image": "/nuts-seeds/images/walnuts.webp", "tag": "Omega-3 Vegetal" }
+    ]
+  },
+  "high-fiber-weight-loss": {
+    "id": "high-fiber-weight-loss",
+    "category": "Control de Peso",
+    "categorySlug": "weight-management",
+    "categoryColor": "text-amber-700 dark:text-amber-400",
+    "title": "Alimentos Ricos en Fibra que Favorecen la Saciedad",
+    "subtitle": "Cómo la fibra soluble e insoluble regula el apetito de forma natural, alimenta la microbiota y estabiliza tu energía diaria.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/high-fiber-foods.webp",
+    "intro": "Pasar hambre rara vez funciona a largo plazo. Aumentar la ingesta de alimentos naturalmente ricos en fibra —legumbres, semillas, verduras crucíferas, avena y fruta entera— activa señales reales de saciedad con menor densidad calórica.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Por Qué la Fibra Sacia Sin Contar Calorías Obsesivamente",
+        "subtitle": "Volumen gástrico, digestión pausada y microbiota activa",
+        "content": "La fibra soluble forma un gel suave que ralentiza el vaciado estomacal y frena la absorción rápida de carbohidratos, evitando picos y caídas bruscas de glucosa que despiertan antojos.",
+        "image": "/images/articles/high-fiber-foods.webp",
+        "bullets": [
+          "Semillas de chía y linaza: altísima concentración de fibra soluble.",
+          "Garbanzos, brócoli, avena y manzana entera con piel."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Cómo Aumentar la Fibra Sin Molestias Digestivas",
+        "subtitle": "Progresión gradual acompañada de buena hidratación",
+        "content": "Incrementa la fibra poco a poco durante 2 semanas mientras mantienes una ingesta adecuada de agua limpia para permitir que el intestino y la microbiota se adapten con suavidad.",
+        "bestPractice": "Incluye al menos una fuente de fibra visible en cada comida principal."
+      }
+    ],
+    "keyTakeaways": [
+      "Combina fibra soluble (avena, chía, manzana) e insoluble (brócoli, arroz integral).",
+      "Bebe suficiente agua al aumentar tu consumo diario de semillas y legumbres.",
+      "Prioriza alimentos masticables y enteros antes que batidos colados o snacks refinados."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánta fibra diaria se recomienda para adultos?",
+        "answer": "Generalmente entre 25 y 38 gramos diarios procedentes de verduras, frutas, legumbres, semillas y cereales integrales."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Semillas de Chía", "url": "/es/healthy-foods/seeds/chia-seeds/", "image": "/seeds/images/chia-seeds.webp", "tag": "Fibra Soluble" },
+      { "name": "Garbanzos", "url": "/es/healthy-foods/pulses/chickpeas/", "image": "/pulses/images/chickpeas.webp", "tag": "Fibra y Proteína" },
+      { "name": "Brócoli", "url": "/es/healthy-foods/vegetables/broccoli/", "image": "/vegetables/images/broccoli.webp", "tag": "Bajo en Calorías" }
+    ]
+  },
+  "herbal-teas-immunity": {
+    "id": "herbal-teas-immunity",
+    "category": "Inmunidad y Digestión",
+    "categorySlug": "immunity",
+    "categoryColor": "text-teal-700 dark:text-teal-400",
+    "title": "Infusiones Herbales para Mejorar Defensas y Digestión",
+    "subtitle": "Té verde, jengibre fresco, cúrcuma con pimienta y canela sin azúcares añadidos para reconfortar el estómago y sumar antioxidantes.",
+    "readTime": "4 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/herbal-teas.webp",
+    "intro": "Reemplazar refrescos azucarados por infusiones herbales y té verde tibio hidrata el cuerpo sin calorías vacías y aporta polifenoles naturales que calman la digestión y respaldan la inmunidad.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Infusiones Esenciales para el Día y la Noche",
+        "subtitle": "Elige la planta adecuada según la hora",
+        "content": "Por la mañana y hasta media tarde, el té verde aporta catequinas antioxidantes y L-teanina para el enfoque. Al final del día, una infusión tibia de jengibre fresco con limón o canela relaja el estómago sin cafeína.",
+        "image": "/images/articles/herbal-teas.webp",
+        "bullets": [
+          "Té verde (sin azúcar): rico en EGCG antioxidante y suave estímulo mental.",
+          "Infusión de jengibre, cúrcuma y pimienta negra: alivio digestivo cálido."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Prepara infusiones con agua caliente sin hervir en exceso el té verde para evitar amargor.",
+      "Disfrútalas sin azúcar refinado usando limón, menta o una pizca de canela.",
+      "Reserva las infusiones sin cafeína para la tarde-noche y proteger el sueño."
+    ],
+    "faqs": [
+      {
+        "question": "¿Conviene agregar leche o azúcar al té verde?",
+        "answer": "Es mejor tomarlo solo o con unas gotas de limón fresco para preservar la biodisponibilidad de sus catequinas."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Té Verde", "url": "/es/healthy-foods/beverages/green-tea/", "image": "/beverages/images/green-tea.webp", "tag": "Catequinas EGCG" },
+      { "name": "Jengibre", "url": "/es/healthy-foods/spices/ginger/", "image": "/spices/images/ginger.webp", "tag": "Digestión Cálida" },
+      { "name": "Canela", "url": "/es/healthy-foods/spices/cinnamon/", "image": "/spices/images/cinnamon.webp", "tag": "Aroma Sin Azúcar" }
+    ]
+  },
+  "diabetes-management-foods": {
+    "id": "diabetes-management-foods",
+    "category": "Control Glucémico",
+    "categorySlug": "diabetes",
+    "categoryColor": "text-purple-700 dark:text-purple-400",
+    "title": "Mejores Alimentos para Controlar el Azúcar en Sangre",
+    "subtitle": "Opciones de bajo índice glucémico, orden inteligente de comidas y combinaciones ricas en fibra y proteína para mantener la glucosa estable.",
+    "readTime": "8 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/diabetes-management-foods.webp",
+    "intro": "Estabilizar el azúcar en sangre no implica eliminar todos los carbohidratos, sino priorizar fuentes integrales ricas en fibra y combinarlas en el orden correcto con hojas verdes, proteína magra y grasas saludables.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Orden de los Alimentos y Respuesta Postprandial",
+        "subtitle": "Fibra primero, proteína después, almidones al final",
+        "content": "Iniciar las comidas con una ensalada de hojas verdes, pepino o brócoli crea una malla de fibra natural en el intestino que atenúa el pico glucémico posterior.",
+        "image": "/images/articles/diabetes-management-foods.webp",
+        "bullets": [
+          "Prioriza garbanzos, quinoa, mijos antiguos, semillas de chía, linaza y yogur griego natural.",
+          "Combina carbohidratos integrales con almendras, nueces o aceite de oliva."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Come primero verduras ricas en fibra antes de cereales o frutas.",
+      "Sustituye harinas blancas por avena, quinoa, mijo africano o garbanzos.",
+      "Una caminata suave de 10–15 minutos después de comer ayuda a utilizar la glucosa."
+    ],
+    "faqs": [
+      {
+        "question": "¿Los frutos secos ayudan a controlar la glucosa?",
+        "answer": "Sí, almendras, nueces y pistachos aportan magnesio, proteína y grasas saludables que suavizan la respuesta glucémica de la comida."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Garbanzos", "url": "/es/healthy-foods/pulses/chickpeas/", "image": "/pulses/images/chickpeas.webp", "tag": "Bajo Índice Glucémico" },
+      { "name": "Semillas de Linaza", "url": "/es/healthy-foods/seeds/flax-seeds/", "image": "/seeds/images/flax-seeds.webp", "tag": "Fibra y Lignanos" },
+      { "name": "Mijo Africano (Eleusine)", "url": "/es/healthy-foods/millets/finger-millet/", "image": "/millets/images/finger-millet.webp", "tag": "Calcio y Fibra" }
+    ]
+  },
+  "sleep-health-weight": {
+    "id": "sleep-health-weight",
+    "category": "Estilo de Vida",
+    "categorySlug": "lifestyle",
+    "categoryColor": "text-sky-700 dark:text-sky-400",
+    "title": "Cómo Influye el Buen Descanso en tu Peso y Energía",
+    "subtitle": "La conexión entre el sueño profundo, las hormonas del hambre (grelina y leptina), la sensibilidad a la insulina y tus elecciones alimentarias.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/sleep-nutrition.webp",
+    "intro": "Dormir menos de 6 horas de forma habitual eleva la grelina (hormona del apetito), reduce la leptina (señal de saciedad) y aumenta la preferencia por azúcares rápidos al día siguiente. Cuidar el descanso nocturno potencia cualquier plan de nutrición saludable.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Nutrientes y Cenas Ligeras para Dormir Mejor",
+        "subtitle": "Magnesio, triptófano y horarios de cena temprana",
+        "content": "Cenar ligero al menos 2 a 3 horas antes de acostarse, evitar cafeína después de media tarde e incluir alimentos ricos en magnesio como semillas de calabaza, almendras y espinaca favorece un descanso reparador.",
+        "image": "/images/articles/sleep-nutrition.webp",
+        "bullets": [
+          "Cena ligera con verduras cocidas y proteína fácil de digerir.",
+          "Semillas de calabaza, nueces y plátano aportan triptófano y magnesio relajante."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Apunta a 7–8 horas de sueño constante para equilibrar apetito y metabolismo.",
+      "Evita comidas pesadas, frituras y cafeína en las últimas horas del día.",
+      "Mantén horarios regulares de comida y exposición a luz natural matinal."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué tengo más antojos dulces cuando duermo poco?",
+        "answer": "La falta de sueño altera el equilibrio entre grelina, leptina y cortisol, impulsando al cerebro a buscar energía rápida."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Semillas de Calabaza", "url": "/es/healthy-foods/seeds/pumpkin-seeds/", "image": "/seeds/images/pumpkin-seeds.webp", "tag": "Magnesio y Triptófano" },
+      { "name": "Almendras", "url": "/es/healthy-foods/nuts-seeds/almonds/", "image": "/nuts-seeds/images/almonds.webp", "tag": "Magnesio Relajante" },
+      { "name": "Plátano", "url": "/es/healthy-foods/fruits/banana/", "image": "/fruits/images/banana.webp", "tag": "Potasio y Vitamina B6" }
+    ]
+  },
+  "calcium-rich-foods": {
+    "id": "calcium-rich-foods",
+    "category": "Nutrición",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-emerald-700 dark:text-emerald-400",
+    "title": "Alimentos Ricos en Calcio para Huesos y Dientes Fuertes",
+    "subtitle": "Fuentes lácteas y vegetales (yogur griego, sésamo, kale, almendras y mijo africano) junto a vitamina K y movimiento para cuidar la densidad ósea.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/calcium-rich-foods.webp",
+    "intro": "El calcio no trabaja solo en el hueso: necesita vitamina D, vitamina K, magnesio y estímulo físico regular para fijarse adecuadamente. Combinar fuentes vegetales y lácteas de alta calidad fortalece huesos y dientes en cualquier etapa.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Mejores Fuentes Naturales de Calcio Biodisponible",
+        "subtitle": "Opciones vegetales y fermentadas de fácil aprovechamiento",
+        "content": "Además del yogur griego natural, alimentos como las semillas de sésamo, las hojas de kale, el brócoli, las almendras y el mijo africano (eleusine) aportan calcio valioso con baja presencia de oxalatos.",
+        "image": "/images/articles/calcium-rich-foods.webp",
+        "bullets": [
+          "Yogur griego natural y semillas de sésamo tostadas o en tahini.",
+          "Col rizada (kale), brócoli y mijo africano ricos en calcio y vitamina K."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Diversifica tus fuentes entre yogur natural, sésamo, kale, brócoli y almendras.",
+      "Suma vitamina D (sol seguro matinal) y vitamina K de hojas verdes.",
+      "Realiza ejercicios de fuerza suave o caminatas diarias para estimular el hueso."
+    ],
+    "faqs": [
+      {
+        "question": "¿El kale es mejor fuente de calcio absorbible que otras hojas?",
+        "answer": "Sí, la col rizada (kale) y el brócoli tienen muy bajo contenido de oxalatos, lo que permite absorber su calcio vegetal con gran eficiencia."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Yogur Griego Natural", "url": "/es/healthy-foods/dairy/plain-greek-yogurt/", "image": "/dairy/images/plain-greek-yogurt.webp", "tag": "Calcio y Probióticos" },
+      { "name": "Semillas de Sésamo (Ajonjolí)", "url": "/es/healthy-foods/seeds/sesame-seeds/", "image": "/seeds/images/sesame-seeds.webp", "tag": "Calcio Mineral" },
+      { "name": "Col Rizada (Kale)", "url": "/es/healthy-foods/greens/kale/", "image": "/greens/images/kale.webp", "tag": "Vitamina K y Calcio" }
+    ]
+  },
+  "antioxidant-foods-aging": {
+    "id": "antioxidant-foods-aging",
+    "category": "Superalimentos",
+    "categorySlug": "superfoods",
+    "categoryColor": "text-indigo-700 dark:text-indigo-400",
+    "title": "Alimentos Antioxidantes que Protegen tus Células",
+    "subtitle": "Antocianinas, betalaínas, licopeno, vitamina E y polifenoles naturales para combatir el estrés oxidativo y cuidar piel, vista y vitalidad.",
+    "readTime": "7 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/antioxidant-foods.webp",
+    "intro": "Los antioxidantes naturales actúan en equipo: las vitaminas C y E, los carotenoides del tomate y la zanahoria, las antocianinas de arándanos y granada y las catequinas del té verde protegen membranas celulares y colágeno cada día.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "El Arcoíris Antioxidante en tu Mesa Diaria",
+        "subtitle": "Cada color vegetal protege distintas estructuras celulares",
+        "content": "Morados y rojos (arándanos, granada, fresa, remolacha) aportan antocianinas y betalaínas; naranjas y rojos (zanahoria, tomate, papaya) entregan betacaroteno y licopeno; verdes intensos aportan luteína ocular.",
+        "image": "/images/articles/antioxidant-foods.webp",
+        "bullets": [
+          "Frutos rojos, granada y té verde para protección vascular y dérmica.",
+          "Tomate cocinado con aceite de oliva para absorber mejor el licopeno."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Incluye al menos 3 colores distintos de vegetales y frutas cada día.",
+      "Acompaña tomates, zanahorias y espinacas con aceite de oliva o aguacate para absorber carotenoides.",
+      "Prioriza alimentos enteros sobre suplementos antioxidantes aislados."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué conviene comer varios antioxidantes distintos?",
+        "answer": "Algunos son solubles en agua (vitamina C, antocianinas) y otros en grasa (vitamina E, licopeno), por lo que juntos protegen toda la célula."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Granada", "url": "/es/healthy-foods/fruits/pomegranate/", "image": "/fruits/images/pomegranate.webp", "tag": "Punicalaginas" },
+      { "name": "Tomate", "url": "/es/healthy-foods/vegetables/tomato/", "image": "/vegetables/images/tomato.webp", "tag": "Licopeno" },
+      { "name": "Remolacha", "url": "/es/healthy-foods/vegetables/beetroot/", "image": "/vegetables/images/beetroot.webp", "tag": "Betalaínas" }
+    ]
+  },
+  "12-nuts-seeds": {
+    "id": "12-nuts-seeds",
+    "category": "Frutos Secos y Semillas",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-amber-700 dark:text-amber-400",
+    "title": "Frutos Secos y Semillas Esenciales para Comer Cada Día",
+    "subtitle": "Cómo un puñado diario de almendras, nueces, pistachos, chía, linaza y semillas de calabaza suma grasas sanas, minerales y fibra.",
+    "readTime": "7 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/nuts-and-seeds.webp",
+    "intro": "Un puñado pequeño (25 a 30 g) de frutos secos y semillas al natural concentra vitamina E, magnesio, zinc, fibra prebiótica y grasas mono y poliinsaturadas cardioprotectoras.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Cómo Rotar Frutos Secos y Semillas Durante la Semana",
+        "subtitle": "Cada variedad aporta un perfil mineral único",
+        "content": "Alternar almendras (vitamina E), nueces (omega-3 vegetal), pistachos (proteína y luteína), chía (fibra soluble), calabaza (zinc y magnesio) y sésamo (calcio) cubre nutrientes clave en pocas cucharadas.",
+        "image": "/images/articles/nuts-and-seeds.webp",
+        "bullets": [
+          "Prefiere versiones crudas o tostadas en seco sin sal ni aceites refinados.",
+          "Remoja almendras y nueces toda la noche para mejorar su digestibilidad."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Un puñado pequeño diario (25–30 g) es la dosis equilibrada ideal.",
+      "Muele las semillas de linaza y hidrata la chía antes de consumirlas.",
+      "Guárdalos en frascos herméticos en lugar fresco para proteger sus lípidos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Los frutos secos engordan si se comen todos los días?",
+        "answer": "En porciones moderadas (25–30 g diarios), su gran poder saciante ayuda a controlar el apetito total sin favorecer aumento de peso."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Pistachos", "url": "/es/healthy-foods/nuts-seeds/pistachios/", "image": "/nuts-seeds/images/pistachios.webp", "tag": "Proteína y Luteína" },
+      { "name": "Semillas de Girasol", "url": "/es/healthy-foods/seeds/sunflower-seeds/", "image": "/seeds/images/sunflower-seeds.webp", "tag": "Vitamina E" },
+      { "name": "Anacardos", "url": "/es/healthy-foods/nuts-seeds/cashews/", "image": "/nuts-seeds/images/cashews.webp", "tag": "Magnesio y Cobre" }
+    ]
+  },
+  "morning-drinks": {
+    "id": "morning-drinks",
+    "category": "Hidratación y Hábitos",
+    "categorySlug": "lifestyle",
+    "categoryColor": "text-sky-700 dark:text-sky-400",
+    "title": "Mejores Bebidas Matinales para Empezar Bien el Día",
+    "subtitle": "Agua tibia con limón, té verde, infusión de jengibre y batidos verdes sin azúcares añadidos para hidratar y activar el metabolismo.",
+    "readTime": "4 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/morning-drinks.webp",
+    "intro": "Después de 7 a 8 horas de descanso nocturno, el cuerpo necesita rehidratación antes que cafeína o azúcares. Elegir una bebida matinal limpia despierta la digestión y aporta antioxidantes reales desde primera hora.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Hidratación Limpia Antes del Desayuno",
+        "subtitle": "Opciones sencillas sin azúcares ni jarabes",
+        "content": "Un vaso de agua natural o agua tibia con unas gotas de limón fresco repone hidratación suavemente. Más tarde, el té verde o una infusión de jengibre suman polifenoles sin picos glucémicos.",
+        "image": "/images/articles/morning-drinks.webp",
+        "bullets": [
+          "Agua tibia con limón: hidratación fresca y suave estímulo digestivo.",
+          "Té verde tras el desayuno: antioxidantes EGCG y energía sostenida."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Hidrátate primero con agua natural antes de tomar café o té.",
+      "Evita jugos industriales o cafés azucarados en ayunas.",
+      "Enjuaga la boca con agua limpia después de bebidas con limón para proteger el esmalte."
+    ],
+    "faqs": [
+      {
+        "question": "¿El agua tibia con limón quema grasa directamente?",
+        "answer": "No quema grasa por sí sola, pero sustituye bebidas calóricas, hidrata bien y facilita hábitos matinales más saludables."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Limón", "url": "/es/healthy-foods/fruits/lemon/", "image": "/fruits/images/lemon.webp", "tag": "Vitamina C" },
+      { "name": "Té Verde", "url": "/es/healthy-foods/beverages/green-tea/", "image": "/beverages/images/green-tea.webp", "tag": "Antioxidantes" },
+      { "name": "Jengibre", "url": "/es/healthy-foods/spices/ginger/", "image": "/spices/images/ginger.webp", "tag": "Activación Digestiva" }
+    ]
+  },
+  "omega-3-benefits": {
+    "id": "omega-3-benefits",
+    "category": "Salud Cardíaca y Cerebral",
+    "categorySlug": "heart-health",
+    "categoryColor": "text-rose-700 dark:text-rose-400",
+    "title": "Alimentos Ricos en Omega-3 y sus Beneficios para Cerebro y Corazón",
+    "subtitle": "Diferencias entre EPA/DHA marino (salmón) y ALA vegetal (nueces, chía, linaza) y cómo cubrir tus necesidades semanales.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/heart-healthy-foods.webp",
+    "intro": "Los ácidos grasos omega-3 son lípidos esenciales que el cuerpo no fabrica en cantidad suficiente y que resultan vitales para las membranas neuronales, la retina ocular, el equilibrio inflamatorio y la salud cardiovascular.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Fuentes Marinas y Vegetales en Equilibrio",
+        "subtitle": "Cómo combinar EPA/DHA y ALA cada semana",
+        "content": "El salmón silvestre o de buena crianza aporta EPA y DHA directamente biodisponibles, mientras que las semillas de chía, la linaza recién molida y las nueces brindan ácido alfa-linolénico (ALA) vegetal diario.",
+        "image": "/images/articles/heart-healthy-foods.webp",
+        "bullets": [
+          "2 raciones semanales de pescado azul rico en EPA y DHA.",
+          "1 cucharada diaria de chía hidratada o linaza molida más un puñado de nueces."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Los omega-3 cuidan corazón, función cognitiva, vista y respuesta antiinflamatoria.",
+      "Muele siempre la linaza para aprovechar su ALA vegetal.",
+      "Reduce aceites refinados ultraprocesados para mejorar la proporción omega-6/omega-3."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo obtener omega-3 en una alimentación vegetariana?",
+        "answer": "Incluyendo a diario nueces, semillas de chía hidratadas y linaza molida para aportar ALA vegetal."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Salmón", "url": "/es/healthy-foods/fishes/salmon/", "image": "/fishes/images/salmon.webp", "tag": "EPA y DHA" },
+      { "name": "Nueces", "url": "/es/healthy-foods/nuts-seeds/walnuts/", "image": "/nuts-seeds/images/walnuts.webp", "tag": "ALA Vegetal" },
+      { "name": "Semillas de Linaza", "url": "/es/healthy-foods/seeds/flax-seeds/", "image": "/seeds/images/flax-seeds.webp", "tag": "Omega-3 y Fibra" }
+    ]
+  },
+  "vegetable-cooking-guide": {
+    "id": "vegetable-cooking-guide",
+    "category": "Nutrición y Cocción de Verduras",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-emerald-700 dark:text-emerald-400",
+    "title": "La Ciencia de Cocinar Verduras: Cómo Conservar Vitaminas Sensibles al Calor",
+    "subtitle": "Al vapor, blanqueado, salteado y asado: descubre cómo cada técnica culinaria influye en vitaminas, minerales y la biodisponibilidad del sulforafano.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/cooking-vegetables.webp",
+    "intro": "Las verduras son nuestra fuente principal de minerales alcalinizantes, fibra prebiótica, carotenoides y glucosinolatos. Sin embargo, el método de cocción que elijas puede duplicar la biodisponibilidad de ciertos antioxidantes (como el licopeno del tomate) o destruir hasta un 80 % de las vitaminas hidrosolubles más delicadas (como el folato y la vitamina C de las hojas verdes). Esta guía explica cómo prepararlas para conservar su máximo valor nutricional.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Cocción al Vapor: El Estándar de Oro para Vitaminas Hidrosolubles",
+        "subtitle": "Evitar el exceso de agua hirviendo impide la pérdida de minerales",
+        "content": "Hervir las verduras sumergidas en abundante agua arrastra entre un 60 % y un 80 % de vitamina C, vitaminas del complejo B y potasio hacia el caldo que suele desecharse. Cocinarlas al vapor suave, suspendidas por encima del agua, conserva la integridad celular, la clorofila verde vibrante y los micronutrientes solubles en agua.",
+        "bestPractice": "Cocina al vapor las crucíferas (brócoli, coliflor) durante solo 3 a 4 minutos hasta que queden tiernas pero crujientes, manteniendo su color vivo.",
+        "bullets": [
+          "Protege la mirosinasa: el vapor breve conserva la enzima necesaria para transformar la glucorafanina en sulforafano activo.",
+          "Cero lavado de minerales: el potasio y los fitonutrientes permanecen dentro de las paredes vegetales en lugar de diluirse en el agua."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Sinergia Liposoluble: Cuándo Cocinar Aumenta el Valor Nutricional",
+        "subtitle": "Por qué tomates, zanahorias y espinacas rinden más antioxidantes con aceite de oliva",
+        "content": "No todas las verduras se aprovechan mejor crudas. Los carotenoides liposolubles —como el licopeno en el tomate, el betacaroteno en la zanahoria y la luteína en la espinaca— están fuertemente atrapados dentro de la matriz vegetal. El calor suave ablanda las paredes celulares y cocinarlos con una grasa saludable (como aceite de oliva virgen extra) puede multiplicar por más de 4 la absorción de carotenoides.",
+        "bestPractice": "Cuece a fuego lento los tomates con aceite de oliva para activar el licopeno biodisponible y saltea brevemente zanahorias y espinacas con aceite prensado en frío.",
+        "bullets": [
+          "Activación del licopeno: el calor convierte el trans-licopeno en cis-licopeno, mucho más fácil de asimilar por el organismo.",
+          "Formación de micelas lipídicas: las grasas saludables ayudan a transportar los carotenoides a través de la pared intestinal."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Prefiere el vapor o el salteado breve en lugar de hervir en exceso para evitar perder vitaminas hidrosolubles.",
+      "Cocina tomates y zanahorias con aceite de oliva virgen extra para multiplicar la absorción de carotenoides.",
+      "Pica el ajo y las crucíferas y déjalos reposar 10 minutos antes de cocinarlos para potenciar alicina y sulforafano."
+    ],
+    "faqs": [
+      {
+        "question": "¿Es mejor comer las verduras crudas o cocidas?",
+        "answer": "Ambas formas se complementan: las verduras ricas en vitamina C y folato (pimientos, pepino, lechugas) brillan crudas o al vapor ligero; en cambio, tomates, zanahorias, espinacas y champiñones liberan más carotenoides y minerales cuando se cocinan suavemente con una grasa sana."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Brócoli", "url": "/es/healthy-foods/vegetables/broccoli/", "image": "/vegetables/images/broccoli.webp", "tag": "Sulforafano y Fibra" },
+      { "name": "Espinaca", "url": "/es/healthy-foods/greens/spinach/", "image": "/greens/images/spinach.webp", "tag": "Luteína y Hierro" },
+      { "name": "Tomate", "url": "/es/healthy-foods/vegetables/tomato/", "image": "/vegetables/images/tomato.webp", "tag": "Licopeno" },
+      { "name": "Zanahoria", "url": "/es/healthy-foods/vegetables/carrot/", "image": "/vegetables/images/carrot.webp", "tag": "Betacaroteno" }
+    ]
+  },
+  "healthy-eggs-guide": {
+    "id": "healthy-eggs-guide",
+    "category": "Nutrición de Huevos y Proteínas",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-yellow-700 dark:text-yellow-400",
+    "title": "Guía Definitiva del Huevo: Valor Biológico, Cocción y Salud del Corazón",
+    "subtitle": "Desmontando el mito del colesterol: descubre por qué el huevo entero es proteína de referencia y cómo la cocción protege la colina y la luteína.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/eggs-nutrition.webp",
+    "intro": "Con un Valor Biológico (VB) perfecto de 100, el huevo entero es la referencia científica frente a la cual se mide la calidad de todas las proteínas alimentarias. Rico en colina para el cerebro, luteína protectora de la retina, vitamina D y los 9 aminoácidos esenciales, es uno de los alimentos cotidianos más densos en nutrientes.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Yema Frente a Clara: Por Qué Conviene Comer el Huevo Entero",
+        "subtitle": "Más del 90 % de los micronutrientes vitales se concentran en la yema dorada",
+        "content": "Mientras la clara aporta albúmina pura libre de grasa, la yema concentra prácticamente todas las vitaminas liposolubles (A, D, E y K), ácidos grasos esenciales, colina (clave para el hígado y la memoria) y los antioxidantes oculares luteína y zeaxantina. Desechar la yema supone perder la parte nutricionalmente más valiosa del huevo.",
+        "bestPractice": "Consume el huevo entero en preparaciones suaves: la proteína de la clara junto con los lípidos de la yema logran mayor saciedad y mejor asimilación nutricional.",
+        "bullets": [
+          "Rico en colina: dos huevos enteros aportan más de la mitad de la colina diaria necesaria para los neurotransmisores.",
+          "Luteína altamente asimilable: al venir ligada a las grasas naturales de la yema, la luteína del huevo se absorbe con mayor eficacia que en muchas fuentes vegetales."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Métodos de Cocción: Escalfado o Pasado por Agua vs. Fritura Intensa",
+        "subtitle": "Protege la yema de la oxidación a altas temperaturas",
+        "content": "Las cocciones suaves —como el huevo escalfado, pasado por agua o revuelto a fuego lento— coagulan por completo la clara (desactivando la avidina para liberar toda la biotina) mientras mantienen la yema cremosa. Así se evita oxidar los lípidos de la yema y se preserva mejor su colina y vitamina A.",
+        "bestPractice": "Elige huevo escalfado, tibio o cocido con yema tierna y evita tostar o quemar la yema con aceites muy calientes.",
+        "bullets": [
+          "Desactivación de la avidina: cocinar bien la clara desbloquea el 100 % de la biotina (vitamina B7) para piel y metabolismo.",
+          "Retención en yema blanda: conservar la yema suave protege hasta un 20 % más de vitamina A y carotenoides frente a la fritura intensa."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "El huevo tiene un Valor Biológico de 100 y aporta los 9 aminoácidos esenciales en equilibrio ideal.",
+      "Come el huevo entero: la yema concentra colina, vitamina D, luteína y grasas esenciales.",
+      "Prepararlo escalfado, pasado por agua o a fuego suave optimiza la digestibilidad y evita oxidar la yema."
+    ],
+    "faqs": [
+      {
+        "question": "¿Los huevos elevan peligrosamente el colesterol en sangre o causan enfermedad cardíaca?",
+        "answer": "Amplios estudios clínicos muestran que en la gran mayoría de las personas sanas el colesterol dietético del huevo entero tiene un impacto mínimo sobre el LDL perjudicial y suele favorecer partículas más grandes y protectoras de HDL. Integrado en una dieta rica en verduras y fibra, el huevo forma parte de una alimentación cardiosaludable."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Huevo de Gallina", "url": "/es/healthy-foods/eggs/chicken-egg/", "image": "/eggs/images/chicken-egg.webp", "tag": "Proteína Completa" },
+      { "name": "Aguacate", "url": "/es/healthy-foods/fruits/avocado/", "image": "/fruits/images/avocado.webp", "tag": "Grasa Saludable" },
+      { "name": "Espinaca", "url": "/es/healthy-foods/greens/spinach/", "image": "/greens/images/spinach.webp", "tag": "Luteína Sinérgica" }
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import foodGuidesEsRaw from '../data/locales/es/foodGuidesEs.json';
+import { getHindiFoodPathIfPublished } from './hindiFoodResolver';
 import { resolveFoodDetailProps, type ResolvedFoodPageProps } from './foodDetailResolver';
 import { createPageMetadata, DEFAULT_OG_IMAGE, SITE_URL } from './seoBase';
 
@@ -214,6 +215,8 @@ export function getSpanishFoodMetadata(rawId: string, categorySlug: string): Met
   const description = guide?.description || resolved.detailRecord?.description || '';
   const image = resolved.detailRecord?.image || DEFAULT_OG_IMAGE;
 
+  const hiPath = getHindiFoodPathIfPublished(id);
+
   return createPageMetadata({
     title:
       scoreVal !== undefined
@@ -233,6 +236,7 @@ export function getSpanishFoodMetadata(rawId: string, categorySlug: string): Met
     languages: {
       en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
       es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/`,
+      ...(hiPath ? { hi: `${SITE_URL}${hiPath}` } : {}),
       'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
     },
   });

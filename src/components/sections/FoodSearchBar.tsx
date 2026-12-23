@@ -22,7 +22,7 @@ export const FoodSearchBar: React.FC<FoodSearchBarProps> = ({ onSearch, activeQu
   };
 
   const searchTags =
-    locale === 'es' && 'popularSearchTags' in dict
+    locale !== 'en' && 'popularSearchTags' in dict
       ? (dict as { popularSearchTags: { label: string; query: string }[] }).popularSearchTags
       : POPULAR_TAGS.map((tag) => ({ label: tag, query: tag }));
 

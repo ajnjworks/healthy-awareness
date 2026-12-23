@@ -34,6 +34,7 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
 }) => {
   const dict = getDictionary(locale);
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const [showNutritionModal, setShowNutritionModal] = useState(false);
 
   const safeRings = Array.isArray(nutritionRings) ? nutritionRings : [];
@@ -71,10 +72,16 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
           </h2>
           <button
             onClick={() => setShowNutritionModal(true)}
-            aria-label={isEs ? 'Ver tabla nutricional detallada completa' : 'View Full Detailed Nutritional Table'}
+            aria-label={
+              isHi
+                ? 'संपूर्ण विस्तृत पोषण तालिका देखें'
+                : isEs
+                  ? 'Ver tabla nutricional detallada completa'
+                  : 'View Full Detailed Nutritional Table'
+            }
             className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
           >
-            {isEs ? 'Ver Nutrición Completa' : 'View Full Nutrition'} <ChevronRight className="w-3.5 h-3.5" />
+            {isHi ? 'पूरा पोषण देखें' : isEs ? 'Ver Nutrición Completa' : 'View Full Nutrition'} <ChevronRight className="w-3.5 h-3.5" />
           </button>
         </div>
 
@@ -100,16 +107,28 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
               <div className="space-y-1">
                 <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
                   {isWarning
-                    ? (isEs ? 'Valor Nutricional Nulo (No Nutritivo / Sintético)' : 'Zero Nutritional Value (Non-Nutritive / Synthetic)')
-                    : (isEs ? 'Perfil Botánico Sin Calorías ni Azúcar' : 'Zero-Calorie & Sugar-Free Botanical Profile')}
+                    ? isEs
+                      ? 'Valor Nutricional Nulo (No Nutritivo / Sintético)'
+                      : isHi
+                      ? 'शून्य पोषण मूल्य (गैर-पौष्टिक / सिंथेटिक)'
+                      : 'Zero Nutritional Value (Non-Nutritive / Synthetic)'
+                    : isEs
+                    ? 'Perfil Botánico Sin Calorías ni Azúcar'
+                    : isHi
+                    ? 'कैलोरी और चीनी रहित वनस्पति प्रोफ़ाइल'
+                    : 'Zero-Calorie & Sugar-Free Botanical Profile'}
                 </h3>
                 <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                   {isWarning
                     ? isEs
                       ? `${foodName || 'Este producto'} aporta 0 kcal, 0 g de proteína y 0 g de fibra dietética, sin vitaminas ni nutrientes esenciales.`
+                      : isHi
+                      ? `${foodName || 'यह उत्पाद'} 0 kcal ऊर्जा, 0 ग्राम प्रोटीन और 0 ग्राम फाइबर देता है — इसमें आवश्यक विटामिन या पोषण नहीं होता।`
                       : `${foodName || 'This item'} provides 0 kcal energy, 0 g protein, and 0 g dietary fiber—no vitamins or essential macro nourishment.`
                     : isEs
                     ? `${foodName || 'Este extracto botánico'} contiene de forma natural 0 kcal y 0 g de azúcares por porción, aportando fitonutrientes sin elevar la glucosa.`
+                    : isHi
+                    ? `${foodName || 'यह वनस्पति अर्क'} प्राकृतिक रूप से प्रति सर्विंग 0 kcal और 0 ग्राम चीनी रखता है तथा ब्लड शुगर बढ़ाए बिना फाइटोन्यूट्रिएंट्स देता है।`
                     : `${foodName || 'This botanical extract'} naturally contains 0 kcal and 0 g sugars per serving while supplying plant phytonutrients without spiking blood glucose.`}
                 </p>
               </div>

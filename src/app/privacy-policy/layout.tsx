@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Privacy Policy',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/privacy-policy',
   keywords: ['privacy policy'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/privacy-policy/`,
+    es: `${SITE_URL}/es/privacy-policy/`,
+    'x-default': `${SITE_URL}/privacy-policy/`,
+  },
 });
 
 export default function RouteLayout({

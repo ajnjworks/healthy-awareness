@@ -26,15 +26,16 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const navItems = [
-    { id: 'overview', label: isEs ? 'Resumen' : 'Overview', icon: <Home className="w-4 h-4" /> },
-    { id: 'nutrition', label: isEs ? 'Nutrición' : 'Nutrition', icon: <PieChart className="w-4 h-4" /> },
-    { id: 'benefits', label: isEs ? 'Beneficios' : 'Benefits', icon: <Shield className="w-4 h-4" /> },
-    { id: 'best-time', label: isEs ? 'Mejor Hora' : 'Best Time', icon: <Clock className="w-4 h-4" /> },
-    { id: 'how-to-eat', label: isEs ? 'Cómo Comerlo' : 'How to Eat', icon: <Utensils className="w-4 h-4" /> },
-    { id: 'recipes', label: isEs ? 'Recetas' : 'Recipes', icon: <BookOpen className="w-4 h-4" /> },
-    { id: 'compare', label: isEs ? 'Comparar' : 'Compare', icon: <GitCompare className="w-4 h-4" /> },
-    { id: 'faqs', label: isEs ? 'Preguntas' : 'FAQs', icon: <HelpCircle className="w-4 h-4" /> },
+    { id: 'overview', label: isEs ? 'Resumen' : isHi ? 'सारांश' : 'Overview', icon: <Home className="w-4 h-4" /> },
+    { id: 'nutrition', label: isEs ? 'Nutrición' : isHi ? 'पोषण' : 'Nutrition', icon: <PieChart className="w-4 h-4" /> },
+    { id: 'benefits', label: isEs ? 'Beneficios' : isHi ? 'लाभ' : 'Benefits', icon: <Shield className="w-4 h-4" /> },
+    { id: 'best-time', label: isEs ? 'Mejor Hora' : isHi ? 'सही समय' : 'Best Time', icon: <Clock className="w-4 h-4" /> },
+    { id: 'how-to-eat', label: isEs ? 'Cómo Comerlo' : isHi ? 'कैसे खाएँ' : 'How to Eat', icon: <Utensils className="w-4 h-4" /> },
+    { id: 'recipes', label: isEs ? 'Recetas' : isHi ? 'व्यंजन' : 'Recipes', icon: <BookOpen className="w-4 h-4" /> },
+    { id: 'compare', label: isEs ? 'Comparar' : isHi ? 'तुलना' : 'Compare', icon: <GitCompare className="w-4 h-4" /> },
+    { id: 'faqs', label: isEs ? 'Preguntas' : isHi ? 'प्रश्न' : 'FAQs', icon: <HelpCircle className="w-4 h-4" /> },
   ];
 
   return (
@@ -67,12 +68,14 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
         <h4 className="text-sm sm:text-base font-extrabold text-emerald-950 dark:text-emerald-200 leading-tight">
           {isEs
             ? 'Come sano hoy para un mejor mañana'
+            : isHi
+            ? 'बेहतर कल के लिए आज स्वस्थ भोजन चुनें'
             : 'Eat healthy today for a better tomorrow'}
         </h4>
         <div className="relative w-full aspect-16/9 rounded-2xl overflow-hidden shadow-xs border border-emerald-200 dark:border-emerald-800">
           <img
             src="/images/tips/tip-2-rainbow-plants.webp"
-            alt={isEs ? 'Tazón de verduras frescas saludables' : 'Healthy fresh veggies bowl'}
+            alt={isEs ? 'Tazón de verduras frescas saludables' : isHi ? 'ताज़ी पौष्टिक सब्ज़ियों का बाउल' : 'Healthy fresh veggies bowl'}
             className="w-full h-full object-cover"
           />
         </div>

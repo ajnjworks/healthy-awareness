@@ -141,6 +141,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const catSlug = getCategorySlug(category);
   const defaultCategoryBanner = CATEGORY_BANNER_IMAGES[catSlug] || CATEGORY_BANNER_IMAGES.groceries;
@@ -189,12 +190,16 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
         <div className="space-y-4">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
             {isWarning
-              ? isEs
-                ? 'Precauciones y Mejores Alternativas'
-                : 'What to Watch Out For & Better Swaps'
-              : isEs
-              ? 'Cómo Comerlo'
-              : 'How to Eat'}
+              ? isHi
+                ? 'सावधानियाँ और बेहतर विकल्प'
+                : isEs
+                  ? 'Precauciones y Mejores Alternativas'
+                  : 'What to Watch Out For & Better Swaps'
+              : isHi
+                ? 'कैसे सेवन करें'
+                : isEs
+                  ? 'Cómo Comerlo'
+                  : 'How to Eat'}
           </h3>
 
           <div className="flex flex-col sm:flex-row items-center gap-5">
@@ -247,12 +252,16 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
               }`}
             >
               {isWarning
-                ? isEs
-                  ? 'Precaución de Consumo'
-                  : 'Consumption Caution'
-                : isEs
-                ? 'Porción Diaria Recomendada'
-                : 'Recommended Daily Intake'}
+                ? isHi
+                  ? 'सेवन संबंधी सावधानी'
+                  : isEs
+                    ? 'Precaución de Consumo'
+                    : 'Consumption Caution'
+                : isHi
+                  ? 'दैनिक अनुशंसित मात्रा'
+                  : isEs
+                    ? 'Porción Diaria Recomendada'
+                    : 'Recommended Daily Intake'}
             </h4>
             <p className="text-slate-700 dark:text-slate-300 font-medium">
               {recommendedDose}
@@ -282,7 +291,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 <Lightbulb className="w-5 h-5 fill-amber-400" />
               </div>
               <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-                {isEs ? '¿Sabías Que?' : 'Did You Know?'}
+                {isHi ? 'क्या आप जानते हैं?' : isEs ? '¿Sabías Que?' : 'Did You Know?'}
               </h3>
             </div>
 
@@ -292,22 +301,26 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 onClick={() => setIsStatusCardOpen(true)}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-900/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
                 aria-label={
-                  isEs
-                    ? `Descargar Tarjeta de Dato Curioso para ${foodName || 'este alimento'}`
-                    : `Download WhatsApp, Instagram & Facebook Fact Status Card for ${foodName || 'this food'}`
+                  isHi
+                    ? `${foodName || 'इस आहार'} के लिए रोचक तथ्य कार्ड डाउनलोड करें`
+                    : isEs
+                      ? `Descargar Tarjeta de Dato Curioso para ${foodName || 'este alimento'}`
+                      : `Download WhatsApp, Instagram & Facebook Fact Status Card for ${foodName || 'this food'}`
                 }
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>{isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}</span>
+                <span>{isHi ? 'तथ्य स्टेटस कार्ड' : isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}</span>
               </button>
 
               <div
                 role="tooltip"
                 className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/dykstatus:opacity-100 group-hover/dykstatus:translate-y-0 group-focus-within/dykstatus:opacity-100 group-focus-within/dykstatus:translate-y-0 transition-all duration-150 z-30"
               >
-                {isEs
-                  ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
-                  : 'WhatsApp / Instagram / Facebook Fact Status Card'}
+                {isHi
+                  ? 'WhatsApp / Instagram / Facebook के लिए रोचक तथ्य कार्ड'
+                  : isEs
+                    ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
+                    : 'WhatsApp / Instagram / Facebook Fact Status Card'}
               </div>
             </div>
           </div>
@@ -337,27 +350,33 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
         onClose={() => setIsStatusCardOpen(false)}
         title={
           foodName
-            ? `${foodName} — ${isEs ? '¿Sabías Que?' : 'Did You Know?'}`
-            : isEs
-            ? '¿Sabías Que?'
-            : 'Did You Know?'
+            ? `${foodName} — ${isHi ? 'क्या आप जानते हैं?' : isEs ? '¿Sabías Que?' : 'Did You Know?'}`
+            : isHi
+              ? 'क्या आप जानते हैं?'
+              : isEs
+                ? '¿Sabías Que?'
+                : 'Did You Know?'
         }
         description={didYouKnowFact}
         imageSrc={didYouKnowImage}
-        category={category || (isEs ? 'Dato Curioso' : 'Food Fact')}
+        category={category || (isHi ? 'रोचक तथ्य' : isEs ? 'Dato Curioso' : 'Food Fact')}
         tags={
-          isEs
-            ? [category || 'Dato Curioso', 'Nutrición Real', 'Salud Natural']
-            : [category || 'Food Fact', 'Nutrition Trivia', 'Natural Health']
+          isHi
+            ? [category || 'रोचक तथ्य', 'सच्चा पोषण', 'प्राकृतिक स्वास्थ्य']
+            : isEs
+              ? [category || 'Dato Curioso', 'Nutrición Real', 'Salud Natural']
+              : [category || 'Food Fact', 'Nutrition Trivia', 'Natural Health']
         }
         useStatusCard
         modalTitle={
-          isEs
-            ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
-            : 'WhatsApp / Instagram / Facebook Fact Status Card'
+          isHi
+            ? 'WhatsApp / Instagram / Facebook के लिए रोचक तथ्य कार्ड'
+            : isEs
+              ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
+              : 'WhatsApp / Instagram / Facebook Fact Status Card'
         }
-        cardLabel={isEs ? '¿SABÍAS QUE?' : 'DID YOU KNOW?'}
-        downloadLabel={isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}
+        cardLabel={isHi ? 'क्या आप जानते हैं?' : isEs ? '¿SABÍAS QUE?' : 'DID YOU KNOW?'}
+        downloadLabel={isHi ? 'तथ्य स्टेटस कार्ड' : isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}
       />
     </div>
   );

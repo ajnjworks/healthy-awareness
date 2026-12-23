@@ -67,6 +67,10 @@ body {
   max-width: 100vw;
 }
 
+[lang="hi"] {
+  font-family: var(--font-noto-devanagari), var(--font-geist-sans), sans-serif;
+}
+
 /* Fluid responsive image safety */
 img, video {
   max-width: 100%;

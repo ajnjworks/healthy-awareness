@@ -1,0 +1,506 @@
+[
+  {
+    "id": "green-detox-smoothie",
+    "title": "Batido Verde Antioxidante",
+    "category": "Desayuno",
+    "prepTime": "5 min",
+    "cookTime": "0 min",
+    "totalTime": "5 min",
+    "servings": "1 porción",
+    "calories": "110 kcal",
+    "difficulty": "Fácil",
+    "tag": "Saludable",
+    "description": "Batido refrescante rico en hojas verdes, fibra natural, vitamina C y antioxidantes vegetales para iniciar el día hidratado y con energía limpia.",
+    "image": "/recipes/images/green-detox-smoothie.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "ingredients": [
+      "1 taza de hojas frescas de espinaca bien lavadas",
+      "1/2 pepino mediano en rodajas",
+      "1/2 manzana verde en trozos",
+      "Jugo de 1/2 limón fresco",
+      "1 trozo pequeño de jengibre fresco (1 cm)",
+      "200 ml de agua fresca o agua de coco natural",
+      "1 cucharadita de semillas de chía"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Lavar y trocear los ingredientes frescos",
+        "instruction": "Lava cuidadosamente la espinaca, el pepino y la manzana. Corta la manzana y el pepino en trozos medianos."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Licuar hojas y líquido primero",
+        "instruction": "Coloca la espinaca con el agua o agua de coco en la licuadora y tritura 20 segundos hasta obtener una base verde uniforme."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Añadir fruta, jengibre y limón",
+        "instruction": "Agrega la manzana, el pepino, el jengibre y el jugo de limón. Licua hasta conseguir una textura sedosa."
+      },
+      {
+        "stepNumber": 4,
+        "title": "Servir de inmediato con chía",
+        "instruction": "Sirve al momento para conservar la vitamina C intacta y espolvorea las semillas de chía por encima."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "110", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Fibra", "value": "4.5", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Vitamina C", "value": "34", "unit": "mg", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Potasio", "value": "420", "unit": "mg", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "Exprime limón fresco justo antes de licuar para mejorar la absorción del hierro de la espinaca y evitar oxidación.",
+      "No cueles el batido para aprovechar toda la fibra prebiótica de las hojas y la manzana.",
+      "Si prefieres un toque más cremoso, añade 1/4 de aguacate maduro."
+    ],
+    "foodId": "spinach",
+    "foodName": "Espinaca",
+    "foodUrl": "/es/healthy-foods/greens/spinach/",
+    "foodImage": "/vegetables/images/spinach.webp",
+    "foodCategory": "Hojas Verdes"
+  },
+  {
+    "id": "oats-berry-bowl",
+    "title": "Tazón de Avena y Frutos Rojos",
+    "category": "Desayuno",
+    "prepTime": "10 min",
+    "cookTime": "5 min",
+    "totalTime": "10 min",
+    "servings": "1 porción",
+    "calories": "210 kcal",
+    "difficulty": "Superalimento",
+    "tag": "Alta Fibra",
+    "description": "Avena entera rica en betaglucanos acompañada de frutos rojos antioxidantes, almendras laminadas y semillas para una saciedad duradera.",
+    "image": "/recipes/images/oats-berry-bowl.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "ingredients": [
+      "1/2 taza (45 g) de copos de avena tradicional",
+      "1 taza (240 ml) de agua o bebida vegetal sin azúcar",
+      "1/2 taza de arándanos y fresas frescas",
+      "1 cucharada de almendras o nueces picadas",
+      "1 cucharadita de semillas de linaza molidas",
+      "1 pizca de canela de Ceilán"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Cocer la avena suavemente",
+        "instruction": "Lleva el agua o bebida vegetal a hervor suave, añade la avena y cocina a fuego bajo 4–5 minutos removiendo."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Aromatizar con canela",
+        "instruction": "Retira del fuego cuando alcance consistencia cremosa e incorpora la canela."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Decorar con frutos rojos y semillas",
+        "instruction": "Sirve en un bol, corona con arándanos, fresas, almendras picadas y linaza molida."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "210", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Fibra", "value": "6.5", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Proteína", "value": "7.2", "unit": "g", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Betaglucano", "value": "2.0", "unit": "g", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "Usa copos de avena tradicional o cortada en acero en lugar de versiones instantáneas azucaradas.",
+      "Añade linaza molida al final para conservar intactos sus omega-3 ALA.",
+      "Acompaña con una cucharada de yogur griego natural si buscas extra proteína."
+    ],
+    "foodId": "oats",
+    "foodName": "Avena",
+    "foodUrl": "/es/healthy-foods/grains-cereals/oats/",
+    "foodImage": "/groceries/images/oats.webp",
+    "foodCategory": "Cereales y Granos"
+  },
+  {
+    "id": "quinoa-veggie-bowl",
+    "title": "Bol de Quinoa y Verduras",
+    "category": "Almuerzo",
+    "prepTime": "10 min",
+    "cookTime": "15 min",
+    "totalTime": "20 min",
+    "servings": "2 porciones",
+    "calories": "290 kcal",
+    "difficulty": "Rápida",
+    "tag": "Alta Proteína",
+    "description": "Quinoa esponjosa con proteína completa combinada con verduras frescas, aguacate cremoso y aderezo ligero de limón con aceite de oliva.",
+    "image": "/recipes/images/quinoa-veggie-bowl.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "ingredients": [
+      "1 taza de quinoa bien enjuagada",
+      "2 tazas de agua o caldo vegetal bajo en sodio",
+      "1 taza de ramilletes de brócoli ligeramente al vapor",
+      "1/2 pimiento rojo en tiras finas",
+      "1/2 aguacate en láminas",
+      "1 cucharada de aceite de oliva virgen extra",
+      "Jugo de 1/2 limón y pizca de pimienta negra"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Enjuagar y cocer la quinoa",
+        "instruction": "Lava la quinoa en colador fino bajo chorro de agua 30 segundos para retirar saponinas. Cuécela 15 minutos tapada a fuego bajo."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Preparar las verduras crujientes",
+        "instruction": "Cocina el brócoli al vapor 3–4 minutos hasta quedar verde brillante y tierno-crujiente; corta el pimiento rojo."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Montar y aliñar el bol",
+        "instruction": "Distribuye la quinoa tibia, añade brócoli, pimiento rojo y aguacate. Termina con aceite de oliva, limón y pimienta negra."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "290", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Proteína", "value": "10.5", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Fibra", "value": "6.8", "unit": "g", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Grasas Sanas", "value": "9.0", "unit": "g", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "Enjuagar bien la quinoa elimina cualquier amargor superficial de la cáscara.",
+      "Un chorrito de limón ayuda a absorber mejor el hierro vegetal de la quinoa y el brócoli."
+    ],
+    "foodId": "quinoa",
+    "foodName": "Quinoa",
+    "foodUrl": "/es/healthy-foods/grains-cereals/quinoa/",
+    "foodImage": "/groceries/images/quinoa.webp",
+    "foodCategory": "Cereales y Granos"
+  },
+  {
+    "id": "moong-dal-soup",
+    "title": "Sopa Ligera de Lenteja Amarilla",
+    "category": "Almuerzo",
+    "prepTime": "5 min",
+    "cookTime": "15 min",
+    "totalTime": "20 min",
+    "servings": "2 porciones",
+    "calories": "140 kcal",
+    "difficulty": "Fácil",
+    "tag": "Digestiva",
+    "description": "Crema tibia y reconfortante de lentejas amarillas partidas aromatizada con cúrcuma, comino y jengibre fresco, muy suave para la digestión.",
+    "image": "/recipes/images/moong-dal-soup.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "ingredients": [
+      "1/2 taza de lenteja amarilla partida (moong dal) lavada",
+      "3 tazas de agua o caldo ligero de verduras",
+      "1/2 cucharadita de cúrcuma molida",
+      "1 cucharadita de jengibre fresco rallado",
+      "2 dientes de ajo picados y una pizca de comino",
+      "1 cucharadita de aceite de oliva o ghee",
+      "Cilantro fresco picado y gotas de limón al gusto"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Sofreír los aromáticos suaves",
+        "instruction": "En una olla tibia con 1 cucharadita de aceite, dora suavemente comino, ajo y jengibre durante 45 segundos."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Cocer las lentejas con cúrcuma",
+        "instruction": "Agrega las lentejas lavadas, la cúrcuma y el agua. Cocina a fuego suave 15 minutos hasta que queden tiernas."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Servir tibia con limón y cilantro",
+        "instruction": "Tritura parcialmente si prefieres textura más cremosa y finaliza con cilantro fresco y gotas de limón."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "140", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Proteína", "value": "9.2", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Fibra", "value": "5.4", "unit": "g", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Folato", "value": "95", "unit": "mcg", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "Añade una pizca de pimienta negra junto a la cúrcuma para mejorar la absorción de la curcumina.",
+      "Es una sopa ideal en cenas tempranas o días de recuperación digestiva."
+    ],
+    "foodId": "turmeric",
+    "foodName": "Cúrcuma",
+    "foodUrl": "/es/healthy-foods/spices/turmeric/",
+    "foodImage": "/spices/images/turmeric.webp",
+    "foodCategory": "Especias y Hierbas"
+  },
+  {
+    "id": "stuffed-bell-peppers",
+    "title": "Pimientos Rellenos de Quinoa",
+    "category": "Cena",
+    "prepTime": "15 min",
+    "cookTime": "20 min",
+    "totalTime": "30 min",
+    "servings": "2 porciones",
+    "calories": "240 kcal",
+    "difficulty": "Media",
+    "tag": "Alta Fibra",
+    "description": "Pimientos rojos asados rellenos de quinoa cocida, cebolla morada, espinaca, garbanzos y hierbas mediterráneas.",
+    "image": "/recipes/images/stuffed-bell-peppers.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800",
+    "ingredients": [
+      "2 pimientos rojos grandes cortados por la mitad y sin semillas",
+      "1 taza de quinoa cocida",
+      "1/2 taza de garbanzos cocidos",
+      "1/2 cebolla morada picada finamente",
+      "1 taza de espinaca fresca picada",
+      "1 cucharada de aceite de oliva virgen extra",
+      "Pimienta negra y orégano al gusto"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Saltear el relleno nutritivo",
+        "instruction": "Saltea la cebolla morada con aceite de oliva 3 minutos, añade espinaca, garbanzos, quinoa cocida, orégano y pimienta."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Rellenar y hornear los pimientos",
+        "instruction": "Rellena las mitades de pimiento rojo y hornea a 190 °C durante 18–20 minutos hasta que estén tiernos."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Servir calientes",
+        "instruction": "Sirve recién salidos del horno con perejil fresco por encima."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "240", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Proteína", "value": "9.8", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Fibra", "value": "7.1", "unit": "g", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Vitamina C", "value": "120", "unit": "mg", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "El horneado corto mantiene parte de la vitamina C del pimiento y concentra su dulzor natural.",
+      "Puedes preparar el relleno con antelación para agilizar la cena."
+    ],
+    "foodId": "bell-pepper-red",
+    "foodName": "Pimiento Rojo",
+    "foodUrl": "/es/healthy-foods/vegetables/bell-pepper-red/",
+    "foodImage": "/vegetables/images/bell-pepper-red.webp",
+    "foodCategory": "Verduras"
+  },
+  {
+    "id": "paneer-tikka",
+    "title": "Queso Fresco Especiado a la Plancha",
+    "category": "Cena",
+    "prepTime": "15 min",
+    "cookTime": "10 min",
+    "totalTime": "25 min",
+    "servings": "2 porciones",
+    "calories": "260 kcal",
+    "difficulty": "Rápida",
+    "tag": "Alta Proteína",
+    "description": "Dados de queso fresco firme marinados en yogur griego natural, cúrcuma y especias, dorados a la plancha con pimientos y acompañados de salsa verde.",
+    "image": "/recipes/images/paneer-tikka.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800",
+    "ingredients": [
+      "180 g de queso fresco firme (paneer) en cubos",
+      "3 cucharadas de yogur griego natural sin azúcar",
+      "1/2 cucharadita de cúrcuma y 1/2 cucharadita de comino",
+      "1 cucharadita de jengibre y ajo rallados",
+      "1/2 pimiento rojo y 1/2 cebolla morada en cuadros",
+      "1 cucharadita de aceite de oliva y jugo de limón"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Marinar en yogur y especias",
+        "instruction": "Mezcla yogur griego, cúrcuma, comino, ajo, jengibre y limón. Cubre suavemente los cubos de queso fresco y las verduras."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dorar a la plancha",
+        "instruction": "Cocina en sartén antiadherente o plancha con unas gotas de aceite de oliva 3–4 minutos por lado hasta dorar."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Servir con hojas frescas",
+        "instruction": "Sirve caliente con cilantro o menta fresca y un toque de limón."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "260", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Proteína", "value": "16.5", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Calcio", "value": "240", "unit": "mg", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Carbohidratos", "value": "6.0", "unit": "g", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "El marinado breve con yogur mantiene el queso jugoso y evita que se reseque a la plancha.",
+      "Combínalo con una ensalada verde para sumar fibra y frescura."
+    ],
+    "foodId": "plain-greek-yogurt",
+    "foodName": "Yogur Griego Natural",
+    "foodUrl": "/es/healthy-foods/dairy/plain-greek-yogurt/",
+    "foodImage": "/dairy/images/plain-greek-yogurt.webp",
+    "foodCategory": "Lácteos"
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "Garbanzos Tostados Crujientes",
+    "category": "Meriendas",
+    "prepTime": "5 min",
+    "cookTime": "20 min",
+    "totalTime": "25 min",
+    "servings": "2 porciones",
+    "calories": "180 kcal",
+    "difficulty": "Fácil",
+    "tag": "Alta Proteína",
+    "description": "Snack saludable horneado con garbanzos cocidos, aceite de oliva y especias tostadas, ideal para sustituir frituras empaquetadas.",
+    "image": "/recipes/images/roasted-chickpeas.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800",
+    "ingredients": [
+      "1 taza de garbanzos cocidos y bien escurridos",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/2 cucharadita de cúrcuma y 1/2 cucharadita de comino",
+      "1/4 cucharadita de pimienta negra",
+      "1 pizca pequeña de sal marina"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Secar muy bien los garbanzos",
+        "instruction": "Extiende los garbanzos cocidos sobre un paño limpio o papel absorbente y sécalos bien para lograr un tostado crujiente."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Aliñar con aceite de oliva y especias",
+        "instruction": "Mézclalos en un bol con el aceite de oliva, cúrcuma, comino y pimienta negra."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Hornear hasta dorar",
+        "instruction": "Hornea a 195 °C durante 18–22 minutos agitando la bandeja a mitad de cocción."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "180", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Proteína", "value": "8.4", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Fibra", "value": "6.5", "unit": "g", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Grasas Sanas", "value": "6.2", "unit": "g", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "Secar completamente la humedad superficial antes de hornear es el secreto para que queden bien crujientes.",
+      "Déjalos enfriar 5 minutos fuera del horno antes de servir para máxima textura."
+    ],
+    "foodId": "chickpeas",
+    "foodName": "Garbanzos",
+    "foodUrl": "/es/healthy-foods/pulses/chickpeas/",
+    "foodImage": "/pulses/images/chickpeas.webp",
+    "foodCategory": "Legumbres"
+  },
+  {
+    "id": "fruit-chaat",
+    "title": "Ensalada Cítrica de Frutas Frescas",
+    "category": "Meriendas",
+    "prepTime": "10 min",
+    "cookTime": "0 min",
+    "totalTime": "10 min",
+    "servings": "2 porciones",
+    "calories": "130 kcal",
+    "difficulty": "Superalimento",
+    "tag": "Rica en Vitaminas",
+    "description": "Mezcla fresca de manzana, plátano, granada y naranja aderezada con limón recién exprimido, menta fresca y un toque de pimienta negra.",
+    "image": "/recipes/images/fruit-chaat.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800",
+    "ingredients": [
+      "1 manzana crujiente en cubos",
+      "1 plátano maduro en rodajas",
+      "1/2 taza de granos de granada fresca",
+      "1 naranja en gajos limpios",
+      "Jugo de 1/2 limón fresco",
+      "Hojas de menta fresca picadas y 1 pizca de pimienta negra"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Cortar las frutas frescas",
+        "instruction": "Lava bien todas las frutas, corta en cubos parejos la manzana y el plátano, y desgrana la granada."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Aderezar con limón para evitar oxidación",
+        "instruction": "Rocía inmediatamente el jugo de limón fresco sobre la manzana y el plátano."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Integrar menta y servir al momento",
+        "instruction": "Mezcla con suavidad la naranja, la granada, la menta y la pimienta negra, y sirve fresca."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "130", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Fibra", "value": "4.8", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Vitamina C", "value": "45", "unit": "mg", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Potasio", "value": "340", "unit": "mg", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "El jugo de limón protege el color brillante de la manzana y añade un extra de vitamina C.",
+      "Puedes añadir semillas de calabaza por encima si quieres mayor saciedad."
+    ],
+    "foodId": "apple",
+    "foodName": "Manzana",
+    "foodUrl": "/es/healthy-foods/fruits/apple/",
+    "foodImage": "/fruits/images/apple.webp",
+    "foodCategory": "Frutas"
+  },
+  {
+    "id": "chia-pudding",
+    "title": "Pudín Cremoso de Chía y Frutos Rojos",
+    "category": "Postres",
+    "prepTime": "15 min",
+    "cookTime": "0 min",
+    "totalTime": "15 min",
+    "servings": "1 porción",
+    "calories": "190 kcal",
+    "difficulty": "Fácil",
+    "tag": "Rico en Omega-3",
+    "description": "Postre saludable sin azúcares refinados a base de semillas de chía hidratadas, vainilla o canela, frutos rojos frescos y un toque de miel pura.",
+    "image": "/recipes/images/chia-pudding.webp",
+    "badgeColor": "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/80 dark:text-sky-300 dark:border-sky-800",
+    "ingredients": [
+      "2 cucharadas (24 g) de semillas de chía",
+      "180 ml de bebida de almendras sin azúcar o yogur líquido",
+      "1 cucharadita de miel pura (opcional)",
+      "1/4 cucharadita de canela de Ceilán",
+      "1/3 taza de arándanos y fresas frescas"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "Mezclar la chía con el líquido",
+        "instruction": "Combina las semillas de chía con la bebida vegetal, canela y miel en un tarro de vidrio y remueve muy bien."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Dejar hidratar hasta espesar",
+        "instruction": "Reposa 5 minutos, vuelve a remover para evitar grumos y refrigera al menos 2 horas o toda la noche."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Decorar con fruta fresca",
+        "instruction": "Sirve frío coronado con arándanos y fresas frescas."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "Calorías", "value": "190", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "Fibra", "value": "9.2", "unit": "g", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "Omega-3 ALA", "value": "4.2", "unit": "g", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "Calcio", "value": "165", "unit": "mg", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "Remover una segunda vez a los 5 minutos evita que la chía forme grumos en el fondo.",
+      "Hidratar completamente las semillas mejora la tolerancia digestiva."
+    ],
+    "foodId": "chia-seeds",
+    "foodName": "Semillas de Chía",
+    "foodUrl": "/es/healthy-foods/seeds/chia-seeds/",
+    "foodImage": "/seeds/images/chia-seeds.webp",
+    "foodCategory": "Semillas Nutritivas"
+  }
+]

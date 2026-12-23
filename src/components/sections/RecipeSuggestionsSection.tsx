@@ -6,6 +6,7 @@ import { Clock, ArrowUpRight, ChefHat, AlertTriangle } from 'lucide-react';
 
 import recipesRaw from '../../data/recipesData.json';
 import esRecipesRaw from '../../data/locales/es/recipesData.json';
+import hiRecipesRaw from '../../data/locales/hi/recipesData.json';
 import { localizePath, type SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
 
@@ -52,7 +53,8 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
 }) => {
   const dict = getDictionary(locale);
   const isEs = locale === 'es';
-  const displayName = foodName || (isEs ? 'Alimentos Saludables' : 'Healthy Foods');
+  const isHi = locale === 'hi';
+  const displayName = foodName || (isEs ? 'Alimentos Saludables' : isHi ? 'स्वस्थ आहार' : 'Healthy Foods');
 
   const validCustomRecipes = (customRecipes || []).filter(
     (r): r is RawRecipe => Boolean(r && typeof r === 'object' && r.id && r.title)
@@ -74,7 +76,11 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                 {dict.recipes.title} {displayName}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                {isEs ? 'Orientación culinaria y nutricional' : 'Culinary nutrition & health guidance'}
+                {isEs
+                  ? 'Orientación culinaria y nutricional'
+                  : isHi
+                  ? 'पाककला और पोषण मार्गदर्शन'
+                  : 'Culinary nutrition & health guidance'}
               </p>
             </div>
           </div>
@@ -94,11 +100,15 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
             <p className="text-sm font-extrabold text-slate-900 dark:text-white">
               {isEs
                 ? `Lo sentimos, no se recomiendan recetas saludables con ${displayName}.`
+                : isHi
+                ? `क्षमा करें, ${displayName} के साथ कोई स्वास्थ्यवर्धक व्यंजन अनुशंसित नहीं है।`
                 : `Sorry, no healthy recipes are recommended with ${displayName}.`}
             </p>
             <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
               {isEs
                 ? 'Este producto conlleva una advertencia de salud, refinamiento o moderación. Elige alternativas integrales de nuestro directorio de recetas.'
+                : isHi
+                ? 'इस उत्पाद के लिए स्वास्थ्य, प्रोसेसिंग या सीमित मात्रा की चेतावनी है। कृपया हमारे रेसिपी संग्रह से साबुत व प्राकृतिक विकल्प चुनें।'
                 : 'This item carries a health, refinement, or moderation warning. Choose whole, minimally processed alternatives from our recipe directory instead.'}
             </p>
           </div>
@@ -106,7 +116,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
             href={localizePath('/recipes', locale)}
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors shadow-xs"
           >
-            <span>{isEs ? 'Ver Recetas Saludables' : 'Browse Healthy Recipes'}</span>
+            <span>{isEs ? 'Ver Recetas Saludables' : isHi ? 'पौष्टिक व्यंजन देखें' : 'Browse Healthy Recipes'}</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -117,7 +127,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
   const rawList: RawRecipe[] =
     validCustomRecipes.length > 0
       ? validCustomRecipes
-      : ((isEs ? esRecipesRaw : recipesRaw) as RawRecipe[]);
+      : ((isEs ? esRecipesRaw : isHi ? hiRecipesRaw : recipesRaw) as RawRecipe[]);
 
   // Normalize fields across both dataset structures
   const normalizedRecipes: NormalizedRecipe[] = rawList.slice(0, 3).map((r, idx) => ({
@@ -219,7 +229,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                 {recipe.prepTime}
               </span>
               <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-extrabold group-hover:translate-x-0.5 transition-transform">
-                View Recipe &rarr;
+                {isEs ? 'Ver Receta' : isHi ? 'रेसिपी देखें' : 'View Recipe'} &rarr;
               </span>
             </div>
           </Link>

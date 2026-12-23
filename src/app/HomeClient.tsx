@@ -2,7 +2,7 @@
 
 import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 import { useTheme } from '@/utils/useTheme';
-import type { SupportedLocale } from '@/i18n/config';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
 
 import React, { useState } from 'react';
 import { Navbar } from '../components/layout/Navbar';
@@ -119,9 +119,9 @@ export default function HomeClient({
       const compareEl = document.getElementById('compare');
       if (compareEl) compareEl.scrollIntoView({ behavior: 'smooth' });
     } else if (navItem === 'Foods') {
-      router.push('/healthy-foods');
+      router.push(localizePath('/healthy-foods', locale));
     } else if (navItem === 'AboutUs' || navItem === 'About Us') {
-      router.push('/about-us');
+      router.push(localizePath('/about-us', locale));
     }
   };
 

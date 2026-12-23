@@ -1,0 +1,249 @@
+{
+  "ui": {
+    "lastUpdatedPrefix": "Última actualización:",
+    "atAGlance": "Resumen Rápido",
+    "atAGlanceItems": [
+      "Respetamos tu privacidad",
+      "Tus datos están protegidos",
+      "Nunca vendemos tu información",
+      "Tú mantienes el control de tus datos",
+      "Usamos cookies mínimas para mejorar la experiencia"
+    ],
+    "onThisPage": "En Esta Página",
+    "quickLinks": "Enlaces Rápidos",
+    "privacyLabel": "Política de Privacidad",
+    "termsLabel": "Términos y Condiciones",
+    "disclaimerLabel": "Aviso Legal",
+    "cookieLabel": "Política de Cookies",
+    "contactUs": "Contáctanos",
+    "faqs": "Preguntas Frecuentes",
+    "needHelp": "¿Necesitas Ayuda?",
+    "privacyHelpDesc": "Si tienes alguna duda o inquietud sobre tu privacidad, estamos aquí para ayudarte.",
+    "termsHelpDesc": "Si tienes alguna pregunta sobre estos Términos y Condiciones, contáctanos con confianza.",
+    "stayUpdated": "Mantente al Día",
+    "newsletterDesc": "Suscríbete para recibir consejos saludables, artículos y novedades.",
+    "subscribedMsg": "¡Suscripción confirmada!",
+    "emailPlaceholder": "Ingresa tu correo electrónico",
+    "subscribeNow": "Suscribirse",
+    "noSpam": "Sin spam. Cancela cuando quieras.",
+    "privacyHeroAlt": "Ramas de olivo, manzana verde y vaso de agua en un entorno minimalista",
+    "termsHeroAlt": "Portapapeles de lino, pluma de latón, balanza de madera, almendras y té verde",
+    "disclaimerHeroAlt": "Ramas de romero fresco, eucalipto y tazón cerámico con frutos rojos y cítricos"
+  },
+  "terms": {
+    "title": "Términos y Condiciones",
+    "subtitle": "Lee detenidamente estos términos y condiciones antes de utilizar el sitio web de Healthy Awareness.",
+    "lastUpdated": "20 de mayo de 2024",
+    "sections": [
+      {
+        "id": "acceptance",
+        "number": "1",
+        "title": "Aceptación de los Términos",
+        "icon": "FileText",
+        "content": "Al acceder y utilizar el sitio web de Healthy Awareness, aceptas quedar sujeto a estos Términos y Condiciones y a nuestra Política de Privacidad. Si no estás de acuerdo con alguna parte de estos términos, por favor no utilices nuestro sitio web."
+      },
+      {
+        "id": "use-website",
+        "number": "2",
+        "title": "Uso del Sitio Web",
+        "icon": "Monitor",
+        "content": "Te comprometes a utilizar este sitio web únicamente con fines lícitos y de manera que no infrinja los derechos de terceros ni limite o impida el uso y disfrute del sitio por parte de otras personas."
+      },
+      {
+        "id": "disclaimer",
+        "number": "3",
+        "title": "Aviso sobre el Contenido",
+        "icon": "Info",
+        "content": "La información proporcionada en Healthy Awareness tiene fines exclusivamente informativos y educativos generales, y no constituye asesoramiento médico. Consulta siempre a un profesional de la salud calificado antes de realizar cambios en tu alimentación o estilo de vida."
+      },
+      {
+        "id": "intellectual-property",
+        "number": "4",
+        "title": "Propiedad Intelectual",
+        "icon": "ShieldCheck",
+        "content": "Todo el contenido de este sitio web, incluidos textos, gráficos, logotipos, imágenes y videos, es propiedad de Healthy Awareness y está protegido por las leyes de propiedad intelectual. No puedes copiar, reproducir ni distribuir ningún contenido sin nuestro consentimiento por escrito."
+      },
+      {
+        "id": "user-accounts",
+        "number": "5",
+        "title": "Cuentas de Usuario",
+        "icon": "User",
+        "content": "Algunas funciones de nuestro sitio pueden requerir la creación de una cuenta. Eres responsable de mantener la confidencialidad de los datos de tu cuenta y de todas las actividades realizadas bajo ella."
+      },
+      {
+        "id": "user-contributions",
+        "number": "6",
+        "title": "Aportes de los Usuarios",
+        "icon": "Edit3",
+        "content": "Si envías comentarios, sugerencias o contenido a nuestro sitio web, otorgas a Healthy Awareness una licencia no exclusiva, gratuita y mundial para usar, adaptar y publicar dicho contenido con fines editoriales."
+      },
+      {
+        "id": "third-party",
+        "number": "7",
+        "title": "Enlaces a Terceros",
+        "icon": "Link",
+        "content": "Nuestro sitio web puede incluir enlaces a sitios externos para tu comodidad. No respaldamos ni asumimos responsabilidad por el contenido, las políticas de privacidad o las prácticas de sitios web de terceros."
+      },
+      {
+        "id": "liability",
+        "number": "8",
+        "title": "Limitación de Responsabilidad",
+        "icon": "AlertTriangle",
+        "content": "Healthy Awareness no será responsable de ningún daño directo, indirecto, incidental o consecuente derivado del uso o la imposibilidad de uso de este sitio web."
+      },
+      {
+        "id": "changes",
+        "number": "9",
+        "title": "Modificaciones a los Términos",
+        "icon": "RefreshCw",
+        "content": "Podemos actualizar estos Términos y Condiciones periódicamente. Cualquier cambio se publicará en esta página con la fecha actualizada. Tu uso continuo del sitio tras la publicación implica la aceptación de los nuevos términos."
+      },
+      {
+        "id": "governing-law",
+        "number": "10",
+        "title": "Legislación Aplicable",
+        "icon": "Scale",
+        "content": "Estos Términos y Condiciones se regirán e interpretarán de conformidad con las leyes de la India. Cualquier controversia relacionada con estos términos quedará sujeta a la jurisdicción exclusiva de los tribunales de Chennai, India."
+      },
+      {
+        "id": "contact-us",
+        "number": "11",
+        "title": "Contáctanos",
+        "icon": "Mail",
+        "content": "Si tienes alguna pregunta sobre estos Términos y Condiciones, por favor ponte en contacto con nosotros."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "subtitle": "Tu privacidad es muy importante para nosotros. Esta Política de Privacidad explica cómo Healthy Awareness recopila, utiliza y protege tu información.",
+    "lastUpdated": "20 de mayo de 2024",
+    "sections": [
+      {
+        "id": "info-collect",
+        "number": "1",
+        "title": "Información que Recopilamos",
+        "icon": "User",
+        "content": "Podemos recopilar los siguientes tipos de información:",
+        "bullets": [
+          "Información personal: nombre y correo electrónico cuando te suscribes o nos escribes.",
+          "Información de uso: páginas visitadas, tiempo de lectura y estadísticas agregadas de navegación.",
+          "Información del dispositivo: tipo de navegador, dirección IP, dispositivo y sistema operativo.",
+          "Cookies y tecnologías similares: para recordar tus preferencias (como modo oscuro o idioma) y analizar el tráfico del sitio."
+        ]
+      },
+      {
+        "id": "use-info",
+        "number": "2",
+        "title": "Cómo Utilizamos tu Información",
+        "icon": "Settings",
+        "content": "Utilizamos la información recopilada para:",
+        "bullets": [
+          "Operar, mantener y mejorar nuestro sitio web y guías nutricionales.",
+          "Responder a tus consultas y brindar soporte.",
+          "Enviar boletines y novedades editoriales únicamente con tu consentimiento.",
+          "Analizar el uso general y el rendimiento del sitio.",
+          "Garantizar la seguridad e integridad de la plataforma."
+        ]
+      },
+      {
+        "id": "cookies",
+        "number": "3",
+        "title": "Cookies y Tecnologías Similares",
+        "icon": "Cookie",
+        "content": "Utilizamos cookies para mejorar tu experiencia de navegación. Puedes aceptar o rechazar las cookies desde la configuración de tu navegador; desactivarlas podría limitar algunas preferencias del sitio."
+      },
+      {
+        "id": "sharing-info",
+        "number": "4",
+        "title": "Compartición de Información",
+        "icon": "Share2",
+        "content": "No vendemos, intercambiamos ni alquilamos tu información personal. Solo podemos compartir datos en los siguientes casos:",
+        "bullets": [
+          "Con proveedores de servicios confiables que nos ayudan a operar el sitio web.",
+          "Cuando lo exija la ley o para proteger nuestros derechos y seguridad."
+        ]
+      },
+      {
+        "id": "data-security",
+        "number": "5",
+        "title": "Seguridad de los Datos",
+        "icon": "Lock",
+        "content": "Aplicamos medidas técnicas y organizativas razonables para proteger tu información frente a accesos no autorizados, alteración, divulgación o destrucción."
+      },
+      {
+        "id": "rights-choices",
+        "number": "6",
+        "title": "Tus Derechos y Opciones",
+        "icon": "UserCheck",
+        "content": "En todo momento puedes:",
+        "bullets": [
+          "Solicitar acceso, corrección o eliminación de tus datos personales.",
+          "Cancelar tu suscripción a nuestros correos cuando lo desees.",
+          "Gestionar las preferencias de cookies desde la configuración de tu navegador."
+        ]
+      },
+      {
+        "id": "children-privacy",
+        "number": "7",
+        "title": "Privacidad de Menores",
+        "icon": "Users",
+        "content": "Nuestro sitio web no está dirigido a menores de 13 años y no recopilamos intencionalmente información personal de menores."
+      },
+      {
+        "id": "changes-policy",
+        "number": "8",
+        "title": "Cambios en Esta Política",
+        "icon": "Edit3",
+        "content": "Podemos actualizar esta Política de Privacidad ocasionalmente. Cualquier modificación se publicará en esta página con su fecha actualizada."
+      },
+      {
+        "id": "contact-us-privacy",
+        "number": "9",
+        "title": "Contáctanos",
+        "icon": "Mail",
+        "content": "Si tienes alguna pregunta sobre esta Política de Privacidad, por favor contáctanos."
+      }
+    ]
+  },
+  "disclaimer": {
+    "title": "Aviso Legal y Nutricional",
+    "subtitle": "La información publicada en Healthy Awareness tiene fines exclusivamente informativos y educativos generales.",
+    "introBanner": "Healthy Awareness tiene el propósito de ayudarte a tomar decisiones informadas para una vida más saludable. No obstante, es fundamental comprender los límites de la información educativa que ofrecemos.",
+    "commitmentTitle": "Nuestro Compromiso",
+    "commitmentBody": "Healthy Awareness se compromete a ofrecer información clara y respaldada por referencias nutricionales para acompañarte hacia hábitos más sanos. Nuestro objetivo es brindarte conocimiento práctico, nunca sustituir el criterio de profesionales de la salud.",
+    "commitmentCta": "Si tienes alguna inquietud específica sobre tu salud, consulta siempre a un profesional médico o nutricionista calificado.",
+    "points": [
+      {
+        "id": 1,
+        "title": "1. No Sustituye el Consejo Médico Profesional",
+        "content": "El contenido de este sitio web —incluidos textos, gráficos, imágenes, guías y demás materiales— no pretende sustituir el consejo, diagnóstico o tratamiento médico profesional. Consulta siempre a tu médico o nutricionista ante cualquier condición clínica o antes de iniciar un cambio importante de dieta, suplementación o ejercicio."
+      },
+      {
+        "id": 2,
+        "title": "2. Los Resultados Individuales Pueden Variar",
+        "content": "Cada persona tiene necesidades metabólicas, alergias y respuestas particulares frente a los alimentos y hábitos de vida. La información de este sitio puede no ser adecuada para todos los casos y los resultados varían de una persona a otra."
+      },
+      {
+        "id": 3,
+        "title": "3. Sin Garantías Específicas",
+        "content": "Aunque nos esforzamos por ofrecer datos precisos, actualizados y confiables, Healthy Awareness no otorga garantías sobre la exactitud absoluta o idoneidad individual de la información publicada, ni promete resultados clínicos concretos."
+      },
+      {
+        "id": 4,
+        "title": "4. Enlaces Externos",
+        "content": "Nuestro sitio web puede incluir enlaces a recursos externos para ampliar información. No somos responsables del contenido ni de las políticas de privacidad de sitios web de terceros."
+      },
+      {
+        "id": 5,
+        "title": "5. Responsabilidad Personal",
+        "content": "Eres responsable de tus propias decisiones de salud. Utiliza tu criterio y consulta con un profesional de la salud antes de modificar tratamientos médicos, dietas terapéuticas o planes de bienestar."
+      },
+      {
+        "id": 6,
+        "title": "6. Actualizaciones del Contenido",
+        "content": "La información de este sitio web puede actualizarse periódicamente sin previo aviso. Te invitamos a revisar este aviso legal de manera regular."
+      }
+    ]
+  }
+}

@@ -9,9 +9,9 @@
 | Priority | Language | Code | URL Prefix | Script / Font | Status | Rationale |
 | :-: | :--- | :---: | :---: | :--- | :---: | :--- |
 | 0 | **English** *(Base)* | `en` | `/` | Latin (`Geist`) | **Live** | Base encyclopedia (450+ foods, articles, recipes, tips, compare) |
-| 1 | **Spanish (Español)** | `es` | `/es/` | Latin (`Geist`) | **In Progress** | High global US/ES/LatAm traffic & RPM, Latin script, strong search demand |
-| 2 | **Hindi (हिन्दी)** | `hi` | `/hi/` | Devanagari (`Noto Sans Devanagari`) | `[ ]` Planned | Largest India audience + high WhatsApp Status viral sharing |
-| 3 | **Tamil (தமிழ்)** | `ta` | `/ta/` | Tamil (`Noto Sans Tamil`) | `[ ]` Planned | Deep alignment with regional heritage foods (*Keeraigal*, millets, palm jaggery) & low SEO competition |
+| 1 | **Spanish (Español)** | `es` | `/es/` | Latin (`Geist`) | **Live · 100% Food Parity** | High global US/ES/LatAm traffic & RPM; all 1,043 / 1,043 canonical foods localized across all 18 categories |
+| 2 | **Hindi (हिन्दी)** | `hi` | `/hi/` | Devanagari (`Noto Sans Devanagari`) | **Live · Batch 2 (200/1,043 Foods)** | Largest India audience + high WhatsApp Status viral sharing |
+| 3 | **Tamil (தமிழ்)** | `ta` | `/ta/` | Tamil (`Noto Sans Tamil`) | **Next Up** | Deep alignment with regional heritage foods (*Keeraigal*, millets, palm jaggery) & low SEO competition |
 | 4 | **Portuguese (Português)** | `pt` | `/pt/` | Latin (`Geist`) | `[ ]` Planned | Strong Brazil wellness market; reuses Latin script |
 | 5 | **Telugu (తెలుగు)** | `te` | `/te/` | Telugu (`Noto Sans Telugu`) | `[ ]` Planned | High regional & diaspora wellness search volume |
 | 6 | **French (Français)** | `fr` | `/fr/` | Latin (`Geist`) | `[ ]` Planned | High EU/Canada AdSense & affiliate RPM |
@@ -54,4 +54,28 @@ For each new language `<code >`, complete these steps in order before indexing i
   - [x] Expand to Spanish Recipes Hub (`/es/recipes/`)
   - [x] Top 50 Spanish Food Guides — Batch 1 (12 flagship foods: almonds, apple, banana, chicken-egg, spinach, oats, walnuts, avocado, salmon, turmeric, chia-seeds, broccoli)
   - [x] Top 50 Spanish Food Guides — Batch 2 (18 more popular foods -> 30 total: garlic, ginger, blueberry, quinoa, flax-seeds, pomegranate, sweet-potato, mango, plain-greek-yogurt, olive-oil, chickpeas, green-tea, carrot, orange, strawberry, tomato, pistachios, pumpkin-seeds)
-  - [ ] Expand to Remaining 20 of Top 50 Spanish Food Guides & Category Listings (`/es/healthy-foods/...`)
+  - [x] Top 50 Spanish Food Guides — Batch 3 (20 more foods -> 50/50 complete: lemon, watermelon, papaya, kiwi, pineapple, coconut, date, cucumber, beetroot, cauliflower, bell-pepper-red, onion-red, kale, brown-rice, cashews, sunflower-seeds, sesame-seeds, cinnamon, black-pepper, honey)
+  - [x] Localized Category Listings (`/es/healthy-foods/[category]/` covering all 18 categories)
+  - [x] Populate Remaining Categories (Millets, Groceries, Meats, Sprouts -> 60 Spanish Food Guides across all 18/18 categories)
+  - [x] Spanish Recipes & Articles Detail Pages (9 flagship `/es/recipes/[id]/` + 13 flagship `/es/articles/[id]/` guides with `hreflang` and sitemap entries)
+  - [x] Spanish Catalog Parity — Batch 4 (20 popular Fruits -> 80/1,043 canonical Spanish Food Guides: grape, guava, pear, peach, plum, cherry, fig, grapefruit, apricot, blackberry, raspberry, cranberry, dragon-fruit, passion-fruit, lychee, jackfruit, lime, sweet-lime, nectarine, persimmon)
+  - [x] Spanish Catalog Parity — Batch 5 (100 remaining Fruits -> 180/1,043 total; **Fruits 135/135 = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 6 (100 Vegetables -> 280/1,043 total; Vegetables 109/117)
+  - [x] Spanish Catalog Parity — Batch 7 (Remaining 8 Vegetables + 40 Greens + 47 Nuts & Seeds + 5 Seeds -> 380/1,043 total; **Vegetables 117/117, Greens 42/42, Nuts & Seeds 51/51 = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 8 (Remaining 17 Seeds + 35 Pulses + 35 Grains & Cereals + 13 Millets -> 480/1,043 total; **Seeds, Pulses, and Grains & Cereals = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 9 (Remaining 8 Millets + 22 Sprouts + 33 Cooking Oils + 28 Sweeteners + 9 Eggs -> 580/1,043 total; **Millets, Sprouts, Cooking Oils, and Sweeteners = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 10 (Remaining 20 Eggs + 39 Dairy + 36 Spices + 5 Groceries -> 680/1,043 total; **Eggs, Dairy, and Spices = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 11 (Remaining 55 Groceries + 45 Meats -> 780/1,043 total; **Groceries & Pantry = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 12 (Remaining 40 Meats + 60 Beverages -> 880/1,043 total; **Meats & Poultry = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 13 (Remaining 51 Beverages + 49 Fishes -> 980/1,043 total; **Beverages = 100% complete**)
+  - [x] Spanish Catalog Parity — Batch 14 (Final 63 Fishes -> **1,043/1,043 = 100% complete** across all 18 categories; **Fishes & Seafood = 100% complete**)
+  - [x] Spanish Guide Articles & Legal Pages Parity (Added `vegetable-cooking-guide` + `healthy-eggs-guide` -> 15 Spanish articles total, plus `/es/privacy-policy/`, `/es/terms-and-conditions/`, and `/es/disclaimer/` with symmetric `hreflang` & localized Footer links)
+
+- **Hindi (`hi`)** — Priority #2 *(200 / 1,043 Food Guides Live across 18/18 Categories)*
+  - [x] Register `hi` locale in `src/i18n/config.ts` & load `Noto Sans Devanagari`
+  - [x] Create natural Hindi UI dictionary (`src/data/i18n/hi.json`)
+  - [x] Launch `/hi/` Home, Healthy Tips, About/FAQ/Contact, and Core Directory Hubs
+  - [x] Hindi Category Listings (`/hi/healthy-foods/[category]/` covering all 18/18 categories)
+  - [x] Hindi Food Guides — Batch 1 (First 100 flagship foods across all 18/18 categories -> `100/1,043` complete in `src/data/locales/hi/foodGuidesHi.json`)
+  - [x] Hindi Catalog Parity — Batch 2 (80 Fruits + 20 Vegetables -> `200/1,043` complete in `src/data/locales/hi/foodGuidesHi.json`)
+  - [ ] Hindi Catalog Parity — Batch 3 (100 more Vegetables -> `300/1,043`)

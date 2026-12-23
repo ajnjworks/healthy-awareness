@@ -9,40 +9,41 @@ export const TopHealthBenefitsRibbon: React.FC<{ locale?: SupportedLocale }> = (
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const ribbonBenefits = [
     {
-      title: isEs ? 'Mejora' : 'Improves',
-      label: isEs ? 'Salud Cardíaca' : 'Heart Health',
+      title: isEs ? 'Mejora' : isHi ? 'बेहतर' : 'Improves',
+      label: isEs ? 'Salud Cardíaca' : isHi ? 'हृदय स्वास्थ्य' : 'Heart Health',
       icon: <Heart className="w-5 h-5 text-rose-500 fill-rose-400" />,
       bgColor: 'bg-rose-50 dark:bg-rose-950/40 border-rose-100 dark:border-rose-900/50',
     },
     {
-      title: isEs ? 'Apoya' : 'Supports',
-      label: isEs ? 'Función Cerebral' : 'Brain Function',
+      title: isEs ? 'Apoya' : isHi ? 'सहायक' : 'Supports',
+      label: isEs ? 'Función Cerebral' : isHi ? 'मस्तिष्क कार्य' : 'Brain Function',
       icon: <Brain className="w-5 h-5 text-sky-500 fill-sky-400" />,
       bgColor: 'bg-sky-50 dark:bg-sky-950/40 border-sky-100 dark:border-sky-900/50',
     },
     {
-      title: isEs ? 'Ayuda en' : 'Helps in',
-      label: isEs ? 'Control de Peso' : 'Weight Management',
+      title: isEs ? 'Ayuda en' : isHi ? 'मददगार' : 'Helps in',
+      label: isEs ? 'Control de Peso' : isHi ? 'वज़न संतुलन' : 'Weight Management',
       icon: <Scale className="w-5 h-5 text-emerald-600" />,
       bgColor: 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-100 dark:border-emerald-900/50',
     },
     {
-      title: isEs ? 'Regula' : 'Controls',
-      label: isEs ? 'Azúcar en Sangre' : 'Blood Sugar',
+      title: isEs ? 'Regula' : isHi ? 'नियंत्रक' : 'Controls',
+      label: isEs ? 'Azúcar en Sangre' : isHi ? 'ब्लड शुगर' : 'Blood Sugar',
       icon: <Droplet className="w-5 h-5 text-red-500 fill-red-400" />,
       bgColor: 'bg-red-50 dark:bg-red-950/40 border-red-100 dark:border-red-900/50',
     },
     {
-      title: isEs ? 'Rico en' : 'Rich in',
-      label: isEs ? 'Antioxidantes' : 'Antioxidants',
+      title: isEs ? 'Rico en' : isHi ? 'समृद्ध' : 'Rich in',
+      label: isEs ? 'Antioxidantes' : isHi ? 'एंटीऑक्सीडेंट्स' : 'Antioxidants',
       icon: <Shield className="w-5 h-5 text-amber-500 fill-amber-400" />,
       bgColor: 'bg-amber-50 dark:bg-amber-950/40 border-amber-100 dark:border-amber-900/50',
     },
     {
-      title: isEs ? 'Favorece' : 'Promotes',
-      label: isEs ? 'Piel Saludable' : 'Healthy Skin',
+      title: isEs ? 'Favorece' : isHi ? 'निखार' : 'Promotes',
+      label: isEs ? 'Piel Saludable' : isHi ? 'स्वस्थ त्वचा' : 'Healthy Skin',
       icon: <Sparkles className="w-5 h-5 text-purple-500 fill-purple-400" />,
       bgColor: 'bg-purple-50 dark:bg-purple-950/40 border-purple-100 dark:border-purple-900/50',
     },
@@ -51,7 +52,7 @@ export const TopHealthBenefitsRibbon: React.FC<{ locale?: SupportedLocale }> = (
   return (
     <section className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
       <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-        {isEs ? 'Beneficios Clave para tu Salud' : 'Top Health Benefits'}
+        {isEs ? 'Beneficios Clave para tu Salud' : isHi ? 'प्रमुख स्वास्थ्य लाभ' : 'Top Health Benefits'}
       </h3>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">

@@ -22,6 +22,7 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const [shareModalMode, setShareModalMode] = useState<'share' | 'status' | null>(null);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
 
@@ -100,7 +101,9 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
                     aria-label={`Download WhatsApp, Instagram & Facebook Food Status Card for ${food.name}`}
                   >
                     <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>{isEs ? 'Tarjeta de Alimento' : 'Food Status Card'}</span>
+                    <span>
+                      {isEs ? 'Tarjeta de Alimento' : isHi ? 'फ़ूड स्टेटस कार्ड' : 'Food Status Card'}
+                    </span>
                   </button>
 
                   <div
@@ -109,6 +112,8 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
                   >
                     {isEs
                       ? 'Tarjeta de Alimento para WhatsApp / Instagram / Facebook'
+                      : isHi
+                      ? 'WhatsApp / Instagram / Facebook फ़ूड स्टेटस कार्ड'
                       : 'WhatsApp / Instagram / Facebook Food Status Card'}
                   </div>
                 </div>
@@ -117,11 +122,11 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
                   type="button"
                   onClick={() => setShareModalMode('share')}
                   className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-200 dark:hover:bg-emerald-950/60 dark:hover:text-emerald-300 dark:hover:border-emerald-800 transition-colors cursor-pointer shadow-2xs"
-                  title={isEs ? `Compartir ${food.name}` : `Share ${food.name}`}
-                  aria-label={isEs ? `Compartir ${food.name}` : `Share ${food.name}`}
+                  title={isEs ? `Compartir ${food.name}` : isHi ? `${food.name} साझा करें` : `Share ${food.name}`}
+                  aria-label={isEs ? `Compartir ${food.name}` : isHi ? `${food.name} साझा करें` : `Share ${food.name}`}
                 >
                   <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>{isEs ? 'Compartir' : 'Share'}</span>
+                  <span>{isEs ? 'Compartir' : isHi ? 'साझा करें' : 'Share'}</span>
                 </button>
               </div>
             )}
@@ -145,15 +150,21 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
           {/* Quick Metadata Stats Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2">
             <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">{isEs ? 'Tipo' : 'Type'}</span>
+              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
+                {isEs ? 'Tipo' : isHi ? 'प्रकार' : 'Type'}
+              </span>
               <p className="text-sm font-bold text-slate-900 dark:text-white">{food.type}</p>
             </div>
             <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">{isEs ? 'Origen' : 'Origin'}</span>
+              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
+                {isEs ? 'Origen' : isHi ? 'मूल स्रोत' : 'Origin'}
+              </span>
               <p className="text-sm font-bold text-slate-900 dark:text-white">{food.origin}</p>
             </div>
             <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">{isEs ? 'Calorías' : 'Calories'}</span>
+              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
+                {isEs ? 'Calorías' : isHi ? 'कैलोरी' : 'Calories'}
+              </span>
               <p className="text-sm font-bold text-slate-900 dark:text-white">{food.calories}</p>
             </div>
             <div
@@ -168,7 +179,17 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
                   isDanger ? 'text-rose-600 dark:text-rose-400' : 'text-slate-400 dark:text-slate-500'
                 }`}
               >
-                {isDanger ? (isEs ? 'Precaución' : 'Awareness Note') : (isEs ? 'Ideal Para' : 'Best For')}
+                {isDanger
+                  ? isEs
+                    ? 'Precaución'
+                    : isHi
+                    ? 'सावधानी नोट'
+                    : 'Awareness Note'
+                  : isEs
+                  ? 'Ideal Para'
+                  : isHi
+                  ? 'किसके लिए उत्तम'
+                  : 'Best For'}
               </span>
               <p className={`text-sm font-bold ${isDanger ? 'text-rose-900 dark:text-rose-200' : 'text-slate-900 dark:text-white'}`}>
                 {food.bestFor}

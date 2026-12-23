@@ -45,6 +45,7 @@ export default function SeasonalFoodsClient({
   locale = 'en',
 }: SeasonalFoodsClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Seasonal Foods');
@@ -53,6 +54,7 @@ export default function SeasonalFoodsClient({
   const [subscribed, setSubscribed] = useState(false);
 
   const homePath = localizePath('/', locale);
+  const foodsPath = localizePath('/healthy-foods', locale);
   const seasonalPath = localizePath('/seasonal-foods', locale);
 
   const handleNavClick = (navItem: string) => {
@@ -60,7 +62,7 @@ export default function SeasonalFoodsClient({
     if (navItem === 'Home') {
       router.push(homePath);
     } else if (navItem === 'Foods') {
-      router.push('/healthy-foods');
+      router.push(foodsPath);
     } else if (navItem === 'Seasonal Foods') {
       router.push(seasonalPath);
     } else {
@@ -117,7 +119,11 @@ export default function SeasonalFoodsClient({
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: isEs ? 'Guía de Alimentos de Temporada' : 'Seasonal Foods Guide',
+            name: isHi
+              ? 'मौसमी खाद्य गाइड'
+              : isEs
+                ? 'Guía de Alimentos de Temporada'
+                : 'Seasonal Foods Guide',
             description: seasonalRaw.hero.description,
             url: buildAbsoluteSiteUrl(seasonalPath),
           }),
@@ -137,7 +143,7 @@ export default function SeasonalFoodsClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
           items={[{ label: seasonalRaw.hero.title }]}
         />
@@ -178,7 +184,13 @@ export default function SeasonalFoodsClient({
             </div>
           }
           heroImage="/images/banners/seasonal-foods.webp"
-          heroAlt={isEs ? 'Canasta de frutas y verduras de temporada' : 'Seasonal Basket'}
+          heroAlt={
+            isHi
+              ? 'मौसमी फलों और सब्ज़ियों की टोकरी'
+              : isEs
+                ? 'Canasta de frutas y verduras de temporada'
+                : 'Seasonal Basket'
+          }
         />
 
         {/* 2. SEASON TABS BAR */}
@@ -226,12 +238,18 @@ export default function SeasonalFoodsClient({
                     key={food.id}
                     role="link"
                     tabIndex={0}
-                    aria-label={isEs ? `Ver detalles nutricionales de ${food.name}` : `View nutrition details for ${food.name}`}
-                    onClick={() => router.push(getFoodUrl(food.id))}
+                    aria-label={
+                      isHi
+                        ? `${food.name} का पोषण विवरण देखें`
+                        : isEs
+                          ? `Ver detalles nutricionales de ${food.name}`
+                          : `View nutrition details for ${food.name}`
+                    }
+                    onClick={() => router.push(localizePath(getFoodUrl(food.id), locale))}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
-                        router.push(getFoodUrl(food.id));
+                        router.push(localizePath(getFoodUrl(food.id), locale));
                       }
                     }}
                     className="group bg-white dark:bg-slate-900 rounded-3xl p-3.5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
@@ -267,13 +285,15 @@ export default function SeasonalFoodsClient({
 
               <div className="flex justify-center pt-2">
                 <button
-                  onClick={() => router.push('/healthy-foods')}
+                  onClick={() => router.push(foodsPath)}
                   className="inline-flex items-center gap-1.5 px-6 py-2.5 rounded-full border border-emerald-500 text-emerald-700 dark:text-emerald-400 text-xs font-bold hover:bg-emerald-50 dark:hover:bg-emerald-950/60 transition-colors shadow-xs cursor-pointer"
                 >
                   <span>
-                    {isEs
-                      ? `Ver Todos los Alimentos de ${activeSeason.name}`
-                      : `View All ${activeSeason.name} Foods`}
+                    {isHi
+                      ? `${activeSeason.name} के सभी खाद्य पदार्थ देखें`
+                      : isEs
+                        ? `Ver Todos los Alimentos de ${activeSeason.name}`
+                        : `View All ${activeSeason.name} Foods`}
                   </span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
@@ -283,7 +303,11 @@ export default function SeasonalFoodsClient({
             {/* Why Eat Seasonal? Section */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">
               <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
-                {isEs ? '¿Por Qué Comer Alimentos de Temporada?' : 'Why Eat Seasonal?'}
+                {isHi
+                  ? 'मौसमी खाद्य पदार्थ क्यों खाएँ?'
+                  : isEs
+                    ? '¿Por Qué Comer Alimentos de Temporada?'
+                    : 'Why Eat Seasonal?'}
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -309,19 +333,21 @@ export default function SeasonalFoodsClient({
                   </div>
                   <div className="space-y-0.5">
                     <h4 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-                      {isEs ? 'Consejo' : 'Tip'}
+                      {isHi ? 'सुझाव' : isEs ? 'Consejo' : 'Tip'}
                     </h4>
                     <p className="text-xs text-slate-700 dark:text-slate-300 font-medium leading-relaxed max-w-lg">
-                      {isEs
-                        ? 'Incluye una variedad de frutas, verduras, cereales integrales y hierbas de temporada cada día para aprovechar al máximo sus nutrientes.'
-                        : 'Try to include a variety of seasonal fruits, vegetables, whole grains and herbs in your daily diet for maximum health benefits.'}
+                      {isHi
+                        ? 'अधिकतम स्वास्थ्य लाभ के लिए अपने दैनिक आहार में विविध मौसमी फल, सब्ज़ियाँ, साबुत अनाज और जड़ी-बूटियाँ शामिल करें।'
+                        : isEs
+                          ? 'Incluye una variedad de frutas, verduras, cereales integrales y hierbas de temporada cada día para aprovechar al máximo sus nutrientes.'
+                          : 'Try to include a variety of seasonal fruits, vegetables, whole grains and herbs in your daily diet for maximum health benefits.'}
                     </p>
                   </div>
                 </div>
 
                 <img
                   src="/images/tips/tip-2-rainbow-plants.webp"
-                  alt={isEs ? 'Ensalada fresca de temporada' : 'Seasonal Salad'}
+                  alt={isHi ? 'ताज़ा मौसमी सलाद' : isEs ? 'Ensalada fresca de temporada' : 'Seasonal Salad'}
                   className="w-16 h-16 rounded-2xl object-cover shrink-0"
                 />
               </div>
@@ -334,12 +360,14 @@ export default function SeasonalFoodsClient({
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <div className="space-y-0.5">
                 <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                  {isEs ? 'Calendario Estacional' : 'Seasonal Calendar'}
+                  {isHi ? 'मौसमी कैलेंडर' : isEs ? 'Calendario Estacional' : 'Seasonal Calendar'}
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                  {isEs
-                    ? 'Descubre qué alimentos destacan en cada estación.'
-                    : "Know what's in season all year round."}
+                  {isHi
+                    ? 'जानें कि हर मौसम में कौन-से खाद्य पदार्थ सबसे ताज़ा रहते हैं।'
+                    : isEs
+                      ? 'Descubre qué alimentos destacan en cada estación.'
+                      : "Know what's in season all year round."}
                 </p>
               </div>
 
@@ -375,7 +403,7 @@ export default function SeasonalFoodsClient({
                   onClick={() => setActiveTab('summer')}
                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isEs ? 'Ver Calendario Completo' : 'View Full Calendar'}</span>
+                  <span>{isHi ? 'पूरा कैलेंडर देखें' : isEs ? 'Ver Calendario Completo' : 'View Full Calendar'}</span>
                   <ArrowRight className="w-3 h-3" />
                 </button>
               </div>
@@ -388,7 +416,7 @@ export default function SeasonalFoodsClient({
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                  {isEs ? 'Principales Beneficios' : 'Top Benefits'}
+                  {isHi ? 'प्रमुख लाभ' : isEs ? 'Principales Beneficios' : 'Top Benefits'}
                 </h3>
               </div>
 
@@ -405,7 +433,7 @@ export default function SeasonalFoodsClient({
             {/* Card 3: Popular Seasonal Foods */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isEs ? 'Populares de Temporada' : 'Popular Seasonal Foods'}
+                {isHi ? 'लोकप्रिय मौसमी आहार' : isEs ? 'Populares de Temporada' : 'Popular Seasonal Foods'}
               </h3>
 
               <div className="space-y-3">
@@ -428,10 +456,10 @@ export default function SeasonalFoodsClient({
 
               <div className="pt-1 text-center">
                 <button
-                  onClick={() => router.push('/healthy-foods')}
+                  onClick={() => router.push(foodsPath)}
                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isEs ? 'Explorar Todos los Alimentos' : 'View All Foods'}</span>
+                  <span>{isHi ? 'सभी खाद्य पदार्थ देखें' : isEs ? 'Explorar Todos los Alimentos' : 'View All Foods'}</span>
                   <ArrowRight className="w-3 h-3" />
                 </button>
               </div>
@@ -445,25 +473,27 @@ export default function SeasonalFoodsClient({
                   <Mail className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-emerald-700 dark:text-emerald-400">
-                  {isEs ? '¡Mantente al Día!' : 'Stay Updated!'}
+                  {isHi ? 'ताज़ा जानकारी पाएँ!' : isEs ? '¡Mantente al Día!' : 'Stay Updated!'}
                 </h3>
               </div>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-                {isEs
-                  ? 'Recibe guías estacionales, recetas y consejos prácticos de nutrición.'
-                  : 'Get seasonal food tips, recipes and health articles straight to your inbox.'}
+                {isHi
+                  ? 'मौसमी आहार सुझाव, रेसिपी और स्वास्थ्य लेख सीधे अपने इनबॉक्स में पाएँ।'
+                  : isEs
+                    ? 'Recibe guías estacionales, recetas y consejos prácticos de nutrición.'
+                    : 'Get seasonal food tips, recipes and health articles straight to your inbox.'}
               </p>
 
               {subscribed ? (
                 <div className="p-3 rounded-xl bg-emerald-50 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 text-xs font-bold text-center">
-                  {isEs ? '¡Gracias por suscribirte!' : 'Thank you for subscribing!'}
+                  {isHi ? 'सदस्यता लेने के लिए धन्यवाद!' : isEs ? '¡Gracias por suscribirte!' : 'Thank you for subscribing!'}
                 </div>
               ) : (
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
-                    aria-label={isEs ? 'Correo electrónico' : 'Email address for updates'}
-                    placeholder={isEs ? 'Ingresa tu correo' : 'Enter your email'}
+                    aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico' : 'Email address for updates'}
+                    placeholder={isHi ? 'अपना ईमेल दर्ज करें' : isEs ? 'Ingresa tu correo' : 'Enter your email'}
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
@@ -473,12 +503,12 @@ export default function SeasonalFoodsClient({
                     type="submit"
                     className="w-full py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-all shadow-xs cursor-pointer"
                   >
-                    {isEs ? 'Suscribirse' : 'Subscribe Now'}
+                    {isHi ? 'अभी सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe Now'}
                   </button>
                 </form>
               )}
               <p className="text-[11px] text-slate-400 text-center font-medium">
-                {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                {isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता समाप्त करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
               </p>
             </div>
             )}
@@ -489,20 +519,24 @@ export default function SeasonalFoodsClient({
         <div className="relative rounded-3xl bg-gradient-to-r from-emerald-50 to-green-100 dark:from-emerald-950/60 dark:to-green-950/40 p-6 sm:p-8 border border-emerald-100 dark:border-emerald-900/60 overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1 max-w-xl">
             <h3 className="text-lg sm:text-xl font-extrabold text-emerald-950 dark:text-emerald-200">
-              {isEs
-                ? 'Come de Temporada. Come Natural. Vive Mejor.'
-                : 'Eat Seasonal. Eat Natural. Live Better.'}
+              {isHi
+                ? 'मौसमी खाएँ, प्राकृतिक खाएँ, बेहतर जिएँ।'
+                : isEs
+                  ? 'Come de Temporada. Come Natural. Vive Mejor.'
+                  : 'Eat Seasonal. Eat Natural. Live Better.'}
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-              {isEs
-                ? 'Elegir alimentos de estación es un paso sencillo hacia una vida más sana y sostenible.'
-                : 'Choose seasonal foods and take a step towards a healthier you and a healthier planet.'}
+              {isHi
+                ? 'मौसमी आहार चुनें और अपने बेहतर स्वास्थ्य व धरती की सेहत की ओर एक आसान कदम बढ़ाएँ।'
+                : isEs
+                  ? 'Elegir alimentos de estación es un paso sencillo hacia una vida más sana y sostenible.'
+                  : 'Choose seasonal foods and take a step towards a healthier you and a healthier planet.'}
             </p>
           </div>
 
           <img
             src="/images/tips/tip-8-vitamin-c-fruits.webp"
-            alt={isEs ? 'Frutas y pimientos frescos de temporada' : 'Fresh Peppers & Produce'}
+            alt={isHi ? 'ताज़े मौसमी फल और सब्ज़ियाँ' : isEs ? 'Frutas y pimientos frescos de temporada' : 'Fresh Peppers & Produce'}
             className="w-48 h-28 object-cover rounded-2xl shrink-0"
           />
         </div>

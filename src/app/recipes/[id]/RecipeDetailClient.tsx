@@ -9,6 +9,7 @@ import { Footer } from '@/components/layout/Footer';
 import { Breadcrumb } from '@/components/common/Breadcrumb';
 import { ShareFoodModal } from '@/components/modals/ShareFoodModal';
 import type { EnrichedRecipe } from '@/utils/recipeHelper';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
 import { buildAbsoluteSiteUrl, buildBreadcrumbJsonLd, SITE_NAME } from '@/utils/seoBase';
 import {
   Clock,
@@ -32,9 +33,12 @@ import {
 
 export default function RecipeDetailClient({
   initialRecipe = null,
+  locale = 'en',
 }: {
   initialRecipe?: EnrichedRecipe | null;
+  locale?: SupportedLocale;
 }) {
+  const isEs = locale === 'es';
   const router = useRouter();
   const { darkMode, toggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Healthy Recipes');
@@ -65,16 +69,17 @@ export default function RecipeDetailClient({
 
   if (!recipe) {
     return (
-      <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col">
+      <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col">
         <Navbar
           darkMode={darkMode}
           onToggleDarkMode={toggleDarkMode}
           activeNav={activeNav}
+          locale={locale}
           onNavClick={(item) => {
             setActiveNav(item);
-            if (item === 'Home') router.push('/');
-            else if (item === 'Healthy Foods') router.push('/healthy-foods');
-            else if (item === 'Healthy Recipes') router.push('/recipes');
+            if (item === 'Home') router.push(localizePath('/', locale));
+            else if (item === 'Healthy Foods') router.push(localizePath('/healthy-foods', locale));
+            else if (item === 'Healthy Recipes') router.push(localizePath('/recipes', locale));
           }}
         />
         <main id="main-content" tabIndex={-1} className="flex-1 max-w-4xl mx-auto px-4 py-16 text-center space-y-6 flex flex-col items-center justify-center">
@@ -82,33 +87,37 @@ export default function RecipeDetailClient({
             <Utensils className="w-10 h-10" />
           </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
-            Recipe Not Found
+            {isEs ? 'Receta No Encontrada' : 'Recipe Not Found'}
           </h1>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md">
-            We couldn't find the recipe you're looking for. It may have been relocated or updated.
+            {isEs
+              ? 'No encontramos la receta que buscas. Es posible que se haya movido o actualizado.'
+              : "We couldn't find the recipe you're looking for. It may have been relocated or updated."}
           </p>
           <Link
-            href="/recipes"
+            href={localizePath('/recipes', locale)}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-emerald-600 text-white font-bold text-sm shadow-md hover:bg-emerald-700 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            Browse All Recipes
+            {isEs ? 'Ver Todas las Recetas' : 'Browse All Recipes'}
           </Link>
         </main>
-        <Footer />
+        <Footer locale={locale} />
       </div>
     );
   }
 
+  const recipesIndexPath = localizePath('/recipes', locale);
+  const homePath = localizePath('/', locale);
   const breadcrumbItems = [
-    { label: 'Healthy Recipes', path: '/recipes' },
+    { label: isEs ? 'Recetas Saludables' : 'Healthy Recipes', path: recipesIndexPath },
     { label: recipe.title },
   ];
 
-  const recipePath = `/recipes/${recipe.id}`;
+  const recipePath = isEs ? `/es/recipes/${recipe.id}` : `/recipes/${recipe.id}`;
 
   return (
-    <div className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+    <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
       {/* Schema.org Recipe + Breadcrumb JSON-LD */}
       <script
         type="application/ld+json"
@@ -141,8 +150,8 @@ export default function RecipeDetailClient({
                 },
               },
               buildBreadcrumbJsonLd([
-                { name: 'Home', path: '/' },
-                { name: 'Healthy Recipes', path: '/recipes' },
+                { name: isEs ? 'Inicio' : 'Home', path: homePath },
+                { name: isEs ? 'Recetas Saludables' : 'Healthy Recipes', path: recipesIndexPath },
                 { name: recipe.title, path: recipePath },
               ]),
             ],
@@ -155,18 +164,19 @@ export default function RecipeDetailClient({
         darkMode={darkMode}
         onToggleDarkMode={toggleDarkMode}
         activeNav={activeNav}
+        locale={locale}
         onNavClick={(item) => {
           setActiveNav(item);
-          if (item === 'Home') router.push('/');
-          else if (item === 'Healthy Foods') router.push('/healthy-foods');
-          else if (item === 'Healthy Recipes') router.push('/recipes');
+          if (item === 'Home') router.push(homePath);
+          else if (item === 'Healthy Foods') router.push(localizePath('/healthy-foods', locale));
+          else if (item === 'Healthy Recipes') router.push(recipesIndexPath);
         }}
       />
 
       {/* Main Container */}
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb Navigation */}
-        <Breadcrumb items={breadcrumbItems} />
+        <Breadcrumb items={breadcrumbItems} homeLabel={isEs ? 'Inicio' : 'Home'} homeHref={homePath} />
 
         {/* Hero Section */}
         <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">
@@ -277,7 +287,7 @@ export default function RecipeDetailClient({
                     title="Share recipe card & status card"
                   >
                     <Share2 className="w-3.5 h-3.5" />
-                    <span>Share Card</span>
+                    <span>{isEs ? 'Compartir Tarjeta' : 'Share Card'}</span>
                   </button>
                 </div>
               </div>
@@ -299,7 +309,7 @@ export default function RecipeDetailClient({
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Prep Time</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isEs ? 'Preparación' : 'Prep Time'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.prepTime}</span>
                   </div>
                 </div>
@@ -309,7 +319,7 @@ export default function RecipeDetailClient({
                     <Utensils className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Cook Time</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isEs ? 'Cocción' : 'Cook Time'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.cookTime}</span>
                   </div>
                 </div>
@@ -319,7 +329,7 @@ export default function RecipeDetailClient({
                     <Users className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Servings</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isEs ? 'Porciones' : 'Servings'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.servings}</span>
                   </div>
                 </div>
@@ -329,7 +339,7 @@ export default function RecipeDetailClient({
                     <Flame className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Calories</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isEs ? 'Calorías' : 'Calories'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.calories}</span>
                   </div>
                 </div>
@@ -350,7 +360,7 @@ export default function RecipeDetailClient({
                     )}
                     <div>
                       <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                        Featuring Wholesome Food
+                        {isEs ? 'Ingrediente Natural Destacado' : 'Featuring Wholesome Food'}
                       </span>
                       <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
                         {recipe.foodName}
@@ -361,7 +371,7 @@ export default function RecipeDetailClient({
                     href={recipe.foodUrl}
                     className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors shrink-0"
                   >
-                    <span>View Nutrition</span>
+                    <span>{isEs ? 'Ver Nutrición' : 'View Nutrition'}</span>
                     <ExternalLink className="w-3 h-3" />
                   </Link>
                 </div>
@@ -383,10 +393,10 @@ export default function RecipeDetailClient({
                   </div>
                   <div>
                     <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                      Ingredients
+                      {isEs ? 'Ingredientes' : 'Ingredients'}
                     </h3>
                     <p className="text-[11px] text-slate-500 font-medium">
-                      Check items as you prep
+                      {isEs ? 'Marca cada ingrediente mientras preparas' : 'Check items as you prep'}
                     </p>
                   </div>
                 </div>
@@ -444,10 +454,10 @@ export default function RecipeDetailClient({
                 </div>
                 <div>
                   <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                    Estimated Nutrition
+                    {isEs ? 'Nutrición Estimada' : 'Estimated Nutrition'}
                   </h3>
                   <p className="text-[11px] text-slate-500 font-medium">
-                    Per serving breakdown
+                    {isEs ? 'Desglose por porción' : 'Per serving breakdown'}
                   </p>
                 </div>
               </div>
@@ -469,7 +479,9 @@ export default function RecipeDetailClient({
               </div>
 
               <p className="text-[10px] text-slate-400 font-medium leading-relaxed italic">
-                *Nutritional values are calculated based on wholesome standard culinary portions and may vary depending on exact ingredient sourcing.
+                {isEs
+                  ? '*Los valores nutricionales se calculan según porciones culinarias estándar y pueden variar ligeramente según los ingredientes utilizados.'
+                  : '*Nutritional values are calculated based on wholesome standard culinary portions and may vary depending on exact ingredient sourcing.'}
               </p>
             </div>
           </div>
@@ -485,15 +497,15 @@ export default function RecipeDetailClient({
                   </div>
                   <div>
                     <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-                      Step-by-Step Instructions
+                      {isEs ? 'Instrucciones Paso a Paso' : 'Step-by-Step Instructions'}
                     </h3>
                     <p className="text-[11px] text-slate-500 font-medium">
-                      Follow along for the perfect healthy preparation
+                      {isEs ? 'Sigue cada paso para una preparación saludable perfecta' : 'Follow along for the perfect healthy preparation'}
                     </p>
                   </div>
                 </div>
                 <span className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
-                  {Object.values(completedSteps).filter(Boolean).length} of {recipe.instructions.length} done
+                  {Object.values(completedSteps).filter(Boolean).length} {isEs ? 'de' : 'of'} {recipe.instructions.length} {isEs ? 'listos' : 'done'}
                 </span>
               </div>
 
@@ -552,7 +564,7 @@ export default function RecipeDetailClient({
                   <Lightbulb className="w-5 h-5 fill-amber-400" />
                 </div>
                 <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                  Chef&apos;s Nutrition &amp; Culinary Tips
+                  {isEs ? 'Consejos Culinarios y Nutricionales del Chef' : "Chef's Nutrition & Culinary Tips"}
                 </h3>
               </div>
 
@@ -569,11 +581,11 @@ export default function RecipeDetailClient({
             {/* Navigation CTA Bar */}
             <div className="p-5 rounded-3xl bg-slate-100/80 dark:bg-slate-900 border border-slate-200/60 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
               <Link
-                href="/recipes"
+                href={recipesIndexPath}
                 className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" />
-                <span>Explore More Healthy Recipes</span>
+                <span>{isEs ? 'Explorar Más Recetas Saludables' : 'Explore More Healthy Recipes'}</span>
               </Link>
 
               {recipe.foodUrl && (
@@ -581,7 +593,7 @@ export default function RecipeDetailClient({
                   href={recipe.foodUrl}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors"
                 >
-                  <span>Learn More About {recipe.foodName}</span>
+                  <span>{isEs ? `Ver Guía de ${recipe.foodName}` : `Learn More About ${recipe.foodName}`}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               )}
@@ -591,7 +603,7 @@ export default function RecipeDetailClient({
       </main>
 
       {/* Footer */}
-      <Footer />
+      <Footer locale={locale} />
 
       <ShareFoodModal
         isOpen={isShareModalOpen}
@@ -603,9 +615,13 @@ export default function RecipeDetailClient({
         tags={[recipe.prepTime, recipe.calories, recipe.difficulty, recipe.servings].filter(Boolean)}
         sharePath={recipePath}
         useStatusCard={true}
-        modalTitle="Share Recipe"
-        cardLabel="HEALTHY RECIPE"
-        downloadLabel="Download Recipe Status Card (WhatsApp, Instagram, Facebook)"
+        modalTitle={isEs ? 'Compartir Receta' : 'Share Recipe'}
+        cardLabel={isEs ? 'RECETA SALUDABLE' : 'HEALTHY RECIPE'}
+        downloadLabel={
+          isEs
+            ? 'Descargar Tarjeta de Estado (WhatsApp, Instagram, Facebook)'
+            : 'Download Recipe Status Card (WhatsApp, Instagram, Facebook)'
+        }
       />
     </div>
   );

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Medical & Nutritional Disclaimer',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/disclaimer',
   keywords: ['medical disclaimer', 'nutrition disclaimer'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/disclaimer/`,
+    es: `${SITE_URL}/es/disclaimer/`,
+    'x-default': `${SITE_URL}/disclaimer/`,
+  },
 });
 
 export default function RouteLayout({

@@ -68,6 +68,7 @@ export default function AboutUsClient({
   locale = 'en',
 }: AboutUsClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('About Us');
@@ -128,7 +129,11 @@ export default function AboutUsClient({
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'AboutPage',
-            name: isEs ? 'Sobre Nosotros - Healthy Awareness' : 'About Us - Healthy Awareness',
+            name: isEs
+              ? 'Sobre Nosotros - Healthy Awareness'
+              : isHi
+              ? 'हमारे बारे में - Healthy Awareness'
+              : 'About Us - Healthy Awareness',
             url: buildAbsoluteSiteUrl(aboutPath),
             description: aboutData.hero.subtitle,
           }),
@@ -148,9 +153,9 @@ export default function AboutUsClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isEs ? 'Inicio' : isHi ? 'होम' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? 'Sobre Nosotros' : 'About Us' }]}
+          items={[{ label: isEs ? 'Sobre Nosotros' : isHi ? 'हमारे बारे में' : 'About Us' }]}
         />
 
         {/* 1. HERO SECTION (Split Screen Banner) */}
@@ -187,6 +192,8 @@ export default function AboutUsClient({
           heroAlt={
             isEs
               ? 'Familia disfrutando ensaladas frescas, frutos rojos, aguacate y cítricos en una mesa soleada'
+              : isHi
+              ? 'धूप में सजी मेज़ पर ताज़े सलाद, बेरी, एवोकाडो और संतरे का आनंद लेता परिवार'
               : 'Happy family sharing fresh salads, berries, avocado, and oranges around a sunlit dining table'
           }
         />
@@ -199,7 +206,7 @@ export default function AboutUsClient({
               <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden shadow-lg border-4 border-white dark:border-slate-800 shrink-0">
                 <img
                   src={aboutData.purpose.graphic}
-                  alt={isEs ? 'Tazón de verduras frescas' : 'Fresh vegetables bowl'}
+                  alt={isEs ? 'Tazón de verduras frescas' : isHi ? 'ताज़ी सब्ज़ियों का बाउल' : 'Fresh vegetables bowl'}
                   onError={(e) => {
                     (e.target as HTMLImageElement).src = '/images/tips/tip-2-rainbow-plants.webp';
                   }}
@@ -338,7 +345,9 @@ export default function AboutUsClient({
         {/* 4. WHAT WE PROVIDE RIBBON BAR */}
         <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-5 text-center">
           <h3 className="text-sm font-extrabold text-emerald-700 dark:text-emerald-400 uppercase tracking-widest flex items-center justify-center gap-2">
-            <span>🌿</span> {isEs ? 'QUÉ OFRECEMOS' : 'WHAT WE PROVIDE'} <span>🌿</span>
+            <span>🌿</span>{' '}
+            {isEs ? 'QUÉ OFRECEMOS' : isHi ? 'हम क्या प्रदान करते हैं' : 'WHAT WE PROVIDE'}{' '}
+            <span>🌿</span>
           </h3>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
@@ -372,7 +381,7 @@ export default function AboutUsClient({
               <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden shadow-lg border-4 border-white dark:border-slate-800 shrink-0">
                 <img
                   src={aboutData.cta.graphic}
-                  alt={isEs ? 'Frutas frescas saludables' : 'Heart shaped fruit collection'}
+                  alt={isEs ? 'Frutas frescas saludables' : isHi ? 'ताज़े सेहतमंद फल' : 'Heart shaped fruit collection'}
                   onError={(e) => {
                     (e.target as HTMLImageElement).src = '/images/articles/eat-fruits.webp';
                   }}
@@ -396,7 +405,7 @@ export default function AboutUsClient({
 
               <div className="pt-2">
                 <button
-                  onClick={() => router.push('/healthy-foods')}
+                  onClick={() => router.push(localizePath('/healthy-foods', locale))}
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer"
                 >
                   <span>{aboutData.cta.buttonText}</span>
@@ -427,7 +436,11 @@ export default function AboutUsClient({
         {/* 6. HEALTHY AWARENESS IN NUMBERS */}
         <section className="space-y-5 text-center">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-            {isEs ? 'Healthy Awareness en Números' : 'Healthy Awareness in Numbers'}
+            {isEs
+              ? 'Healthy Awareness en Números'
+              : isHi
+              ? 'आँकड़ों में Healthy Awareness'
+              : 'Healthy Awareness in Numbers'}
           </h3>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">

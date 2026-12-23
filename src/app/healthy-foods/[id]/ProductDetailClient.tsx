@@ -70,6 +70,7 @@ export default function ProductDetailClient({
   locale = 'en',
 }: ProductDetailClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const params = useParams();
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
@@ -249,29 +250,29 @@ export default function ProductDetailClient({
 
   const getCategoryInfo = (cat: string) => {
     const c = (cat || '').toLowerCase();
-    if (c.includes('spice') || c.includes('herb')) return { label: isEs ? 'Especias y Hierbas' : 'Spices & Herbs', path: '/healthy-foods/spices' };
-    if (c.includes('dairy') || c.includes('milk') || c.includes('lácteo')) return { label: isEs ? 'Leche y Lácteos' : 'Milk & Dairy', path: '/healthy-foods/dairy' };
-    if (c.includes('millet') || c.includes('mijo')) return { label: isEs ? 'Mijos' : 'Millets', path: '/healthy-foods/millets' };
-    if (c.includes('pulse') || c.includes('dal') || c.includes('legume') || c.includes('legumbre')) return { label: isEs ? 'Legumbres y Lentejas' : 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' };
-    if (c === 'seeds' || c.includes('seed') || c.includes('semilla')) return { label: isEs ? 'Semillas' : 'Seeds', path: '/healthy-foods/seeds' };
-    if (c.includes('sweetener') || c.includes('sugar') || c.includes('endulzante')) return { label: isEs ? 'Endulzantes' : 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' };
-    if (c.includes('beverage') || c.includes('drink') || c.includes('bebida')) return { label: isEs ? 'Bebidas' : 'Beverages', path: '/healthy-foods/beverages' };
-    if (c.includes('oil') || c.includes('fat') || c.includes('aceite')) return { label: isEs ? 'Aceites y Grasas' : 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' };
-    if (c.includes('grain') || c.includes('cereal') || c.includes('flour') || c.includes('rice')) return { label: isEs ? 'Cereales y Granos' : 'Grains & Cereals', path: '/healthy-foods/grains-cereals' };
-    if (c.includes('fish') || c.includes('seafood') || c.includes('pescado')) return { label: isEs ? 'Pescados y Mariscos' : 'Fish & Seafood', path: '/healthy-foods/fishes' };
-    if (c.includes('meat') || c.includes('poultry') || c.includes('carne')) return { label: isEs ? 'Carnes y Aves' : 'Meat & Poultry', path: '/healthy-foods/meats' };
-    if (c.includes('egg') || c.includes('huevo')) return { label: isEs ? 'Huevos' : 'Eggs', path: '/healthy-foods/eggs' };
-    if (c.includes('green') || c.includes('spinach') || c.includes('keerai') || c.includes('leaf') || c.includes('hoja')) return { label: isEs ? 'Hojas Verdes' : 'Spinach & Greens', path: '/healthy-foods/greens' };
-    if (c.includes('veg') || c.includes('verdura')) return { label: isEs ? 'Verduras' : 'Vegetables', path: '/healthy-foods/vegetables' };
-    if (c.includes('groc') || c.includes('despensa')) return { label: isEs ? 'Despensa' : 'Groceries', path: '/healthy-foods/groceries' };
-    if (c.includes('nut') || c.includes('fruto seco')) return { label: isEs ? 'Frutos Secos' : 'Nuts & Seeds', path: '/healthy-foods/nuts-seeds' };
-    return { label: isEs ? 'Frutas' : 'Fruits', path: '/healthy-foods/fruits' };
+    if (c.includes('spice') || c.includes('herb')) return { label: isHi ? 'मसाले और जड़ी-बूटियाँ' : isEs ? 'Especias y Hierbas' : 'Spices & Herbs', path: '/healthy-foods/spices' };
+    if (c.includes('dairy') || c.includes('milk') || c.includes('lácteo')) return { label: isHi ? 'दूध और डेयरी' : isEs ? 'Leche y Lácteos' : 'Milk & Dairy', path: '/healthy-foods/dairy' };
+    if (c.includes('millet') || c.includes('mijo')) return { label: isHi ? 'मोटे अनाज (मिलेट्स)' : isEs ? 'Mijos' : 'Millets', path: '/healthy-foods/millets' };
+    if (c.includes('pulse') || c.includes('dal') || c.includes('legume') || c.includes('legumbre')) return { label: isHi ? 'दालें और फलियां' : isEs ? 'Legumbres y Lentejas' : 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' };
+    if (c === 'seeds' || c.includes('seed') || c.includes('semilla')) return { label: isHi ? 'बीज' : isEs ? 'Semillas' : 'Seeds', path: '/healthy-foods/seeds' };
+    if (c.includes('sweetener') || c.includes('sugar') || c.includes('endulzante')) return { label: isHi ? 'मीठे विकल्प' : isEs ? 'Endulzantes' : 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' };
+    if (c.includes('beverage') || c.includes('drink') || c.includes('bebida')) return { label: isHi ? 'स्वास्थ्यवर्धक पेय' : isEs ? 'Bebidas' : 'Beverages', path: '/healthy-foods/beverages' };
+    if (c.includes('oil') || c.includes('fat') || c.includes('aceite')) return { label: isHi ? 'खाद्य तेल' : isEs ? 'Aceites y Grasas' : 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' };
+    if (c.includes('grain') || c.includes('cereal') || c.includes('flour') || c.includes('rice')) return { label: isHi ? 'अनाज और धान्य' : isEs ? 'Cereales y Granos' : 'Grains & Cereals', path: '/healthy-foods/grains-cereals' };
+    if (c.includes('fish') || c.includes('seafood') || c.includes('pescado')) return { label: isHi ? 'मछली और समुद्री भोजन' : isEs ? 'Pescados y Mariscos' : 'Fish & Seafood', path: '/healthy-foods/fishes' };
+    if (c.includes('meat') || c.includes('poultry') || c.includes('carne')) return { label: isHi ? 'मांस और पोल्ट्री' : isEs ? 'Carnes y Aves' : 'Meat & Poultry', path: '/healthy-foods/meats' };
+    if (c.includes('egg') || c.includes('huevo')) return { label: isHi ? 'अंडे' : isEs ? 'Huevos' : 'Eggs', path: '/healthy-foods/eggs' };
+    if (c.includes('green') || c.includes('spinach') || c.includes('keerai') || c.includes('leaf') || c.includes('hoja')) return { label: isHi ? 'हरी पत्तेदार सब्ज़ियाँ' : isEs ? 'Hojas Verdes' : 'Spinach & Greens', path: '/healthy-foods/greens' };
+    if (c.includes('veg') || c.includes('verdura')) return { label: isHi ? 'सब्ज़ियाँ' : isEs ? 'Verduras' : 'Vegetables', path: '/healthy-foods/vegetables' };
+    if (c.includes('groc') || c.includes('despensa')) return { label: isHi ? 'रसोई सामग्री' : isEs ? 'Despensa' : 'Groceries', path: '/healthy-foods/groceries' };
+    if (c.includes('nut') || c.includes('fruto seco')) return { label: isHi ? 'सूखे मेवे' : isEs ? 'Frutos Secos' : 'Nuts & Seeds', path: '/healthy-foods/nuts-seeds' };
+    return { label: isHi ? 'फल' : isEs ? 'Frutas' : 'Fruits', path: '/healthy-foods/fruits' };
   };
 
   const pathname = usePathname() || '';
   const pathParts = pathname.split('/').filter(Boolean);
   const urlCategorySlug =
-    pathParts[0] === 'es' && pathParts[1] === 'healthy-foods' && pathParts.length >= 4
+    (pathParts[0] === 'es' || pathParts[0] === 'hi') && pathParts[1] === 'healthy-foods' && pathParts.length >= 4
       ? pathParts[2]
       : pathParts[0] === 'healthy-foods' && pathParts.length >= 3
       ? pathParts[1]
@@ -300,7 +301,7 @@ export default function ProductDetailClient({
     return undefined;
   };
 
-  const foodCanonicalPath = `${isEs ? '/es' : ''}${categoryInfo.path}/${foodData.id || foodKey}`;
+  const foodCanonicalPath = `${isHi ? '/hi' : isEs ? '/es' : ''}${categoryInfo.path}/${foodData.id || foodKey}`;
   const nutritionLd: Record<string, unknown> = {
     '@type': 'NutritionInformation',
     servingSize: foodData.type || 'Per 100g',
@@ -353,11 +354,11 @@ export default function ProductDetailClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
           items={[
-            { label: isEs ? 'Alimentos Saludables' : 'Healthy Foods', path: foodsPath },
-            { label: categoryInfo.label, path: categoryInfo.path },
+            { label: isHi ? 'पौष्टिक आहार' : isEs ? 'Alimentos Saludables' : 'Healthy Foods', path: foodsPath },
+            { label: categoryInfo.label, path: localizePath(categoryInfo.path, locale) },
             { label: foodData.name },
           ]}
         />

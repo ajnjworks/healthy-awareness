@@ -1,0 +1,240 @@
+{
+  "hero": {
+    "title": "मौसमी आहार",
+    "subtitle": "प्रकृति के हर मौसम के साथ संतुलित भोजन करें और साल भर स्वस्थ रहें।",
+    "description": "मौसमी फल और सब्ज़ियाँ अधिक ताज़ी होती हैं, इनमें पोषक तत्व भरपूर रहते हैं और ये शरीर की बदलती जरूरतों के अनुकूल होती हैं।",
+    "badges": [
+      {
+        "id": "nutrients",
+        "label": "अधिक पोषक तत्व",
+        "desc": "विटामिन और खनिजों की उच्च मात्रा",
+        "icon": "Sprout"
+      },
+      {
+        "id": "immunity",
+        "label": "मज़बूत प्रतिरक्षा",
+        "desc": "रोग प्रतिरोधक क्षमता बढ़ाए",
+        "icon": "ShieldCheck"
+      },
+      {
+        "id": "budget",
+        "label": "किफ़ायती दाम",
+        "desc": "ताज़ा, स्थानीय और बजट के अनुकूल",
+        "icon": "ShoppingBag"
+      },
+      {
+        "id": "planet",
+        "label": "पर्यावरण के अनुकूल",
+        "desc": "कार्बन फुटप्रिंट कम करता है",
+        "icon": "Globe"
+      }
+    ]
+  },
+  "seasons": [
+    {
+      "id": "summer",
+      "name": "गर्मी",
+      "months": "मार्च – जून",
+      "icon": "Sun",
+      "title": "गर्मी के मौसम में क्या खाएँ",
+      "description": "गर्मियों के आहार शरीर को भीतर से ठंडा रखने, पानी की कमी दूर करने और हल्की ऊर्जा देने में मदद करते हैं।",
+      "tagline": "ठंडक और हाइड्रेशन देने वाले आहार",
+      "foods": [
+        {
+          "id": "watermelon",
+          "name": "तरबूज़",
+          "subtitle": "पानी और लाइकोपीन से भरपूर; भीषण गर्मी में शरीर को तरोताज़ा रखता है।",
+          "tag": "हाइड्रेटिंग",
+          "image": "/fruits/images/watermelon.webp"
+        },
+        {
+          "id": "cucumber",
+          "name": "खीरा",
+          "subtitle": "प्राकृतिक जल से भरपूर; पाचन को हल्का रखता है और शरीर को ठंडक देता है।",
+          "tag": "ठंडक देने वाला",
+          "image": "/vegetables/images/cucumber.webp"
+        },
+        {
+          "id": "mango",
+          "name": "आम",
+          "subtitle": "विटामिन A और C का समृद्ध स्रोत जो त्वचा व प्रतिरक्षा के लिए लाभकारी है।",
+          "tag": "विटामिन युक्त",
+          "image": "/fruits/images/mango.webp"
+        },
+        {
+          "id": "buttermilk",
+          "name": "छाछ (मट्ठा)",
+          "subtitle": "हल्का किण्वित पेय जो पाचन और आंतों के स्वास्थ्य को दुरुस्त रखता है।",
+          "tag": "प्रोबायोटिक",
+          "image": "/dairy/images/buttermilk.webp"
+        },
+        {
+          "id": "coconut-water",
+          "name": "नारियल पानी",
+          "subtitle": "तुरंत ऊर्जा और प्राकृतिक इलेक्ट्रोलाइट्स की पूर्ति करने वाला शुद्ध पेय।",
+          "tag": "इलेक्ट्रोलाइट्स",
+          "image": "/beverages/images/coconut-water.webp"
+        },
+        {
+          "id": "mint-leaves",
+          "name": "पुदीने की पत्तियाँ",
+          "subtitle": "गर्मी में शीतलता देती हैं, एसिडिटी शांत करती हैं और पाचन सुधारती हैं।",
+          "tag": "पाचन सहायक",
+          "image": "/vegetables/images/mint-leaves.webp"
+        },
+        {
+          "id": "muskmelon",
+          "name": "खरबूज़ा",
+          "subtitle": "कम कैलोरी में प्राकृतिक पानी, पोटैशियम और फाइबर प्रदान करता है।",
+          "tag": "हाइड्रेटिंग",
+          "image": "/fruits/images/musk-melon.webp"
+        },
+        {
+          "id": "lemon",
+          "name": "नींबू",
+          "subtitle": "विटामिन C का प्रमुख स्रोत जो आयरन अवशोषण और ताज़गी बढ़ाता है।",
+          "tag": "विटामिन C",
+          "image": "/fruits/images/lemon.webp"
+        }
+      ]
+    },
+    {
+      "id": "monsoon",
+      "name": "बरसात",
+      "months": "जुलाई – अक्टूबर",
+      "icon": "CloudRain",
+      "title": "बरसात में क्या खाएँ",
+      "description": "मानसून के दौरान ये आहार पाचन की रक्षा करते हैं, प्रतिरक्षा मज़बूत रखते हैं और मौसमी संक्रमण से बचाते हैं।",
+      "tagline": "प्रतिरक्षा और पाचन सुरक्षा",
+      "foods": [
+        {
+          "id": "sweet-corn",
+          "name": "मीठा भुट्टा",
+          "subtitle": "ल्यूटीन और फाइबर से भरपूर जो निरंतर ऊर्जा व पाचन सहायता देता है।",
+          "tag": "फाइबर युक्त",
+          "image": "/vegetables/images/corn-sweet.webp"
+        },
+        {
+          "id": "ginger",
+          "name": "अदरक",
+          "subtitle": "सूजन रोधी और गरम तासीर वाली जड़ जो मानसूनी सर्दी-खांसी में लाभकारी है।",
+          "tag": "प्रतिरक्षा रक्षक",
+          "image": "/vegetables/images/ginger.webp"
+        },
+        {
+          "id": "garlic",
+          "name": "लहसुन",
+          "subtitle": "रोगाणुरोधी गुणों से भरपूर जो रोग प्रतिरोधक क्षमता और हृदय को सहारा देता है।",
+          "tag": "रोगाणुरोधी",
+          "image": "/vegetables/images/garlic.webp"
+        },
+        {
+          "id": "turmeric",
+          "name": "हल्दी",
+          "subtitle": "करक्यूमिन से भरपूर सुनहरा मसाला जो संक्रमण व सूजन से बचाव करता है।",
+          "tag": "सूजन रोधी",
+          "image": "/spices/images/turmeric.webp"
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "सर्दी",
+      "months": "नवंबर – फरवरी",
+      "icon": "Snowflake",
+      "title": "सर्दियों में क्या खाएँ",
+      "description": "सर्दियों के पौष्टिक आहार शरीर को आंतरिक ऊष्मा, स्थायी ऊर्जा और मज़बूत रोग प्रतिरोधक शक्ति देते हैं।",
+      "tagline": "गर्म तासीर और गहन पोषण",
+      "foods": [
+        {
+          "id": "amla",
+          "name": "आँवला",
+          "subtitle": "प्राकृतिक विटामिन C का सर्वश्रेष्ठ स्रोत जो प्रतिरक्षा और त्वचा निखारता है।",
+          "tag": "उच्च विटामिन C",
+          "image": "/fruits/images/amla.webp"
+        },
+        {
+          "id": "spinach",
+          "name": "पालक",
+          "subtitle": "आयरन, फ़ोलेट और ल्यूटीन से समृद्ध हरी पत्तेदार सब्ज़ी।",
+          "tag": "आयरन युक्त",
+          "image": "/vegetables/images/spinach.webp"
+        },
+        {
+          "id": "pomegranate",
+          "name": "अनार",
+          "subtitle": "पॉलीफेनॉल्स से भरपूर जो रक्त संचार और हृदय स्वास्थ्य बढ़ाता है।",
+          "tag": "एंटीऑक्सीडेंट",
+          "image": "/fruits/images/pomegranate.webp"
+        },
+        {
+          "id": "sweet-potato",
+          "name": "शकरकंद",
+          "subtitle": "बीटा-कैरोटीन और जटिल कार्बोहाइड्रेट से स्थिर ऊर्जा प्रदान करता है।",
+          "tag": "स्थिर ऊर्जा",
+          "image": "/vegetables/images/sweet-potato.webp"
+        }
+      ]
+    }
+  ],
+  "whyEatSeasonal": [
+    {
+      "id": "fresh",
+      "title": "ताज़ा और प्राकृतिक",
+      "desc": "पूर्ण रूप से पकने पर सीधे खेत से उपलब्ध।",
+      "icon": "Leaf"
+    },
+    {
+      "id": "benefits",
+      "title": "अधिकतम स्वास्थ्य लाभ",
+      "desc": "उच्च पोषण मूल्य और स्वाभाविक स्वाद।",
+      "icon": "BarChart3"
+    },
+    {
+      "id": "farmers",
+      "title": "स्थानीय किसानों को सहयोग",
+      "desc": "आसपास की स्थानीय खेती और उपज को प्रोत्साहन।",
+      "icon": "Store"
+    },
+    {
+      "id": "health",
+      "title": "शरीर के अनुकूल",
+      "desc": "हर मौसम में शरीर की प्राकृतिक ज़रूरत के अनुसार।",
+      "icon": "HeartPulse"
+    }
+  ],
+  "topBenefits": [
+    "दैनिक पाचन को बेहतर बनाता है",
+    "रोग प्रतिरोधक क्षमता मज़बूत करता है",
+    "प्राकृतिक रूप से उच्च विटामिन प्रदान करता है",
+    "स्वस्थ वज़न बनाए रखने में सहायक",
+    "संपूर्ण शारीरिक कल्याण को बढ़ावा"
+  ],
+  "popularFoods": [
+    {
+      "name": "आँवला",
+      "season": "सर्दी",
+      "image": "/fruits/images/amla.webp"
+    },
+    {
+      "name": "मीठा भुट्टा",
+      "season": "बरसात",
+      "image": "/vegetables/images/corn-sweet.webp"
+    },
+    {
+      "name": "अनार",
+      "season": "सर्दी",
+      "image": "/fruits/images/pomegranate.webp"
+    },
+    {
+      "name": "पालक",
+      "season": "सर्दी",
+      "image": "/vegetables/images/spinach.webp"
+    },
+    {
+      "name": "लौकी",
+      "season": "गर्मी",
+      "image": "/vegetables/images/bottle-gourd.webp"
+    }
+  ]
+}
