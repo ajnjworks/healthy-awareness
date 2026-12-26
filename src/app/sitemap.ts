@@ -67,6 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/es/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/hi/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
+    { path: '/es/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },

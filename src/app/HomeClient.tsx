@@ -56,7 +56,7 @@ export default function HomeClient({
   const handleSearch = (query: string) => {
     setSearchQuery(query);
     if (query.trim()) {
-      router.push(`/search?q=${encodeURIComponent(query.trim())}`);
+      router.push(`${localizePath('/search', locale)}?q=${encodeURIComponent(query.trim())}`);
     }
   };
 

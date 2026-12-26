@@ -1,0 +1,584 @@
+'use client';
+
+import { useTheme } from '@/utils/useTheme';
+import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
+import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
+
+import React, { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { Navbar } from '../../components/layout/Navbar';
+import { Footer } from '../../components/layout/Footer';
+import { Breadcrumb } from '../../components/common/Breadcrumb';
+import { HeroBanner } from '../../components/common/HeroBanner';
+import {
+  Home,
+  ShieldCheck,
+  Sprout,
+  FileText,
+  Lightbulb,
+  Utensils,
+  Scale,
+  HelpCircle,
+  Info,
+  Cookie,
+  GitFork,
+  Search,
+  Compass,
+  Heart,
+} from 'lucide-react';
+
+interface SitemapClientProps {
+  locale?: SupportedLocale;
+}
+
+export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
+  const router = useRouter();
+  const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
+  const isEs = locale === 'es';
+  const [activeNav, setActiveNav] = useState('Sitemap');
+  const [email, setEmail] = useState('');
+  const [subscribed, setSubscribed] = useState(false);
+
+  const handleNavClick = (navItem: string) => {
+    setActiveNav(navItem);
+    if (navItem === 'Foods') {
+      router.push(localizePath('/healthy-foods', locale));
+    } else {
+      router.push(locale === 'en' ? '/' : `/${locale}`);
+    }
+  };
+
+  const handleSubscribe = (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubscribed(true);
+    setTimeout(() => {
+      setSubscribed(false);
+      setEmail('');
+    }, 4000);
+  };
+
+  const mainStructure = isEs
+    ? [
+        {
+          title: 'Alimentos y Categorías',
+          icon: <Sprout className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'Todas las Categorías', path: localizePath('/healthy-foods', locale) },
+            { label: 'Frutas', path: localizePath('/healthy-foods/fruits', locale) },
+            { label: 'Verduras', path: localizePath('/healthy-foods/vegetables', locale) },
+            { label: 'Espinacas y Hojas Verdes', path: localizePath('/healthy-foods/greens', locale) },
+            { label: 'Mijos Ancestrales', path: localizePath('/healthy-foods/millets', locale) },
+            { label: 'Legumbres y Lentejas', path: localizePath('/healthy-foods/pulses', locale) },
+            { label: 'Leche y Lácteos', path: localizePath('/healthy-foods/dairy', locale) },
+            { label: 'Semillas Nutritivas', path: localizePath('/healthy-foods/seeds', locale) },
+            { label: 'Especias y Hierbas', path: localizePath('/healthy-foods/spices', locale) },
+            { label: 'Granos y Cereales', path: localizePath('/healthy-foods/grains-cereals', locale) },
+            { label: 'Aceites de Cocina', path: localizePath('/healthy-foods/cooking-oils', locale) },
+            { label: 'Bebidas Saludables', path: localizePath('/healthy-foods/beverages', locale) },
+            { label: 'Endulzantes Naturales', path: localizePath('/healthy-foods/sweeteners', locale) },
+            { label: 'Despensa y Abarrotes', path: localizePath('/healthy-foods/groceries', locale) },
+            { label: 'Frutos Secos y Semillas', path: localizePath('/healthy-foods/nuts-seeds', locale) },
+            { label: 'Pescados y Mariscos', path: localizePath('/healthy-foods/fishes', locale) },
+            { label: 'Carnes y Aves', path: localizePath('/healthy-foods/meats', locale) },
+            { label: 'Huevos', path: localizePath('/healthy-foods/eggs', locale) },
+            { label: 'Ficha de Espinaca', path: localizePath('/healthy-foods/greens/spinach', locale) },
+            { label: 'Ficha de Salmón', path: localizePath('/healthy-foods/fishes/salmon', locale) },
+            { label: 'Ficha de Pechuga de Pollo', path: localizePath('/healthy-foods/meats/chicken-breast', locale) },
+            { label: 'Ficha de Manzana', path: localizePath('/healthy-foods/fruits/apple', locale) },
+            { label: 'Ficha de Almendras', path: localizePath('/healthy-foods/nuts-seeds/almonds', locale) },
+            { label: 'Comparar Alimentos', path: localizePath('/compare-foods', locale) },
+            { label: 'Alimentos de Temporada', path: localizePath('/seasonal-foods', locale) },
+          ],
+        },
+        {
+          title: 'Artículos',
+          icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'Todos los Artículos', path: localizePath('/articles', locale) },
+            { label: 'Cómo Comer Frutas', path: localizePath('/articles/how-to-eat-fruits', locale) },
+            { label: 'Buscador Nutricional', path: localizePath('/search', locale) },
+          ],
+        },
+        {
+          title: 'Consejos Saludables',
+          icon: <Lightbulb className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'Todos los Consejos', path: localizePath('/healthy-tips', locale) },
+            { label: 'Tarjetas de Estado Diarias', path: localizePath('/healthy-tips', locale) },
+          ],
+        },
+        {
+          title: 'Recetas Saludables',
+          icon: <Utensils className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'Todas las Recetas (826)', path: localizePath('/recipes', locale) },
+            { label: 'Batido Verde Antioxidante', path: localizePath('/recipes/green-detox-smoothie', locale) },
+          ],
+        },
+        {
+          title: 'Comparar',
+          icon: <Scale className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [{ label: 'Comparar Alimentos', path: localizePath('/compare-foods', locale) }],
+        },
+        {
+          title: 'Soporte',
+          icon: <HelpCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'Preguntas Frecuentes', path: localizePath('/faqs', locale) },
+            { label: 'Sobre Nosotros', path: localizePath('/about-us', locale) },
+            { label: 'Contáctanos', path: localizePath('/contact-us', locale) },
+          ],
+        },
+      ]
+    : [
+        {
+          title: 'Foods & Categories',
+          icon: <Sprout className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'All Categories', path: '/healthy-foods' },
+            { label: 'Fruits', path: '/healthy-foods/fruits' },
+            { label: 'Vegetables', path: '/healthy-foods/vegetables' },
+            { label: 'Spinach & Greens', path: '/healthy-foods/greens' },
+            { label: 'Ancient Millets', path: '/healthy-foods/millets' },
+            { label: 'Pulses, Dals & Legumes', path: '/healthy-foods/pulses' },
+            { label: 'Milk & Dairy', path: '/healthy-foods/dairy' },
+            { label: 'Nutrient Seeds', path: '/healthy-foods/seeds' },
+            { label: 'Spices & Herbs', path: '/healthy-foods/spices' },
+            { label: 'Grains & Cereals', path: '/healthy-foods/grains-cereals' },
+            { label: 'Cooking Oils & Fats', path: '/healthy-foods/cooking-oils' },
+            { label: 'Beverages & Drinks', path: '/healthy-foods/beverages' },
+            { label: 'Sweeteners & Sugars', path: '/healthy-foods/sweeteners' },
+            { label: 'Groceries & Pantry', path: '/healthy-foods/groceries' },
+            { label: 'Dry Fruits, Nuts & Seeds', path: '/healthy-foods/nuts-seeds' },
+            { label: 'Fishes & Seafood', path: '/healthy-foods/fishes' },
+            { label: 'Meats & Poultry', path: '/healthy-foods/meats' },
+            { label: 'Eggs', path: '/healthy-foods/eggs' },
+            { label: 'Spinach Details', path: '/healthy-foods/vegetables/spinach' },
+            { label: 'Salmon Details', path: '/healthy-foods/fishes/salmon' },
+            { label: 'Chicken Breast Details', path: '/healthy-foods/meats/chicken-breast' },
+            { label: 'Apple Details', path: '/healthy-foods/fruits/apple' },
+            { label: 'Almonds Details', path: '/healthy-foods/nuts-seeds/almonds' },
+            { label: 'Compare Foods', path: '/compare-foods' },
+            { label: 'Seasonal Foods', path: '/seasonal-foods' },
+          ],
+        },
+        {
+          title: 'Articles',
+          icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'Articles', path: '/articles' },
+            { label: 'Article Details', path: '/articles/how-to-eat-fruits' },
+            { label: 'Search Results', path: '/search' },
+          ],
+        },
+        {
+          title: 'Healthy Tips',
+          icon: <Lightbulb className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'All Tips', path: '/healthy-tips' },
+            { label: 'Tip Details', path: '/healthy-tips' },
+          ],
+        },
+        {
+          title: 'Recipes',
+          icon: <Utensils className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'All Recipes', path: '/recipes' },
+            { label: 'Recipe Details', path: '/recipes' },
+          ],
+        },
+        {
+          title: 'Compare',
+          icon: <Scale className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [{ label: 'Compare Foods', path: '/compare-foods' }],
+        },
+        {
+          title: 'Support',
+          icon: <HelpCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'FAQs', path: '/faqs' },
+            { label: 'About Us', path: '/about-us' },
+            { label: 'Contact Us', path: '/contact-us' },
+          ],
+        },
+      ];
+
+  const legalStructure = isEs
+    ? [
+        {
+          title: 'Política de Privacidad',
+          icon: <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Conoce cómo protegemos tus datos y preferencias.',
+          path: localizePath('/privacy-policy', locale),
+        },
+        {
+          title: 'Términos y Condiciones',
+          icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Consulta las condiciones de uso de nuestro sitio.',
+          path: localizePath('/terms-and-conditions', locale),
+        },
+        {
+          title: 'Aviso Legal',
+          icon: <Info className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Información importante sobre el alcance educativo del contenido.',
+          path: localizePath('/disclaimer', locale),
+        },
+        {
+          title: 'Política de Cookies',
+          icon: <Cookie className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Detalles sobre las cookies y su funcionamiento.',
+          path: `${localizePath('/privacy-policy', locale)}#cookies`,
+        },
+        {
+          title: 'Mapa del Sitio',
+          icon: <GitFork className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: '¡Estás aquí!',
+          isCurrent: true,
+          path: localizePath('/sitemap', locale),
+        },
+      ]
+    : [
+        {
+          title: 'Privacy Policy',
+          icon: <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Learn how we protect your data and privacy.',
+          path: '/privacy-policy',
+        },
+        {
+          title: 'Terms & Conditions',
+          icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Read the terms and conditions of using our website.',
+          path: '/terms-and-conditions',
+        },
+        {
+          title: 'Disclaimer',
+          icon: <Info className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Important information about the use of our content.',
+          path: '/disclaimer',
+        },
+        {
+          title: 'Cookie Policy',
+          icon: <Cookie className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'Details about cookies and how we use them.',
+          path: '/privacy-policy#cookies',
+        },
+        {
+          title: 'Sitemap',
+          icon: <GitFork className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'You are here!',
+          isCurrent: true,
+          path: '/sitemap',
+        },
+      ];
+
+  const pageTitle = isEs ? 'Mapa del Sitio' : 'Sitemap';
+  const pageSubtitle = isEs
+    ? 'Explora todas las secciones y guías de Healthy Awareness. Encuentra fácilmente alimentos, recetas y herramientas para una vida más saludable.'
+    : 'Explore all the pages of Healthy Awareness. Find the information you need to live a healthier, happier life.';
+
+  return (
+    <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: `${pageTitle} - Healthy Awareness`,
+            url: buildAbsoluteSiteUrl(localizePath('/sitemap', locale)),
+            description: pageSubtitle,
+          }),
+        }}
+      />
+
+      <Navbar
+        locale={locale}
+        darkMode={darkMode}
+        onToggleDarkMode={handleToggleDarkMode}
+        activeNav={activeNav}
+        onNavClick={handleNavClick}
+      />
+
+      <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+        <Breadcrumb
+          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeHref={locale === 'en' ? '/' : `/${locale}/`}
+          items={[{ label: pageTitle }]}
+        />
+
+        <HeroBanner
+          leftSpanCols="lg:col-span-6"
+          rightSpanCols="lg:col-span-6"
+          title={pageTitle}
+          subtitle={pageSubtitle}
+          heroImage="/images/banners/sitemap.webp"
+          heroAlt={
+            isEs
+              ? 'Mapa botánico desplegable con icono verde en forma de hoja'
+              : 'Folded botanical site map with green heart-leaf location pin banner'
+          }
+        />
+
+        <section className="space-y-0">
+          <div className="flex flex-col items-center">
+            <Link
+              href={locale === 'en' ? '/' : `/${locale}/`}
+              className="px-6 py-2.5 rounded-full bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs sm:text-sm shadow-md transition-transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer z-10"
+            >
+              <Home className="w-4 h-4" />
+              <span>{isEs ? 'Inicio' : 'Home'}</span>
+            </Link>
+          </div>
+
+          <div className="hidden lg:block w-full h-12 relative my-1">
+            <svg viewBox="0 0 1200 48" className="w-full h-full preserve-3d" preserveAspectRatio="none">
+              <line x1="600" y1="0" x2="600" y2="24" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="100" y1="24" x2="1100" y2="24" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="100" y1="24" x2="100" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="100" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="300" y1="24" x2="300" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="300" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="500" y1="24" x2="500" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="500" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="700" y1="24" x2="700" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="700" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="900" y1="24" x2="900" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="900" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="1100" y1="24" x2="1100" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="1100" cy="44" r="3.5" fill="#16a34a" />
+            </svg>
+          </div>
+
+          <div className="block lg:hidden flex justify-center py-2">
+            <div className="w-0.5 h-6 bg-emerald-500" />
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 relative pt-1">
+            {mainStructure.map((col, idx) => (
+              <div
+                key={idx}
+                className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs space-y-4 flex flex-col items-center text-center relative hover:border-emerald-400 transition-colors"
+              >
+                <div className="flex flex-col items-center space-y-2">
+                  <div className="w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-950/80 border border-emerald-100 dark:border-emerald-900/60 flex items-center justify-center shrink-0">
+                    {col.icon}
+                  </div>
+                  <h3 className="text-sm font-black text-slate-900 dark:text-white tracking-tight">
+                    {col.title}
+                  </h3>
+                </div>
+
+                <ul className="space-y-2 text-xs font-semibold text-slate-600 dark:text-slate-300 w-full text-left pl-2">
+                  {col.items.map((item, itemIdx) => (
+                    <li key={itemIdx} className="flex items-center gap-1.5 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+                      <Link href={item.path} className="truncate">
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="space-y-0">
+          <div className="flex flex-col items-center">
+            <div className="px-6 py-2.5 rounded-full bg-[#1c6628] text-white font-extrabold text-xs sm:text-sm shadow-md inline-flex items-center gap-2 z-10">
+              <ShieldCheck className="w-4 h-4" />
+              <span>{isEs ? 'Legal y Políticas' : 'Legal & Policies'}</span>
+            </div>
+          </div>
+
+          <div className="hidden lg:block w-full h-12 relative my-1">
+            <svg viewBox="0 0 1000 48" className="w-full h-full preserve-3d" preserveAspectRatio="none">
+              <line x1="500" y1="0" x2="500" y2="24" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="100" y1="24" x2="900" y2="24" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="100" y1="24" x2="100" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="100" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="300" y1="24" x2="300" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="300" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="500" y1="24" x2="500" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="500" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="700" y1="24" x2="700" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="700" cy="44" r="3.5" fill="#16a34a" />
+              <line x1="900" y1="24" x2="900" y2="48" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" />
+              <circle cx="900" cy="44" r="3.5" fill="#16a34a" />
+            </svg>
+          </div>
+
+          <div className="block lg:hidden flex justify-center py-2">
+            <div className="w-0.5 h-6 bg-emerald-500" />
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 relative pt-1">
+            {legalStructure.map((card, idx) => (
+              <div
+                key={idx}
+                className={`bg-white dark:bg-slate-900 rounded-2xl p-5 border relative ${
+                  card.isCurrent
+                    ? 'border-emerald-500 dark:border-emerald-500 shadow-xs'
+                    : 'border-slate-200/70 dark:border-slate-800 shadow-2xs hover:border-emerald-400'
+                } space-y-3 flex flex-col justify-between hover:shadow-md transition-all duration-200`}
+              >
+                <div className="space-y-2.5">
+                  <div className="w-9 h-9 rounded-full bg-emerald-50 dark:bg-emerald-950/80 border border-emerald-100 dark:border-emerald-900/60 flex items-center justify-center shrink-0">
+                    {card.icon}
+                  </div>
+                  <h4 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white tracking-tight">
+                    {card.title}
+                  </h4>
+                  <p className="text-[11px] text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                    {card.description}
+                  </p>
+                </div>
+
+                <div className="pt-2">
+                  {card.isCurrent ? (
+                    <span className="text-[11px] font-black text-emerald-700 dark:text-emerald-400">
+                      {isEs ? '¡Estás aquí!' : 'You are here!'}
+                    </span>
+                  ) : (
+                    <Link
+                      href={card.path}
+                      className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline"
+                    >
+                      {isEs ? 'Ver detalles →' : 'View details →'}
+                    </Link>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs relative overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div className="lg:col-span-3 flex justify-center">
+              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-[#e6f2e6] dark:bg-slate-800 flex items-center justify-center p-3">
+                <svg viewBox="0 0 100 100" className="w-full h-full">
+                  <path d="M30 60 L35 90 H65 L70 60 Z" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
+                  <ellipse cx="50" cy="60" rx="20" ry="5" fill="#f1f5f9" stroke="#cbd5e1" strokeWidth="1.5" />
+                  <path d="M50 60 C40 40, 20 40, 25 25 C40 30, 48 45, 50 60 Z" fill="#15803d" />
+                  <path d="M50 60 C60 40, 80 40, 75 25 C60 30, 52 45, 50 60 Z" fill="#22c55e" />
+                  <path d="M50 60 C50 35, 45 20, 50 10 C55 20, 50 35, 50 60 Z" fill="#4ade80" />
+                </svg>
+              </div>
+            </div>
+
+            <div className="lg:col-span-4 space-y-2 text-center lg:text-left">
+              <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white tracking-tight">
+                {isEs ? 'Cómo Usar Este Mapa del Sitio' : 'How to Use This Sitemap'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                {isEs
+                  ? 'Haz clic en cualquier enlace superior para navegar directamente a esa sección. Actualizamos este directorio con frecuencia para facilitar tu recorrido.'
+                  : 'Click on any page link above to navigate directly to that page. This sitemap is updated regularly to help you find content easily.'}
+              </p>
+            </div>
+
+            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div className="bg-[#f0f3eb] dark:bg-slate-800/80 rounded-2xl p-3.5 text-center space-y-1.5 flex flex-col items-center">
+                <div className="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
+                  <Search className="w-4 h-4" />
+                </div>
+                <h4 className="text-xs font-black text-slate-900 dark:text-white">
+                  {isEs ? 'Acceso Rápido' : 'Quick Access'}
+                </h4>
+                <p className="text-[10px] text-slate-600 dark:text-slate-400 font-medium leading-snug">
+                  {isEs ? 'Llega a cualquier sección en un solo clic.' : 'Find and navigate to any section in just one click.'}
+                </p>
+              </div>
+
+              <div className="bg-[#f0f3eb] dark:bg-slate-800/80 rounded-2xl p-3.5 text-center space-y-1.5 flex flex-col items-center">
+                <div className="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
+                  <Compass className="w-4 h-4" />
+                </div>
+                <h4 className="text-xs font-black text-slate-900 dark:text-white">
+                  {isEs ? 'Navegación Clara' : 'Better Navigation'}
+                </h4>
+                <p className="text-[10px] text-slate-600 dark:text-slate-400 font-medium leading-snug">
+                  {isEs ? 'Explora categorías y encuentra lo que buscas más rápido.' : 'Explore topics and find what you need faster.'}
+                </p>
+              </div>
+
+              <div className="bg-[#f0f3eb] dark:bg-slate-800/80 rounded-2xl p-3.5 text-center space-y-1.5 flex flex-col items-center">
+                <div className="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
+                  <Heart className="w-4 h-4" />
+                </div>
+                <h4 className="text-xs font-black text-slate-900 dark:text-white">
+                  {isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
+                </h4>
+                <p className="text-[10px] text-slate-600 dark:text-slate-400 font-medium leading-snug">
+                  {isEs ? 'Te acompañamos hacia hábitos diarios más saludables.' : "We're here to guide you towards a healthier life."}
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {SHOW_NEWSLETTER && (
+        <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs relative overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div className="lg:col-span-3 flex justify-center lg:justify-start">
+              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-emerald-50 dark:bg-slate-800 border border-emerald-100 dark:border-slate-700 flex items-center justify-center p-4 shadow-2xs">
+                <svg viewBox="0 0 100 80" className="w-full h-full">
+                  <rect x="5" y="15" width="90" height="55" rx="8" fill="#86efac" />
+                  <path d="M5 20 L50 48 L95 20" fill="none" stroke="#15803d" strokeWidth="4" strokeLinejoin="round" />
+                  <circle cx="80" cy="20" r="10" fill="#f59e0b" />
+                  <path d="M80 14 V26 M74 20 H86" stroke="#ffffff" strokeWidth="2" />
+                </svg>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 space-y-1.5 text-center lg:text-left">
+              <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white tracking-tight">
+                {isEs ? 'Mantente al Día, Vive Mejor' : 'Stay Updated, Stay Healthy'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                {isEs
+                  ? 'Suscríbete para recibir consejos diarios, artículos y recetas nutritivas.'
+                  : 'Subscribe to our newsletter and get the latest health tips, articles and recipes delivered to your inbox.'}
+              </p>
+            </div>
+
+            <div className="lg:col-span-4 space-y-2">
+              {subscribed ? (
+                <div className="p-3 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-200 text-xs font-bold text-center">
+                  {isEs ? '¡Suscripción confirmada!' : 'Subscribed successfully!'}
+                </div>
+              ) : (
+                <form onSubmit={handleSubscribe} className="flex items-center gap-2">
+                  <input
+                    type="email"
+                    aria-label={isEs ? 'Correo electrónico' : 'Email address for updates'}
+                    required
+                    placeholder={isEs ? 'Ingresa tu correo' : 'Enter your email address'}
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    className="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50"
+                  />
+                  <button
+                    type="submit"
+                    className="px-5 py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-xs transition-colors shrink-0 cursor-pointer"
+                  >
+                    {isEs ? 'Suscribirse' : 'Subscribe'}
+                  </button>
+                </form>
+              )}
+              <p className="text-[10px] text-slate-400 text-center lg:text-left font-medium">
+                {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+              </p>
+            </div>
+          </div>
+        </section>
+        )}
+      </main>
+
+      <Footer locale={locale} />
+    </div>
+  );
+}

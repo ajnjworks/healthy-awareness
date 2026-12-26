@@ -38,9 +38,21 @@ export function parseFirstNumber(val: unknown): number {
   return match ? parseFloat(match[0]) : 0;
 }
 
-export function buildComparisonVerdict(foodA: ComparedFoodData, foodB: ComparedFoodData): string {
+export function buildComparisonVerdict(
+  foodA: ComparedFoodData,
+  foodB: ComparedFoodData,
+  locale: 'en' | 'es' | 'hi' = 'en'
+): string {
   const higherProtein = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA : foodB;
   const lowerCal = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA : foodB;
+
+  if (locale === 'es') {
+    if (higherProtein.id === lowerCal.id) {
+      const other = higherProtein.id === foodA.id ? foodB.name : foodA.name;
+      return `Ambos alimentos ofrecen una densidad nutricional excepcional. ${higherProtein.name} aporta mayor proteína (${higherProtein.metrics.protein.formatted}) con menor densidad calórica, mientras que ${other} destaca por sus micronutrientes complementarios y lípidos vegetales bioactivos.`;
+    }
+    return `Elige ${higherProtein.name} si buscas favorecer la recuperación muscular y sumar más fibra dietética (${higherProtein.metrics.fiber.formatted}). Opta por ${lowerCal.name} si prefieres un aporte calórico más ligero (${lowerCal.metrics.calories.formatted}) o fitonutrientes distintos. Incluir ambos en tu alimentación semanal garantiza un buen equilibrio nutricional.`;
+  }
 
   if (higherProtein.id === lowerCal.id) {
     return `Both foods offer exceptional nutritional density. ${higherProtein.name} provides superior protein (${higherProtein.metrics.protein.formatted}) with lower overall caloric density, while ${higherProtein.id === foodA.id ? foodB.name : foodA.name} shines in complementary micronutrients and bioavailable plant lipids.`;

@@ -36,6 +36,8 @@ import {
 } from '../../utils/foodComparisonHelper';
 import { FoodSelectModal } from '../../components/modals/FoodSelectModal';
 import { ShareComparisonModal } from '../../components/modals/ShareComparisonModal';
+import { ES_CATEGORY_LABELS_BY_SLUG } from '../../utils/searchSuggestions';
+import foodGuidesEsRaw from '../../data/locales/es/foodGuidesEs.json';
 
 const PRESET_LABEL_ES: Record<string, string> = {
   'Almonds vs Walnuts': 'Almendras vs Nueces',
@@ -87,7 +89,28 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const foodsPath = localizePath('/healthy-foods', locale);
   const comparePath = localizePath('/compare-foods', locale);
 
-  const allFoods = useMemo(() => getAllUniqueFoods(), []);
+  const allFoods = useMemo(() => {
+    const base = getAllUniqueFoods();
+    if (!isEs) return base;
+    const esGuides = foodGuidesEsRaw as Record<
+      string,
+      { categorySlug?: string; name?: string; type?: string }
+    >;
+    return base
+      .map((f) => {
+        const g = esGuides[f.id];
+        if (!g) return f;
+        return {
+          ...f,
+          name: g.name || f.name,
+          category:
+            (g.categorySlug && ES_CATEGORY_LABELS_BY_SLUG[g.categorySlug]) ||
+            g.type ||
+            f.category,
+        };
+      })
+      .sort((a, b) => a.name.localeCompare(b.name, 'es'));
+  }, [isEs]);
 
   useEffect(() => {
     const qA = searchParams?.get('foodA');
@@ -107,13 +130,59 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
     }
   };
 
+  const localizeComparedFood = (food: ComparedFoodData): ComparedFoodData => {
+    if (!isEs) return food;
+    const esGuides = foodGuidesEsRaw as Record<
+      string,
+      {
+        categorySlug?: string;
+        name?: string;
+        type?: string;
+        description?: string;
+        benefits?: Array<{ title?: string; desc?: string }>;
+        bestTime?: { morning?: string; afternoon?: string; evening?: string; night?: string; avoid?: string };
+      }
+    >;
+    const g = esGuides[food.id];
+    const isNutOrSeed = g?.categorySlug === 'nuts-seeds' || g?.categorySlug === 'seeds';
+    return {
+      ...food,
+      name: g?.name || food.name,
+      category:
+        (g?.categorySlug && ES_CATEGORY_LABELS_BY_SLUG[g.categorySlug]) ||
+        g?.type ||
+        food.category,
+      description: g?.description || food.description,
+      servingSizes: isNutOrSeed
+        ? ['30 g (aprox. 1 oz / puñado)', '100 g (Referencia estándar)']
+        : ['100 g (Referencia estándar)', '1 porción (Porción habitual)'],
+      benefits:
+        Array.isArray(g?.benefits) && g.benefits.length > 0
+          ? g.benefits.slice(0, 3).map((b, idx) => ({
+              title: b.title || 'Vitalidad Óptima',
+              desc: b.desc || 'Rico en fitonutrientes bioactivos para la salud diaria.',
+              icon: food.benefits[idx]?.icon || (idx === 0 ? 'Heart' : idx === 1 ? 'Brain' : 'Sun'),
+            }))
+          : food.benefits,
+      bestTime:
+        g?.bestTime && typeof g.bestTime === 'object' && Object.keys(g.bestTime).length > 0
+          ? g.bestTime
+          : {
+              morning: 'Consumir en desayunos o batidos matutinos para energía estable y limpia.',
+              afternoon: 'Combinar con comidas equilibradas del mediodía para una digestión ligera.',
+            },
+    };
+  };
+
   const foodA: ComparedFoodData = useMemo(
-    () => buildComparedFood(foodAId, portionA),
-    [foodAId, portionA]
+    () => localizeComparedFood(buildComparedFood(foodAId, portionA)),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [foodAId, portionA, isEs]
   );
   const foodB: ComparedFoodData = useMemo(
-    () => buildComparedFood(foodBId, portionB),
-    [foodBId, portionB]
+    () => localizeComparedFood(buildComparedFood(foodBId, portionB)),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [foodBId, portionB, isEs]
   );
 
   const handleSwap = () => {
@@ -294,8 +363,8 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   ];
 
   const recommendationSynthesis = useMemo(
-    () => buildComparisonVerdict(foodA, foodB),
-    [foodA, foodB]
+    () => buildComparisonVerdict(foodA, foodB, locale),
+    [foodA, foodB, locale]
   );
 
   const relatedFoods = useMemo(() => {
@@ -956,6 +1025,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
       <FoodSelectModal
         isOpen={modalTarget !== null}
         onClose={() => setModalTarget(null)}
+        locale={locale}
         title={
           isHi
             ? `आहार ${modalTarget || ''} चुनें`
@@ -979,6 +1049,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
       <ShareComparisonModal
         isOpen={shareModalMode !== null}
         onClose={() => setShareModalMode(null)}
+        locale={locale}
         foodA={foodA}
         foodB={foodB}
         summaryText={recommendationSynthesis}

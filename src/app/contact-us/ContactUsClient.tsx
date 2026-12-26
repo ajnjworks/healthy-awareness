@@ -122,7 +122,7 @@ export default function ContactUsClient({
         message: '',
         agree: true,
       });
-      router.push('/thank-you');
+      router.push(localizePath('/thank-you', locale));
     } catch {
       setSubmitError(
         isHi

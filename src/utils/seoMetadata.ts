@@ -210,6 +210,8 @@ export function getRecipeMetadata(rawId: string): Metadata {
     });
   }
 
+  const hasEs = PUBLISHED_LOCALE_ROUTES.es.has(`/recipes/${recipe.id}/`);
+
   return createPageMetadata({
     title: `${recipe.title} — Healthy Recipe & Nutrition`,
     description: `${recipe.description} Prep time: ${recipe.prepTime}. Calories: ${recipe.calories}.`.slice(0, 160),
@@ -217,6 +219,13 @@ export function getRecipeMetadata(rawId: string): Metadata {
     type: 'article',
     keywords: [recipe.title, recipe.category, recipe.foodName || 'Healthy recipe', 'Nutrition'],
     image: recipe.image || DEFAULT_OG_IMAGE,
+    languages: hasEs
+      ? {
+          en: `${SITE_URL}/recipes/${recipe.id}/`,
+          es: `${SITE_URL}/es/recipes/${recipe.id}/`,
+          'x-default': `${SITE_URL}/recipes/${recipe.id}/`,
+        }
+      : undefined,
   });
 }
 

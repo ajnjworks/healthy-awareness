@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Site Directory & HTML Sitemap',
@@ -7,6 +7,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/sitemap',
   keywords: ['sitemap', 'directory'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/sitemap/`,
+    es: `${SITE_URL}/es/sitemap/`,
+    'x-default': `${SITE_URL}/sitemap/`,
+  },
 });
 
 export default function RouteLayout({

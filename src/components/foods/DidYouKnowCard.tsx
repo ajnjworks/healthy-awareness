@@ -4,6 +4,7 @@ import React, { useMemo, useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Lightbulb, ArrowRight, Sparkles, RotateCw, Download } from 'lucide-react';
+import { getLocaleFromPathname, localizePath, type SupportedLocale } from '@/i18n/config';
 import {
   getFactsForCategory,
   getDailyFactIndex,
@@ -15,13 +16,17 @@ import { ShareFoodModal } from '../modals/ShareFoodModal';
 interface DidYouKnowCardProps {
   category?: string;
   className?: string;
+  locale?: SupportedLocale;
 }
 
 export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
   category: propCategory,
   className = '',
+  locale: propLocale,
 }) => {
   const pathname = usePathname() || '';
+  const activeLocale = propLocale ?? getLocaleFromPathname(pathname);
+  const isEs = activeLocale === 'es';
 
   // Resolve category key from prop or active URL pathname
   const resolvedCategory = useMemo(() => {
@@ -31,8 +36,8 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
 
   // Retrieve facts list for this category
   const facts: DidYouKnowFact[] = useMemo(() => {
-    return getFactsForCategory(resolvedCategory);
-  }, [resolvedCategory]);
+    return getFactsForCategory(resolvedCategory, activeLocale);
+  }, [resolvedCategory, activeLocale]);
 
   // Initial index matches SSR for hydration safety
   const [factIndex, setFactIndex] = useState<number>(() => {
@@ -61,6 +66,10 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
 
   if (!currentFact) return null;
 
+  const localizedFoodUrl = currentFact.foodUrl
+    ? localizePath(currentFact.foodUrl, activeLocale)
+    : undefined;
+
   return (
     <div
       className={`bg-emerald-50/90 dark:bg-emerald-950/40 rounded-3xl p-5 border border-emerald-200/90 dark:border-emerald-800/60 space-y-3.5 shadow-sm transition-all relative overflow-hidden group ${className}`}
@@ -72,13 +81,13 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
             <Lightbulb className="w-4 h-4 fill-amber-400 dark:fill-amber-400" />
           </div>
           <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-            Did You Know?
+            {isEs ? '¿Sabías Que?' : 'Did You Know?'}
           </h4>
           <button
             onClick={handleNextFact}
-            title="Show another interesting fact"
+            title={isEs ? 'Mostrar otro dato interesante' : 'Show another interesting fact'}
             className="p-1 rounded-lg text-slate-400 hover:text-emerald-700 dark:hover:text-emerald-400 hover:bg-emerald-100/60 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-            aria-label="Show another fact"
+            aria-label={isEs ? 'Mostrar otro dato' : 'Show another fact'}
           >
             <RotateCw className="w-3 h-3" />
           </button>
@@ -99,7 +108,11 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
                 e.stopPropagation();
                 setIsStatusCardOpen(true);
               }}
-              aria-label={`Download WhatsApp, Instagram & Facebook Fact Status Card for ${currentFact.foodName}`}
+              aria-label={
+                isEs
+                  ? `Descargar tarjeta de dato de ${currentFact.foodName} para WhatsApp, Instagram y Facebook`
+                  : `Download WhatsApp, Instagram & Facebook Fact Status Card for ${currentFact.foodName}`
+              }
               className="p-1.5 rounded-full bg-white dark:bg-slate-900 text-amber-700 dark:text-amber-300 border border-amber-200/90 dark:border-amber-800/80 hover:bg-amber-50 dark:hover:bg-amber-950/60 transition-colors shadow-2xs cursor-pointer flex items-center justify-center"
             >
               <Download className="w-3 h-3" aria-hidden="true" />
@@ -109,7 +122,9 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
               role="tooltip"
               className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[10px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/dykbtn:opacity-100 group-hover/dykbtn:translate-y-0 group-focus-within/dykbtn:opacity-100 group-focus-within/dykbtn:translate-y-0 transition-all duration-150 z-30"
             >
-              WhatsApp / Instagram / Facebook Fact Status Card
+              {isEs
+                ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
+                : 'WhatsApp / Instagram / Facebook Fact Status Card'}
             </div>
           </div>
         </div>
@@ -136,33 +151,42 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
           <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-900/80 text-white backdrop-blur-xs">
             {currentFact.badge}
           </span>
-          {currentFact.foodUrl && (
+          {localizedFoodUrl && (
             <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-600/95 text-white backdrop-blur-xs flex items-center gap-1">
-              Explore <ArrowRight className="w-2.5 h-2.5" />
+              {isEs ? 'Explorar' : 'Explore'} <ArrowRight className="w-2.5 h-2.5" />
             </span>
           )}
         </div>
 
-        {currentFact.foodUrl && (
+        {localizedFoodUrl && (
           <Link
-            href={currentFact.foodUrl}
+            href={localizedFoodUrl}
             className="absolute inset-0 z-10"
-            aria-label={`Explore ${currentFact.foodName}`}
+            aria-label={isEs ? `Explorar ${currentFact.foodName}` : `Explore ${currentFact.foodName}`}
           />
         )}
       </div>
       <ShareFoodModal
         isOpen={isStatusCardOpen}
         onClose={() => setIsStatusCardOpen(false)}
-        title={`${currentFact.foodName} — Did You Know?`}
+        title={isEs ? `${currentFact.foodName} — ¿Sabías Que?` : `${currentFact.foodName} — Did You Know?`}
         description={currentFact.fact}
         imageSrc={currentFact.image}
-        category={currentFact.badge || 'Food Fact'}
-        tags={[currentFact.foodName, currentFact.badge || 'Nutrition Fact', 'Natural Health']}
-        sharePath={currentFact.foodUrl}
+        category={currentFact.badge || (isEs ? 'Dato Nutricional' : 'Food Fact')}
+        tags={[
+          currentFact.foodName,
+          currentFact.badge || (isEs ? 'Dato Nutricional' : 'Nutrition Fact'),
+          isEs ? 'Salud Natural' : 'Natural Health',
+        ]}
+        sharePath={localizedFoodUrl}
         useStatusCard
-        modalTitle="WhatsApp / Instagram / Facebook Fact Status Card"
-        cardLabel="DID YOU KNOW?"
+        modalTitle={
+          isEs
+            ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
+            : 'WhatsApp / Instagram / Facebook Fact Status Card'
+        }
+        cardLabel={isEs ? '¿SABÍAS QUE?' : 'DID YOU KNOW?'}
+        locale={activeLocale}
       />
     </div>
   );

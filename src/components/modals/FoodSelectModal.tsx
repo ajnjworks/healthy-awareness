@@ -1,7 +1,9 @@
 'use client';
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { X, Search, Check, Star, Filter } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import { X, Search, Check, Star } from 'lucide-react';
+import { getLocaleFromPathname, type SupportedLocale } from '@/i18n/config';
 
 export interface FoodSelectModalProps {
   isOpen: boolean;
@@ -9,6 +11,7 @@ export interface FoodSelectModalProps {
   onSelect: (foodId: string) => void;
   title: string;
   currentFoodId?: string;
+  locale?: SupportedLocale;
   allFoods: Array<{
     id: string;
     name: string;
@@ -25,8 +28,11 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
   onSelect,
   title,
   currentFoodId,
+  locale: propLocale,
   allFoods,
 }) => {
+  const pathname = usePathname() || '/';
+  const isEs = (propLocale ?? getLocaleFromPathname(pathname)) === 'es';
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const inputRef = useRef<HTMLInputElement>(null);
@@ -98,13 +104,15 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
               {title}
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Select from {allFoods.length} verified foods in our healthy catalog
+              {isEs
+                ? `Elige entre ${allFoods.length} alimentos verificados de nuestro catálogo saludable`
+                : `Select from ${allFoods.length} verified foods in our healthy catalog`}
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
-            aria-label="Close food selection"
+            aria-label={isEs ? 'Cerrar selección de alimentos' : 'Close food selection'}
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X aria-hidden="true" className="w-5 h-5" />
@@ -118,15 +126,20 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
             <input
               ref={inputRef}
               type="search"
-              aria-label={`Search ${title}`}
+              aria-label={isEs ? `Buscar en ${title}` : `Search ${title}`}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search food by name (e.g. pecans, chia, spinach, salmon)..."
+              placeholder={
+                isEs
+                  ? 'Buscar alimento por nombre (ej. almendras, chía, espinaca, salmón)...'
+                  : 'Search food by name (e.g. pecans, chia, spinach, salmon)...'
+              }
               className="w-full pl-10 pr-9 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-800 text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 font-medium"
             />
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
+                aria-label={isEs ? 'Limpiar búsqueda' : 'Clear search'}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer p-0.5"
               >
                 <X className="w-3.5 h-3.5" />
@@ -146,7 +159,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
                     : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
                 }`}
               >
-                {cat}
+                {cat === 'All' ? (isEs ? 'Todos' : 'All') : cat}
               </button>
             ))}
           </div>
@@ -157,10 +170,14 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
           {filteredFoods.length === 0 ? (
             <div className="text-center py-12 space-y-2">
               <p className="text-sm font-bold text-slate-700 dark:text-slate-300">
-                No matching foods found for &quot;{searchQuery}&quot;
+                {isEs
+                  ? `No se encontraron alimentos para "${searchQuery}"`
+                  : `No matching foods found for "${searchQuery}"`}
               </p>
               <p className="text-xs text-slate-500">
-                Try searching for general terms like &quot;nuts&quot;, &quot;berry&quot;, &quot;leafy&quot;, or clear filters.
+                {isEs
+                  ? 'Prueba buscar términos generales como "frutos secos", "bayas", "hojas verdes" o limpia los filtros.'
+                  : 'Try searching for general terms like "nuts", "berry", "leafy", or clear filters.'}
               </p>
               <button
                 onClick={() => {
@@ -169,7 +186,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
                 }}
                 className="mt-2 px-4 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-xs font-bold hover:underline"
               >
-                Reset Filters
+                {isEs ? 'Restablecer filtros' : 'Reset Filters'}
               </button>
             </div>
           ) : (

@@ -134,7 +134,7 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
             <span aria-hidden="true">|</span>
             <Link href={localizePath('/disclaimer', locale)} className="hover:text-emerald-400 transition-colors">{('disclaimer' in dict.footer ? (dict.footer as Record<string, string>).disclaimer : undefined) || 'Disclaimer'}</Link>
             <span aria-hidden="true">|</span>
-            <Link href="/sitemap" className="hover:text-emerald-400 transition-colors">{('sitemap' in dict.footer ? (dict.footer as Record<string, string>).sitemap : undefined) || 'Sitemap'}</Link>
+            <Link href={localizePath('/sitemap', locale)} className="hover:text-emerald-400 transition-colors">{('sitemap' in dict.footer ? (dict.footer as Record<string, string>).sitemap : undefined) || 'Sitemap'}</Link>
           </div>
         </div>
       </div>

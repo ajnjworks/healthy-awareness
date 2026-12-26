@@ -79,8 +79,8 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                 {isEs
                   ? 'Orientación culinaria y nutricional'
                   : isHi
-                  ? 'पाककला और पोषण मार्गदर्शन'
-                  : 'Culinary nutrition & health guidance'}
+                    ? 'पाककला और पोषण मार्गदर्शन'
+                    : 'Culinary nutrition & health guidance'}
               </p>
             </div>
           </div>
@@ -101,15 +101,15 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
               {isEs
                 ? `Lo sentimos, no se recomiendan recetas saludables con ${displayName}.`
                 : isHi
-                ? `क्षमा करें, ${displayName} के साथ कोई स्वास्थ्यवर्धक व्यंजन अनुशंसित नहीं है।`
-                : `Sorry, no healthy recipes are recommended with ${displayName}.`}
+                  ? `क्षमा करें, ${displayName} के साथ कोई स्वास्थ्यवर्धक व्यंजन अनुशंसित नहीं है।`
+                  : `Sorry, no healthy recipes are recommended with ${displayName}.`}
             </p>
             <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
               {isEs
                 ? 'Este producto conlleva una advertencia de salud, refinamiento o moderación. Elige alternativas integrales de nuestro directorio de recetas.'
                 : isHi
-                ? 'इस उत्पाद के लिए स्वास्थ्य, प्रोसेसिंग या सीमित मात्रा की चेतावनी है। कृपया हमारे रेसिपी संग्रह से साबुत व प्राकृतिक विकल्प चुनें।'
-                : 'This item carries a health, refinement, or moderation warning. Choose whole, minimally processed alternatives from our recipe directory instead.'}
+                  ? 'इस उत्पाद के लिए स्वास्थ्य, प्रोसेसिंग या सीमित मात्रा की चेतावनी है। कृपया हमारे रेसिपी संग्रह से साबुत व प्राकृतिक विकल्प चुनें।'
+                  : 'This item carries a health, refinement, or moderation warning. Choose whole, minimally processed alternatives from our recipe directory instead.'}
             </p>
           </div>
           <Link
@@ -143,7 +143,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
       `A delicious, nutrient-dense culinary recipe prepared with fresh ${displayName} for balanced daily energy, healthy digestion, and optimal cellular nourishment.`,
     image:
       r.image &&
-      (r.image.startsWith('/recipes/images/') || r.image.startsWith('/beverages/images/'))
+        (r.image.startsWith('/recipes/images/') || r.image.startsWith('/beverages/images/'))
         ? r.image
         : '/recipes/images/healthy-recipes-placeholder.webp',
     badgeColor:
@@ -181,7 +181,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
         {normalizedRecipes.map((recipe) => (
           <Link
             key={recipe.id}
-            href={`/recipes/${recipe.id}`}
+            href={localizePath(`/recipes/${recipe.id}`, locale)}
             className="group bg-slate-50/70 dark:bg-slate-800/40 rounded-2xl p-3.5 border border-slate-100 dark:border-slate-700/60 hover:border-emerald-300 dark:hover:border-emerald-700 transition-all duration-300 flex flex-col justify-between space-y-3 cursor-pointer shadow-xs hover:shadow-md hover:-translate-y-0.5"
           >
             <div className="space-y-3">
@@ -194,13 +194,12 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                     (e.target as HTMLImageElement).src =
                       '/recipes/images/healthy-recipes-placeholder.webp';
                   }}
-                  className={`w-full h-full ${
-                    recipe.image === '/recipes/images/healthy-recipes-placeholder.webp' ||
+                  className={`w-full h-full ${recipe.image === '/recipes/images/healthy-recipes-placeholder.webp' ||
                     recipe.image.startsWith('/beverages/images/') ||
                     recipe.image.startsWith('/groceries/images/')
-                      ? 'object-contain p-1.5 bg-white'
-                      : 'object-cover'
-                  } group-hover:scale-105 transition-transform duration-500`}
+                    ? 'object-contain p-1.5 bg-white'
+                    : 'object-cover'
+                    } group-hover:scale-105 transition-transform duration-500`}
                 />
                 <span className={`absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full text-[11px] font-bold shadow-xs border ${recipe.badgeColor}`}>
                   {recipe.category}

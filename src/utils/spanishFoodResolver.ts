@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import foodGuidesEsRaw from '../data/locales/es/foodGuidesEs.json';
+import allRecipesIndexEsRaw from '../data/locales/es/allRecipesIndexEs.json';
 import { getHindiFoodPathIfPublished } from './hindiFoodResolver';
 import { resolveFoodDetailProps, type ResolvedFoodPageProps } from './foodDetailResolver';
 import { createPageMetadata, DEFAULT_OG_IMAGE, SITE_URL } from './seoBase';
@@ -32,6 +33,19 @@ export interface SpanishFoodGuideOverride {
 }
 
 const ES_FOOD_GUIDES = foodGuidesEsRaw as Record<string, SpanishFoodGuideOverride>;
+const ES_RECIPE_MAP = new Map(
+  (allRecipesIndexEsRaw as Array<{
+    id: string;
+    title: string;
+    category: string;
+    prepTime: string;
+    calories?: string;
+    difficulty?: string;
+    description: string;
+    image: string;
+    badgeColor: string;
+  }>).map((r) => [r.id.toLowerCase(), r])
+);
 
 const NUTRIENT_LABEL_ES: Record<string, string> = {
   'Energy / Cal': 'Energía / Cal',
@@ -173,6 +187,23 @@ export function resolveSpanishFoodDetailProps(rawId: string): ResolvedFoodPagePr
       })()
     : undefined;
 
+  const localizedRecipes = Array.isArray(baseRecord.recipes)
+    ? baseRecord.recipes.map((rec: any) => {
+        if (!rec || typeof rec !== 'object' || !rec.id) return rec;
+        const esRec = ES_RECIPE_MAP.get(String(rec.id).toLowerCase());
+        return esRec
+          ? {
+              ...rec,
+              title: esRec.title,
+              category: esRec.category,
+              prepTime: esRec.prepTime,
+              difficulty: esRec.difficulty || rec.difficulty,
+              description: esRec.description,
+            }
+          : rec;
+      })
+    : baseRecord.recipes;
+
   return {
     foodKey: resolved.foodKey,
     detailRecord: {
@@ -197,6 +228,7 @@ export function resolveSpanishFoodDetailProps(rawId: string): ResolvedFoodPagePr
         fact: guide.didYouKnow.fact,
       },
       faqs: guide.faqs,
+      ...(localizedRecipes ? { recipes: localizedRecipes } : {}),
       ...(mergedComparison ? { comparison: mergedComparison } : {}),
     },
     similarFoods: localizedSimilarFoods,

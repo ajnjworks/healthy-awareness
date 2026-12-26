@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 import siteStats from '@/data/siteStats.json';
 
 export const metadata: Metadata = createPageMetadata({
@@ -8,6 +8,11 @@ export const metadata: Metadata = createPageMetadata({
   path: '/search',
   keywords: ['search foods'],
   noIndex: true,
+  languages: {
+    en: `${SITE_URL}/search/`,
+    es: `${SITE_URL}/es/search/`,
+    'x-default': `${SITE_URL}/search/`,
+  },
 });
 
 export default function RouteLayout({

@@ -773,5 +773,528 @@
       { "name": "Aguacate", "url": "/es/healthy-foods/fruits/avocado/", "image": "/fruits/images/avocado.webp", "tag": "Grasa Saludable" },
       { "name": "Espinaca", "url": "/es/healthy-foods/greens/spinach/", "image": "/greens/images/spinach.webp", "tag": "Luteína Sinérgica" }
     ]
+  },
+  "nuts-soaking-intake-guide": {
+    "id": "nuts-soaking-intake-guide",
+    "category": "Frutos Secos y Semillas",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-amber-700 dark:text-amber-400",
+    "title": "Guía de Remojo y Consumo de Frutos Secos: Cómo Mejorar su Digestión y Absorción",
+    "subtitle": "Aprende por qué remojar almendras y nueces reduce el ácido fítico y los taninos, cuál es la ración diaria ideal y cómo combinarlos.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/nuts-and-seeds.webp",
+    "intro": "Los frutos secos son concentrados naturales de vitamina E, grasas monoinsaturadas, proteínas vegetales y minerales esenciales como magnesio y zinc. Sin embargo, sus cubiertas protectoras contienen inhibidores enzimáticos y ácido fítico que pueden dificultar la digestión si se consumen en exceso o sin preparación adecuada.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Por Qué Remojar Almendras y Nueces Mejora su Biodisponibilidad",
+        "subtitle": "Activación natural de enzimas y reducción de antinutrientes",
+        "content": "El remojo en agua limpia durante 6 a 8 horas ablanda la piel exterior y reduce los niveles de taninos y ácido fítico, facilitando que el intestino absorba mejor el hierro, el zinc, el calcio y el magnesio presentes en el fruto seco.",
+        "bestPractice": "Remoja un puñado pequeño (20–28 g) durante la noche y enjuágalo antes de consumirlo en la mañana.",
+        "bullets": [
+          "Almendras peladas tras el remojo: textura más suave y digestión ligera para el desayuno.",
+          "Nueces remojadas 4–6 horas: disminuyen su sabor ligeramente amargo y conservan su ALA omega-3."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Ración Diaria Ideal y Conservación",
+        "subtitle": "Máximo beneficio cardiovascular sin exceso calórico",
+        "content": "Una porción diaria de 25 a 30 gramos aporta saciedad prolongada y ayuda a regular el colesterol LDL gracias a sus grasas insaturadas y fitoesteroles.",
+        "bullets": [
+          "Elige frutos secos crudos o ligeramente tostados sin aceites vegetales refinados ni exceso de sal.",
+          "Guárdalos en frascos de vidrio herméticos en lugar fresco o refrigerados para evitar el enranciamiento."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Un puñado diario (25–30 g) de frutos secos naturales apoya el corazón, la saciedad y el cerebro.",
+      "Remojar almendras 8 horas mejora su textura, digestibilidad y absorción mineral.",
+      "Evita versiones fritas o cubiertas con azúcares añadidos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Todos los frutos secos necesitan remojo obligatorio?",
+        "answer": "No es obligatorio para personas con buena digestión, pero resulta especialmente útil para almendras, nueces y semillas duras cuando buscas una digestión más ligera."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Almendras", "url": "/es/healthy-foods/nuts-seeds/almonds/", "image": "/nuts-seeds/images/almonds.webp", "tag": "Vitamina E" },
+      { "name": "Nueces", "url": "/es/healthy-foods/nuts-seeds/walnuts/", "image": "/nuts-seeds/images/walnuts.webp", "tag": "Omega-3 ALA" },
+      { "name": "Pistachos", "url": "/es/healthy-foods/nuts-seeds/pistachios/", "image": "/nuts-seeds/images/pistachios.webp", "tag": "Proteína y B6" }
+    ]
+  },
+  "healthy-seafood-guide": {
+    "id": "healthy-seafood-guide",
+    "category": "Pescados y Mariscos",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-sky-700 dark:text-sky-400",
+    "title": "Guía de Pescados y Mariscos Saludables: Omega-3, Bajo Mercurio y Cocción Limpia",
+    "subtitle": "Cómo elegir especies ricas en EPA/DHA con bajo mercurio y prepararlas al vapor o al horno para proteger el corazón y el cerebro.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/heart-healthy-foods.webp",
+    "intro": "El pescado azul y los mariscos frescos aportan proteínas de alta digestibilidad, selenio, vitamina B12, yodo y los ácidos grasos omega-3 marinos EPA y DHA, esenciales para la salud cardiovascular y cognitiva.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Prioriza Especies Pequeñas de Bajo Mercurio",
+        "subtitle": "Sardinas, caballa pequeña, salmón y trucha frente a grandes depredadores",
+        "content": "Los peces de ciclo corto como sardinas, boquerones, caballa y salmón acumulan cantidades mínimas de metales pesados mientras concentran excelentes niveles de EPA, DHA y vitamina D.",
+        "bestPractice": "Incluye 2 raciones semanales de pescado fresco priorizando especies pequeñas y sostenibles."
+      },
+      {
+        "number": 2,
+        "title": "Métodos Suaves que Protegen el Omega-3",
+        "subtitle": "Vapor, papillote, horno suave y plancha ligera",
+        "content": "Freír en aceites muy calientes oxida las delicadas grasas poliinsaturadas del pescado. Cocinarlo brevemente al vapor, al horno suave con limón y hierbas o a la plancha conserva intactos sus ácidos grasos esenciales.",
+        "bullets": [
+          "Añade jugo de limón fresco, ajo y perejil al final de la cocción para sumar antioxidantes.",
+          "Combina el pescado con verduras ricas en fibra y potasio."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Elige sardinas, salmón y trucha para obtener EPA/DHA con muy bajo contenido de mercurio.",
+      "Prefiere vapor, horno suave o plancha en lugar de frituras y rebozados pesados.",
+      "Acompaña con limón y verduras frescas para una comida completa y ligera."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuántas veces a la semana conviene comer pescado saludable?",
+        "answer": "La mayoría de las guías nutricionales recomiendan 2 porciones semanales de pescado variado, alternando pescados azules ricos en omega-3 y blancos magros."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Salmón", "url": "/es/healthy-foods/fishes/salmon/", "image": "/fishes/images/salmon.webp", "tag": "EPA y DHA" },
+      { "name": "Sardina", "url": "/es/healthy-foods/fishes/sardine/", "image": "/fishes/images/sardine.webp", "tag": "Calcio y B12" },
+      { "name": "Caballa", "url": "/es/healthy-foods/fishes/mackerel/", "image": "/fishes/images/mackerel.webp", "tag": "Selenio" }
+    ]
+  },
+  "healthy-meats-guide": {
+    "id": "healthy-meats-guide",
+    "category": "Carnes Magras y Aves",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-rose-700 dark:text-rose-400",
+    "title": "Guía de Carnes Magras: Selección Saludable, Cortes Limpios y Cocción Segura",
+    "subtitle": "Cómo aprovechar proteína completa, hierro hemo y vitamina B12 reduciendo grasas saturadas y compuestos derivados del asado excesivo.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/clean-eating.webp",
+    "intro": "Cuando se eligen cortes magros frescos y se cocinan a temperaturas controladas junto con abundantes verduras y hierbas antioxidantes, las aves y carnes limpias aportan hierro hemo de alta absorción, zinc, vitamina B12 y aminoácidos esenciales.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Cortes Magros Frescos Frente a Carnes Ultraprocesadas",
+        "subtitle": "Evita nitritos, exceso de sodio y aditivos",
+        "content": "La pechuga de pollo sin piel, el pavo magro y los cortes limpios sin grasa visible ofrecen máxima densidad proteica sin el sodio y conservadores propios de embutidos y salchichas industriales.",
+        "bestPractice": "Acompaña cada porción moderada de proteína animal con al menos la mitad del plato en verduras frescas y fibra."
+      },
+      {
+        "number": 2,
+        "title": "Marinado con Hierbas para una Cocción Más Segura",
+        "subtitle": "Protege la proteína del calor extremo",
+        "content": "Marinar ligeramente con limón, ajo, romero, cúrcuma o aceite de oliva antes de saltear o hornear suavemente reduce la formación de compuestos indeseados que aparecen al quemar la carne a llama directa.",
+        "bullets": [
+          "Utiliza cocción húmeda, guisos ligeros o asado a temperatura moderada sin carbonizar los bordes.",
+          "Alterna en la semana con legumbres, pescado y huevos para lograr una dieta equilibrada."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Prioriza cortes magros frescos sin piel ni aditivos frente a embutidos procesados.",
+      "Marina con limón, cúrcuma, ajo o romero para sumar protección antioxidante.",
+      "Mantén raciones moderadas acompañadas siempre de fibra vegetal."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es la forma más saludable de cocinar pechuga de pollo?",
+        "answer": "Salteada brevemente a fuego medio, al vapor con hierbas o en guiso ligero con verduras, asegurando una cocción completa pero jugosa sin quemar la superficie."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Pechuga de Pollo", "url": "/es/healthy-foods/meats/chicken-breast/", "image": "/meats/images/chicken-breast.webp", "tag": "Proteína Magra" },
+      { "name": "Hígado de Pollo", "url": "/es/healthy-foods/meats/chicken-liver/", "image": "/meats/images/chicken-liver.webp", "tag": "Hierro y B12" }
+    ]
+  },
+  "plant-protein-guide": {
+    "id": "plant-protein-guide",
+    "category": "Legumbres y Proteína Vegetal",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-emerald-700 dark:text-emerald-400",
+    "title": "Guía de Proteína Vegetal: Legumbres, Germinados y Combinaciones Completas",
+    "subtitle": "Cómo combinar garbanzos, lentejas, granos enteros y brotes para cubrir aminoácidos esenciales sin pesadez digestiva.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/high-fiber-weight-loss.webp",
+    "intro": "Las legumbres, los brotes y las semillas aportan proteína limpia libre de colesterol acompañada de fibra prebiótica, potasio, folato y polifenoles que cuidan la microbiota y el corazón.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Remojo, Germinación y Especias Digestivas",
+        "subtitle": "Disfruta lentejas y garbanzos sin inflamación",
+        "content": "Remojar las legumbres secas entre 8 y 12 horas, desechar el agua de remojo y cocinarlas con comino, jengibre o laurel reduce los oligosacáridos fermentables y aumenta la absorción de hierro y zinc.",
+        "bestPractice": "Incluye vitamina C (tomate fresco o gotas de limón) sobre tus platillos de legumbres para absorber mejor el hierro vegetal."
+      },
+      {
+        "number": 2,
+        "title": "Complementación Natural a lo Largo del Día",
+        "subtitle": "Legumbres + cereales integrales o semillas",
+        "content": "No necesitas mezclar todo en un solo bocado; consumir lentejas, garbanzos o frijoles junto con arroz integral, quinoa, mijo o semillas a lo largo de la jornada garantiza todos los aminoácidos esenciales.",
+        "bullets": [
+          "Garbanzos o lentejas + arroz integral o quinoa.",
+          "Brotes de frijol mungo + semillas de ajonjolí o calabaza."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Remoja y enjuaga las legumbres antes de cocinarlas para una digestión ligera.",
+      "Combina proteínas vegetales con alimentos ricos en vitamina C para optimizar el hierro.",
+      "Los germinados multiplican enzimas activas y micronutrientes."
+    ],
+    "faqs": [
+      {
+        "question": "¿La proteína vegetal es suficiente para mantener masa muscular?",
+        "answer": "Sí, cuando se cubre el requerimiento energético y proteico diario mediante fuentes variadas como garbanzos, lentejas, soja, quinoa, frutos secos y semillas."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Garbanzos", "url": "/es/healthy-foods/pulses/chickpeas/", "image": "/pulses/images/chickpeas.webp", "tag": "Fibra y Proteína" },
+      { "name": "Quinoa", "url": "/es/healthy-foods/grains-cereals/quinoa/", "image": "/grains-cereals/images/quinoa.webp", "tag": "9 Aminoácidos" },
+      { "name": "Semillas de Chía", "url": "/es/healthy-foods/seeds/chia-seeds/", "image": "/seeds/images/chia-seeds.webp", "tag": "Omega-3 Vegetal" }
+    ]
+  },
+  "ancient-millets-guide": {
+    "id": "ancient-millets-guide",
+    "category": "Mijos y Granos Ancestrales",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-amber-700 dark:text-amber-400",
+    "title": "Guía de Mijos Ancestrales: Fibra de Bajo Índice Glucémico y Calcio Natural",
+    "subtitle": "Descubre por qué el mijo perla, mijo dedo (ragi), mijo cola de zorro y sorgo estabilizan la energía sin gluten.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/high-fiber-weight-loss.webp",
+    "intro": "Los mijos tradicionales son cereales ancestrales naturalmente libres de gluten que conservan su salvado rico en fibra, magnesio, calcio y compuestos fenólicos protectores de la glucosa sanguínea.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Liberación Lenta de Glucosa y Saciedad",
+        "subtitle": "Alternativa inteligente frente a harinas y arroces ultrarrefinados",
+        "content": "Gracias a su fibra insoluble y estructura de almidón resistente, granos como el mijo cola de zorro o el mijo kodo ralentizan el vaciamiento gástrico y evitan caídas bruscas de energía.",
+        "bestPractice": "Remoja el mijo de 4 a 6 horas antes de cocerlo para reducir el ácido fítico y lograr una textura esponjosa."
+      },
+      {
+        "number": 2,
+        "title": "Riqueza Mineral para Huesos y Sangre",
+        "subtitle": "Calcio vegetal en mijo dedo y hierro en mijo perla",
+        "content": "Cada variedad destaca en micronutrientes clave: el mijo dedo es célebre por su aporte excepcional de calcio natural, mientras que el mijo perla ofrece hierro y magnesio para etapas activas.",
+        "bullets": [
+          "Rota dos o tres variedades de mijo por semana en gachas, arroces o tortitas caseras.",
+          "Combínalos siempre con verduras salteadas o legumbres para equilibrar el plato."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Los mijos son naturalmente libres de gluten y altos en fibra prebiótica.",
+      "El remojo previo de 4–6 horas mejora su cocción y disponibilidad mineral.",
+      "Alternar mijos y cereales integrales diversifica el microbioma intestinal."
+    ],
+    "faqs": [
+      {
+        "question": "¿Se puede comer mijo todos los días?",
+        "answer": "Sí, en porciones moderadas y bien remojados o fermentados, alternando entre distintas variedades y acompañados de verduras y proteínas."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Mijo Dedo", "url": "/es/healthy-foods/millets/ragi/", "image": "/millets/images/ragi.webp", "tag": "Calcio Natural" },
+      { "name": "Mijo Perla", "url": "/es/healthy-foods/millets/bajra/", "image": "/millets/images/bajra.webp", "tag": "Hierro y Energía" },
+      { "name": "Mijo Cola de Zorro", "url": "/es/healthy-foods/millets/foxtail-millet/", "image": "/millets/images/foxtail-millet.webp", "tag": "Bajo Índice Glucémico" }
+    ]
+  },
+  "staple-grains-cereals-guide": {
+    "id": "staple-grains-cereals-guide",
+    "category": "Cereales y Granos Integrales",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-amber-700 dark:text-amber-400",
+    "title": "Guía de Granos y Cereales Integrales: Grano Entero Frente a Harinas Refinadas",
+    "subtitle": "Comprende la anatomía del grano entero (salvado, germen y endospermo) y cómo elegir avena, arroz integral y quinoa.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/high-fiber-weight-loss.webp",
+    "intro": "Cuando un cereal conserva intactas sus tres capas —salvado fibroso, germen rico en vitamina E y endospermo energético— se convierte en un protector metabólico para el corazón, el tránsito intestinal y la energía sostenida.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Salvado, Germen y Fibra Soluble",
+        "subtitle": "Qué se pierde al refinar la harina blanca",
+        "content": "Al pulir el arroz o refinar el trigo, se retira la mayor parte de la fibra, las vitaminas B, el magnesio y los antioxidantes del salvado, dejando almidón de absorción rápida.",
+        "bestPractice": "Sustituye progresivamente los refinados por avena en hojuelas enteras, arroz integral y granos intactos."
+      },
+      {
+        "number": 2,
+        "title": "Almidón Resistente y Control Glucémico",
+        "subtitle": "El truco de enfriar y recalentar con moderación",
+        "content": "Cocinar cereales integrales con calma y acompañarlos con aceite de oliva, legumbres o verduras reduce notablemente el pico glucémico tras las comidas.",
+        "bullets": [
+          "Lee siempre la lista de ingredientes: busca '100% integral' como primer ingrediente.",
+          "La avena aporta betaglucanos capaces de ayudar a reducir el colesterol LDL."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Elige granos que conserven salvado y germen para aprovechar fibra, vitaminas B y minerales.",
+      "La avena, la quinoa y el arroz integral brindan energía estable sin caídas bruscas.",
+      "Combina siempre cereales con proteína y fibra vegetal."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es la diferencia nutricional entre avena tradicional e instantánea?",
+        "answer": "La avena en hojuelas gruesas o cortada al acero tiene menor índice glucémico y mejor textura saciante que las versiones instantáneas muy molidas y azucaradas."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Avena", "url": "/es/healthy-foods/grains-cereals/oats/", "image": "/grains-cereals/images/oats.webp", "tag": "Betaglucanos" },
+      { "name": "Arroz Integral", "url": "/es/healthy-foods/grains-cereals/brown-rice/", "image": "/grains-cereals/images/brown-rice.webp", "tag": "Grano Entero" },
+      { "name": "Quinoa", "url": "/es/healthy-foods/grains-cereals/quinoa/", "image": "/grains-cereals/images/quinoa.webp", "tag": "Proteína Completa" }
+    ]
+  },
+  "healing-spices-guide": {
+    "id": "healing-spices-guide",
+    "category": "Especias e Hierbas Culinarias",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-orange-700 dark:text-orange-400",
+    "title": "Guía de Especias Curativas: Cúrcuma, Jengibre, Canela y Sinergias Activas",
+    "subtitle": "Descubre cómo pequeñas dosis culinarias de especias integrales reducen la inflamación y multiplican su absorción.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/herbal-teas.webp",
+    "intro": "Las especias puras concentran algunos de los niveles más altos de polifenoles antioxidantes por gramo en toda la naturaleza. Usadas a diario en la cocina sustituyen el exceso de sal y azúcares mientras apoyan la digestión y el equilibrio metabólico.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Sinergias Clave: Cúrcuma + Pimienta Negra + Grasa Sana",
+        "subtitle": "Cómo elevar la biodisponibilidad de la curcumina",
+        "content": "La curcumina por sí sola se absorbe poco, pero combinarla con una pizca de pimienta negra recién molida (piperina) y aceite de oliva o leche tibia multiplica drásticamente su aprovechamiento.",
+        "bestPractice": "Agrega las especias en aceite tibio o al final de la cocción para no quemar sus aceites esenciales volátiles."
+      },
+      {
+        "number": 2,
+        "title": "Canela de Ceilán, Jengibre y Comino en tu Rutina",
+        "subtitle": "Digestión ligera y metabolismo equilibrado",
+        "content": "El jengibre fresco alivia las náuseas y favorece la motilidad gástrica, mientras la canela de Ceilán aporta sabor dulce natural sin azúcar y apoya la sensibilidad a la insulina.",
+        "bullets": [
+          "Prefiere canela de Ceilán frente a casia para un consumo diario frecuente.",
+          "Conserva tus especias en frascos opacos y herméticos lejos del calor de la estufa."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Combina cúrcuma con pimienta negra y una grasa saludable para aprovechar la curcumina.",
+      "El jengibre y el comino favorecen la digestión tras comidas copiosas.",
+      "Las especias reducen la necesidad de sal y azúcar añadida en recetas diarias."
+    ],
+    "faqs": [
+      {
+        "question": "¿Es mejor comprar especias enteras o ya molidas?",
+        "answer": "Las especias enteras (pimienta en grano, comino, cardamomo) conservan sus aceites esenciales durante mucho más tiempo; molerlas justo antes de usar maximiza aroma y potencia."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Cúrcuma", "url": "/es/healthy-foods/spices/turmeric/", "image": "/spices/images/turmeric.webp", "tag": "Curcumina" },
+      { "name": "Pimienta Negra", "url": "/es/healthy-foods/spices/black-pepper/", "image": "/spices/images/black-pepper.webp", "tag": "Piperina" },
+      { "name": "Canela", "url": "/es/healthy-foods/spices/cinnamon/", "image": "/spices/images/cinnamon.webp", "tag": "Antioxidante" }
+    ]
+  },
+  "pantry-storage-guide": {
+    "id": "pantry-storage-guide",
+    "category": "Despensa Saludable",
+    "categorySlug": "nutrition",
+    "categoryColor": "text-emerald-700 dark:text-emerald-400",
+    "title": "Guía de Almacenamiento y Despensa: Cómo Conservar Nutrientes y Evitar el Deterioro",
+    "subtitle": "Luz, calor, humedad y oxígeno: organiza aceites prensados en frío, granos, semillas y frutos secos sin perder su calidad.",
+    "readTime": "5 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/clean-eating.webp",
+    "intro": "Incluso el alimento más nutritivo pierde calidad si se almacena frente a la luz directa, cerca de la estufa o en envases húmedos. Una despensa bien organizada protege grasas saludables, vitaminas y aromas naturales.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Protege Aceites y Semillas de la Luz y el Calor",
+        "subtitle": "Cómo evitar la oxidación de grasas saludables",
+        "content": "Los aceites ricos en grasas insaturadas —como el aceite de oliva virgen extra, linaza o sésamo— se degradan con la luz solar y el calor. Conservarlos en botellas oscuras bien cerradas en un armario fresco preserva sus polifenoles.",
+        "bestPractice": "Refrigera las semillas de linaza molida y los aceites muy ricos en omega-3 para mantener su frescura."
+      },
+      {
+        "number": 2,
+        "title": "Frascos de Vidrio Secos para Granos y Legumbres",
+        "subtitle": "Prevención de humedad y rotación ordenada",
+        "content": "Usar frascos de vidrio herméticos impide el paso de humedad y plagas de despensa, alargando la vida útil de lentejas, garbanzos, arroz integral y especias enteras.",
+        "bullets": [
+          "Etiqueta fechas de compra y aplica la regla de rotación: lo primero que entra, primero sale.",
+          "Nunca guardes especias encima del horno o sobre zonas con vapor constante."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Guarda aceites prensados en frío en envases oscuros lejos del calor y la luz directa.",
+      "Los frascos de vidrio herméticos protegen granos, legumbres y frutos secos de la humedad.",
+      "Refrigera semillas ricas en omega-3 y frutos secos para evitar enranciamiento."
+    ],
+    "faqs": [
+      {
+        "question": "¿Conviene guardar los frutos secos en el refrigerador?",
+        "answer": "Sí, especialmente en climas cálidos y húmedos: guardar nueces, almendras y linaza en frasco cerrado dentro del refrigerador conserva intactos sus aceites naturales."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Aceite de Oliva", "url": "/es/healthy-foods/cooking-oils/olive-oil/", "image": "/cooking-oils/images/olive-oil.webp", "tag": "Prensado en Frío" },
+      { "name": "Semillas de Linaza", "url": "/es/healthy-foods/seeds/flax-seeds/", "image": "/seeds/images/flax-seeds.webp", "tag": "Refrigerar Molida" },
+      { "name": "Almendras", "url": "/es/healthy-foods/nuts-seeds/almonds/", "image": "/nuts-seeds/images/almonds.webp", "tag": "Frasco Hermético" }
+    ]
+  },
+  "foods-that-support-healthy-heart": {
+    "id": "foods-that-support-healthy-heart",
+    "category": "Salud Cardiovascular",
+    "categorySlug": "heart-health",
+    "categoryColor": "text-rose-700 dark:text-rose-400",
+    "title": "Alimentos Clave que Protegen el Corazón y los Vasos Sanguíneos",
+    "subtitle": "Fibra soluble, grasas monoinsaturadas, nitratos vegetales y antioxidantes para una circulación saludable cada día.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/heart-healthy-foods.webp",
+    "intro": "Cuidar el sistema cardiovascular comienza en las decisiones diarias del plato: combinar grasas limpias, potasio, betaglucanos de la avena, polifenoles del aceite de oliva y verduras ricas en nitratos naturales.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Grasas Cardiosaludables y Fibra Soluble",
+        "subtitle": "El dúo que equilibra el perfil lipídico",
+        "content": "El aceite de oliva virgen extra, el aguacate, las nueces y los pescados azules aportan grasas protectoras, mientras la avena, las manzanas y las legumbres ayudan a capturar parte del colesterol en el intestino.",
+        "bestPractice": "Sustituye grasas trans y aceites ultrarrefinados por aceite de oliva virgen extra y frutos secos naturales."
+      },
+      {
+        "number": 2,
+        "title": "Potasio y Nitratos Naturales para la Presión Arterial",
+        "subtitle": "Remolacha, espinaca, plátano y legumbres",
+        "content": "Los alimentos ricos en potasio ayudan a contrarrestar el exceso de sodio dietético, mientras la remolacha y la rúcula aportan nitratos que favorecen el óxido nítrico y la relajación arterial.",
+        "bullets": [
+          "Reduce alimentos ultraprocesados ricos en sodio oculto.",
+          "Sazona con ajo, cúrcuma, limón y hierbas frescas."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Prioriza avena, aceite de oliva virgen extra, pescado azul, nueces y verduras de hoja verde.",
+      "El equilibrio entre potasio natural y bajo sodio protege la presión arterial.",
+      "La constancia diaria importa más que cualquier suplemento aislado."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué desayuno diario apoya más al corazón?",
+        "answer": "Un tazón de avena cocida con frutos rojos, una cucharadita de chía o linaza molida y un puñado pequeño de nueces es uno de los desayunos más completos para la salud cardiovascular."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Aceite de Oliva", "url": "/es/healthy-foods/cooking-oils/olive-oil/", "image": "/cooking-oils/images/olive-oil.webp", "tag": "Ácido Oleico" },
+      { "name": "Aguacate", "url": "/es/healthy-foods/fruits/avocado/", "image": "/fruits/images/avocado.webp", "tag": "Potasio y Fibra" },
+      { "name": "Remolacha", "url": "/es/healthy-foods/vegetables/beetroot/", "image": "/vegetables/images/beetroot.webp", "tag": "Nitratos Naturales" }
+    ]
+  },
+  "superfoods-for-immune-system": {
+    "id": "superfoods-for-immune-system",
+    "category": "Inmunidad y Bienestar",
+    "categorySlug": "immunity",
+    "categoryColor": "text-emerald-700 dark:text-emerald-400",
+    "title": "Superalimentos para el Sistema Inmunológico: Vitaminas, Zinc y Microbiota",
+    "subtitle": "Cómo fortalecer tus defensas naturales mediante vitamina C, vitamina D, ajo, jengibre, yogur fermentado y fibra prebiótica.",
+    "readTime": "6 min",
+    "date": "16 dic 2026",
+    "author": {
+      "name": "Equipo Editorial Healthy Awareness",
+      "avatar": "/images/logo-icon.svg",
+      "role": "Nutrición Integral e Investigación"
+    },
+    "heroImage": "/images/articles/herbal-teas.webp",
+    "intro": "Más del 70 % de las células inmunitarias del cuerpo interactúan con el intestino. Nutrir adecuadamente la microbiota, mantener buenos niveles de vitamina C, zinc y polifenoles y dormir bien sostiene unas defensas equilibradas todo el año.",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Vitamina C, Zinc y Fitoquímicos Protectores",
+        "subtitle": "Cítricos, kiwi, brócoli, semillas de calabaza y ajo",
+        "content": "La vitamina C de cítricos, guayaba y brócoli apoya la función de los glóbulos blancos, mientras el zinc presente en semillas de calabaza y garbanzos resulta clave en la respuesta inmunitaria.",
+        "bestPractice": "Incluye vegetales de colores variados, cítricos frescos y un puñado de semillas cada día."
+      },
+      {
+        "number": 2,
+        "title": "Eje Intestino-Inmunidad y Alimentos Fermentados",
+        "subtitle": "Alimenta las bacterias benéficas de tu intestino",
+        "content": "El yogur natural sin azúcar, el kéfir y la fibra prebiótica de avena, manzana y ajo fortalecen la barrera intestinal frente a patógenos estacionales.",
+        "bullets": [
+          "Consume té verde o infusión tibia de jengibre y albahaca sagrada sin azúcar añadida.",
+          "Combina alimentación natural con hidratación constante, luz solar moderada y descanso suficiente."
+        ]
+      }
+    ],
+    "keyTakeaways": [
+      "Las defensas fuertes dependen de micronutrientes constantes (vitamina C, zinc, selenio) y microbiota sana.",
+      "Cítricos, guayaba, kiwi, ajo, jengibre, yogur natural y semillas de calabaza destacan por su sinergia inmunitaria.",
+      "Evita el exceso de azúcares añadidos, que enturbian la respuesta metabólica e inflamatoria."
+    ],
+    "faqs": [
+      {
+        "question": "¿Un solo superalimento basta para evitar resfriados?",
+        "answer": "Ningún alimento actúa como escudo mágico aislado; la protección real surge de la variedad diaria de frutas, verduras, proteínas limpias, buena hidratación y sueño reparador."
+      }
+    ],
+    "relatedFoods": [
+      { "name": "Naranja", "url": "/es/healthy-foods/fruits/orange/", "image": "/fruits/images/orange.webp", "tag": "Vitamina C" },
+      { "name": "Jengibre", "url": "/es/healthy-foods/spices/ginger/", "image": "/spices/images/ginger.webp", "tag": "Gingerol" },
+      { "name": "Semillas de Calabaza", "url": "/es/healthy-foods/seeds/pumpkin-seeds/", "image": "/seeds/images/pumpkin-seeds.webp", "tag": "Zinc Natural" }
+    ]
   }
 }

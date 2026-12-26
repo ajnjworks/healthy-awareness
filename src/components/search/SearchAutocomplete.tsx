@@ -2,9 +2,11 @@
 
 import React, { useState, useEffect, useRef, useMemo, useId } from 'react';
 import { Search, ArrowRight, X, FolderOpen } from 'lucide-react';
-import { useRouter } from 'next/navigation';
+import { useRouter, usePathname } from 'next/navigation';
+import { getLocaleFromPathname, localizePath } from '@/i18n/config';
 import {
   loadSearchSuggestions,
+  loadSpanishSearchSuggestions,
   getRankedSuggestions,
   SearchSuggestionsData,
   SuggestionItem,
@@ -16,10 +18,23 @@ const withBasePath = (src: string) =>
     ? `${BASE_PATH}${src}`
     : src;
 
+function findAccentInsensitiveIndex(text: string, query: string): number {
+  const direct = text.toLowerCase().indexOf(query.toLowerCase());
+  if (direct !== -1) return direct;
+  const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const qFold = fold(query);
+  if (!qFold || text.length < qFold.length) return -1;
+  for (let i = 0; i <= text.length - query.length; i++) {
+    const slice = text.slice(i, i + query.length);
+    if (fold(slice) === qFold) return i;
+  }
+  return -1;
+}
+
 function renderHighlightedText(text: string, query: string): React.ReactNode {
   const q = query.trim();
   if (!q) return text;
-  const idx = text.toLowerCase().indexOf(q.toLowerCase());
+  const idx = findAccentInsensitiveIndex(text, q);
   if (idx === -1) return text;
   return (
     <>
@@ -74,12 +89,16 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
   dropdownAlign = 'full',
 }) => {
   const router = useRouter();
+  const pathname = usePathname() || '/';
+  const activeLocale = getLocaleFromPathname(pathname);
+  const isEs = activeLocale === 'es';
   const listboxId = useId();
   const containerRef = useRef<HTMLDivElement>(null);
   const [internalValue, setInternalValue] = useState('');
   const [isOpen, setIsOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
-  const [suggestionsData, setSuggestionsData] = useState<SearchSuggestionsData | null>(null);
+  const [loadedIndex, setLoadedIndex] = useState<{ locale: string; data: SearchSuggestionsData } | null>(null);
+  const suggestionsData = loadedIndex?.locale === activeLocale ? loadedIndex.data : null;
 
   const query = controlledValue !== undefined ? controlledValue : internalValue;
 
@@ -92,8 +111,9 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
 
   const ensureLoaded = () => {
     if (suggestionsData) return;
-    loadSearchSuggestions()
-      .then((data) => setSuggestionsData(data))
+    const loader = isEs ? loadSpanishSearchSuggestions() : loadSearchSuggestions();
+    loader
+      .then((data) => setLoadedIndex({ locale: activeLocale, data }))
       .catch(() => {
         // Non-fatal: fallback to standard form submission if chunk fails to load
       });
@@ -119,13 +139,13 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
   const flatItems: SuggestionItem[] = useMemo(() => {
     const list: SuggestionItem[] = [];
     for (const cat of categories) {
-      list.push({ kind: 'category', item: cat, href: `/healthy-foods/${cat.slug}` });
+      list.push({ kind: 'category', item: cat, href: localizePath(`/healthy-foods/${cat.slug}`, activeLocale) });
     }
     for (const food of foods) {
-      list.push({ kind: 'food', item: food, href: `/healthy-foods/${food.cs}/${food.id}` });
+      list.push({ kind: 'food', item: food, href: localizePath(`/healthy-foods/${food.cs}/${food.id}`, activeLocale) });
     }
     return list;
-  }, [categories, foods]);
+  }, [categories, foods, activeLocale]);
 
   const hasDropdown = isOpen && query.trim().length > 0 && suggestionsData !== null;
 
@@ -235,7 +255,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
               setIsOpen(false);
               onClear?.();
             }}
-            aria-label="Clear search query"
+            aria-label={isEs ? 'Limpiar búsqueda' : 'Clear search query'}
             className="p-1 rounded-full text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer shrink-0 mr-1"
           >
             <X className="w-4 h-4" />
@@ -244,7 +264,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
         {showSubmitButton && (
           <button
             type="submit"
-            aria-label={submitAriaLabel}
+            aria-label={isEs && submitAriaLabel === 'Submit food search' ? 'Buscar alimentos' : submitAriaLabel}
             className={
               submitButtonClassName ||
               'absolute right-2.5 p-1 text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer'
@@ -259,16 +279,20 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
         <div
           id={listboxId}
           role="listbox"
-          aria-label="Search suggestions"
+          aria-label={isEs ? 'Sugerencias de búsqueda' : 'Search suggestions'}
           className={`absolute top-full mt-2 z-[60] bg-white dark:bg-slate-900 rounded-2xl shadow-2xl shadow-slate-900/20 dark:shadow-black/70 border border-slate-200/90 dark:border-slate-700/80 ring-1 ring-slate-950/5 dark:ring-white/10 overflow-hidden ${dropdownPositionClass}`}
         >
           {flatItems.length === 0 ? (
             <div className="px-4 py-4 text-center space-y-1">
               <p className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-                No instant food matches for &ldquo;{query.trim()}&rdquo;
+                {isEs
+                  ? `No hay coincidencias rápidas para "${query.trim()}"`
+                  : `No instant food matches for "${query.trim()}"`}
               </p>
               <p className="text-[11px] text-slate-400">
-                Press Enter to search across benefits, nutrients &amp; descriptions
+                {isEs
+                  ? 'Presiona Enter para buscar por beneficios, nutrientes y descripciones'
+                  : 'Press Enter to search across benefits, nutrients & descriptions'}
               </p>
             </div>
           ) : (
@@ -276,7 +300,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
               {categories.length > 0 && (
                 <div className="p-1.5 space-y-0.5 bg-slate-50/60 dark:bg-slate-800/30">
                   <div className="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                    Categories
+                    {isEs ? 'Categorías' : 'Categories'}
                   </div>
                   {categories.map((cat, idx) => {
                     const isHighlighted = activeIndex === idx;
@@ -319,7 +343,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
                         </div>
                         <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100/80 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold shrink-0">
                           <FolderOpen className="w-3 h-3" aria-hidden="true" />
-                          Category
+                          {isEs ? 'Categoría' : 'Category'}
                         </span>
                       </button>
                     );
@@ -330,7 +354,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
               {foods.length > 0 && (
                 <div className="p-1.5 space-y-0.5">
                   <div className="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                    Foods &amp; Ingredients
+                    {isEs ? 'Alimentos e Ingredientes' : 'Foods & Ingredients'}
                   </div>
                   {foods.map((food, fIdx) => {
                     const optIdx = categories.length + fIdx;
@@ -406,7 +430,9 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
             }`}
           >
             <span className="truncate">
-              Search all results for &ldquo;{query.trim()}&rdquo;
+              {isEs
+                ? `Ver todos los resultados para "${query.trim()}"`
+                : `Search all results for "${query.trim()}"`}
             </span>
             <ArrowRight className="w-3.5 h-3.5 shrink-0 ml-2" aria-hidden="true" />
           </button>

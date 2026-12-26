@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { usePathname } from 'next/navigation';
 import {
   X,
   Scale,
@@ -13,6 +14,7 @@ import {
   Sparkles,
   Zap,
 } from 'lucide-react';
+import { getLocaleFromPathname, type SupportedLocale } from '@/i18n/config';
 import { NutritionRing, QuickNutrient } from '../../types/food';
 
 export interface NutritionFactsModalProps {
@@ -24,6 +26,7 @@ export interface NutritionFactsModalProps {
   calories?: string | number;
   nutritionRings?: NutritionRing[];
   quickNutrients?: QuickNutrient[];
+  locale?: SupportedLocale;
 }
 
 export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
@@ -35,7 +38,10 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
   calories: rawCalories,
   nutritionRings = [],
   quickNutrients = [],
+  locale: propLocale,
 }) => {
+  const pathname = usePathname() || '/';
+  const isEs = (propLocale ?? getLocaleFromPathname(pathname)) === 'es';
   const [activeTab, setActiveTab] = useState<'label' | 'macros' | 'micros' | 'health'>('label');
   const [portionMode, setPortionMode] = useState<'100g' | 'serving'>('100g');
   const closeBtnRef = useRef<HTMLButtonElement>(null);
@@ -93,7 +99,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
     }
   }
   if (!hasExplicitCalories) {
-    const qCal = findNutrient(['cal', 'energy']);
+    const qCal = findNutrient(['cal', 'energy', 'calor', 'energ']);
     if (qCal !== null) {
       cal100 = qCal;
       hasExplicitCalories = true;
@@ -102,10 +108,10 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
     }
   }
 
-  const carbs100 = findNutrient(['carb', 'carbohydrate']) ?? Math.round(cal100 * 0.15);
-  const protein100 = findNutrient(['protein']) ?? Math.round(cal100 * 0.05);
-  const fiber100 = findNutrient(['fiber', 'fibre']) ?? Math.min(carbs100, 3);
-  let fat100 = findNutrient(['fat', 'total fat']);
+  const carbs100 = findNutrient(['carb', 'carbohydrate', 'carbohidrato']) ?? Math.round(cal100 * 0.15);
+  const protein100 = findNutrient(['protein', 'proteína', 'proteina']) ?? Math.round(cal100 * 0.05);
+  const fiber100 = findNutrient(['fiber', 'fibre', 'fibra']) ?? Math.min(carbs100, 3);
+  let fat100 = findNutrient(['fat', 'total fat', 'grasa']);
 
   if (fat100 === null) {
     // Estimate fat based on calories - protein*4 - carbs*4
@@ -113,22 +119,40 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
     fat100 = Math.round((remainingCal / 9) * 10) / 10;
   }
 
-  const isPlant = !['meats', 'fishes', 'dairy', 'milk', 'eggs', 'seafood', 'poultry'].some((cat) =>
-    category.toLowerCase().includes(cat)
-  );
+  const catLower = category.toLowerCase();
+  const isPlant = ![
+    'meats',
+    'fishes',
+    'dairy',
+    'milk',
+    'eggs',
+    'seafood',
+    'poultry',
+    'carne',
+    'pescado',
+    'marisco',
+    'lácteo',
+    'lacteo',
+    'leche',
+    'huevo',
+    'ave',
+  ].some((cat) => catLower.includes(cat));
+  const isNutCategory = catLower.includes('nut') || catLower.includes('fruto') || catLower.includes('nuez');
 
   const cholesterol100 = isPlant ? 0 : Math.round(cal100 * 0.35);
-  const sodium100 = isPlant ? (category.toLowerCase().includes('nut') ? 0 : 2) : 65;
-  const satFat100 = Math.round(fat100 * (category.toLowerCase().includes('nut') ? 0.09 : 0.18) * 10) / 10;
+  const sodium100 = isPlant ? (isNutCategory ? 0 : 2) : 65;
+  const satFat100 = Math.round(fat100 * (isNutCategory ? 0.09 : 0.18) * 10) / 10;
   const polyFat100 = Math.round(fat100 * 0.3 * 10) / 10;
   const monoFat100 = Math.round(Math.max(0, fat100 - satFat100 - polyFat100) * 10) / 10;
   const sugars100 = Math.max(0, Math.round((carbs100 - fiber100) * 0.7 * 10) / 10);
-  const potassium100 = findNutrient(['potassium']) ?? Math.round(cal100 * 0.6);
+  const potassium100 = findNutrient(['potassium', 'potasio']) ?? Math.round(cal100 * 0.6);
 
   // Portion multiplier
-  const isNutOrSeed = category.toLowerCase().includes('nut') || category.toLowerCase().includes('seed');
+  const isNutOrSeed = isNutCategory || catLower.includes('seed') || catLower.includes('semilla');
   const standardServingWeight = isNutOrSeed ? 28 : 100;
-  const servingLabel = isNutOrSeed ? '28g (approx. 1 oz / 19 halves)' : '100g (Standard Reference)';
+  const servingLabel = isNutOrSeed
+    ? isEs ? '28g (aprox. 1 oz / puñado)' : '28g (approx. 1 oz / 19 halves)'
+    : isEs ? '100g (Referencia estándar)' : '100g (Standard Reference)';
   const multiplier = portionMode === 'serving' ? standardServingWeight / 100 : 1;
 
   // Active values based on selected portion
@@ -200,7 +224,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
-                  Detailed Nutrition Facts
+                  {isEs ? 'Información Nutricional Detallada' : 'Detailed Nutrition Facts'}
                 </span>
                 <span className="text-[10px] px-2 py-0.5 rounded-full font-bold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300">
                   {category}
@@ -219,7 +243,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
             ref={closeBtnRef}
             type="button"
             onClick={onClose}
-            aria-label="Close dialog"
+            aria-label={isEs ? 'Cerrar diálogo' : 'Close dialog'}
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
@@ -238,7 +262,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
-              Per 100g Reference
+              {isEs ? 'Por cada 100g' : 'Per 100g Reference'}
             </button>
             <button
               onClick={() => setPortionMode('serving')}
@@ -248,7 +272,9 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
-              Per Serving ({isNutOrSeed ? '28g / 1 oz' : 'Standard'})
+              {isEs
+                ? `Por porción (${isNutOrSeed ? '28g / 1 oz' : 'Estándar'})`
+                : `Per Serving (${isNutOrSeed ? '28g / 1 oz' : 'Standard'})`}
             </button>
           </div>
 
@@ -262,7 +288,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              FDA Label
+              {isEs ? 'Etiqueta FDA' : 'FDA Label'}
             </button>
             <button
               onClick={() => setActiveTab('macros')}
@@ -282,7 +308,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              Vitamins & Minerals
+              {isEs ? 'Vitaminas y Minerales' : 'Vitamins & Minerals'}
             </button>
             <button
               onClick={() => setActiveTab('health')}
@@ -292,7 +318,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              Health Profile
+              {isEs ? 'Perfil de Salud' : 'Health Profile'}
             </button>
           </div>
         </div>
@@ -305,89 +331,94 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
               {/* Left Column: Authentic Styled FDA Facts Box */}
               <div className="md:col-span-7 bg-white dark:bg-slate-900 border-4 border-slate-900 dark:border-slate-100 p-4 rounded-xl font-sans text-slate-900 dark:text-slate-100 shadow-sm">
                 <div className="border-b-8 border-slate-900 dark:border-slate-100 pb-1 mb-1">
-                  <h3 className="text-3xl font-black tracking-tight leading-none">Nutrition Facts</h3>
+                  <h3 className="text-3xl font-black tracking-tight leading-none">
+                    {isEs ? 'Datos Nutricionales' : 'Nutrition Facts'}
+                  </h3>
                   <div className="text-xs font-semibold text-slate-700 dark:text-slate-300 pt-1">
-                    Serving size: <span className="font-bold">{portionMode === 'serving' ? servingLabel : '100g'}</span>
+                    {isEs ? 'Tamaño de la porción:' : 'Serving size:'}{' '}
+                    <span className="font-bold">{portionMode === 'serving' ? servingLabel : '100g'}</span>
                   </div>
                 </div>
 
                 <div className="border-b-4 border-slate-900 dark:border-slate-100 py-1.5 flex items-baseline justify-between">
                   <div>
-                    <div className="text-xs font-bold uppercase tracking-wider">Amount per serving</div>
-                    <div className="text-3xl font-black">Calories</div>
+                    <div className="text-xs font-bold uppercase tracking-wider">
+                      {isEs ? 'Cantidad por porción' : 'Amount per serving'}
+                    </div>
+                    <div className="text-3xl font-black">{isEs ? 'Calorías' : 'Calories'}</div>
                   </div>
                   <div className="text-4xl font-black tracking-tight">{cal}</div>
                 </div>
 
                 <div className="text-right text-[11px] font-bold py-1 border-b border-slate-900 dark:border-slate-100">
-                  % Daily Value *
+                  {isEs ? '% Valor Diario *' : '% Daily Value *'}
                 </div>
 
                 {/* Nutrients List */}
                 <div className="text-xs divide-y divide-slate-300 dark:divide-slate-700 border-b-8 border-slate-900 dark:border-slate-100">
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      Total Fat <span className="font-normal">{fat}g</span>
+                      {isEs ? 'Grasa Total' : 'Total Fat'} <span className="font-normal">{fat}g</span>
                     </span>
                     <span>{dvFat}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      Saturated Fat <span className="font-normal">{satFat}g</span>
+                      {isEs ? 'Grasa Saturada' : 'Saturated Fat'} <span className="font-normal">{satFat}g</span>
                     </span>
                     <span className="font-bold text-slate-900 dark:text-slate-100">{dvSatFat}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      Trans Fat <span className="font-normal">0g</span>
+                      {isEs ? 'Grasa Trans' : 'Trans Fat'} <span className="font-normal">0g</span>
                     </span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      Polyunsaturated Fat <span className="font-normal">{polyFat}g</span>
+                      {isEs ? 'Grasa Poliinsaturada' : 'Polyunsaturated Fat'} <span className="font-normal">{polyFat}g</span>
                     </span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      Monounsaturated Fat <span className="font-normal">{monoFat}g</span>
+                      {isEs ? 'Grasa Monoinsaturada' : 'Monounsaturated Fat'} <span className="font-normal">{monoFat}g</span>
                     </span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      Cholesterol <span className="font-normal">{chol}mg</span>
+                      {isEs ? 'Colesterol' : 'Cholesterol'} <span className="font-normal">{chol}mg</span>
                     </span>
                     <span>{dvChol}%</span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      Sodium <span className="font-normal">{sod}mg</span>
+                      {isEs ? 'Sodio' : 'Sodium'} <span className="font-normal">{sod}mg</span>
                     </span>
                     <span>{dvSod}%</span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      Total Carbohydrate <span className="font-normal">{carbs}g</span>
+                      {isEs ? 'Carbohidratos Totales' : 'Total Carbohydrate'} <span className="font-normal">{carbs}g</span>
                     </span>
                     <span>{dvCarb}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      Dietary Fiber <span className="font-normal">{fiber}g</span>
+                      {isEs ? 'Fibra Dietética' : 'Dietary Fiber'} <span className="font-normal">{fiber}g</span>
                     </span>
                     <span className="font-bold text-slate-900 dark:text-slate-100">{dvFiber}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      Total Sugars <span className="font-normal">{sugars}g</span>
+                      {isEs ? 'Azúcares Totales' : 'Total Sugars'} <span className="font-normal">{sugars}g</span>
                     </span>
                   </div>
                   <div className="py-1 pl-8 flex justify-between text-slate-500 dark:text-slate-400 text-[11px]">
-                    <span>Includes 0g Added Sugars</span>
+                    <span>{isEs ? 'Incluye 0g de azúcares añadidos' : 'Includes 0g Added Sugars'}</span>
                     <span className="font-bold text-slate-900 dark:text-slate-100">0%</span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      Protein <span className="font-normal">{protein}g</span>
+                      {isEs ? 'Proteína' : 'Protein'} <span className="font-normal">{protein}g</span>
                     </span>
                     <span>{dvProtein}%</span>
                   </div>
@@ -396,25 +427,27 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Key Micronutrients */}
                 <div className="text-xs divide-y divide-slate-200 dark:divide-slate-800 pt-1 pb-1">
                   <div className="py-1 flex justify-between">
-                    <span>Vitamin D 0mcg</span>
+                    <span>{isEs ? 'Vitamina D 0mcg' : 'Vitamin D 0mcg'}</span>
                     <span className="font-bold">0%</span>
                   </div>
                   <div className="py-1 flex justify-between">
-                    <span>Calcium {calciumMg}mg</span>
+                    <span>{isEs ? 'Calcio' : 'Calcium'} {calciumMg}mg</span>
                     <span className="font-bold">{dvCalcium}%</span>
                   </div>
                   <div className="py-1 flex justify-between">
-                    <span>Iron {ironMg}mg</span>
+                    <span>{isEs ? 'Hierro' : 'Iron'} {ironMg}mg</span>
                     <span className="font-bold">{dvIron}%</span>
                   </div>
                   <div className="py-1 flex justify-between">
-                    <span>Potassium {pot}mg</span>
+                    <span>{isEs ? 'Potasio' : 'Potassium'} {pot}mg</span>
                     <span className="font-bold">{dvPot}%</span>
                   </div>
                 </div>
 
                 <div className="text-[10px] text-slate-500 dark:text-slate-400 pt-2 border-t border-slate-900 dark:border-slate-100 leading-tight">
-                  * The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.
+                  {isEs
+                    ? '* El % de Valor Diario (VD) indica cuánto aporta un nutriente en una porción a la dieta diaria. Se utiliza una dieta general de 2,000 calorías al día como referencia.'
+                    : '* The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.'}
                 </div>
               </div>
 
@@ -423,24 +456,24 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 border border-slate-200 dark:border-slate-700/80 space-y-3">
                   <h4 className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
                     <Activity className="w-4 h-4 text-emerald-600" />
-                    Macro Breakdown
+                    {isEs ? 'Distribución de Macros' : 'Macro Breakdown'}
                   </h4>
                   {/* Calorie Proportion Bar */}
                   <div className="space-y-1.5">
                     <div className="h-3 w-full rounded-full overflow-hidden flex bg-slate-200 dark:bg-slate-700">
-                      <div style={{ width: `${fatPercent}%` }} className="bg-amber-500 transition-all" title={`Fat: ${fatPercent}%`} />
-                      <div style={{ width: `${carbPercent}%` }} className="bg-sky-500 transition-all" title={`Carbs: ${carbPercent}%`} />
-                      <div style={{ width: `${proteinPercent}%` }} className="bg-emerald-500 transition-all" title={`Protein: ${proteinPercent}%`} />
+                      <div style={{ width: `${fatPercent}%` }} className="bg-amber-500 transition-all" title={`${isEs ? 'Grasas' : 'Fat'}: ${fatPercent}%`} />
+                      <div style={{ width: `${carbPercent}%` }} className="bg-sky-500 transition-all" title={`${isEs ? 'Carbos' : 'Carbs'}: ${carbPercent}%`} />
+                      <div style={{ width: `${proteinPercent}%` }} className="bg-emerald-500 transition-all" title={`${isEs ? 'Proteína' : 'Protein'}: ${proteinPercent}%`} />
                     </div>
                     <div className="flex justify-between text-[11px] font-semibold text-slate-600 dark:text-slate-400 pt-1">
                       <span className="flex items-center gap-1">
-                        <span className="w-2 h-2 rounded-full bg-amber-500" /> Fat {fatPercent}%
+                        <span className="w-2 h-2 rounded-full bg-amber-500" /> {isEs ? 'Grasa' : 'Fat'} {fatPercent}%
                       </span>
                       <span className="flex items-center gap-1">
-                        <span className="w-2 h-2 rounded-full bg-sky-500" /> Carbs {carbPercent}%
+                        <span className="w-2 h-2 rounded-full bg-sky-500" /> {isEs ? 'Carbos' : 'Carbs'} {carbPercent}%
                       </span>
                       <span className="flex items-center gap-1">
-                        <span className="w-2 h-2 rounded-full bg-emerald-500" /> Protein {proteinPercent}%
+                        <span className="w-2 h-2 rounded-full bg-emerald-500" /> {isEs ? 'Proteína' : 'Protein'} {proteinPercent}%
                       </span>
                     </div>
                   </div>
@@ -449,11 +482,15 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Net Carbs & Dietary Fiber Card */}
                 <div className="bg-emerald-50 dark:bg-emerald-950/40 rounded-2xl p-4 border border-emerald-200 dark:border-emerald-800/80 space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-emerald-900 dark:text-emerald-300">Net Carbs</span>
+                    <span className="text-xs font-bold text-emerald-900 dark:text-emerald-300">
+                      {isEs ? 'Carbohidratos Netos' : 'Net Carbs'}
+                    </span>
                     <span className="text-lg font-black text-emerald-700 dark:text-emerald-400">{netCarbs}g</span>
                   </div>
                   <p className="text-[11px] text-emerald-800 dark:text-emerald-300 leading-snug">
-                    Total Carbs ({carbs}g) minus Dietary Fiber ({fiber}g). High fiber helps regulate glucose absorption and gut satiety.
+                    {isEs
+                      ? `Carbohidratos totales (${carbs}g) menos Fibra dietética (${fiber}g). La fibra ayuda a regular la absorción de glucosa y favorece la saciedad.`
+                      : `Total Carbs (${carbs}g) minus Dietary Fiber (${fiber}g). High fiber helps regulate glucose absorption and gut satiety.`}
                   </p>
                 </div>
 
@@ -462,10 +499,18 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   <div className="bg-sky-50 dark:bg-sky-950/40 rounded-2xl p-4 border border-sky-200 dark:border-sky-800/80 space-y-1.5">
                     <div className="flex items-center gap-1.5 text-xs font-bold text-sky-900 dark:text-sky-300">
                       <Heart className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-                      Cardioprotective Lipids
+                      {isEs ? 'Lípidos Cardioprotectores' : 'Cardioprotective Lipids'}
                     </div>
                     <p className="text-[11px] text-sky-800 dark:text-sky-300 leading-relaxed">
-                      Packed with <span className="font-bold">{monoFat}g</span> monounsaturated fatty acids (oleic acid) that support healthy LDL/HDL cholesterol ratios.
+                      {isEs ? (
+                        <>
+                          Rico en <span className="font-bold">{monoFat}g</span> de ácidos grasos monoinsaturados (ácido oleico) que favorecen proporciones saludables de colesterol LDL/HDL.
+                        </>
+                      ) : (
+                        <>
+                          Packed with <span className="font-bold">{monoFat}g</span> monounsaturated fatty acids (oleic acid) that support healthy LDL/HDL cholesterol ratios.
+                        </>
+                      )}
                     </p>
                   </div>
                 )}
@@ -480,20 +525,22 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Fat Card */}
                 <div className="bg-amber-50 dark:bg-amber-950/30 p-4 rounded-2xl border border-amber-200 dark:border-amber-800/60 space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-amber-900 dark:text-amber-300 uppercase">Total Fat</span>
+                    <span className="text-xs font-bold text-amber-900 dark:text-amber-300 uppercase">
+                      {isEs ? 'Grasa Total' : 'Total Fat'}
+                    </span>
                     <span className="text-xl font-black text-amber-700 dark:text-amber-400">{fat}g</span>
                   </div>
                   <div className="text-[11px] text-amber-800 dark:text-amber-300/90 space-y-1 pt-1 border-t border-amber-200/80 dark:border-amber-800/60">
                     <div className="flex justify-between">
-                      <span>Monounsaturated:</span>
+                      <span>{isEs ? 'Monoinsaturadas:' : 'Monounsaturated:'}</span>
                       <span className="font-bold">{monoFat}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Polyunsaturated:</span>
+                      <span>{isEs ? 'Poliinsaturadas:' : 'Polyunsaturated:'}</span>
                       <span className="font-bold">{polyFat}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Saturated:</span>
+                      <span>{isEs ? 'Saturadas:' : 'Saturated:'}</span>
                       <span className="font-bold">{satFat}g</span>
                     </div>
                   </div>
@@ -502,20 +549,22 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Carbohydrates Card */}
                 <div className="bg-sky-50 dark:bg-sky-950/30 p-4 rounded-2xl border border-sky-200 dark:border-sky-800/60 space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-sky-900 dark:text-sky-300 uppercase">Carbohydrates</span>
+                    <span className="text-xs font-bold text-sky-900 dark:text-sky-300 uppercase">
+                      {isEs ? 'Carbohidratos' : 'Carbohydrates'}
+                    </span>
                     <span className="text-xl font-black text-sky-700 dark:text-sky-400">{carbs}g</span>
                   </div>
                   <div className="text-[11px] text-sky-800 dark:text-sky-300/90 space-y-1 pt-1 border-t border-sky-200/80 dark:border-sky-800/60">
                     <div className="flex justify-between">
-                      <span>Dietary Fiber:</span>
+                      <span>{isEs ? 'Fibra Dietética:' : 'Dietary Fiber:'}</span>
                       <span className="font-bold">{fiber}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Net Digestible:</span>
+                      <span>{isEs ? 'Netos Digeribles:' : 'Net Digestible:'}</span>
                       <span className="font-bold">{netCarbs}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Natural Sugars:</span>
+                      <span>{isEs ? 'Azúcares Naturales:' : 'Natural Sugars:'}</span>
                       <span className="font-bold">{sugars}g</span>
                     </div>
                   </div>
@@ -524,21 +573,23 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Protein Card */}
                 <div className="bg-emerald-50 dark:bg-emerald-950/30 p-4 rounded-2xl border border-emerald-200 dark:border-emerald-800/60 space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-emerald-900 dark:text-emerald-300 uppercase">Protein</span>
+                    <span className="text-xs font-bold text-emerald-900 dark:text-emerald-300 uppercase">
+                      {isEs ? 'Proteína' : 'Protein'}
+                    </span>
                     <span className="text-xl font-black text-emerald-700 dark:text-emerald-400">{protein}g</span>
                   </div>
                   <div className="text-[11px] text-emerald-800 dark:text-emerald-300/90 space-y-1 pt-1 border-t border-emerald-200/80 dark:border-emerald-800/60">
                     <div className="flex justify-between">
-                      <span>Daily Value:</span>
+                      <span>{isEs ? 'Valor Diario:' : 'Daily Value:'}</span>
                       <span className="font-bold">{dvProtein}%</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Calorie Share:</span>
+                      <span>{isEs ? 'Aporte Calórico:' : 'Calorie Share:'}</span>
                       <span className="font-bold">{proteinPercent}%</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Bioavailability:</span>
-                      <span className="font-bold">High</span>
+                      <span>{isEs ? 'Biodisponibilidad:' : 'Bioavailability:'}</span>
+                      <span className="font-bold">{isEs ? 'Alta' : 'High'}</span>
                     </div>
                   </div>
                 </div>
@@ -549,7 +600,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="flex items-center gap-2">
                   <Flame className="w-4 h-4 text-orange-500" />
                   <h4 className="text-xs font-bold text-slate-800 dark:text-white uppercase tracking-wider">
-                    Total Energy: {cal} kcal
+                    {isEs ? `Energía Total: ${cal} kcal` : `Total Energy: ${cal} kcal`}
                   </h4>
                 </div>
                 <div className="space-y-2">
@@ -566,13 +617,16 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   </div>
                   <div className="grid grid-cols-3 gap-2 text-center text-xs font-semibold text-slate-600 dark:text-slate-400">
                     <div>
-                      <span className="text-amber-600 dark:text-amber-400 font-bold">{fatCalories} kcal</span> from Fat
+                      <span className="text-amber-600 dark:text-amber-400 font-bold">{fatCalories} kcal</span>{' '}
+                      {isEs ? 'de Grasas' : 'from Fat'}
                     </div>
                     <div>
-                      <span className="text-sky-600 dark:text-sky-400 font-bold">{carbCalories} kcal</span> from Carbs
+                      <span className="text-sky-600 dark:text-sky-400 font-bold">{carbCalories} kcal</span>{' '}
+                      {isEs ? 'de Carbohidratos' : 'from Carbs'}
                     </div>
                     <div>
-                      <span className="text-emerald-600 dark:text-emerald-400 font-bold">{proteinCalories} kcal</span> from Protein
+                      <span className="text-emerald-600 dark:text-emerald-400 font-bold">{proteinCalories} kcal</span>{' '}
+                      {isEs ? 'de Proteína' : 'from Protein'}
                     </div>
                   </div>
                 </div>
@@ -584,80 +638,120 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
           {activeTab === 'micros' && (
             <div className="space-y-4">
               <div className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                Vitamins and essential minerals assessed per {portionMode === 'serving' ? servingLabel : '100g portion'} against standard adult Recommended Dietary Allowances (RDA).
+                {isEs
+                  ? `Vitaminas y minerales esenciales evaluados por ${portionMode === 'serving' ? servingLabel : 'porción de 100g'} según las ingestas diarias recomendadas para adultos.`
+                  : `Vitamins and essential minerals assessed per ${portionMode === 'serving' ? servingLabel : '100g portion'} against standard adult Recommended Dietary Allowances (RDA).`}
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                 {/* Potassium */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">Potassium</span>
-                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">{pot} mg ({dvPot}% DV)</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isEs ? 'Potasio' : 'Potassium'}</span>
+                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
+                      {pot} mg ({dvPot}% {isEs ? 'VD' : 'DV'})
+                    </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvPot)}%` }} className="h-full bg-emerald-500" />
                   </div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">Electrolyte essential for blood pressure & cellular hydration.</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs
+                      ? 'Electrolito esencial para el equilibrio de la presión arterial e hidratación celular.'
+                      : 'Electrolyte essential for blood pressure & cellular hydration.'}
+                  </span>
                 </div>
 
                 {/* Magnesium */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">Magnesium</span>
-                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">{magnesiumMg} mg ({dvMagnesium}% DV)</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isEs ? 'Magnesio' : 'Magnesium'}</span>
+                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
+                      {magnesiumMg} mg ({dvMagnesium}% {isEs ? 'VD' : 'DV'})
+                    </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvMagnesium)}%` }} className="h-full bg-emerald-500" />
                   </div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">Powers 300+ enzymatic reactions, nerve conduction, and muscle recovery.</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs
+                      ? 'Impulsa más de 300 reacciones enzimáticas, conducción nerviosa y recuperación muscular.'
+                      : 'Powers 300+ enzymatic reactions, nerve conduction, and muscle recovery.'}
+                  </span>
                 </div>
 
                 {/* Zinc */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
                     <span className="font-bold text-slate-800 dark:text-white">Zinc</span>
-                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">{zincMg} mg ({dvZinc}% DV)</span>
+                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
+                      {zincMg} mg ({dvZinc}% {isEs ? 'VD' : 'DV'})
+                    </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvZinc)}%` }} className="h-full bg-emerald-500" />
                   </div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">Critical trace element for DNA synthesis, immunity, and healing.</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs
+                      ? 'Oligoelemento clave para la síntesis de ADN, función inmune y regeneración.'
+                      : 'Critical trace element for DNA synthesis, immunity, and healing.'}
+                  </span>
                 </div>
 
                 {/* Iron */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">Iron</span>
-                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">{ironMg} mg ({dvIron}% DV)</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isEs ? 'Hierro' : 'Iron'}</span>
+                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
+                      {ironMg} mg ({dvIron}% {isEs ? 'VD' : 'DV'})
+                    </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvIron)}%` }} className="h-full bg-emerald-500" />
                   </div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">Facilitates oxygen transport in blood hemoglobin and energy release.</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs
+                      ? 'Facilita el transporte de oxígeno en la hemoglobina y la producción energética.'
+                      : 'Facilitates oxygen transport in blood hemoglobin and energy release.'}
+                  </span>
                 </div>
 
                 {/* Calcium */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">Calcium</span>
-                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">{calciumMg} mg ({dvCalcium}% DV)</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isEs ? 'Calcio' : 'Calcium'}</span>
+                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
+                      {calciumMg} mg ({dvCalcium}% {isEs ? 'VD' : 'DV'})
+                    </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvCalcium)}%` }} className="h-full bg-emerald-500" />
                   </div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">Supports bone density, vascular contraction, and nerve signals.</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs
+                      ? 'Favorece la densidad ósea, la contracción vascular y la señalización nerviosa.'
+                      : 'Supports bone density, vascular contraction, and nerve signals.'}
+                  </span>
                 </div>
 
                 {/* Vitamin E / Antioxidants */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">Vitamin E (Tocopherols)</span>
-                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">1.4 mg (9% DV)</span>
+                    <span className="font-bold text-slate-800 dark:text-white">
+                      {isEs ? 'Vitamina E (Tocoferoles)' : 'Vitamin E (Tocopherols)'}
+                    </span>
+                    <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
+                      1.4 mg (9% {isEs ? 'VD' : 'DV'})
+                    </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: '9%' }} className="h-full bg-emerald-500" />
                   </div>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">Lipid-soluble antioxidant defending cell membranes against oxidative damage.</span>
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs
+                      ? 'Antioxidante liposoluble que protege las membranas celulares del estrés oxidativo.'
+                      : 'Lipid-soluble antioxidant defending cell membranes against oxidative damage.'}
+                  </span>
                 </div>
               </div>
             </div>
@@ -669,26 +763,42 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-center space-y-1">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mx-auto" />
-                  <div className="text-xs font-bold text-slate-800 dark:text-white">100% Plant-Based</div>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400">Vegan & Vegetarian</div>
+                  <div className="text-xs font-bold text-slate-800 dark:text-white">
+                    {isEs ? '100% Origen Vegetal' : '100% Plant-Based'}
+                  </div>
+                  <div className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs ? 'Apto vegano y vegetariano' : 'Vegan & Vegetarian'}
+                  </div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800/60 text-center space-y-1">
                   <Heart className="w-5 h-5 text-sky-600 dark:text-sky-400 mx-auto" />
-                  <div className="text-xs font-bold text-slate-800 dark:text-white">Heart Healthy</div>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400">Zero Dietary Cholesterol</div>
+                  <div className="text-xs font-bold text-slate-800 dark:text-white">
+                    {isEs ? 'Salud Cardiovascular' : 'Heart Healthy'}
+                  </div>
+                  <div className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs ? 'Cero colesterol dietético' : 'Zero Dietary Cholesterol'}
+                  </div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-200 dark:border-purple-800/60 text-center space-y-1">
                   <ShieldCheck className="w-5 h-5 text-purple-600 dark:text-purple-400 mx-auto" />
-                  <div className="text-xs font-bold text-slate-800 dark:text-white">Gluten-Free</div>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400">Naturally grain-free</div>
+                  <div className="text-xs font-bold text-slate-800 dark:text-white">
+                    {isEs ? 'Sin Gluten' : 'Gluten-Free'}
+                  </div>
+                  <div className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs ? 'Libre de gluten de forma natural' : 'Naturally grain-free'}
+                  </div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 text-center space-y-1">
                   <Sparkles className="w-5 h-5 text-amber-600 dark:text-amber-400 mx-auto" />
-                  <div className="text-xs font-bold text-slate-800 dark:text-white">Low Glycemic</div>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400">Minimal insulin spike</div>
+                  <div className="text-xs font-bold text-slate-800 dark:text-white">
+                    {isEs ? 'Bajo Índice Glucémico' : 'Low Glycemic'}
+                  </div>
+                  <div className="text-[10px] text-slate-500 dark:text-slate-400">
+                    {isEs ? 'Mínimo pico de insulina' : 'Minimal insulin spike'}
+                  </div>
                 </div>
               </div>
 
@@ -696,19 +806,27 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
               <div className="bg-slate-50 dark:bg-slate-800/50 rounded-2xl p-4 border border-slate-200 dark:border-slate-700/80 space-y-3">
                 <h4 className="text-xs font-bold text-slate-800 dark:text-white uppercase tracking-wider flex items-center gap-1.5">
                   <Zap className="w-4 h-4 text-emerald-600" />
-                  Key Bioactive Compounds
+                  {isEs ? 'Compuestos Bioactivos Clave' : 'Key Bioactive Compounds'}
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                   <div className="p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
-                    <div className="font-bold text-slate-900 dark:text-white">Plant Polyphenols & Flavonoids</div>
+                    <div className="font-bold text-slate-900 dark:text-white">
+                      {isEs ? 'Polifenoles y Flavonoides Vegetales' : 'Plant Polyphenols & Flavonoids'}
+                    </div>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400 pt-0.5">
-                      Scavenges free radicals and supports healthy vascular endothelial function.
+                      {isEs
+                        ? 'Neutralizan radicales libres y respaldan la función del endotelio vascular.'
+                        : 'Scavenges free radicals and supports healthy vascular endothelial function.'}
                     </p>
                   </div>
                   <div className="p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
-                    <div className="font-bold text-slate-900 dark:text-white">Phytosterols (Beta-Sitosterol)</div>
+                    <div className="font-bold text-slate-900 dark:text-white">
+                      {isEs ? 'Fitoesteroles (Beta-Sitosterol)' : 'Phytosterols (Beta-Sitosterol)'}
+                    </div>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400 pt-0.5">
-                      Structurally competes with dietary cholesterol in the gut to promote healthy lipid balance.
+                      {isEs
+                        ? 'Compiten estructuralmente con el colesterol dietético en el intestino para equilibrar los lípidos.'
+                        : 'Structurally competes with dietary cholesterol in the gut to promote healthy lipid balance.'}
                     </p>
                   </div>
                 </div>
@@ -721,13 +839,17 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
         <div className="px-5 sm:px-7 py-3.5 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
           <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
             <Info className="w-3.5 h-3.5" />
-            <span>Nutritional values are compiled from trusted public nutrition references for educational use.</span>
+            <span>
+              {isEs
+                ? 'Valores nutricionales recopilados de referencias públicas confiables con fines educativos.'
+                : 'Nutritional values are compiled from trusted public nutrition references for educational use.'}
+            </span>
           </div>
           <button
             onClick={onClose}
             className="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors cursor-pointer shadow-xs"
           >
-            Close Nutrition Facts
+            {isEs ? 'Cerrar Información Nutricional' : 'Close Nutrition Facts'}
           </button>
         </div>
       </div>

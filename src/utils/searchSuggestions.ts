@@ -25,6 +25,29 @@ export type SuggestionItem =
 
 let cachedData: SearchSuggestionsData | null = null;
 let loadPromise: Promise<SearchSuggestionsData> | null = null;
+let cachedEsData: SearchSuggestionsData | null = null;
+let loadEsPromise: Promise<SearchSuggestionsData> | null = null;
+
+export const ES_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
+  beverages: 'Bebidas',
+  'cooking-oils': 'Aceites y Grasas',
+  dairy: 'Leche y Lácteos',
+  eggs: 'Huevos',
+  fishes: 'Pescados y Mariscos',
+  fruits: 'Frutas',
+  'grains-cereals': 'Granos y Cereales',
+  greens: 'Hojas Verdes',
+  groceries: 'Despensa y Básicos',
+  meats: 'Carnes y Aves',
+  millets: 'Mijos',
+  'nuts-seeds': 'Frutos Secos y Semillas',
+  pulses: 'Legumbres y Lentejas',
+  seeds: 'Semillas',
+  spices: 'Especias y Hierbas',
+  sprouts: 'Brotes y Microvegetales',
+  sweeteners: 'Endulzantes Naturales',
+  vegetables: 'Verduras',
+};
 
 /** Lazy-load the compact search suggestions index once on client interaction. */
 export function loadSearchSuggestions(): Promise<SearchSuggestionsData> {
@@ -38,8 +61,48 @@ export function loadSearchSuggestions(): Promise<SearchSuggestionsData> {
   return loadPromise;
 }
 
+/** Lazy-load localized Spanish food & category suggestions built on top of the base index. */
+export function loadSpanishSearchSuggestions(): Promise<SearchSuggestionsData> {
+  if (cachedEsData) return Promise.resolve(cachedEsData);
+  if (!loadEsPromise) {
+    loadEsPromise = Promise.all([
+      loadSearchSuggestions(),
+      import('../data/locales/es/foodGuidesEs.json'),
+    ]).then(([baseData, esMod]) => {
+      const esMap = (esMod.default || esMod) as Record<
+        string,
+        { categorySlug?: string; name?: string }
+      >;
+      cachedEsData = {
+        categories: baseData.categories.map((cat) => ({
+          ...cat,
+          label: ES_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
+        })),
+        foods: baseData.foods.map((food) => {
+          const esFood = esMap[food.id];
+          const esCat = ES_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
+          return {
+            ...food,
+            n: esFood?.name || food.n,
+            c: esCat,
+          };
+        }),
+      };
+      return cachedEsData;
+    });
+  }
+  return loadEsPromise;
+}
+
+function foldDiacritics(raw: string): string {
+  return raw
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
 function getQueryVariants(raw: string): string[] {
-  const q = raw.toLowerCase().trim();
+  const q = foldDiacritics(raw).trim();
   if (!q) return [];
   const variants = new Set<string>([q]);
   if (q.length > 3 && q.endsWith('ies')) {
@@ -53,7 +116,7 @@ function getQueryVariants(raw: string): string[] {
 }
 
 function scoreMatch(text: string, variants: string[]): number {
-  const lower = text.toLowerCase();
+  const lower = foldDiacritics(text);
   let best = 0;
   for (const q of variants) {
     if (lower === q) return 100;

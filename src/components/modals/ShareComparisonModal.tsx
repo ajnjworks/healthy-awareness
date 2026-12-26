@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { usePathname } from 'next/navigation';
 import {
   X,
   Share2,
@@ -12,6 +13,7 @@ import {
   ExternalLink,
   Smartphone,
 } from 'lucide-react';
+import { getLocaleFromPathname, type SupportedLocale } from '@/i18n/config';
 import type { ComparedFoodData } from '../../utils/foodComparisonHelper';
 import {
   getSiteOriginLabel,
@@ -35,6 +37,14 @@ interface ShareComparisonModalProps {
   summaryText: string;
   sharePath?: string;
   useStatusCard?: boolean;
+  locale?: SupportedLocale;
+}
+
+function getLocalizedTierLabel(label: string, isEs?: boolean): string {
+  if (!isEs) return label;
+  if (label === 'Excellent') return 'Excelente';
+  if (label === 'Moderate') return 'Moderado';
+  return 'Bajo';
 }
 
 function buildComparisonTemplateHtml(opts: {
@@ -45,23 +55,30 @@ function buildComparisonTemplateHtml(opts: {
   summaryText: string;
   shareUrl: string;
   siteUrlLabel: string;
+  isEs?: boolean;
 }): string {
   const renderFoodCell = (food: ComparedFoodData, imgUrl: string) => {
     const tier = getRatingTierInfo(food.score);
+    const tierText = getLocalizedTierLabel(tier.label, opts.isEs);
     return `<td style="width:46%;vertical-align:top;padding:12px;background-color:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;text-align:center;">
       <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(food.name)}" width="84" height="84" style="display:block;margin:0 auto 8px;width:84px;height:84px;object-fit:contain;border-radius:12px;background-color:#ffffff;border:1px solid #e2e8f0;padding:4px;" />
       <div style="font-size:10px;font-weight:800;text-transform:uppercase;color:#059669;letter-spacing:0.5px;">${escapeHtml(food.category)}</div>
       <div style="font-size:15px;font-weight:900;color:#0f172a;margin:2px 0 6px;">${escapeHtml(food.name)}</div>
       <div style="display:inline-block;padding:3px 8px;border-radius:999px;background-color:${tier.pillBgHex};border:1px solid ${tier.pillBorderHex};font-size:10px;font-weight:700;color:#334155;">
-        Health Rating <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${food.score.toFixed(1)}</strong>
-        <span style="display:inline-block;padding:1px 6px;border-radius:999px;background-color:${tier.tierBgHex};color:#ffffff;font-size:9px;font-weight:800;margin-left:3px;">${tier.label}</span>
+        ${opts.isEs ? 'Puntuación' : 'Health Rating'} <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${food.score.toFixed(1)}</strong>
+        <span style="display:inline-block;padding:1px 6px;border-radius:999px;background-color:${tier.tierBgHex};color:#ffffff;font-size:9px;font-weight:800;margin-left:3px;">${tierText}</span>
       </div>
       <div style="margin-top:8px;font-size:11px;color:#475569;line-height:1.5;">
-        ${escapeHtml(food.metrics.calories.formatted)} &bull; Protein: ${escapeHtml(food.metrics.protein.formatted)}<br/>
-        Fiber: ${escapeHtml(food.metrics.fiber.formatted)}
+        ${escapeHtml(food.metrics.calories.formatted)} &bull; ${opts.isEs ? 'Proteína' : 'Protein'}: ${escapeHtml(food.metrics.protein.formatted)}<br/>
+        ${opts.isEs ? 'Fibra' : 'Fiber'}: ${escapeHtml(food.metrics.fiber.formatted)}
       </div>
     </td>`;
   };
+
+  const badgeTitle = opts.isEs ? 'COMPARATIVA DE ALIMENTOS' : 'FOOD COMPARISON';
+  const compareFooterText = opts.isEs
+    ? `Compara la nutrición de ${escapeHtml(opts.foodA.name)} vs ${escapeHtml(opts.foodB.name)} &rarr;`
+    : `Compare ${escapeHtml(opts.foodA.name)} vs ${escapeHtml(opts.foodB.name)} nutrition facts &rarr;`;
 
   return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:460px;border-collapse:separate;background-color:#ecfdf5;border:1px solid #a7f3d0;border-radius:20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;">
   <tr>
@@ -73,7 +90,7 @@ function buildComparisonTemplateHtml(opts: {
             <span style="font-size:13px;font-weight:700;color:#059669;margin-left:4px;">Awareness</span>
           </td>
           <td style="text-align:right;vertical-align:middle;">
-            <span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:#ffffff;border:1px solid #a7f3d0;color:#047857;font-size:10px;font-weight:800;letter-spacing:0.6px;">FOOD COMPARISON</span>
+            <span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:#ffffff;border:1px solid #a7f3d0;color:#047857;font-size:10px;font-weight:800;letter-spacing:0.6px;">${badgeTitle}</span>
           </td>
         </tr>
       </table>
@@ -95,7 +112,7 @@ function buildComparisonTemplateHtml(opts: {
         <tr>
           <td style="padding:12px 16px;text-align:center;">
             <a href="${escapeHtml(opts.shareUrl)}" style="color:#ffffff;text-decoration:none;font-size:14px;font-weight:800;display:block;">${escapeHtml(opts.siteUrlLabel)}</a>
-            <div style="color:#a7f3d0;font-size:11px;font-weight:600;margin-top:2px;">Compare ${escapeHtml(opts.foodA.name)} vs ${escapeHtml(opts.foodB.name)} nutrition facts &rarr;</div>
+            <div style="color:#a7f3d0;font-size:11px;font-weight:600;margin-top:2px;">${compareFooterText}</div>
           </td>
         </tr>
       </table>
@@ -109,10 +126,11 @@ export async function buildComparisonStatusCardBlob(opts: {
   foodB: ComparedFoodData;
   summaryText: string;
   siteUrlLabel: string;
+  isEs?: boolean;
 }): Promise<Blob | null> {
   if (typeof document === 'undefined') return null;
 
-  const { foodA, foodB, summaryText, siteUrlLabel } = opts;
+  const { foodA, foodB, summaryText, siteUrlLabel, isEs } = opts;
   const cleanSiteName = (siteUrlLabel || '').replace(/^https?:\/\//i, '').trim() || 'Healthy Awareness';
 
   const canvas = document.createElement('canvas');
@@ -156,7 +174,7 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.fillText('Awareness', 192, headerY + 86);
 
   // Top-right badge pill
-  const topPill = 'FOOD COMPARISON';
+  const topPill = isEs ? 'COMPARATIVA NUTRICIONAL' : 'FOOD COMPARISON';
   ctx.font = 'bold 23px system-ui, -apple-system, sans-serif';
   const topPillW = ctx.measureText(topPill).width + 44;
   ctx.fillStyle = '#ffffff';
@@ -240,7 +258,12 @@ export async function buildComparisonStatusCardBlob(opts: {
     ctx.textAlign = 'center';
     ctx.fillStyle = accentHex;
     ctx.font = '800 19px system-ui, -apple-system, sans-serif';
-    ctx.fillText((food.category || 'WHOLE FOOD').toUpperCase(), cx, imgY + imgSize + 36, boxW - 36);
+    ctx.fillText(
+      (food.category || (isEs ? 'ALIMENTO INTEGRAL' : 'WHOLE FOOD')).toUpperCase(),
+      cx,
+      imgY + imgSize + 36,
+      boxW - 36
+    );
 
     // Food Name (up to 2 lines)
     ctx.fillStyle = '#0f172a';
@@ -249,6 +272,7 @@ export async function buildComparisonStatusCardBlob(opts: {
 
     // Compact Health Rating Pill
     const tier = getRatingTierInfo(food.score);
+    const tierLabelText = getLocalizedTierLabel(tier.label, isEs);
     const scoreStr = food.score.toFixed(1);
     const scoreFont = '800 22px system-ui, -apple-system, sans-serif';
     const tierFont = '800 18px system-ui, -apple-system, sans-serif';
@@ -256,7 +280,7 @@ export async function buildComparisonStatusCardBlob(opts: {
     ctx.font = scoreFont;
     const scoreW = ctx.measureText(scoreStr).width;
     ctx.font = tierFont;
-    const tierW = ctx.measureText(tier.label).width + 24;
+    const tierW = ctx.measureText(tierLabelText).width + 24;
     const starW = 22;
     const pillW = Math.min(boxW - 28, 20 + starW + 8 + scoreW + 12 + tierW + 14);
     const pillH = 50;
@@ -289,7 +313,7 @@ export async function buildComparisonStatusCardBlob(opts: {
     ctx.fillStyle = '#ffffff';
     ctx.textAlign = 'center';
     ctx.font = tierFont;
-    ctx.fillText(tier.label, rx + tierW / 2, pillY + 31);
+    ctx.fillText(tierLabelText, rx + tierW / 2, pillY + 31);
   };
 
   drawFoodCard(foodA, imgA, 96, '#059669');
@@ -314,11 +338,11 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.textAlign = 'center';
   ctx.fillStyle = '#64748b';
   ctx.font = '800 21px system-ui, -apple-system, sans-serif';
-  ctx.fillText('BASIC NUTRITION COMPARISON', 540, 816);
+  ctx.fillText(isEs ? 'COMPARATIVA NUTRICIONAL BÁSICA' : 'BASIC NUTRITION COMPARISON', 540, 816);
 
   const metricRows = [
     {
-      label: 'Calories',
+      label: isEs ? 'Calorías' : 'Calories',
       valA: foodA.metrics.calories.formatted,
       valB: foodB.metrics.calories.formatted,
       winner:
@@ -329,7 +353,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: 'Protein',
+      label: isEs ? 'Proteína' : 'Protein',
       valA: foodA.metrics.protein.formatted,
       valB: foodB.metrics.protein.formatted,
       winner:
@@ -340,7 +364,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: 'Dietary Fiber',
+      label: isEs ? 'Fibra dietética' : 'Dietary Fiber',
       valA: foodA.metrics.fiber.formatted,
       valB: foodB.metrics.fiber.formatted,
       winner:
@@ -351,7 +375,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: 'Total Carbs',
+      label: isEs ? 'Carbohidratos' : 'Total Carbs',
       valA: foodA.metrics.carbs.formatted,
       valB: foodB.metrics.carbs.formatted,
       winner:
@@ -362,7 +386,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: 'Healthy Fats',
+      label: isEs ? 'Grasas saludables' : 'Healthy Fats',
       valA: foodA.metrics.fat.formatted,
       valB: foodB.metrics.fat.formatted,
       winner: 'TIE',
@@ -404,11 +428,17 @@ export async function buildComparisonStatusCardBlob(opts: {
   const calWinner = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA.name : foodB.name;
   const fiberWinner = foodA.metrics.fiber.raw >= foodB.metrics.fiber.raw ? foodA.name : foodB.name;
 
-  const highlightTags = [
-    `Muscle: ${proteinWinner}`,
-    `Lighter kcal: ${calWinner}`,
-    `Gut Fiber: ${fiberWinner}`,
-  ];
+  const highlightTags = isEs
+    ? [
+        `Músculo: ${proteinWinner}`,
+        `Menos kcal: ${calWinner}`,
+        `Fibra: ${fiberWinner}`,
+      ]
+    : [
+        `Muscle: ${proteinWinner}`,
+        `Lighter kcal: ${calWinner}`,
+        `Gut Fiber: ${fiberWinner}`,
+      ];
   const tagFont = '700 22px system-ui, -apple-system, sans-serif';
   ctx.font = tagFont;
   const tagGap = 14;
@@ -449,7 +479,7 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.textAlign = 'center';
   ctx.fillStyle = '#047857';
   ctx.font = '800 21px system-ui, -apple-system, sans-serif';
-  ctx.fillText('QUICK VERDICT', 540, 1388);
+  ctx.fillText(isEs ? 'VEREDICTO RÁPIDO' : 'QUICK VERDICT', 540, 1388);
 
   ctx.fillStyle = '#1e293b';
   ctx.font = '500 28px system-ui, -apple-system, sans-serif';
@@ -466,12 +496,19 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.textAlign = 'center';
   ctx.fillStyle = '#ffffff';
   ctx.font = '800 32px system-ui, -apple-system, sans-serif';
-  ctx.fillText(`For full comparison visit - ${cleanSiteName}`, 540, footerY + 62, 890);
+  ctx.fillText(
+    isEs ? `Comparativa completa en - ${cleanSiteName}` : `For full comparison visit - ${cleanSiteName}`,
+    540,
+    footerY + 62,
+    890
+  );
 
   ctx.fillStyle = '#a7f3d0';
   ctx.font = '600 24px system-ui, -apple-system, sans-serif';
   ctx.fillText(
-    `Healthy Awareness • Compare ${foodA.name} vs ${foodB.name} full nutrition & benefits`,
+    isEs
+      ? `Healthy Awareness • Compara nutrición y beneficios de ${foodA.name} vs ${foodB.name}`
+      : `Healthy Awareness • Compare ${foodA.name} vs ${foodB.name} full nutrition & benefits`,
     540,
     footerY + 110,
     890
@@ -490,7 +527,10 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
   summaryText,
   sharePath,
   useStatusCard = false,
+  locale: propLocale,
 }) => {
+  const pathname = usePathname() || '/';
+  const isEs = (propLocale ?? getLocaleFromPathname(pathname)) === 'es';
   const [copiedMode, setCopiedMode] = useState<'template' | 'link' | null>(null);
   const [supportsMobileShare, setSupportsMobileShare] = useState(false);
   const [supportsFileShare, setSupportsFileShare] = useState(false);
@@ -582,6 +622,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       foodB,
       summaryText: shortSummary,
       siteUrlLabel,
+      isEs,
     })
       .then((blob) => {
         if (cancelled || !blob) return;
@@ -600,7 +641,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       cancelled = true;
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
-  }, [isOpen, useStatusCard, foodA, foodB, shortSummary, siteUrlLabel]);
+  }, [isOpen, useStatusCard, foodA, foodB, shortSummary, siteUrlLabel, isEs]);
 
   if (!isOpen) return null;
 
@@ -614,18 +655,32 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       foodB,
       summaryText: shortSummary,
       siteUrlLabel,
+      isEs,
     });
   };
 
-  const plainComparisonText = [
-    `${foodA.name} vs ${foodB.name} — Healthy Awareness Comparison`,
-    `• ${foodA.name}: Health Rating ${foodA.score.toFixed(1)}/10 (${tierA.label}) | ${foodA.metrics.calories.formatted} | Protein ${foodA.metrics.protein.formatted} | Fiber ${foodA.metrics.fiber.formatted}`,
-    `• ${foodB.name}: Health Rating ${foodB.score.toFixed(1)}/10 (${tierB.label}) | ${foodB.metrics.calories.formatted} | Protein ${foodB.metrics.protein.formatted} | Fiber ${foodB.metrics.fiber.formatted}`,
-    shortSummary,
-    shareUrl,
-  ].join('\n\n');
+  const tierALabel = getLocalizedTierLabel(tierA.label, isEs);
+  const tierBLabel = getLocalizedTierLabel(tierB.label, isEs);
 
-  const emailSubject = `${foodA.name} vs ${foodB.name} (${foodA.score.toFixed(1)} vs ${foodB.score.toFixed(1)} Health Rating) — Healthy Awareness`;
+  const plainComparisonText = isEs
+    ? [
+        `${foodA.name} vs ${foodB.name} — Comparativa Healthy Awareness`,
+        `• ${foodA.name}: Puntuación ${foodA.score.toFixed(1)}/10 (${tierALabel}) | ${foodA.metrics.calories.formatted} | Proteína ${foodA.metrics.protein.formatted} | Fibra ${foodA.metrics.fiber.formatted}`,
+        `• ${foodB.name}: Puntuación ${foodB.score.toFixed(1)}/10 (${tierBLabel}) | ${foodB.metrics.calories.formatted} | Proteína ${foodB.metrics.protein.formatted} | Fibra ${foodB.metrics.fiber.formatted}`,
+        shortSummary,
+        shareUrl,
+      ].join('\n\n')
+    : [
+        `${foodA.name} vs ${foodB.name} — Healthy Awareness Comparison`,
+        `• ${foodA.name}: Health Rating ${foodA.score.toFixed(1)}/10 (${tierA.label}) | ${foodA.metrics.calories.formatted} | Protein ${foodA.metrics.protein.formatted} | Fiber ${foodA.metrics.fiber.formatted}`,
+        `• ${foodB.name}: Health Rating ${foodB.score.toFixed(1)}/10 (${tierB.label}) | ${foodB.metrics.calories.formatted} | Protein ${foodB.metrics.protein.formatted} | Fiber ${foodB.metrics.fiber.formatted}`,
+        shortSummary,
+        shareUrl,
+      ].join('\n\n');
+
+  const emailSubject = isEs
+    ? `${foodA.name} vs ${foodB.name} (${foodA.score.toFixed(1)} vs ${foodB.score.toFixed(1)} Puntuación) — Healthy Awareness`
+    : `${foodA.name} vs ${foodB.name} (${foodA.score.toFixed(1)} vs ${foodB.score.toFixed(1)} Health Rating) — Healthy Awareness`;
   const emailBody = plainComparisonText.replace(/\n\n/g, '\r\n\r\n');
 
   const handleCopyTemplate = async () => {
@@ -637,6 +692,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       summaryText: shortSummary,
       shareUrl,
       siteUrlLabel,
+      isEs,
     });
     const ok = await copyHtmlTemplateAndText(html, plainComparisonText);
     if (ok) {
@@ -657,7 +713,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
 
   const handleNativeShare = async () => {
     if (typeof navigator === 'undefined' || typeof navigator.share !== 'function') return;
-    const shareTitle = `${foodA.name} vs ${foodB.name} — Nutrition Comparison`;
+    const shareTitle = isEs
+      ? `${foodA.name} vs ${foodB.name} — Comparativa Nutricional`
+      : `${foodA.name} vs ${foodB.name} — Nutrition Comparison`;
     try {
       if (useStatusCard) {
         const blob = await getStatusCardBlob();
@@ -667,7 +725,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
           if (navigator.canShare({ files: [file] })) {
             await navigator.share({
               title: shareTitle,
-              text: `${foodA.name} vs ${foodB.name}\nFor full comparison visit - ${cleanSiteName}\n${shareUrl}`,
+              text: isEs
+                ? `${foodA.name} vs ${foodB.name}\nComparativa completa en - ${cleanSiteName}\n${shareUrl}`
+                : `${foodA.name} vs ${foodB.name}\nFor full comparison visit - ${cleanSiteName}\n${shareUrl}`,
               url: shareUrl,
               files: [file],
             });
@@ -699,15 +759,19 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
   };
 
   const whatsappHref = `https://wa.me/?text=${encodeURIComponent(
-    `*${foodA.name} vs ${foodB.name}*\n• ${foodA.name}: ${foodA.score.toFixed(1)}/10 (${foodA.metrics.calories.formatted}, Protein ${foodA.metrics.protein.formatted})\n• ${foodB.name}: ${foodB.score.toFixed(1)}/10 (${foodB.metrics.calories.formatted}, Protein ${foodB.metrics.protein.formatted})\n${shareUrl}`
+    `*${foodA.name} vs ${foodB.name}*\n• ${foodA.name}: ${foodA.score.toFixed(1)}/10 (${foodA.metrics.calories.formatted}, ${isEs ? 'Proteína' : 'Protein'} ${foodA.metrics.protein.formatted})\n• ${foodB.name}: ${foodB.score.toFixed(1)}/10 (${foodB.metrics.calories.formatted}, ${isEs ? 'Proteína' : 'Protein'} ${foodB.metrics.protein.formatted})\n${shareUrl}`
   )}`;
   const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
-  const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${foodA.name} (${foodA.score.toFixed(1)}/10) vs ${foodB.name} (${foodB.score.toFixed(1)}/10) nutrition comparison:`)}&url=${encodeURIComponent(shareUrl)}`;
+  const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
+    isEs
+      ? `Comparativa nutricional de ${foodA.name} (${foodA.score.toFixed(1)}/10) vs ${foodB.name} (${foodB.score.toFixed(1)}/10):`
+      : `${foodA.name} (${foodA.score.toFixed(1)}/10) vs ${foodB.name} (${foodB.score.toFixed(1)}/10) nutrition comparison:`
+  )}&url=${encodeURIComponent(shareUrl)}`;
   const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
 
   const comparedItems = [
-    { food: foodA, tier: tierA },
-    { food: foodB, tier: tierB },
+    { food: foodA, tier: tierA, tierLabel: tierALabel },
+    { food: foodB, tier: tierB, tierLabel: tierBLabel },
   ];
 
   return (
@@ -734,13 +798,19 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
               )}
             </div>
             <h2 id="share-comparison-modal-title" className="text-base font-extrabold text-slate-900 dark:text-white">
-              {useStatusCard ? 'WhatsApp / Instagram / Facebook Compare Status Card' : 'Share Food Comparison'}
+              {useStatusCard
+                ? isEs
+                  ? 'Tarjeta Comparativa para WhatsApp / Instagram / Facebook'
+                  : 'WhatsApp / Instagram / Facebook Compare Status Card'
+                : isEs
+                ? 'Compartir Comparativa de Alimentos'
+                : 'Share Food Comparison'}
             </h2>
           </div>
           <button
             type="button"
             onClick={onClose}
-            aria-label="Close comparison share dialog"
+            aria-label={isEs ? 'Cerrar diálogo de comparativa' : 'Close comparison share dialog'}
             className="p-1.5 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" />
@@ -754,12 +824,18 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 {statusPreviewUrl ? (
                   <img
                     src={statusPreviewUrl}
-                    alt={`${foodA.name} vs ${foodB.name} 9:16 Status Card preview`}
+                    alt={
+                      isEs
+                        ? `Vista previa de tarjeta comparativa 9:16 ${foodA.name} vs ${foodB.name}`
+                        : `${foodA.name} vs ${foodB.name} 9:16 Status Card preview`
+                    }
                     className="h-auto max-h-[60vh] w-auto max-w-full aspect-[9/16] rounded-xl shadow-md border border-slate-200/80 dark:border-slate-700/80 object-contain"
                   />
                 ) : (
                   <div className="w-full max-w-[260px] aspect-[9/16] rounded-xl bg-emerald-50/70 dark:bg-slate-800 animate-pulse flex items-center justify-center text-xs font-bold text-emerald-700 dark:text-emerald-300">
-                    {isRenderingPreview ? 'Generating preview...' : 'Preparing Status Card...'}
+                    {isRenderingPreview
+                      ? isEs ? 'Generando vista previa...' : 'Generating preview...'
+                      : isEs ? 'Preparando tarjeta...' : 'Preparing Status Card...'}
                   </div>
                 )}
               </div>
@@ -769,11 +845,15 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                   type="button"
                   onClick={handleDownloadStatusCard}
                   disabled={isDownloading || isRenderingPreview}
-                  aria-label="Download Compare Status Card"
+                  aria-label={isEs ? 'Descargar Tarjeta Comparativa' : 'Download Compare Status Card'}
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition-colors cursor-pointer disabled:opacity-60"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
-                  <span>{isDownloading ? 'Saving...' : 'Compare Status Card'}</span>
+                  <span>
+                    {isDownloading
+                      ? isEs ? 'Guardando...' : 'Saving...'
+                      : isEs ? 'Tarjeta Comparativa' : 'Compare Status Card'}
+                  </span>
                 </button>
 
                 {supportsFileShare && (
@@ -784,7 +864,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                     className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-extrabold transition-colors cursor-pointer disabled:opacity-60"
                   >
                     <Share2 className="w-4 h-4" aria-hidden="true" />
-                    <span>Share</span>
+                    <span>{isEs ? 'Compartir' : 'Share'}</span>
                   </button>
                 )}
               </div>
@@ -799,13 +879,13 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">Awareness</span>
               </div>
               <span className="px-2 py-0.5 rounded-full bg-white dark:bg-slate-800 border border-emerald-200 dark:border-slate-700 text-[9px] font-extrabold tracking-wider text-emerald-700 dark:text-emerald-300">
-                FOOD COMPARISON
+                {isEs ? 'COMPARATIVA DE ALIMENTOS' : 'FOOD COMPARISON'}
               </span>
             </div>
 
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 p-3 space-y-2.5">
               <div className="grid grid-cols-11 gap-2 items-stretch">
-                {comparedItems.map(({ food, tier }, idx) => (
+                {comparedItems.map(({ food, tier, tierLabel }, idx) => (
                   <React.Fragment key={food.id}>
                     {idx === 1 && (
                       <div className="col-span-1 flex items-center justify-center">
@@ -837,11 +917,11 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                         <Star className="w-2.5 h-2.5 text-yellow-500 fill-yellow-500" aria-hidden="true" />
                         <strong className="text-slate-900 dark:text-white">{food.score.toFixed(1)}</strong>
                         <span className={`px-1 py-0.2 rounded-full text-[8px] font-extrabold ${tier.badgeClass}`}>
-                          {tier.label}
+                          {tierLabel}
                         </span>
                       </span>
                       <div className="text-[10px] text-slate-500 dark:text-slate-400 font-medium leading-tight">
-                        {food.metrics.calories.formatted} • {food.metrics.protein.formatted} protein
+                        {food.metrics.calories.formatted} • {food.metrics.protein.formatted} {isEs ? 'proteína' : 'protein'}
                       </div>
                     </div>
                   </React.Fragment>
@@ -856,7 +936,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
             <div className="rounded-xl bg-emerald-800 dark:bg-emerald-900 px-3 py-2 text-center">
               <div className="text-xs font-extrabold text-white">{siteUrlLabel}</div>
               <div className="text-[10px] font-medium text-emerald-200 truncate">
-                Compare {foodA.name} vs {foodB.name} nutrition facts &rarr;
+                {isEs
+                  ? `Compara datos nutricionales de ${foodA.name} vs ${foodB.name} →`
+                  : `Compare ${foodA.name} vs ${foodB.name} nutrition facts →`}
               </div>
             </div>
           </div>
@@ -872,12 +954,12 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 {copiedMode === 'template' ? (
                   <>
                     <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>Template Copied!</span>
+                    <span>{isEs ? '¡Plantilla copiada!' : 'Template Copied!'}</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>Copy Card Template</span>
+                    <span>{isEs ? 'Copiar tarjeta' : 'Copy Card Template'}</span>
                   </>
                 )}
               </button>
@@ -890,12 +972,12 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 {copiedMode === 'link' ? (
                   <>
                     <Check className="w-3.5 h-3.5 text-emerald-600" aria-hidden="true" />
-                    <span>Link Copied!</span>
+                    <span>{isEs ? '¡Enlace copiado!' : 'Link Copied!'}</span>
                   </>
                 ) : (
                   <>
                     <LinkIcon className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>Copy Link</span>
+                    <span>{isEs ? 'Copiar enlace' : 'Copy Link'}</span>
                   </>
                 )}
               </button>
@@ -907,19 +989,27 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                   className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-extrabold transition-colors cursor-pointer"
                 >
                   <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Share</span>
+                  <span>{isEs ? 'Compartir' : 'Share'}</span>
                 </button>
               )}
             </div>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 text-center">
-              Paste (<kbd className="font-bold">Ctrl+V</kbd>) the copied template in Gmail for both food cards, metrics &amp; link.
+              {isEs ? (
+                <>
+                  Pega (<kbd className="font-bold">Ctrl+V</kbd>) la plantilla copiada en Gmail para incluir ambos alimentos, nutrientes y enlace.
+                </>
+              ) : (
+                <>
+                  Paste (<kbd className="font-bold">Ctrl+V</kbd>) the copied template in Gmail for both food cards, metrics &amp; link.
+                </>
+              )}
             </p>
           </div>
 
           {/* Direct Social Share */}
           <div className="space-y-2 pt-0.5">
             <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-              Share Directly To
+              {isEs ? 'Compartir directamente en' : 'Share Directly To'}
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
               <a

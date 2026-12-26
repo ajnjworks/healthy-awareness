@@ -102,7 +102,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       onNavigate={() => setMobileMenuOpen(false)}
       onSubmitQuery={(query) => {
         setMobileMenuOpen(false);
-        router.push(`/search?q=${encodeURIComponent(query)}`);
+        router.push(`${localizePath('/search', activeLocale)}?q=${encodeURIComponent(query)}`);
       }}
     />
   );
