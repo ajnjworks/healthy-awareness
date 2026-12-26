@@ -3,6 +3,7 @@
 import React from 'react';
 import { Droplets, Sun, Sparkles, Leaf, Zap, Milk, Wheat, HeartPulse } from 'lucide-react';
 import { usePathname, useRouter } from 'next/navigation';
+import { getLocaleFromPathname, localizePath, type SupportedLocale } from '@/i18n/config';
 import { FruitProduct } from '../../data/fruitsData';
 import { getFoodUrl } from '../../utils/foodUrl';
 import { saveScrollPositionForPath } from '../../utils/useInfiniteScroll';
@@ -19,15 +20,26 @@ interface FoodCardProps {
   onSelectItem?: (itemId: string) => void;
   viewMode?: 'grid' | 'list';
   categoryContext?: string;
+  locale?: SupportedLocale;
 }
 
-export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode = 'grid', categoryContext }) => {
+export const FoodCard: React.FC<FoodCardProps> = ({
+  item,
+  onSelectItem,
+  viewMode = 'grid',
+  categoryContext,
+  locale: propLocale,
+}) => {
   const router = useRouter();
   const pathname = usePathname();
+  const activeLocale = propLocale ?? getLocaleFromPathname(pathname || '/');
+  const isEs = activeLocale === 'es';
+  const isHi = activeLocale === 'hi';
 
-  // If user is on a category page e.g. /healthy-foods/groceries or /healthy-foods/spices,
+  // If user is on a category page e.g. /healthy-foods/groceries or /es/healthy-foods/groceries,
   // preserve that category in the detail page URL!
-  const pathParts = pathname ? pathname.split('/').filter(Boolean) : [];
+  const rawParts = pathname ? pathname.split('/').filter(Boolean) : [];
+  const pathParts = rawParts[0] === 'es' || rawParts[0] === 'hi' ? rawParts.slice(1) : rawParts;
   const detectedCategory =
     pathParts[0] === 'healthy-foods' && pathParts[1] && pathParts[1] !== item.id
       ? pathParts[1]
@@ -40,7 +52,7 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
     if (onSelectItem) {
       onSelectItem(item.id);
     } else {
-      router.push(getFoodUrl(item.id, currentCategory));
+      router.push(localizePath(getFoodUrl(item.id, currentCategory), activeLocale));
     }
   };
 
@@ -79,7 +91,13 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
       <div
         role="button"
         tabIndex={0}
-        aria-label={`View nutrition details for ${item.name}`}
+        aria-label={
+          isHi
+            ? `${item.name} के पोषण विवरण देखें`
+            : isEs
+              ? `Ver detalles nutricionales de ${item.name}`
+              : `View nutrition details for ${item.name}`
+        }
         onClick={handleCardClick}
         onKeyDown={(e) => {
           if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
@@ -87,11 +105,10 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
             handleCardClick();
           }
         }}
-        className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 hover:z-30 focus-within:z-30 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-          isDangerScore
+        className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 border shadow-sm hover:shadow-xl hover:-translate-y-0.5 hover:z-30 focus-within:z-30 transition-all duration-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full max-w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${isDangerScore
             ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
             : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
-        }`}
+          }`}
       >
         {/* Left Thumbnail & Info */}
         <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1 w-full">
@@ -117,15 +134,17 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
                 score={numericScore}
                 tooltipAlign="left"
                 wrapperClassName="shrink-0"
-                pillClassName={`px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-extrabold ${
-                  isDangerScore
+                pillClassName={`px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-extrabold ${isDangerScore
                     ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300'
                     : isModerateScore
-                    ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300'
-                    : 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300'
-                }`}
+                      ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300'
+                      : 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300'
+                  }`}
               >
-                {numericScore.toFixed(1)} {isDangerScore ? 'Limit / Avoid' : 'Rating'}
+                {numericScore.toFixed(1)}{' '}
+                {isDangerScore
+                  ? isHi ? 'सीमित / बचें' : isEs ? 'Moderar / Evitar' : 'Limit / Avoid'
+                  : isHi ? 'रेटिंग' : isEs ? 'Puntuación' : 'Rating'}
               </HealthRatingBadge>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed line-clamp-1 sm:line-clamp-2">
@@ -157,7 +176,13 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
     <div
       role="button"
       tabIndex={0}
-      aria-label={`View nutrition details for ${item.name}`}
+      aria-label={
+        isHi
+          ? `${item.name} के पोषण विवरण देखें`
+          : isEs
+            ? `Ver detalles nutricionales de ${item.name}`
+            : `View nutrition details for ${item.name}`
+      }
       onClick={handleCardClick}
       onKeyDown={(e) => {
         if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
@@ -165,11 +190,10 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
           handleCardClick();
         }
       }}
-      className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 hover:z-30 focus-within:z-30 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-        isDangerScore
+      className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-3.5 border shadow-sm hover:shadow-xl hover:-translate-y-1 hover:z-30 focus-within:z-30 transition-all duration-300 flex flex-col justify-between h-full space-y-3 cursor-pointer w-full max-w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${isDangerScore
           ? 'border-rose-300/90 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
           : 'border-slate-200/90 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
-      }`}
+        }`}
     >
       {/* Top Image Container - Responsive Aspect Ratio */}
       <div className="relative aspect-square w-full rounded-2xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-2.5 sm:p-3 shrink-0 flex items-center justify-center">
@@ -191,13 +215,12 @@ export const FoodCard: React.FC<FoodCardProps> = ({ item, onSelectItem, viewMode
           score={numericScore}
           tooltipAlign="right"
           wrapperClassName="absolute top-2.5 right-2.5 z-30"
-          pillClassName={`px-2.5 py-1 rounded-xl text-white font-extrabold text-xs ${
-            isDangerScore
+          pillClassName={`px-2.5 py-1 rounded-xl text-white font-extrabold text-xs ${isDangerScore
               ? 'bg-rose-600'
               : isModerateScore
-              ? 'bg-amber-600'
-              : 'bg-emerald-600'
-          }`}
+                ? 'bg-amber-600'
+                : 'bg-emerald-600'
+            }`}
         />
       </div>
 

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Eggs — Whole Protein, Choline & Avian Varieties',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/eggs',
   keywords: ['eggs nutrition', 'choline', 'complete protein'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/eggs/`,
+    es: `${SITE_URL}/es/healthy-foods/eggs/`,
+    hi: `${SITE_URL}/hi/healthy-foods/eggs/`,
+    'x-default': `${SITE_URL}/healthy-foods/eggs/`,
+  },
 });
 
 export default function RouteLayout({

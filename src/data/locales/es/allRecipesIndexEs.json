@@ -22520,5 +22520,59 @@
     "score": 9.2,
     "featured": false,
     "hasCustomImage": false
+  },
+  {
+    "id": "recipe-jaboticaba",
+    "title": "Tazón Refrescante de Jaboticaba y Chía",
+    "category": "Breakfast",
+    "subCategory": "Desayuno",
+    "prepTime": "10 min",
+    "prepMinutes": 10,
+    "calories": "180 kcal",
+    "difficulty": "Fácil",
+    "tag": "Superfruta en Antocianinas",
+    "description": "Tazón Refrescante de Jaboticaba y Chía: desayuno equilibrado con jaboticabas frescas, semillas de chía hidratadas y yogur vegetal cremoso rico en antioxidantes.",
+    "image": "/recipes/images/healthy-recipes-placeholder.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "foodId": "jaboticaba",
+    "foodName": "Jaboticaba",
+    "dietTags": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "goalTags": [
+      "Energy Boost",
+      "Weight Loss"
+    ],
+    "score": 9.4,
+    "featured": false,
+    "hasCustomImage": false
+  },
+  {
+    "id": "recipe-barbados-cherry",
+    "title": "Bebida Refrescante de Acerola y Cítricos",
+    "category": "Drinks",
+    "subCategory": "Bebidas",
+    "prepTime": "5 min",
+    "prepMinutes": 5,
+    "calories": "75 kcal",
+    "difficulty": "Fácil",
+    "tag": "Récord en Vitamina C",
+    "description": "Bebida Refrescante de Acerola y Cítricos: infusión fría sin cocción elaborada con acerola fresca, agua pura, jugo de limón y hojas de menta para proteger la vitamina C.",
+    "image": "/recipes/images/healthy-recipes-placeholder.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "foodId": "barbados-cherry",
+    "foodName": "Acerola (Cereza de Barbados)",
+    "dietTags": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "goalTags": [
+      "Energy Boost",
+      "Weight Loss"
+    ],
+    "score": 9.8,
+    "featured": false,
+    "hasCustomImage": false
   }
 ]

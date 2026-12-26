@@ -3460,7 +3460,7 @@
       ],
       "cautions": null,
       "servingSuggestions": [
-        "Kala Namak Phalsa Sherbat"
+        "Black Salt Phalsa Sherbat"
       ],
       "selectionTips": "Select firm, richly colored Phalsa with smooth undamaged skin.",
       "storageTips": "Store at cool room temperature until ripe, then refrigerate to maintain fresh botanical quality.",
@@ -6364,6 +6364,145 @@
       ],
       "published": true,
       "image": "/fruits/images/sugar-baby-watermelon.webp"
+    },
+    {
+      "id": "jaboticaba",
+      "name": "Jaboticaba",
+      "slug": "jaboticaba",
+      "category": "Berries",
+      "botanicalName": "Plinia cauliflora",
+      "originClimate": "Tropical & Subtropical Brazil (Atlantic Rainforest)",
+      "description": "Jaboticaba is an extraordinary South American cauliflorous fruit growing directly on tree trunks. Its refreshing white pulp pairs with a dark-purple skin prized for concentrated delphinidin, cyanidin-3-glucoside anthocyanins, and ellagic acid.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 58,
+        "carbohydrates_g": 15.3,
+        "fiber_g": 2.3,
+        "protein_g": 0.6,
+        "fat_g": 0.2,
+        "sugars_g": 10.5,
+        "vitaminC_mg": 22.7,
+        "potassium_mg": 130
+      },
+      "healthBenefits": [
+        "Concentrated Skin Anthocyanins",
+        "Natural Vitamin C & Ellagic Acid",
+        "Prebiotic Polyphenol Support"
+      ],
+      "cautions": [
+        "Skins are mildly astringent due to tannins; consume fresh within 2 to 3 days of harvest."
+      ],
+      "servingSuggestions": [
+        "Pop ripe whole berries gently to release their muscadine-sweet gelatinous pulp.",
+        "Simmer skins briefly with whole fruit into unsweetened antioxidant compotes or iced herbal teas.",
+        "Blend chilled jaboticaba with chia seeds and lime for a deep-violet smoothie."
+      ],
+      "selectionTips": "Select plump, matte-to-glossy deep purple-black jaboticabas that yield slightly without split skins or fermented aroma.",
+      "storageTips": "Jaboticabas perish rapidly; refrigerate unwashed in a breathable container and consume within 2 days, or freeze pulp immediately.",
+      "season": [
+        "Spring",
+        "Summer"
+      ],
+      "commonNames": [
+        "Jaboticaba",
+        "Brazilian Tree Grape",
+        "Jabuticaba"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/jaboticaba.webp",
+        "hero": "/fruits/images/jaboticaba.webp"
+      },
+      "seo": {
+        "title": "Jaboticaba - Health Benefits, Nutrition & Uses",
+        "description": "Explore Jaboticaba (Plinia cauliflora): rich skin anthocyanins, 58 kcal per 100g, Vitamin C, fiber, and traditional culinary uses.",
+        "keywords": [
+          "jaboticaba",
+          "jabuticaba",
+          "brazilian tree grape",
+          "plinia cauliflora",
+          "anthocyanin fruit"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central / Brazilian Food Composition Tables",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/jaboticaba.webp"
+    },
+    {
+      "id": "barbados-cherry",
+      "name": "Barbados Cherry",
+      "slug": "barbados-cherry",
+      "category": "Berries",
+      "botanicalName": "Malpighia emarginata",
+      "originClimate": "Tropical Caribbean, Central & South America",
+      "description": "Barbados Cherry (acerola) is among the richest natural sources of Vitamin C on earth, providing roughly 1,677 mg per 100g alongside anthocyanins, quercetin, and provitamin A carotenoids with just 32 calories.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 7.7,
+        "fiber_g": 1.1,
+        "protein_g": 0.4,
+        "fat_g": 0.3,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 1677,
+        "potassium_mg": 146
+      },
+      "healthBenefits": [
+        "Extreme Natural Vitamin C",
+        "Collagen & Skin Resilience",
+        "Carotenoid & Bioflavonoid Synergy"
+      ],
+      "cautions": [
+        "Due to ultra-high natural ascorbic acid density, start with a small handful (3 to 5 berries) to avoid mild stomach acidity or loose stools."
+      ],
+      "servingSuggestions": [
+        "Eat 3 to 5 chilled ripe berries whole for well over 100% of daily Vitamin C.",
+        "Blend briefly with fresh orange or pineapple juice and mint without heating.",
+        "Freeze whole seeded acerolas into ice cubes for tangy antioxidant infused water."
+      ],
+      "selectionTips": "Choose bright crimson to deep-red glossy fruits free of bruises; semi-ripe pink berries have even higher Vitamin C tartness.",
+      "storageTips": "Very delicate once picked; refrigerate immediately for 2 to 3 days or freeze whole on trays to preserve Vitamin C.",
+      "season": [
+        "Summer",
+        "Monsoon"
+      ],
+      "commonNames": [
+        "Barbados Cherry",
+        "Acerola",
+        "West Indian Cherry",
+        "Acerola Cherry"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/barbados-cherry.webp",
+        "hero": "/fruits/images/barbados-cherry.webp"
+      },
+      "seo": {
+        "title": "Barbados Cherry - Health Benefits, Nutrition & Uses",
+        "description": "Discover Barbados Cherry (acerola): 1,677 mg Vitamin C per 100g, low 32 kcal, carotenoids, immune support, and fresh serving ideas.",
+        "keywords": [
+          "barbados-cherry",
+          "Barbados Cherry",
+          "acerola",
+          "west indian cherry",
+          "high vitamin c fruit"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/barbados-cherry.webp"
     }
   ]
 }

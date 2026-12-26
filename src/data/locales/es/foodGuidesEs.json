@@ -51986,5 +51986,111 @@
       }
     ],
     "comparisonBestFor": "20"
+  },
+  "jaboticaba": {
+    "categorySlug": "fruits",
+    "name": "Jaboticaba",
+    "badge": "Superfruta en Antocianinas",
+    "type": "Fruta",
+    "origin": "Brasil Tropical y Subtropical",
+    "bestFor": "Antocianinas (Piel Morada), Vitamina C y Defensa Celular",
+    "description": "Jaboticaba (Plinia cauliflora). Fruto sudamericano singular que brota directamente sobre el tronco, apreciado por su pulpa blanca jugosa y su piel morada oscura rica en antocianinas y ácido elágico. Aporta 58 kcal, 2,3 g de fibra y 22,7 mg de vitamina C por cada 100 g.",
+    "benefits": [
+      {
+        "title": "Escudo Celular de Antocianinas",
+        "desc": "Su piel oscura concentra delfinidina, cianidina y 22,7 mg de vitamina C que combaten el estrés oxidativo."
+      },
+      {
+        "title": "Bienestar Vascular y Polifenoles",
+        "desc": "El ácido elágico y los compuestos fenólicos apoyan la elasticidad endotelial y el equilibrio inflamatorio."
+      },
+      {
+        "title": "Fibra Soluble e Hidratación",
+        "desc": "Suministra 2,3 g de fibra natural y 130 mg de potasio por cada 100 g para nutrir la flora intestinal."
+      }
+    ],
+    "bestTime": {
+      "morning": "Disfruta jaboticaba fresca por la mañana en tazones o batidos para aprovechar sus antioxidantes.",
+      "afternoon": "Colación ligera de media tarde que aporta potasio natural e hidratación refrescante."
+    },
+    "howToEat": {
+      "title": "1 taza (100 a 120 g) de jaboticabas frescas lavadas al día.",
+      "bullets": [
+        "Lava los frutos enteros con cuidado y disfruta la pulpa jugosa fresca o licuada en frío.",
+        "Incluye un trozo pequeño de piel lavada en batidos para potenciar el aporte de antocianinas.",
+        "Combina con yogur natural, chía o nueces para una saciedad más prolongada."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La jaboticaba florece y da fruto directamente desde la corteza del tronco del árbol, un fenómeno botánico llamado caulifloria que cubre el tronco de bayas moradas brillantes."
+    },
+    "faqs": [
+      {
+        "question": "¿Se puede comer la piel de la jaboticaba?",
+        "answer": "Sí, aunque tiene taninos más astringentes que la uva común, la cáscara oscura concentra gran parte de las antocianinas y el ácido elágico."
+      },
+      {
+        "question": "¿Cuánto tiempo dura fresca la jaboticaba en casa?",
+        "answer": "Es un fruto muy delicado que fermenta rápido tras la cosecha; refrigérala de inmediato y consúmela en 2 a 3 días o congela su pulpa."
+      },
+      {
+        "question": "¿Cuál es el mejor momento para tomar jaboticaba?",
+        "answer": "Por la mañana o a media tarde en fresco permite aprovechar mejor su vitamina C y polifenoles antioxidantes."
+      }
+    ],
+    "comparisonBestFor": "Antocianinas y Vitamina C"
+  },
+  "barbados-cherry": {
+    "categorySlug": "fruits",
+    "name": "Acerola (Cereza de Barbados)",
+    "badge": "Récord en Vitamina C",
+    "type": "Fruta",
+    "origin": "Caribe y América Tropical",
+    "bestFor": "Vitamina C Extrema (1,677 mg), Colágeno e Inmunidad",
+    "description": "Acerola (Cereza de Barbados) (Malpighia emarginata). Fruto rojo brillante reconocido entre las fuentes naturales más ricas en vitamina C del planeta (1,677 mg por 100 g), junto con quercetina y carotenoides antioxidantes con solo 32 kcal.",
+    "benefits": [
+      {
+        "title": "Potencia Extrema de Vitamina C",
+        "desc": "Aporta más de 20 veces más vitamina C por cada 100 g que la naranja, fortaleciendo las defensas naturales."
+      },
+      {
+        "title": "Síntesis de Colágeno y Piel",
+        "desc": "Cofactor indispensable para producir colágeno firme en piel, encías, vasos sanguíneos y articulaciones."
+      },
+      {
+        "title": "Sinergia de Carotenoides y Flavonoides",
+        "desc": "Combina ácido ascórbico con betacarotenos y quercetina para proteger las membranas celulares."
+      }
+    ],
+    "bestTime": {
+      "morning": "Toma de 3 a 5 acerolas frescas con el desayuno o alimentos ricos en hierro vegetal para multiplicar su absorción.",
+      "afternoon": "Refrigerio fresco y ácido con apenas 32 kcal por cada 100 g."
+    },
+    "howToEat": {
+      "title": "3 a 6 acerolas frescas (25 a 40 g) al día cubren con creces el requerimiento diario.",
+      "bullets": [
+        "Consúmelas crudas y frías directamente tras lavarlas, evitando las 3 pequeñas semillas internas.",
+        "Acompaña ensaladas de espinaca, lentejas o frutos secos para absorber mucho mejor el hierro vegetal.",
+        "Prepara bebidas en frío con agua y menta sin hervir para no degradar su vitamina C natural."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Solo tres acerolas frescas pequeñas (unos 15 g) contienen más vitamina C natural que cinco naranjas enteras, y conservarlas en frío protege su potencia vitamínica."
+    },
+    "faqs": [
+      {
+        "question": "¿Cuánta vitamina C aporta la acerola frente a la naranja?",
+        "answer": "Aporta alrededor de 1,677 mg por cada 100 g crudos, más de 20 veces la concentración habitual de una naranja fresca."
+      },
+      {
+        "question": "¿Es mejor comer la acerola cruda o cocinada?",
+        "answer": "Siempre cruda o en preparaciones frías, ya que el calor elevado destruye con rapidez el ácido ascórbico natural."
+      },
+      {
+        "question": "¿Cuántas acerolas se recomienda consumir al día?",
+        "answer": "Con 3 a 6 frutos maduros al día basta para aportar un exceso saludable de vitamina C sin irritar estómagos sensibles."
+      }
+    ],
+    "comparisonBestFor": "1,677 mg de Vitamina C"
   }
 }

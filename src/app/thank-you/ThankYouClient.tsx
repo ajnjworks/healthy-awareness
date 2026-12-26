@@ -28,6 +28,7 @@ interface ThankYouClientProps {
 
 export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('');
@@ -57,7 +58,38 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
     }, 4000);
   };
 
-  const nextSteps = isEs
+  const nextSteps = isHi
+    ? [
+        {
+          title: 'स्वास्थ्य लेख पढ़ें',
+          subtitle: 'पोषण, रोग प्रतिरोध और दैनिक कल्याण पर प्रमाण-आधारित मार्गदर्शिकाएँ खोजें।',
+          buttonText: 'लेख पढ़ें',
+          icon: <FileText className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
+          link: localizePath('/articles', locale),
+        },
+        {
+          title: 'स्वास्थ्यवर्धक व्यंजन खोजें',
+          subtitle: 'प्राकृतिक सामग्री से बने स्वादिष्ट और पौष्टिक व्यंजन आज़माएँ।',
+          buttonText: 'व्यंजन देखें',
+          icon: <Utensils className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
+          link: localizePath('/recipes', locale),
+        },
+        {
+          title: 'दैनिक स्वास्थ्य सुझाव',
+          subtitle: 'अधिक ऊर्जावान और स्वस्थ जीवन के लिए सरल आदतें अपनाएँ।',
+          buttonText: 'सुझाव देखें',
+          icon: <Lightbulb className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
+          link: localizePath('/healthy-tips', locale),
+        },
+        {
+          title: 'खाद्य तुलना करें',
+          subtitle: 'कैलोरी, फाइबर, प्रोटीन और लाभों की आमने-सामने तुलना करें।',
+          buttonText: 'तुलना करें',
+          icon: <Scale className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
+          link: localizePath('/compare-foods', locale),
+        },
+      ]
+    : isEs
     ? [
         {
           title: 'Explorar Artículos de Salud',
@@ -131,11 +163,13 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'WebPage',
-            name: isEs ? '¡Gracias! - Healthy Awareness' : 'Thank You - Healthy Awareness',
+            name: isHi ? 'धन्यवाद! - Healthy Awareness' : isEs ? '¡Gracias! - Healthy Awareness' : 'Thank You - Healthy Awareness',
             url: buildAbsoluteSiteUrl(localizePath('/thank-you', locale)),
-            description: isEs
-              ? 'Gracias por tu mensaje. Apreciamos tu contacto y te responderemos lo antes posible.'
-              : 'Thank you for your submission. We appreciate you and will get back to you as soon as possible.',
+            description: isHi
+              ? 'संपर्क करने के लिए धन्यवाद। हमें आपका संदेश प्राप्त हो गया है और हम शीघ्र उत्तर देंगे।'
+              : isEs
+                ? 'Gracias por tu mensaje. Apreciamos tu contacto y te responderemos lo antes posible.'
+                : 'Thank you for your submission. We appreciate you and will get back to you as soon as possible.',
           }),
         }}
       />
@@ -153,9 +187,9 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isEs ? '¡Gracias!' : 'Thank You' }]}
+          items={[{ label: isHi ? 'धन्यवाद!' : isEs ? '¡Gracias!' : 'Thank You' }]}
         />
 
         {/* 1. HERO SECTION */}
@@ -171,18 +205,20 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
           title={
             <div className="space-y-2">
               <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-                {isEs ? '¡Gracias!' : 'Thank You!'}
+                {isHi ? 'धन्यवाद!' : isEs ? '¡Gracias!' : 'Thank You!'}
               </h1>
               <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-extrabold text-base sm:text-lg">
                 <Heart className="w-4 h-4 fill-emerald-600 text-emerald-600" />
-                <span>{isEs ? 'Valoramos tu mensaje' : 'We Appreciate You'}</span>
+                <span>{isHi ? 'हम आपके संपर्क की सराहना करते हैं' : isEs ? 'Valoramos tu mensaje' : 'We Appreciate You'}</span>
               </div>
             </div>
           }
           subtitle={
-            isEs
-              ? 'Tu mensaje se ha recibido correctamente. Te responderemos lo antes posible.'
-              : 'Your submission has been received successfully. We will get back to you as soon as possible.'
+            isHi
+              ? 'आपका संदेश सफलतापूर्वक प्राप्त हो गया है। हम शीघ्र ही आपसे संपर्क करेंगे।'
+              : isEs
+                ? 'Tu mensaje se ha recibido correctamente. Te responderemos lo antes posible.'
+                : 'Your submission has been received successfully. We will get back to you as soon as possible.'
           }
           extraContent={
             <div className="bg-[#f2f8f2] dark:bg-slate-800/90 rounded-2xl p-4 sm:p-5 border border-emerald-200/80 dark:border-slate-700 flex items-start gap-4 max-w-md shadow-2xs">
@@ -191,21 +227,25 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
               </div>
               <div className="space-y-0.5">
                 <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white">
-                  {isEs ? '¡Confirmación enviada!' : 'Confirmation sent!'}
+                  {isHi ? 'पुष्टिकरण भेजा गया!' : isEs ? '¡Confirmación enviada!' : 'Confirmation sent!'}
                 </h2>
                 <p className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 font-medium">
-                  {isEs
-                    ? 'Hemos registrado tu consulta y enviado una confirmación a tu correo electrónico.'
-                    : "We've sent a confirmation email to your provided email address."}
+                  {isHi
+                    ? 'हमने आपका संदेश दर्ज कर लिया है और आपके ईमेल पर पुष्टिकरण भेज दिया है।'
+                    : isEs
+                      ? 'Hemos registrado tu consulta y enviado una confirmación a tu correo electrónico.'
+                      : "We've sent a confirmation email to your provided email address."}
                 </p>
               </div>
             </div>
           }
           heroImage="/images/banners/thank-you.webp"
           heroAlt={
-            isEs
-              ? 'Tazón de madera con hojas verdes, garbanzos y tomates junto a limón y aceite de oliva'
-              : 'Wooden bowl of greens, chickpeas, and tomatoes with lemon, olive oil, and healthier life message'
+            isHi
+              ? 'हरी पत्तियाँ, छोले और टमाटर से भरा लकड़ी का कटोरा, नींबू और जैतून तेल के साथ'
+              : isEs
+                ? 'Tazón de madera con hojas verdes, garbanzos y tomates junto a limón y aceite de oliva'
+                : 'Wooden bowl of greens, chickpeas, and tomatoes with lemon, olive oil, and healthier life message'
           }
         />
 
@@ -213,7 +253,7 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
         <section className="space-y-6">
           <div className="text-center space-y-1">
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight">
-              {isEs ? '¿Qué Sigue?' : "What's Next?"}
+              {isHi ? 'आगे क्या देखें?' : isEs ? '¿Qué Sigue?' : "What's Next?"}
             </h2>
             <div className="w-12 h-1 bg-emerald-500 rounded-full mx-auto" />
           </div>
@@ -269,12 +309,14 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
               {/* Middle Text */}
               <div className="lg:col-span-5 space-y-1.5 text-center lg:text-left">
                 <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white tracking-tight">
-                  {isEs ? 'Mantente Informado y Saludable' : 'Stay Updated, Stay Healthy'}
+                  {isHi ? 'अपडेट रहें, स्वस्थ रहें' : isEs ? 'Mantente Informado y Saludable' : 'Stay Updated, Stay Healthy'}
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                  {isEs
-                    ? 'Suscríbete a nuestro boletín y recibe consejos de salud, artículos y recetas.'
-                    : 'Subscribe to our newsletter and never miss the latest health tips, articles and recipes.'}
+                  {isHi
+                    ? 'हमारे न्यूज़लेटर की सदस्यता लें और स्वास्थ्य सुझाव, लेख व व्यंजन प्राप्त करें।'
+                    : isEs
+                      ? 'Suscríbete a nuestro boletín y recibe consejos de salud, artículos y recetas.'
+                      : 'Subscribe to our newsletter and never miss the latest health tips, articles and recipes.'}
                 </p>
               </div>
 
@@ -282,15 +324,15 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
               <div className="lg:col-span-4 space-y-2">
                 {subscribed ? (
                   <div className="p-3 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-200 text-xs font-bold text-center">
-                    {isEs ? '¡Suscripción confirmada!' : 'Subscribed successfully!'}
+                    {isHi ? 'सदस्यता सफलतापूर्वक जुड़ गई!' : isEs ? '¡Suscripción confirmada!' : 'Subscribed successfully!'}
                   </div>
                 ) : (
                   <form onSubmit={handleSubscribe} className="flex items-center gap-2">
                     <input
                       type="email"
-                      aria-label={isEs ? 'Correo electrónico para novedades' : 'Email address for updates'}
+                      aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico para novedades' : 'Email address for updates'}
                       required
-                      placeholder={isEs ? 'Ingresa tu correo electrónico' : 'Enter your email address'}
+                      placeholder={isHi ? 'अपना ईमेल पता दर्ज करें' : isEs ? 'Ingresa tu correo electrónico' : 'Enter your email address'}
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       className="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50"
@@ -299,12 +341,12 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
                       type="submit"
                       className="px-5 py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-xs transition-colors shrink-0 cursor-pointer"
                     >
-                      {isEs ? 'Suscribirse' : 'Subscribe'}
+                      {isHi ? 'सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe'}
                     </button>
                   </form>
                 )}
                 <p className="text-[10px] text-slate-400 text-center lg:text-left font-medium">
-                  {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                  {isHi ? 'कोई स्पैम नहीं। कभी भी अनसब्सक्राइब करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
                 </p>
               </div>
             </div>

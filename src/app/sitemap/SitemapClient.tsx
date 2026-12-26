@@ -37,6 +37,7 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const [activeNav, setActiveNav] = useState('Sitemap');
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
@@ -59,7 +60,80 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
     }, 4000);
   };
 
-  const mainStructure = isEs
+  const mainStructure = isHi
+    ? [
+        {
+          title: 'खाद्य पदार्थ व श्रेणियाँ',
+          icon: <Sprout className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'सभी श्रेणियाँ', path: localizePath('/healthy-foods', locale) },
+            { label: 'फल', path: localizePath('/healthy-foods/fruits', locale) },
+            { label: 'सब्ज़ियाँ', path: localizePath('/healthy-foods/vegetables', locale) },
+            { label: 'पालक और हरी पत्तेदार सब्ज़ियाँ', path: localizePath('/healthy-foods/greens', locale) },
+            { label: 'पारंपरिक मोटे अनाज (मिलेट्स)', path: localizePath('/healthy-foods/millets', locale) },
+            { label: 'दालें और फलियां', path: localizePath('/healthy-foods/pulses', locale) },
+            { label: 'दूध व डेयरी उत्पाद', path: localizePath('/healthy-foods/dairy', locale) },
+            { label: 'पोषक बीज', path: localizePath('/healthy-foods/seeds', locale) },
+            { label: 'मसाले और जड़ी-बूटियाँ', path: localizePath('/healthy-foods/spices', locale) },
+            { label: 'अनाज और धान्य', path: localizePath('/healthy-foods/grains-cereals', locale) },
+            { label: 'खाना पकाने के तेल', path: localizePath('/healthy-foods/cooking-oils', locale) },
+            { label: 'स्वास्थ्यवर्धक पेय', path: localizePath('/healthy-foods/beverages', locale) },
+            { label: 'प्राकृतिक मिठास', path: localizePath('/healthy-foods/sweeteners', locale) },
+            { label: 'किराना व दैनिक सामग्री', path: localizePath('/healthy-foods/groceries', locale) },
+            { label: 'मेवे और सूखे फल', path: localizePath('/healthy-foods/nuts-seeds', locale) },
+            { label: 'मछली व समुद्री आहार', path: localizePath('/healthy-foods/fishes', locale) },
+            { label: 'मांस व मुर्गी', path: localizePath('/healthy-foods/meats', locale) },
+            { label: 'अंडे', path: localizePath('/healthy-foods/eggs', locale) },
+            { label: 'पालक विवरण', path: localizePath('/healthy-foods/greens/spinach', locale) },
+            { label: 'सैल्मन मछली विवरण', path: localizePath('/healthy-foods/fishes/salmon', locale) },
+            { label: 'चिकन ब्रेस्ट विवरण', path: localizePath('/healthy-foods/meats/chicken-breast', locale) },
+            { label: 'सेब विवरण', path: localizePath('/healthy-foods/fruits/apple', locale) },
+            { label: 'बादाम विवरण', path: localizePath('/healthy-foods/nuts-seeds/almonds', locale) },
+            { label: 'आहार तुलना करें', path: localizePath('/compare-foods', locale) },
+            { label: 'मौसमी आहार', path: localizePath('/seasonal-foods', locale) },
+          ],
+        },
+        {
+          title: 'पोषण लेख',
+          icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'सभी लेख व मार्गदर्शिकाएँ', path: localizePath('/articles', locale) },
+            { label: 'फल खाने का सही तरीका', path: localizePath('/articles/how-to-eat-fruits', locale) },
+            { label: 'पोषण खोज इंजन', path: localizePath('/search', locale) },
+          ],
+        },
+        {
+          title: 'स्वास्थ्य सुझाव',
+          icon: <Lightbulb className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'सभी दैनिक सुझाव', path: localizePath('/healthy-tips', locale) },
+            { label: 'दैनिक स्वास्थ्य कार्ड', path: localizePath('/healthy-tips', locale) },
+          ],
+        },
+        {
+          title: 'पौष्टिक व्यंजन',
+          icon: <Utensils className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'सभी पौष्टिक व्यंजन (828)', path: localizePath('/recipes', locale) },
+            { label: 'ताज़ा ग्रीन एंटीऑक्सीडेंट स्मूदी', path: localizePath('/recipes/green-detox-smoothie', locale) },
+          ],
+        },
+        {
+          title: 'आहार तुलना',
+          icon: <Scale className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [{ label: 'दो खाद्य पदार्थों की तुलना', path: localizePath('/compare-foods', locale) }],
+        },
+        {
+          title: 'सहायता व जानकारी',
+          icon: <HelpCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          items: [
+            { label: 'सामान्य प्रश्न (FAQs)', path: localizePath('/faqs', locale) },
+            { label: 'हमारे बारे में', path: localizePath('/about-us', locale) },
+            { label: 'संपर्क करें', path: localizePath('/contact-us', locale) },
+          ],
+        },
+      ]
+    : isEs
     ? [
         {
           title: 'Alimentos y Categorías',
@@ -205,7 +279,41 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
         },
       ];
 
-  const legalStructure = isEs
+  const legalStructure = isHi
+    ? [
+        {
+          title: 'गोपनीयता नीति',
+          icon: <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'जानें कि हम आपके डेटा और गोपनीयता की सुरक्षा कैसे करते हैं।',
+          path: localizePath('/privacy-policy', locale),
+        },
+        {
+          title: 'नियम एवं शर्तें',
+          icon: <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'हमारी वेबसाइट के उपयोग से संबंधित नियम और शर्तें पढ़ें।',
+          path: localizePath('/terms-and-conditions', locale),
+        },
+        {
+          title: 'अस्वीकरण',
+          icon: <Info className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'हमारी शैक्षिक सामग्री के उपयोग संबंधी आवश्यक जानकारी।',
+          path: localizePath('/disclaimer', locale),
+        },
+        {
+          title: 'कुकी नीति',
+          icon: <Cookie className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'कुकीज़ और उनके उपयोग का विस्तृत विवरण।',
+          path: `${localizePath('/privacy-policy', locale)}#cookies`,
+        },
+        {
+          title: 'साइटमैप',
+          icon: <GitFork className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+          description: 'आप अभी यहाँ हैं!',
+          isCurrent: true,
+          path: localizePath('/sitemap', locale),
+        },
+      ]
+    : isEs
     ? [
         {
           title: 'Política de Privacidad',
@@ -273,8 +381,10 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
         },
       ];
 
-  const pageTitle = isEs ? 'Mapa del Sitio' : 'Sitemap';
-  const pageSubtitle = isEs
+  const pageTitle = isHi ? 'साइटमैप व निर्देशिका' : isEs ? 'Mapa del Sitio' : 'Sitemap';
+  const pageSubtitle = isHi
+    ? 'Healthy Awareness के सभी पृष्ठों, श्रेणियों और पोषण मार्गदर्शिकाओं को एक स्थान पर देखें।'
+    : isEs
     ? 'Explora todas las secciones y guías de Healthy Awareness. Encuentra fácilmente alimentos, recetas y herramientas para una vida más saludable.'
     : 'Explore all the pages of Healthy Awareness. Find the information you need to live a healthier, happier life.';
 
@@ -303,7 +413,7 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={locale === 'en' ? '/' : `/${locale}/`}
           items={[{ label: pageTitle }]}
         />
@@ -315,7 +425,9 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
           subtitle={pageSubtitle}
           heroImage="/images/banners/sitemap.webp"
           heroAlt={
-            isEs
+            isHi
+              ? 'हरे पत्ते वाले लोकेशन आइकन के साथ फोल्डेड बॉटैनिकल साइटमैप'
+              : isEs
               ? 'Mapa botánico desplegable con icono verde en forma de hoja'
               : 'Folded botanical site map with green heart-leaf location pin banner'
           }
@@ -328,7 +440,7 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
               className="px-6 py-2.5 rounded-full bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs sm:text-sm shadow-md transition-transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer z-10"
             >
               <Home className="w-4 h-4" />
-              <span>{isEs ? 'Inicio' : 'Home'}</span>
+              <span>{isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}</span>
             </Link>
           </div>
 
@@ -389,7 +501,7 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
           <div className="flex flex-col items-center">
             <div className="px-6 py-2.5 rounded-full bg-[#1c6628] text-white font-extrabold text-xs sm:text-sm shadow-md inline-flex items-center gap-2 z-10">
               <ShieldCheck className="w-4 h-4" />
-              <span>{isEs ? 'Legal y Políticas' : 'Legal & Policies'}</span>
+              <span>{isHi ? 'कानूनी व नीतियाँ' : isEs ? 'Legal y Políticas' : 'Legal & Policies'}</span>
             </div>
           </div>
 
@@ -439,14 +551,14 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
                 <div className="pt-2">
                   {card.isCurrent ? (
                     <span className="text-[11px] font-black text-emerald-700 dark:text-emerald-400">
-                      {isEs ? '¡Estás aquí!' : 'You are here!'}
+                      {isHi ? 'आप अभी यहाँ हैं!' : isEs ? '¡Estás aquí!' : 'You are here!'}
                     </span>
                   ) : (
                     <Link
                       href={card.path}
                       className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline"
                     >
-                      {isEs ? 'Ver detalles →' : 'View details →'}
+                      {isHi ? 'विवरण देखें →' : isEs ? 'Ver detalles →' : 'View details →'}
                     </Link>
                   )}
                 </div>
@@ -471,10 +583,12 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
 
             <div className="lg:col-span-4 space-y-2 text-center lg:text-left">
               <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white tracking-tight">
-                {isEs ? 'Cómo Usar Este Mapa del Sitio' : 'How to Use This Sitemap'}
+                {isHi ? 'इस साइटमैप का उपयोग कैसे करें' : isEs ? 'Cómo Usar Este Mapa del Sitio' : 'How to Use This Sitemap'}
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                {isEs
+                {isHi
+                  ? 'सीधे किसी भी अनुभाग पर जाने के लिए ऊपर दिए गए लिंक पर क्लिक करें। सामग्री आसानी से खोजने के लिए यह साइटमैप नियमित रूप से अपडेट किया जाता है।'
+                  : isEs
                   ? 'Haz clic en cualquier enlace superior para navegar directamente a esa sección. Actualizamos este directorio con frecuencia para facilitar tu recorrido.'
                   : 'Click on any page link above to navigate directly to that page. This sitemap is updated regularly to help you find content easily.'}
               </p>
@@ -486,10 +600,10 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
                   <Search className="w-4 h-4" />
                 </div>
                 <h4 className="text-xs font-black text-slate-900 dark:text-white">
-                  {isEs ? 'Acceso Rápido' : 'Quick Access'}
+                  {isHi ? 'त्वरित पहुँच' : isEs ? 'Acceso Rápido' : 'Quick Access'}
                 </h4>
                 <p className="text-[10px] text-slate-600 dark:text-slate-400 font-medium leading-snug">
-                  {isEs ? 'Llega a cualquier sección en un solo clic.' : 'Find and navigate to any section in just one click.'}
+                  {isHi ? 'केवल एक क्लिक में किसी भी अनुभाग पर पहुँचें।' : isEs ? 'Llega a cualquier sección en un solo clic.' : 'Find and navigate to any section in just one click.'}
                 </p>
               </div>
 
@@ -498,10 +612,10 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
                   <Compass className="w-4 h-4" />
                 </div>
                 <h4 className="text-xs font-black text-slate-900 dark:text-white">
-                  {isEs ? 'Navegación Clara' : 'Better Navigation'}
+                  {isHi ? 'सुगम नेविगेशन' : isEs ? 'Navegación Clara' : 'Better Navigation'}
                 </h4>
                 <p className="text-[10px] text-slate-600 dark:text-slate-400 font-medium leading-snug">
-                  {isEs ? 'Explora categorías y encuentra lo que buscas más rápido.' : 'Explore topics and find what you need faster.'}
+                  {isHi ? 'विषय देखें और अपनी ज़रूरत की जानकारी तेज़ी से पाएँ।' : isEs ? 'Explora categorías y encuentra lo que buscas más rápido.' : 'Explore topics and find what you need faster.'}
                 </p>
               </div>
 
@@ -510,10 +624,10 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
                   <Heart className="w-4 h-4" />
                 </div>
                 <h4 className="text-xs font-black text-slate-900 dark:text-white">
-                  {isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
+                  {isHi ? 'आपका स्वास्थ्य सर्वोपरि' : isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
                 </h4>
                 <p className="text-[10px] text-slate-600 dark:text-slate-400 font-medium leading-snug">
-                  {isEs ? 'Te acompañamos hacia hábitos diarios más saludables.' : "We're here to guide you towards a healthier life."}
+                  {isHi ? 'हम आपको स्वस्थ दैनिक आदतों की ओर मार्गदर्शन करने के लिए हैं।' : isEs ? 'Te acompañamos hacia hábitos diarios más saludables.' : "We're here to guide you towards a healthier life."}
                 </p>
               </div>
             </div>
@@ -536,10 +650,12 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
 
             <div className="lg:col-span-5 space-y-1.5 text-center lg:text-left">
               <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white tracking-tight">
-                {isEs ? 'Mantente al Día, Vive Mejor' : 'Stay Updated, Stay Healthy'}
+                {isHi ? 'अपडेट रहें, स्वस्थ रहें' : isEs ? 'Mantente al Día, Vive Mejor' : 'Stay Updated, Stay Healthy'}
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
-                {isEs
+                {isHi
+                  ? 'दैनिक स्वास्थ्य सुझाव, पोषण लेख और पौष्टिक व्यंजन अपने इनबॉक्स में पाने के लिए सदस्यता लें।'
+                  : isEs
                   ? 'Suscríbete para recibir consejos diarios, artículos y recetas nutritivas.'
                   : 'Subscribe to our newsletter and get the latest health tips, articles and recipes delivered to your inbox.'}
               </p>
@@ -548,15 +664,15 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
             <div className="lg:col-span-4 space-y-2">
               {subscribed ? (
                 <div className="p-3 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-200 text-xs font-bold text-center">
-                  {isEs ? '¡Suscripción confirmada!' : 'Subscribed successfully!'}
+                  {isHi ? 'सदस्यता सफल रही!' : isEs ? '¡Suscripción confirmada!' : 'Subscribed successfully!'}
                 </div>
               ) : (
                 <form onSubmit={handleSubscribe} className="flex items-center gap-2">
                   <input
                     type="email"
-                    aria-label={isEs ? 'Correo electrónico' : 'Email address for updates'}
+                    aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico' : 'Email address for updates'}
                     required
-                    placeholder={isEs ? 'Ingresa tu correo' : 'Enter your email address'}
+                    placeholder={isHi ? 'अपना ईमेल पता लिखें' : isEs ? 'Ingresa tu correo' : 'Enter your email address'}
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     className="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50"
@@ -565,12 +681,12 @@ export default function SitemapClient({ locale = 'en' }: SitemapClientProps) {
                     type="submit"
                     className="px-5 py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-xs transition-colors shrink-0 cursor-pointer"
                   >
-                    {isEs ? 'Suscribirse' : 'Subscribe'}
+                    {isHi ? 'सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe'}
                   </button>
                 </form>
               )}
               <p className="text-[10px] text-slate-400 text-center lg:text-left font-medium">
-                {isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                {isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता रद्द करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
               </p>
             </div>
           </div>

@@ -6255,6 +6255,112 @@
       "badgeType": "popular",
       "calories_kcal": 32,
       "calories": 32
+    },
+    {
+      "id": "jaboticaba",
+      "name": "Jaboticaba",
+      "score": 9.4,
+      "subtitle": "Deep-purple Brazilian tree grape rich in skin anthocyanins, ellagic acid & Vitamin C",
+      "category": "berries",
+      "botanicalName": "Plinia cauliflora",
+      "originClimate": "Tropical & Subtropical Brazil (Atlantic Rainforest)",
+      "nutrients": [
+        {
+          "label": "Vit C: 22.7mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 2.3g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 130mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/jaboticaba.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Anthocyanin Defense"
+        },
+        {
+          "id": "heart",
+          "name": "Vascular Polyphenols"
+        },
+        {
+          "id": "skin",
+          "name": "Collagen & Skin Support"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 58,
+        "carbohydrates_g": 15.3,
+        "fiber_g": 2.3,
+        "protein_g": 0.6,
+        "fat_g": 0.2,
+        "sugars_g": 10.5,
+        "vitaminC_mg": 22.7,
+        "potassium_mg": 130
+      },
+      "badge": "Anthocyanin Superberry",
+      "badgeType": "superfood",
+      "calories_kcal": 58,
+      "calories": 58
+    },
+    {
+      "id": "barbados-cherry",
+      "name": "Barbados Cherry",
+      "score": 9.8,
+      "subtitle": "Acerola superberry packing 1,677 mg Vitamin C per 100g with bioflavonoids & carotenoids",
+      "category": "berries",
+      "botanicalName": "Malpighia emarginata",
+      "originClimate": "Tropical Caribbean, Central & South America",
+      "nutrients": [
+        {
+          "label": "Vit C: 1,677mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Fiber: 1.1g",
+          "icon": "Droplets"
+        },
+        {
+          "label": "K: 146mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/barbados-cherry.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Extreme Natural Vit C"
+        },
+        {
+          "id": "skin",
+          "name": "Collagen Synthesis"
+        },
+        {
+          "id": "heart",
+          "name": "Carotenoid Protection"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 32,
+        "carbohydrates_g": 7.7,
+        "fiber_g": 1.1,
+        "protein_g": 0.4,
+        "fat_g": 0.3,
+        "sugars_g": 4.8,
+        "vitaminC_mg": 1677,
+        "potassium_mg": 146
+      },
+      "badge": "Extreme Vitamin C",
+      "badgeType": "superfood",
+      "calories_kcal": 32,
+      "calories": 32
     }
   ]
 }

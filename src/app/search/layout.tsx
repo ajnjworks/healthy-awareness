@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
   languages: {
     en: `${SITE_URL}/search/`,
     es: `${SITE_URL}/es/search/`,
+    hi: `${SITE_URL}/hi/search/`,
     'x-default': `${SITE_URL}/search/`,
   },
 });

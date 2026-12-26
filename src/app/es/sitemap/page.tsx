@@ -13,6 +13,7 @@ export const metadata: Metadata = createPageMetadata({
   languages: {
     en: `${SITE_URL}/sitemap/`,
     es: `${SITE_URL}/es/sitemap/`,
+    hi: `${SITE_URL}/hi/sitemap/`,
     'x-default': `${SITE_URL}/sitemap/`,
   },
 });

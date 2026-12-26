@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Natural Sweeteners & Sugars — Glycemic Impact & Awareness',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/sweeteners',
   keywords: ['natural sweeteners', 'jaggery', 'honey', 'sugar awareness'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/sweeteners/`,
+    es: `${SITE_URL}/es/healthy-foods/sweeteners/`,
+    hi: `${SITE_URL}/hi/healthy-foods/sweeteners/`,
+    'x-default': `${SITE_URL}/healthy-foods/sweeteners/`,
+  },
 });
 
 export default function RouteLayout({

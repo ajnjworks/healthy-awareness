@@ -46,6 +46,14 @@ export function buildComparisonVerdict(
   const higherProtein = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA : foodB;
   const lowerCal = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA : foodB;
 
+  if (locale === 'hi') {
+    if (higherProtein.id === lowerCal.id) {
+      const other = higherProtein.id === foodA.id ? foodB.name : foodA.name;
+      return `दोनों खाद्य पदार्थ उत्कृष्ट पोषण प्रदान करते हैं। ${higherProtein.name} कम कैलोरी के साथ अधिक प्रोटीन (${higherProtein.metrics.protein.formatted}) देता है, जबकि ${other} पूरक सूक्ष्म पोषक तत्वों और लाभकारी पादप यौगिकों में श्रेष्ठ है।`;
+    }
+    return `यदि आपका लक्ष्य मांसपेशी मजबूती व अधिक आहार फाइबर (${higherProtein.metrics.fiber.formatted}) पाना है, तो ${higherProtein.name} चुनें। हल्के कैलोरी विकल्प (${lowerCal.metrics.calories.formatted}) के लिए ${lowerCal.name} बेहतर है। दोनों को साप्ताहिक आहार में शामिल करना पूर्ण पोषण संतुलन देता है।`;
+  }
+
   if (locale === 'es') {
     if (higherProtein.id === lowerCal.id) {
       const other = higherProtein.id === foodA.id ? foodB.name : foodA.name;

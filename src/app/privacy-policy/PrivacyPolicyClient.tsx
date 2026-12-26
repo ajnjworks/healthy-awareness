@@ -33,6 +33,7 @@ import {
 
 import enLegalData from '../../data/legalData.json';
 import esLegalData from '../../data/locales/es/legalData.json';
+import hiLegalData from '../../data/locales/hi/legalData.json';
 
 interface PrivacyPolicyClientProps {
   locale?: SupportedLocale;
@@ -46,8 +47,10 @@ export default function PrivacyPolicyClient({ locale = 'en' }: PrivacyPolicyClie
   const [subscribed, setSubscribed] = useState(false);
 
   const isEs = locale === 'es';
-  const privacy = isEs ? esLegalData.privacy : enLegalData.privacy;
-  const ui = isEs ? esLegalData.ui : null;
+  const isHi = locale === 'hi';
+  const legal = isHi ? hiLegalData : isEs ? esLegalData : enLegalData;
+  const privacy = legal.privacy;
+  const ui = isHi ? hiLegalData.ui : isEs ? esLegalData.ui : null;
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -119,7 +122,7 @@ export default function PrivacyPolicyClient({ locale = 'en' }: PrivacyPolicyClie
       />
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
-        <Breadcrumb homeLabel={isEs ? 'Inicio' : 'Home'} homeHref={isEs ? '/es' : '/'} items={[{ label: privacy.title }]} />
+        <Breadcrumb homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={isHi ? '/hi/' : isEs ? '/es/' : '/'} items={[{ label: privacy.title }]} />
 
         <HeroBanner
           title={privacy.title}

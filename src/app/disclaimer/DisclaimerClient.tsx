@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 
 import esLegalData from '../../data/locales/es/legalData.json';
+import hiLegalData from '../../data/locales/hi/legalData.json';
 
 interface DisclaimerClientProps {
   locale?: SupportedLocale;
@@ -92,9 +93,12 @@ export default function DisclaimerClient({ locale = 'en' }: DisclaimerClientProp
   const [activeNav, setActiveNav] = useState('Disclaimer');
 
   const isEs = locale === 'es';
-  const copy = isEs
-    ? { ...esLegalData.disclaimer, heroAlt: esLegalData.ui.disclaimerHeroAlt }
-    : EN_DISCLAIMER;
+  const isHi = locale === 'hi';
+  const copy = isHi
+    ? { ...hiLegalData.disclaimer, heroAlt: hiLegalData.ui.disclaimerHeroAlt }
+    : isEs
+      ? { ...esLegalData.disclaimer, heroAlt: esLegalData.ui.disclaimerHeroAlt }
+      : EN_DISCLAIMER;
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -129,7 +133,7 @@ export default function DisclaimerClient({ locale = 'en' }: DisclaimerClientProp
       />
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
-        <Breadcrumb homeLabel={isEs ? 'Inicio' : 'Home'} homeHref={isEs ? '/es' : '/'} items={[{ label: copy.title }]} />
+        <Breadcrumb homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={isHi ? '/hi/' : isEs ? '/es/' : '/'} items={[{ label: copy.title }]} />
 
         <HeroBanner
           title={copy.title}

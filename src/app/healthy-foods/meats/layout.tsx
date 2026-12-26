@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Meats & Poultry — Lean Cuts, Organ Meats & Bioavailable Iron',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/meats',
   keywords: ['lean meats', 'poultry nutrition', 'vitamin B12', 'heme iron'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/meats/`,
+    es: `${SITE_URL}/es/healthy-foods/meats/`,
+    hi: `${SITE_URL}/hi/healthy-foods/meats/`,
+    'x-default': `${SITE_URL}/healthy-foods/meats/`,
+  },
 });
 
 export default function RouteLayout({

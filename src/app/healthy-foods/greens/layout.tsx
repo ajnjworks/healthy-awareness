@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Spinach & Leafy Greens — Nutrition & Health Benefits',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/greens',
   keywords: ['spinach', 'leafy greens', 'moringa leaves', 'iron rich foods'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/greens/`,
+    es: `${SITE_URL}/es/healthy-foods/greens/`,
+    hi: `${SITE_URL}/hi/healthy-foods/greens/`,
+    'x-default': `${SITE_URL}/healthy-foods/greens/`,
+  },
 });
 
 export default function RouteLayout({

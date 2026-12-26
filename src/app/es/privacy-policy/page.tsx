@@ -13,6 +13,7 @@ export const metadata: Metadata = createPageMetadata({
   languages: {
     en: `${SITE_URL}/privacy-policy/`,
     es: `${SITE_URL}/es/privacy-policy/`,
+    hi: `${SITE_URL}/hi/privacy-policy/`,
     'x-default': `${SITE_URL}/privacy-policy/`,
   },
 });

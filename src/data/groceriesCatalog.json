@@ -2078,7 +2078,7 @@
         "Excess dietary sodium chloride directly drives hypertension, water retention, arterial stiffness, and kidney strain."
       ],
       "servingSuggestions": [
-        "Use natural Sendha Namak (Pink Rock Salt) or unrefined Sea Salt in strict moderation alongside iodine-rich sea vegetables or dairy/eggs.",
+        "Use natural Pink Himalayan Rock Salt or unrefined Sea Salt in strict moderation alongside iodine-rich sea vegetables or dairy/eggs.",
         "Flavor food with lemon juice, black pepper, cumin, garlic, and fresh herbs so you naturally need far less salt."
       ],
       "selectionTips": null,
@@ -4601,7 +4601,7 @@
     },
     {
       "id": "black-salt",
-      "name": "Black Salt (Kala Namak)",
+      "name": "Black Salt",
       "slug": "black-salt",
       "category": "Salt",
       "botanicalName": "Volcanic Halite Mineral / Greigite",
@@ -4640,8 +4640,8 @@
         "hero": "/groceries/images/black-salt.webp"
       },
       "seo": {
-        "title": "Black Salt (Kala Namak) - Health Benefits, Nutrition & Uses",
-        "description": "Explore Black Salt (Kala Namak) (Volcanic Halite Mineral / Greigite): nutritional values, health benefits, calories, and culinary uses.",
+        "title": "Black Salt - Health Benefits, Nutrition & Uses",
+        "description": "Explore Black Salt (Volcanic Halite Mineral / Greigite): nutritional values, health benefits, calories, and culinary uses.",
         "keywords": [
           "black-salt",
           "Kala Namak",
@@ -4667,7 +4667,7 @@
     },
     {
       "id": "pink-himalayan-salt",
-      "name": "Pink Himalayan Salt (Sendha Namak)",
+      "name": "Pink Himalayan Salt",
       "slug": "pink-himalayan-salt",
       "category": "Salt",
       "botanicalName": "Unrefined Halite Mineral",
@@ -4707,8 +4707,8 @@
         "hero": "/groceries/images/pink-himalayan-salt.webp"
       },
       "seo": {
-        "title": "Pink Himalayan Salt (Sendha Namak) - Health Benefits, Nutrition & Uses",
-        "description": "Explore Pink Himalayan Salt (Sendha Namak) (Unrefined Halite Mineral): nutritional values, health benefits, calories, and culinary uses.",
+        "title": "Pink Himalayan Salt - Health Benefits, Nutrition & Uses",
+        "description": "Explore Pink Himalayan Salt (Unrefined Halite Mineral): nutritional values, health benefits, calories, and culinary uses.",
         "keywords": [
           "pink-himalayan-salt",
           "Sendha Namak",

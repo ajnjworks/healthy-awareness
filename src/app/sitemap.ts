@@ -5,6 +5,7 @@ import { getAllSpanishCategorySlugs } from '@/utils/spanishCategoryHelper';
 import { getHindiFoodStaticParams } from '@/utils/hindiFoodResolver';
 import { getAllHindiCategorySlugs } from '@/utils/hindiCategoryHelper';
 import { getAllSpanishRecipeIds, getAllSpanishArticleIds } from '@/utils/spanishContentResolver';
+import { getAllHindiRecipeIds, getAllHindiArticleIds } from '@/utils/hindiContentResolver';
 import { getAllRecipeIds } from '@/utils/recipeHelper';
 import articlesRaw from '@/data/articlesData.json';
 import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
@@ -68,12 +69,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/hi/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/es/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
+    { path: '/hi/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/hi/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/hi/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/hi/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
@@ -163,6 +168,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.78,
   }));
 
+  const hiArticleEntries: MetadataRoute.Sitemap = getAllHindiArticleIds().map((id) => ({
+    url: `${SITE_URL}/hi/articles/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
+  const hiRecipeEntries: MetadataRoute.Sitemap = getAllHindiRecipeIds().map((id) => ({
+    url: `${SITE_URL}/hi/recipes/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
   return [
     ...staticEntries,
     ...categoryEntries,
@@ -173,7 +192,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...hiFoodEntries,
     ...articleEntries,
     ...esArticleEntries,
+    ...hiArticleEntries,
     ...recipeEntries,
     ...esRecipeEntries,
+    ...hiRecipeEntries,
   ];
 }

@@ -3997,7 +3997,7 @@ Generated for **664 remaining recipes** that currently fall back to raw food thu
 ```text
 4:3 horizontal commercial studio food photograph on a bright neutral white matte tabletop with soft natural daylight and gentle contact shadows: on the left, a clear glass teacup filled with warm soothing golden herbal infusion brewed with Water Spinach (Kangkong) and fresh aromatics; placed neatly right beside the cup on the right is a small portion of fresh raw Water Spinach (Kangkong). Editorial food photography, no text, no watermark.
 ```
-
+completed
 ### 565. Garlic Sautéed Dandelion Greens with Lemon (`recipe-dandelion-1.webp`)
 - **Recipe URL:** `/recipes/recipe-dandelion-1/` · **Meal Category:** Lunch · **Primary Food:** Dandelion Greens
 
@@ -4428,6 +4428,7 @@ Generated for **664 remaining recipes** that currently fall back to raw food thu
 
 ---
 
+
 ## Sprouts & Microgreens (24)
 
 ### 625. Fresh Green Moong Sprouts Vitality Bowl (`recipe-mung-bean-sprouts-1.webp`)
@@ -4569,6 +4570,7 @@ Generated for **664 remaining recipes** that currently fall back to raw food thu
 ```text
 4:3 horizontal commercial studio food photograph on a bright neutral white matte tabletop with soft natural daylight and gentle contact shadows: on the left, a wide ceramic salad bowl filled with crisp baby greens, toasted walnuts, pumpkin seeds, and fresh pieces of Tender Pea Shoots (Microgreens) drizzled with lemon-olive vinaigrette; placed cleanly right beside the bowl on the right is fresh raw Tender Pea Shoots (Microgreens). Editorial food photography, no text, no watermark.
 ```
+
 
 ### 645. Fresh Chia Seed Microgreens Vitality Bowl (`recipe-chia-sprouts-1.webp`)
 - **Recipe URL:** `/recipes/recipe-chia-sprouts-1/` · **Meal Category:** Lunch · **Primary Food:** Chia Seed Microgreens

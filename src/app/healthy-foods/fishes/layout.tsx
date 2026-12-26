@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Fishes & Seafood — Marine Omega-3 EPA/DHA & Mercury Awareness',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/fishes',
   keywords: ['fishes', 'seafood', 'omega 3', 'lean protein'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/fishes/`,
+    es: `${SITE_URL}/es/healthy-foods/fishes/`,
+    hi: `${SITE_URL}/hi/healthy-foods/fishes/`,
+    'x-default': `${SITE_URL}/healthy-foods/fishes/`,
+  },
 });
 
 export default function RouteLayout({

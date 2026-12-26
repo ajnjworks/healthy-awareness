@@ -1,0 +1,368 @@
+{
+  "vegetables": [
+    {
+      "id": "veg-carrot-beta-carotene",
+      "category": "vegetables",
+      "foodName": "गाजर",
+      "badge": "बीटा-कैरोटीन संगम",
+      "nutrientTag": "प्रोविटामिन A",
+      "fact": "गाजर बीटा-कैरोटीन से भरपूर होती है जिसे शरीर विटामिन A में बदलता है। गाजर को थोड़ी मात्रा में शुद्ध घी या जैतून तेल के साथ पकाने से बीटा-कैरोटीन का अवशोषण 300% तक बढ़ जाता है!",
+      "image": "/vegetables/images/carrot.webp",
+      "foodUrl": "/healthy-foods/vegetables/carrot"
+    },
+    {
+      "id": "veg-spinach-lutein",
+      "category": "vegetables",
+      "foodName": "पालक",
+      "badge": "नेत्र व रेटिना सुरक्षा",
+      "nutrientTag": "ल्यूटिन व ज़ेक्सैन्थिन",
+      "fact": "पालक में ल्यूटिन और ज़ेक्सैन्थिन जैसे सुरक्षात्मक कैरोटीनॉयड प्रचुर होते हैं, जो आँखों के रेटिना में संचित होकर नीली रोशनी और ऑक्सीडेटिव तनाव से रक्षा करते हैं।",
+      "image": "/vegetables/images/spinach.webp",
+      "foodUrl": "/healthy-foods/vegetables/spinach"
+    },
+    {
+      "id": "veg-broccoli-sulforaphane",
+      "category": "vegetables",
+      "foodName": "ब्रोकली",
+      "badge": "कोशिकीय डिटॉक्स",
+      "nutrientTag": "सल्फोराफेन",
+      "fact": "कच्ची या हल्की भाप में पकी ब्रोकली चबाने से मायरोसिनेज़ एंजाइम सक्रिय होकर सल्फोराफेन छोड़ता है, जो शरीर की प्राकृतिक कोशिकीय शुद्धि प्रणाली को सक्रिय करता है।",
+      "image": "/vegetables/images/broccoli.webp",
+      "foodUrl": "/healthy-foods/vegetables/broccoli"
+    },
+    {
+      "id": "veg-garlic-allicin",
+      "category": "vegetables",
+      "foodName": "लहसुन",
+      "badge": "10-मिनट सक्रियण नियम",
+      "nutrientTag": "एलिसिन व बायोफ्लेवोनॉइड्स",
+      "fact": "लहसुन का हृदय-रक्षक यौगिक एलिसिन केवल कलियाँ कूटने या काटने के बाद बनता है। पकाने से पहले कटे लहसुन को 10 मिनट खुला रखें ताकि एंजाइम अपना पूरा काम कर सकें।",
+      "image": "/vegetables/images/garlic.webp",
+      "foodUrl": "/healthy-foods/vegetables/garlic"
+    },
+    {
+      "id": "veg-beetroot-nitric-oxide",
+      "category": "vegetables",
+      "foodName": "चुकंदर",
+      "badge": "रक्त संचार व सहनशक्ति",
+      "nutrientTag": "प्राकृतिक नाइट्रेट्स",
+      "fact": "चुकंदर में प्राकृतिक नाइट्रेट्स की मात्रा बहुत अधिक होती है, जिसे शरीर नाइट्रिक ऑक्साइड में बदलता है। यह रक्त वाहिकाओं को शिथिल कर रक्तचाप और सहनशक्ति सुधारता है।",
+      "image": "/vegetables/images/beetroot.webp",
+      "foodUrl": "/healthy-foods/vegetables/beetroot"
+    },
+    {
+      "id": "veg-yellow-cooking-cucumber",
+      "category": "vegetables",
+      "foodName": "पीली दोसकाया ककड़ी",
+      "badge": "जलयोजन व फाइबर",
+      "nutrientTag": "घुलनशील पेक्टिन",
+      "fact": "पारंपरिक पीली पकाने वाली ककड़ी में 95% पानी, घुलनशील पेक्टिन और प्राकृतिक इलेक्ट्रोलाइट्स होते हैं, जो गर्मियों में पेट को शीतल व संतुलित रखते हैं।",
+      "image": "/vegetables/images/dosakaya.webp",
+      "foodUrl": "/healthy-foods/vegetables/dosakaya"
+    }
+  ],
+  "greens": [
+    {
+      "id": "greens-moringa-multivitamin",
+      "category": "greens",
+      "foodName": "सहजन की पत्तियाँ",
+      "badge": "वनस्पति मल्टीविटामिन",
+      "nutrientTag": "आयरन व कैल्शियम",
+      "fact": "ताज़ी सहजन पत्तियों में संतरे से 7 गुना अधिक विटामिन C, दूध से 4 गुना अधिक कैल्शियम तथा आवश्यक अमीनो एसिड और क्वेरसेटिन प्रचुर मात्रा में पाए जाते हैं।",
+      "image": "/greens/images/moringa-leaves.webp",
+      "foodUrl": "/healthy-foods/greens/moringa-leaves"
+    },
+    {
+      "id": "greens-fenugreek-glucose",
+      "category": "greens",
+      "foodName": "मेथी साग",
+      "badge": "ब्लड शुगर संतुलन",
+      "nutrientTag": "गैलेक्टोमैनन फाइबर",
+      "fact": "मेथी की पत्तियों में विशेष घुलनशील गैलेक्टोमैनन फाइबर होता है जो पाचन और ग्लूकोज़ अवशोषण को धीमा कर भोजन के बाद इंसुलिन संवेदनशीलता में मदद करता है।",
+      "image": "/greens/images/fenugreek-leaves.webp",
+      "foodUrl": "/healthy-foods/greens/fenugreek-leaves"
+    }
+  ],
+  "fruits": [
+    {
+      "id": "fruit-blueberry-neuroprotection",
+      "category": "fruits",
+      "foodName": "ब्लूबेरी",
+      "badge": "मस्तिष्क पोषण",
+      "nutrientTag": "एंथोसायनिन",
+      "fact": "ब्लूबेरी के एंथोसायनिन रक्त-मस्तिष्क अवरोध को पार कर स्मरणशक्ति से जुड़े मस्तिष्क क्षेत्रों में कार्य करते हैं और तंत्रिका संचार को बेहतर बनाते हैं।",
+      "image": "/fruits/images/blueberry.webp",
+      "foodUrl": "/healthy-foods/fruits/blueberry"
+    },
+    {
+      "id": "fruit-avocado-nutrient-booster",
+      "category": "fruits",
+      "foodName": "एवोकाडो",
+      "badge": "पोषण अवशोषक",
+      "nutrientTag": "मोनोअनसैचुरेटेड वसा",
+      "fact": "हरे सलाद में आधा एवोकाडो मिलाने से अन्य सब्ज़ियों के वसा-घुलनशील कैरोटीनॉयड्स (बीटा-कैरोटीन और ल्यूटिन) का अवशोषण 15 गुना तक बढ़ सकता है!",
+      "image": "/fruits/images/avocado.webp",
+      "foodUrl": "/healthy-foods/fruits/avocado"
+    },
+    {
+      "id": "fruit-amla-vitamin-c",
+      "category": "fruits",
+      "foodName": "आंवला",
+      "badge": "20 गुना विटामिन C",
+      "nutrientTag": "एस्कॉर्बिक एसिड व टैनिन",
+      "fact": "एक छोटे आंवले में कई संतरों के बराबर प्राकृतिक विटामिन C होता है, और इसके टैनिन यौगिक हल्का पकाने पर भी इसके विटामिन C को नष्ट होने से बचाते हैं।",
+      "image": "/fruits/images/amla.webp",
+      "foodUrl": "/healthy-foods/fruits/amla"
+    },
+    {
+      "id": "fruit-ice-apple-hydration",
+      "category": "fruits",
+      "foodName": "ताड़गोला",
+      "badge": "ग्रीष्मकालीन शीतलक",
+      "nutrientTag": "प्राकृतिक इलेक्ट्रोलाइट्स",
+      "fact": "ताड़ के ताज़े पारदर्शी ताड़गोले में खनिज इलेक्ट्रोलाइट्स और शीतल जल भरपूर होता है जो गर्मियों की लू, घमौरियों और पेट की अम्लता को शांत करता है।",
+      "image": "/fruits/images/ice-apple.webp",
+      "foodUrl": "/healthy-foods/fruits/ice-apple"
+    }
+  ],
+  "nuts-seeds": [
+    {
+      "id": "nut-walnut-ala-omega3",
+      "category": "nuts-seeds",
+      "foodName": "अखरोट",
+      "badge": "मस्तिष्क संरचना मित्र",
+      "nutrientTag": "वनस्पति ओमेगा-3 (ALA)",
+      "fact": "मस्तिष्क के आकार जैसे दिखने वाले अखरोट ही ऐसे ट्री नट्स हैं जिनमें वनस्पति-आधारित ALA ओमेगा-3 फैटी एसिड (प्रति सर्विंग 2.5 ग्राम) प्रचुर मात्रा में होता है।",
+      "image": "/nuts-seeds/images/walnuts.webp",
+      "foodUrl": "/healthy-foods/nuts-seeds/walnut"
+    },
+    {
+      "id": "nut-almond-soaking-benefit",
+      "category": "nuts-seeds",
+      "foodName": "बादाम",
+      "badge": "रातभर भिगोने का लाभ",
+      "nutrientTag": "विटामिन E व मैग्नीशियम",
+      "fact": "कच्चे बादाम रातभर पानी में भिगोने से फाइटिक एसिड और एंजाइम अवरोधक कम होते हैं, जिससे विटामिन E, ज़िंक और मैग्नीशियम का पाचन व अवशोषण आसान हो जाता है।",
+      "image": "/nuts-seeds/images/almonds.webp",
+      "foodUrl": "/healthy-foods/nuts-seeds/almond"
+    }
+  ],
+  "seeds": [
+    {
+      "id": "seed-chia-hydrophilic",
+      "category": "seeds",
+      "foodName": "चिया बीज",
+      "badge": "घुलनशील जेल मैट्रिक्स",
+      "nutrientTag": "प्रीबायोटिक म्यूसिलेज",
+      "fact": "चिया बीज अपने वजन से 12 गुना अधिक पानी सोखकर गाढ़ा घुलनशील जेल बनाते हैं, जो कार्बोहाइड्रेट पाचन को धीमा कर लंबे समय तक तृप्ति और जलयोजन देता है।",
+      "image": "/seeds/images/chia-seeds.webp",
+      "foodUrl": "/healthy-foods/seeds/chia-seeds"
+    },
+    {
+      "id": "seed-flax-grind-rule",
+      "category": "seeds",
+      "foodName": "अलसी बीज",
+      "badge": "ताज़ा पीसकर सेवन",
+      "nutrientTag": "लिग्नन्स व ALA",
+      "fact": "साबुत अलसी बीज कठोर आवरण के कारण बिना पचे शरीर से निकल सकते हैं। इनके हृदय-रक्षक लिग्नन्स और ओमेगा-3 पाने के लिए सेवन से पहले ताज़ा पीसकर खाएँ।",
+      "image": "/seeds/images/flax-seeds.webp",
+      "foodUrl": "/healthy-foods/seeds/flax-seeds"
+    }
+  ],
+  "eggs": [
+    {
+      "id": "egg-yolk-choline-brain",
+      "category": "eggs",
+      "foodName": "साबुत अंडा (पीला भाग)",
+      "badge": "कोलीन का मुख्य स्रोत",
+      "nutrientTag": "कोलीन व ल्यूटिन",
+      "fact": "अंडे के पीले भाग को न छोड़ें! अंडे के लगभग सभी वसा-घुलनशील विटामिन और मस्तिष्क के एसिटाइलकोलीन न्यूरोट्रांसमीटर हेतु आवश्यक कोलीन इसी में होता है।",
+      "image": "/eggs/images/pasture-raised-egg.webp",
+      "foodUrl": "/healthy-foods/eggs"
+    }
+  ],
+  "fishes": [
+    {
+      "id": "fish-salmon-astaxanthin",
+      "category": "fishes",
+      "foodName": "वाइल्ड सैल्मन",
+      "badge": "एस्टैक्सैन्थिन कवच",
+      "nutrientTag": "एस्टैक्सैन्थिन व ओमेगा-3",
+      "fact": "सैल्मन मछली का गुलाबी रंग एस्टैक्सैन्थिन नामक समुद्री एंटीऑक्सीडेंट से आता है, जो कोशिकीय ऑक्सीडेटिव तनाव से सुरक्षा में अत्यंत प्रभावशाली है।",
+      "image": "/fishes/images/salmon.webp",
+      "foodUrl": "/healthy-foods/fishes/salmon"
+    },
+    {
+      "id": "fish-spiny-loach-calcium",
+      "category": "fishes",
+      "foodName": "स्पाइनी लोच मछली",
+      "badge": "प्राकृतिक कैल्शियम स्रोत",
+      "nutrientTag": "फॉस्फोरस व आयरन",
+      "fact": "छोटे नरम काँटों सहित पकाई गई मीठे पानी की छोटी मछलियाँ प्रति सर्विंग 280 मिग्रा से अधिक जैव-उपलब्ध कैल्शियम और समुद्री फॉस्फोलिपिड्स प्रदान करती हैं।",
+      "image": "/fishes/images/spiny-loach.webp",
+      "foodUrl": "/healthy-foods/fishes/spiny-loach"
+    }
+  ],
+  "millets": [
+    {
+      "id": "millet-ragi-calcium-giant",
+      "category": "millets",
+      "foodName": "रागी (मडुआ)",
+      "badge": "वनस्पति कैल्शियम भंडार",
+      "nutrientTag": "344 मिग्रा कैल्शियम / 100 ग्राम",
+      "fact": "रागी (फिंगर मिलेट) के प्रति 100 ग्राम में लगभग 344 मिग्रा कैल्शियम होता है—जो समान मात्रा के दूध से तीन गुना अधिक है और हड्डियों के घनत्व के लिए श्रेष्ठ है।",
+      "image": "/millets/images/finger-millet.webp",
+      "foodUrl": "/healthy-foods/millets/finger-millet"
+    }
+  ],
+  "pulses": [
+    {
+      "id": "pulse-lentil-soaking",
+      "category": "pulses",
+      "foodName": "दालें और फलियां",
+      "badge": "फाइटेज़ सक्रियण नियम",
+      "nutrientTag": "पकाने से पूर्व भिगोना",
+      "fact": "सूखी दालों को 4 से 8 घंटे भिगोने से फाइटेज़ एंजाइम सक्रिय होकर फाइटिक एसिड को तोड़ते हैं, जिससे गैस की समस्या कम होती है और आयरन अवशोषण बढ़ता है।",
+      "image": "/pulses/images/masoor-dal.webp",
+      "foodUrl": "/healthy-foods/pulses"
+    }
+  ],
+  "spices": [
+    {
+      "id": "spice-turmeric-piperine",
+      "category": "spices",
+      "foodName": "हल्दी + काली मिर्च",
+      "badge": "2000% बेहतर अवशोषण",
+      "nutrientTag": "करक्यूमिन व पाइपेरिन",
+      "fact": "हल्दी का करक्यूमिन अकेले कम अवशोषित होता है। इसमें एक चुटकी काली मिर्च (पाइपेरिन) मिलाने से शरीर में करक्यूमिन की जैव-उपलब्धता 2,000% तक बढ़ सकती है!",
+      "image": "/spices/images/turmeric.webp",
+      "foodUrl": "/healthy-foods/spices"
+    }
+  ],
+  "grains-cereals": [
+    {
+      "id": "grains-barley-beta-glucan",
+      "category": "grains-cereals",
+      "foodName": "साबुत जौ",
+      "badge": "कोलेस्ट्रॉल संतुलन",
+      "nutrientTag": "बीटा-ग्लूकन फाइबर",
+      "fact": "साबुत जौ में बीटा-ग्लूकन नामक घुलनशील फाइबर होता है जो पाचन तंत्र में अतिरिक्त कोलेस्ट्रॉल को बाँधकर प्राकृतिक रूप से बाहर निकालने में सहायक है।",
+      "image": "/grains-cereals/images/barley.webp",
+      "foodUrl": "/healthy-foods/grains-cereals/barley"
+    },
+    {
+      "id": "grain-oats-beta-glucan",
+      "category": "grains-cereals",
+      "foodName": "साबुत ओट्स",
+      "badge": "एवेनेंथ्रामाइड्स कवच",
+      "nutrientTag": "घुलनशील बीटा-ग्लूकन",
+      "fact": "ओट्स में मौजूद जेल बनाने वाला बीटा-ग्लूकन फाइबर छोटी आंत में पित्त अम्लों से जुड़कर रक्त से अतिरिक्त LDL कोलेस्ट्रॉल घटाने में यकृत की मदद करता है।",
+      "image": "/grains-cereals/images/oats.webp",
+      "foodUrl": "/healthy-foods/grains-cereals/oats"
+    }
+  ],
+  "dairy": [
+    {
+      "id": "dairy-curd-probiotic",
+      "category": "dairy",
+      "foodName": "ताज़ा जमा दही",
+      "badge": "जीवित प्रोबायोटिक्स",
+      "nutrientTag": "लैक्टोबैसिलस जीवाणु",
+      "fact": "पारंपरिक रूप से जमा दही में अरबों जीवित लैक्टिक एसिड बैक्टीरिया होते हैं जो आंत की दीवार को मज़बूत करते हैं और लैक्टोज़ को सुपाच्य बनाते हैं।",
+      "image": "/dairy/images/plain-curd.webp",
+      "foodUrl": "/healthy-foods/dairy"
+    },
+    {
+      "id": "dairy-colostrum-immunoglobulins",
+      "category": "dairy",
+      "foodName": "पीयूष दूध (कोलोस्ट्रम)",
+      "badge": "प्राकृतिक प्रतिरक्षा तत्व",
+      "nutrientTag": "इम्युनोग्लोबुलिन व लैक्टोफेरिन",
+      "fact": "कोलोस्ट्रम दूध में इम्युनोग्लोबुलिन (IgG) और लैक्टोफेरिन जैसे प्राकृतिक प्रोटीन होते हैं जो आंत की परत को पोषण देने और कोशिकीय प्रतिरक्षा बढ़ाने में सहायक हैं।",
+      "image": "/dairy/images/colostrum-milk.webp",
+      "foodUrl": "/healthy-foods/dairy/colostrum-milk"
+    }
+  ],
+  "cooking-oils": [
+    {
+      "id": "oil-cold-pressed-polyphenols",
+      "category": "cooking-oils",
+      "foodName": "कच्ची घानी (कोल्ड-प्रेस्ड) तेल",
+      "badge": "अपरिष्कृत शुद्धता",
+      "nutrientTag": "प्राकृतिक टोकोफेरॉल",
+      "fact": "बिना रासायनिक सॉल्वेंट के 45°C से कम तापमान पर निकाला गया कोल्ड-प्रेस्ड तेल बीजों के 100% प्राकृतिक विटामिन E और एंटीऑक्सीडेंट पॉलीफेनॉल्स को सुरक्षित रखता है।",
+      "image": "/cooking-oils/images/groundnut-oil.webp",
+      "foodUrl": "/healthy-foods/cooking-oils"
+    }
+  ],
+  "beverages": [
+    {
+      "id": "bev-palm-nectar-sap",
+      "category": "beverages",
+      "foodName": "ताज़ा नीरा (ताड़ रस)",
+      "badge": "जीवित वनस्पति रस",
+      "nutrientTag": "इलेक्ट्रोलाइट्स व विटामिन C",
+      "fact": "सुबह ताड़ के पेड़ से निकाला गया बिना किण्वित ताज़ा नीरा क्षारीय पेय है जो पोटैशियम, आयरन और प्राकृतिक खनिजों से भरपूर होकर शरीर की गर्मी शांत करता है।",
+      "image": "/beverages/images/palm-nectar.webp",
+      "foodUrl": "/healthy-foods/beverages/palm-nectar"
+    }
+  ],
+  "meats": [
+    {
+      "id": "meats-chicken-breast-lean-protein",
+      "category": "meats",
+      "foodName": "चिकन ब्रेस्ट",
+      "badge": "लीन मांसपेशी प्रोटीन",
+      "nutrientTag": "पूर्ण प्रोटीन व विटामिन B3",
+      "fact": "बिना त्वचा वाला चिकन ब्रेस्ट प्रति 100 ग्राम लगभग 31 ग्राम उच्च-गुणवत्ता वाला प्रोटीन और नियासिन (विटामिन B3) प्रदान करता है जो ऊर्जा चयापचय में सहायक है।",
+      "image": "/meats/images/chicken-breast.webp",
+      "foodUrl": "/healthy-foods/meats/chicken-breast"
+    }
+  ],
+  "sprouts": [
+    {
+      "id": "sprouts-broccoli-sulforaphane",
+      "category": "sprouts",
+      "foodName": "ब्रोकली स्प्राउट्स",
+      "badge": "सल्फोराफेन का भंडार",
+      "nutrientTag": "ग्लूकोराफेनिन व सल्फोराफेन",
+      "fact": "ब्रोकली के छोटे अंकुरों में परिपक्व ब्रोकली की तुलना में 20 से 50 गुना अधिक ग्लूकोराफेनिन होता है, जो कोशिकीय शुद्धि प्रणाली को सक्रिय करता है।",
+      "image": "/sprouts/images/broccoli-sprouts.webp",
+      "foodUrl": "/healthy-foods/sprouts/broccoli-sprouts"
+    },
+    {
+      "id": "sprouts-palmyra-panangkilangu",
+      "category": "sprouts",
+      "foodName": "ताड़ अंकुर (पनई किझंगू)",
+      "badge": "उच्च प्रीबायोटिक फाइबर",
+      "nutrientTag": "फाइबर व आयरन",
+      "fact": "भूमिगत उगने वाला ताड़ अंकुर प्रति 100 ग्राम 5 ग्राम से अधिक प्रीबायोटिक फाइबर प्रदान करता है, जो धीरे पचकर तृप्ति और आंत स्वास्थ्य को बढ़ावा देता है।",
+      "image": "/sprouts/images/palmyra-sprout.webp",
+      "foodUrl": "/healthy-foods/sprouts/palmyra-sprout"
+    }
+  ],
+  "sweeteners": [
+    {
+      "id": "sweeteners-palm-jaggery-iron",
+      "category": "sweeteners",
+      "foodName": "ताड़ गुड़ (पातीली गुड़)",
+      "badge": "खनिज-युक्त प्राकृतिक मिठास",
+      "nutrientTag": "प्राकृतिक आयरन व पोटैशियम",
+      "fact": "पारंपरिक ताड़ गुड़ अपरिष्कृत व क्षारीय प्रकृति का होता है, जिसका ग्लाइसेमिक प्रभाव सफेद रिफाइंड चीनी से कम होता है और इसमें प्राकृतिक आयरन व पोटैशियम पाया जाता है।",
+      "image": "/sweeteners/images/palm-jaggery.webp",
+      "foodUrl": "/healthy-foods/sweeteners/palm-jaggery"
+    }
+  ],
+  "groceries": [
+    {
+      "id": "groceries-brown-rice-bran",
+      "category": "groceries",
+      "foodName": "ब्राउन राइस",
+      "badge": "साबुत अनाज फाइबर",
+      "nutrientTag": "विटामिन B व खनिज",
+      "fact": "पॉलिश किए सफेद चावल के विपरीत, ब्राउन राइस में चोकर और अंकुर दोनों सुरक्षित रहते हैं, जिससे यह 300% अधिक मैग्नीशियम और धीमी व स्थिर ऊर्जा देता है।",
+      "image": "/groceries/images/brown-rice.webp",
+      "foodUrl": "/healthy-foods/groceries/brown-rice"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Seeds — Chia, Flax, Pumpkin, Sesame & Superfood Seeds',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/seeds',
   keywords: ['superfood seeds', 'chia seeds', 'flax seeds', 'pumpkin seeds'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/seeds/`,
+    es: `${SITE_URL}/es/healthy-foods/seeds/`,
+    hi: `${SITE_URL}/hi/healthy-foods/seeds/`,
+    'x-default': `${SITE_URL}/healthy-foods/seeds/`,
+  },
 });
 
 export default function RouteLayout({

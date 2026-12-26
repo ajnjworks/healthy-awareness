@@ -33,6 +33,7 @@ import {
 
 import enLegalData from '../../data/legalData.json';
 import esLegalData from '../../data/locales/es/legalData.json';
+import hiLegalData from '../../data/locales/hi/legalData.json';
 
 interface TermsClientProps {
   locale?: SupportedLocale;
@@ -47,8 +48,10 @@ export default function TermsClient({ locale = 'en' }: TermsClientProps) {
   const [subscribed, setSubscribed] = useState(false);
 
   const isEs = locale === 'es';
-  const terms = isEs ? esLegalData.terms : enLegalData.terms;
-  const ui = isEs ? esLegalData.ui : null;
+  const isHi = locale === 'hi';
+  const legal = isHi ? hiLegalData : isEs ? esLegalData : enLegalData;
+  const terms = legal.terms;
+  const ui = isHi ? hiLegalData.ui : isEs ? esLegalData.ui : null;
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -122,7 +125,7 @@ export default function TermsClient({ locale = 'en' }: TermsClientProps) {
       />
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
-        <Breadcrumb homeLabel={isEs ? 'Inicio' : 'Home'} homeHref={isEs ? '/es' : '/'} items={[{ label: terms.title }]} />
+        <Breadcrumb homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={isHi ? '/hi/' : isEs ? '/es/' : '/'} items={[{ label: terms.title }]} />
 
         <HeroBanner
           title={terms.title}

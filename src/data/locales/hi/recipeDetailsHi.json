@@ -1,0 +1,506 @@
+[
+  {
+    "id": "green-detox-smoothie",
+    "title": "ताज़ा ग्रीन एंटीऑक्सीडेंट स्मूदी",
+    "category": "नाश्ता",
+    "prepTime": "5 मिनट",
+    "cookTime": "0 मिनट",
+    "totalTime": "5 मिनट",
+    "servings": "1 सर्विंग",
+    "calories": "110 kcal",
+    "difficulty": "आसान",
+    "tag": "स्वास्थ्यवर्धक",
+    "description": "हरी पत्तेदार सब्ज़ियों, प्राकृतिक फाइबर, विटामिन C और वनस्पति एंटीऑक्सीडेंट्स से भरपूर ताज़गी भरा पेय, जो दिन की हाइड्रेटेड और स्वच्छ ऊर्जावान शुरुआत देता है।",
+    "image": "/recipes/images/green-detox-smoothie.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "ingredients": [
+      "1 कप ताज़ी धुली हुई पालक की पत्तियाँ",
+      "1/2 मध्यम खीरा (टुकड़ों में कटा)",
+      "1/2 हरा सेब (टुकड़ों में कटा)",
+      "1/2 ताज़े नींबू का रस",
+      "1 छोटा टुकड़ा ताज़ा अदरक (1 सेमी)",
+      "200 मिली ताज़ा पानी या प्राकृतिक नारियल पानी",
+      "1 छोटा चम्मच चिया बीज"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "ताज़ी सामग्री धोकर काटें",
+        "instruction": "पालक, खीरा और सेब को अच्छी तरह धो लें। सेब और खीरे को मध्यम टुकड़ों में काट लें।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "पहले पत्ते और तरल पीसें",
+        "instruction": "ब्लेंडर में पालक और पानी या नारियल पानी डालकर 20 सेकंड चलाएँ ताकि एकसमान हरा आधार तैयार हो।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "फल, अदरक और नींबू मिलाएँ",
+        "instruction": "सेब, खीरा, अदरक और नींबू का रस डालें। पूरी तरह चिकना और मुलायम होने तक ब्लेंड करें।"
+      },
+      {
+        "stepNumber": 4,
+        "title": "चिया बीज डालकर तुरंत परोसें",
+        "instruction": "विटामिन C को सुरक्षित रखने के लिए तुरंत गिलास में निकालें और ऊपर से चिया बीज छिड़ककर पिएँ।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "110", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "फाइबर", "value": "4.5", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "विटामिन C", "value": "34", "unit": "मिग्रा", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "पोटैशियम", "value": "420", "unit": "मिग्रा", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "ब्लेंड करने से ठीक पहले ताज़ा नींबू निचोड़ने से पालक के आयरन का अवशोषण बढ़ता है और रंग ताज़ा रहता है।",
+      "पत्ती व सेब के प्रीबायोटिक फाइबर का पूरा लाभ लेने के लिए स्मूदी को छानें नहीं।",
+      "अधिक मलाईदार बनावट चाहें तो 1/4 पका एवोकाडो मिला सकते हैं।"
+    ],
+    "foodId": "spinach",
+    "foodName": "पालक",
+    "foodUrl": "/hi/healthy-foods/greens/spinach/",
+    "foodImage": "/vegetables/images/spinach.webp",
+    "foodCategory": "हरी पत्तेदार सब्ज़ियाँ"
+  },
+  {
+    "id": "oats-berry-bowl",
+    "title": "ओट्स और बेरी का पौष्टिक बाउल",
+    "category": "नाश्ता",
+    "prepTime": "10 मिनट",
+    "cookTime": "5 मिनट",
+    "totalTime": "10 मिनट",
+    "servings": "1 सर्विंग",
+    "calories": "210 kcal",
+    "difficulty": "सुपरफूड",
+    "tag": "उच्च फाइबर",
+    "description": "लंबे समय तक तृप्ति और ऊर्जा के लिए बीटा-ग्लूकन युक्त साबुत ओट्स के साथ एंटीऑक्सीडेंट बेरी, कटे बादाम और बीज।",
+    "image": "/recipes/images/oats-berry-bowl.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "ingredients": [
+      "1/2 कप (45 ग्राम) पारंपरिक रोल्ड ओट्स",
+      "1 कप (240 मिली) पानी या बिना चीनी वाला बादाम दूध",
+      "1/2 कप ताज़ी ब्लूबेरी और स्ट्रॉबेरी",
+      "1 बड़ा चम्मच कटे बादाम या अखरोट",
+      "1 छोटा चम्मच पिसे हुए अलसी बीज",
+      "1 चुटकी असली दालचीनी पाउडर"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "ओट्स को धीमी आँच पर पकाएँ",
+        "instruction": "पानी या वनस्पति दूध में हल्का उबाल लाएँ, ओट्स डालें और धीमी आँच पर चलाते हुए 4–5 मिनट पकाएँ।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "दालचीनी से सुगंधित करें",
+        "instruction": "गाढ़ा और मलाईदार होने पर आँच से उतारें और दालचीनी मिलाएँ।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "बेरी और बीजों से सजाएँ",
+        "instruction": "बाउल में निकालें और ऊपर से ब्लूबेरी, स्ट्रॉबेरी, बादाम व पिसी अलसी डालकर परोसें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "210", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "फाइबर", "value": "6.5", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "प्रोटीन", "value": "7.2", "unit": "ग्राम", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "बीटा-ग्लूकन", "value": "2.0", "unit": "ग्राम", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "मीठे इंस्टेंट पैकेट्स के बजाय पारंपरिक रोल्ड या स्टील-कट ओट्स चुनें।",
+      "अलसी के ओमेगा-3 (ALA) सुरक्षित रखने के लिए इसे पकने के बाद ऊपर से डालें।",
+      "अतिरिक्त प्रोटीन के लिए साथ में 1 बड़ा चम्मच सादा ग्रीक दही जोड़ सकते हैं।"
+    ],
+    "foodId": "oats",
+    "foodName": "ओट्स (जई)",
+    "foodUrl": "/hi/healthy-foods/grains-cereals/oats/",
+    "foodImage": "/groceries/images/oats.webp",
+    "foodCategory": "अनाज और धान्य"
+  },
+  {
+    "id": "quinoa-veggie-bowl",
+    "title": "क्विनोआ और भुनी सब्ज़ियों का बाउल",
+    "category": "दोपहर का भोजन",
+    "prepTime": "10 मिनट",
+    "cookTime": "15 मिनट",
+    "totalTime": "20 मिनट",
+    "servings": "2 सर्विंग",
+    "calories": "290 kcal",
+    "difficulty": "त्वरित",
+    "tag": "उच्च प्रोटीन",
+    "description": "पूर्ण वनस्पति प्रोटीन से भरपूर मुलायम क्विनोआ, हल्की भाप में पकी सब्ज़ियाँ, मलाईदार एवोकाडो और नींबू-जैतून तेल की हल्की ड्रेसिंग।",
+    "image": "/recipes/images/quinoa-veggie-bowl.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "ingredients": [
+      "1 कप अच्छी तरह धुला हुआ क्विनोआ",
+      "2 कप पानी या कम नमक वाला सब्ज़ी शोरबा",
+      "1 कप हल्की भाप में पके ब्रोकली के फूल",
+      "1/2 लाल शिमला मिर्च (पतली कटी हुई)",
+      "1/2 एवोकाडो (स्लाइस में कटा)",
+      "1 बड़ा चम्मच एक्स्ट्रा वर्जिन जैतून का तेल",
+      "1/2 नींबू का रस और चुटकी भर काली मिर्च"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "क्विनोआ धोकर पकाएँ",
+        "instruction": "सैपोनिन हटाने के लिए छलनी में क्विनोआ को 30 सेकंड बहते पानी में धोएँ। ढककर धीमी आँच पर 15 मिनट पकाएँ।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "सब्ज़ियाँ तैयार करें",
+        "instruction": "ब्रोकली को 3–4 मिनट भाप में पकाएँ ताकि रंग हरा और बनावट हल्की कुरकुरी रहे; शिमला मिर्च काट लें।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "बाउल सजाकर परोसें",
+        "instruction": "गुनगुना क्विनोआ, ब्रोकली, लाल शिमला मिर्च और एवोकाडो सजाएँ। ऊपर से जैतून तेल, नींबू और काली मिर्च डालें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "290", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "प्रोटीन", "value": "10.5", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "फाइबर", "value": "6.8", "unit": "ग्राम", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "स्वस्थ वसा", "value": "9.0", "unit": "ग्राम", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "क्विनोआ को अच्छी तरह धो लेने से ऊपरी परत की हल्की कड़वाहट पूरी तरह हट जाती है।",
+      "ऊपर से ताज़ा नींबू निचोड़ने से क्विनोआ और ब्रोकली के वनस्पति आयरन का अवशोषण बेहतर होता है।"
+    ],
+    "foodId": "quinoa",
+    "foodName": "क्विनोआ",
+    "foodUrl": "/hi/healthy-foods/grains-cereals/quinoa/",
+    "foodImage": "/groceries/images/quinoa.webp",
+    "foodCategory": "अनाज और धान्य"
+  },
+  {
+    "id": "moong-dal-soup",
+    "title": "हल्का मूंग दाल सूप",
+    "category": "दोपहर का भोजन",
+    "prepTime": "5 मिनट",
+    "cookTime": "15 मिनट",
+    "totalTime": "20 मिनट",
+    "servings": "2 सर्विंग",
+    "calories": "140 kcal",
+    "difficulty": "आसान",
+    "tag": "पाचन अनुकूल",
+    "description": "हल्दी, जीरा और ताज़े अदरक की सुगंध वाला गरमागरम पीली मूंग दाल का सुपाच्य सूप, जो पेट और पाचन के लिए अत्यंत हल्का व आरामदायक है।",
+    "image": "/recipes/images/moong-dal-soup.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "ingredients": [
+      "1/2 कप धुली हुई पीली मूंग दाल",
+      "3 कप पानी या हल्का सब्ज़ी शोरबा",
+      "1/2 छोटा चम्मच पिसी हल्दी",
+      "1 छोटा चम्मच कद्दूकस किया ताज़ा अदरक",
+      "2 लहसुन की कलियाँ बारीक कटी और चुटकी भर जीरा",
+      "1 छोटा चम्मच शुद्ध देसी घी या जैतून का तेल",
+      "ताज़ा कटा हरा धनिया और स्वादानुसार नींबू का रस"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "हल्के मसालों का तड़का तैयार करें",
+        "instruction": "बर्तन में 1 छोटा चम्मच घी या तेल गर्म कर जीरा, लहसुन और अदरक को 45 सेकंड धीमी आँच पर भूनें।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "हल्दी के साथ दाल पकाएँ",
+        "instruction": "धुली मूंग दाल, हल्दी और पानी डालकर धीमी आँच पर 15 मिनट पकाएँ जब तक दाल नरम होकर घुल न जाए।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "नींबू व धनिये संग गरम परोसें",
+        "instruction": "चाहें तो हल्का मथ लें और ऊपर से हरा धनिया व नींबू की बूंदें डालकर गरमागरम पिएँ।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "140", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "प्रोटीन", "value": "9.2", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "फाइबर", "value": "5.4", "unit": "ग्राम", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "फोलेट", "value": "95", "unit": "माइक्रोग्रा", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "हल्दी में मौजूद करक्यूमिन के अवशोषण को कई गुना बढ़ाने के लिए एक चुटकी ताज़ी कुटी काली मिर्च मिलाएँ।",
+      "यह सूप हल्के रात्रिभोज या कमजोरी से उबरते समय पाचन सुधारने के लिए श्रेष्ठ है।"
+    ],
+    "foodId": "turmeric",
+    "foodName": "हल्दी",
+    "foodUrl": "/hi/healthy-foods/spices/turmeric/",
+    "foodImage": "/spices/images/turmeric.webp",
+    "foodCategory": "मसाले और जड़ी-बूटियाँ"
+  },
+  {
+    "id": "stuffed-bell-peppers",
+    "title": "क्विनोआ भरवां शिमला मिर्च",
+    "category": "रात्रिभोज",
+    "prepTime": "15 मिनट",
+    "cookTime": "20 मिनट",
+    "totalTime": "30 मिनट",
+    "servings": "2 सर्विंग",
+    "calories": "240 kcal",
+    "difficulty": "मध्यम",
+    "tag": "उच्च फाइबर",
+    "description": "पकी हुई क्विनोआ, लाल प्याज़, ताज़ी पालक, काबुली चने और जड़ी-बूटियों से भरकर बेक की गई पौष्टिक लाल शिमला मिर्च।",
+    "image": "/recipes/images/stuffed-bell-peppers.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800",
+    "ingredients": [
+      "2 बड़ी लाल शिमला मिर्च (आधी कटी और बीज निकली)",
+      "1 कप पका हुआ क्विनोआ",
+      "1/2 कप उबले हुए काबुली चने",
+      "1/2 लाल प्याज़ बारीक कटा हुआ",
+      "1 कप ताज़ी कटी पालक",
+      "1 बड़ा चम्मच एक्स्ट्रा वर्जिन जैतून का तेल",
+      "स्वादानुसार काली मिर्च और ऑरिगेनो"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "पौष्टिक भरावन तैयार करें",
+        "instruction": "जैतून तेल में लाल प्याज़ 3 मिनट भूनें, फिर पालक, उबले काबुली चने, क्विनोआ, ऑरिगेनो और काली मिर्च मिलाकर भून लें।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "शिमला मिर्च में भरकर बेक करें",
+        "instruction": "मिर्च के हिस्सों में भरावन भरें और 190°C पर 18–20 मिनट नरम होने तक बेक करें।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "गरमागरम परोसें",
+        "instruction": "ओवन से निकालकर ताज़े धनिये या पार्सले के साथ तुरंत परोसें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "240", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "प्रोटीन", "value": "9.8", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "फाइबर", "value": "7.1", "unit": "ग्राम", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "विटामिन C", "value": "120", "unit": "मिग्रा", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "कम समय तक बेक करने से शिमला मिर्च का विटामिन C सुरक्षित रहता है और प्राकृतिक मिठास उभरती है।",
+      "रात्रिभोज जल्दी तैयार करने के लिए भरावन पहले से बनाकर फ्रिज में रख सकते हैं।"
+    ],
+    "foodId": "bell-pepper-red",
+    "foodName": "लाल शिमला मिर्च",
+    "foodUrl": "/hi/healthy-foods/vegetables/bell-pepper-red/",
+    "foodImage": "/vegetables/images/bell-pepper-red.webp",
+    "foodCategory": "सब्ज़ियाँ"
+  },
+  {
+    "id": "paneer-tikka",
+    "title": "तवा मसाला पनीर टिक्का",
+    "category": "रात्रिभोज",
+    "prepTime": "15 मिनट",
+    "cookTime": "10 मिनट",
+    "totalTime": "25 मिनट",
+    "servings": "2 सर्विंग",
+    "calories": "260 kcal",
+    "difficulty": "त्वरित",
+    "tag": "उच्च प्रोटीन",
+    "description": "सादे गाढ़े ग्रीक दही, हल्दी और सुगंधित मसालों में मैरिनेट कर शिमला मिर्च संग तवे पर कम तेल में भुने प्रोटीन युक्त पनीर के टुकड़े।",
+    "image": "/recipes/images/paneer-tikka.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800",
+    "ingredients": [
+      "180 ग्राम ताज़ा सख्त पनीर (चौकोर टुकड़ों में कटा)",
+      "3 बड़े चम्मच सादा बिना मीठा ग्रीक दही",
+      "1/2 छोटा चम्मच हल्दी और 1/2 छोटा चम्मच भुना जीरा",
+      "1 छोटा चम्मच कद्दूकस किया अदरक-लहसुन",
+      "1/2 लाल शिमला मिर्च व 1/2 लाल प्याज़ चौकोर कटा",
+      "1 छोटा चम्मच जैतून का तेल व नींबू का रस"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "दही और मसालों में मैरिनेट करें",
+        "instruction": "ग्रीक दही, हल्दी, जीरा, अदरक-लहसुन और नींबू रस मिलाकर पनीर और सब्ज़ियों पर हल्के हाथ से लगाएँ।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "तवे पर सुनहरा सेकें",
+        "instruction": "नॉन-स्टिक तवे पर कुछ बूंद तेल डालकर दोनों ओर से 3–4 मिनट सुनहरा होने तक सेकें।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "पुदीना व नींबू संग परोसें",
+        "instruction": "ताज़ी पुदीना चटनी और नींबू के रस के साथ गरमागरम परोसें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "260", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "प्रोटीन", "value": "16.5", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "कैल्शियम", "value": "240", "unit": "मिग्रा", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "कार्बोहाइड्रेट", "value": "6.0", "unit": "ग्राम", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "दही में हल्का मैरिनेट करने से तवे पर सेकते समय पनीर नरम व रसदार बना रहता है।",
+      "अतिरिक्त फाइबर के लिए इसे ताज़े हरे सलाद के साथ परोसें।"
+    ],
+    "foodId": "plain-greek-yogurt",
+    "foodName": "सादा ग्रीक योगर्ट (गाढ़ा दही)",
+    "foodUrl": "/hi/healthy-foods/dairy/plain-greek-yogurt/",
+    "foodImage": "/dairy/images/plain-greek-yogurt.webp",
+    "foodCategory": "डेयरी उत्पाद"
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "कुरकुरे भुने काबुली चने",
+    "category": "अल्पाहार",
+    "prepTime": "5 मिनट",
+    "cookTime": "20 मिनट",
+    "totalTime": "25 मिनट",
+    "servings": "2 सर्विंग",
+    "calories": "180 kcal",
+    "difficulty": "आसान",
+    "tag": "उच्च प्रोटीन",
+    "description": "उबले काबुली चने, जैतून तेल और भुने मसालों से ओवन में तैयार कुरकुरा और सेहतमंद नाश्ता—पैकेट बंद तले स्नैक्स का बेहतरीन विकल्प।",
+    "image": "/recipes/images/roasted-chickpeas.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800",
+    "ingredients": [
+      "1 कप उबले और अच्छी तरह छने हुए काबुली चने",
+      "1 बड़ा चम्मच एक्स्ट्रा वर्जिन जैतून का तेल",
+      "1/2 छोटा चम्मच हल्दी और 1/2 छोटा चम्मच जीरा पाउडर",
+      "1/4 छोटा चम्मच पिसी काली मिर्च",
+      "1 चुटकी सेंधा या समुद्री नमक"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "चनों को पूरी तरह सुखाएँ",
+        "instruction": "उबले चनों को साफ सूती कपड़े पर फैलाकर नमी सुखा लें ताकि वे अच्छी तरह कुरकुरे भुन सकें।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "तेल और मसालों से लपेटें",
+        "instruction": "बाउल में चने डालकर जैतून तेल, हल्दी, जीरा, काली मिर्च और नमक अच्छी तरह मिलाएँ।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "सुनहरा व कुरकुरा बेक करें",
+        "instruction": "195°C पर 18–22 मिनट बेक करें, बीच में एक बार ट्रे हिला दें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "180", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "प्रोटीन", "value": "8.4", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "फाइबर", "value": "6.5", "unit": "ग्राम", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "स्वस्थ वसा", "value": "6.2", "unit": "ग्राम", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "भुनने से पहले चनों की ऊपरी नमी सुखा लेना ही उन्हें पूरी तरह कुरकुरा बनाने का मुख्य राज़ है।",
+      "ओवन से निकालने के बाद 5 मिनट ठंडा होने दें, इससे वे और भी करारे हो जाते हैं।"
+    ],
+    "foodId": "chickpeas",
+    "foodName": "काबुली व देसी चना",
+    "foodUrl": "/hi/healthy-foods/pulses/chickpeas/",
+    "foodImage": "/pulses/images/chickpeas.webp",
+    "foodCategory": "दालें और फलियां"
+  },
+  {
+    "id": "fruit-chaat",
+    "title": "नींबू मसाला ताज़ा फ्रूट चाट",
+    "category": "अल्पाहार",
+    "prepTime": "10 मिनट",
+    "cookTime": "0 मिनट",
+    "totalTime": "10 मिनट",
+    "servings": "2 सर्विंग",
+    "calories": "130 kcal",
+    "difficulty": "सुपरफूड",
+    "tag": "विटामिन युक्त",
+    "description": "ताज़े नींबू के रस, बारीक पुदीने और काली मिर्च के साथ सेब, केला, अनार व संतरे का ताज़गी और विटामिन C से भरपूर मौसमी मिश्रण।",
+    "image": "/recipes/images/fruit-chaat.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800",
+    "ingredients": [
+      "1 कुरकुरा सेब (टुकड़ों में कटा)",
+      "1 पका केला (गोल टुकड़ों में कटा)",
+      "1/2 कप ताज़े अनार के दाने",
+      "1 संतरा (साफ की हुई फाँकें)",
+      "1/2 ताज़े नींबू का रस",
+      "बारीक कटी पुदीना पत्तियाँ व चुटकी काली मिर्च"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "ताज़े फल धोकर काटें",
+        "instruction": "सभी फल अच्छी तरह धोकर सेब व केले को बराबर टुकड़ों में काटें और अनार के दाने निकालें।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "काला पड़ने से बचाने हेतु नींबू मिलाएँ",
+        "instruction": "कटे हुए सेब और केले पर तुरंत ताज़ा नींबू रस छिड़कें।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "पुदीना मिलाएँ और ताज़ा परोसें",
+        "instruction": "हल्के हाथों से संतरा, अनार, पुदीना और काली मिर्च मिलाकर तुरंत परोसें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "130", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "फाइबर", "value": "4.8", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "विटामिन C", "value": "45", "unit": "मिग्रा", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "पोटैशियम", "value": "340", "unit": "मिग्रा", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "नींबू का रस सेब का रंग ताज़ा रखता है और विटामिन C बढ़ाता है।",
+      "अधिक तृप्ति के लिए ऊपर से कद्दू या सूरजमुखी के बीज डाल सकते हैं।"
+    ],
+    "foodId": "apple",
+    "foodName": "सेब",
+    "foodUrl": "/hi/healthy-foods/fruits/apple/",
+    "foodImage": "/fruits/images/apple.webp",
+    "foodCategory": "फल"
+  },
+  {
+    "id": "chia-pudding",
+    "title": "चिया सीड्स और बेरी पुडिंग",
+    "category": "मिठाई",
+    "prepTime": "15 मिनट",
+    "cookTime": "0 मिनट",
+    "totalTime": "15 मिनट",
+    "servings": "1 सर्विंग",
+    "calories": "190 kcal",
+    "difficulty": "आसान",
+    "tag": "ओमेगा-3 युक्त",
+    "description": "बिना रिफाइंड चीनी वाला मलाईदार चिया बीज पुडिंग, जिसमें दालचीनी, ताज़ी बेरी और शुद्ध शहद की हल्की मिठास है।",
+    "image": "/recipes/images/chia-pudding.webp",
+    "badgeColor": "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/80 dark:text-sky-300 dark:border-sky-800",
+    "ingredients": [
+      "2 बड़े चम्मच (24 ग्राम) चिया बीज",
+      "180 मिली बिना चीनी वाला बादाम दूध या पतला दही",
+      "1 छोटा चम्मच शुद्ध शहद (वैकल्पिक)",
+      "1/4 छोटा चम्मच असली दालचीनी",
+      "1/3 कप ताज़ी ब्लूबेरी और स्ट्रॉबेरी"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "चिया बीज और तरल मिलाएँ",
+        "instruction": "कांच के जार में चिया बीज, बादाम दूध, दालचीनी और शहद डालकर अच्छी तरह फेंटें।"
+      },
+      {
+        "stepNumber": 2,
+        "title": "गाढ़ा होने तक भिगोकर रखें",
+        "instruction": "5 मिनट रुकें, गुठलियाँ हटाने के लिए दोबारा हिलाएँ और कम से कम 2 घंटे या रातभर फ्रिज में रखें।"
+      },
+      {
+        "stepNumber": 3,
+        "title": "ताज़ी बेरी संग ठंडा परोसें",
+        "instruction": "ऊपर से ताज़ी ब्लूबेरी और स्ट्रॉबेरी सजाकर ठंडा परोसें।"
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "कैलोरी", "value": "190", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "फाइबर", "value": "9.2", "unit": "ग्राम", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "ओमेगा-3 (ALA)", "value": "4.2", "unit": "ग्राम", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "कैल्शियम", "value": "165", "unit": "मिग्रा", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "5 मिनट बाद दोबारा चला देने से चिया बीज तली में चिपकते नहीं हैं।",
+      "बीजों को पूरी तरह भिगोकर खाना पाचन के लिए अत्यंत सुगम होता है।"
+    ],
+    "foodId": "chia-seeds",
+    "foodName": "चिया बीज",
+    "foodUrl": "/hi/healthy-foods/seeds/chia-seeds/",
+    "foodImage": "/seeds/images/chia-seeds.webp",
+    "foodCategory": "पोषक बीज"
+  }
+]

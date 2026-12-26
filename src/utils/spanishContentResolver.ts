@@ -343,6 +343,7 @@ export function getSpanishRecipeMetadata(rawId: string): Metadata {
     languages: {
       en: `${SITE_URL}/recipes/${recipe.id}/`,
       es: `${SITE_URL}/es/recipes/${recipe.id}/`,
+      hi: `${SITE_URL}/hi/recipes/${recipe.id}/`,
       'x-default': `${SITE_URL}/recipes/${recipe.id}/`,
     },
   });
@@ -378,6 +379,7 @@ export function getSpanishArticleMetadata(rawId: string): Metadata {
     languages: {
       en: `${SITE_URL}/articles/${article.id}/`,
       es: `${SITE_URL}/es/articles/${article.id}/`,
+      hi: `${SITE_URL}/hi/articles/${article.id}/`,
       'x-default': `${SITE_URL}/articles/${article.id}/`,
     },
   });

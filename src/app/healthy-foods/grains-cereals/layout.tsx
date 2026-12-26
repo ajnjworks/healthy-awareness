@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Grains & Cereals — Whole Grains, Heritage Rice & Flours',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/grains-cereals',
   keywords: ['whole grains', 'heritage rice', 'oats', 'quinoa'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/grains-cereals/`,
+    es: `${SITE_URL}/es/healthy-foods/grains-cereals/`,
+    hi: `${SITE_URL}/hi/healthy-foods/grains-cereals/`,
+    'x-default': `${SITE_URL}/healthy-foods/grains-cereals/`,
+  },
 });
 
 export default function RouteLayout({

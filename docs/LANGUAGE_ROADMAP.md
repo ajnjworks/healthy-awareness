@@ -10,7 +10,7 @@
 | :-: | :--- | :---: | :---: | :--- | :---: | :--- |
 | 0 | **English** *(Base)* | `en` | `/` | Latin (`Geist`) | **Live** | Base encyclopedia (450+ foods, articles, recipes, tips, compare) |
 | 1 | **Spanish (Español)** | `es` | `/es/` | Latin (`Geist`) | **Live · 100% Complete Parity** | High global US/ES/LatAm traffic & RPM; 1,043/1,043 foods, 826/826 recipes, 25/25 articles, legal, search & sitemap |
-| 2 | **Hindi (हिन्दी)** | `hi` | `/hi/` | Devanagari (`Noto Sans Devanagari`) | **Live · Batch 2 (200/1,043 Foods)** | Largest India audience + high WhatsApp Status viral sharing |
+| 2 | **Hindi (हिन्दी)** | `hi` | `/hi/` | Devanagari (`Noto Sans Devanagari`) | **Live · 100% Complete Parity** | Largest India audience + high WhatsApp Status viral sharing; 1,045/1,045 foods, 828/828 recipes, 25/25 articles, legal, search & sitemap |
 | 3 | **Tamil (தமிழ்)** | `ta` | `/ta/` | Tamil (`Noto Sans Tamil`) | **Next Up** | Deep alignment with regional heritage foods (*Keeraigal*, millets, palm jaggery) & low SEO competition |
 | 4 | **Portuguese (Português)** | `pt` | `/pt/` | Latin (`Geist`) | `[ ]` Planned | Strong Brazil wellness market; reuses Latin script |
 | 5 | **Telugu (తెలుగు)** | `te` | `/te/` | Telugu (`Noto Sans Telugu`) | `[ ]` Planned | High regional & diaspora wellness search volume |
@@ -73,11 +73,20 @@ For each new language `<code >`, complete these steps in order before indexing i
   - [x] Spanish Full Site Parity — 826/826 Recipes, 25/25 Guide Articles, `/es/search/` & `/es/sitemap/` (All 826 recipes in `src/data/locales/es/allRecipesIndexEs.json` + dynamic detail builder, remaining 10 category guides in `articleGuidesEs.json`, localized `/es/search/` & `/es/sitemap/`, symmetric `hreflang` across recipes/articles/utilities)
   - [x] Spanish Interactive UI Parity — Modals (`NutritionFactsModal`, `FoodSelectModal`, `ShareFoodModal`, `ShareComparisonModal`), Live Spanish Autocomplete (`SearchAutocomplete` + `searchSuggestions`), `DidYouKnowCard`, and `/es/thank-you/` contact redirect flow
 
-- **Hindi (`hi`)** — Priority #2 *(200 / 1,043 Food Guides Live across 18/18 Categories)*
+- **Hindi (`hi`)** — Priority #2 *(100% Full Site Parity Complete)*
   - [x] Register `hi` locale in `src/i18n/config.ts` & load `Noto Sans Devanagari`
   - [x] Create natural Hindi UI dictionary (`src/data/i18n/hi.json`)
   - [x] Launch `/hi/` Home, Healthy Tips, About/FAQ/Contact, and Core Directory Hubs
   - [x] Hindi Category Listings (`/hi/healthy-foods/[category]/` covering all 18/18 categories)
   - [x] Hindi Food Guides — Batch 1 (First 100 flagship foods across all 18/18 categories -> `100/1,043` complete in `src/data/locales/hi/foodGuidesHi.json`)
   - [x] Hindi Catalog Parity — Batch 2 (80 Fruits + 20 Vegetables -> `200/1,043` complete in `src/data/locales/hi/foodGuidesHi.json`)
-  - [ ] Hindi Catalog Parity — Batch 3 (100 more Vegetables -> `300/1,043`)
+  - [x] Hindi Catalog Parity — Batch 3 (2 remaining Fruits + all 87 remaining Vegetables + 11 Greens -> `300/1,045` complete; **Fruits 137/137 & Vegetables 117/117 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 4 (Remaining 30 Greens + 52 Nuts & Seeds + 18 Spices -> `400/1,045` complete; **Greens 42/42 & Nuts & Seeds 51/51 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 5 (Remaining 18 Spices + 17 Seeds + 21 Millets + 22 Sprouts + 22 Pulses -> `500/1,045` complete; **Spices 41/41, Seeds 27/27, Millets 24/24 & Sprouts 25/25 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 6 (Remaining 13 Pulses + 35 Grains & Cereals + 33 Cooking Oils + 19 Sweeteners -> `600/1,045` complete; **Pulses 36/36, Grains & Cereals 38/38 & Cooking Oils 34/34 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 7 (Remaining 9 Sweeteners + 29 Eggs + 39 Dairy + 23 Groceries -> `700/1,045` complete; **Sweeteners 29/29, Eggs 30/30 & Dairy 40/40 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 8 (Remaining 37 Groceries + 63 Meats -> `800/1,045` complete; **Groceries 62/62 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 9 (Remaining 22 Meats + first 78 Beverages -> `900/1,045` complete; **Meats 87/87 = 100% complete**)
+  - [x] Hindi Catalog Parity — Batch 10 (Remaining 33 Beverages + first 67 Fishes -> `1,000/1,045` complete; **Beverages 112/112 = 100% complete**)
+  - [x] Hindi Catalog Parity — Final Batch 11 (Remaining 45 Fishes -> `1,045/1,045` complete; **Fishes 113/113 & 18/18 Food Categories = 100% complete**)
+  - [x] Hindi Extended Site Parity — All 828/828 Recipes (`/hi/recipes/[id]/` via `allRecipesIndexHi.json` + `recipeDetailsHi.json`), all 25/25 Guide Articles (`/hi/articles/[id]/` via `articleGuidesHi.json`), Legal Pages (`/hi/privacy-policy/`, `/hi/terms-and-conditions/`, `/hi/disclaimer/`, `/hi/thank-you/`), `/hi/search/`, `/hi/sitemap/`, `DidYouKnow` Hindi facts, & Interactive Modals (`NutritionFactsModal`, `FoodSelectModal`, `ShareFoodModal`, `ShareComparisonModal`, `SearchAutocomplete`) with symmetric `hreflang` and XML sitemap entries

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Cold-Pressed Cooking Oils & Fats — Smoke Point & Lipid Profile',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/cooking-oils',
   keywords: ['cold pressed oils', 'cooking oils', 'smoke point', 'healthy fats'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/cooking-oils/`,
+    es: `${SITE_URL}/es/healthy-foods/cooking-oils/`,
+    hi: `${SITE_URL}/hi/healthy-foods/cooking-oils/`,
+    'x-default': `${SITE_URL}/healthy-foods/cooking-oils/`,
+  },
 });
 
 export default function RouteLayout({

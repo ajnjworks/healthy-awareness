@@ -27,6 +27,8 @@ let cachedData: SearchSuggestionsData | null = null;
 let loadPromise: Promise<SearchSuggestionsData> | null = null;
 let cachedEsData: SearchSuggestionsData | null = null;
 let loadEsPromise: Promise<SearchSuggestionsData> | null = null;
+let cachedHiData: SearchSuggestionsData | null = null;
+let loadHiPromise: Promise<SearchSuggestionsData> | null = null;
 
 export const ES_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
   beverages: 'Bebidas',
@@ -47,6 +49,27 @@ export const ES_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
   sprouts: 'Brotes y Microvegetales',
   sweeteners: 'Endulzantes Naturales',
   vegetables: 'Verduras',
+};
+
+export const HI_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
+  beverages: 'स्वास्थ्यवर्धक पेय',
+  'cooking-oils': 'खाना पकाने के तेल',
+  dairy: 'दूध व डेयरी उत्पाद',
+  eggs: 'अंडे',
+  fishes: 'मछली व समुद्री आहार',
+  fruits: 'फल',
+  'grains-cereals': 'अनाज और धान्य',
+  greens: 'हरी पत्तेदार सब्ज़ियाँ',
+  groceries: 'किराना व दैनिक सामग्री',
+  meats: 'मांस व मुर्गी',
+  millets: 'मोटे अनाज (मिलेट्स)',
+  'nuts-seeds': 'मेवे और सूखे फल',
+  pulses: 'दालें और फलियां',
+  seeds: 'पोषक बीज',
+  spices: 'मसाले और जड़ी-बूटियाँ',
+  sprouts: 'अंकुरित अनाज व माइक्रोग्रीन्स',
+  sweeteners: 'प्राकृतिक मिठास',
+  vegetables: 'सब्ज़ियाँ',
 };
 
 /** Lazy-load the compact search suggestions index once on client interaction. */
@@ -92,6 +115,39 @@ export function loadSpanishSearchSuggestions(): Promise<SearchSuggestionsData> {
     });
   }
   return loadEsPromise;
+}
+
+/** Lazy-load localized Hindi food & category suggestions built on top of the base index. */
+export function loadHindiSearchSuggestions(): Promise<SearchSuggestionsData> {
+  if (cachedHiData) return Promise.resolve(cachedHiData);
+  if (!loadHiPromise) {
+    loadHiPromise = Promise.all([
+      loadSearchSuggestions(),
+      import('../data/locales/hi/foodGuidesHi.json'),
+    ]).then(([baseData, hiMod]) => {
+      const hiMap = (hiMod.default || hiMod) as Record<
+        string,
+        { categorySlug?: string; name?: string }
+      >;
+      cachedHiData = {
+        categories: baseData.categories.map((cat) => ({
+          ...cat,
+          label: HI_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
+        })),
+        foods: baseData.foods.map((food) => {
+          const hiFood = hiMap[food.id];
+          const hiCat = HI_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
+          return {
+            ...food,
+            n: hiFood?.name || food.n,
+            c: hiCat,
+          };
+        }),
+      };
+      return cachedHiData;
+    });
+  }
+  return loadHiPromise;
 }
 
 function foldDiacritics(raw: string): string {

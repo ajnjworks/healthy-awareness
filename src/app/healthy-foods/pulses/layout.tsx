@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Pulses, Dals & Legumes — Plant Protein & Fiber Guide',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/pulses',
   keywords: ['pulses', 'dals', 'legumes', 'plant protein'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/pulses/`,
+    es: `${SITE_URL}/es/healthy-foods/pulses/`,
+    hi: `${SITE_URL}/hi/healthy-foods/pulses/`,
+    'x-default': `${SITE_URL}/healthy-foods/pulses/`,
+  },
 });
 
 export default function RouteLayout({

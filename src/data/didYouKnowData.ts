@@ -1,3 +1,5 @@
+import didYouKnowHiRaw from './locales/hi/didYouKnowHi.json';
+
 export interface DidYouKnowFact {
   id: string;
   category: string;
@@ -794,11 +796,18 @@ export function normalizeCategoryKey(rawCategory?: string): string {
   return 'all';
 }
 
+export const CATEGORY_DID_YOU_KNOW_HI = didYouKnowHiRaw as Record<string, DidYouKnowFact[]>;
+
 /**
  * Returns all facts across all categories.
  */
 export function getAllFacts(locale?: string): DidYouKnowFact[] {
-  const dataset = locale === 'es' ? CATEGORY_DID_YOU_KNOW_ES : CATEGORY_DID_YOU_KNOW_DATA;
+  const dataset =
+    locale === 'hi'
+      ? CATEGORY_DID_YOU_KNOW_HI
+      : locale === 'es'
+      ? CATEGORY_DID_YOU_KNOW_ES
+      : CATEGORY_DID_YOU_KNOW_DATA;
   return Object.values(dataset).flat();
 }
 
@@ -806,7 +815,12 @@ export function getAllFacts(locale?: string): DidYouKnowFact[] {
  * Retrieves all facts for a category (or all facts if 'all' or unknown).
  */
 export function getFactsForCategory(category?: string, locale?: string): DidYouKnowFact[] {
-  const dataset = locale === 'es' ? CATEGORY_DID_YOU_KNOW_ES : CATEGORY_DID_YOU_KNOW_DATA;
+  const dataset =
+    locale === 'hi'
+      ? CATEGORY_DID_YOU_KNOW_HI
+      : locale === 'es'
+      ? CATEGORY_DID_YOU_KNOW_ES
+      : CATEGORY_DID_YOU_KNOW_DATA;
   const key = normalizeCategoryKey(category);
   if (key === 'all') {
     return getAllFacts(locale);

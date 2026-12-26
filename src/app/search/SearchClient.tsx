@@ -11,9 +11,12 @@ import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
 import { DidYouKnowCard } from '../../components/foods/DidYouKnowCard';
+import { FoodCard } from '../../components/foods/FoodCard';
+import { InfiniteScrollSentinel } from '../../components/foods/InfiniteScrollSentinel';
+import { useInfiniteScroll } from '../../utils/useInfiniteScroll';
 import { getFoodUrl, getCategorySlug } from '../../utils/foodUrl';
 import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
-import { HealthRatingBadge } from '../../components/ui/StarRating';
+import type { FruitProduct } from '../../data/fruitsData';
 import {
   Search,
   X,
@@ -21,26 +24,23 @@ import {
   List as ListIcon,
   Filter,
   Heart,
-  Brain,
-  ShieldCheck,
   Flame,
   Clock,
   ArrowRight,
-  ChevronLeft,
-  ChevronRight,
   ChevronDown,
   CheckCircle2,
-  Users,
-  AlertTriangle,
 } from 'lucide-react';
 
 import searchData from '../../data/searchResultsData.json';
 import foodGuidesEsRaw from '../../data/locales/es/foodGuidesEs.json';
+import foodGuidesHiRaw from '../../data/locales/hi/foodGuidesHi.json';
 import { SearchAutocomplete } from '../../components/search/SearchAutocomplete';
 
-const ITEMS_PER_PAGE = 12;
-
 const ES_FOOD_GUIDES = foodGuidesEsRaw as Record<
+  string,
+  { categorySlug: string; name: string; bestFor: string; type: string }
+>;
+const HI_FOOD_GUIDES = foodGuidesHiRaw as Record<
   string,
   { categorySlug: string; name: string; bestFor: string; type: string }
 >;
@@ -94,6 +94,119 @@ const ES_DIET_TYPE_LABELS: Record<string, string> = {
 
 const ES_POPULAR_SEARCHES = ['Frutas', 'Verduras', 'Almendras', 'Espinaca', 'Salmón', 'Avena'];
 
+const HI_CATEGORY_LABELS: Record<string, string> = {
+  all: 'सभी श्रेणियाँ',
+  fruits: 'फल',
+  vegetables: 'सब्ज़ियाँ',
+  greens: 'हरी पत्तेदार सब्ज़ियाँ',
+  groceries: 'किराना व दैनिक सामग्री',
+  'nuts-seeds': 'मेवे और सूखे फल',
+  fishes: 'मछली व समुद्री आहार',
+  meats: 'मांस व मुर्गी',
+  eggs: 'अंडे',
+  sweeteners: 'प्राकृतिक मिठास',
+  beverages: 'स्वास्थ्यवर्धक पेय',
+  'cooking-oils': 'खाना पकाने के तेल',
+  'grains-cereals': 'अनाज और धान्य',
+  dairy: 'दूध व डेयरी उत्पाद',
+  seeds: 'पोषक बीज',
+  pulses: 'दालें और फलियां',
+  millets: 'मोटे अनाज (मिलेट्स)',
+  spices: 'मसाले और जड़ी-बूटियाँ',
+  sprouts: 'अंकुरित अनाज व माइक्रोग्रीन्स',
+};
+
+const HI_BENEFIT_LABELS: Record<string, string> = {
+  heart: 'हृदय स्वास्थ्य',
+  immunity: 'रोग प्रतिरोधक क्षमता',
+  digestion: 'पाचन स्वास्थ्य',
+  energy: 'निरंतर ऊर्जा',
+  weight: 'वज़न प्रबंधन',
+  brain: 'मस्तिष्क स्वास्थ्य',
+  skin: 'दमकती त्वचा',
+  muscle: 'मांसपेशी विकास',
+  bone: 'हड्डियाँ और जोड़',
+};
+
+const HI_FOOD_TYPE_LABELS: Record<string, string> = {
+  fresh: 'ताज़ा',
+  raw: 'कच्चा / प्राकृतिक',
+  organic: 'जैविक / साबुत',
+  processed: 'किराना / पैकेट बंद',
+};
+
+const HI_DIET_TYPE_LABELS: Record<string, string> = {
+  veg: 'शाकाहारी',
+  vegan: 'वीगन (पूर्ण वनस्पति)',
+  gf: 'ग्लूटेन-मुक्त',
+};
+
+const HI_POPULAR_SEARCHES = ['फल', 'सब्ज़ियाँ', 'बादाम', 'पालक', 'सैल्मन मछली', 'ओट्स'];
+
+const HI_CHIP_LABELS: Record<string, string> = {
+  calories: 'कैलोरी',
+  fiber: 'फाइबर',
+  protein: 'प्रोटीन',
+  carbs: 'कार्ब्स',
+  fat: 'वसा',
+  sugars: 'प्राकृतिक शर्करा',
+  'vit c': 'विटामिन C',
+  'vit a': 'विटामिन A',
+  'vit e': 'विटामिन E',
+  potassium: 'पोटैशियम',
+  calcium: 'कैल्शियम',
+  iron: 'आयरन',
+  magnesium: 'मैग्नीशियम',
+  '84 trace minerals': '84 सूक्ष्म खनिज',
+  unrefined: 'अपरिष्कृत',
+  'digestive sulfur': 'पाचक सल्फर',
+  'trace minerals': 'सूक्ष्म खनिज',
+};
+
+const ES_CHIP_LABELS: Record<string, string> = {
+  calories: 'Calorías',
+  fiber: 'Fibra',
+  protein: 'Proteína',
+  carbs: 'Carbos',
+  fat: 'Grasa',
+  sugars: 'Azúcares',
+  'vit c': 'Vit. C',
+  'vit a': 'Vit. A',
+  'vit e': 'Vit. E',
+  potassium: 'Potasio',
+  calcium: 'Calcio',
+  iron: 'Hierro',
+  magnesium: 'Magnesio',
+  '84 trace minerals': '84 Minerales',
+  unrefined: 'Sin Refinar',
+  'digestive sulfur': 'Azufre Digestivo',
+  'trace minerals': 'Oligoelementos',
+};
+
+function parseSearchNutrientChip(raw: string, locale: SupportedLocale = 'en'): { label: string; value?: string; icon: string } {
+  const colonIdx = raw.indexOf(':');
+  const rawLabel = (colonIdx > 0 ? raw.slice(0, colonIdx) : raw).trim();
+  const value = colonIdx > 0 ? raw.slice(colonIdx + 1).trim() : undefined;
+  const lower = rawLabel.toLowerCase();
+
+  let icon = 'Droplets';
+  if (lower.includes('cal') || lower.includes('energ')) icon = 'Zap';
+  else if (lower.includes('fib')) icon = 'Leaf';
+  else if (lower.includes('vit') || lower.includes('c ')) icon = 'Sun';
+  else if (lower.includes('protein')) icon = 'HeartPulse';
+  else if (lower.includes('calc')) icon = 'Milk';
+  else if (lower.includes('carb')) icon = 'Wheat';
+  else if (lower.includes('mineral') || lower.includes('unrefined') || lower.includes('sulfur')) icon = 'Sparkles';
+
+  const label =
+    locale === 'hi'
+      ? HI_CHIP_LABELS[lower] || rawLabel
+      : locale === 'es'
+      ? ES_CHIP_LABELS[lower] || rawLabel
+      : rawLabel;
+  return value ? { label, value, icon } : { label, icon };
+}
+
 const CATEGORY_META: Record<string, { heroImg: string; fact: string; factImg: string }> = {
   fruits: {
     heroImg: '/images/categories/fruits.webp',
@@ -144,6 +257,7 @@ const CATEGORY_META: Record<string, { heroImg: string; fact: string; factImg: st
 
 function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   const isEs = locale === 'es';
+  const isHi = locale === 'hi';
   const router = useRouter();
   const searchParams = useSearchParams();
   const initialQuery = searchParams.get('q') || '';
@@ -157,7 +271,6 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   const [selectedDietTypes, setSelectedDietTypes] = useState<string[]>([]);
   const [sortBy, setSortBy] = useState('relevance');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [currentPage, setCurrentPage] = useState(1);
   const [showRequestModal, setShowRequestModal] = useState(false);
   const [requestedFoodName, setRequestedFoodName] = useState('');
   const [requestSuccess, setRequestSuccess] = useState(false);
@@ -169,7 +282,15 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
     dietTypes: false,
   });
 
-  const SEARCH_SORT_OPTIONS: SortOption[] = isEs
+  const SEARCH_SORT_OPTIONS: SortOption[] = isHi
+    ? [
+        { value: 'relevance', label: 'प्रासंगिकता' },
+        { value: 'score', label: 'स्वास्थ्य रेटिंग: अधिक से कम' },
+        { value: 'score-asc', label: 'स्वास्थ्य रेटिंग: कम से अधिक' },
+        { value: 'name', label: 'नाम: A से Z' },
+        { value: 'name-desc', label: 'नाम: Z से A' },
+      ]
+    : isEs
     ? [
         { value: 'relevance', label: 'Relevancia' },
         { value: 'score', label: 'Puntuación: Mayor a Menor' },
@@ -186,8 +307,22 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       ];
 
   const localizedResults = useMemo(() => {
-    if (!isEs) {
+    if (!isEs && !isHi) {
       return searchData.results.map((item) => ({ ...item, enName: item.name }));
+    }
+    if (isHi) {
+      return searchData.results.map((item) => {
+        const guide = HI_FOOD_GUIDES[item.id];
+        const catLabel = HI_CATEGORY_LABELS[item.categoryId] || guide?.type || item.category;
+        return {
+          ...item,
+          enName: item.name,
+          name: guide?.name || item.name,
+          subtitle: guide?.bestFor || item.subtitle,
+          category: catLabel,
+          actionText: 'विवरण देखें',
+        };
+      });
     }
     return searchData.results.map((item) => {
       const guide = ES_FOOD_GUIDES[item.id];
@@ -201,7 +336,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
         actionText: 'Ver Detalles',
       };
     });
-  }, [isEs]);
+  }, [isEs, isHi]);
 
   const toggleFilterSection = (section: keyof typeof filterSectionsOpen) => {
     setFilterSectionsOpen((prev) => ({ ...prev, [section]: !prev[section] }));
@@ -219,10 +354,6 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       setQuery(qParam);
     }
   }, [searchParams]);
-
-  useEffect(() => {
-    setCurrentPage(1);
-  }, [query, selectedCategory, selectedBenefits, selectedFoodTypes, selectedDietTypes, sortBy]);
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -301,6 +432,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       const catId = item.categoryId.toLowerCase();
       const bot = (item.botanicalName || '').toLowerCase();
       const nut = (item.nutrients || []).join(' ').toLowerCase();
+      const tags = ((item as { tags?: string[] }).tags || []).join(' ').toLowerCase();
 
       return (
         name.includes(rawQ) ||
@@ -315,7 +447,8 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
         name.includes(plural) ||
         enName.includes(singular) ||
         bot.includes(rawQ) ||
-        nut.includes(rawQ)
+        nut.includes(rawQ) ||
+        tags.includes(rawQ)
       );
     });
   }, [query, localizedResults]);
@@ -347,11 +480,11 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
           : queryMatchedResults.filter((i) => i.categoryId === cat.id).length;
       return {
         ...cat,
-        label: isEs ? ES_CATEGORY_LABELS[cat.id] || cat.label : cat.label,
+        label: isHi ? HI_CATEGORY_LABELS[cat.id] || cat.label : isEs ? ES_CATEGORY_LABELS[cat.id] || cat.label : cat.label,
         count,
       };
     });
-  }, [queryMatchedResults, uniqueQueryMatchedResults, isEs]);
+  }, [queryMatchedResults, uniqueQueryMatchedResults, isEs, isHi]);
 
   const dynamicBenefits = useMemo(() => {
     const source =
@@ -361,10 +494,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
     return searchData.benefits.map((b) => ({
       ...b,
-      label: isEs ? ES_BENEFIT_LABELS[b.id] || b.label : b.label,
+      label: isHi ? HI_BENEFIT_LABELS[b.id] || b.label : isEs ? ES_BENEFIT_LABELS[b.id] || b.label : b.label,
       count: source.filter((i) => i.benefits.includes(b.id)).length,
     }));
-  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi]);
 
   const dynamicFoodTypes = useMemo(() => {
     const source =
@@ -374,10 +507,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
     return searchData.foodTypes.map((ft) => ({
       ...ft,
-      label: isEs ? ES_FOOD_TYPE_LABELS[ft.id] || ft.label : ft.label,
+      label: isHi ? HI_FOOD_TYPE_LABELS[ft.id] || ft.label : isEs ? ES_FOOD_TYPE_LABELS[ft.id] || ft.label : ft.label,
       count: source.filter((i) => i.foodType === ft.id).length,
     }));
-  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi]);
 
   const dynamicDietTypes = useMemo(() => {
     const source =
@@ -387,10 +520,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
     return searchData.dietTypes.map((dt) => ({
       ...dt,
-      label: isEs ? ES_DIET_TYPE_LABELS[dt.id] || dt.label : dt.label,
+      label: isHi ? HI_DIET_TYPE_LABELS[dt.id] || dt.label : isEs ? ES_DIET_TYPE_LABELS[dt.id] || dt.label : dt.label,
       count: source.filter((i) => i.dietTypes.includes(dt.id)).length,
     }));
-  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi]);
 
   const filteredResults = useMemo(() => {
     const baseList =
@@ -435,11 +568,22 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
     locale,
   ]);
 
-  const totalPages = Math.max(1, Math.ceil(filteredResults.length / ITEMS_PER_PAGE));
-  const paginatedResults = filteredResults.slice(
-    (currentPage - 1) * ITEMS_PER_PAGE,
-    currentPage * ITEMS_PER_PAGE
-  );
+  const {
+    visibleCount,
+    resetCount,
+    sentinelRef,
+    isLoadingMore,
+    hasMore,
+  } = useInfiniteScroll(filteredResults.length, {
+    initialCount: 12,
+    batchSize: 12,
+  });
+
+  useEffect(() => {
+    resetCount();
+  }, [query, selectedCategory, selectedBenefits, selectedFoodTypes, selectedDietTypes, sortBy, resetCount]);
+
+  const visibleResults = filteredResults.slice(0, visibleCount);
 
   const activeCategoryKey =
     selectedCategory !== 'all'
@@ -461,7 +605,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       ? `/images/banners/${firstResultBannerSlug}.webp`
       : '/images/banners/search.webp';
 
-  const popularList = isEs ? ES_POPULAR_SEARCHES : searchData.popularSearches;
+  const popularList = isHi ? HI_POPULAR_SEARCHES : isEs ? ES_POPULAR_SEARCHES : searchData.popularSearches;
 
   return (
     <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
@@ -471,7 +615,9 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'SearchResultsPage',
-            name: isEs
+            name: isHi
+              ? `"${query}" के लिए खोज परिणाम - Healthy Awareness`
+              : isEs
               ? `Resultados de Búsqueda para "${query}" - Healthy Awareness`
               : `Search Results for "${query}" - Healthy Awareness`,
             url: buildAbsoluteSiteUrl(`${searchBasePath}/?q=${encodeURIComponent(query)}`),
@@ -489,22 +635,24 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb
-          homeLabel={isEs ? 'Inicio' : 'Home'}
+          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={locale === 'en' ? '/' : `/${locale}/`}
-          items={[{ label: isEs ? 'Resultados de Búsqueda' : 'Search Results' }]}
+          items={[{ label: isHi ? 'खोज परिणाम' : isEs ? 'Resultados de Búsqueda' : 'Search Results' }]}
         />
 
         <HeroBanner
-          title={isEs ? 'Resultados de Búsqueda' : 'Search Results'}
+          title={isHi ? 'खोज परिणाम' : isEs ? 'Resultados de Búsqueda' : 'Search Results'}
           subtitle={
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium">
               {query ? (
                 <>
-                  {isEs ? 'Mostrando resultados para ' : 'Showing results for '}
+                  {isHi ? 'इनके लिए परिणाम: ' : isEs ? 'Mostrando resultados para ' : 'Showing results for '}
                   <strong className="text-emerald-700 dark:text-emerald-400 font-extrabold">
                     &ldquo;{query}&rdquo;
                   </strong>
                 </>
+              ) : isHi ? (
+                'हर श्रेणी में पोषक तत्वों से भरपूर सभी प्राकृतिक खाद्य पदार्थ खोजें'
               ) : isEs ? (
                 'Explora todo el catálogo nutricional por alimento, categoría o beneficio'
               ) : (
@@ -519,12 +667,16 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               onSubmitQuery={(q) => router.push(`${searchBasePath}?q=${encodeURIComponent(q)}`)}
               onClear={handleClearQuery}
               placeholder={
-                isEs
+                isHi
+                  ? 'फल, सब्ज़ियाँ, किराना, अनाज आदि खोजें...'
+                  : isEs
                   ? 'Buscar frutas, verduras, abarrotes, carnes, etc...'
                   : 'Search fruits, vegetables, groceries, meats, etc...'
               }
               ariaLabel={
-                isEs
+                isHi
+                  ? 'फल, सब्ज़ियाँ, किराना और अन्य खाद्य पदार्थ खोजें'
+                  : isEs
                   ? 'Buscar frutas, verduras, abarrotes y más'
                   : 'Search fruits, vegetables, groceries, meats, and more'
               }
@@ -535,7 +687,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               showClearButton={true}
               submitButtonClassName="p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition-colors shrink-0 cursor-pointer"
               submitIconClassName="w-4 h-4"
-              submitAriaLabel={isEs ? 'Buscar alimento' : 'Submit food search'}
+              submitAriaLabel={isHi ? 'खाद्य खोज सबमिट करें' : isEs ? 'Buscar alimento' : 'Submit food search'}
               dropdownAlign="full"
             />
           }
@@ -545,18 +697,24 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
             filteredResults.length > 0 && firstResult?.category
               ? `${firstResult.category}`
               : query
-                ? `${isEs ? 'Resultados para' : 'Search results for'} ${query}`
-                : isEs
-                  ? 'Selección de alimentos saludables'
-                  : 'Healthy food assortment'
+                ? `${isHi ? 'खोज परिणाम' : isEs ? 'Resultados para' : 'Search results for'} ${query}`
+                : isHi
+                  ? 'स्वस्थ खाद्य पदार्थों का संग्रह'
+                  : isEs
+                    ? 'Selección de alimentos saludables'
+                    : 'Healthy food assortment'
           }
         />
 
         <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/70 dark:border-slate-800 shadow-2xs">
           <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
-            {isEs ? 'Se encontraron ' : 'Found '}
+            {isHi ? 'कुल ' : isEs ? 'Se encontraron ' : 'Found '}
             <span className="text-emerald-700 dark:text-emerald-400 font-extrabold">{filteredResults.length}</span>{' '}
-            {isEs
+            {isHi
+              ? query
+                ? `"${query}" के लिए परिणाम मिले`
+                : 'खाद्य परिणाम सूची में उपलब्ध'
+              : isEs
               ? query
                 ? `resultados para "${query}"`
                 : 'resultados en el catálogo'
@@ -568,8 +726,8 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               value={sortBy}
               onChange={setSortBy}
               options={SEARCH_SORT_OPTIONS}
-              label={isEs ? 'Ordenar por:' : 'Sort by:'}
-              ariaLabel={isEs ? 'Ordenar resultados' : 'Sort search results'}
+              label={isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
+              ariaLabel={isHi ? 'परिणाम क्रमबद्ध करें' : isEs ? 'Ordenar resultados' : 'Sort search results'}
             />
 
             <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
@@ -580,7 +738,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                     ? 'bg-[#1c6628] text-white'
                     : 'text-slate-500 hover:text-slate-800 dark:hover:text-white'
                 }`}
-                aria-label={isEs ? 'Vista en Cuadrícula' : 'Grid View'}
+                aria-label={isHi ? 'ग्रिड दृश्य' : isEs ? 'Vista en Cuadrícula' : 'Grid View'}
               >
                 <LayoutGrid className="w-4 h-4" />
               </button>
@@ -591,7 +749,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                     ? 'bg-[#1c6628] text-white'
                     : 'text-slate-500 hover:text-slate-800 dark:hover:text-white'
                 }`}
-                aria-label={isEs ? 'Vista en Lista' : 'List View'}
+                aria-label={isHi ? 'सूची दृश्य' : isEs ? 'Vista en Lista' : 'List View'}
               >
                 <ListIcon className="w-4 h-4" />
               </button>
@@ -612,7 +770,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 <div className="flex items-center gap-2">
                   <Filter className="w-4 h-4 text-emerald-700 dark:text-emerald-400 shrink-0" />
                   <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white uppercase tracking-wider">
-                    {isEs ? 'Filtrar Resultados' : 'Filter Results'}
+                    {isHi ? 'परिणाम फ़िल्टर करें' : isEs ? 'Filtrar Resultados' : 'Filter Results'}
                   </h2>
                   {activeFilterCount > 0 && (
                     <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-extrabold">
@@ -633,7 +791,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={handleClearAllFilters}
                   className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer shrink-0 pl-2"
                 >
-                  {isEs ? 'Limpiar' : 'Clear All'}
+                  {isHi ? 'सभी हटाएँ' : isEs ? 'Limpiar' : 'Clear All'}
                 </button>
               )}
             </div>
@@ -649,7 +807,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={() => toggleFilterSection('categories')}
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
-                  <span>{isEs ? 'Categorías' : 'Categories'}</span>
+                  <span>{isHi ? 'श्रेणियाँ' : isEs ? 'Categorías' : 'Categories'}</span>
                   <ChevronDown
                     aria-hidden="true"
                     className={`w-4 h-4 text-slate-400 transition-transform duration-300 ${
@@ -690,7 +848,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span>{isEs ? 'Beneficio para la Salud' : 'Health Benefit'}</span>
+                    <span>{isHi ? 'स्वास्थ्य लाभ' : isEs ? 'Beneficio para la Salud' : 'Health Benefit'}</span>
                     {selectedBenefits.length > 0 && (
                       <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
                         {selectedBenefits.length}
@@ -740,7 +898,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span>{isEs ? 'Tipo de Alimento' : 'Food Type'}</span>
+                    <span>{isHi ? 'आहार प्रकार' : isEs ? 'Tipo de Alimento' : 'Food Type'}</span>
                     {selectedFoodTypes.length > 0 && (
                       <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
                         {selectedFoodTypes.length}
@@ -790,7 +948,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span>{isEs ? 'Tipo de Dieta' : 'Diet Type'}</span>
+                    <span>{isHi ? 'आहार शैली' : isEs ? 'Tipo de Dieta' : 'Diet Type'}</span>
                     {selectedDietTypes.length > 0 && (
                       <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
                         {selectedDietTypes.length}
@@ -834,16 +992,16 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
               <div className="bg-[#f0f3eb] dark:bg-slate-800 p-4 rounded-2xl border border-emerald-100 dark:border-slate-700 space-y-2 text-center">
                 <h4 className="text-xs font-black text-slate-900 dark:text-white">
-                  {isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
+                  {isHi ? 'जो खोज रहे हैं वह नहीं मिला?' : isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
                 </h4>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
-                  {isEs ? '¡Cuéntanos y lo agregaremos!' : "Let us know and we'll add it!"}
+                  {isHi ? 'हमें बताएँ, हम इसे जोड़ देंगे!' : isEs ? '¡Cuéntanos y lo agregaremos!' : "Let us know and we'll add it!"}
                 </p>
                 <button
                   onClick={() => setShowRequestModal(true)}
                   className="w-full py-2 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs transition-colors cursor-pointer"
                 >
-                  {isEs ? 'Solicitar Alimento' : 'Request a Food'}
+                  {isHi ? 'नया आहार सुझाएँ' : isEs ? 'Solicitar Alimento' : 'Request a Food'}
                 </button>
               </div>
             </div>
@@ -854,10 +1012,12 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               <div className="bg-white dark:bg-slate-900 rounded-[28px] p-8 border border-slate-200/70 dark:border-slate-800 text-center space-y-3">
                 <Search className="w-10 h-10 text-slate-400 mx-auto" />
                 <h3 className="text-base font-black text-slate-900 dark:text-white">
-                  {isEs ? 'No se encontraron alimentos' : 'No food results found'}
+                  {isHi ? 'कोई खाद्य परिणाम नहीं मिला' : isEs ? 'No se encontraron alimentos' : 'No food results found'}
                 </h3>
                 <p className="text-xs text-slate-500 font-medium">
-                  {isEs
+                  {isHi
+                    ? 'आपकी वर्तमान खोज या फ़िल्टर के अनुसार कोई खाद्य पदार्थ नहीं मिला।'
+                    : isEs
                     ? 'No encontramos alimentos que coincidan con tu búsqueda o filtros actuales.'
                     : "We couldn't find any foods matching your current search or filter criteria."}
                 </p>
@@ -865,7 +1025,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={handleClearAllFilters}
                   className="px-4 py-2 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-bold hover:bg-emerald-200 transition-colors cursor-pointer"
                 >
-                  {isEs ? 'Limpiar Todos los Filtros' : 'Clear All Filters'}
+                  {isHi ? 'सभी फ़िल्टर हटाएँ' : isEs ? 'Limpiar Todos los Filtros' : 'Clear All Filters'}
                 </button>
               </div>
             ) : (
@@ -873,158 +1033,42 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 className={
                   viewMode === 'grid'
                     ? 'grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4'
-                    : 'space-y-4'
+                    : 'flex flex-col gap-3.5'
                 }
               >
-                {paginatedResults.map((item) => {
-                  const numScore = Number(item.score) || 8.5;
-                  const isDanger = numScore < 6;
-                  const isModerate = numScore >= 6 && numScore < 8;
-                  const targetUrl = localizePath(getFoodUrl(item.id, item.categoryId || item.category), locale);
-                  const handleNavigate = () => router.push(targetUrl);
+                {visibleResults.map((item) => {
+                  const cardItem: FruitProduct = {
+                    id: item.id,
+                    name: item.name,
+                    score: Number(item.score) || 8.5,
+                    subtitle: item.subtitle,
+                    category: item.categoryId || item.category,
+                    image: item.image,
+                    nutrients: (item.nutrients || []).map((n) => parseSearchNutrientChip(n, locale)),
+                  };
                   return (
-                    <div
+                    <FoodCard
                       key={`${item.categoryId}-${item.id}`}
-                      role="button"
-                      tabIndex={0}
-                      aria-label={isEs ? `Ver detalles nutricionales de ${item.name}` : `View nutrition details for ${item.name}`}
-                      onClick={handleNavigate}
-                      onKeyDown={(e) => {
-                        if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
-                          e.preventDefault();
-                          handleNavigate();
-                        }
-                      }}
-                      className={`group relative bg-white dark:bg-slate-900 rounded-3xl p-3.5 border shadow-2xs hover:shadow-lg hover:-translate-y-0.5 hover:z-30 focus-within:z-30 transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-                        isDanger
-                          ? 'border-rose-300 dark:border-rose-800/80 hover:border-rose-400 dark:hover:border-rose-700'
-                          : 'border-slate-200/80 dark:border-slate-800 hover:border-emerald-300/80 dark:hover:border-emerald-700/70'
-                      } ${
-                        viewMode === 'list'
-                          ? 'flex flex-col sm:flex-row sm:items-center justify-between gap-4'
-                          : 'flex flex-col justify-between'
-                      } w-full max-w-full`}
-                    >
-                      <div className={`space-y-3 w-full ${viewMode === 'list' ? 'flex flex-col sm:flex-row sm:items-center gap-4 space-y-0 flex-1' : ''}`}>
-                        <div className={`relative ${viewMode === 'list' ? 'w-full sm:w-36 aspect-square shrink-0' : 'aspect-square w-full'} rounded-2xl bg-slate-50 dark:bg-slate-800 p-2.5 flex items-center justify-center`}>
-                          <div className="w-full h-full rounded-xl overflow-hidden flex items-center justify-center">
-                            <img
-                              src={item.image}
-                              alt={item.name}
-                              onError={(e) => {
-                                (e.target as HTMLImageElement).src = '/fruits/images/apple.webp';
-                              }}
-                              className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                            />
-                          </div>
-                          <HealthRatingBadge
-                            score={numScore}
-                            tooltipAlign="right"
-                            wrapperClassName="absolute top-2.5 right-2.5 z-30"
-                            pillClassName={`px-2 py-0.5 rounded-lg text-white text-[11px] font-black ${
-                              isDanger
-                                ? 'bg-rose-600'
-                                : isModerate
-                                  ? 'bg-amber-600'
-                                  : 'bg-emerald-700'
-                            }`}
-                          />
-
-                          <div className="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded-md bg-white/90 dark:bg-slate-900/90 text-slate-800 dark:text-slate-200 text-[9px] font-black uppercase tracking-wider">
-                            {item.category}
-                          </div>
-                        </div>
-
-                        <div className="space-y-1 flex-1 min-w-0">
-                          <h3 className="text-sm font-black text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors tracking-tight line-clamp-1">
-                            {item.name}
-                          </h3>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium line-clamp-2">
-                            {item.subtitle}
-                          </p>
-
-                          {isDanger ? (
-                            <div className="inline-flex items-center gap-1.5 text-[10px] font-extrabold text-rose-700 dark:text-rose-400 pt-1">
-                              <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
-                              <span>{isEs ? 'Riesgo de Salud — Moderar / Evitar' : 'Health Risks — Limit / Avoid'}</span>
-                            </div>
-                          ) : (
-                            <div className="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 pt-1">
-                              <Heart className="w-3.5 h-3.5" />
-                              <Brain className="w-3.5 h-3.5" />
-                              <ShieldCheck className="w-3.5 h-3.5" />
-                              <Users className="w-3.5 h-3.5" />
-                            </div>
-                          )}
-                        </div>
-                      </div>
-
-                      <div className={`${viewMode === 'list' ? 'sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0 sm:mt-0' : 'pt-3 border-t mt-3'} border-slate-100 dark:border-slate-800 shrink-0`}>
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            handleNavigate();
-                          }}
-                          className={`text-[11px] font-extrabold group-hover:underline hover:underline flex items-center gap-1 cursor-pointer ${
-                            isDanger
-                              ? 'text-rose-700 dark:text-rose-400'
-                              : 'text-emerald-700 dark:text-emerald-400'
-                          }`}
-                        >
-                          <span>{isDanger ? (isEs ? 'Ver Riesgos' : 'View Risks') : item.actionText}</span>
-                          <ArrowRight className="w-3 h-3" />
-                        </button>
-                      </div>
-                    </div>
+                      item={cardItem}
+                      viewMode={viewMode}
+                      categoryContext={item.categoryId || item.category}
+                      locale={locale}
+                    />
                   );
                 })}
               </div>
             )}
 
-            {totalPages > 1 && (
-              <div className="flex items-center justify-center gap-1.5 pt-4">
-                <button
-                  disabled={currentPage === 1}
-                  onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                  className="w-8 h-8 rounded-xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center text-xs font-bold hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
-                  aria-label={isEs ? 'Página anterior' : 'Previous Page'}
-                >
-                  <ChevronLeft className="w-4 h-4" />
-                </button>
-
-                {Array.from({ length: totalPages }, (_, i) => i + 1)
-                  .filter((p) => p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1)
-                  .map((p, idx, arr) => {
-                    const prev = arr[idx - 1];
-                    const hasGap = prev && p - prev > 1;
-                    return (
-                      <React.Fragment key={p}>
-                        {hasGap && <span className="text-slate-400 text-xs px-1">...</span>}
-                        <button
-                          onClick={() => setCurrentPage(p)}
-                          className={`w-8 h-8 rounded-xl flex items-center justify-center text-xs font-bold cursor-pointer transition-colors ${
-                            currentPage === p
-                              ? 'bg-[#1c6628] text-white shadow-xs'
-                              : 'bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700'
-                          }`}
-                        >
-                          {p}
-                        </button>
-                      </React.Fragment>
-                    );
-                  })}
-
-                <button
-                  disabled={currentPage === totalPages}
-                  onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                  className="w-8 h-8 rounded-xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center text-xs font-bold hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
-                  aria-label={isEs ? 'Página siguiente' : 'Next Page'}
-                >
-                  <ChevronRight className="w-4 h-4" />
-                </button>
-              </div>
-            )}
+            <InfiniteScrollSentinel
+              sentinelRef={sentinelRef}
+              hasMore={hasMore}
+              isLoadingMore={isLoadingMore}
+              totalItems={filteredResults.length}
+              viewMode={viewMode}
+              variant="food"
+              count={viewMode === 'grid' ? 3 : 2}
+              itemTypeLabel={isHi ? 'परिणाम' : isEs ? 'resultados' : 'results'}
+            />
           </div>
 
           <aside className="lg:col-span-3 space-y-6">
@@ -1034,7 +1078,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               <div className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
                 <Flame className="w-4 h-4 fill-amber-500 text-amber-500" />
                 <h3 className="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">
-                  {isEs ? 'Búsquedas Populares' : 'Popular Searches'}
+                  {isHi ? 'लोकप्रिय खोजें' : isEs ? 'Búsquedas Populares' : 'Popular Searches'}
                 </h3>
               </div>
 
@@ -1058,12 +1102,16 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
             <div className="bg-white dark:bg-slate-900 rounded-[28px] p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs space-y-3">
               <h3 className="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">
-                {isEs ? 'Alimentos Destacados' : 'Related Foods'}
+                {isHi ? 'संबंधित प्रमुख आहार' : isEs ? 'Alimentos Destacados' : 'Related Foods'}
               </h3>
 
               <div className="space-y-2.5">
                 {searchData.relatedFoods.map((rf) => {
-                  const rfName = isEs ? ES_FOOD_GUIDES[rf.id]?.name || rf.name : rf.name;
+                  const rfName = isHi
+                    ? HI_FOOD_GUIDES[rf.id]?.name || rf.name
+                    : isEs
+                    ? ES_FOOD_GUIDES[rf.id]?.name || rf.name
+                    : rf.name;
                   return (
                     <button
                       key={`${rf.category || 'rel'}-${rf.id}`}
@@ -1097,7 +1145,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={() => router.push(localizePath('/healthy-foods', locale))}
                   className="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isEs ? 'Ver todas las categorías' : 'View all categories'}</span>
+                  <span>{isHi ? 'सभी श्रेणियाँ देखें' : isEs ? 'Ver todas las categorías' : 'View all categories'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -1107,12 +1155,14 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               <div className="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400">
                 <Heart className="w-4 h-4 fill-emerald-600 text-emerald-600" />
                 <h3 className="text-xs font-black tracking-tight text-slate-900 dark:text-white">
-                  {isEs ? '¡Come Sano, Vive Mejor!' : 'Eat Healthy, Live Healthy!'}
+                  {isHi ? 'स्वस्थ खाएँ, स्वस्थ जिएँ!' : isEs ? '¡Come Sano, Vive Mejor!' : 'Eat Healthy, Live Healthy!'}
                 </h3>
               </div>
 
               <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
-                {isEs
+                {isHi
+                  ? 'बेहतर जीवन के लिए और अधिक पौष्टिक आहार व दैनिक सुझाव देखें।'
+                  : isEs
                   ? 'Explora más alimentos naturales y consejos diarios para tu bienestar.'
                   : 'Explore more healthy foods and tips for a better life.'}
               </p>
@@ -1121,7 +1171,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 onClick={() => router.push(localizePath('/healthy-foods', locale))}
                 className="w-full py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs transition-colors cursor-pointer"
               >
-                {isEs ? 'Explorar Ahora' : 'Explore Now'}
+                {isHi ? 'अभी देखें' : isEs ? 'Explorar Ahora' : 'Explore Now'}
               </button>
             </div>
           </aside>
@@ -1132,7 +1182,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
             <div className="bg-white dark:bg-slate-900 rounded-[28px] max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
               <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
                 <h3 className="text-base font-black text-slate-900 dark:text-white">
-                  {isEs ? 'Solicitar un Alimento' : 'Request a Food Item'}
+                  {isHi ? 'नया खाद्य पदार्थ सुझाएँ' : isEs ? 'Solicitar un Alimento' : 'Request a Food Item'}
                 </h3>
                 <button
                   onClick={() => setShowRequestModal(false)}
@@ -1146,10 +1196,12 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-center space-y-2">
                   <CheckCircle2 className="w-8 h-8 text-emerald-600 mx-auto" />
                   <h4 className="text-sm font-bold text-emerald-900 dark:text-emerald-200">
-                    {isEs ? '¡Solicitud Enviada!' : 'Food Request Submitted!'}
+                    {isHi ? 'अनुरोध प्राप्त हुआ!' : isEs ? '¡Solicitud Enviada!' : 'Food Request Submitted!'}
                   </h4>
                   <p className="text-xs text-emerald-700 dark:text-emerald-300 font-medium">
-                    {isEs
+                    {isHi
+                      ? 'धन्यवाद! हमारी पोषण टीम शीघ्र ही इसकी समीक्षा कर सूची में जोड़ेगी।'
+                      : isEs
                       ? '¡Gracias! Nuestro equipo editorial lo revisará pronto.'
                       : 'Thank you! Our nutritionists will review and add this food item soon.'}
                   </p>
@@ -1157,7 +1209,9 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               ) : (
                 <form onSubmit={handleRequestSubmit} className="space-y-4">
                   <p className="text-xs text-slate-600 dark:text-slate-400 font-medium">
-                    {isEs
+                    {isHi
+                      ? 'क्या हमारी निर्देशिका में कोई आहार नहीं मिला? उसका नाम बताएँ और हम उसका पोषण विवरण जोड़ देंगे!'
+                      : isEs
                       ? '¿No encuentras algún alimento? Dinos su nombre para incluir su perfil nutricional.'
                       : "Can't find a food item in our directory? Tell us the name and we'll add its nutrition profile!"}
                   </p>
@@ -1165,8 +1219,14 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   <input
                     type="text"
                     required
-                    aria-label={isEs ? 'Nombre del alimento' : 'Missing food name'}
-                    placeholder={isEs ? 'Ingresa el nombre (ej. Pitahaya, Chía)' : 'Enter food name (e.g. Dragonfruit, Chia Pudding)'}
+                    aria-label={isHi ? 'खाद्य पदार्थ का नाम' : isEs ? 'Nombre del alimento' : 'Missing food name'}
+                    placeholder={
+                      isHi
+                        ? 'नाम लिखें (जैसे ड्रैगन फ्रूट, चिया बीज)'
+                        : isEs
+                        ? 'Ingresa el nombre (ej. Pitahaya, Chía)'
+                        : 'Enter food name (e.g. Dragonfruit, Chia Pudding)'
+                    }
                     value={requestedFoodName}
                     onChange={(e) => setRequestedFoodName(e.target.value)}
                     className="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
@@ -1178,13 +1238,13 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                       onClick={() => setShowRequestModal(false)}
                       className="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-600 text-xs font-bold cursor-pointer"
                     >
-                      {isEs ? 'Cancelar' : 'Cancel'}
+                      {isHi ? 'रद्द करें' : isEs ? 'Cancelar' : 'Cancel'}
                     </button>
                     <button
                       type="submit"
                       className="px-6 py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs cursor-pointer"
                     >
-                      {isEs ? 'Enviar Solicitud' : 'Submit Request'}
+                      {isHi ? 'अनुरोध भेजें' : isEs ? 'Enviar Solicitud' : 'Submit Request'}
                     </button>
                   </div>
                 </form>

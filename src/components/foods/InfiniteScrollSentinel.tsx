@@ -1,7 +1,9 @@
 'use client';
 
 import React from 'react';
+import { usePathname } from 'next/navigation';
 import { CheckCircle2 } from 'lucide-react';
+import { getLocaleFromPathname } from '@/i18n/config';
 import { FoodCardSkeleton } from './FoodCardSkeleton';
 
 interface InfiniteScrollSentinelProps {
@@ -25,6 +27,11 @@ export const InfiniteScrollSentinel: React.FC<InfiniteScrollSentinelProps> = ({
   count = 4,
   itemTypeLabel = 'items',
 }) => {
+  const pathname = usePathname() || '/';
+  const activeLocale = getLocaleFromPathname(pathname);
+  const isEs = activeLocale === 'es';
+  const isHi = activeLocale === 'hi';
+
   if (totalItems === 0) return null;
 
   return (
@@ -96,7 +103,13 @@ export const InfiniteScrollSentinel: React.FC<InfiniteScrollSentinelProps> = ({
       ) : totalItems > 8 ? (
         <div className="flex items-center gap-2 text-xs font-semibold text-slate-400 dark:text-slate-500 py-6 select-none">
           <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500/70" />
-          <span>You have viewed all {totalItems} {itemTypeLabel}</span>
+          <span>
+            {isHi
+              ? `आपने सभी ${totalItems} ${itemTypeLabel} देख लिए हैं`
+              : isEs
+                ? `Has visto los ${totalItems} ${itemTypeLabel}`
+                : `You have viewed all ${totalItems} ${itemTypeLabel}`}
+          </span>
         </div>
       ) : null}
     </div>

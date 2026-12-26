@@ -5,6 +5,7 @@ import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
 import { getCategorySlug } from '@/utils/foodUrl';
 import { getRecipeById } from '@/utils/recipeHelper';
 import { isSpanishFoodPublished } from '@/utils/spanishFoodResolver';
+import { isHindiFoodPublished } from '@/utils/hindiFoodResolver';
 import { PUBLISHED_LOCALE_ROUTES } from '@/i18n/config';
 import {
   createPageMetadata,
@@ -116,6 +117,16 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
   const image = details?.image || fallback?.image || DEFAULT_OG_IMAGE;
 
   const hasEsTranslation = isSpanishFoodPublished(id, categorySlug);
+  const hasHiTranslation = isHindiFoodPublished(id, categorySlug);
+  const foodLanguages: Record<string, string> | undefined =
+    hasEsTranslation || hasHiTranslation
+      ? {
+          en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
+          ...(hasEsTranslation ? { es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/` } : {}),
+          ...(hasHiTranslation ? { hi: `${SITE_URL}/hi/healthy-foods/${categorySlug}/${id}/` } : {}),
+          'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
+        }
+      : undefined;
 
   return createPageMetadata({
     title: scoreVal !== undefined
@@ -132,15 +143,7 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
       'Healthy Awareness',
     ],
     image,
-    ...(hasEsTranslation
-      ? {
-          languages: {
-            en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
-            es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/`,
-            'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
-          },
-        }
-      : {}),
+    ...(foodLanguages ? { languages: foodLanguages } : {}),
   });
 }
 
@@ -179,6 +182,16 @@ export function getArticleMetadata(rawId: string): Metadata {
   const image = guide?.heroImage || listItem?.image || popItem?.image || DEFAULT_OG_IMAGE;
 
   const hasEs = PUBLISHED_LOCALE_ROUTES.es.has(`/articles/${id}/`);
+  const hasHi = PUBLISHED_LOCALE_ROUTES.hi.has(`/articles/${id}/`);
+  const articleLanguages: Record<string, string> | undefined =
+    hasEs || hasHi
+      ? {
+          en: `${SITE_URL}/articles/${id}/`,
+          ...(hasEs ? { es: `${SITE_URL}/es/articles/${id}/` } : {}),
+          ...(hasHi ? { hi: `${SITE_URL}/hi/articles/${id}/` } : {}),
+          'x-default': `${SITE_URL}/articles/${id}/`,
+        }
+      : undefined;
 
   return createPageMetadata({
     title,
@@ -187,13 +200,7 @@ export function getArticleMetadata(rawId: string): Metadata {
     type: 'article',
     keywords: [title, guide?.category || listItem?.category || 'Nutrition', 'Healthy Awareness'],
     image,
-    languages: hasEs
-      ? {
-          en: `${SITE_URL}/articles/${id}/`,
-          es: `${SITE_URL}/es/articles/${id}/`,
-          'x-default': `${SITE_URL}/articles/${id}/`,
-        }
-      : undefined,
+    languages: articleLanguages,
   });
 }
 
@@ -211,6 +218,16 @@ export function getRecipeMetadata(rawId: string): Metadata {
   }
 
   const hasEs = PUBLISHED_LOCALE_ROUTES.es.has(`/recipes/${recipe.id}/`);
+  const hasHi = PUBLISHED_LOCALE_ROUTES.hi.has(`/recipes/${recipe.id}/`);
+  const recipeLanguages: Record<string, string> | undefined =
+    hasEs || hasHi
+      ? {
+          en: `${SITE_URL}/recipes/${recipe.id}/`,
+          ...(hasEs ? { es: `${SITE_URL}/es/recipes/${recipe.id}/` } : {}),
+          ...(hasHi ? { hi: `${SITE_URL}/hi/recipes/${recipe.id}/` } : {}),
+          'x-default': `${SITE_URL}/recipes/${recipe.id}/`,
+        }
+      : undefined;
 
   return createPageMetadata({
     title: `${recipe.title} — Healthy Recipe & Nutrition`,
@@ -219,13 +236,7 @@ export function getRecipeMetadata(rawId: string): Metadata {
     type: 'article',
     keywords: [recipe.title, recipe.category, recipe.foodName || 'Healthy recipe', 'Nutrition'],
     image: recipe.image || DEFAULT_OG_IMAGE,
-    languages: hasEs
-      ? {
-          en: `${SITE_URL}/recipes/${recipe.id}/`,
-          es: `${SITE_URL}/es/recipes/${recipe.id}/`,
-          'x-default': `${SITE_URL}/recipes/${recipe.id}/`,
-        }
-      : undefined,
+    languages: recipeLanguages,
   });
 }
 

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import RecipesClient from '../../recipes/RecipesClient';
-import hiRecipesData from '../../../data/locales/hi/recipesData.json';
+import RecipesClient, { type RecipeItem } from '../../recipes/RecipesClient';
+import hiAllRecipesData from '../../../data/locales/hi/allRecipesIndexHi.json';
 import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
@@ -26,5 +26,5 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function HindiRecipesPage() {
-  return <RecipesClient recipesRaw={hiRecipesData} locale="hi" />;
+  return <RecipesClient recipesRaw={hiAllRecipesData as RecipeItem[]} locale="hi" />;
 }

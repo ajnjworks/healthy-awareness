@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { createPageMetadata } from '@/utils/seoBase';
+import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Dry Fruits, Nuts & Seeds — Healthy Fats & Omega Nutrition',
@@ -7,6 +7,12 @@ export const metadata: Metadata = createPageMetadata({
   path: '/healthy-foods/nuts-seeds',
   keywords: ['nuts', 'dry fruits', 'healthy fats', 'omega 3'],
   noIndex: false,
+  languages: {
+    en: `${SITE_URL}/healthy-foods/nuts-seeds/`,
+    es: `${SITE_URL}/es/healthy-foods/nuts-seeds/`,
+    hi: `${SITE_URL}/hi/healthy-foods/nuts-seeds/`,
+    'x-default': `${SITE_URL}/healthy-foods/nuts-seeds/`,
+  },
 });
 
 export default function RouteLayout({

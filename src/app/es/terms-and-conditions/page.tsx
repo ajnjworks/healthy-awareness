@@ -13,6 +13,7 @@ export const metadata: Metadata = createPageMetadata({
   languages: {
     en: `${SITE_URL}/terms-and-conditions/`,
     es: `${SITE_URL}/es/terms-and-conditions/`,
+    hi: `${SITE_URL}/hi/terms-and-conditions/`,
     'x-default': `${SITE_URL}/terms-and-conditions/`,
   },
 });

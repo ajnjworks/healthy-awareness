@@ -7,6 +7,7 @@ import { getLocaleFromPathname, localizePath } from '@/i18n/config';
 import {
   loadSearchSuggestions,
   loadSpanishSearchSuggestions,
+  loadHindiSearchSuggestions,
   getRankedSuggestions,
   SearchSuggestionsData,
   SuggestionItem,
@@ -92,6 +93,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
   const pathname = usePathname() || '/';
   const activeLocale = getLocaleFromPathname(pathname);
   const isEs = activeLocale === 'es';
+  const isHi = activeLocale === 'hi';
   const listboxId = useId();
   const containerRef = useRef<HTMLDivElement>(null);
   const [internalValue, setInternalValue] = useState('');
@@ -111,7 +113,11 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
 
   const ensureLoaded = () => {
     if (suggestionsData) return;
-    const loader = isEs ? loadSpanishSearchSuggestions() : loadSearchSuggestions();
+    const loader = isHi
+      ? loadHindiSearchSuggestions()
+      : isEs
+      ? loadSpanishSearchSuggestions()
+      : loadSearchSuggestions();
     loader
       .then((data) => setLoadedIndex({ locale: activeLocale, data }))
       .catch(() => {
@@ -255,7 +261,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
               setIsOpen(false);
               onClear?.();
             }}
-            aria-label={isEs ? 'Limpiar búsqueda' : 'Clear search query'}
+            aria-label={isHi ? 'खोज साफ़ करें' : isEs ? 'Limpiar búsqueda' : 'Clear search query'}
             className="p-1 rounded-full text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer shrink-0 mr-1"
           >
             <X className="w-4 h-4" />
@@ -264,7 +270,13 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
         {showSubmitButton && (
           <button
             type="submit"
-            aria-label={isEs && submitAriaLabel === 'Submit food search' ? 'Buscar alimentos' : submitAriaLabel}
+            aria-label={
+              isHi && submitAriaLabel === 'Submit food search'
+                ? 'आहार खोजें'
+                : isEs && submitAriaLabel === 'Submit food search'
+                ? 'Buscar alimentos'
+                : submitAriaLabel
+            }
             className={
               submitButtonClassName ||
               'absolute right-2.5 p-1 text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer'
@@ -279,18 +291,22 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
         <div
           id={listboxId}
           role="listbox"
-          aria-label={isEs ? 'Sugerencias de búsqueda' : 'Search suggestions'}
+          aria-label={isHi ? 'खोज सुझाव' : isEs ? 'Sugerencias de búsqueda' : 'Search suggestions'}
           className={`absolute top-full mt-2 z-[60] bg-white dark:bg-slate-900 rounded-2xl shadow-2xl shadow-slate-900/20 dark:shadow-black/70 border border-slate-200/90 dark:border-slate-700/80 ring-1 ring-slate-950/5 dark:ring-white/10 overflow-hidden ${dropdownPositionClass}`}
         >
           {flatItems.length === 0 ? (
             <div className="px-4 py-4 text-center space-y-1">
               <p className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-                {isEs
+                {isHi
+                  ? `"${query.trim()}" के लिए कोई त्वरित परिणाम नहीं मिला`
+                  : isEs
                   ? `No hay coincidencias rápidas para "${query.trim()}"`
                   : `No instant food matches for "${query.trim()}"`}
               </p>
               <p className="text-[11px] text-slate-400">
-                {isEs
+                {isHi
+                  ? 'लाभ, पोषक तत्व और विवरण खोजने के लिए Enter दबाएँ'
+                  : isEs
                   ? 'Presiona Enter para buscar por beneficios, nutrientes y descripciones'
                   : 'Press Enter to search across benefits, nutrients & descriptions'}
               </p>
@@ -300,7 +316,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
               {categories.length > 0 && (
                 <div className="p-1.5 space-y-0.5 bg-slate-50/60 dark:bg-slate-800/30">
                   <div className="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                    {isEs ? 'Categorías' : 'Categories'}
+                    {isHi ? 'श्रेणियाँ' : isEs ? 'Categorías' : 'Categories'}
                   </div>
                   {categories.map((cat, idx) => {
                     const isHighlighted = activeIndex === idx;
@@ -343,7 +359,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
                         </div>
                         <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100/80 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold shrink-0">
                           <FolderOpen className="w-3 h-3" aria-hidden="true" />
-                          {isEs ? 'Categoría' : 'Category'}
+                          {isHi ? 'श्रेणी' : isEs ? 'Categoría' : 'Category'}
                         </span>
                       </button>
                     );
@@ -354,7 +370,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
               {foods.length > 0 && (
                 <div className="p-1.5 space-y-0.5">
                   <div className="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                    {isEs ? 'Alimentos e Ingredientes' : 'Foods & Ingredients'}
+                    {isHi ? 'खाद्य पदार्थ व सामग्री' : isEs ? 'Alimentos e Ingredientes' : 'Foods & Ingredients'}
                   </div>
                   {foods.map((food, fIdx) => {
                     const optIdx = categories.length + fIdx;
@@ -430,7 +446,9 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
             }`}
           >
             <span className="truncate">
-              {isEs
+              {isHi
+                ? `"${query.trim()}" के सभी परिणाम देखें`
+                : isEs
                 ? `Ver todos los resultados para "${query.trim()}"`
                 : `Search all results for "${query.trim()}"`}
             </span>
