@@ -1,8 +1,16 @@
-import React from 'react';
+'use client';
+
+import React, { useEffect, useState } from 'react';
 import { Lightbulb, Leaf, Sprout, Smile, Utensils } from 'lucide-react';
 
 import quickFactsRaw from '../../data/quickFactsData.json';
+import { getAllFacts } from '../../data/didYouKnowData';
 import type { SupportedLocale } from '@/i18n/config';
+import {
+  getPreservedHomeSelection,
+  isPreservingHomeOnLocaleSwitch,
+  updatePreservedHomeSelection,
+} from '@/utils/localeScrollPreserver';
 
 const ES_TRUST_FEATURES = [
   { title: '100 % Natural', subtitle: 'Sin aditivos dañinos', iconName: 'Leaf' },
@@ -45,7 +53,7 @@ export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
     }
   };
 
-  const didYouKnow = isEs
+  const defaultDidYouKnow = isEs
     ? {
         title: '¿Sabías Que?',
         fact: 'Las almendras tienen una piel ligeramente amarga con taninos que reducen la absorción mineral; remojarlas 8 horas y pelarlas optimiza sus nutrientes.',
@@ -64,6 +72,42 @@ export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
         image: quickFactsRaw.didYouKnow.image,
       }
     : quickFactsRaw.didYouKnow;
+
+  const [didYouKnow, setDidYouKnow] = useState(defaultDidYouKnow);
+
+  useEffect(() => {
+    const facts = getAllFacts(locale);
+    if (!Array.isArray(facts) || facts.length === 0) return;
+
+    const preserved = getPreservedHomeSelection();
+    if (isPreservingHomeOnLocaleSwitch() && (preserved.factId || typeof preserved.factIndex === 'number')) {
+      const byId = preserved.factId ? facts.find((f) => f.id === preserved.factId) : undefined;
+      const fallbackByIdx =
+        typeof preserved.factIndex === 'number'
+          ? facts[preserved.factIndex % facts.length]
+          : undefined;
+      const matched = byId || fallbackByIdx;
+      if (matched) {
+        setDidYouKnow({
+          title: defaultDidYouKnow.title,
+          fact: matched.fact,
+          image: matched.image || defaultDidYouKnow.image,
+        });
+        return;
+      }
+    }
+
+    const pickedIdx = Math.floor(Math.random() * facts.length);
+    const picked = facts[pickedIdx];
+    if (!picked) return;
+    setDidYouKnow({
+      title: defaultDidYouKnow.title,
+      fact: picked.fact,
+      image: picked.image || defaultDidYouKnow.image,
+    });
+    updatePreservedHomeSelection({ factId: picked.id, factIndex: pickedIdx });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [locale]);
   const trustFeatures = isEs
     ? ES_TRUST_FEATURES
     : isHi
@@ -91,7 +135,7 @@ export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
             <div className="w-20 h-14 rounded-2xl overflow-hidden border-2 border-white dark:border-slate-800 shadow-xs shrink-0 hidden xl:block">
               <img
                 src={didYouKnow.image}
-                alt="Almonds photo"
+                alt={didYouKnow.title}
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = '/images/walnuts-bowl.webp';
                 }}

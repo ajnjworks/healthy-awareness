@@ -1,8 +1,23 @@
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const PUBLIC_SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://healthyfoodawareness.com'
+).replace(/\/$/, '');
+const DISPLAY_SITE_DOMAIN = 'www.HealthyFoodAwareness.com';
 
 export function getSiteOriginLabel(): string {
-  if (typeof window === 'undefined') return BASE_PATH || '';
-  return `${window.location.origin}${BASE_PATH}`;
+  if (typeof window === 'undefined') return DISPLAY_SITE_DOMAIN;
+  const { hostname, origin } = window.location;
+  // Format official domain in CamelCase with www. for clear readability on Status & Share cards
+  if (
+    hostname === 'localhost' ||
+    hostname === '127.0.0.1' ||
+    hostname.endsWith('.github.io') ||
+    hostname.replace(/^www\./i, '').toLowerCase() === 'healthyfoodawareness.com' ||
+    PUBLIC_SITE_URL.toLowerCase().includes('healthyfoodawareness.com')
+  ) {
+    return DISPLAY_SITE_DOMAIN;
+  }
+  return `${origin.replace(/^https?:\/\//i, '')}${BASE_PATH}`;
 }
 
 export function withBasePath(src: string): string {

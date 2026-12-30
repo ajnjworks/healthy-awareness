@@ -93,4 +93,17 @@ export interface FoodItem {
     rating: number;
     image: string;
   }>;
+  recipes?: Array<{
+    id?: string;
+    title?: string;
+    time?: string;
+    prepTime?: string;
+    servings?: string;
+    calories?: string;
+    difficulty?: string;
+    category?: string;
+    description?: string;
+    image?: string;
+    badgeColor?: string;
+  }>;
 }

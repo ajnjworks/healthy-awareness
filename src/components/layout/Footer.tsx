@@ -7,6 +7,7 @@ import { BrandLogoMark } from '../common/BrandLogoMark';
 import { SHOW_NEWSLETTER } from '@/utils/featureFlags';
 import { localizePath, type SupportedLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/getDictionary';
+import { useVegMode } from '@/utils/vegMode';
 
 interface FooterProps {
   locale?: SupportedLocale;
@@ -14,6 +15,7 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
   const dict = getDictionary(locale);
+  const [vegOnly] = useVegMode();
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
 
@@ -76,8 +78,12 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
                     <li><Link href={localizePath('/healthy-foods/greens', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['greens'] || 'Spinach & Greens'}</Link></li>
                     <li><Link href={localizePath('/healthy-foods/sprouts', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['sprouts'] || 'Sprouts & Microgreens'}</Link></li>
                     <li><Link href={localizePath('/healthy-foods/nuts-seeds', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['nuts-seeds'] || 'Nuts & Seeds'}</Link></li>
-                    <li><Link href={localizePath('/healthy-foods/fishes', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['fishes'] || 'Fishes & Seafood'}</Link></li>
-                    <li><Link href={localizePath('/healthy-foods/eggs', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['eggs'] || 'Eggs'}</Link></li>
+                    {!vegOnly && (
+                      <li><Link href={localizePath('/healthy-foods/fishes', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['fishes'] || 'Fishes & Seafood'}</Link></li>
+                    )}
+                    {!vegOnly && (
+                      <li><Link href={localizePath('/healthy-foods/eggs', locale)} className="hover:text-emerald-400 transition-colors">{catNames?.['eggs'] || 'Eggs'}</Link></li>
+                    )}
                   </>
                 );
               })()}

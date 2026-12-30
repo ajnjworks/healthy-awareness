@@ -6503,6 +6503,75 @@
       ],
       "published": true,
       "image": "/fruits/images/barbados-cherry.webp"
+    },
+    {
+      "id": "surinam-cherry",
+      "name": "Surinam Cherry",
+      "slug": "surinam-cherry",
+      "category": "Berries",
+      "botanicalName": "Eugenia uniflora",
+      "originClimate": "Tropical South America, Caribbean & South India gardens",
+      "description": "Surinam Cherry is a glossy, eight-ribbed crimson tropical fruit packed with Vitamin C (26.3 mg), provitamin A carotenoids (75 mcg RAE), potassium, and protective lycopene at just 33 calories per 100g.",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 33,
+        "carbohydrates_g": 7.5,
+        "protein_g": 0.8,
+        "fat_g": 0.4,
+        "vitaminC_mg": 26.3,
+        "vitaminA_mcg": 75,
+        "potassium_mg": 103
+      },
+      "healthBenefits": [
+        "Provitamin A & Vision Support",
+        "Natural Vitamin C & Immunity",
+        "Lycopene & Anthocyanin Protection"
+      ],
+      "cautions": [
+        "Eat only fully ripe crimson to deep burgundy berries; unripe green or pale orange fruits are sharply resinous and astringent."
+      ],
+      "servingSuggestions": [
+        "Rinse ripe burgundy-red cherries, remove the 1 to 2 internal seeds, and enjoy chilled.",
+        "Toss pitted halves into tropical fruit bowls with lime juice and fresh mint.",
+        "Blend cold with mango or pineapple without heating to protect Vitamin C."
+      ],
+      "selectionTips": "Choose plump, dark crimson to deep maroon berries that yield slightly to gentle pressure; bright red fruits are noticeably tarter.",
+      "storageTips": "Very delicate after harvest; keep unwashed in the refrigerator for 2 to 3 days or freeze seeded pulp.",
+      "season": [
+        "Summer",
+        "Spring"
+      ],
+      "commonNames": [
+        "Surinam Cherry",
+        "Pitanga",
+        "Brazilian Cherry",
+        "Cayenne Cherry"
+      ],
+      "images": {
+        "thumbnail": "/fruits/images/surinam-cherry.webp",
+        "hero": "/fruits/images/surinam-cherry.webp"
+      },
+      "seo": {
+        "title": "Surinam Cherry - Health Benefits, Nutrition & Uses",
+        "description": "Explore Surinam Cherry nutrition (33 kcal/100g): 26.3 mg Vitamin C, 75 mcg Vitamin A, potassium, lycopene antioxidants, and fresh serving tips.",
+        "keywords": [
+          "surinam-cherry",
+          "Surinam Cherry",
+          "pitanga",
+          "cayenne cherry",
+          "eugenia uniflora"
+        ]
+      },
+      "sources": [
+        {
+          "type": "nutrition",
+          "organization": "USDA FoodData Central",
+          "database": "Food Composition Tables",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "published": true,
+      "image": "/fruits/images/surinam-cherry.webp"
     }
   ]
 }

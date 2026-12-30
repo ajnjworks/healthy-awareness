@@ -119,7 +119,7 @@ export const DidYouKnowCard: React.FC<DidYouKnowCardProps> = ({
                   ? `Descargar tarjeta de dato de ${currentFact.foodName} para WhatsApp, Instagram y Facebook`
                   : `Download WhatsApp, Instagram & Facebook Fact Status Card for ${currentFact.foodName}`
               }
-              className="p-1.5 rounded-full bg-white dark:bg-slate-900 text-amber-700 dark:text-amber-300 border border-amber-200/90 dark:border-amber-800/80 hover:bg-amber-50 dark:hover:bg-amber-950/60 transition-colors shadow-2xs cursor-pointer flex items-center justify-center"
+              className="status-card-glow-amber p-1.5 rounded-full bg-white dark:bg-slate-900 text-amber-700 dark:text-amber-300 border-2 border-amber-400/85 dark:border-amber-500/80 hover:bg-amber-50 dark:hover:bg-amber-950/60 transition-all cursor-pointer flex items-center justify-center"
             >
               <Download className="w-3 h-3" aria-hidden="true" />
             </button>

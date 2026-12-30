@@ -342,6 +342,7 @@ const SPANISH_TOP_FOOD_ROUTES = [
   '/healthy-foods/vegetables/dosakaya/',
   '/healthy-foods/vegetables/onion-yellow/',
   '/healthy-foods/vegetables/yellow-zucchini/',
+  '/healthy-foods/vegetables/yellow-berried-nightshade/',
   '/healthy-foods/vegetables/zucchini/',
   '/healthy-foods/greens/amaranth-greens/',
   '/healthy-foods/greens/arugula/',
@@ -1931,6 +1932,7 @@ const SPANISH_RECIPE_ROUTES = [
   '/recipes/recipe-kani-vellari-1/',
   '/recipes/recipe-armenian-cucumber-1/',
   '/recipes/recipe-turkey-berry-1/',
+  '/recipes/recipe-yellow-berried-nightshade-1/',
   '/recipes/recipe-little-wild-gourd-1/',
   '/recipes/recipe-sugarcane-1/',
   '/recipes/recipe-palmyra-sprout-1/',
@@ -3047,6 +3049,7 @@ const HINDI_FOOD_ROUTES = [
   '/healthy-foods/vegetables/yam/',
   '/healthy-foods/vegetables/yardlong-bean/',
   '/healthy-foods/vegetables/yellow-zucchini/',
+  '/healthy-foods/vegetables/yellow-berried-nightshade/',
   '/healthy-foods/vegetables/zucchini/',
 ];
 

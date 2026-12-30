@@ -607,7 +607,7 @@ export default function HealthyTipsClient({
                                     ? `Descargar Tarjeta de Consejo para ${tip.title}`
                                     : `Download Tip Status Card for ${tip.title}`
                               }
-                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-bold hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
+                              className="status-card-glow inline-flex items-center gap-1 px-2.5 py-1 rounded-full border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-200 font-extrabold hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer"
                             >
                               <Download className="w-3 h-3" aria-hidden="true" />
                               <span>{statusCardBtnLabel}</span>
@@ -722,7 +722,7 @@ export default function HealthyTipsClient({
                           ? 'Descargar Tarjeta del Consejo del Día para WhatsApp, Instagram y Facebook'
                           : 'Download WhatsApp, Instagram & Facebook Tip of the Day Status Card'
                     }
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-800/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
+                    className="status-card-glow-amber inline-flex items-center gap-1.5 px-3 py-1 rounded-full border-2 border-amber-400/85 dark:border-amber-500/80 bg-white dark:bg-slate-800 text-[11px] font-extrabold text-amber-800 dark:text-amber-300 hover:bg-amber-50 dark:hover:bg-amber-950/70 transition-all cursor-pointer"
                   >
                     <Download className="w-3 h-3" aria-hidden="true" />
                     <span>{statusCardBtnLabel}</span>
@@ -969,7 +969,7 @@ export default function HealthyTipsClient({
                           ? `Descargar Tarjeta de Consejo para ${selectedTip.title}`
                           : `Download Tip Status Card for ${selectedTip.title}`
                     }
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-extrabold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
+                    className="status-card-glow inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-xs font-extrabold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer"
                   >
                     <Download className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>{statusCardBtnLabel}</span>

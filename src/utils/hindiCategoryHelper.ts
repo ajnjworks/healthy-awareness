@@ -14,9 +14,11 @@ export interface HindiCategoryFoodCard {
   id: string;
   categorySlug: string;
   name: string;
+  enName?: string;
   badge: string;
   type: string;
   bestFor: string;
+  enBestFor?: string;
   description: string;
   image: string;
   calories: string;
@@ -197,9 +199,11 @@ export function getHindiCategoryFoods(categorySlug: string): HindiCategoryFoodCa
       id,
       categorySlug: guide.categorySlug,
       name: guide.name,
+      enName: typeof base.name === 'string' ? base.name : undefined,
       badge: guide.badge,
       type: guide.type,
       bestFor: guide.bestFor,
+      enBestFor: typeof base.bestFor === 'string' ? base.bestFor : undefined,
       description: guide.description,
       image: String(base.image || '/fruits/images/apple.webp'),
       calories,

@@ -47,6 +47,12 @@ import {
   type SupportedLocale,
 } from '@/i18n/config';
 import { getDictionary } from '@/i18n/getDictionary';
+import { trackAnalyticsEvent } from '@/utils/analytics';
+import {
+  markLocaleSwitchHomePreservation,
+  saveLocaleScrollSnapshot,
+} from '@/utils/localeScrollPreserver';
+import { isNonVegCategorySlug, useVegMode } from '@/utils/vegMode';
 import enDict from '../../data/i18n/en.json';
 
 interface NavbarProps {
@@ -80,6 +86,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const [mobileExploreOpen, setMobileExploreOpen] = useState(false);
   const [mobileFoodsOpen, setMobileFoodsOpen] = useState(false);
   const [languageMenuOpen, setLanguageMenuOpen] = useState<'desktop' | 'mobile' | null>(null);
+  const [vegOnly, , toggleVegOnly] = useVegMode();
   const desktopLanguageRef = useRef<HTMLDivElement | null>(null);
   const mobileLanguageRef = useRef<HTMLDivElement | null>(null);
 
@@ -161,13 +168,22 @@ export const Navbar: React.FC<NavbarProps> = ({
     }
   };
 
+  const compactTaNavLabels: Record<string, string> = {
+    Home: 'முகப்பு',
+    Foods: 'உணவுகள்',
+    Explore: 'கண்டறிய',
+    'Healthy Tips': 'நலக் குறிப்புகள்',
+    'About Us': 'எங்களைப் பற்றி',
+    'Contact Us': 'தொடர்பு',
+  };
+
   const navLinks = [
-    { id: 'Home', label: dict.nav.home, path: activeLocale === 'en' ? '/' : LOCALE_META[activeLocale].pathPrefix },
-    { id: 'Foods', label: dict.nav.foods, path: localizePath('/healthy-foods', activeLocale), hasSubmenu: true, submenuType: 'foods' },
-    { id: 'Explore', label: dict.nav.discover, hasSubmenu: true, submenuType: 'explore' },
-    { id: 'Healthy Tips', label: dict.nav.healthyTips, path: localizePath('/healthy-tips', activeLocale) },
-    { id: 'About Us', label: dict.nav.aboutUs, path: localizePath('/about-us', activeLocale) },
-    { id: 'Contact Us', label: dict.nav.contactUs, path: localizePath('/contact-us', activeLocale) },
+    { id: 'Home', label: activeLocale === 'ta' ? compactTaNavLabels.Home : dict.nav.home, path: activeLocale === 'en' ? '/' : LOCALE_META[activeLocale].pathPrefix },
+    { id: 'Foods', label: activeLocale === 'ta' ? compactTaNavLabels.Foods : dict.nav.foods, path: localizePath('/healthy-foods', activeLocale), hasSubmenu: true, submenuType: 'foods' },
+    { id: 'Explore', label: activeLocale === 'ta' ? compactTaNavLabels.Explore : dict.nav.discover, hasSubmenu: true, submenuType: 'explore' },
+    { id: 'Healthy Tips', label: activeLocale === 'ta' ? compactTaNavLabels['Healthy Tips'] : dict.nav.healthyTips, path: localizePath('/healthy-tips', activeLocale) },
+    { id: 'About Us', label: activeLocale === 'ta' ? compactTaNavLabels['About Us'] : dict.nav.aboutUs, path: localizePath('/about-us', activeLocale) },
+    { id: 'Contact Us', label: activeLocale === 'ta' ? compactTaNavLabels['Contact Us'] : dict.nav.contactUs, path: localizePath('/contact-us', activeLocale) },
   ];
 
   const categorySubmenu = [
@@ -417,7 +433,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div
             role="menu"
             aria-label={dict.nav.language}
-            className="absolute right-0 mt-2 w-48 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl py-1.5 z-50"
+            className="absolute right-0 mt-2 w-52 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl pt-1.5 overflow-hidden z-50"
           >
             <div className="px-3.5 py-1.5 border-b border-slate-100 dark:border-slate-800">
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">
@@ -428,17 +444,44 @@ export const Navbar: React.FC<NavbarProps> = ({
               {SUPPORTED_LOCALES.map((loc) => {
                 const isCurrent = activeLocale === loc;
                 const meta = LOCALE_META[loc];
+                const switchHref = getLocaleSwitchHref(loc, pathname);
+                const normPath = (p: string) =>
+                  !p || p === '/' ? '/' : `${p.replace(/\/+$/, '')}/`;
+                const isEquivalentRoute =
+                  normPath(stripLocalePrefix(switchHref)) ===
+                  normPath(stripLocalePrefix(pathname || '/'));
                 return (
                   <Link
                     key={loc}
                     role="menuitemradio"
                     aria-checked={isCurrent}
-                    href={getLocaleSwitchHref(loc, pathname)}
+                    href={switchHref}
+                    scroll={false}
                     lang={meta.htmlLang}
                     hrefLang={meta.htmlLang}
-                    onClick={() => {
+                    onClick={(e) => {
                       setLanguageMenuOpen(null);
                       setMobileMenuOpen(false);
+                      if (isCurrent) {
+                        e.preventDefault();
+                        return;
+                      }
+                      if (isEquivalentRoute) {
+                        saveLocaleScrollSnapshot(switchHref);
+                        markLocaleSwitchHomePreservation();
+                      }
+                      trackAnalyticsEvent('language_switch', {
+                        from_locale: activeLocale,
+                        to_locale: loc,
+                      });
+                      if (isEquivalentRoute) {
+                        if (typeof window !== 'undefined' && window.location.search) {
+                          e.preventDefault();
+                          router.push(`${switchHref}${window.location.search}`, {
+                            scroll: false,
+                          });
+                        }
+                      }
                     }}
                     className={`flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-xs font-bold transition-colors ${
                       isCurrent
@@ -465,11 +508,105 @@ export const Navbar: React.FC<NavbarProps> = ({
                 );
               })}
             </div>
+            <div className="border-t border-slate-100 dark:border-slate-800 px-3 py-2 bg-slate-50/70 dark:bg-slate-800/40">
+              <Link
+                href={`${localizePath('/contact-us', activeLocale)}?topic=language`}
+                onClick={() => {
+                  setLanguageMenuOpen(null);
+                  setMobileMenuOpen(false);
+                }}
+                className="flex items-center justify-between gap-2 text-[11px] font-semibold text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors group"
+              >
+                <span className="leading-snug">
+                  {activeLocale === 'ta'
+                    ? 'மேலும் மொழிகள் விரைவில்'
+                    : activeLocale === 'hi'
+                    ? 'अधिक भाषाएँ जल्द आ रही हैं'
+                    : activeLocale === 'es'
+                    ? 'Más idiomas próximamente'
+                    : 'More languages coming soon'}
+                </span>
+                <span className="shrink-0 font-extrabold text-emerald-600 dark:text-emerald-400 group-hover:translate-x-0.5 transition-transform">
+                  {activeLocale === 'ta'
+                    ? 'பரிந்துரைக்க'
+                    : activeLocale === 'hi'
+                    ? 'सुझाव दें'
+                    : activeLocale === 'es'
+                    ? 'Sugerir'
+                    : 'Request'}{' '}
+                  &rarr;
+                </span>
+              </Link>
+            </div>
           </div>
         )}
       </div>
     );
   };
+
+  const vegLabelFull =
+    activeLocale === 'ta'
+      ? 'சைவம் மட்டும்'
+      : activeLocale === 'hi'
+      ? 'केवल शाकाहारी'
+      : activeLocale === 'es'
+      ? 'Solo Vegetariano'
+      : 'Veg Only';
+
+  const vegLabelShort =
+    activeLocale === 'ta'
+      ? 'சைவம்'
+      : activeLocale === 'hi'
+      ? 'शाकाहारी'
+      : 'Veg';
+
+  const renderVegToggleButton = (compact = false) => (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={vegOnly}
+      onClick={() => {
+        trackAnalyticsEvent('veg_mode_toggle', {
+          enabled: !vegOnly,
+          locale: activeLocale,
+        });
+        toggleVegOnly();
+      }}
+      title={vegLabelFull}
+      aria-label={vegLabelFull}
+      className={`h-9 sm:h-10 ${
+        compact ? 'px-2 gap-1.5' : 'px-2 xl:px-2.5 gap-1.5'
+      } rounded-full inline-flex items-center border text-xs font-extrabold transition-all cursor-pointer shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 shadow-xs ${
+        vegOnly
+          ? 'bg-emerald-50 dark:bg-emerald-950/70 border-emerald-500/80 dark:border-emerald-600 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100/80 dark:hover:bg-emerald-900/70'
+          : 'bg-slate-100 dark:bg-slate-800 border-slate-300/90 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-emerald-50 hover:border-emerald-300 dark:hover:bg-slate-700 dark:hover:border-emerald-600'
+      }`}
+    >
+      <span
+        aria-hidden="true"
+        className="w-3.5 h-3.5 rounded-[3px] border-[1.5px] border-emerald-600 dark:border-emerald-400 bg-white dark:bg-slate-900 flex items-center justify-center shrink-0"
+      >
+        <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 dark:bg-emerald-400" />
+      </span>
+      <span className={compact ? 'hidden sm:inline' : 'hidden xl:inline'}>
+        {vegLabelShort}
+      </span>
+      <span
+        aria-hidden="true"
+        className={`relative inline-flex h-[18px] w-8 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200 ${
+          vegOnly
+            ? 'bg-emerald-600 dark:bg-emerald-500'
+            : 'bg-slate-300 dark:bg-slate-600'
+        }`}
+      >
+        <span
+          className={`inline-block h-3.5 w-3.5 rounded-full bg-white shadow-xs transition-transform duration-200 ${
+            vegOnly ? 'translate-x-3.5' : 'translate-x-0'
+          }`}
+        />
+      </span>
+    </button>
+  );
 
   const renderThemeToggleButton = () => (
     <button
@@ -499,27 +636,27 @@ export const Navbar: React.FC<NavbarProps> = ({
       )}
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-20">
+        <div className="flex items-center justify-between gap-2 xl:gap-3 h-16 lg:h-20">
           {/* Logo */}
           <Link
             href="/"
             onClick={() => onNavClick('Home')}
             aria-label="Healthy Awareness — Go to homepage"
-            className="flex items-center gap-2 cursor-pointer select-none shrink-0 rounded-xl"
+            className="flex items-center gap-1.5 xl:gap-2 cursor-pointer select-none shrink-0 rounded-xl"
           >
-            <BrandLogoMark className="w-[58px] h-[58px]" />
+            <BrandLogoMark className="w-[42px] h-[42px] sm:w-[48px] sm:h-[48px] xl:w-[54px] xl:h-[54px]" />
             <div className="flex flex-col justify-center pt-0.5">
-              <span className="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white leading-none">
+              <span className="text-base sm:text-lg xl:text-xl font-bold tracking-tight text-slate-900 dark:text-white leading-none whitespace-nowrap">
                 Healthy
               </span>
-              <span className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 tracking-wider leading-tight mt-0.5">
+              <span className="text-[11px] sm:text-xs xl:text-sm font-semibold text-emerald-600 dark:text-emerald-400 tracking-wider leading-tight mt-0.5 whitespace-nowrap">
                 Awareness
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation Links (Visible on Large screens >= 1024px) */}
-          <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1 xl:gap-2">
+          <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-0.5 xl:gap-1 shrink-0">
             {navLinks.map((link) => {
               const canonicalPath = stripLocalePrefix(pathname);
               const isActive =
@@ -556,7 +693,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                           onNavClick(link.id);
                           setIsOpen(false);
                         }}
-                        className={`relative flex items-center gap-1 px-3.5 py-2 text-sm font-semibold transition-colors rounded-lg cursor-pointer ${isActive
+                        className={`relative flex items-center gap-1 whitespace-nowrap shrink-0 py-2 font-semibold transition-colors rounded-lg cursor-pointer ${
+                          activeLocale === 'ta'
+                            ? 'px-1.5 xl:px-2.5 text-xs xl:text-[13px]'
+                            : 'px-2 xl:px-3 text-[13px] xl:text-sm'
+                        } ${isActive
                           ? 'text-emerald-600 dark:text-emerald-400'
                           : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60'
                           }`}
@@ -564,7 +705,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         <span>{link.label}</span>
                         <ChevronDown className={`w-3.5 h-3.5 opacity-70 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
                         {isActive && (
-                          <span className="absolute bottom-0 left-3.5 right-3.5 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
+                          <span className="absolute bottom-0 left-2 right-2 xl:left-3 xl:right-3 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
                         )}
                       </Link>
                     ) : (
@@ -573,7 +714,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                         aria-haspopup="true"
                         aria-expanded={isOpen}
                         onClick={() => setIsOpen(!isOpen)}
-                        className={`relative flex items-center gap-1 px-3.5 py-2 text-sm font-semibold transition-colors rounded-lg cursor-pointer ${isActive
+                        className={`relative flex items-center gap-1 whitespace-nowrap shrink-0 py-2 font-semibold transition-colors rounded-lg cursor-pointer ${
+                          activeLocale === 'ta'
+                            ? 'px-1.5 xl:px-2.5 text-xs xl:text-[13px]'
+                            : 'px-2 xl:px-3 text-[13px] xl:text-sm'
+                        } ${isActive
                           ? 'text-emerald-600 dark:text-emerald-400'
                           : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60'
                           }`}
@@ -581,7 +726,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         <span>{link.label}</span>
                         <ChevronDown className={`w-3.5 h-3.5 opacity-70 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
                         {isActive && (
-                          <span className="absolute bottom-0 left-3.5 right-3.5 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
+                          <span className="absolute bottom-0 left-2 right-2 xl:left-3 xl:right-3 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
                         )}
                       </button>
                     )}
@@ -605,11 +750,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                                     Healthy Food Categories
                                   </span>
                                   <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">
-                                    18 Categories
+                                    {vegOnly ? 15 : 18} Categories
                                   </span>
                                 </div>
                                 <Link
-                                  href="/healthy-foods"
+                                  href={localizePath('/healthy-foods', activeLocale)}
                                   onClick={() => setIsOpen(false)}
                                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:underline flex items-center gap-1 group"
                                 >
@@ -632,12 +777,13 @@ export const Navbar: React.FC<NavbarProps> = ({
                                     </div>
                                     <div className="space-y-0.5">
                                       {col.ids.map((id) => {
+                                        if (vegOnly && isNonVegCategorySlug(id)) return null;
                                         const sub = categorySubmenu.find((c) => c.id === id);
                                         if (!sub) return null;
                                         return (
                                           <Link
                                             key={sub.id}
-                                            href={sub.path}
+                                            href={localizePath(sub.path, activeLocale)}
                                             onClick={() => setIsOpen(false)}
                                             className="flex items-center gap-2.5 px-2 py-1.5 rounded-xl hover:bg-emerald-50/80 dark:hover:bg-slate-800/80 transition-all text-left group cursor-pointer border border-transparent hover:border-emerald-100 dark:hover:border-slate-700/60"
                                           >
@@ -730,24 +876,31 @@ export const Navbar: React.FC<NavbarProps> = ({
                       onNavClick(link.id);
                     }
                   }}
-                  className={`relative px-3.5 py-2 text-sm font-semibold transition-colors rounded-lg cursor-pointer ${isActive
+                  className={`relative whitespace-nowrap shrink-0 py-2 font-semibold transition-colors rounded-lg cursor-pointer ${
+                    activeLocale === 'ta'
+                      ? 'px-1.5 xl:px-2.5 text-xs xl:text-[13px]'
+                      : 'px-2 xl:px-3 text-[13px] xl:text-sm'
+                  } ${isActive
                     ? 'text-emerald-600 dark:text-emerald-400'
                     : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60'
                     }`}
                 >
                   {link.label}
                   {isActive && (
-                    <span className="absolute bottom-0 left-3.5 right-3.5 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
+                    <span className="absolute bottom-0 left-2 right-2 xl:left-3 xl:right-3 h-0.5 bg-emerald-600 dark:bg-emerald-400 rounded-full" />
                   )}
                 </button>
               );
             })}
           </nav>
 
-          {/* Right Action Utilities (Search Input + Language + Theme) */}
-          <div className="hidden lg:flex items-center gap-2 xl:gap-2.5 shrink-0">
+          {/* Right Action Utilities (Search Input + Veg Only + Language + Theme) */}
+          <div className="hidden lg:flex items-center gap-1.5 xl:gap-2 shrink-0">
             {/* Top Search Bar */}
-            {renderGlobalSearchForm('shrink-0', 'pl-8 pr-8 py-1.5 text-xs w-40 xl:w-52')}
+            {renderGlobalSearchForm('shrink-0', 'pl-7 pr-6 py-1.5 text-xs w-24 xl:w-36 2xl:w-48')}
+
+            {/* Veg Only toggle */}
+            {renderVegToggleButton(false)}
 
             {/* Language dropdown */}
             {renderLanguageDropdown('desktop')}
@@ -761,8 +914,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             {renderGlobalSearchForm('w-full', 'w-full pl-8 pr-9 py-1.5 text-xs')}
           </div>
 
-          {/* Mobile & Tablet menu (language + theme + hamburger) */}
+          {/* Mobile & Tablet menu (veg + language + theme + hamburger) */}
           <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
+            {renderVegToggleButton(true)}
             {renderLanguageDropdown('mobile')}
             {renderThemeToggleButton()}
             <button
@@ -796,7 +950,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               const isFoods = link.submenuType === 'foods';
               const isOpen = isFoods ? mobileFoodsOpen : mobileExploreOpen;
               const setIsOpen = isFoods ? setMobileFoodsOpen : setMobileExploreOpen;
-              const items = isFoods ? categorySubmenu : exploreSubmenu;
+              const items = isFoods
+                ? categorySubmenu.filter((sub) => !vegOnly || !isNonVegCategorySlug(sub.id))
+                : exploreSubmenu;
 
               return (
                 <div key={link.id} className="space-y-1">

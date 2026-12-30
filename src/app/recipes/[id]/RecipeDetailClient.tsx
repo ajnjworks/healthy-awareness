@@ -7,6 +7,7 @@ import { useTheme } from '@/utils/useTheme';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { Breadcrumb } from '@/components/common/Breadcrumb';
+import { ContributionBar } from '@/components/common/ContributionBar';
 import { ShareFoodModal } from '@/components/modals/ShareFoodModal';
 import type { EnrichedRecipe } from '@/utils/recipeHelper';
 import { localizePath, type SupportedLocale } from '@/i18n/config';
@@ -295,7 +296,7 @@ export default function RecipeDetailClient({
                   <button
                     type="button"
                     onClick={() => setIsShareModalOpen(true)}
-                    className="px-3 py-2 rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold"
+                    className="status-card-glow px-3.5 py-2 rounded-xl border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold"
                     title="Share recipe card & status card"
                   >
                     <Share2 className="w-3.5 h-3.5" />
@@ -616,6 +617,8 @@ export default function RecipeDetailClient({
             </div>
           </div>
         </div>
+
+        <ContributionBar type="recipe" locale={locale} />
       </main>
 
       {/* Footer */}

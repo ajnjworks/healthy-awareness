@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Flame, Star, CheckCircle2, ArrowRight, Sparkles, ChevronRight, RotateCw } from 'lucide-react';
+import { Award, Flame, Star, CheckCircle2, ArrowRight, ChevronRight } from 'lucide-react';
 import { TrendingCard } from './TrendingCard';
 import { Button } from '../ui/Button';
 import { DailyPickItem, DynamicTrendingItem } from '../../utils/dynamicHomeData';
@@ -14,8 +14,6 @@ interface TrendingAndPickSectionProps {
   onSelectFood: (foodId: string) => void;
   dailyPick?: DailyPickItem | null;
   trendingFoods?: DynamicTrendingItem[] | null;
-  onRefreshPick?: () => void;
-  onRefreshTrending?: () => void;
   locale?: SupportedLocale;
 }
 
@@ -23,8 +21,6 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
   onSelectFood,
   dailyPick,
   trendingFoods,
-  onRefreshPick,
-  onRefreshTrending,
   locale = 'en',
 }) => {
   const dict = getDictionary(locale);
@@ -51,16 +47,6 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                 </h2>
               </div>
               <div className="flex items-center gap-2">
-                {onRefreshTrending && (
-                  <button
-                    onClick={onRefreshTrending}
-                    className="p-1 rounded-full text-slate-400 hover:text-orange-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-                    title="Shuffle Trending Items"
-                    aria-label="Shuffle Trending Items"
-                  >
-                    <RotateCw className="w-3.5 h-3.5" />
-                  </button>
-                )}
                 <Link
                   href={localizePath('/healthy-foods', locale)}
                   className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
@@ -102,20 +88,34 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
           <div className="lg:col-span-5 bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800/80 shadow-sm flex flex-col justify-between space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <Sparkles className="w-5 h-5 text-amber-500 fill-amber-500" />
+                <Award className="w-5 h-5 text-amber-500" aria-hidden="true" />
                 <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight">
                   {dict.trending.dailyPick}
                 </h2>
               </div>
               <div className="flex items-center gap-2">
-                {onRefreshPick && (
+                {pick && (
                   <button
-                    onClick={onRefreshPick}
-                    className="p-1 rounded-full text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-                    title="Change Daily Pick"
-                    aria-label="Change Daily Pick"
+                    type="button"
+                    onClick={() => onSelectFood(pick.id)}
+                    className="px-2.5 py-1 rounded-full bg-amber-50 dark:bg-amber-950/60 border border-amber-200/80 dark:border-amber-800/70 text-[10px] font-extrabold text-amber-700 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60 transition-colors cursor-pointer"
+                    title={
+                      locale === 'ta'
+                        ? 'இந்த உணவின் முழு விவரங்களைப் பார்க்க'
+                        : locale === 'hi'
+                        ? 'इस आहार का पूरा विवरण देखें'
+                        : locale === 'es'
+                        ? 'Ir al perfil completo'
+                        : 'Jump to food nutrition breakdown'
+                    }
                   >
-                    <RotateCw className="w-3.5 h-3.5" />
+                    {locale === 'ta'
+                      ? 'சிறப்புத் தேர்வு'
+                      : locale === 'hi'
+                      ? 'आज की पसंद'
+                      : locale === 'es'
+                      ? 'Selección'
+                      : 'Spotlight'}
                   </button>
                 )}
                 {pick && (

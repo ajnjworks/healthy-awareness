@@ -1,6 +1,7 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
 import {
   Home,
   PieChart,
@@ -12,7 +13,20 @@ import {
   HelpCircle,
 } from 'lucide-react';
 
-import type { SupportedLocale } from '@/i18n/config';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
+import promoRecipeImages from '@/data/promoRecipeImages.json';
+import {
+  getPreservedHomeSelection,
+  isPreservingHomeOnLocaleSwitch,
+  updatePreservedHomeSelection,
+} from '@/utils/localeScrollPreserver';
+import { useVegMode } from '@/utils/vegMode';
+
+interface PromoRecipeImage {
+  image: string;
+  alt: string;
+  isVeg: boolean;
+}
 
 interface FoodSidebarNavProps {
   activeSection: string;
@@ -28,6 +42,36 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
   const isTa = locale === 'ta';
+  const [vegOnly] = useVegMode();
+  const promoList = promoRecipeImages as PromoRecipeImage[];
+  const [promo, setPromo] = useState<PromoRecipeImage>(
+    () =>
+      promoList[0] || {
+        image: '/recipes/images/green-detox-smoothie.webp',
+        alt: 'Green Detox Smoothie',
+        isVeg: true,
+      }
+  );
+
+  useEffect(() => {
+    const pool = vegOnly ? promoList.filter((item) => item.isVeg) : promoList;
+    if (pool.length === 0) return;
+
+    const preserved = getPreservedHomeSelection();
+    if (isPreservingHomeOnLocaleSwitch() && preserved.sidebarPromoImage) {
+      const matched = pool.find((item) => item.image === preserved.sidebarPromoImage);
+      if (matched) {
+        setPromo(matched);
+        return;
+      }
+    }
+
+    const picked = pool[Math.floor(Math.random() * pool.length)];
+    setPromo(picked);
+    updatePreservedHomeSelection({ sidebarPromoImage: picked.image });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [vegOnly]);
+
   const navItems = [
     { id: 'overview', label: isEs ? 'Resumen' : isHi ? 'सारांश' : isTa ? 'சுருக்கம்' : 'Overview', icon: <Home className="w-4 h-4" /> },
     { id: 'nutrition', label: isEs ? 'Nutrición' : isHi ? 'पोषण' : isTa ? 'ஊட்டச்சத்து' : 'Nutrition', icon: <PieChart className="w-4 h-4" /> },
@@ -75,13 +119,27 @@ export const FoodSidebarNav: React.FC<FoodSidebarNavProps> = ({
             ? 'நலமான நாளைக்கு இன்றே ஆரோக்கிய உணவு'
             : 'Eat healthy today for a better tomorrow'}
         </h4>
-        <div className="relative w-full aspect-16/9 rounded-2xl overflow-hidden shadow-xs border border-emerald-200 dark:border-emerald-800">
+        <Link
+          href={localizePath('/recipes', locale)}
+          className="block relative w-full aspect-16/9 rounded-2xl overflow-hidden shadow-xs border border-emerald-200 dark:border-emerald-800 group"
+        >
           <img
-            src="/images/tips/tip-2-rainbow-plants.webp"
-            alt={isEs ? 'Tazón de verduras frescas saludables' : isHi ? 'ताज़ी पौष्टिक सब्ज़ियों का बाउल' : isTa ? 'புதிய சத்தான காய்கறிகள் கிண்ணம்' : 'Healthy fresh veggies bowl'}
-            className="w-full h-full object-cover"
+            src={promo.image}
+            alt={
+              isEs
+                ? 'Plato saludable y receta natural'
+                : isHi
+                ? 'पौष्टिक और स्वादिष्ट प्राकृतिक व्यंजन'
+                : isTa
+                ? 'ஆரோக்கியமான இயற்கை சமையல் உணவு'
+                : promo.alt
+            }
+            onError={(e) => {
+              (e.target as HTMLImageElement).src = '/images/tips/tip-2-rainbow-plants.webp';
+            }}
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           />
-        </div>
+        </Link>
       </div>
     </div>
   );

@@ -22,7 +22,7 @@
 
 ## Phase 1 — Domain Registration, Hosting & DNS Setup (Dec 30)
 
-- [ ] Register **`healthyfoodawareness.com`** (enable WHOIS privacy and auto-renew).
+- [x] Register **`healthyfoodawareness.com`** (enable WHOIS privacy and auto-renew).
 - [ ] Choose and provision production hosting that supports `2.08 GB` / 14k+ routes cleanly (VPS + Cloudflare Free CDN, Firebase Hosting, or Vercel).
 - [ ] Optional: Set up domain email forwarding / mailbox (e.g., `contact@healthyfoodawareness.com` or `info@healthyfoodawareness.com` forwarding to your main inbox).
 - [ ] Point DNS (`A` / `AAAA` / `CNAME`) from your registrar or Cloudflare to your chosen host and verify **HTTPS / SSL** is active.

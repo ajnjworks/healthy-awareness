@@ -46,6 +46,8 @@ import {
   loadLocaleFoodGuides,
   type LocaleFoodGuideEntry,
 } from '../../utils/localeFoodGuidesLoader';
+import { isNonVegCategorySlug, useVegMode } from '../../utils/vegMode';
+import { getCategorySlug } from '../../utils/foodUrl';
 
 const PRESET_LABEL_ES: Record<string, string> = {
   'Almonds vs Walnuts': 'Almendras vs Nueces',
@@ -91,6 +93,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
+  const [vegOnly] = useVegMode();
 
   const initialFoodA = searchParams?.get('foodA') || 'almonds';
   const initialFoodB = searchParams?.get('foodB') || 'walnuts';
@@ -132,7 +135,9 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const comparePath = localizePath('/compare-foods', locale);
 
   const allFoods = useMemo(() => {
-    const base = getAllUniqueFoods();
+    const base = getAllUniqueFoods().filter((f) =>
+      vegOnly ? !isNonVegCategorySlug(getCategorySlug(f.category)) : true
+    );
     if (!isEs && !isHi && !isTa) return base;
     return base
       .map((f) => {
@@ -147,12 +152,14 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
           : undefined;
         return {
           ...f,
+          enName: f.name,
+          enCategory: f.category,
           name: g.name || f.name,
           category: localizedCat || g.type || f.category,
         };
       })
       .sort((a, b) => a.name.localeCompare(b.name, locale));
-  }, [isEs, isHi, isTa, locale, localeGuides]);
+  }, [isEs, isHi, isTa, locale, localeGuides, vegOnly]);
 
   useEffect(() => {
     const qA = searchParams?.get('foodA');
@@ -742,7 +749,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
                         ? `Descargar Tarjeta de Comparación para ${foodA.name} vs ${foodB.name}`
                         : `Download WhatsApp, Instagram & Facebook Compare Status Card for ${foodA.name} vs ${foodB.name}`
                   }
-                  className="w-full py-2.5 rounded-xl border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer"
+                  className="status-card-glow w-full py-2.5 rounded-xl border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-200 text-xs font-extrabold flex items-center justify-center gap-2 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer"
                 >
                   <Download className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>{isTa ? 'ஒப்பீட்டு ஸ்டேட்டஸ் கார்டு' : isHi ? 'तुलना स्टेटस कार्ड' : isEs ? 'Tarjeta de Comparación' : 'Compare Status Card'}</span>

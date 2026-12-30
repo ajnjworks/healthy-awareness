@@ -308,7 +308,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
               <button
                 type="button"
                 onClick={() => setIsStatusCardOpen(true)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-900/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
+                className="status-card-glow-amber inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border-2 border-amber-400/85 dark:border-amber-500/80 bg-white dark:bg-slate-900 text-[11px] font-extrabold text-amber-800 dark:text-amber-300 hover:bg-amber-50 dark:hover:bg-amber-950/70 transition-all cursor-pointer"
                 aria-label={
                   isTa
                     ? `${foodName || 'இந்த உணவிற்கான'} தகவல் அட்டையைப் பதிவிறக்கவும்`

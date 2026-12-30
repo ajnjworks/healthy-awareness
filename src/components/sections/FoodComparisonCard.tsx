@@ -171,7 +171,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
                   ? `${t.name} बनाम ${comp.name} का तुलना स्टेटस कार्ड डाउनलोड करें`
                   : `Download WhatsApp, Instagram & Facebook Compare Status Card comparing ${t.name} vs ${comp.name}`
               }
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
+              className="status-card-glow inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-[11px] font-extrabold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer"
             >
               <Download className="w-3.5 h-3.5" aria-hidden="true" />
               <span>

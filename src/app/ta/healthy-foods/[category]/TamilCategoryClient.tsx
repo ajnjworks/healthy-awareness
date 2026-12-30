@@ -19,6 +19,8 @@ import { Breadcrumb } from '@/components/common/Breadcrumb';
 import { HeroBanner } from '@/components/common/HeroBanner';
 import { SortDropdown, type SortOption } from '@/components/ui/SortDropdown';
 import { useTheme } from '@/utils/useTheme';
+import { scoreSmartMatch } from '@/utils/smartSearchMatcher';
+import { isNonVegCategorySlug, useVegMode } from '@/utils/vegMode';
 import type {
   TamilCategoryFoodCard,
   TamilCategoryMeta,
@@ -42,19 +44,21 @@ export default function TamilCategoryClient({
   allCategories,
 }: TamilCategoryClientProps) {
   const { darkMode, toggleDarkMode } = useTheme();
+  const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Foods');
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('score');
 
   const filteredFoods = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const q = searchQuery.trim();
     const list = q
       ? foods.filter(
           (f) =>
-            f.name.toLowerCase().includes(q) ||
-            f.bestFor.toLowerCase().includes(q) ||
-            f.description.toLowerCase().includes(q) ||
-            f.badge.toLowerCase().includes(q)
+            scoreSmartMatch(q, {
+              name: f.name,
+              secondary: [f.enName || '', f.id.replace(/-/g, ' '), f.type, f.badge],
+              body: [f.bestFor, f.enBestFor || '', f.description],
+            }).score > 0
         )
       : foods;
 
@@ -65,7 +69,10 @@ export default function TamilCategoryClient({
     });
   }, [foods, searchQuery, sortBy]);
 
-  const publishedCategories = allCategories.filter((c) => c.count > 0);
+  const visibleCategories = vegOnly
+    ? allCategories.filter((c) => !isNonVegCategorySlug(c.slug))
+    : allCategories;
+  const publishedCategories = visibleCategories.filter((c) => c.count > 0);
 
   return (
     <div lang="ta" className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors flex flex-col">
@@ -264,11 +271,11 @@ export default function TamilCategoryClient({
               href="/ta/healthy-foods/"
               className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline"
             >
-              அனைத்தும் ({allCategories.length})
+              அனைத்தும் ({visibleCategories.length})
             </Link>
           </div>
           <div className="flex flex-wrap gap-2">
-            {allCategories.map((cat) => {
+            {visibleCategories.map((cat) => {
               const isCurrent = cat.slug === meta.slug;
               return (
                 <Link

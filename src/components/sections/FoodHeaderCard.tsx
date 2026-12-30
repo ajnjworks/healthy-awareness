@@ -98,7 +98,7 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
                   <button
                     type="button"
                     onClick={() => setShareModalMode('status')}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-800/80 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shadow-2xs"
+                    className="status-card-glow inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-xs font-extrabold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/70 transition-all cursor-pointer"
                     aria-label={`Download WhatsApp, Instagram & Facebook Food Status Card for ${food.name}`}
                   >
                     <Download className="w-3.5 h-3.5" aria-hidden="true" />

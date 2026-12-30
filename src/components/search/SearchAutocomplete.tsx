@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef, useMemo, useId } from 'react';
 import { Search, ArrowRight, X, FolderOpen } from 'lucide-react';
 import { useRouter, usePathname } from 'next/navigation';
 import { getLocaleFromPathname, localizePath } from '@/i18n/config';
+import { isNonVegCategorySlug, useVegMode } from '@/utils/vegMode';
 import {
   loadSearchSuggestions,
   loadSpanishSearchSuggestions,
@@ -102,6 +103,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
   const [isOpen, setIsOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const [loadedIndex, setLoadedIndex] = useState<{ locale: string; data: SearchSuggestionsData } | null>(null);
+  const [vegOnly] = useVegMode();
   const suggestionsData = loadedIndex?.locale === activeLocale ? loadedIndex.data : null;
 
   const query = controlledValue !== undefined ? controlledValue : internalValue;
@@ -143,8 +145,14 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
     if (!suggestionsData || !query.trim()) {
       return { categories: [], foods: [] };
     }
-    return getRankedSuggestions(suggestionsData, query, 2, 7);
-  }, [suggestionsData, query]);
+    const filteredData = vegOnly
+      ? {
+          categories: suggestionsData.categories.filter((c) => !isNonVegCategorySlug(c.slug)),
+          foods: suggestionsData.foods.filter((f) => !isNonVegCategorySlug(f.cs)),
+        }
+      : suggestionsData;
+    return getRankedSuggestions(filteredData, query, 2, 7);
+  }, [suggestionsData, query, vegOnly]);
 
   const flatItems: SuggestionItem[] = useMemo(() => {
     const list: SuggestionItem[] = [];
@@ -359,7 +367,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
                           navigateToSuggestion({
                             kind: 'category',
                             item: cat,
-                            href: `/healthy-foods/${cat.slug}`,
+                            href: localizePath(`/healthy-foods/${cat.slug}`, activeLocale),
                           })
                         }
                         className={`w-full flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-left transition-colors cursor-pointer ${
@@ -415,7 +423,7 @@ export const SearchAutocomplete: React.FC<SearchAutocompleteProps> = ({
                           navigateToSuggestion({
                             kind: 'food',
                             item: food,
-                            href: `/healthy-foods/${food.cs}/${food.id}`,
+                            href: localizePath(`/healthy-foods/${food.cs}/${food.id}`, activeLocale),
                           })
                         }
                         className={`w-full flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-left transition-colors cursor-pointer ${

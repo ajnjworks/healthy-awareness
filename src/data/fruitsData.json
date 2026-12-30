@@ -6361,6 +6361,58 @@
       "badgeType": "superfood",
       "calories_kcal": 32,
       "calories": 32
+    },
+    {
+      "id": "surinam-cherry",
+      "name": "Surinam Cherry",
+      "score": 9,
+      "subtitle": "Ribbed crimson tropical berry rich in provitamin A carotenoids, Vitamin C & lycopene",
+      "category": "berries",
+      "botanicalName": "Eugenia uniflora",
+      "originClimate": "Tropical South America, Caribbean & South India gardens",
+      "nutrients": [
+        {
+          "label": "Vit C: 26.3mg",
+          "icon": "Sun"
+        },
+        {
+          "label": "Vit A: 75mcg",
+          "icon": "Sparkles"
+        },
+        {
+          "label": "K: 103mg",
+          "icon": "Zap"
+        }
+      ],
+      "image": "/fruits/images/surinam-cherry.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Natural Vitamin C"
+        },
+        {
+          "id": "skin",
+          "name": "Provitamin A & Eyesight"
+        },
+        {
+          "id": "heart",
+          "name": "Lycopene Antioxidants"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 33,
+        "carbohydrates_g": 7.5,
+        "protein_g": 0.8,
+        "fat_g": 0.4,
+        "vitaminC_mg": 26.3,
+        "vitaminA_mcg": 75,
+        "potassium_mg": 103
+      },
+      "badge": "Lycopene & Vit A",
+      "badgeType": "superfood",
+      "calories_kcal": 33,
+      "calories": 33
     }
   ]
 }

@@ -136,8 +136,21 @@ export function getFoodBulletPoints(food: any): string[] {
   ];
 }
 
+function resolveShowcaseRecord(foodId?: string): Record<string, any> | undefined {
+  if (!foodId) return undefined;
+  const rawId = foodId.toLowerCase().trim();
+  const map = productDetailsRaw as Record<string, any>;
+  if (map[rawId]) return map[rawId];
+  return Object.values(map).find(
+    (item: any) =>
+      item?.id?.toLowerCase() === rawId ||
+      item?.name?.toLowerCase() === rawId ||
+      item?.id?.toLowerCase().replace(/-/g, '') === rawId.replace(/-/g, '')
+  );
+}
+
 export function formatFoodForDailyPick(foodId: string): DailyPickItem {
-  const rawItem = (productDetailsRaw as Record<string, any>)[foodId] || ALMONDS_DATA;
+  const rawItem = resolveShowcaseRecord(foodId) || ALMONDS_DATA;
   const meta = getCategoryMeta(rawItem.category);
   return {
     id: rawItem.id || foodId,
@@ -160,17 +173,34 @@ export const TRENDING_CATEGORY_POOLS = [
   // Group 2: Vegetables & Greens
   ['spinach', 'moringa-leaves', 'fenugreek-leaves', 'carrot', 'beetroot', 'sweet-potato', 'broccoli', 'tomato', 'bitter-gourd', 'lady-finger'],
   // Group 3: Fishes, Eggs & Dairy
-  ['salmon', 'mackerel', 'indian-mackerel', 'sardine', 'tuna', 'chicken-egg', 'duck-egg', 'quail-egg', 'paneer'],
+  ['salmon', 'mackerel', 'indian-mackerel', 'sardine', 'tuna', 'chicken-egg', 'duck-egg', 'quail-egg', 'paneer', 'whole-milk', 'ghee'],
   // Group 4: Nuts, Seeds & Millets
   ['almonds', 'walnuts', 'chia-seeds', 'flax-seeds', 'pumpkin-seeds', 'pistachios', 'cashews', 'finger-millet', 'pearl-millet', 'foxtail-millet', 'quinoa', 'oats'],
   // Group 5: Pulses, Sprouts, Beverages & Spices
   ['chickpeas', 'rajma', 'moong-dal', 'mung-bean-sprouts', 'alfalfa-sprouts', 'green-tea', 'turmeric', 'ginger', 'garlic']
 ];
 
-export function getRandomDailyPick(excludeId?: string): DailyPickItem {
-  const eligible = excludeId
-    ? SPOTLIGHT_FOOD_IDS.filter(id => id !== excludeId)
+const NON_VEG_HOME_CATEGORIES = new Set(['meats', 'fishes', 'eggs']);
+
+function isVegShowcaseId(foodId: string): boolean {
+  const raw = resolveShowcaseRecord(foodId);
+  if (!raw) return true;
+  const slug = getCategorySlug(raw.category);
+  return !NON_VEG_HOME_CATEGORIES.has(slug);
+}
+
+export function getRandomDailyPick(excludeId?: string, vegOnly = false): DailyPickItem {
+  const excludedRecord = resolveShowcaseRecord(excludeId);
+  const excludedActualId = excludedRecord?.id;
+  let eligible = excludeId
+    ? SPOTLIGHT_FOOD_IDS.filter(
+        (id) => id !== excludeId && resolveShowcaseRecord(id)?.id !== excludedActualId
+      )
     : SPOTLIGHT_FOOD_IDS;
+  if (vegOnly) {
+    const vegEligible = eligible.filter(isVegShowcaseId);
+    if (vegEligible.length > 0) eligible = vegEligible;
+  }
   const randomIndex = Math.floor(Math.random() * eligible.length);
   const selectedId = eligible[randomIndex] || 'almonds';
   return formatFoodForDailyPick(selectedId);
@@ -178,18 +208,31 @@ export function getRandomDailyPick(excludeId?: string): DailyPickItem {
 
 function buildTrendingFoods(
   chooseFromPool: (candidates: string[], index: number) => string,
-  excludeDailyId?: string
+  excludeDailyId?: string,
+  vegOnly = false
 ): DynamicTrendingItem[] {
   const viewsList = ['1.5k views', '1.3k views', '1.1k views', '980 views', '870 views', '760 views'];
+  const excludedActualId = resolveShowcaseRecord(excludeDailyId)?.id;
+  const seenIds = new Set<string>();
   const results: DynamicTrendingItem[] = [];
 
   TRENDING_CATEGORY_POOLS.forEach((pool, index) => {
-    const candidates = pool.filter(id => id !== excludeDailyId);
+    let candidates = pool.filter((id) => {
+      const recId = resolveShowcaseRecord(id)?.id || id;
+      return id !== excludeDailyId && recId !== excludedActualId && !seenIds.has(recId);
+    });
+    if (vegOnly) {
+      const vegCandidates = candidates.filter(isVegShowcaseId);
+      if (vegCandidates.length > 0) candidates = vegCandidates;
+    }
     const chosenId = chooseFromPool(candidates.length > 0 ? candidates : pool, index);
-    const raw = (productDetailsRaw as Record<string, any>)[chosenId] || ALMONDS_DATA;
+    const raw = resolveShowcaseRecord(chosenId) || ALMONDS_DATA;
+    const itemId = raw.id || chosenId;
+    if (seenIds.has(itemId)) return;
+    seenIds.add(itemId);
     const meta = getCategoryMeta(raw.category);
     results.push({
-      id: raw.id || chosenId,
+      id: itemId,
       name: raw.name || 'Healthy Food',
       category: meta.name,
       categorySlug: meta.slug,
@@ -205,28 +248,47 @@ function buildTrendingFoods(
   return results;
 }
 
-export function getInitialTrendingFoods(excludeDailyId?: string): DynamicTrendingItem[] {
-  return buildTrendingFoods((candidates) => candidates[0], excludeDailyId);
+export function getInitialTrendingFoods(excludeDailyId?: string, vegOnly = false): DynamicTrendingItem[] {
+  return buildTrendingFoods((candidates) => candidates[0], excludeDailyId, vegOnly);
 }
 
-export function getRandomTrendingFoods(excludeDailyId?: string): DynamicTrendingItem[] {
+export function getRandomTrendingFoods(excludeDailyId?: string, vegOnly = false): DynamicTrendingItem[] {
   return buildTrendingFoods(
     (candidates) => candidates[Math.floor(Math.random() * candidates.length)] || candidates[0],
-    excludeDailyId
+    excludeDailyId,
+    vegOnly
   );
+}
+
+export function getTrendingFoodsByIds(ids: string[]): DynamicTrendingItem[] {
+  const viewsList = ['1.5k views', '1.3k views', '1.1k views', '980 views', '870 views', '760 views'];
+  const seenIds = new Set<string>();
+  const items: DynamicTrendingItem[] = [];
+  ids.forEach((id, index) => {
+    const raw = resolveShowcaseRecord(id) || ALMONDS_DATA;
+    const itemId = raw.id || id;
+    if (seenIds.has(itemId)) return;
+    seenIds.add(itemId);
+    const meta = getCategoryMeta(raw.category);
+    items.push({
+      id: itemId,
+      name: raw.name || 'Healthy Food',
+      category: meta.name,
+      categorySlug: meta.slug,
+      badge: raw.badge || 'Super Food',
+      badgeType: raw.badgeType || 'superfood',
+      views: raw.views
+        ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
+        : (viewsList[index] || '1.1k views'),
+      image: raw.image || '/fruits/images/apple.webp',
+    });
+  });
+  return items;
 }
 
 export function getShowcaseFood(foodId?: string): FoodItem {
   if (!foodId) return ALMONDS_DATA;
-  const rawId = foodId.toLowerCase().trim();
-  const rawItem =
-    (productDetailsRaw as Record<string, any>)[rawId] ||
-    Object.values(productDetailsRaw as Record<string, any>).find(
-      (item: any) =>
-        item.id === rawId ||
-        item.name?.toLowerCase() === rawId ||
-        item.id?.replace(/-/g, '') === rawId.replace(/-/g, '')
-    );
+  const rawItem = resolveShowcaseRecord(foodId);
 
   if (!rawItem) {
     return ALMONDS_DATA;

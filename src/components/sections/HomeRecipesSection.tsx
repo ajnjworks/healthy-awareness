@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ChefHat, Clock, Flame, Utensils } from 'lucide-react';
 import recipesRaw from '../../data/recipesData.json';
@@ -8,6 +8,11 @@ import esRecipesRaw from '../../data/locales/es/recipesData.json';
 import hiRecipesRaw from '../../data/locales/hi/recipesData.json';
 import taRecipesRaw from '../../data/locales/ta/recipesData.json';
 import { localizePath, type SupportedLocale } from '../../i18n/config';
+import {
+  getPreservedHomeSelection,
+  isPreservingHomeOnLocaleSwitch,
+  updatePreservedHomeSelection,
+} from '../../utils/localeScrollPreserver';
 
 interface HomeRecipeItem {
   id: string;
@@ -30,9 +35,33 @@ export const HomeRecipesSection: React.FC<HomeRecipesSectionProps> = ({ locale =
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
   const isTa = locale === 'ta';
-  const featuredRecipes: HomeRecipeItem[] = (
-    (isEs ? esRecipesRaw : isHi ? hiRecipesRaw : isTa ? taRecipesRaw : recipesRaw) as HomeRecipeItem[]
-  ).slice(0, 6);
+  const pool = (
+    isEs ? esRecipesRaw : isHi ? hiRecipesRaw : isTa ? taRecipesRaw : recipesRaw
+  ) as HomeRecipeItem[];
+  const [featuredRecipes, setFeaturedRecipes] = useState<HomeRecipeItem[]>(() => pool.slice(0, 3));
+
+  useEffect(() => {
+    const preserved = getPreservedHomeSelection();
+    if (isPreservingHomeOnLocaleSwitch() && Array.isArray(preserved.homeRecipeIds) && preserved.homeRecipeIds.length > 0) {
+      const mapped = preserved.homeRecipeIds
+        .map((id) => pool.find((r) => r.id === id))
+        .filter((r): r is HomeRecipeItem => Boolean(r));
+      if (mapped.length > 0) {
+        setFeaturedRecipes(mapped.slice(0, 3));
+        return;
+      }
+    }
+
+    const next = [...pool];
+    for (let i = next.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [next[i], next[j]] = [next[j], next[i]];
+    }
+    const chosen = next.slice(0, 3);
+    setFeaturedRecipes(chosen);
+    updatePreservedHomeSelection({ homeRecipeIds: chosen.map((r) => r.id) });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [locale]);
   return (
     <section aria-labelledby="home-recipes-heading">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -86,7 +115,7 @@ export const HomeRecipesSection: React.FC<HomeRecipesSectionProps> = ({ locale =
             </Link>
           </div>
 
-          {/* 6 Featured Recipe Cards Grid */}
+          {/* 3 Featured Recipe Cards Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {featuredRecipes.map((recipe) => {
               const isScene = recipe.image.startsWith('/recipes/images/') || recipe.image.startsWith('/images/');

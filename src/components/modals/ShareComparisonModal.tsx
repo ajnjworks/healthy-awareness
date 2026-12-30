@@ -28,6 +28,7 @@ import {
   drawCanvasStar,
   downloadBlobFile,
 } from '../../utils/shareUtils';
+import { trackAnalyticsEvent } from '../../utils/analytics';
 
 interface ShareComparisonModalProps {
   isOpen: boolean;
@@ -579,7 +580,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
   const [supportsFileShare, setSupportsFileShare] = useState(false);
   const [shareUrl, setShareUrl] = useState('');
   const [siteOrigin, setSiteOrigin] = useState('');
-  const [siteUrlLabel, setSiteUrlLabel] = useState('');
+  const [siteUrlLabel, setSiteUrlLabel] = useState(() => getSiteOriginLabel());
   const [templateImages, setTemplateImages] = useState<{ a: string; b: string } | null>(null);
   const [isDownloading, setIsDownloading] = useState(false);
   const [statusPreviewUrl, setStatusPreviewUrl] = useState<string | null>(null);
@@ -830,6 +831,12 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       if (!blob) return;
       const slug = `${foodA.id}-vs-${foodB.id}`.toLowerCase().replace(/[^a-z0-9-]+/g, '-');
       downloadBlobFile(blob, `${slug}-status-card.png`);
+      trackAnalyticsEvent('status_card_download', {
+        item_name: `${foodA.name} vs ${foodB.name}`,
+        category: 'comparison',
+        card_type: 'FOOD COMPARISON',
+        comparison_ids: `${foodA.id}_vs_${foodB.id}`,
+      });
     } finally {
       setIsDownloading(false);
     }

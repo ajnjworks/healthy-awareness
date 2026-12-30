@@ -1,6 +1,10 @@
+import type { LocaleFoodGuideEntry } from './localeFoodGuidesLoader';
+import { scoreSmartMatch } from './smartSearchMatcher';
+
 export interface SuggestionCategory {
   slug: string;
   label: string;
+  enLabel?: string;
   image: string;
 }
 
@@ -12,6 +16,8 @@ export interface SuggestionFood {
   i: string; // image
   r: number; // health rating
   b?: string; // botanical name
+  en?: string; // English name for cross-language search
+  ec?: string; // English category label for cross-language search
 }
 
 export interface SearchSuggestionsData {
@@ -122,6 +128,7 @@ export function loadSpanishSearchSuggestions(): Promise<SearchSuggestionsData> {
       cachedEsData = {
         categories: baseData.categories.map((cat) => ({
           ...cat,
+          enLabel: cat.label,
           label: ES_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
         })),
         foods: baseData.foods.map((food) => {
@@ -129,6 +136,8 @@ export function loadSpanishSearchSuggestions(): Promise<SearchSuggestionsData> {
           const esCat = ES_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
           return {
             ...food,
+            en: food.n,
+            ec: food.c,
             n: esFood?.name || food.n,
             c: esCat,
           };
@@ -155,6 +164,7 @@ export function loadHindiSearchSuggestions(): Promise<SearchSuggestionsData> {
       cachedHiData = {
         categories: baseData.categories.map((cat) => ({
           ...cat,
+          enLabel: cat.label,
           label: HI_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
         })),
         foods: baseData.foods.map((food) => {
@@ -162,6 +172,8 @@ export function loadHindiSearchSuggestions(): Promise<SearchSuggestionsData> {
           const hiCat = HI_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
           return {
             ...food,
+            en: food.n,
+            ec: food.c,
             n: hiFood?.name || food.n,
             c: hiCat,
           };
@@ -188,6 +200,7 @@ export function loadTamilSearchSuggestions(): Promise<SearchSuggestionsData> {
       cachedTaData = {
         categories: baseData.categories.map((cat) => ({
           ...cat,
+          enLabel: cat.label,
           label: TA_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
         })),
         foods: baseData.foods.map((food) => {
@@ -195,6 +208,8 @@ export function loadTamilSearchSuggestions(): Promise<SearchSuggestionsData> {
           const taCat = TA_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
           return {
             ...food,
+            en: food.n,
+            ec: food.c,
             n: taFood?.name || food.n,
             c: taCat,
           };
@@ -206,43 +221,7 @@ export function loadTamilSearchSuggestions(): Promise<SearchSuggestionsData> {
   return loadTaPromise;
 }
 
-function foldDiacritics(raw: string): string {
-  return raw
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
-
-function getQueryVariants(raw: string): string[] {
-  const q = foldDiacritics(raw).trim();
-  if (!q) return [];
-  const variants = new Set<string>([q]);
-  if (q.length > 3 && q.endsWith('ies')) {
-    variants.add(q.slice(0, -3) + 'y');
-  } else if (q.length > 3 && q.endsWith('es')) {
-    variants.add(q.slice(0, -2));
-  } else if (q.length > 2 && q.endsWith('s')) {
-    variants.add(q.slice(0, -1));
-  }
-  return Array.from(variants);
-}
-
-function scoreMatch(text: string, variants: string[]): number {
-  const lower = foldDiacritics(text);
-  let best = 0;
-  for (const q of variants) {
-    if (lower === q) return 100;
-    if (lower.startsWith(q)) best = Math.max(best, 80);
-    else if (lower.includes(` ${q}`) || lower.includes(`-${q}`) || lower.includes(`(${q}`)) {
-      best = Math.max(best, 60);
-    } else if (lower.includes(q)) {
-      best = Math.max(best, 40);
-    }
-  }
-  return best;
-}
-
-/** Return top matching categories and ranked food suggestions for a query. */
+/** Return top matching categories and ranked food suggestions for a query (with typo tolerance). */
 export function getRankedSuggestions(
   data: SearchSuggestionsData,
   rawQuery: string,
@@ -252,35 +231,37 @@ export function getRankedSuggestions(
   const trimmed = rawQuery.trim();
   if (!trimmed) return { categories: [], foods: [] };
 
-  const variants = getQueryVariants(trimmed);
-
   const scoredCategories = data.categories
-    .map((cat) => ({
-      cat,
-      rank: scoreMatch(cat.label, variants),
-    }))
+    .map((cat) => {
+      const secondary = [cat.slug.replace(/-/g, ' '), cat.slug];
+      if (cat.enLabel && cat.enLabel !== cat.label) {
+        secondary.push(cat.enLabel);
+      }
+      const { score, isFuzzy } = scoreSmartMatch(trimmed, { name: cat.label, secondary });
+      return { cat, rank: isFuzzy ? Math.round(score * 0.85) : score };
+    })
     .filter((x) => x.rank > 0)
     .sort((a, b) => b.rank - a.rank || a.cat.label.localeCompare(b.cat.label))
     .slice(0, maxCategories)
     .map((x) => x.cat);
 
-  const scoredFoods: Array<{ food: SuggestionFood; rank: number }> = [];
+  const scoredFoods: Array<{ food: SuggestionFood; rank: number; isFuzzy: boolean }> = [];
   for (const food of data.foods) {
-    let rank = scoreMatch(food.n, variants);
-    if (rank === 0 && food.b) {
-      const botRank = scoreMatch(food.b, variants);
-      if (botRank > 0) rank = botRank * 0.5;
-    }
-    if (rank === 0) {
-      const catRank = scoreMatch(food.c, variants);
-      if (catRank > 0) rank = catRank * 0.35;
-    }
-    if (rank > 0) {
-      scoredFoods.push({ food, rank });
+    const secondary: string[] = [food.c, food.id.replace(/-/g, ' ')];
+    if (food.en && food.en !== food.n) secondary.push(food.en);
+    if (food.ec && food.ec !== food.c) secondary.push(food.ec);
+    if (food.b) secondary.push(food.b);
+    const match = scoreSmartMatch(trimmed, {
+      name: food.n,
+      secondary,
+    });
+    if (match.score > 0) {
+      scoredFoods.push({ food, rank: match.score, isFuzzy: match.isFuzzy });
     }
   }
 
   scoredFoods.sort((a, b) => {
+    if (a.isFuzzy !== b.isFuzzy) return a.isFuzzy ? 1 : -1;
     if (b.rank !== a.rank) return b.rank - a.rank;
     if (b.food.r !== a.food.r) return b.food.r - a.food.r;
     if (a.food.n.length !== b.food.n.length) return a.food.n.length - b.food.n.length;

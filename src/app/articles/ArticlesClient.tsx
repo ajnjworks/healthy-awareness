@@ -11,6 +11,7 @@ import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
+import { ContributionBar } from '../../components/common/ContributionBar';
 import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
 import {
   Clock,
@@ -216,6 +217,8 @@ export default function ArticlesClient({
           heroImage="/images/banners/articles.webp"
           heroAlt={isTa ? 'ஆரோக்கியம் & ஊட்டச்சத்துக் கட்டுரைகள் பதாகை' : isHi ? 'स्वास्थ्य एवं पोषण लेख बैनर' : isEs ? 'Banner de Artículos de Salud y Nutrición' : 'Health Articles Banner'}
         />
+
+        <ContributionBar type="article" locale={locale} />
 
         {/* 2. CATEGORY FILTERS & SORT CONTROLS BAR */}
         <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">

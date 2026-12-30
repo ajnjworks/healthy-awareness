@@ -21669,6 +21669,77 @@
         "Dietary Fiber"
       ],
       "tags": []
+    },
+    {
+      "id": "surinam-cherry",
+      "name": "Surinam Cherry",
+      "subtitle": "Ribbed crimson tropical berry rich in provitamin A carotenoids, Vitamin C & lycopene",
+      "category": "FRUITS",
+      "categoryId": "fruits",
+      "type": "food",
+      "score": 9,
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/fruits/images/surinam-cherry.webp",
+      "actionText": "View Details",
+      "botanicalName": "Eugenia uniflora",
+      "nutrients": [
+        "Vit C: 26.3mg",
+        "Vit A: 75mcg",
+        "Calories: 33kcal"
+      ],
+      "tags": [
+        "Pitanga",
+        "Brazilian Cherry",
+        "Cayenne Cherry",
+        "Eugenia uniflora"
+      ]
+    },
+    {
+      "id": "yellow-berried-nightshade",
+      "name": "Yellow-Berried Nightshade",
+      "subtitle": "Traditional prickly nightshade berry valued for respiratory comfort, plant antioxidants, and warming spiced broths",
+      "category": "VEGETABLES",
+      "categoryId": "vegetables",
+      "type": "food",
+      "score": 9.4,
+      "benefits": [
+        "immunity",
+        "digestion",
+        "energy"
+      ],
+      "foodType": "raw",
+      "dietTypes": [
+        "veg",
+        "vegan",
+        "gf"
+      ],
+      "image": "/vegetables/images/yellow-berried-nightshade.webp",
+      "actionText": "View Details",
+      "botanicalName": "Solanum virginianum",
+      "nutrients": [
+        "⚡ 38 kcal",
+        "Fiber: 4.1g",
+        "Respiratory Support"
+      ],
+      "tags": [
+        "Kandang kathirikai",
+        "Kandankathiri",
+        "Kantakari",
+        "Yellow-Berried Nightshade",
+        "Thorny Nightshade",
+        "Solanum xanthocarpum",
+        "கண்டங்கத்தரிக்காய்"
+      ]
     }
   ]
 }

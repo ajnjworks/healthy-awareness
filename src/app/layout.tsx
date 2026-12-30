@@ -5,6 +5,7 @@ import "./globals.css";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/utils/seoBase";
 import siteStats from "@/data/siteStats.json";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { LocaleScrollRestorer } from "@/components/layout/LocaleScrollRestorer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -116,6 +117,7 @@ export default function RootLayout({
           {`(function(){try{var t=localStorage.getItem('theme');if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`}
         </Script>
         <GoogleAnalytics />
+        <LocaleScrollRestorer />
         {children}
       </body>
     </html>

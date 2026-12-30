@@ -3,9 +3,10 @@
 import { useTheme } from '@/utils/useTheme';
 import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 import { localizePath, type SupportedLocale } from '@/i18n/config';
+import { trackAnalyticsEvent } from '@/utils/analytics';
 
-import React, { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import React, { Suspense, useCallback, useEffect, useState } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
@@ -15,7 +16,7 @@ import {
   Clock,
   Heart,
   Mail,
-  MapPin,
+  Globe,
   Send,
   CheckCircle2,
   HelpCircle,
@@ -28,6 +29,28 @@ import {
 import enContactData from '../../data/contactUsData.json';
 
 export type ContactUsDataset = typeof enContactData;
+
+function ContactTopicSync({
+  onTopicChange,
+}: {
+  onTopicChange: (topic: string, food: string) => void;
+}) {
+  const searchParams = useSearchParams();
+  const topic = (
+    searchParams?.get('topic') ||
+    searchParams?.get('subject') ||
+    ''
+  )
+    .toLowerCase()
+    .trim();
+  const food = (searchParams?.get('food') || '').trim();
+
+  useEffect(() => {
+    onTopicChange(topic, food);
+  }, [topic, food, onTopicChange]);
+
+  return null;
+}
 
 interface ContactUsClientProps {
   contactData?: ContactUsDataset;
@@ -63,6 +86,103 @@ export default function ContactUsClient({
     message: '',
     agree: true,
   });
+
+  const handleTopicChange = useCallback(
+    (topic: string, food: string) => {
+      const defaultSubject =
+        contactData.form.subjects[0] ||
+        (isTa
+          ? 'பொதுவான விசாரணை'
+          : isHi
+            ? 'सामान्य पूछताछ'
+            : isEs
+              ? 'Consulta general'
+              : 'General Inquiry');
+
+      const isAutoSeeded = (msg: string) =>
+        !msg ||
+        /^(Recipe with |Receta con |Article topic:|Tema del artículo:|Language request:|Solicitud de idioma:|लेख का विषय:|கட்டுரைத் தலைப்பு:|नई भाषा का सुझाव:|புதிய மொழிப் பரிந்துரை:|.*(रेसिपी:|சமையல் குறிப்பு:))/i.test(
+          msg.trim()
+        );
+
+      if (topic === 'article' || topic.includes('article')) {
+        const articleSubject =
+          contactData.form.subjects.find((s) =>
+            /article|artículo|लेख|கட்டுரை/i.test(s)
+          ) || contactData.form.subjects[6];
+        if (articleSubject) {
+          setFormData((prev) => ({
+            ...prev,
+            subject: articleSubject,
+            message: isAutoSeeded(prev.message)
+              ? isTa
+                ? 'கட்டுரைத் தலைப்பு:\n'
+                : isHi
+                  ? 'लेख का विषय:\n'
+                  : isEs
+                    ? 'Tema del artículo:\n'
+                    : 'Article topic:\n'
+              : prev.message,
+          }));
+        }
+        return;
+      }
+
+      if (topic === 'recipe' || topic.includes('recipe')) {
+        const recipeSubject =
+          contactData.form.subjects.find((s) =>
+            /recipe|receta|रेसिपी|சமையல்/i.test(s)
+          ) || contactData.form.subjects[5];
+        if (recipeSubject) {
+          setFormData((prev) => ({
+            ...prev,
+            subject: recipeSubject,
+            message:
+              isAutoSeeded(prev.message) && food
+                ? isTa
+                  ? `${food} சமையல் குறிப்பு:\n`
+                  : isHi
+                    ? `${food} से जुड़ी रेसिपी:\n`
+                    : isEs
+                      ? `Receta con ${food}:\n`
+                      : `Recipe with ${food}:\n`
+                : prev.message,
+          }));
+        }
+        return;
+      }
+
+      if (topic === 'language' || topic.includes('lang')) {
+        const suggestionSubject =
+          contactData.form.subjects.find((s) =>
+            /content|sugerencia|सुझाव|பரிந்துரை/i.test(s)
+          ) || contactData.form.subjects[1];
+        if (suggestionSubject) {
+          setFormData((prev) => ({
+            ...prev,
+            subject: suggestionSubject,
+            message: isAutoSeeded(prev.message)
+              ? isTa
+                ? 'புதிய மொழிப் பரிந்துரை:\n'
+                : isHi
+                  ? 'नई भाषा का सुझाव:\n'
+                  : isEs
+                    ? 'Solicitud de idioma:\n'
+                    : 'Language request:\n'
+              : prev.message,
+          }));
+        }
+        return;
+      }
+
+      setFormData((prev) => ({
+        ...prev,
+        subject: defaultSubject,
+        message: isAutoSeeded(prev.message) ? '' : prev.message,
+      }));
+    },
+    [contactData.form.subjects, isEs, isHi, isTa]
+  );
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -118,6 +238,10 @@ export default function ContactUsClient({
       }
 
       setIsSubmitted(true);
+      trackAnalyticsEvent('contact_form_submit', {
+        subject: formData.subject,
+        locale,
+      });
       setFormData({
         fullName: '',
         email: '',
@@ -129,12 +253,12 @@ export default function ContactUsClient({
     } catch {
       setSubmitError(
         isTa
-          ? 'தற்போது செய்தியை அனுப்ப முடியவில்லை. தயவுசெய்து மீண்டும் முயற்சிக்கவும் அல்லது ajnjworks@gmail.com முகவரிக்கு நேரடியாக மின்னஞ்சல் அனுப்பவும்.'
+          ? 'தற்போது செய்தியை அனுப்ப முடியவில்லை. தயவுசெய்து மீண்டும் முயற்சிக்கவும் அல்லது contact@healthyfoodawareness.com முகவரிக்கு நேரடியாக மின்னஞ்சல் அனுப்பவும்.'
           : isHi
-          ? 'इस समय संदेश नहीं भेजा जा सका। कृपया पुनः प्रयास करें या सीधे ajnjworks@gmail.com पर ईमेल करें।'
+          ? 'इस समय संदेश नहीं भेजा जा सका। कृपया पुनः प्रयास करें या सीधे contact@healthyfoodawareness.com पर ईमेल करें।'
           : isEs
-            ? 'No pudimos enviar tu mensaje ahora. Inténtalo de nuevo o escribe a ajnjworks@gmail.com.'
-            : 'Could not send message right now. Please try again or email ajnjworks@gmail.com directly.'
+            ? 'No pudimos enviar tu mensaje ahora. Inténtalo de nuevo o escribe a contact@healthyfoodawareness.com.'
+            : 'Could not send message right now. Please try again or email contact@healthyfoodawareness.com directly.'
       );
     } finally {
       setIsSubmitting(false);
@@ -175,6 +299,10 @@ export default function ContactUsClient({
         onNavClick={handleNavClick}
         locale={locale}
       />
+
+      <Suspense fallback={null}>
+        <ContactTopicSync onTopicChange={handleTopicChange} />
+      </Suspense>
 
       {/* Main Content Layout Container */}
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
@@ -234,7 +362,7 @@ export default function ContactUsClient({
         {/* 2. DUAL COLUMN CONTAINER (Send Us a Message 50% | Contact Information 50%) */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: Send Us a Message Interactive Form (6 cols) */}
-          <div id="contact-form" className="lg:col-span-6 bg-white dark:bg-slate-900 rounded-[28px] p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs space-y-6 flex flex-col">
+          <div id="contact-form" className="scroll-mt-28 lg:scroll-mt-24 lg:col-span-6 bg-white dark:bg-slate-900 rounded-[28px] p-6 sm:p-8 border border-slate-200/70 dark:border-slate-800 shadow-xs space-y-6 flex flex-col">
             <div className="space-y-1">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
                 {contactData.form.title}
@@ -349,7 +477,7 @@ export default function ContactUsClient({
                     >
                       <span>{submitError}</span>
                       <a
-                        href={`mailto:ajnjworks@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
+                        href={`mailto:contact@healthyfoodawareness.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
                         className="underline font-bold hover:text-rose-900 dark:hover:text-rose-100"
                       >
                         {isTa ? 'மின்னஞ்சல் செயலி வழியாக அனுப்பு →' : isHi ? 'ऐप से ईमेल भेजें →' : isEs ? 'Enviar por Correo →' : 'Email via App →'}
@@ -416,10 +544,10 @@ export default function ContactUsClient({
                 </div>
               </div>
 
-              {/* Card 2: Our Address */}
+              {/* Card 2: Editorial & Community Desk */}
               <div className="flex items-start gap-4 p-4 rounded-2xl bg-emerald-50/40 dark:bg-slate-800/60 border border-emerald-100/80 dark:border-slate-700">
                 <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
-                  <MapPin className="w-5 h-5" />
+                  <Globe className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div className="space-y-0.5">
                   <h3 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
@@ -427,6 +555,33 @@ export default function ContactUsClient({
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                     {contactData.info.address.location}
+                  </p>
+                </div>
+              </div>
+
+              {/* Card 3: Response Time & Review Window */}
+              <div className="flex items-start gap-4 p-4 rounded-2xl bg-emerald-50/40 dark:bg-slate-800/60 border border-emerald-100/80 dark:border-slate-700">
+                <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
+                  <Clock className="w-5 h-5" aria-hidden="true" />
+                </div>
+                <div className="space-y-0.5">
+                  <h3 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
+                    {isTa
+                      ? 'மதிப்பாய்வு & பதில் நேரம்'
+                      : isHi
+                      ? 'समीक्षा और उत्तर समय'
+                      : isEs
+                      ? 'Tiempo de Respuesta y Revisión'
+                      : 'Review & Response Window'}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                    {isTa
+                      ? 'அனுப்பப்படும் சமையல் குறிப்புகள், கட்டுரைகள் மற்றும் கேள்விகள் அனைத்தும் 24–48 மணி நேரத்திற்குள் பரிசீலிக்கப்படுகின்றன.'
+                      : isHi
+                      ? 'आपकी सभी रेसिपी, लेख सुझाव और प्रश्न 24–48 कार्य घंटों के भीतर हमारी संपादकीय टीम द्वारा देखे जाते हैं।'
+                      : isEs
+                      ? 'Revisamos recetas enviadas, propuestas de artículos y consultas generales en un plazo de 24 a 48 horas hábiles.'
+                      : 'Submitted recipes, article ideas, and general inquiries are reviewed by our editorial desk within 24–48 business hours.'}
                   </p>
                 </div>
               </div>

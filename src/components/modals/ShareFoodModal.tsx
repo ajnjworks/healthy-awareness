@@ -26,6 +26,7 @@ import {
   drawCanvasStar,
   downloadBlobFile,
 } from '../../utils/shareUtils';
+import { trackAnalyticsEvent } from '../../utils/analytics';
 
 export interface ShareFoodModalProps {
   isOpen: boolean;
@@ -610,7 +611,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   const [supportsFileShare, setSupportsFileShare] = useState(false);
   const [shareUrl, setShareUrl] = useState('');
   const [siteOrigin, setSiteOrigin] = useState('');
-  const [siteUrlLabel, setSiteUrlLabel] = useState('');
+  const [siteUrlLabel, setSiteUrlLabel] = useState(() => getSiteOriginLabel());
   const [isDownloading, setIsDownloading] = useState(false);
   const [statusPreviewUrl, setStatusPreviewUrl] = useState<string | null>(null);
   const [isRenderingPreview, setIsRenderingPreview] = useState(false);
@@ -921,6 +922,12 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       if (!blob) return;
       const safeSlug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
       downloadBlobFile(blob, `${safeSlug || 'food'}-status-card.png`);
+      trackAnalyticsEvent('status_card_download', {
+        item_name: title,
+        category: category || 'general',
+        card_type: cardLabel || 'status_card',
+        share_path: sharePath || '',
+      });
     } finally {
       setIsDownloading(false);
     }

@@ -4,7 +4,7 @@ import { buildAbsoluteSiteUrl } from '@/utils/seoBase';
 import { useTheme } from '@/utils/useTheme';
 import { localizePath, type SupportedLocale } from '@/i18n/config';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Navbar } from '../components/layout/Navbar';
 import { HeroSection } from '../components/sections/HeroSection';
 import { CategoryGrid } from '../components/sections/CategoryGrid';
@@ -17,11 +17,20 @@ import { Footer } from '../components/layout/Footer';
 
 import { useRouter } from 'next/navigation';
 import {
+  formatFoodForDailyPick,
   getRandomDailyPick,
   getRandomTrendingFoods,
+  getTrendingFoodsByIds,
   DailyPickItem,
   DynamicTrendingItem,
 } from '../utils/dynamicHomeData';
+import {
+  getPreservedHomeSelection,
+  isPreservingHomeOnLocaleSwitch,
+  updatePreservedHomeSelection,
+} from '../utils/localeScrollPreserver';
+import { useVegMode } from '../utils/vegMode';
+import { trackAnalyticsEvent } from '../utils/analytics';
 
 interface HomeClientProps {
   initialDailyPick: DailyPickItem;
@@ -36,22 +45,45 @@ export default function HomeClient({
 }: HomeClientProps) {
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
+  const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Home');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('nuts-seeds');
   const [dailyPick, setDailyPick] = useState<DailyPickItem>(initialDailyPick);
   const [trendingFoods, setTrendingFoods] = useState<DynamicTrendingItem[]>(initialTrendingFoods);
-  const [selectedFoodId, setSelectedFoodId] = useState<string>(initialDailyPick.id);
+  const [selectedFoodId, setSelectedFoodId] = useState<string>(() =>
+    initialDailyPick.id === 'almonds' ? 'avocado' : 'almonds'
+  );
 
-  const handleRefreshPick = () => {
-    const newPick = getRandomDailyPick(dailyPick?.id);
-    setDailyPick(newPick);
-    setSelectedFoodId(newPick.id);
-  };
+  useEffect(() => {
+    const preserved = getPreservedHomeSelection();
+    if (
+      isPreservingHomeOnLocaleSwitch() &&
+      preserved.vegOnly === vegOnly &&
+      preserved.dailyPickId &&
+      preserved.selectedFoodId &&
+      Array.isArray(preserved.trendingIds) &&
+      preserved.trendingIds.length > 0
+    ) {
+      setDailyPick(formatFoodForDailyPick(preserved.dailyPickId));
+      setSelectedFoodId(preserved.selectedFoodId);
+      setTrendingFoods(getTrendingFoodsByIds(preserved.trendingIds));
+      return;
+    }
 
-  const handleRefreshTrending = () => {
-    setTrendingFoods(getRandomTrendingFoods(dailyPick?.id));
-  };
+    const freshPick = getRandomDailyPick(undefined, vegOnly);
+    const freshSpotlight = getRandomDailyPick(freshPick.id, vegOnly);
+    const freshTrending = getRandomTrendingFoods(freshPick.id, vegOnly);
+    setDailyPick(freshPick);
+    setSelectedFoodId(freshSpotlight.id);
+    setTrendingFoods(freshTrending);
+    updatePreservedHomeSelection({
+      vegOnly,
+      dailyPickId: freshPick.id,
+      selectedFoodId: freshSpotlight.id,
+      trendingIds: freshTrending.map((t) => t.id),
+    });
+  }, [vegOnly]);
 
   const handleSearch = (query: string) => {
     setSearchQuery(query);
@@ -105,6 +137,11 @@ export default function HomeClient({
 
   const handleSelectFood = (foodId: string) => {
     setSelectedFoodId(foodId);
+    updatePreservedHomeSelection({ selectedFoodId: foodId });
+    trackAnalyticsEvent('home_spotlight_select', {
+      food_id: foodId,
+      locale,
+    });
     const foodDetailEl = document.getElementById('food-details-section');
     if (foodDetailEl) {
       foodDetailEl.scrollIntoView({ behavior: 'smooth' });
@@ -181,8 +218,6 @@ export default function HomeClient({
           onSelectFood={handleSelectFood}
           dailyPick={dailyPick}
           trendingFoods={trendingFoods}
-          onRefreshPick={handleRefreshPick}
-          onRefreshTrending={handleRefreshTrending}
           locale={locale}
         />
 

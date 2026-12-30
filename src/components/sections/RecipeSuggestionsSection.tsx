@@ -1,8 +1,8 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Clock, ArrowUpRight, ChefHat, AlertTriangle } from 'lucide-react';
+import { Clock, ArrowUpRight, ChefHat, AlertTriangle, PlusCircle } from 'lucide-react';
 
 import recipesRaw from '../../data/recipesData.json';
 import esRecipesRaw from '../../data/locales/es/recipesData.json';
@@ -10,6 +10,11 @@ import hiRecipesRaw from '../../data/locales/hi/recipesData.json';
 import taRecipesRaw from '../../data/locales/ta/recipesData.json';
 import { localizePath, type SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
+import {
+  getPreservedHomeSelection,
+  isPreservingHomeOnLocaleSwitch,
+  updatePreservedHomeSelection,
+} from '../../utils/localeScrollPreserver';
 
 interface RawRecipe {
   id: string;
@@ -41,7 +46,7 @@ interface NormalizedRecipe {
 
 interface RecipeSuggestionsSectionProps {
   foodName?: string;
-  recipes?: RawRecipe[];
+  recipes?: Array<Partial<RawRecipe>>;
   locale?: SupportedLocale;
   isWarning?: boolean;
 }
@@ -61,6 +66,35 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
   const validCustomRecipes = (customRecipes || []).filter(
     (r): r is RawRecipe => Boolean(r && typeof r === 'object' && r.id && r.title)
   );
+  const defaultPool = (isEs ? esRecipesRaw : isHi ? hiRecipesRaw : isTa ? taRecipesRaw : recipesRaw) as RawRecipe[];
+  const [shuffledFallback, setShuffledFallback] = useState<RawRecipe[]>(() => defaultPool.slice(0, 3));
+
+  useEffect(() => {
+    const preserved = getPreservedHomeSelection();
+    if (
+      isPreservingHomeOnLocaleSwitch() &&
+      Array.isArray(preserved.suggestionRecipeIds) &&
+      preserved.suggestionRecipeIds.length > 0
+    ) {
+      const mapped = preserved.suggestionRecipeIds
+        .map((id) => defaultPool.find((r) => r.id === id))
+        .filter((r): r is RawRecipe => Boolean(r));
+      if (mapped.length > 0) {
+        setShuffledFallback(mapped.slice(0, 3));
+        return;
+      }
+    }
+
+    const pool = [...defaultPool];
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+    const chosen = pool.slice(0, 3);
+    setShuffledFallback(chosen);
+    updatePreservedHomeSelection({ suggestionRecipeIds: chosen.map((r) => r.id) });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [locale, foodName]);
 
   if (isWarning) {
     return (
@@ -133,9 +167,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
   }
 
   const rawList: RawRecipe[] =
-    validCustomRecipes.length > 0
-      ? validCustomRecipes
-      : ((isEs ? esRecipesRaw : isHi ? hiRecipesRaw : isTa ? taRecipesRaw : recipesRaw) as RawRecipe[]);
+    validCustomRecipes.length > 0 ? validCustomRecipes : shuffledFallback;
 
   // Normalize fields across both dataset structures
   const normalizedRecipes: NormalizedRecipe[] = rawList.slice(0, 3).map((r, idx) => ({
@@ -241,6 +273,60 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
             </div>
           </Link>
         ))}
+
+        {normalizedRecipes.length < 3 && (
+          <Link
+            href={`${localizePath('/contact-us', locale)}?topic=recipe&food=${encodeURIComponent(displayName)}`}
+            className={`group rounded-2xl p-5 border-2 border-dashed border-emerald-200/90 dark:border-emerald-800/70 bg-gradient-to-br from-emerald-50/75 via-white to-teal-50/50 dark:from-emerald-950/30 dark:via-slate-800/40 dark:to-teal-950/30 hover:border-emerald-400 dark:hover:border-emerald-600 transition-all duration-300 flex flex-col justify-between gap-4 shadow-xs hover:shadow-md ${
+              normalizedRecipes.length === 1 ? 'md:col-span-2' : 'md:col-span-1'
+            }`}
+          >
+            <div className="space-y-2.5">
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-100/90 dark:bg-emerald-950/80 border border-emerald-200/80 dark:border-emerald-800 text-[11px] font-extrabold text-emerald-700 dark:text-emerald-300 w-fit">
+                <PlusCircle className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>
+                  {isEs
+                    ? 'Aporte Comunitario'
+                    : isHi
+                    ? 'समुदाय योगदान'
+                    : isTa
+                    ? 'சமையல் பகிர்வு'
+                    : 'Community Recipe'}
+                </span>
+              </div>
+              <h4 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
+                {isEs
+                  ? `¿Tienes una receta saludable con ${displayName}?`
+                  : isHi
+                  ? `${displayName} से जुड़ी कोई पौष्टिक रेसिपी साझा करें?`
+                  : isTa
+                  ? `${displayName} கொண்டு சத்தான சமையல் குறிப்பு உள்ளதா?`
+                  : `Have a healthy ${displayName} recipe?`}
+              </h4>
+              <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                {isEs
+                  ? 'Envíanos tu plato nutritivo favorito a través de nuestra página de contacto y revisaremos incluirlo aquí.'
+                  : isHi
+                  ? 'हमसे संपर्क पेज के ज़रिए अपनी पसंदीदा स्वस्थ रेसिपी भेजें — चुनिंदा व्यंजन यहाँ शामिल किए जाएँगे।'
+                  : isTa
+                  ? 'உங்களுக்குத் தெரிந்த ஆரோக்கியமான சமையல் குறிப்பைத் தொடர்புப் பக்கம் வழியாகப் பகிருங்கள்; சிறந்தவை இங்கு இடம்பெறும்.'
+                  : 'Share your favorite nutritious dish via our Contact Us page and our editorial team will review featuring it here.'}
+              </p>
+            </div>
+            <div className="pt-2 border-t border-emerald-200/60 dark:border-emerald-800/60 flex items-center justify-between text-xs font-extrabold text-emerald-700 dark:text-emerald-400">
+              <span>
+                {isEs
+                  ? 'Enviar una Receta'
+                  : isHi
+                  ? 'रेसिपी भेजें'
+                  : isTa
+                  ? 'சமையல் குறிப்பைச் சமர்ப்பிக்க'
+                  : 'Submit a Recipe'}
+              </span>
+              <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
+            </div>
+          </Link>
+        )}
       </div>
     </section>
   );

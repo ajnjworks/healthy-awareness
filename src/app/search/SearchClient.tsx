@@ -38,6 +38,8 @@ import {
   type LocaleFoodGuideEntry,
 } from '../../utils/localeFoodGuidesLoader';
 import { SearchAutocomplete } from '../../components/search/SearchAutocomplete';
+import { scoreSmartMatch } from '../../utils/smartSearchMatcher';
+import { isNonVegCategorySlug, useVegMode } from '../../utils/vegMode';
 
 const ES_CATEGORY_LABELS: Record<string, string> = {
   all: 'Todas las Categorías',
@@ -329,6 +331,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   const initialQuery = searchParams.get('q') || '';
 
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
+  const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Foods');
   const [query, setQuery] = useState(initialQuery);
   const [selectedCategory, setSelectedCategory] = useState('all');
@@ -404,7 +407,12 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
   const localizedResults = useMemo(() => {
     if (!isEs && !isHi && !isTa) {
-      return searchData.results.map((item) => ({ ...item, enName: item.name }));
+      return searchData.results.map((item) => ({
+        ...item,
+        enName: item.name,
+        enCategory: item.category,
+        enSubtitle: item.subtitle,
+      }));
     }
     if (isTa) {
       return searchData.results.map((item) => {
@@ -413,6 +421,8 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
         return {
           ...item,
           enName: item.name,
+          enCategory: item.category,
+          enSubtitle: item.subtitle,
           name: guide?.name || item.name,
           subtitle: guide?.bestFor || item.subtitle,
           category: catLabel,
@@ -427,6 +437,8 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
         return {
           ...item,
           enName: item.name,
+          enCategory: item.category,
+          enSubtitle: item.subtitle,
           name: guide?.name || item.name,
           subtitle: guide?.bestFor || item.subtitle,
           category: catLabel,
@@ -440,6 +452,8 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       return {
         ...item,
         enName: item.name,
+        enCategory: item.category,
+        enSubtitle: item.subtitle,
         name: guide?.name || item.name,
         subtitle: guide?.bestFor || item.subtitle,
         category: catLabel.toUpperCase(),
@@ -516,52 +530,61 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
     }, 3000);
   };
 
-  const queryMatchedResults = useMemo(() => {
-    const rawQ = query.trim().toLowerCase();
-    if (!rawQ) return localizedResults;
+  const { queryMatchedResults, usedFuzzySearch } = useMemo(() => {
+    const activePool = vegOnly
+      ? localizedResults.filter((item) => !isNonVegCategorySlug(item.categoryId))
+      : localizedResults;
+    const rawQ = query.trim();
+    if (!rawQ) {
+      return { queryMatchedResults: activePool, usedFuzzySearch: false };
+    }
 
-    const singular = rawQ.endsWith('ies')
-      ? rawQ.slice(0, -3) + 'y'
-      : rawQ.endsWith('es')
-      ? rawQ.slice(0, -2)
-      : rawQ.endsWith('s')
-      ? rawQ.slice(0, -1)
-      : rawQ;
+    const exactMatches: Array<{ item: (typeof localizedResults)[0]; rank: number }> = [];
+    const fuzzyMatches: Array<{ item: (typeof localizedResults)[0]; rank: number }> = [];
 
-    const plural = rawQ.endsWith('y')
-      ? rawQ.slice(0, -1) + 'ies'
-      : rawQ.endsWith('s')
-      ? rawQ
-      : rawQ + 's';
+    for (const item of activePool) {
+      const tags = (item as { tags?: string[] }).tags || [];
+      const match = scoreSmartMatch(rawQ, {
+        name: item.name,
+        secondary: [
+          item.enName || '',
+          item.category,
+          item.enCategory || '',
+          item.categoryId,
+          item.id.replace(/-/g, ' '),
+          item.botanicalName || '',
+          ...tags,
+        ],
+        body: [item.subtitle, item.enSubtitle || '', ...(item.nutrients || [])],
+      });
+      if (match.score <= 0) continue;
+      if (match.isFuzzy) {
+        fuzzyMatches.push({ item, rank: match.score });
+      } else {
+        exactMatches.push({ item, rank: match.score });
+      }
+    }
 
-    return localizedResults.filter((item) => {
-      const name = item.name.toLowerCase();
-      const enName = (item.enName || '').toLowerCase();
-      const sub = item.subtitle.toLowerCase();
-      const cat = item.category.toLowerCase();
-      const catId = item.categoryId.toLowerCase();
-      const bot = (item.botanicalName || '').toLowerCase();
-      const nut = (item.nutrients || []).join(' ').toLowerCase();
-      const tags = ((item as { tags?: string[] }).tags || []).join(' ').toLowerCase();
+    if (exactMatches.length > 0) {
+      exactMatches.sort((a, b) => b.rank - a.rank || b.item.score - a.item.score);
+      return {
+        queryMatchedResults: exactMatches.map((x) => x.item),
+        usedFuzzySearch: false,
+      };
+    }
 
-      return (
-        name.includes(rawQ) ||
-        enName.includes(rawQ) ||
-        sub.includes(rawQ) ||
-        cat.includes(rawQ) ||
-        catId === rawQ ||
-        catId.includes(rawQ) ||
-        catId === singular ||
-        catId === plural ||
-        name.includes(singular) ||
-        name.includes(plural) ||
-        enName.includes(singular) ||
-        bot.includes(rawQ) ||
-        nut.includes(rawQ) ||
-        tags.includes(rawQ)
-      );
-    });
-  }, [query, localizedResults]);
+    fuzzyMatches.sort((a, b) => b.rank - a.rank || b.item.score - a.item.score);
+    return {
+      queryMatchedResults: fuzzyMatches.map((x) => x.item),
+      usedFuzzySearch: fuzzyMatches.length > 0,
+    };
+  }, [query, localizedResults, vegOnly]);
+
+  useEffect(() => {
+    if (vegOnly && isNonVegCategorySlug(selectedCategory)) {
+      setSelectedCategory('all');
+    }
+  }, [vegOnly, selectedCategory]);
 
   const uniqueQueryMatchedResults = useMemo(() => {
     const seen = new Map<string, (typeof localizedResults)[0]>();
@@ -583,18 +606,20 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   }, [queryMatchedResults]);
 
   const dynamicCategories = useMemo(() => {
-    return searchData.categories.map((cat) => {
-      const count =
-        cat.id === 'all'
-          ? uniqueQueryMatchedResults.length
-          : queryMatchedResults.filter((i) => i.categoryId === cat.id).length;
-      return {
-        ...cat,
-        label: isTa ? TA_CATEGORY_LABELS[cat.id] || cat.label : isHi ? HI_CATEGORY_LABELS[cat.id] || cat.label : isEs ? ES_CATEGORY_LABELS[cat.id] || cat.label : cat.label,
-        count,
-      };
-    });
-  }, [queryMatchedResults, uniqueQueryMatchedResults, isEs, isHi, isTa]);
+    return searchData.categories
+      .filter((cat) => !vegOnly || !isNonVegCategorySlug(cat.id))
+      .map((cat) => {
+        const count =
+          cat.id === 'all'
+            ? uniqueQueryMatchedResults.length
+            : queryMatchedResults.filter((i) => i.categoryId === cat.id).length;
+        return {
+          ...cat,
+          label: isTa ? TA_CATEGORY_LABELS[cat.id] || cat.label : isHi ? HI_CATEGORY_LABELS[cat.id] || cat.label : isEs ? ES_CATEGORY_LABELS[cat.id] || cat.label : cat.label,
+          count,
+        };
+      });
+  }, [queryMatchedResults, uniqueQueryMatchedResults, isEs, isHi, isTa, vegOnly]);
 
   const dynamicBenefits = useMemo(() => {
     const source =
@@ -715,7 +740,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       ? `/images/banners/${firstResultBannerSlug}.webp`
       : '/images/banners/search.webp';
 
-  const popularList = isTa ? TA_POPULAR_SEARCHES : isHi ? HI_POPULAR_SEARCHES : isEs ? ES_POPULAR_SEARCHES : searchData.popularSearches;
+  const rawPopularList = isTa ? TA_POPULAR_SEARCHES : isHi ? HI_POPULAR_SEARCHES : isEs ? ES_POPULAR_SEARCHES : searchData.popularSearches;
+  const popularList = vegOnly
+    ? rawPopularList.filter((term) => !/salmon|salmón|सैल्मन|சால்மன்/i.test(term))
+    : rawPopularList;
 
   return (
     <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
@@ -827,22 +855,35 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
         />
 
         <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/70 dark:border-slate-800 shadow-2xs">
-          <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
-            {isTa ? 'மொத்தம் ' : isHi ? 'कुल ' : isEs ? 'Se encontraron ' : 'Found '}
-            <span className="text-emerald-700 dark:text-emerald-400 font-extrabold">{filteredResults.length}</span>{' '}
-            {isTa
-              ? query
-                ? `"${query}"-க்கான முடிவுகள்`
-                : 'உணவு முடிவுகள் பட்டியலில் உள்ளன'
-              : isHi
-              ? query
-                ? `"${query}" के लिए परिणाम मिले`
-                : 'खाद्य परिणाम सूची में उपलब्ध'
-              : isEs
-              ? query
-                ? `resultados para "${query}"`
-                : 'resultados en el catálogo'
-              : `results ${query ? `for "${query}"` : 'in catalog'}`}
+          <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white flex flex-wrap items-center gap-2">
+            <span>
+              {isTa ? 'மொத்தம் ' : isHi ? 'कुल ' : isEs ? 'Se encontraron ' : 'Found '}
+              <span className="text-emerald-700 dark:text-emerald-400 font-extrabold">{filteredResults.length}</span>{' '}
+              {isTa
+                ? query
+                  ? `"${query}"-க்கான முடிவுகள்`
+                  : 'உணவு முடிவுகள் பட்டியலில் உள்ளன'
+                : isHi
+                ? query
+                  ? `"${query}" के लिए परिणाम मिले`
+                  : 'खाद्य परिणाम सूची में उपलब्ध'
+                : isEs
+                ? query
+                  ? `resultados para "${query}"`
+                  : 'resultados en el catálogo'
+                : `results ${query ? `for "${query}"` : 'in catalog'}`}
+            </span>
+            {usedFuzzySearch && query && (
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/70 border border-emerald-200 dark:border-emerald-800 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
+                {isTa
+                  ? `நெருக்கமான பொருத்தங்கள் காட்டப்படுகின்றன`
+                  : isHi
+                  ? 'मिलते-जुलते निकटतम परिणाम दिखाए जा रहे हैं'
+                  : isEs
+                  ? 'Mostrando coincidencias cercanas'
+                  : 'Showing smart closest matches'}
+              </span>
+            )}
           </div>
 
           <div className="flex items-center gap-3 flex-wrap">
@@ -1232,7 +1273,9 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               </h3>
 
               <div className="space-y-2.5">
-                {searchData.relatedFoods.map((rf) => {
+                {searchData.relatedFoods
+                  .filter((rf) => !vegOnly || !isNonVegCategorySlug(rf.category))
+                  .map((rf) => {
                   const rfName = isTa || isHi || isEs ? localeGuides[rf.id]?.name || rf.name : rf.name;
                   return (
                     <button

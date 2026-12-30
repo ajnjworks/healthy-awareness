@@ -6,6 +6,7 @@ import { CATEGORIES } from '../../data/foodsData';
 import { CategoryCard } from './CategoryCard';
 import type { SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
+import { isNonVegCategorySlug, useVegMode } from '../../utils/vegMode';
 
 interface CategoryGridProps {
   selectedCategory: string;
@@ -19,6 +20,10 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
   locale = 'en',
 }) => {
   const dict = getDictionary(locale);
+  const [vegOnly] = useVegMode();
+  const visibleCategories = vegOnly
+    ? CATEGORIES.filter((cat) => !isNonVegCategorySlug(cat.id))
+    : CATEGORIES;
   const categoryNames =
     locale !== 'en' && 'categoryNames' in dict
       ? (dict as { categoryNames: Record<string, string> }).categoryNames
@@ -83,7 +88,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
             onScroll={updateScrollButtons}
             className="flex items-stretch gap-3 sm:gap-4 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory py-1.5 px-0.5"
           >
-            {CATEGORIES.map((category) => (
+            {visibleCategories.map((category) => (
               <div
                 key={category.id}
                 className="w-[138px] sm:w-[152px] lg:w-[162px] shrink-0 snap-start"

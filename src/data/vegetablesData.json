@@ -5600,6 +5600,57 @@
       "badgeType": "energy",
       "calories_kcal": 112,
       "calories": 112
+    },
+    {
+      "id": "yellow-berried-nightshade",
+      "name": "Yellow-Berried Nightshade",
+      "score": 9.4,
+      "subtitle": "Traditional prickly nightshade berry valued for respiratory comfort, plant antioxidants, and warming spiced broths",
+      "category": "solanaceous",
+      "botanicalName": "Solanum virginianum",
+      "originClimate": "Tropical & Subtropical",
+      "nutrients": [
+        {
+          "label": "⚡ 38 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Fiber: 4.1g",
+          "icon": "Leaf"
+        },
+        {
+          "label": "Respiratory Support",
+          "icon": "ShieldCheck"
+        }
+      ],
+      "image": "/vegetables/images/yellow-berried-nightshade.webp",
+      "benefits": [
+        {
+          "id": "immunity",
+          "name": "Respiratory & Throat Comfort"
+        },
+        {
+          "id": "digestion",
+          "name": "Digestive Balance"
+        },
+        {
+          "id": "energy",
+          "name": "Antioxidant Defense"
+        }
+      ],
+      "nutritionDetails": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 38,
+        "carbohydrates_g": 7.4,
+        "fiber_g": 4.1,
+        "protein_g": 2.1,
+        "fat_g": 0.4,
+        "sugars_g": 1.4,
+        "potassium_mg": 280,
+        "vitaminC_mg": 16
+      },
+      "calories_kcal": 38,
+      "calories": 38
     }
   ]
 }

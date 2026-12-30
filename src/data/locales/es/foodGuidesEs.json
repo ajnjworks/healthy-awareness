@@ -52092,5 +52092,108 @@
       }
     ],
     "comparisonBestFor": "1,677 mg de Vitamina C"
+  },
+  "surinam-cherry": {
+    "categorySlug": "fruits",
+    "name": "Pitanga (Cereza de Surinam)",
+    "badge": "Licopeno y Vitamina A",
+    "type": "Fruta",
+    "origin": "Sudamérica Tropical y Caribe",
+    "bestFor": "Defensa Antioxidante, Visión e Hidratación Ligera",
+    "description": "Pitanga o cereza de Surinam (Eugenia uniflora). Fruto tropical de ocho lóbulos y color carmesí profundo rico en provitamina A (75 mcg), vitamina C (26,3 mg), potasio y licopeno natural con apenas 33 kcal por cada 100 g.",
+    "benefits": [
+      {
+        "title": "Rica en Provitamina A y Salud Visual",
+        "desc": "Aporta 75 mcg EAR (1.500 UI) de carotenoides por cada 100 g para cuidar la visión, la piel y las mucosas."
+      },
+      {
+        "title": "Vitamina C Natural y Defensas",
+        "desc": "Combina 26,3 mg de vitamina C con antocianinas y quercetina para proteger las células frente al estrés oxidativo."
+      },
+      {
+        "title": "Licopeno y Potasio Cardiovascular",
+        "desc": "Su pulpa roja intensa concentra licopeno junto con 103 mg de potasio y un contenido casi nulo de sodio."
+      }
+    ],
+    "bestTime": {
+      "morning": "Disfruta un puñado fresco en el desayuno o junto a frutos secos para aprovechar mejor sus carotenoides liposolubles.",
+      "afternoon": "Merienda refrescante, ligera y agridulce con apenas 33 kcal y más del 90 % de agua natural."
+    },
+    "howToEat": {
+      "title": "Un puñado pequeño de 6 a 10 frutos bien maduros (50 a 80 g) al día.",
+      "bullets": [
+        "Elige pitangas de color rojo oscuro o borgoña, ya que en su punto maduro resultan mucho más dulces y suaves.",
+        "Retira la 1 o 2 semillas centrales y tómalas frescas, solas o con unas gotas de lima.",
+        "Combínalas con yogur, aguacate o almendras para favorecer la absorción de la vitamina A."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "La pitanga pasa de un sabor resinoso e intenso cuando está rojo claro a un dulzor jugoso tipo baya en cuanto oscurece hacia tono borgoña, concentrando licopeno natural."
+    },
+    "faqs": [
+      {
+        "question": "¿Cuándo está más dulce la pitanga o cereza de Surinam?",
+        "answer": "Cuando sus lóbulos adquieren un tono rojo oscuro o borgoña intenso y ceden ligeramente al tacto; los frutos anaranjados son mucho más ácidos."
+      },
+      {
+        "question": "¿Se pueden comer las semillas de la pitanga?",
+        "answer": "No; conviene desechar las 1 o 2 semillas duras del centro y consumir únicamente la pulpa jugosa."
+      },
+      {
+        "question": "¿En qué se diferencia de la acerola o cereza de Barbados?",
+        "answer": "La acerola destaca por su vitamina C extrema (1.677 mg/100 g), mientras que la pitanga sobresale en provitamina A (75 mcg) y licopeno junto con 26,3 mg de vitamina C."
+      }
+    ],
+    "comparisonBestFor": "Carotenoides Vitamina A y Licopeno"
+  },
+  "yellow-berried-nightshade": {
+    "categorySlug": "vegetables",
+    "name": "Solano de Baya Amarilla",
+    "badge": "Alimento Tradicional",
+    "type": "Verduras",
+    "origin": "Subcontinente Indio y Asia Tropical",
+    "bestFor": "Confort Respiratorio, Equilibrio Digestivo y Bienestar Estacional",
+    "description": "El solano de baya amarilla (Solanum virginianum) es una baya botánica culinaria valorada tradicionalmente en caldos especiados con pimienta negra por su fibra, vitamina C y compuestos vegetales protectores.",
+    "benefits": [
+      {
+        "title": "Confort Respiratorio y de Garganta",
+        "desc": "Sus fitonutrientes naturales suelen cocerse a fuego lento con pimienta negra y comino en épocas frías o húmedas."
+      },
+      {
+        "title": "Fibra y Equilibrio Digestivo",
+        "desc": "Aporta 4.1 g de fibra alimentaria por cada 100 g con un suave toque amargo que favorece la digestión ligera."
+      },
+      {
+        "title": "Vitamina C y Antioxidantes",
+        "desc": "Con solo 38 kcal por 100 g, brinda vitamina C, potasio y polifenoles antioxidantes."
+      }
+    ],
+    "bestTime": {
+      "morning": "Mejor reservarlo para comidas tibias al mediodía en lugar de tomarlo en ayunas.",
+      "afternoon": "Ideal en el almuerzo dentro de un caldo templado de pimienta negra, ajo y comino.",
+      "evening": "Una taza pequeña de caldo especiado resulta reconfortante en cenas tempranas."
+    },
+    "howToEat": {
+      "title": "Cocínalo suavemente en caldos o guisos especiados en porciones culinarias moderadas.",
+      "bullets": [
+        "Retira con cuidado las pequeñas espinas del cáliz antes de cortar o triturar las bayas.",
+        "Cuécelas lentamente con pimienta negra, hojas de curry y comino tostado para suavizar su amargor natural.",
+        "Consúmelo bien cocido en cantidades culinarias normales y consulta a un médico si estás embarazada."
+      ]
+    },
+    "didYouKnow": {
+      "fact": "Su fruto cambia de verde jaspeado con rayas blancas a un dorado brillante al madurar y es pariente cercano de la berenjena común."
+    },
+    "faqs": [
+      {
+        "question": "¿Cómo se prepara normalmente el solano de baya amarilla?",
+        "answer": "Se lava, se retira el cáliz con cuidado, se cocina ligeramente y se hierve en caldos aromáticos con pimienta negra, ajo y comino."
+      },
+      {
+        "question": "¿Se puede comer crudo?",
+        "answer": "Se recomienda consumirlo únicamente cocido en preparaciones culinarias tradicionales y evitar dosis altas crudas."
+      }
+    ],
+    "comparisonBestFor": "Bienestar Respiratorio y Fibra"
   }
 }

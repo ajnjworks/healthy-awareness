@@ -386,7 +386,7 @@ export default function MaintenancePage() {
               </h4>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-emerald-600" />
-                <span>info@healthyawareness.com</span>
+                <span>contact@healthyfoodawareness.com</span>
               </p>
               <p className="flex items-center gap-2">
                 <Clock className="w-3.5 h-3.5 text-emerald-600" />

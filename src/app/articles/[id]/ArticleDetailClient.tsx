@@ -10,6 +10,7 @@ import { Navbar } from '../../../components/layout/Navbar';
 import { Footer } from '../../../components/layout/Footer';
 import { Breadcrumb } from '../../../components/common/Breadcrumb';
 import { HeroBanner } from '../../../components/common/HeroBanner';
+import { ContributionBar } from '../../../components/common/ContributionBar';
 import {
   Clock,
   Calendar,
@@ -412,7 +413,7 @@ export default function ArticleDetailClient({
           <button
             type="button"
             onClick={() => setIsShareModalOpen(true)}
-            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shrink-0"
+            className="status-card-glow inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full border-2 border-emerald-400/80 dark:border-emerald-500/80 bg-emerald-50 dark:bg-emerald-950/80 text-xs font-extrabold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-all cursor-pointer shrink-0"
           >
             <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
             <span>{isTa ? 'கார்டைப் பகிர்க' : isHi ? 'कार्ड साझा करें' : isEs ? 'Compartir Tarjeta' : 'Share Card Template'}</span>
@@ -743,6 +744,8 @@ export default function ArticleDetailClient({
             )}
           </div>
         </div>
+
+        <ContributionBar type="article" locale={locale} />
       </main>
 
       <Footer locale={locale} />

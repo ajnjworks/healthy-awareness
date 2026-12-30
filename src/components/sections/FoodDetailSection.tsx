@@ -164,7 +164,11 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
               />
             </div>
             <div className="lg:col-span-6 flex">
-              <RecipeSuggestionsSection locale={locale} />
+              <RecipeSuggestionsSection
+                foodName={locale === 'en' ? foodData.name : undefined}
+                recipes={locale === 'en' ? foodData.recipes : undefined}
+                locale={locale}
+              />
             </div>
           </div>
 

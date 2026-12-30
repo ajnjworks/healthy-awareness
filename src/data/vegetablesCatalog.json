@@ -5692,6 +5692,57 @@
       ],
       "published": true,
       "image": "/vegetables/images/field-corn.webp"
+    },
+    {
+      "id": "yellow-berried-nightshade",
+      "name": "Yellow-Berried Nightshade",
+      "slug": "yellow-berried-nightshade",
+      "category": "Solanaceous vegetables",
+      "botanicalName": "Solanum virginianum",
+      "commonNames": [
+        "Kandang kathirikai",
+        "Kandankathiri",
+        "Kantakari",
+        "Yellow-Berried Nightshade",
+        "Thorny Nightshade",
+        "Wild Eggplant",
+        "Solanum xanthocarpum",
+        "கண்டங்கத்தரிக்காய்"
+      ],
+      "description": "Traditional prickly nightshade berry valued for respiratory comfort, plant antioxidants, and warming spiced broths",
+      "nutrition": {
+        "basis": "per 100 g edible portion, raw",
+        "calories_kcal": 38,
+        "carbohydrates_g": 7.4,
+        "fiber_g": 4.1,
+        "protein_g": 2.1,
+        "fat_g": 0.4,
+        "sugars_g": 1.4,
+        "potassium_mg": 280,
+        "vitaminC_mg": 16
+      },
+      "healthBenefits": [
+        "Respiratory & Throat Comfort",
+        "Digestive Balance",
+        "Antioxidant Defense"
+      ],
+      "cautions": "Handle prickly stems carefully before cooking, cook thoroughly in mild culinary portions, and avoid concentrated herbal extracts during pregnancy unless guided by a clinician.",
+      "servingSuggestions": "Simmer young seeded berries gently with black pepper, roasted garlic, cumin, and curry leaves into a soothing spiced broth.",
+      "selectionTips": "Choose firm, unblemished marbled green or golden berries without soft bruises; trim away calyx thorns carefully before slicing.",
+      "storageTips": "Keep fresh berries refrigerated in a breathable container for up to 4 days, or dry split berries completely for pantry storage.",
+      "season": "Year-round",
+      "images": {
+        "thumbnail": "/vegetables/images/yellow-berried-nightshade.webp",
+        "hero": "/vegetables/images/yellow-berried-nightshade.webp"
+      },
+      "seo": {
+        "title": "Yellow-Berried Nightshade - Health Benefits & Nutrition",
+        "description": "Explore the nutrition facts, phytonutrients, culinary uses, and respiratory benefits of Yellow-Berried Nightshade.",
+        "keywords": "yellow-berried nightshade, solanum virginianum, solanum xanthocarpum, kandang kathirikai, kantakari"
+      },
+      "sources": [],
+      "published": true,
+      "image": "/vegetables/images/yellow-berried-nightshade.webp"
     }
   ]
 }

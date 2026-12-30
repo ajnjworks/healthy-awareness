@@ -51,12 +51,16 @@ import {
   Sprout,
 } from 'lucide-react';
 import { useTheme } from '../../utils/useTheme';
+import { scoreSmartMatch } from '../../utils/smartSearchMatcher';
+import { isNonVegCategorySlug, useVegMode } from '../../utils/vegMode';
 
 interface CategoryItem {
   id: string;
   name: string;
+  enName?: string;
   count: number;
   description: string;
+  enDescription?: string;
   image: string;
   link: string;
   icon: React.ReactNode;
@@ -293,6 +297,7 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
   const isTa = locale === 'ta';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
+  const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Foods');
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('popular');
@@ -508,27 +513,40 @@ export default function HealthyFoodsClient({ locale = 'en' }: { locale?: Support
   const mainCategories: CategoryItem[] = isTa
     ? baseCategories.map((cat) => ({
         ...cat,
+        enName: cat.name,
+        enDescription: cat.description,
         name: TA_CATEGORY_TEXT[cat.id]?.name || cat.name,
         description: TA_CATEGORY_TEXT[cat.id]?.description || cat.description,
       }))
     : isHi
     ? baseCategories.map((cat) => ({
         ...cat,
+        enName: cat.name,
+        enDescription: cat.description,
         name: HI_CATEGORY_TEXT[cat.id]?.name || cat.name,
         description: HI_CATEGORY_TEXT[cat.id]?.description || cat.description,
       }))
     : isEs
       ? baseCategories.map((cat) => ({
           ...cat,
+          enName: cat.name,
+          enDescription: cat.description,
           name: ES_CATEGORY_TEXT[cat.id]?.name || cat.name,
           description: ES_CATEGORY_TEXT[cat.id]?.description || cat.description,
         }))
       : baseCategories;
 
   const filteredCategories = mainCategories.filter((cat) => {
-    if (searchQuery.trim() !== '') {
-      const q = searchQuery.toLowerCase();
-      return cat.name.toLowerCase().includes(q) || cat.description.toLowerCase().includes(q);
+    if (vegOnly && isNonVegCategorySlug(cat.id)) return false;
+    const q = searchQuery.trim();
+    if (q !== '') {
+      return (
+        scoreSmartMatch(q, {
+          name: cat.name,
+          secondary: [cat.enName || '', cat.id.replace(/-/g, ' ')],
+          body: [cat.description, cat.enDescription || ''],
+        }).score > 0
+      );
     }
     return true;
   });

@@ -10,6 +10,7 @@ import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { HeroBanner } from '../../components/common/HeroBanner';
+import { ContributionBar } from '../../components/common/ContributionBar';
 import { SortDropdown, SortOption } from '../../components/ui/SortDropdown';
 import {
   Search,
@@ -36,6 +37,8 @@ import {
 } from 'lucide-react';
 
 import enAllRecipesRaw from '../../data/allRecipesIndex.json';
+import { scoreSmartMatch } from '@/utils/smartSearchMatcher';
+import { useVegMode } from '@/utils/vegMode';
 
 const RECIPES_PER_PAGE = 12;
 
@@ -74,6 +77,7 @@ export default function RecipesClient({
   const isHi = locale === 'hi';
   const isTa = locale === 'ta';
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
+  const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Healthy Recipes');
   const [activeCategory, setActiveCategory] = useState('All Recipes');
   const [sortOrder, setSortOrder] = useState('Newest First');
@@ -196,6 +200,9 @@ export default function RecipesClient({
   const qLower = searchQuery.trim().toLowerCase();
   const filteredRecipes = recipesRaw
     .filter((recipe) => {
+      if (vegOnly && !(recipe.dietTags || []).includes('Vegetarian')) {
+        return false;
+      }
       if (activeCategory !== 'All Recipes' && recipe.category !== activeCategory) {
         return false;
       }
@@ -221,8 +228,18 @@ export default function RecipesClient({
         if (!hay.includes(ing)) return false;
       }
       if (qLower) {
-        const hay = `${recipe.title} ${recipe.foodName || ''} ${recipe.category} ${recipe.subCategory || ''} ${recipe.tag} ${recipe.description} ${recipe.id}`.toLowerCase();
-        if (!hay.includes(qLower)) return false;
+        const match = scoreSmartMatch(qLower, {
+          name: recipe.title,
+          secondary: [
+            recipe.foodName || '',
+            recipe.id.replace(/-/g, ' '),
+            recipe.category,
+            recipe.subCategory || '',
+            recipe.tag,
+          ],
+          body: [recipe.description],
+        });
+        if (match.score <= 0) return false;
       }
       return true;
     })
@@ -272,7 +289,11 @@ export default function RecipesClient({
     return pages;
   };
 
-  const popularTop5 = recipesRaw.slice(0, 5);
+  const popularTop5 = (
+    vegOnly
+      ? recipesRaw.filter((recipe) => (recipe.dietTags || []).includes('Vegetarian'))
+      : recipesRaw
+  ).slice(0, 5);
 
   return (
     <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
@@ -346,6 +367,8 @@ export default function RecipesClient({
           heroImage="/images/banners/recipes.webp"
           heroAlt={isTa ? 'புதிய சாலட் கிண்ணம் மற்றும் சத்தான சமையல்' : isHi ? 'ताज़ा सलाद कटोरा और पौष्टिक व्यंजन' : isEs ? 'Bol de ensalada fresca y receta saludable' : 'Healthy Recipe Salad Bowl'}
         />
+
+        <ContributionBar type="recipe" locale={locale} />
 
         {/* 2. CATEGORY FILTER CHIPS & SORT BAR */}
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">

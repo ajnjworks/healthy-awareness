@@ -37,6 +37,8 @@ jobs:
         run: npm install
 
       - name: Build Next.js static export
+        env:
+          NEXT_PUBLIC_GA_ID: G-36263MW1WM
         run: npm run build
 
       - name: Upload Pages artifact

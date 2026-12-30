@@ -47,7 +47,7 @@
     "subtitle": "Comunícate con nosotros a través de cualquiera de estos medios.",
     "email": {
       "title": "Escríbenos por Correo",
-      "address": "ajnjworks@gmail.com",
+      "address": "contact@healthyfoodawareness.com",
       "subtext": "Respondemos habitualmente en menos de 24 horas."
     },
     "call": {
@@ -56,8 +56,8 @@
       "subtext": "Lun – Vie, 9:00 AM – 6:00 PM (IST)"
     },
     "address": {
-      "title": "Nuestra Ubicación",
-      "location": "Healthy Awareness, 3rd Floor, Green View Building, Anna Nagar, Chennai – 600040, India"
+      "title": "Mesa Editorial y Comunidad",
+      "location": "Acompañamos a lectores de todo el mundo en varios idiomas. Envíanos recetas saludables, artículos o sugerencias cuando lo necesites."
     },
     "socialsTitle": "Síguenos"
   },
@@ -114,7 +114,7 @@
       },
       {
         "question": "¿Cómo reporto un dato incorrecto?",
-        "answer": "Si detectas algún error en un perfil nutricional o guía, escríbenos a info@healthyfoodawareness.com o usa el formulario superior."
+        "answer": "Si detectas algún error en un perfil nutricional o guía, escríbenos a contact@healthyfoodawareness.com o usa el formulario superior."
       },
       {
         "question": "¿Puedo colaborar con Healthy Awareness?",

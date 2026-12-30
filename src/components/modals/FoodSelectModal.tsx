@@ -4,6 +4,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { X, Search, Check, Star } from 'lucide-react';
 import { getLocaleFromPathname, type SupportedLocale } from '@/i18n/config';
+import { scoreSmartMatch } from '@/utils/smartSearchMatcher';
 
 export interface FoodSelectModalProps {
   isOpen: boolean;
@@ -15,7 +16,9 @@ export interface FoodSelectModalProps {
   allFoods: Array<{
     id: string;
     name: string;
+    enName?: string;
     category: string;
+    enCategory?: string;
     image: string;
     calories: string;
     rating: number;
@@ -51,15 +54,22 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
 
   // Filter foods by query and category
   const filteredFoods = useMemo(() => {
-    const q = searchQuery.toLowerCase().trim();
+    const q = searchQuery.trim();
     return allFoods.filter((food) => {
       const matchesCategory = selectedCategory === 'All' || food.category === selectedCategory;
-      const matchesQuery =
-        !q ||
-        food.name.toLowerCase().includes(q) ||
-        food.category.toLowerCase().includes(q) ||
-        food.id.toLowerCase().includes(q);
-      return matchesCategory && matchesQuery;
+      if (!matchesCategory) return false;
+      if (!q) return true;
+      return (
+        scoreSmartMatch(q, {
+          name: food.name,
+          secondary: [
+            food.enName || '',
+            food.category,
+            food.enCategory || '',
+            food.id.replace(/-/g, ' '),
+          ],
+        }).score > 0
+      );
     });
   }, [allFoods, searchQuery, selectedCategory]);
 

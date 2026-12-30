@@ -4,7 +4,11 @@ import React, { Suspense, useEffect, useRef } from 'react';
 import Script from 'next/script';
 import { usePathname, useSearchParams } from 'next/navigation';
 
-const RAW_GA_ID = (process.env.NEXT_PUBLIC_GA_ID || '').trim();
+const DEFAULT_PRODUCTION_GA_ID = 'G-36263MW1WM';
+const RAW_GA_ID = (
+  process.env.NEXT_PUBLIC_GA_ID ||
+  (process.env.NODE_ENV === 'production' ? DEFAULT_PRODUCTION_GA_ID : '')
+).trim();
 const GA_ID = /^G-[A-Z0-9]+$/i.test(RAW_GA_ID) ? RAW_GA_ID : '';
 
 declare global {
