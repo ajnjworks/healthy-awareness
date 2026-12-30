@@ -1,0 +1,110 @@
+[
+  {
+    "id": "green-detox-smoothie",
+    "title": "பசுமை ஆன்டிஆக்ஸிடன்ட் ஸ்மூத்தி",
+    "category": "காலை உணவு",
+    "prepTime": "5 நிமிடங்கள்",
+    "calories": "110 kcal",
+    "difficulty": "எளிது",
+    "tag": "ஆரோக்கியம்",
+    "description": "கீரைகள், இயற்கை நார்ச்சத்து மற்றும் ஆன்டிஆக்ஸிடன்ட்கள் நிறைந்த புத்துணர்ச்சி பானம்.",
+    "image": "/recipes/images/green-detox-smoothie.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800"
+  },
+  {
+    "id": "oats-berry-bowl",
+    "title": "ஓட்ஸ் மற்றும் பெர்ரி சத்து கிண்ணம்",
+    "category": "காலை உணவு",
+    "prepTime": "10 நிமிடங்கள்",
+    "calories": "210 kcal",
+    "difficulty": "சூப்பர் உணவு",
+    "tag": "அதிக நார்ச்சத்து",
+    "description": "சிறப்பான காலைத் தொடக்கத்திற்கு நார்ச்சத்து நிறைந்த ஓட்ஸ், பெர்ரிகள், பாதாம் மற்றும் விதைகள்.",
+    "image": "/recipes/images/oats-berry-bowl.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800"
+  },
+  {
+    "id": "quinoa-veggie-bowl",
+    "title": "கினோவா மற்றும் வறுத்த காய்கறி கிண்ணம்",
+    "category": "மதிய உணவு",
+    "prepTime": "20 நிமிடங்கள்",
+    "calories": "290 kcal",
+    "difficulty": "விரைவானது",
+    "tag": "அதிக புரதம்",
+    "description": "எலுமிச்சை-ஆலிவ் சுவைச்சாறுடன் வண்ணமயமான காய்கறிகள் மற்றும் புரதம் நிறைந்த கினோவா.",
+    "image": "/recipes/images/quinoa-veggie-bowl.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800"
+  },
+  {
+    "id": "moong-dal-soup",
+    "title": "பாசிப்பருப்பு நல சூப்",
+    "category": "மதிய உணவு",
+    "prepTime": "5 நிமிடங்கள்",
+    "calories": "140 kcal",
+    "difficulty": "எளிது",
+    "tag": "எளிய செரிமானம்",
+    "description": "எந்த வேளைக்கும் ஏற்ற எளிதில் செரிமானமாகும், இதமான மற்றும் புரதம் நிறைந்த பாசிப்பருப்பு சூப்.",
+    "image": "/recipes/images/moong-dal-soup.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800"
+  },
+  {
+    "id": "stuffed-bell-peppers",
+    "title": "மசாலா நிரப்பிய குடைமிளகாய்",
+    "category": "இரவு உணவு",
+    "prepTime": "30 நிமிடங்கள்",
+    "calories": "240 kcal",
+    "difficulty": "நடுத்தரம்",
+    "tag": "அதிக நார்ச்சத்து",
+    "description": "காய்கறிகள், கினோவா மற்றும் பாரம்பரிய நறுமண மசாலாக்கள் நிரப்பி வாட்டிய குடைமிளகாய்.",
+    "image": "/recipes/images/stuffed-bell-peppers.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800"
+  },
+  {
+    "id": "paneer-tikka",
+    "title": "புதினா சட்னியுடன் பனீர் டிக்கா",
+    "category": "இரவு உணவு",
+    "prepTime": "25 நிமிடங்கள்",
+    "calories": "260 kcal",
+    "difficulty": "விரைவானது",
+    "tag": "அதிக புரதம்",
+    "description": "குறைந்த எண்ணெயில் வாட்டி புதிய புதினா சட்னியுடன் பரிமாறப்படும் புரதம் நிறைந்த பனீர்.",
+    "image": "/recipes/images/paneer-tikka.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800"
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "மொறுமொறுப்பான வறுத்த கொண்டைக்கடலை",
+    "category": "சிற்றுண்டி",
+    "prepTime": "25 நிமிடங்கள்",
+    "calories": "180 kcal",
+    "difficulty": "எளிது",
+    "tag": "அதிக புரதம்",
+    "description": "மாலை நேரத்திற்கு ஏற்ற புரதம் மற்றும் நார்ச்சத்து மிகுந்த மொறுமொறுப்பான ஆரோக்கிய சிற்றுண்டி.",
+    "image": "/recipes/images/roasted-chickpeas.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800"
+  },
+  {
+    "id": "fruit-chaat",
+    "title": "எலுமிச்சை-சீரக புதிய பழக் கலவை",
+    "category": "சிற்றுண்டி",
+    "prepTime": "10 நிமிடங்கள்",
+    "calories": "130 kcal",
+    "difficulty": "சூப்பர் உணவு",
+    "tag": "வைட்டமின் நிறைந்தது",
+    "description": "பருவகால பழங்களுடன் எலுமிச்சை மற்றும் வறுத்த சீரகம் சேர்த்த புளிப்பும் இனிப்பும் கலந்த சத்துணவு.",
+    "image": "/recipes/images/fruit-chaat.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800"
+  },
+  {
+    "id": "chia-pudding",
+    "title": "சியா விதை மற்றும் பெர்ரி புடிங்",
+    "category": "இனிப்பு",
+    "prepTime": "15 நிமிடங்கள்",
+    "calories": "190 kcal",
+    "difficulty": "எளிது",
+    "tag": "ஒமேகா-3 நிறைந்தது",
+    "description": "ஊறவைத்த சியா விதைகள், புதிய பெர்ரிகள் மற்றும் இயற்கை தேன் சேர்த்த சத்தான இனிப்பு வகை.",
+    "image": "/recipes/images/chia-pudding.webp",
+    "badgeColor": "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/80 dark:text-sky-300 dark:border-sky-800"
+  }
+]

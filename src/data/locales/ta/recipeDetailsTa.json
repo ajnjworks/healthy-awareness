@@ -1,0 +1,506 @@
+[
+  {
+    "id": "green-detox-smoothie",
+    "title": "புதிய பசுமை ஆன்டிஆக்ஸிடன்ட் ஸ்மூத்தி",
+    "category": "காலை உணவு",
+    "prepTime": "5 நிமிடம்",
+    "cookTime": "0 நிமிடம்",
+    "totalTime": "5 நிமிடம்",
+    "servings": "1 பரிமாறல்",
+    "calories": "110 kcal",
+    "difficulty": "எளிது",
+    "tag": "ஆரோக்கியமானது",
+    "description": "பசலைக்கீரை, இயற்கை நார்ச்சத்து, வைட்டமின் C மற்றும் தாவர ஆன்டிஆக்ஸிடன்ட்கள் நிறைந்த புத்துணர்ச்சி பானம்; நாளை நீர்ச்சத்தோடும் தூய ஆற்றலோடும் தொடங்க உதவுகிறது.",
+    "image": "/recipes/images/green-detox-smoothie.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "ingredients": [
+      "1 கப் நன்கு கழுவிய புதிய பசலைக்கீரை இலைகள்",
+      "1/2 நடுத்தர வெள்ளரிக்காய் (நறுக்கியது)",
+      "1/2 பச்சை ஆப்பிள் (துண்டுகளாக்கியது)",
+      "1/2 புதிய எலுமிச்சைச் சாறு",
+      "1 சிறிய துண்டு புதிய இஞ்சி (1 செ.மீ)",
+      "200 மி.லி சுத்தமான நீர் அல்லது புதிய இளநீர்",
+      "1 தேக்கரண்டி சியா விதைகள்"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "புதிய பொருட்களைக் கழுவி நறுக்கவும்",
+        "instruction": "பசலைக்கீரை, வெள்ளரிக்காய் மற்றும் ஆப்பிளை நன்கு கழுவி, ஆப்பிளையும் வெள்ளரியையும் நடுத்தரத் துண்டுகளாக நறுக்கவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "முதலில் கீரையும் நீரும் அரைக்கவும்",
+        "instruction": "மிக்ஸியில் பசலைக்கீரையையும் நீர் அல்லது இளநீரையும் சேர்த்து 20 வினாடிகள் அரைத்து மென்மையான பச்சை அடித்தளத்தை உருவாக்கவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "பழம், இஞ்சி மற்றும் எலுமிச்சை சேர்க்கவும்",
+        "instruction": "ஆப்பிள், வெள்ளரி, இஞ்சி மற்றும் எலுமிச்சைச் சாறு சேர்த்து முழுமையாக மென்மையாகும் வரை அரைக்கவும்."
+      },
+      {
+        "stepNumber": 4,
+        "title": "சியா விதை தூவி உடனே பருகவும்",
+        "instruction": "வைட்டமின் C-யைப் பாதுகாக்க உடனே கண்ணாடிக் குவளையில் ஊற்றி மேலே சியா விதைகள் தூவிப் பருகவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "110", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "நார்ச்சத்து", "value": "4.5", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "வைட்டமின் C", "value": "34", "unit": "மி.கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "பொட்டாசியம்", "value": "420", "unit": "மி.கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "அரைப்பதற்கு முன் புதிய எலுமிச்சை பிழிவது பசலைக்கீரையின் இரும்பு உறிஞ்சுதலை உயர்த்துவதோடு பச்சை நிறத்தைக் காக்கும்.",
+      "இலை மற்றும் ஆப்பிளின் ப்ரீபயாடிக் நார்ச்சத்தை முழுமையாகப் பெற வடிகட்டாமல் குடிக்கவும்.",
+      "கிரீம் போன்ற அடர்த்தி வேண்டுமானால் 1/4 பழுத்த அவகேடோ சேர்க்கலாம்."
+    ],
+    "foodId": "spinach",
+    "foodName": "பசலைக்கீரை",
+    "foodUrl": "/ta/healthy-foods/greens/spinach/",
+    "foodImage": "/vegetables/images/spinach.webp",
+    "foodCategory": "பசுமைக் கீரைகள்"
+  },
+  {
+    "id": "oats-berry-bowl",
+    "title": "ஓட்ஸ் மற்றும் பெர்ரி சத்துணவு கிண்ணம்",
+    "category": "காலை உணவு",
+    "prepTime": "10 நிமிடம்",
+    "cookTime": "5 நிமிடம்",
+    "totalTime": "10 நிமிடம்",
+    "servings": "1 பரிமாறல்",
+    "calories": "210 kcal",
+    "difficulty": "சூப்பர் உணவு",
+    "tag": "அதிக நார்ச்சத்து",
+    "description": "நீண்ட நேரப் பசியின்மையையும் சீரான ஆற்றலையும் தரும் பீட்டா-குளுக்கான் முழு ஓட்ஸ் உடன் ஆன்டிஆக்ஸிடன்ட் பெர்ரி, பாதாம் மற்றும் விதைகள்.",
+    "image": "/recipes/images/oats-berry-bowl.webp",
+    "badgeColor": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/80 dark:text-emerald-300 dark:border-emerald-800",
+    "ingredients": [
+      "1/2 கப் (45 கி) முழு ரோல்டு ஓட்ஸ்",
+      "1 கப் (240 மி.லி) நீர் அல்லது சர்க்கரையில்லாப் பாதாம் பால்",
+      "1/2 கப் புதிய புளூபெர்ரி மற்றும் ஸ்ட்ராபெர்ரி",
+      "1 மேசைக்கரண்டி நறுக்கிய பாதாம் அல்லது வால்நட்",
+      "1 தேக்கரண்டி வறுத்துப் பொடித்த ஆளி விதை",
+      "1 சிட்டிகை தூய இலவங்கப்பட்டைத் தூள்"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "ஓட்ஸை மிதமான தீயில் வேகவைக்கவும்",
+        "instruction": "நீர் அல்லது தாவரப் பாலைக் கொதிக்கவிட்டு ஓட்ஸ் சேர்த்துக் குறைந்த தீயில் கிளறி 4-5 நிமிடம் வேகவிடவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "இலவங்கப்பட்டை சேர்க்கவும்",
+        "instruction": "ஓட்ஸ் மென்மையாகி அடர்த்தியானதும் இறக்கி இலவங்கப்பட்டைத் தூளைக் கலக்கவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "பெர்ரி மற்றும் விதைகளால் அலங்கரிக்கவும்",
+        "instruction": "கிண்ணத்தில் பரிமாறி மேலே புளூபெர்ரி, ஸ்ட்ராபெர்ரி, பாதாம் மற்றும் பொடித்த ஆளி விதை சேர்த்து உண்க."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "210", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "நார்ச்சத்து", "value": "6.5", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "புரதம்", "value": "7.2", "unit": "கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "பீட்டா-குளுக்கான்", "value": "2.0", "unit": "கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "இனிப்பு கலந்த உடனடி ஓட்ஸ் பாக்கெட்டுகளுக்குப் பதில் முழு ரோல்டு அல்லது ஸ்டீல்-கட் ஓட்ஸைத் தேர்ந்தெடுக்கவும்.",
+      "ஆளி விதையின் ஒமேகா-3 (ALA) சத்தைக் காக்கச் சமைத்த பின் மேலே தூவிச் சாப்பிடவும்.",
+      "கூடுதல் புரதத்திற்கு 1 மேசைக்கரண்டி சாதாரணக் கெட்டித் தயிர் சேர்க்கலாம்."
+    ],
+    "foodId": "oats",
+    "foodName": "ஓட்ஸ்",
+    "foodUrl": "/ta/healthy-foods/grains-cereals/oats/",
+    "foodImage": "/groceries/images/oats.webp",
+    "foodCategory": "தானியங்கள் & சிறுதானியங்கள்"
+  },
+  {
+    "id": "quinoa-veggie-bowl",
+    "title": "கினோவா மற்றும் வதக்கிய காய்கறி கிண்ணம்",
+    "category": "மதிய உணவு",
+    "prepTime": "10 நிமிடம்",
+    "cookTime": "15 நிமிடம்",
+    "totalTime": "20 நிமிடம்",
+    "servings": "2 பரிமாறல்",
+    "calories": "290 kcal",
+    "difficulty": "விரைவானது",
+    "tag": "உயர் புரதம்",
+    "description": "முழுத் தாவரப் புரதம் நிறைந்த கினோவா, ஆவியில் வேகவைத்த காய்கறிகள், வெண்ணெய் போன்ற அவகேடோ மற்றும் எலுமிச்சை-ஆலிவ் எண்ணெய் சுவை.",
+    "image": "/recipes/images/quinoa-veggie-bowl.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "ingredients": [
+      "1 கப் நன்கு கழுவிய கினோவா",
+      "2 கப் நீர் அல்லது உப்பு குறைந்த காய்கறிச் சாறு",
+      "1 கப் ஆவியில் வேகவைத்த புரோக்கோலி பூக்கள்",
+      "1/2 சிவப்புக் குடைமிளகாய் (மெல்லிய துண்டுகள்)",
+      "1/2 அவகேடோ (நறுக்கியது)",
+      "1 மேசைக்கரண்டி குளிர் அழுத்தப்பட்ட ஆலிவ் எண்ணெய்",
+      "1/2 எலுமிச்சைச் சாறு மற்றும் சிட்டிகை கருமிளகு"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "கினோவாவைக் கழுவி வேகவைக்கவும்",
+        "instruction": "சப்போனின் கசப்பு நீங்க கினோவாவை ஓடும் நீரில் 30 வினாடி கழுவி, மூடி போட்டுக் குறைந்த தீயில் 15 நிமிடம் வேகவிடவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "காய்கறிகளைத் தயார் செய்யவும்",
+        "instruction": "புரோக்கோலியை 3-4 நிமிடம் ஆவியில் வேகவைத்துப் பச்சை நிறம் காக்கவும்; குடைமிளகாயை மெல்லியதாக நறுக்கவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "கிண்ணத்தில் அடுக்கிப் பரிமாறவும்",
+        "instruction": "வெதுவெதுப்பான கினோவா, புரோக்கோலி, சிவப்புக் குடைமிளகாய், அவகேடோவை அடுக்கி மேலே ஆலிவ் எண்ணெய், எலுமிச்சை மற்றும் மிளகு சேர்க்கவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "290", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "புரதம்", "value": "10.5", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "நார்ச்சத்து", "value": "6.8", "unit": "கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "ஆரோக்கியக் கொழுப்பு", "value": "9.0", "unit": "கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "கினோவாவை நன்கு கழுவுவதால் வெளிப்புற சப்போனின் கசப்பு முற்றிலுமாக நீங்கும்.",
+      "புதிய எலுமிச்சைப் பிழிவதால் கினோவா மற்றும் புரோக்கோலியின் தாவர இரும்பு நன்கு உடலில் சேரும்."
+    ],
+    "foodId": "quinoa",
+    "foodName": "கினோவா",
+    "foodUrl": "/ta/healthy-foods/grains-cereals/quinoa/",
+    "foodImage": "/groceries/images/quinoa.webp",
+    "foodCategory": "தானியங்கள் & சிறுதானியங்கள்"
+  },
+  {
+    "id": "moong-dal-soup",
+    "title": "இலகுவான பாசிப்பருப்பு சூப்",
+    "category": "மதிய உணவு",
+    "prepTime": "5 நிமிடம்",
+    "cookTime": "15 நிமிடம்",
+    "totalTime": "20 நிமிடம்",
+    "servings": "2 பரிமாறல்",
+    "calories": "140 kcal",
+    "difficulty": "எளிது",
+    "tag": "செரிமான நட்பு",
+    "description": "மஞ்சள், சீரகம் மற்றும் புதிய இஞ்சி மணம் கமழும் சூடான பாசிப்பருப்பு சூப்; வயிற்றுக்கும் எளிய செரிமானத்திற்கும் மிகவும் இதமானது.",
+    "image": "/recipes/images/moong-dal-soup.webp",
+    "badgeColor": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/80 dark:text-amber-300 dark:border-amber-800",
+    "ingredients": [
+      "1/2 கப் கழுவிய மஞ்சள் பாசிப்பருப்பு",
+      "3 கப் நீர் அல்லது இலகு காய்கறிச் சாறு",
+      "1/2 தேக்கரண்டி மஞ்சள் தூள்",
+      "1 தேக்கரண்டி துருவிய புதிய இஞ்சி",
+      "2 பூண்டுப் பல் பொடியாக நறுக்கியது & சிட்டிகை சீரகம்",
+      "1 தேக்கரண்டி சுத்தப் பசு நெய் அல்லது நல்லெண்ணெய்",
+      "நறுக்கிய கொத்தமல்லி இலை & எலுமிச்சைச் சாறு"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "மசாலா தாளிப்பு தயார் செய்யவும்",
+        "instruction": "பாத்திரத்தில் 1 தேக்கரண்டி நெய்/எண்ணெய் சூடாக்கிச் சீரகம், பூண்டு மற்றும் இஞ்சியை 45 வினாடி குறைந்த தீயில் வதக்கவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "மஞ்சளுடன் பருப்பை வேகவைக்கவும்",
+        "instruction": "கழுவிய பாசிப்பருப்பு, மஞ்சள் மற்றும் நீர் சேர்த்துப் பருப்பு மென்மையாகக் குழையும் வரை 15 நிமிடம் வேகவிடவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "கொத்தமல்லி & எலுமிச்சையோடு சூடாகப் பரிமாறவும்",
+        "instruction": "விரும்பினால் மசித்து மேலே கொத்தமல்லி மற்றும் எலுமிச்சைச் சாறு சேர்த்துச் சூடாக அருந்தவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "140", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "புரதம்", "value": "9.2", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "நார்ச்சத்து", "value": "5.4", "unit": "கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "ஃபோலேட்", "value": "95", "unit": "மை.கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "மஞ்சளின் குர்குமின் உறிஞ்சுதலைப் பல மடங்கு கூட்டச் சிட்டிகை கருமிளகுத் தூள் சேர்க்கவும்.",
+      "இலகு இரவு உணவிற்கும் உடல் தேற்றத்திற்கும் மிகச் சிறந்த எளிய சூப் இது."
+    ],
+    "foodId": "turmeric",
+    "foodName": "மஞ்சள்",
+    "foodUrl": "/ta/healthy-foods/spices/turmeric/",
+    "foodImage": "/spices/images/turmeric.webp",
+    "foodCategory": "மசாலா & மூலிகைகள்"
+  },
+  {
+    "id": "stuffed-bell-peppers",
+    "title": "கினோவா நிரப்பிய சிவப்புக் குடைமிளகாய்",
+    "category": "இரவு உணவு",
+    "prepTime": "15 நிமிடம்",
+    "cookTime": "20 நிமிடம்",
+    "totalTime": "30 நிமிடம்",
+    "servings": "2 பரிமாறல்",
+    "calories": "240 kcal",
+    "difficulty": "நடுத்தரம்",
+    "tag": "அதிக நார்ச்சத்து",
+    "description": "வேகவைத்த கினோவா, வெங்காயம், பசலைக்கீரை, கொண்டைக்கடலை மற்றும் மூலிகைகளை நிரப்பிச் சுட்ட சிவப்புக் குடைமிளகாய்.",
+    "image": "/recipes/images/stuffed-bell-peppers.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800",
+    "ingredients": [
+      "2 பெரிய சிவப்புக் குடைமிளகாய் (இரண்டாக வெட்டி விதை நீக்கியது)",
+      "1 கப் வேகவைத்த கினோவா",
+      "1/2 கப் வேகவைத்த கொண்டைக்கடலை",
+      "1/2 வெங்காயம் பொடியாக நறுக்கியது",
+      "1 கப் நறுக்கிய பசலைக்கீரை",
+      "1 மேசைக்கரண்டி ஆலிவ் எண்ணெய்",
+      "கருமிளகு மற்றும் ஓரிகானோ இலை தேவையான அளவு"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "உள் மசாலா தயார் செய்யவும்",
+        "instruction": "ஆலிவ் எண்ணெயில் வெங்காயத்தை 3 நிமிடம் வதக்கி, பசலைக்கீரை, கொண்டைக்கடலை, கினோவா, ஓரிகானோ மற்றும் மிளகு சேர்த்துக் கலக்கவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "குடைமிளகாயில் நிரப்பிச் சுடவும்",
+        "instruction": "மிளகாய்க் கிண்ணங்களில் கலவையை நிரப்பி 190°C வெப்பத்தில் 18-20 நிமிடம் மென்மையாகும் வரை பேக் செய்யவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "சூடாகப் பரிமாறவும்",
+        "instruction": "வெளியே எடுத்து மேலே கொத்தமல்லி அல்லது பார்ஸ்லி தூவி உடனே பரிமாறவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "240", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "புரதம்", "value": "9.8", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "நார்ச்சத்து", "value": "7.1", "unit": "கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "வைட்டமின் C", "value": "120", "unit": "மி.கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "அதிக நேரம் சமைக்காததால் குடைமிளகாயின் வைட்டமின் C பாதுகாக்கப்பட்டு இயற்கை இனிப்பு வெளிப்படும்.",
+      "இரவு உணவு விரைவாகச் செய்ய உள்ளே நிரப்பும் கலவையை முன்கூட்டியே தயார் செய்து வைக்கலாம்."
+    ],
+    "foodId": "bell-pepper-red",
+    "foodName": "சிவப்புக் குடைமிளகாய்",
+    "foodUrl": "/ta/healthy-foods/vegetables/bell-pepper-red/",
+    "foodImage": "/vegetables/images/bell-pepper-red.webp",
+    "foodCategory": "காய்கறிகள்"
+  },
+  {
+    "id": "paneer-tikka",
+    "title": "தவா மசாலா பன்னீர் டிக்கா",
+    "category": "இரவு உணவு",
+    "prepTime": "15 நிமிடம்",
+    "cookTime": "10 நிமிடம்",
+    "totalTime": "25 நிமிடம்",
+    "servings": "2 பரிமாறல்",
+    "calories": "260 kcal",
+    "difficulty": "விரைவானது",
+    "tag": "உயர் புரதம்",
+    "description": "கெட்டித் தயிர், மஞ்சள் மற்றும் நறுமண மசாலாக்களில் ஊறவைத்துக் குடைமிளகாயோடு தவாவில் குறைந்த எண்ணெயில் சுட்ட புரதப் பன்னீர்.",
+    "image": "/recipes/images/paneer-tikka.webp",
+    "badgeColor": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/80 dark:text-rose-300 dark:border-rose-800",
+    "ingredients": [
+      "180 கி புதிய பன்னீர் (சதுரத் துண்டுகள்)",
+      "3 மேசைக்கரண்டி சர்க்கரையில்லா கிரீக் கெட்டித் தயிர்",
+      "1/2 தேக்கரண்டி மஞ்சள் & 1/2 தேக்கரண்டி வறுத்த சீரகத்தூள்",
+      "1 தேக்கரண்டி அரைத்த இஞ்சி-பூண்டு விழுது",
+      "1/2 சிவப்புக் குடைமிளகாய் & 1/2 வெங்காயம் துண்டுகள்",
+      "1 தேக்கரண்டி ஆலிவ் எண்ணெய் & எலுமிச்சைச் சாறு"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "தயிர்-மசாலாவில் ஊறவைக்கவும்",
+        "instruction": "கிரீக் தயிர், மஞ்சள், சீரகம், இஞ்சி-பூண்டு மற்றும் எலுமிச்சைச் சாற்றைக் கலந்து பன்னீர் மற்றும் காய்கறிகளில் தடவவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "தவாவில் பொன்னிறமாகச் சுடவும்",
+        "instruction": "தவாவில் சில துளி எண்ணெய் தடவி இருபுறமும் 3-4 நிமிடம் பொன்னிறமாகச் சுட்டெடுக்கவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "புதினா சட்னி & எலுமிச்சையுடன் பரிமாறவும்",
+        "instruction": "புதிய புதினா சட்னி மற்றும் எலுமிச்சைப் பிழிந்து சூடாகப் பரிமாறவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "260", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "புரதம்", "value": "16.5", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "கால்சியம்", "value": "240", "unit": "மி.கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "கார்போஹைட்ரேட்", "value": "6.0", "unit": "கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "தயிரில் ஊறவைப்பதால் தவாவில் சுடும்போது பன்னீர் வறண்டு போகாமல் மென்மையாக இருக்கும்.",
+      "கூடுதல் நார்ச்சத்திற்குப் பச்சைக் காய்கறி சாலட்டுடன் சேர்த்து உண்க."
+    ],
+    "foodId": "plain-greek-yogurt",
+    "foodName": "கிரீக் கெட்டித் தயிர்",
+    "foodUrl": "/ta/healthy-foods/dairy/plain-greek-yogurt/",
+    "foodImage": "/dairy/images/plain-greek-yogurt.webp",
+    "foodCategory": "பால் & பால் பொருட்கள்"
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "மொறுமொறுப்பான வறுத்த கொண்டைக்கடலை",
+    "category": "சிற்றுண்டி",
+    "prepTime": "5 நிமிடம்",
+    "cookTime": "20 நிமிடம்",
+    "totalTime": "25 நிமிடம்",
+    "servings": "2 பரிமாறல்",
+    "calories": "180 kcal",
+    "difficulty": "எளிது",
+    "tag": "உயர் புரதம்",
+    "description": "வேகவைத்த கொண்டைக்கடலை, ஆலிவ் எண்ணெய் மற்றும் மசாலாக்களால் தயாரிக்கப்படும் மொறுமொறுப்பான ஆரோக்கியச் சிற்றுண்டி; வறுத்த சிப்ஸ்களுக்குச் சிறந்த மாற்று.",
+    "image": "/recipes/images/roasted-chickpeas.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800",
+    "ingredients": [
+      "1 கப் வேகவைத்து நீர் வடித்த கொண்டைக்கடலை",
+      "1 மேசைக்கரண்டி ஆலிவ் எண்ணெய்",
+      "1/2 தேக்கரண்டி மஞ்சள் & 1/2 தேக்கரண்டி சீரகத்தூள்",
+      "1/4 தேக்கரண்டி கருமிளகுத் தூள்",
+      "1 சிட்டிகை இந்துப்பு அல்லது கல் உப்பு"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "கடலையின் ஈரப்பதத்தைத் துடைக்கவும்",
+        "instruction": "வேகவைத்த கொண்டைக்கடலையைச் சுத்தமான துணியில் பரப்பி ஈரப்பதம் முழுதும் உலரவிடவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "எண்ணெய் & மசாலா கலக்கவும்",
+        "instruction": "கிண்ணத்தில் ஆலிவ் எண்ணெய், மஞ்சள், சீரகம், மிளகு மற்றும் உப்பு சேர்த்து நன்கு பிரட்டவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "பொன்னிறமாக வறுத்தெடுக்கவும்",
+        "instruction": "195°C வெப்பத்தில் 18-22 நிமிடம் மொறுமொறுப்பாகும் வரை வறுத்து, நடுவில் ஒருமுறை கிளறிவிடவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "180", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "புரதம்", "value": "8.4", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "நார்ச்சத்து", "value": "6.5", "unit": "கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "ஆரோக்கியக் கொழுப்பு", "value": "6.2", "unit": "கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "வறுப்பதற்கு முன் ஈரத்தை முழுதும் துடைப்பதே நன்கு மொறுமொறுப்பாக வருவதற்கு முக்கியம்.",
+      "வறுத்த பின் 5 நிமிடம் ஆறவிடுவதால் இன்னும் மொறுமொறுப்பாகும்."
+    ],
+    "foodId": "chickpeas",
+    "foodName": "கொண்டைக்கடலை",
+    "foodUrl": "/ta/healthy-foods/pulses/chickpeas/",
+    "foodImage": "/pulses/images/chickpeas.webp",
+    "foodCategory": "பருப்பு வகைகள்"
+  },
+  {
+    "id": "fruit-chaat",
+    "title": "எலுமிச்சை-புதினா புதிய பழச் சாலட்",
+    "category": "சிற்றுண்டி",
+    "prepTime": "10 நிமிடம்",
+    "cookTime": "0 நிமிடம்",
+    "totalTime": "10 நிமிடம்",
+    "servings": "2 பரிமாறல்",
+    "calories": "130 kcal",
+    "difficulty": "சூப்பர் உணவு",
+    "tag": "வைட்டமின் நிறைந்தது",
+    "description": "புதிய எலுமிச்சைச் சாறு, புதினா மற்றும் கருமிளகோடு ஆப்பிள், வாழைப்பழம், மாதுளை மற்றும் ஆரஞ்சு இணைந்த புத்துணர்ச்சி பருவப் பழக்கலவை.",
+    "image": "/recipes/images/fruit-chaat.webp",
+    "badgeColor": "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/80 dark:text-purple-300 dark:border-purple-800",
+    "ingredients": [
+      "1 ஆப்பிள் (நறுக்கியது)",
+      "1 பழுத்த வாழைப்பழம் (வட்டத் துண்டுகள்)",
+      "1/2 கப் புதிய மாதுளை முத்துகள்",
+      "1 ஆரஞ்சு (சுளைகள் பிரித்தது)",
+      "1/2 புதிய எலுமிச்சைச் சாறு",
+      "நறுக்கிய புதினா இலை & சிட்டிகை கருமிளகு"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "பழங்களைக் கழுவி நறுக்கவும்",
+        "instruction": "அனைத்துப் பழங்களையும் கழுவி ஆப்பிள், வாழைப்பழத்தைத் துண்டுகளாக்கி மாதுளை முத்துகளைப் பிரிக்கவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "நிறம் மாறாமல் எலுமிச்சை பிழியவும்",
+        "instruction": "நறுக்கிய ஆப்பிள் மற்றும் வாழைப்பழத்தின் மீது உடனே எலுமிச்சைச் சாறு தூவவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "புதினா சேர்த்து உடனே பரிமாறவும்",
+        "instruction": "ஆரஞ்சு, மாதுளை, புதினா மற்றும் கருமிளகு சேர்த்து மென்மையாகக் கலந்து உடனே உண்க."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "130", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "நார்ச்சத்து", "value": "4.8", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "வைட்டமின் C", "value": "45", "unit": "மி.கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "பொட்டாசியம்", "value": "340", "unit": "மி.கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "எலுமிச்சைச் சாறு ஆப்பிள் கறுப்பதைத் தடுத்து வைட்டமின் C-யையும் அதிகரிக்கிறது.",
+      "நீண்ட நேரப் பசியின்மைக்கு மேலே பூசணி அல்லது சூரியகாந்தி விதைகளைத் தூவலாம்."
+    ],
+    "foodId": "apple",
+    "foodName": "ஆப்பிள்",
+    "foodUrl": "/ta/healthy-foods/fruits/apple/",
+    "foodImage": "/fruits/images/apple.webp",
+    "foodCategory": "பழங்கள்"
+  },
+  {
+    "id": "chia-pudding",
+    "title": "சியா விதை மற்றும் பெர்ரி புட்டிங்",
+    "category": "இனிப்பு",
+    "prepTime": "15 நிமிடம்",
+    "cookTime": "0 நிமிடம்",
+    "totalTime": "15 நிமிடம்",
+    "servings": "1 பரிமாறல்",
+    "calories": "190 kcal",
+    "difficulty": "எளிது",
+    "tag": "ஒமேகா-3 நிறைந்தது",
+    "description": "சுத்திகரிக்கப்பட்ட வெள்ளைச் சர்க்கரை இல்லாமல் இலவங்கப்பட்டை, பெர்ரி பழங்கள் மற்றும் இயற்கைத் தேன் சேர்த்த கிரீம் போன்ற சியா புட்டிங்.",
+    "image": "/recipes/images/chia-pudding.webp",
+    "badgeColor": "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/80 dark:text-sky-300 dark:border-sky-800",
+    "ingredients": [
+      "2 மேசைக்கரண்டி (24 கி) சியா விதைகள்",
+      "180 மி.லி சர்க்கரையில்லாப் பாதாம் பால் அல்லது நீர்த்த தயிர்",
+      "1 தேக்கரண்டி இயற்கைத் தேன் (விருப்பத்திற்கு)",
+      "1/4 தேக்கரண்டி தூய இலவங்கப்பட்டை",
+      "1/3 கப் புதிய புளூபெர்ரி மற்றும் ஸ்ட்ராபெர்ரி"
+    ],
+    "instructions": [
+      {
+        "stepNumber": 1,
+        "title": "சியா விதைகளைப் பாலுடன் கலக்கவும்",
+        "instruction": "கண்ணாடிக் குடுவையில் சியா விதை, பாதாம் பால், இலவங்கப்பட்டை மற்றும் தேன் சேர்த்து நன்கு கலக்கவும்."
+      },
+      {
+        "stepNumber": 2,
+        "title": "கெட்டியாகும் வரை ஊறவிடவும்",
+        "instruction": "5 நிமிடம் கழித்துக் கட்டியின்றி மீண்டும் ஒருமுறை கிளறி, குறைந்தது 2 மணி நேரம் அல்லது இரவு முழுவதும் குளிரூட்டவும்."
+      },
+      {
+        "stepNumber": 3,
+        "title": "புதிய பெர்ரிகளுடன் பரிமாறவும்",
+        "instruction": "மேலே புதிய புளூபெர்ரி மற்றும் ஸ்ட்ராபெர்ரி அடுக்கிச் சுவைக்கவும்."
+      }
+    ],
+    "nutritionHighlights": [
+      { "label": "கலோரி", "value": "190", "unit": "kcal", "color": "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+      { "label": "நார்ச்சத்து", "value": "9.2", "unit": "கி", "color": "bg-sky-50 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+      { "label": "ஒமேகா-3 (ALA)", "value": "4.2", "unit": "கி", "color": "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300" },
+      { "label": "கால்சியம்", "value": "165", "unit": "மி.கி", "color": "bg-purple-50 text-purple-700 dark:bg-purple-950/60 dark:text-purple-300" }
+    ],
+    "chefTips": [
+      "5 நிமிடம் கழித்து மீண்டும் கிளறுவதால் சியா விதைகள் அடியில் ஒட்டிப் போகாமல் சமமாக உப்பும்.",
+      "நன்கு ஊறவைத்து உண்பதே சியா விதைகளின் செரிமானத்திற்கு மிகவும் பாதுகாப்பானது."
+    ],
+    "foodId": "chia-seeds",
+    "foodName": "சியா விதைகள்",
+    "foodUrl": "/ta/healthy-foods/seeds/chia-seeds/",
+    "foodImage": "/seeds/images/chia-seeds.webp",
+    "foodCategory": "சத்து விதைகள்"
+  }
+]

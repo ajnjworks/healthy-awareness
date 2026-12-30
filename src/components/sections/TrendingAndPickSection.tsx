@@ -7,6 +7,7 @@ import { TrendingCard } from './TrendingCard';
 import { Button } from '../ui/Button';
 import { DailyPickItem, DynamicTrendingItem } from '../../utils/dynamicHomeData';
 import type { SupportedLocale } from '@/i18n/config';
+import { localizePath } from '@/i18n/config';
 import { getDictionary } from '@/i18n/getDictionary';
 
 interface TrendingAndPickSectionProps {
@@ -29,6 +30,12 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
   const dict = getDictionary(locale);
   const pick = dailyPick;
   const trendingList = trendingFoods;
+  const catNames =
+    locale !== 'en' && 'categoryNames' in dict
+      ? (dict as { categoryNames: Record<string, string> }).categoryNames
+      : undefined;
+  const localizedPickCategory =
+    (pick && catNames?.[pick.categorySlug]) || pick?.categoryDisplayName;
 
   return (
     <section>
@@ -55,7 +62,7 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                   </button>
                 )}
                 <Link
-                  href="/healthy-foods"
+                  href={localizePath('/healthy-foods', locale)}
                   className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
                 >
                   {dict.trending.viewAll} <ChevronRight className="w-4 h-4" />
@@ -113,10 +120,17 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                 )}
                 {pick && (
                   <Link
-                    href={`/healthy-foods/${pick.categorySlug}`}
+                    href={localizePath(`/healthy-foods/${pick.categorySlug}`, locale)}
                     className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 flex items-center gap-0.5 cursor-pointer"
                   >
-                    All {pick.categoryDisplayName} <ChevronRight className="w-4 h-4" />
+                    {locale === 'ta'
+                      ? `அனைத்து ${localizedPickCategory}`
+                      : locale === 'hi'
+                      ? `सभी ${localizedPickCategory}`
+                      : locale === 'es'
+                      ? `Ver ${localizedPickCategory}`
+                      : `All ${pick.categoryDisplayName}`}{' '}
+                    <ChevronRight className="w-4 h-4" />
                   </Link>
                 )}
               </div>
@@ -186,10 +200,18 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                     {dict.trending.learnMore}
                   </Button>
                   <Link
-                    href={`/healthy-foods/${pick.categorySlug}`}
+                    href={localizePath(`/healthy-foods/${pick.categorySlug}`, locale)}
                     className="inline-flex items-center gap-1 text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-emerald-500 transition-colors bg-white dark:bg-slate-800/80 shadow-2xs"
                   >
-                    <span>View all {pick.categoryDisplayName}</span>
+                    <span>
+                      {locale === 'ta'
+                        ? `அனைத்து ${localizedPickCategory} காண்க`
+                        : locale === 'hi'
+                        ? `सभी ${localizedPickCategory} देखें`
+                        : locale === 'es'
+                        ? `Ver todos (${localizedPickCategory})`
+                        : `View all ${pick.categoryDisplayName}`}
+                    </span>
                     <ChevronRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import foodGuidesEsRaw from '../data/locales/es/foodGuidesEs.json';
 import allRecipesIndexEsRaw from '../data/locales/es/allRecipesIndexEs.json';
 import { getHindiFoodPathIfPublished } from './hindiFoodResolver';
+import { getTamilFoodPathIfPublished } from './tamilFoodResolver';
 import { resolveFoodDetailProps, type ResolvedFoodPageProps } from './foodDetailResolver';
 import { createPageMetadata, DEFAULT_OG_IMAGE, SITE_URL } from './seoBase';
 
@@ -118,6 +119,7 @@ export function resolveSpanishFoodDetailProps(rawId: string): ResolvedFoodPagePr
   const mergedBenefits = guide.benefits.map((b, idx) => ({
     ...(baseBenefits[idx] || {}),
     title: b.title,
+    description: b.desc,
     desc: b.desc,
   }));
 
@@ -164,12 +166,23 @@ export function resolveSpanishFoodDetailProps(rawId: string): ResolvedFoodPagePr
     return simGuide ? { ...sim, name: simGuide.name } : sim;
   });
 
+  const localizeComparedBenefits = (
+    sourceBenefits: Array<{ title: string; desc: string; icon?: string }> | undefined,
+    g: SpanishFoodGuideOverride
+  ) =>
+    g.benefits.slice(0, 3).map((b, idx) => ({
+      title: b.title,
+      desc: b.desc,
+      icon: sourceBenefits?.[idx]?.icon || (idx === 0 ? 'Heart' : idx === 1 ? 'Brain' : 'Sun'),
+    }));
+
   const localizedTarget = resolved.comparedTarget
     ? {
         ...resolved.comparedTarget,
         name: guide.name,
         category: guide.type,
         description: guide.description,
+        benefits: localizeComparedBenefits(resolved.comparedTarget.benefits, guide),
       }
     : undefined;
 
@@ -182,6 +195,7 @@ export function resolveSpanishFoodDetailProps(rawId: string): ResolvedFoodPagePr
               name: compGuide.name,
               category: compGuide.type,
               description: compGuide.description,
+              benefits: localizeComparedBenefits(resolved.comparedCompetitor.benefits, compGuide),
             }
           : resolved.comparedCompetitor;
       })()
@@ -248,6 +262,7 @@ export function getSpanishFoodMetadata(rawId: string, categorySlug: string): Met
   const image = resolved.detailRecord?.image || DEFAULT_OG_IMAGE;
 
   const hiPath = getHindiFoodPathIfPublished(id);
+  const taPath = getTamilFoodPathIfPublished(id);
 
   return createPageMetadata({
     title:
@@ -269,6 +284,7 @@ export function getSpanishFoodMetadata(rawId: string, categorySlug: string): Met
       en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
       es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/`,
       ...(hiPath ? { hi: `${SITE_URL}${hiPath}` } : {}),
+      ...(taPath ? { ta: `${SITE_URL}${taPath}` } : {}),
       'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
     },
   });

@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/beverages/`,
     es: `${SITE_URL}/es/healthy-foods/beverages/`,
     hi: `${SITE_URL}/hi/healthy-foods/beverages/`,
+    ta: `${SITE_URL}/ta/healthy-foods/beverages/`,
     'x-default': `${SITE_URL}/healthy-foods/beverages/`,
   },
 });

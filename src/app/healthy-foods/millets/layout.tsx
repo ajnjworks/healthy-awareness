@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/millets/`,
     es: `${SITE_URL}/es/healthy-foods/millets/`,
     hi: `${SITE_URL}/hi/healthy-foods/millets/`,
+    ta: `${SITE_URL}/ta/healthy-foods/millets/`,
     'x-default': `${SITE_URL}/healthy-foods/millets/`,
   },
 });

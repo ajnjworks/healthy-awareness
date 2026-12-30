@@ -31,6 +31,7 @@ export const InfiniteScrollSentinel: React.FC<InfiniteScrollSentinelProps> = ({
   const activeLocale = getLocaleFromPathname(pathname);
   const isEs = activeLocale === 'es';
   const isHi = activeLocale === 'hi';
+  const isTa = activeLocale === 'ta';
 
   if (totalItems === 0) return null;
 
@@ -104,11 +105,13 @@ export const InfiniteScrollSentinel: React.FC<InfiniteScrollSentinelProps> = ({
         <div className="flex items-center gap-2 text-xs font-semibold text-slate-400 dark:text-slate-500 py-6 select-none">
           <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500/70" />
           <span>
-            {isHi
-              ? `आपने सभी ${totalItems} ${itemTypeLabel} देख लिए हैं`
-              : isEs
-                ? `Has visto los ${totalItems} ${itemTypeLabel}`
-                : `You have viewed all ${totalItems} ${itemTypeLabel}`}
+            {isTa
+              ? `அனைத்து ${totalItems} ${itemTypeLabel}-களையும் பார்த்துவிட்டீர்கள்`
+              : isHi
+                ? `आपने सभी ${totalItems} ${itemTypeLabel} देख लिए हैं`
+                : isEs
+                  ? `Has visto los ${totalItems} ${itemTypeLabel}`
+                  : `You have viewed all ${totalItems} ${itemTypeLabel}`}
           </span>
         </div>
       ) : null}

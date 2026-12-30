@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/nuts-seeds/`,
     es: `${SITE_URL}/es/healthy-foods/nuts-seeds/`,
     hi: `${SITE_URL}/hi/healthy-foods/nuts-seeds/`,
+    ta: `${SITE_URL}/ta/healthy-foods/nuts-seeds/`,
     'x-default': `${SITE_URL}/healthy-foods/nuts-seeds/`,
   },
 });

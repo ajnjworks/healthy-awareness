@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/sprouts/`,
     es: `${SITE_URL}/es/healthy-foods/sprouts/`,
     hi: `${SITE_URL}/hi/healthy-foods/sprouts/`,
+    ta: `${SITE_URL}/ta/healthy-foods/sprouts/`,
     'x-default': `${SITE_URL}/healthy-foods/sprouts/`,
   },
 });

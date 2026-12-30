@@ -35,6 +35,7 @@ export async function generateMetadata({
       en: `${SITE_URL}/healthy-foods/${meta.slug}/`,
       es: `${SITE_URL}/es/healthy-foods/${meta.slug}/`,
       hi: `${SITE_URL}/hi/healthy-foods/${meta.slug}/`,
+      ta: `${SITE_URL}/ta/healthy-foods/${meta.slug}/`,
       'x-default': `${SITE_URL}/healthy-foods/${meta.slug}/`,
     },
   });

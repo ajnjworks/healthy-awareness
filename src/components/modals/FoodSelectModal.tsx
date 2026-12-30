@@ -35,6 +35,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
   const activeLocale = propLocale ?? getLocaleFromPathname(pathname);
   const isEs = activeLocale === 'es';
   const isHi = activeLocale === 'hi';
+  const isTa = activeLocale === 'ta';
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const inputRef = useRef<HTMLInputElement>(null);
@@ -106,7 +107,9 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
               {title}
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              {isHi
+              {isTa
+                ? `எங்கள் ஆரோக்கியப் பட்டியலில் உள்ள ${allFoods.length} சரிபார்க்கப்பட்ட உணவுகளிலிருந்து தேர்ந்தெடுக்கவும்`
+                : isHi
                 ? `हमारी स्वस्थ सूची के ${allFoods.length} सत्यापित खाद्य पदार्थों में से चुनें`
                 : isEs
                 ? `Elige entre ${allFoods.length} alimentos verificados de nuestro catálogo saludable`
@@ -116,7 +119,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            aria-label={isHi ? 'खाद्य चयन बंद करें' : isEs ? 'Cerrar selección de alimentos' : 'Close food selection'}
+            aria-label={isTa ? 'உணவுத் தேர்வை மூடு' : isHi ? 'खाद्य चयन बंद करें' : isEs ? 'Cerrar selección de alimentos' : 'Close food selection'}
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X aria-hidden="true" className="w-5 h-5" />
@@ -130,11 +133,13 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
             <input
               ref={inputRef}
               type="search"
-              aria-label={isHi ? `${title} में खोजें` : isEs ? `Buscar en ${title}` : `Search ${title}`}
+              aria-label={isTa ? `${title} என்பதில் தேடுக` : isHi ? `${title} में खोजें` : isEs ? `Buscar en ${title}` : `Search ${title}`}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={
-                isHi
+                isTa
+                  ? 'உணவுப் பெயரால் தேடுக (எ.கா. பாதாம், சியா, பசலைக்கீரை, சால்மன்)...'
+                  : isHi
                   ? 'नाम से खाद्य पदार्थ खोजें (जैसे बादाम, चिया, पालक, सैल्मन)...'
                   : isEs
                   ? 'Buscar alimento por nombre (ej. almendras, chía, espinaca, salmón)...'
@@ -145,7 +150,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery('')}
-                aria-label={isHi ? 'खोज साफ़ करें' : isEs ? 'Limpiar búsqueda' : 'Clear search'}
+                aria-label={isTa ? 'தேடலை அழி' : isHi ? 'खोज साफ़ करें' : isEs ? 'Limpiar búsqueda' : 'Clear search'}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer p-0.5"
               >
                 <X className="w-3.5 h-3.5" />
@@ -165,7 +170,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
                     : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
                 }`}
               >
-                {cat === 'All' ? (isHi ? 'सभी' : isEs ? 'Todos' : 'All') : cat}
+                {cat === 'All' ? (isTa ? 'அனைத்தும்' : isHi ? 'सभी' : isEs ? 'Todos' : 'All') : cat}
               </button>
             ))}
           </div>
@@ -176,14 +181,18 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
           {filteredFoods.length === 0 ? (
             <div className="text-center py-12 space-y-2">
               <p className="text-sm font-bold text-slate-700 dark:text-slate-300">
-                {isHi
+                {isTa
+                  ? `"${searchQuery}" என்பதற்குப் பொருத்தமான உணவு எதுவும் கிடைக்கவில்லை`
+                  : isHi
                   ? `"${searchQuery}" के लिए कोई मिलता-जुलता आहार नहीं मिला`
                   : isEs
                   ? `No se encontraron alimentos para "${searchQuery}"`
                   : `No matching foods found for "${searchQuery}"`}
               </p>
               <p className="text-xs text-slate-500">
-                {isHi
+                {isTa
+                  ? '"கொட்டைகள்", "பெர்ரி", "கீரை" போன்ற பொதுச் சொற்களைத் தேடுங்கள் அல்லது வடிகட்டிகளை நீக்குங்கள்.'
+                  : isHi
                   ? '"मेवे", "बेरी", "हरी पत्तेदार" जैसे सामान्य शब्द खोजें या फ़िल्टर हटाएँ।'
                   : isEs
                   ? 'Prueba buscar términos generales como "frutos secos", "bayas", "hojas verdes" o limpia los filtros.'
@@ -196,7 +205,7 @@ export const FoodSelectModal: React.FC<FoodSelectModalProps> = ({
                 }}
                 className="mt-2 px-4 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-xs font-bold hover:underline"
               >
-                {isHi ? 'फ़िल्टर रीसेट करें' : isEs ? 'Restablecer filtros' : 'Reset Filters'}
+                {isTa ? 'வடிகட்டிகளை மீட்டமை' : isHi ? 'फ़िल्टर रीसेट करें' : isEs ? 'Restablecer filtros' : 'Reset Filters'}
               </button>
             </div>
           ) : (

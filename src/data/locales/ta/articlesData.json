@@ -1,0 +1,230 @@
+{
+  "articleCategories": [
+    { "id": "all", "name": "அனைத்து கட்டுரைகள்", "count": 120 },
+    { "id": "nutrition", "name": "ஊட்டச்சத்து", "count": 28, "icon": "Shield" },
+    { "id": "lifestyle", "name": "வாழ்வியல்", "count": 24, "icon": "Activity" },
+    { "id": "weight-management", "name": "எடை மேலாண்மை", "count": 18, "icon": "Scale" },
+    { "id": "heart-health", "name": "இதய ஆரோக்கியம்", "count": 16, "icon": "Heart" },
+    { "id": "diabetes", "name": "நீரிழிவு", "count": 14, "icon": "Droplet" },
+    { "id": "immunity", "name": "நோய் எதிர்ப்பு சக்தி", "count": 12, "icon": "ShieldCheck" },
+    { "id": "superfoods", "name": "சூப்பர் உணவுகள்", "count": 10, "icon": "Sparkles" },
+    { "id": "digestive-health", "name": "செரிமான நலம்", "count": 8, "icon": "Leaf" }
+  ],
+  "articleList": [
+    {
+      "id": "how-to-eat-fruits",
+      "slug": "how-to-eat-fruits",
+      "featured": true,
+      "category": "ஊட்டச்சத்து",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-amber-700 dark:text-amber-400",
+      "title": "பழங்களிலிருந்து முழு ஊட்டச்சத்து பெறுவது எப்படி: நேரம், இணைப்புகள் & சிறந்த முறைகள்",
+      "description": "இரத்த சர்க்கரை உடனடியாக உயராமல் இருக்கப் பழம் உண்ணும் சரியான நேரம், முழுப் பழ நார்ச்சத்து, ஊட்டச்சத்து இணைப்பு விதிகள் மற்றும் ஆன்டிஆக்ஸிடன்ட் பாதுகாப்பு குறித்த வழிகாட்டி.",
+      "readTime": "6 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/eat-fruits.webp"
+    },
+    {
+      "id": "10-superfoods",
+      "slug": "10-superfoods-immunity",
+      "featured": true,
+      "category": "ஊட்டச்சத்து",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-emerald-700 dark:text-emerald-400",
+      "title": "இயற்கையாக நோய் எதிர்ப்பு சக்தியை உயர்த்தும் 10 சூப்பர் உணவுகள்",
+      "description": "அன்றாட உணவில் சத்து நிறைந்த இந்தச் சூப்பர் உணவுகளைச் சேர்த்து உடலின் நோய் எதிர்ப்பு மண்டலத்தை வலுப்படுத்துங்கள்.",
+      "readTime": "6 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/immunity-superfoods.webp"
+    },
+    {
+      "id": "clean-eating-schedule",
+      "slug": "how-to-eat-clean-busy-schedule",
+      "featured": false,
+      "category": "வாழ்வியல்",
+      "categorySlug": "lifestyle",
+      "categoryColor": "text-sky-700 dark:text-sky-400",
+      "title": "பரபரப்பான வேலை நாட்களிலும் சுத்தமான ஆரோக்கிய உணவு உண்பது எப்படி",
+      "description": "நேர நெருக்கடியான அன்றாட வாழ்க்கையிலும் சத்தான முழு உணவுகளைத் தவறாமல் சாப்பிட உதவும் எளிய நடைமுறை வழிகள்.",
+      "readTime": "5 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/clean-eating-schedule.webp"
+    },
+    {
+      "id": "healthy-heart-foods",
+      "slug": "foods-that-support-healthy-heart",
+      "featured": false,
+      "category": "இதய ஆரோக்கியம்",
+      "categorySlug": "heart-health",
+      "categoryColor": "text-rose-700 dark:text-rose-400",
+      "title": "இதய ஆரோக்கியத்தைக் காக்கும் சிறந்த உணவுகள்",
+      "description": "கொலஸ்ட்ராலைக் குறைக்கவும் இரத்த நாள ஆரோக்கியத்தை மேம்படுத்தவும் உதவும் இதய நட்பு உணவுகளை அறிந்துகொள்ளுங்கள்.",
+      "readTime": "7 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/heart-healthy-foods.webp"
+    },
+    {
+      "id": "high-fiber-weight-loss",
+      "slug": "high-fiber-foods-weight-loss",
+      "featured": false,
+      "category": "எடை மேலாண்மை",
+      "categorySlug": "weight-management",
+      "categoryColor": "text-amber-700 dark:text-amber-400",
+      "title": "ஆரோக்கிய எடைக் குறைப்பிற்கு உதவும் அதிக நார்ச்சத்து உணவுகள்",
+      "description": "நார்ச்சத்து நிறைந்த முழு உணவுகள் நீண்ட நேரம் பசியின்றி வைத்து இயற்கையான எடை மேலாண்மைக்கு உதவுகின்றன.",
+      "readTime": "6 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/high-fiber-foods.webp"
+    },
+    {
+      "id": "herbal-teas-immunity",
+      "slug": "herbal-teas-improve-immunity-digestion",
+      "featured": false,
+      "category": "நோய் எதிர்ப்பு சக்தி",
+      "categorySlug": "immunity",
+      "categoryColor": "text-teal-700 dark:text-teal-400",
+      "title": "நோய் எதிர்ப்பு சக்தியையும் செரிமானத்தையும் மேம்படுத்தும் மூலிகைத் தேநீர்கள்",
+      "description": "உடல் எதிர்ப்பு சக்தியை வலுப்படுத்தி குடல் நலத்தைச் சீராக்கும் இயற்கை மூலிகை பானங்கள்.",
+      "readTime": "4 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/herbal-teas.webp"
+    },
+    {
+      "id": "diabetes-management-foods",
+      "slug": "best-foods-diabetes-management",
+      "featured": false,
+      "category": "நீரிழிவு",
+      "categorySlug": "diabetes",
+      "categoryColor": "text-purple-700 dark:text-purple-400",
+      "title": "இரத்த சர்க்கரை கட்டுப்பாட்டிற்கான சிறந்த உணவுகள்",
+      "description": "இரத்த சர்க்கரை அளவைச் சீராக வைத்திருக்கவும் வளர்சிதை மாற்றத்தை மேம்படுத்தவும் உதவும் குறைந்த GI முழு உணவுகள்.",
+      "readTime": "8 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/diabetes-management-foods.webp"
+    },
+    {
+      "id": "sleep-health-weight",
+      "slug": "how-sleep-affects-health-weight",
+      "featured": false,
+      "category": "வாழ்வியல்",
+      "categorySlug": "lifestyle",
+      "categoryColor": "text-sky-700 dark:text-sky-400",
+      "title": "ஆழ்ந்த தூக்கம் உங்கள் உடல் நலத்தையும் எடையையும் எவ்வாறு பாதிக்கிறது",
+      "description": "நல்ல தூக்கம், உடல் வளர்சிதை மாற்றம், ஹார்மோன் சமநிலை மற்றும் ஒட்டுமொத்த ஆரோக்கியத்திற்கும் இடையிலான தொடர்பு.",
+      "readTime": "6 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/sleep-nutrition.webp"
+    },
+    {
+      "id": "calcium-rich-foods",
+      "slug": "top-calcium-rich-foods-strong-bones",
+      "featured": false,
+      "category": "ஊட்டச்சத்து",
+      "categorySlug": "nutrition",
+      "categoryColor": "text-emerald-700 dark:text-emerald-400",
+      "title": "வலுவான எலும்புகளுக்குக் கால்சியம் நிறைந்த சிறந்த உணவுகள்",
+      "description": "எலும்புகளையும் பற்களையும் வாழ்நாள் முழுவதும் உறுதியாக வைத்திருக்க உதவும் கால்சியம் சத்து நிறைந்த உணவுகள்.",
+      "readTime": "5 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/calcium-rich-foods.webp"
+    },
+    {
+      "id": "antioxidant-foods-aging",
+      "slug": "antioxidant-rich-foods-fight-aging",
+      "featured": false,
+      "category": "சூப்பர் உணவுகள்",
+      "categorySlug": "superfoods",
+      "categoryColor": "text-indigo-700 dark:text-indigo-400",
+      "title": "செல் முதுமையை எதிர்த்துக் காக்கும் ஆன்டிஆக்ஸிடன்ட் நிறைந்த உணவுகள்",
+      "description": "உடல் செல்களை ஆக்ஸிஜனேற்ற அழுத்தத்திலிருந்து பாதுகாத்து இளமையையும் சுறுசுறுப்பையும் தக்கவைக்கும் சக்திவாய்ந்த உணவுகள்.",
+      "readTime": "7 நிமிட வாசிப்பு",
+      "date": "டிசம்பர் 16, 2026",
+      "image": "/images/articles/antioxidant-foods.webp"
+    }
+  ],
+  "popularSidebar": [
+    {
+      "number": 1,
+      "id": "10-superfoods",
+      "title": "இயற்கையாக நோய் எதிர்ப்பு சக்தியை உயர்த்தும் 10 சூப்பர் உணவுகள்",
+      "readTime": "6 நிமிட வாசிப்பு",
+      "image": "/images/articles/immunity-superfoods.webp"
+    },
+    {
+      "number": 2,
+      "id": "clean-eating-schedule",
+      "title": "பரபரப்பான வேலை நாட்களிலும் சுத்தமான ஆரோக்கிய உணவு உண்பது எப்படி",
+      "readTime": "5 நிமிட வாசிப்பு",
+      "image": "/images/articles/clean-eating-schedule.webp"
+    },
+    {
+      "number": 3,
+      "id": "12-nuts-seeds",
+      "title": "தினமும் சாப்பிட வேண்டிய 12 சத்தான கொட்டைகள் & விதைகள்",
+      "readTime": "7 நிமிட வாசிப்பு",
+      "image": "/images/articles/nuts-and-seeds.webp"
+    },
+    {
+      "number": 4,
+      "id": "morning-drinks",
+      "title": "ஆரோக்கியமான நாள் தொடங்கச் சிறந்த காலைப் பானங்கள்",
+      "readTime": "4 நிமிட வாசிப்பு",
+      "image": "/images/articles/morning-drinks.webp"
+    },
+    {
+      "number": 5,
+      "id": "omega-3-benefits",
+      "title": "ஒமேகா-3 நிறைந்த உணவுகளும் அவற்றின் அற்புதப் பலன்களும்",
+      "readTime": "6 நிமிட வாசிப்பு",
+      "image": "/images/articles/heart-healthy-foods.webp"
+    }
+  ],
+  "articleDetail": {
+    "id": "10-superfoods",
+    "category": "ஊட்டச்சத்து",
+    "title": "இயற்கையாக நோய் எதிர்ப்பு சக்தியை உயர்த்தும் 10 சூப்பர் உணவுகள்",
+    "subtitle": "அன்றாட உணவில் சத்து நிறைந்த இந்தச் சூப்பர் உணவுகளைச் சேர்த்து ஆண்டு முழுவதும் நோய் எதிர்ப்பு சக்தியை வலுப்படுத்துங்கள்.",
+    "readTime": "6 நிமிட வாசிப்பு",
+    "date": "டிசம்பர் 16, 2026",
+    "author": {
+      "name": "Healthy Awareness ஆசிரியர் குழு",
+      "avatar": "/images/logo-icon.svg"
+    },
+    "intro": "வலுவான நோய் எதிர்ப்பு மண்டலம் நோய்களுக்கும் தொற்றுகளுக்கும் எதிரான உங்கள் உடலின் இயற்கைக் கவசமாகும். இயற்கையே நமக்கு அளித்துள்ள சக்திவாய்ந்த முழு உணவுகள் மூலம் நோய் எதிர்ப்புத் திறனை வலுப்படுத்தி அன்றாடம் ஆற்றலுடன் இருக்கலாம். தினசரி உணவில் சேர்க்க வேண்டிய 10 சூப்பர் உணவுகளைப் பார்ப்போம்.",
+    "heroImage": "/images/articles/immunity-superfoods.webp"
+  },
+  "superfoodsDetail": [
+    {
+      "number": 1,
+      "id": "amla",
+      "name": "நெல்லிக்காய் (பெருநெல்லி)",
+      "description": "வைட்டமின் C மற்றும் சக்திவாய்ந்த ஆன்டிஆக்ஸிடன்ட்கள் நிறைந்த நெல்லிக்காய் நோய் எதிர்ப்பு சக்தியை உயர்த்தவும் செரிமானம் மற்றும் தோல் நலத்தை மேம்படுத்தவும் உதவுகிறது.",
+      "howToEat": "பச்சையாகவோ, நீர்த்த நெல்லிக்காய் சாறாகவோ அல்லது காலை ஸ்மூத்தியுடன் சேர்த்தோ உண்ணலாம்.",
+      "image": "/fruits/images/amla.webp"
+    },
+    {
+      "number": 2,
+      "id": "turmeric",
+      "name": "மஞ்சள்",
+      "description": "மஞ்சளில் உள்ள குர்குமின் கூட்டுப்பொருள் சக்திவாய்ந்த அழற்சி எதிர்ப்பு மற்றும் ஆன்டிஆக்ஸிடன்ட் பண்புகளைக் கொண்டுள்ளது.",
+      "howToEat": "குழம்பு, ரசம், சூப் ஆகியவற்றில் சேர்க்கலாம் அல்லது இரவு வெதுவெதுப்பான பாலில் சிட்டிகை கருமிளகுடன் அருந்தலாம்.",
+      "image": "/spices/images/turmeric.webp"
+    },
+    {
+      "number": 3,
+      "id": "garlic",
+      "name": "பூண்டு",
+      "description": "பூண்டிலுள்ள அல்லிசின் உடல் தொற்றுகளை எதிர்த்துப் போராடவும் சளி மற்றும் காய்ச்சல் தீவிரத்தைக் குறைக்கவும் உதவுகிறது.",
+      "howToEat": "நசுக்கிய பூண்டைத் தாளிப்பு, சூப், ரசம் மற்றும் கறிகளில் சேர்த்துச் சாப்பிடலாம்.",
+      "image": "/spices/images/garlic.webp"
+    },
+    {
+      "number": 4,
+      "id": "ginger",
+      "name": "இஞ்சி",
+      "description": "இஞ்சி உடல் அழற்சியைக் குறைக்கவும் தொண்டை கரகரப்பைத் தணிக்கவும் செரிமானம் மற்றும் நோய் எதிர்ப்பை மேம்படுத்தவும் உதவுகிறது.",
+      "howToEat": "இஞ்சித் தேநீர், கஷாயம், பொரியல் அல்லது சூப்களில் சேர்த்துப் பயன்படுத்தலாம்.",
+      "image": "/spices/images/ginger.webp"
+    }
+  ]
+}

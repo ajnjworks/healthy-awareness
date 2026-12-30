@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/meats/`,
     es: `${SITE_URL}/es/healthy-foods/meats/`,
     hi: `${SITE_URL}/hi/healthy-foods/meats/`,
+    ta: `${SITE_URL}/ta/healthy-foods/meats/`,
     'x-default': `${SITE_URL}/healthy-foods/meats/`,
   },
 });

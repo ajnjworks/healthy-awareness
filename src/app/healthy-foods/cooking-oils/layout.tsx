@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/cooking-oils/`,
     es: `${SITE_URL}/es/healthy-foods/cooking-oils/`,
     hi: `${SITE_URL}/hi/healthy-foods/cooking-oils/`,
+    ta: `${SITE_URL}/ta/healthy-foods/cooking-oils/`,
     'x-default': `${SITE_URL}/healthy-foods/cooking-oils/`,
   },
 });

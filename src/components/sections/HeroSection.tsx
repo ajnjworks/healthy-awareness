@@ -6,7 +6,7 @@ import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { FoodSearchBar } from './FoodSearchBar';
 
 import heroSlidesRaw from '../../data/heroData.json';
-import type { SupportedLocale } from '@/i18n/config';
+import { localizePath, type SupportedLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/getDictionary';
 
 interface HeroSlide {
@@ -66,6 +66,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     setCurrentSlide((prev) => (prev === heroSlides.length - 1 ? 0 : prev + 1));
   };
 
+  const heroTitleSizeClass =
+    locale === 'ta'
+      ? 'text-2xl sm:text-3xl lg:text-[2.05rem] xl:text-[2.3rem] leading-[1.24]'
+      : locale === 'hi'
+        ? 'text-2xl sm:text-3xl lg:text-[2.2rem] xl:text-[2.5rem] leading-[1.2]'
+        : 'text-3xl sm:text-4xl lg:text-[2.65rem] xl:text-[2.9rem] leading-[1.12]';
+
   return (
     <section
       className="relative"
@@ -123,7 +130,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                     >
                       {s.categoryLabel && s.categoryHref && (
                         <Link
-                          href={s.categoryHref}
+                          href={localizePath(s.categoryHref, locale)}
                           tabIndex={isActive ? 0 : -1}
                           className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/80 dark:border-emerald-800/80 text-xs font-extrabold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors"
                         >
@@ -137,7 +144,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </div>
 
               {/* Main Headline Crossfade */}
-              <h1 className="grid grid-cols-1 text-3xl sm:text-4xl lg:text-[2.75rem] xl:text-[3.1rem] font-black text-slate-900 dark:text-white tracking-tight leading-[1.1]">
+              <h1 className={`grid grid-cols-1 font-black text-slate-900 dark:text-white tracking-tight ${heroTitleSizeClass}`}>
                 {heroSlides.map((s, idx) => {
                   const isActive = idx === currentSlide;
                   return (

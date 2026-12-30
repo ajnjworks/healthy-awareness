@@ -142,6 +142,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
 }) => {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
   const catSlug = getCategorySlug(category);
   const defaultCategoryBanner = CATEGORY_BANNER_IMAGES[catSlug] || CATEGORY_BANNER_IMAGES.groceries;
@@ -190,12 +191,16 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
         <div className="space-y-4">
           <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
             {isWarning
-              ? isHi
+              ? isTa
+                ? 'கவனிக்க வேண்டியவை & சிறந்த மாற்றுகள்'
+                : isHi
                 ? 'सावधानियाँ और बेहतर विकल्प'
                 : isEs
                   ? 'Precauciones y Mejores Alternativas'
                   : 'What to Watch Out For & Better Swaps'
-              : isHi
+              : isTa
+                ? 'எவ்வாறு உண்பது'
+                : isHi
                 ? 'कैसे सेवन करें'
                 : isEs
                   ? 'Cómo Comerlo'
@@ -252,12 +257,16 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
               }`}
             >
               {isWarning
-                ? isHi
+                ? isTa
+                  ? 'உட்கொள்ளும் முன் கவனிக்க வேண்டியது'
+                  : isHi
                   ? 'सेवन संबंधी सावधानी'
                   : isEs
                     ? 'Precaución de Consumo'
                     : 'Consumption Caution'
-                : isHi
+                : isTa
+                  ? 'பரிந்துரைக்கப்படும் தினசரி அளவு'
+                  : isHi
                   ? 'दैनिक अनुशंसित मात्रा'
                   : isEs
                     ? 'Porción Diaria Recomendada'
@@ -291,7 +300,7 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 <Lightbulb className="w-5 h-5 fill-amber-400" />
               </div>
               <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-                {isHi ? 'क्या आप जानते हैं?' : isEs ? '¿Sabías Que?' : 'Did You Know?'}
+                {isTa ? 'உங்களுக்குத் தெரியுமா?' : isHi ? 'क्या आप जानते हैं?' : isEs ? '¿Sabías Que?' : 'Did You Know?'}
               </h3>
             </div>
 
@@ -301,7 +310,9 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 onClick={() => setIsStatusCardOpen(true)}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-300/80 dark:border-amber-700/80 bg-white/90 dark:bg-slate-900/90 text-[11px] font-bold text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/70 transition-colors cursor-pointer shadow-2xs"
                 aria-label={
-                  isHi
+                  isTa
+                    ? `${foodName || 'இந்த உணவிற்கான'} தகவல் அட்டையைப் பதிவிறக்கவும்`
+                    : isHi
                     ? `${foodName || 'इस आहार'} के लिए रोचक तथ्य कार्ड डाउनलोड करें`
                     : isEs
                       ? `Descargar Tarjeta de Dato Curioso para ${foodName || 'este alimento'}`
@@ -309,14 +320,16 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
                 }
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>{isHi ? 'तथ्य स्टेटस कार्ड' : isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}</span>
+                <span>{isTa ? 'தகவல் அட்டை' : isHi ? 'तथ्य स्टेटस कार्ड' : isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}</span>
               </button>
 
               <div
                 role="tooltip"
                 className="pointer-events-none absolute top-full right-0 mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white text-[11px] font-semibold whitespace-nowrap shadow-lg border border-slate-700/70 opacity-0 -translate-y-1 group-hover/dykstatus:opacity-100 group-hover/dykstatus:translate-y-0 group-focus-within/dykstatus:opacity-100 group-focus-within/dykstatus:translate-y-0 transition-all duration-150 z-30"
               >
-                {isHi
+                {isTa
+                  ? 'WhatsApp / Instagram / Facebook தகவல் அட்டை'
+                  : isHi
                   ? 'WhatsApp / Instagram / Facebook के लिए रोचक तथ्य कार्ड'
                   : isEs
                     ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
@@ -350,8 +363,10 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
         onClose={() => setIsStatusCardOpen(false)}
         title={
           foodName
-            ? `${foodName} — ${isHi ? 'क्या आप जानते हैं?' : isEs ? '¿Sabías Que?' : 'Did You Know?'}`
-            : isHi
+            ? `${foodName} — ${isTa ? 'உங்களுக்குத் தெரியுமா?' : isHi ? 'क्या आप जानते हैं?' : isEs ? '¿Sabías Que?' : 'Did You Know?'}`
+            : isTa
+              ? 'உங்களுக்குத் தெரியுமா?'
+              : isHi
               ? 'क्या आप जानते हैं?'
               : isEs
                 ? '¿Sabías Que?'
@@ -359,9 +374,11 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
         }
         description={didYouKnowFact}
         imageSrc={didYouKnowImage}
-        category={category || (isHi ? 'रोचक तथ्य' : isEs ? 'Dato Curioso' : 'Food Fact')}
+        category={category || (isTa ? 'ஊட்டச்சத்து தகவல்' : isHi ? 'रोचक तथ्य' : isEs ? 'Dato Curioso' : 'Food Fact')}
         tags={
-          isHi
+          isTa
+            ? [category || 'ஊட்டச்சத்து தகவல்', 'உண்மை ஊட்டச்சத்து', 'இயற்கை ஆரோக்கியம்']
+            : isHi
             ? [category || 'रोचक तथ्य', 'सच्चा पोषण', 'प्राकृतिक स्वास्थ्य']
             : isEs
               ? [category || 'Dato Curioso', 'Nutrición Real', 'Salud Natural']
@@ -369,14 +386,17 @@ export const HowToEatSection: React.FC<HowToEatSectionProps> = ({
         }
         useStatusCard
         modalTitle={
-          isHi
+          isTa
+            ? 'WhatsApp / Instagram / Facebook தகவல் அட்டை'
+            : isHi
             ? 'WhatsApp / Instagram / Facebook के लिए रोचक तथ्य कार्ड'
             : isEs
               ? 'Tarjeta de Dato para WhatsApp / Instagram / Facebook'
               : 'WhatsApp / Instagram / Facebook Fact Status Card'
         }
-        cardLabel={isHi ? 'क्या आप जानते हैं?' : isEs ? '¿SABÍAS QUE?' : 'DID YOU KNOW?'}
-        downloadLabel={isHi ? 'तथ्य स्टेटस कार्ड' : isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}
+        cardLabel={isTa ? 'உங்களுக்குத் தெரியுமா?' : isHi ? 'क्या आप जानते हैं?' : isEs ? '¿SABÍAS QUE?' : 'DID YOU KNOW?'}
+        downloadLabel={isTa ? 'தகவல் அட்டை' : isHi ? 'तथ्य स्टेटस कार्ड' : isEs ? 'Tarjeta de Dato' : 'Fact Status Card'}
+        locale={locale}
       />
     </div>
   );

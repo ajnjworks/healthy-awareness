@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/sweeteners/`,
     es: `${SITE_URL}/es/healthy-foods/sweeteners/`,
     hi: `${SITE_URL}/hi/healthy-foods/sweeteners/`,
+    ta: `${SITE_URL}/ta/healthy-foods/sweeteners/`,
     'x-default': `${SITE_URL}/healthy-foods/sweeteners/`,
   },
 });

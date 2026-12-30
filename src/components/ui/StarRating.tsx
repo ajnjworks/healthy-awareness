@@ -1,7 +1,9 @@
 'use client';
 
 import React, { useId, useState, useEffect, useRef, useCallback } from 'react';
+import { usePathname } from 'next/navigation';
 import { Star } from 'lucide-react';
+import { getLocaleFromPathname, type SupportedLocale } from '@/i18n/config';
 
 interface StarRatingProps {
   rating: number;
@@ -10,7 +12,22 @@ interface StarRatingProps {
   showNumeric?: boolean;
   label?: string;
   size?: 'sm' | 'md' | 'lg';
+  locale?: SupportedLocale;
 }
+
+const RATING_LABEL_BY_LOCALE: Record<SupportedLocale, string> = {
+  en: 'Health Rating',
+  es: 'Calificación de Salud',
+  hi: 'स्वास्थ्य स्कोर',
+  ta: 'ஆரோக்கிய மதிப்பீடு',
+};
+
+const TIER_TEXT_BY_LOCALE: Record<SupportedLocale, Record<'excellent' | 'moderate' | 'poor', string>> = {
+  en: { excellent: 'Excellent!', moderate: 'Moderate', poor: 'Poor' },
+  es: { excellent: '¡Excelente!', moderate: 'Moderado', poor: 'Bajo' },
+  hi: { excellent: 'उत्कृष्ट!', moderate: 'मध्यम', poor: 'कमज़ोर' },
+  ta: { excellent: 'மிகச்சிறந்தது!', moderate: 'மிதமானது', poor: 'குறைவு' },
+};
 
 const HEALTH_RATING_TIERS = [
   {
@@ -139,16 +156,19 @@ const HealthRatingTooltipCard: React.FC<{
   tenPointScore: number;
   align?: 'left' | 'right';
   isOpen: boolean;
+  locale: SupportedLocale;
 }> = ({
   id,
   label,
   tenPointScore,
   align = 'left',
   isOpen,
+  locale,
 }) => {
   const activeTier = getActiveRatingTier(tenPointScore);
   const alignPos = align === 'right' ? 'right-0' : 'left-0';
   const arrowPos = align === 'right' ? 'right-3' : 'left-4';
+  const tierLabels = TIER_TEXT_BY_LOCALE[locale] || TIER_TEXT_BY_LOCALE.en;
 
   return (
     <div
@@ -181,7 +201,7 @@ const HealthRatingTooltipCard: React.FC<{
             >
               <span className={`w-3 h-3 rounded-full shrink-0 ${tier.dotClass}`} />
               <span className={`w-11 whitespace-nowrap shrink-0 ${tier.rangeClass}`}>{tier.range}</span>
-              <span className="flex-1 whitespace-nowrap text-slate-900 dark:text-white">{tier.text}</span>
+              <span className="flex-1 whitespace-nowrap text-slate-900 dark:text-white">{tierLabels[tier.key]}</span>
             </div>
           );
         })}
@@ -196,17 +216,22 @@ interface HealthRatingBadgeProps {
   pillClassName?: string;
   wrapperClassName?: string;
   tooltipAlign?: 'left' | 'right';
+  locale?: SupportedLocale;
   children?: React.ReactNode;
 }
 
 export const HealthRatingBadge: React.FC<HealthRatingBadgeProps> = ({
   score,
-  label = 'Health Rating',
+  label,
   pillClassName = '',
   wrapperClassName = '',
   tooltipAlign = 'right',
+  locale: propLocale,
   children,
 }) => {
+  const pathname = usePathname();
+  const activeLocale = propLocale ?? getLocaleFromPathname(pathname || '/');
+  const resolvedLabel = label || RATING_LABEL_BY_LOCALE[activeLocale] || RATING_LABEL_BY_LOCALE.en;
   const tooltipId = useId();
   const tenPointScore = normalizeTenPointScore(score, 8.5);
   const tier = getActiveRatingTier(tenPointScore);
@@ -245,7 +270,7 @@ export const HealthRatingBadge: React.FC<HealthRatingBadgeProps> = ({
         }}
         aria-describedby={tooltipId}
         aria-expanded={isOpen}
-        aria-label={`${label}: ${tenPointScore.toFixed(1)} out of 10`}
+        aria-label={`${resolvedLabel}: ${tenPointScore.toFixed(1)}/10`}
         className="inline-flex rounded-xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
       >
         <span
@@ -257,10 +282,11 @@ export const HealthRatingBadge: React.FC<HealthRatingBadgeProps> = ({
 
       <HealthRatingTooltipCard
         id={tooltipId}
-        label={label}
+        label={resolvedLabel}
         tenPointScore={tenPointScore}
         align={resolvedAlign}
         isOpen={isOpen}
+        locale={activeLocale}
       />
     </div>
   );
@@ -271,9 +297,13 @@ export const StarRating: React.FC<StarRatingProps> = ({
   score,
   maxStars = 5,
   showNumeric = false,
-  label = 'Health Rating',
+  label,
   size = 'sm',
+  locale: propLocale,
 }) => {
+  const pathname = usePathname();
+  const activeLocale = propLocale ?? getLocaleFromPathname(pathname || '/');
+  const resolvedLabel = label ?? RATING_LABEL_BY_LOCALE[activeLocale] ?? RATING_LABEL_BY_LOCALE.en;
   const tooltipId = useId();
   const rawNumeric = Number(rating) || 0;
   const numericRating = rawNumeric > 10 ? rawNumeric / 10 : rawNumeric;
@@ -317,7 +347,7 @@ export const StarRating: React.FC<StarRatingProps> = ({
         onClick={handleToggleClick}
         aria-describedby={tooltipId}
         aria-expanded={isOpen}
-        aria-label={`${label}: ${formattedRating} out of ${scaleMax}`}
+        aria-label={`${resolvedLabel}: ${formattedRating}/${scaleMax}`}
         className="inline-flex items-center gap-1.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
       >
         <div className="flex items-center gap-0.5 text-amber-400" aria-hidden="true">
@@ -347,9 +377,9 @@ export const StarRating: React.FC<StarRatingProps> = ({
           </span>
         )}
 
-        {label && (
+        {resolvedLabel && (
           <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-            {label}
+            {resolvedLabel}
           </span>
         )}
       </button>
@@ -357,10 +387,11 @@ export const StarRating: React.FC<StarRatingProps> = ({
       {/* Hover & tap rating scale tooltip */}
       <HealthRatingTooltipCard
         id={tooltipId}
-        label={label}
+        label={resolvedLabel}
         tenPointScore={tenPointScore}
         align={resolvedAlign}
         isOpen={isOpen}
+        locale={activeLocale}
       />
     </div>
   );

@@ -73,6 +73,7 @@ export default function ArticlesClient({
 }: ArticlesClientProps) {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Articles');
@@ -86,7 +87,13 @@ export default function ArticlesClient({
   const foodsPath = localizePath('/healthy-foods', locale);
   const seasonalPath = localizePath('/seasonal-foods', locale);
 
-  const ARTICLE_SORT_OPTIONS: SortOption[] = isHi
+  const ARTICLE_SORT_OPTIONS: SortOption[] = isTa
+    ? [
+        { value: 'newest', label: 'புதியவை முதலில்' },
+        { value: 'popular', label: 'மிகவும் பிரபலமானவை' },
+        { value: 'oldest', label: 'பழையவை முதலில்' },
+      ]
+    : isHi
     ? [
         { value: 'newest', label: 'नवीनतम पहले' },
         { value: 'popular', label: 'सर्वाधिक लोकप्रिय' },
@@ -156,12 +163,16 @@ export default function ArticlesClient({
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: isHi
+            name: isTa
+              ? 'ஆரோக்கியம் & ஊட்டச்சத்துக் கட்டுரைகள்'
+              : isHi
               ? 'स्वास्थ्य एवं पोषण लेख'
               : isEs
                 ? 'Artículos de Salud y Nutrición'
                 : 'Health Articles',
-            description: isHi
+            description: isTa
+              ? 'சிறந்த உணவுத் தேர்வுகளுக்கும் ஆரோக்கிய வாழ்க்கை முறைக்கும் உதவும் அறிவியல் ஆதார வழிகாட்டிகள்.'
+              : isHi
               ? 'बेहतर भोजन और स्वस्थ जीवनशैली अपनाने के लिए शोध-समर्थित मार्गदर्शिकाएँ।'
               : isEs
                 ? 'Guías respaldadas por ciencia para ayudarte a elegir mejores alimentos y hábitos diarios.'
@@ -184,16 +195,18 @@ export default function ArticlesClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
+          homeLabel={isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
-          items={[{ label: isHi ? 'स्वास्थ्य लेख' : isEs ? 'Artículos de Salud' : 'Health Articles' }]}
+          items={[{ label: isTa ? 'ஆரோக்கியக் கட்டுரைகள்' : isHi ? 'स्वास्थ्य लेख' : isEs ? 'Artículos de Salud' : 'Health Articles' }]}
         />
 
         {/* 1. HERO HEADER SECTION */}
         <HeroBanner
-          title={isHi ? 'स्वास्थ्य लेख' : isEs ? 'Artículos de Salud' : 'Health Articles'}
+          title={isTa ? 'ஆரோக்கியக் கட்டுரைகள்' : isHi ? 'स्वास्थ्य लेख' : isEs ? 'Artículos de Salud' : 'Health Articles'}
           subtitle={
-            isHi
+            isTa
+              ? 'தினமும் சிறந்த உணவுகளையும் ஆரோக்கிய பழக்கங்களையும் தேர்ந்தெடுக்க உதவும் தெளிவான அறிவியல் ஆதாரக் கட்டுரைகள்.'
+              : isHi
               ? 'प्रतिदिन बेहतर आहार और स्वस्थ जीवनशैली चुनने में मदद करने वाले स्पष्ट और तथ्य-आधारित लेख।'
               : isEs
                 ? 'Guías claras y respaldadas por evidencia científica para elegir mejores alimentos cada día.'
@@ -201,7 +214,7 @@ export default function ArticlesClient({
           }
           extraContent={<div className="w-12 h-1 bg-emerald-600 rounded-full mt-1" />}
           heroImage="/images/banners/articles.webp"
-          heroAlt={isHi ? 'स्वास्थ्य एवं पोषण लेख बैनर' : isEs ? 'Banner de Artículos de Salud y Nutrición' : 'Health Articles Banner'}
+          heroAlt={isTa ? 'ஆரோக்கியம் & ஊட்டச்சத்துக் கட்டுரைகள் பதாகை' : isHi ? 'स्वास्थ्य एवं पोषण लेख बैनर' : isEs ? 'Banner de Artículos de Salud y Nutrición' : 'Health Articles Banner'}
         />
 
         {/* 2. CATEGORY FILTERS & SORT CONTROLS BAR */}
@@ -229,8 +242,8 @@ export default function ArticlesClient({
               value={sortBy}
               onChange={setSortBy}
               options={ARTICLE_SORT_OPTIONS}
-              label={isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
-              ariaLabel={isHi ? 'लेख क्रमबद्ध करें' : isEs ? 'Ordenar artículos' : 'Sort articles'}
+              label={isTa ? 'வரிசைப்படுத்து:' : isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
+              ariaLabel={isTa ? 'கட்டுரைகளை வரிசைப்படுத்து' : isHi ? 'लेख क्रमबद्ध करें' : isEs ? 'Ordenar artículos' : 'Sort articles'}
             />
           </div>
         </div>
@@ -245,7 +258,7 @@ export default function ArticlesClient({
                   key={art.id}
                   role="link"
                   tabIndex={0}
-                  aria-label={isHi ? `लेख पढ़ें: ${art.title}` : isEs ? `Leer artículo: ${art.title}` : `Read article: ${art.title}`}
+                  aria-label={isTa ? `கட்டுரையைப் படிக்க: ${art.title}` : isHi ? `लेख पढ़ें: ${art.title}` : isEs ? `Leer artículo: ${art.title}` : `Read article: ${art.title}`}
                   onClick={() => router.push(localizePath(`/articles/${art.id}`, locale))}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
@@ -258,7 +271,7 @@ export default function ArticlesClient({
                   <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
                     {art.featured && (
                       <span className="absolute top-2 left-2 z-10 px-2.5 py-1 rounded-full bg-emerald-800 text-white text-[10px] font-black uppercase tracking-wider shadow-sm">
-                        {isHi ? 'प्रमुख' : isEs ? 'DESTACADO' : 'FEATURED'}
+                        {isTa ? 'சிறப்பு' : isHi ? 'प्रमुख' : isEs ? 'DESTACADO' : 'FEATURED'}
                       </span>
                     )}
                     <img
@@ -303,7 +316,7 @@ export default function ArticlesClient({
             {/* Card 1: Browse by Category */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isHi ? 'श्रेणी के अनुसार देखें' : isEs ? 'Explorar por Categoría' : 'Browse by Category'}
+                {isTa ? 'வகை வாரியாகப் பார்க்க' : isHi ? 'श्रेणी के अनुसार देखें' : isEs ? 'Explorar por Categoría' : 'Browse by Category'}
               </h3>
 
               <div className="space-y-1">
@@ -332,7 +345,7 @@ export default function ArticlesClient({
                   onClick={() => setSelectedCategory('all')}
                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isHi ? 'सभी श्रेणियाँ देखें' : isEs ? 'Ver Todas las Categorías' : 'View All Categories'}</span>
+                  <span>{isTa ? 'அனைத்து வகைகளையும் காண்க' : isHi ? 'सभी श्रेणियाँ देखें' : isEs ? 'Ver Todas las Categorías' : 'View All Categories'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -341,7 +354,7 @@ export default function ArticlesClient({
             {/* Card 2: Popular Articles */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                {isHi ? 'लोकप्रिय लेख' : isEs ? 'Artículos Populares' : 'Popular Articles'}
+                {isTa ? 'பிரபலமான கட்டுரைகள்' : isHi ? 'लोकप्रिय लेख' : isEs ? 'Artículos Populares' : 'Popular Articles'}
               </h3>
 
               <div className="space-y-3">
@@ -350,7 +363,7 @@ export default function ArticlesClient({
                     key={pop.number}
                     role="link"
                     tabIndex={0}
-                    aria-label={isHi ? `लोकप्रिय लेख पढ़ें: ${pop.title}` : isEs ? `Leer artículo popular: ${pop.title}` : `Read popular article: ${pop.title}`}
+                    aria-label={isTa ? `பிரபல கட்டுரையைப் படிக்க: ${pop.title}` : isHi ? `लोकप्रिय लेख पढ़ें: ${pop.title}` : isEs ? `Leer artículo popular: ${pop.title}` : `Read popular article: ${pop.title}`}
                     onClick={() => router.push(localizePath(`/articles/${pop.id}`, locale))}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
@@ -386,7 +399,7 @@ export default function ArticlesClient({
                   onClick={() => setSelectedCategory('all')}
                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isHi ? 'सभी लेख देखें' : isEs ? 'Ver Todos los Artículos' : 'View All Popular Articles'}</span>
+                  <span>{isTa ? 'அனைத்துக் கட்டுரைகளையும் காண்க' : isHi ? 'सभी लेख देखें' : isEs ? 'Ver Todos los Artículos' : 'View All Popular Articles'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -400,11 +413,13 @@ export default function ArticlesClient({
                   <Mail className="w-4 h-4" />
                 </div>
                 <h3 className="text-sm font-extrabold text-emerald-700 dark:text-emerald-400">
-                  {isHi ? 'स्वस्थ रहें, जागरूक रहें!' : isEs ? '¡Mantente Sano e Informado!' : 'Stay Healthy, Stay Informed!'}
+                  {isTa ? 'நலமுடன் இருங்கள், விழிப்புணர்வுடன் வாழுங்கள்!' : isHi ? 'स्वस्थ रहें, जागरूक रहें!' : isEs ? '¡Mantente Sano e Informado!' : 'Stay Healthy, Stay Informed!'}
                 </h3>
               </div>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-                {isHi
+                {isTa
+                  ? 'புதிய ஆரோக்கியக் கட்டுரைகள், குறிப்புகள் மற்றும் சத்தான சமையல் முறைகளை நேரடியாக உங்கள் மின்னஞ்சலில் பெறுங்கள்.'
+                  : isHi
                   ? 'ताज़ा स्वास्थ्य लेख, सुझाव और पौष्टिक व्यंजन सीधे अपने इनबॉक्स में पाएँ।'
                   : isEs
                     ? 'Recibe los últimos artículos, consejos y recetas saludables en tu correo.'
@@ -413,14 +428,14 @@ export default function ArticlesClient({
 
               {subscribed ? (
                 <div className="p-3 rounded-xl bg-emerald-50 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 text-xs font-bold text-center">
-                  {isHi ? 'सदस्यता लेने के लिए धन्यवाद!' : isEs ? '¡Gracias por suscribirte!' : 'Thank you for subscribing!'}
+                  {isTa ? 'சந்தா சேர்ந்ததற்கு நன்றி!' : isHi ? 'सदस्यता लेने के लिए धन्यवाद!' : isEs ? '¡Gracias por suscribirte!' : 'Thank you for subscribing!'}
                 </div>
               ) : (
                 <form onSubmit={handleSubscribe} className="space-y-2">
                   <input
                     type="email"
-                    aria-label={isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico' : 'Email address for updates'}
-                    placeholder={isHi ? 'अपना ईमेल दर्ज करें' : isEs ? 'Ingresa tu correo' : 'Enter your email'}
+                    aria-label={isTa ? 'புதுப்பிப்புகளுக்கான மின்னஞ்சல் முகவரி' : isHi ? 'अपडेट के लिए ईमेल पता' : isEs ? 'Correo electrónico' : 'Email address for updates'}
+                    placeholder={isTa ? 'உங்கள் மின்னஞ்சலை உள்ளிடவும்' : isHi ? 'अपना ईमेल दर्ज करें' : isEs ? 'Ingresa tu correo' : 'Enter your email'}
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
@@ -430,12 +445,12 @@ export default function ArticlesClient({
                     type="submit"
                     className="w-full py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-all shadow-xs cursor-pointer"
                   >
-                    {isHi ? 'अभी सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe Now'}
+                    {isTa ? 'இப்போதே சந்தா சேருங்கள்' : isHi ? 'अभी सदस्यता लें' : isEs ? 'Suscribirse' : 'Subscribe Now'}
                   </button>
                 </form>
               )}
               <p className="text-[11px] text-slate-400 text-center font-medium">
-                {isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता समाप्त करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
+                {isTa ? 'ஸ்பேம் இல்லை. எப்போது வேண்டுமானாலும் நிறுத்தலாம்.' : isHi ? 'कोई स्पैम नहीं। कभी भी सदस्यता समाप्त करें।' : isEs ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.'}
               </p>
             </div>
             )}
@@ -450,10 +465,12 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isHi ? 'विशेषज्ञ समर्थित' : isEs ? 'Respaldo Profesional' : 'Expert Backed'}
+                {isTa ? 'நிபுணர் சரிபார்ப்பு' : isHi ? 'विशेषज्ञ समर्थित' : isEs ? 'Respaldo Profesional' : 'Expert Backed'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isHi
+                {isTa
+                  ? 'ஊட்டச்சத்து கண்ணோட்டத்துடன் சரிபார்க்கப்பட்டுத் துல்லியமாகத் தொகுக்கப்பட்ட ஆரோக்கிய வழிகாட்டிகள்.'
+                  : isHi
                   ? 'पोषण दृष्टिकोण से जाँची और सटीक रूप से संकलित स्वास्थ्य मार्गदर्शिकाएँ।'
                   : isEs
                     ? 'Guías revisadas con rigor y enfoque nutricional claro.'
@@ -468,10 +485,12 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isHi ? 'शोध-आधारित' : isEs ? 'Basado en Evidencia' : 'Research Based'}
+                {isTa ? 'ஆராய்ச்சி அடிப்படையிலானது' : isHi ? 'शोध-आधारित' : isEs ? 'Basado en Evidencia' : 'Research Based'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isHi
+                {isTa
+                  ? 'எங்கள் கட்டுரைகள் சமீபத்திய அறிவியல் மற்றும் ஊட்டச்சத்து ஆய்வுகளின் அடிப்படையில் உருவாக்கப்பட்டவை.'
+                  : isHi
                   ? 'हमारी सामग्री नवीनतम वैज्ञानिक और पोषण अध्ययनों पर आधारित है।'
                   : isEs
                     ? 'Contenido fundamentado en literatura científica actual.'
@@ -486,10 +505,12 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isHi ? 'समझने में सरल' : isEs ? 'Fácil de Aplicar' : 'Easy to Understand'}
+                {isTa ? 'எளிதில் புரிந்துகொள்ளலாம்' : isHi ? 'समझने में सरल' : isEs ? 'Fácil de Aplicar' : 'Easy to Understand'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isHi
+                {isTa
+                  ? 'சிக்கலான ஊட்டச்சத்துத் தகவல்களை எளிய அன்றாட நடைமுறைப் பழக்கங்களாக வழங்குகிறோம்.'
+                  : isHi
                   ? 'हम जटिल पोषण जानकारी को सरल और व्यावहारिक आदतों में बदलते हैं।'
                   : isEs
                     ? 'Convertimos datos nutricionales complejos en consejos prácticos.'
@@ -504,10 +525,12 @@ export default function ArticlesClient({
             </div>
             <div className="space-y-0.5">
               <h4 className="text-xs font-extrabold text-slate-900 dark:text-white">
-                {isHi ? 'आपका स्वास्थ्य सर्वोपरि' : isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
+                {isTa ? 'உங்கள் நலமே முதன்மை' : isHi ? 'आपका स्वास्थ्य सर्वोपरि' : isEs ? 'Tu Salud Importa' : 'Your Health Matters'}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
-                {isHi
+                {isTa
+                  ? 'நீண்ட, ஆரோக்கியமான மற்றும் சுறுசுறுப்பான வாழ்க்கையை நோக்கிய உங்கள் நம்பகமான வழிகாட்டி.'
+                  : isHi
                   ? 'दीर्घायु, स्वस्थ और ऊर्जावान जीवन की ओर आपका विश्वसनीय साथी।'
                   : isEs
                     ? 'Te acompañamos hacia una vida más larga, sana y activa.'

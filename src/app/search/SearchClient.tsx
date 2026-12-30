@@ -32,18 +32,12 @@ import {
 } from 'lucide-react';
 
 import searchData from '../../data/searchResultsData.json';
-import foodGuidesEsRaw from '../../data/locales/es/foodGuidesEs.json';
-import foodGuidesHiRaw from '../../data/locales/hi/foodGuidesHi.json';
+import {
+  getCachedLocaleFoodGuides,
+  loadLocaleFoodGuides,
+  type LocaleFoodGuideEntry,
+} from '../../utils/localeFoodGuidesLoader';
 import { SearchAutocomplete } from '../../components/search/SearchAutocomplete';
-
-const ES_FOOD_GUIDES = foodGuidesEsRaw as Record<
-  string,
-  { categorySlug: string; name: string; bestFor: string; type: string }
->;
-const HI_FOOD_GUIDES = foodGuidesHiRaw as Record<
-  string,
-  { categorySlug: string; name: string; bestFor: string; type: string }
->;
 
 const ES_CATEGORY_LABELS: Record<string, string> = {
   all: 'Todas las Categorías',
@@ -183,6 +177,75 @@ const ES_CHIP_LABELS: Record<string, string> = {
   'trace minerals': 'Oligoelementos',
 };
 
+const TA_CATEGORY_LABELS: Record<string, string> = {
+  all: 'அனைத்து வகைகளும்',
+  fruits: 'பழங்கள்',
+  vegetables: 'காய்கறிகள்',
+  greens: 'கீரைகள் & பச்சை இலைகள்',
+  groceries: 'மளிகைப் பொருட்கள்',
+  'nuts-seeds': 'உலர் பழங்கள் & கொட்டைகள்',
+  fishes: 'மீன் & கடல் உணவுகள்',
+  meats: 'இறைச்சி & கோழி',
+  eggs: 'முட்டை',
+  sweeteners: 'இயற்கை இனிப்புகள்',
+  beverages: 'ஆரோக்கிய பானங்கள்',
+  'cooking-oils': 'சமையல் எண்ணெய்கள்',
+  'grains-cereals': 'தானியங்கள்',
+  dairy: 'பால் & பால் பொருட்கள்',
+  seeds: 'சத்து விதைகள்',
+  pulses: 'பருப்பு வகைகள்',
+  millets: 'பாரம்பரிய சிறுதானியங்கள்',
+  spices: 'மசாலா & மூலிகைகள்',
+  sprouts: 'முளைகட்டிய தானியங்கள்',
+};
+
+const TA_BENEFIT_LABELS: Record<string, string> = {
+  heart: 'இதய ஆரோக்கியம்',
+  immunity: 'நோய் எதிர்ப்பு சக்தி',
+  digestion: 'செரிமான நலம்',
+  energy: 'நீடித்த ஆற்றல்',
+  weight: 'எடை மேலாண்மை',
+  brain: 'மூளை ஆரோக்கியம்',
+  skin: 'பளபளக்கும் சருமம்',
+  muscle: 'தசை வலிமை',
+  bone: 'எலும்புகள் & மூட்டுகள்',
+};
+
+const TA_FOOD_TYPE_LABELS: Record<string, string> = {
+  fresh: 'புதியது',
+  raw: 'பச்சை / இயற்கை',
+  organic: 'இயற்கை / முழுமையானது',
+  processed: 'மளிகை / பதப்படுத்தியது',
+};
+
+const TA_DIET_TYPE_LABELS: Record<string, string> = {
+  veg: 'சைவம்',
+  vegan: 'முழு தாவர உணவு (வீகன்)',
+  gf: 'குளூட்டன் இல்லாதது',
+};
+
+const TA_POPULAR_SEARCHES = ['பழங்கள்', 'காய்கறிகள்', 'பாதாம்', 'பசலைக்கீரை', 'சால்மன் மீன்', 'ஓட்ஸ்'];
+
+const TA_CHIP_LABELS: Record<string, string> = {
+  calories: 'கலோரிகள்',
+  fiber: 'நார்ச்சத்து',
+  protein: 'புரதம்',
+  carbs: 'கார்போஹைட்ரேட்',
+  fat: 'கொழுப்பு',
+  sugars: 'இயற்கை சர்க்கரை',
+  'vit c': 'வைட்டமின் C',
+  'vit a': 'வைட்டமின் A',
+  'vit e': 'வைட்டமின் E',
+  potassium: 'பொட்டாசியம்',
+  calcium: 'கால்சியம்',
+  iron: 'இரும்புச்சத்து',
+  magnesium: 'மெக்னீசியம்',
+  '84 trace minerals': '84 நுண்ணூட்ட தாதுக்கள்',
+  unrefined: 'சுத்திகரிக்கப்படாதது',
+  'digestive sulfur': 'செரிமான கந்தகம்',
+  'trace minerals': 'நுண்ணூட்ட தாதுக்கள்',
+};
+
 function parseSearchNutrientChip(raw: string, locale: SupportedLocale = 'en'): { label: string; value?: string; icon: string } {
   const colonIdx = raw.indexOf(':');
   const rawLabel = (colonIdx > 0 ? raw.slice(0, colonIdx) : raw).trim();
@@ -199,7 +262,9 @@ function parseSearchNutrientChip(raw: string, locale: SupportedLocale = 'en'): {
   else if (lower.includes('mineral') || lower.includes('unrefined') || lower.includes('sulfur')) icon = 'Sparkles';
 
   const label =
-    locale === 'hi'
+    locale === 'ta'
+      ? TA_CHIP_LABELS[lower] || rawLabel
+      : locale === 'hi'
       ? HI_CHIP_LABELS[lower] || rawLabel
       : locale === 'es'
       ? ES_CHIP_LABELS[lower] || rawLabel
@@ -258,6 +323,7 @@ const CATEGORY_META: Record<string, { heroImg: string; fact: string; factImg: st
 function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const router = useRouter();
   const searchParams = useSearchParams();
   const initialQuery = searchParams.get('q') || '';
@@ -271,6 +337,28 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   const [selectedDietTypes, setSelectedDietTypes] = useState<string[]>([]);
   const [sortBy, setSortBy] = useState('relevance');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
+  const [localeGuides, setLocaleGuides] = useState<Record<string, LocaleFoodGuideEntry>>(
+    () => getCachedLocaleFoodGuides(locale) || {}
+  );
+
+  useEffect(() => {
+    if (locale === 'en') {
+      setLocaleGuides({});
+      return;
+    }
+    const cached = getCachedLocaleFoodGuides(locale);
+    if (cached) {
+      setLocaleGuides(cached);
+      return;
+    }
+    let cancelled = false;
+    loadLocaleFoodGuides(locale).then((data) => {
+      if (!cancelled) setLocaleGuides(data);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [locale]);
   const [showRequestModal, setShowRequestModal] = useState(false);
   const [requestedFoodName, setRequestedFoodName] = useState('');
   const [requestSuccess, setRequestSuccess] = useState(false);
@@ -282,7 +370,15 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
     dietTypes: false,
   });
 
-  const SEARCH_SORT_OPTIONS: SortOption[] = isHi
+  const SEARCH_SORT_OPTIONS: SortOption[] = isTa
+    ? [
+        { value: 'relevance', label: 'பொருத்தம்' },
+        { value: 'score', label: 'ஆரோக்கிய மதிப்பீடு: அதிகம் முதல் குறைவு' },
+        { value: 'score-asc', label: 'ஆரோக்கிய மதிப்பீடு: குறைவு முதல் அதிகம்' },
+        { value: 'name', label: 'பெயர்: A முதல் Z' },
+        { value: 'name-desc', label: 'பெயர்: Z முதல் A' },
+      ]
+    : isHi
     ? [
         { value: 'relevance', label: 'प्रासंगिकता' },
         { value: 'score', label: 'स्वास्थ्य रेटिंग: अधिक से कम' },
@@ -307,12 +403,26 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       ];
 
   const localizedResults = useMemo(() => {
-    if (!isEs && !isHi) {
+    if (!isEs && !isHi && !isTa) {
       return searchData.results.map((item) => ({ ...item, enName: item.name }));
+    }
+    if (isTa) {
+      return searchData.results.map((item) => {
+        const guide = localeGuides[item.id];
+        const catLabel = TA_CATEGORY_LABELS[item.categoryId] || guide?.type || item.category;
+        return {
+          ...item,
+          enName: item.name,
+          name: guide?.name || item.name,
+          subtitle: guide?.bestFor || item.subtitle,
+          category: catLabel,
+          actionText: 'விவரங்களைக் காண்க',
+        };
+      });
     }
     if (isHi) {
       return searchData.results.map((item) => {
-        const guide = HI_FOOD_GUIDES[item.id];
+        const guide = localeGuides[item.id];
         const catLabel = HI_CATEGORY_LABELS[item.categoryId] || guide?.type || item.category;
         return {
           ...item,
@@ -325,7 +435,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       });
     }
     return searchData.results.map((item) => {
-      const guide = ES_FOOD_GUIDES[item.id];
+      const guide = localeGuides[item.id];
       const catLabel = ES_CATEGORY_LABELS[item.categoryId] || guide?.type || item.category;
       return {
         ...item,
@@ -336,7 +446,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
         actionText: 'Ver Detalles',
       };
     });
-  }, [isEs, isHi]);
+  }, [isEs, isHi, isTa, localeGuides]);
 
   const toggleFilterSection = (section: keyof typeof filterSectionsOpen) => {
     setFilterSectionsOpen((prev) => ({ ...prev, [section]: !prev[section] }));
@@ -480,11 +590,11 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
           : queryMatchedResults.filter((i) => i.categoryId === cat.id).length;
       return {
         ...cat,
-        label: isHi ? HI_CATEGORY_LABELS[cat.id] || cat.label : isEs ? ES_CATEGORY_LABELS[cat.id] || cat.label : cat.label,
+        label: isTa ? TA_CATEGORY_LABELS[cat.id] || cat.label : isHi ? HI_CATEGORY_LABELS[cat.id] || cat.label : isEs ? ES_CATEGORY_LABELS[cat.id] || cat.label : cat.label,
         count,
       };
     });
-  }, [queryMatchedResults, uniqueQueryMatchedResults, isEs, isHi]);
+  }, [queryMatchedResults, uniqueQueryMatchedResults, isEs, isHi, isTa]);
 
   const dynamicBenefits = useMemo(() => {
     const source =
@@ -494,10 +604,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
     return searchData.benefits.map((b) => ({
       ...b,
-      label: isHi ? HI_BENEFIT_LABELS[b.id] || b.label : isEs ? ES_BENEFIT_LABELS[b.id] || b.label : b.label,
+      label: isTa ? TA_BENEFIT_LABELS[b.id] || b.label : isHi ? HI_BENEFIT_LABELS[b.id] || b.label : isEs ? ES_BENEFIT_LABELS[b.id] || b.label : b.label,
       count: source.filter((i) => i.benefits.includes(b.id)).length,
     }));
-  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi, isTa]);
 
   const dynamicFoodTypes = useMemo(() => {
     const source =
@@ -507,10 +617,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
     return searchData.foodTypes.map((ft) => ({
       ...ft,
-      label: isHi ? HI_FOOD_TYPE_LABELS[ft.id] || ft.label : isEs ? ES_FOOD_TYPE_LABELS[ft.id] || ft.label : ft.label,
+      label: isTa ? TA_FOOD_TYPE_LABELS[ft.id] || ft.label : isHi ? HI_FOOD_TYPE_LABELS[ft.id] || ft.label : isEs ? ES_FOOD_TYPE_LABELS[ft.id] || ft.label : ft.label,
       count: source.filter((i) => i.foodType === ft.id).length,
     }));
-  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi, isTa]);
 
   const dynamicDietTypes = useMemo(() => {
     const source =
@@ -520,10 +630,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
     return searchData.dietTypes.map((dt) => ({
       ...dt,
-      label: isHi ? HI_DIET_TYPE_LABELS[dt.id] || dt.label : isEs ? ES_DIET_TYPE_LABELS[dt.id] || dt.label : dt.label,
+      label: isTa ? TA_DIET_TYPE_LABELS[dt.id] || dt.label : isHi ? HI_DIET_TYPE_LABELS[dt.id] || dt.label : isEs ? ES_DIET_TYPE_LABELS[dt.id] || dt.label : dt.label,
       count: source.filter((i) => i.dietTypes.includes(dt.id)).length,
     }));
-  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi]);
+  }, [selectedCategory, uniqueQueryMatchedResults, queryMatchedResults, isEs, isHi, isTa]);
 
   const filteredResults = useMemo(() => {
     const baseList =
@@ -605,7 +715,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
       ? `/images/banners/${firstResultBannerSlug}.webp`
       : '/images/banners/search.webp';
 
-  const popularList = isHi ? HI_POPULAR_SEARCHES : isEs ? ES_POPULAR_SEARCHES : searchData.popularSearches;
+  const popularList = isTa ? TA_POPULAR_SEARCHES : isHi ? HI_POPULAR_SEARCHES : isEs ? ES_POPULAR_SEARCHES : searchData.popularSearches;
 
   return (
     <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
@@ -615,7 +725,9 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'SearchResultsPage',
-            name: isHi
+            name: isTa
+              ? `"${query}"-க்கான தேடல் முடிவுகள் - Healthy Awareness`
+              : isHi
               ? `"${query}" के लिए खोज परिणाम - Healthy Awareness`
               : isEs
               ? `Resultados de Búsqueda para "${query}" - Healthy Awareness`
@@ -635,22 +747,24 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-x-clip">
         <Breadcrumb
-          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
+          homeLabel={isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={locale === 'en' ? '/' : `/${locale}/`}
-          items={[{ label: isHi ? 'खोज परिणाम' : isEs ? 'Resultados de Búsqueda' : 'Search Results' }]}
+          items={[{ label: isTa ? 'தேடல் முடிவுகள்' : isHi ? 'खोज परिणाम' : isEs ? 'Resultados de Búsqueda' : 'Search Results' }]}
         />
 
         <HeroBanner
-          title={isHi ? 'खोज परिणाम' : isEs ? 'Resultados de Búsqueda' : 'Search Results'}
+          title={isTa ? 'தேடல் முடிவுகள்' : isHi ? 'खोज परिणाम' : isEs ? 'Resultados de Búsqueda' : 'Search Results'}
           subtitle={
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium">
               {query ? (
                 <>
-                  {isHi ? 'इनके लिए परिणाम: ' : isEs ? 'Mostrando resultados para ' : 'Showing results for '}
+                  {isTa ? 'தேடல் முடிவுகள்: ' : isHi ? 'इनके लिए परिणाम: ' : isEs ? 'Mostrando resultados para ' : 'Showing results for '}
                   <strong className="text-emerald-700 dark:text-emerald-400 font-extrabold">
                     &ldquo;{query}&rdquo;
                   </strong>
                 </>
+              ) : isTa ? (
+                'ஒவ்வொரு வகையிலும் உள்ள ஊட்டச்சத்து நிறைந்த இயற்கை உணவுகளைக் கண்டறியுங்கள்'
               ) : isHi ? (
                 'हर श्रेणी में पोषक तत्वों से भरपूर सभी प्राकृतिक खाद्य पदार्थ खोजें'
               ) : isEs ? (
@@ -667,14 +781,18 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               onSubmitQuery={(q) => router.push(`${searchBasePath}?q=${encodeURIComponent(q)}`)}
               onClear={handleClearQuery}
               placeholder={
-                isHi
+                isTa
+                  ? 'பழங்கள், காய்கறிகள், மளிகை, தானியங்கள் தேடவும்...'
+                  : isHi
                   ? 'फल, सब्ज़ियाँ, किराना, अनाज आदि खोजें...'
                   : isEs
                   ? 'Buscar frutas, verduras, abarrotes, carnes, etc...'
                   : 'Search fruits, vegetables, groceries, meats, etc...'
               }
               ariaLabel={
-                isHi
+                isTa
+                  ? 'பழங்கள், காய்கறிகள், மளிகை மற்றும் பல உணவுகளைத் தேடுங்கள்'
+                  : isHi
                   ? 'फल, सब्ज़ियाँ, किराना और अन्य खाद्य पदार्थ खोजें'
                   : isEs
                   ? 'Buscar frutas, verduras, abarrotes y más'
@@ -687,7 +805,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               showClearButton={true}
               submitButtonClassName="p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition-colors shrink-0 cursor-pointer"
               submitIconClassName="w-4 h-4"
-              submitAriaLabel={isHi ? 'खाद्य खोज सबमिट करें' : isEs ? 'Buscar alimento' : 'Submit food search'}
+              submitAriaLabel={isTa ? 'உணவுத் தேடலைச் சமர்ப்பி' : isHi ? 'खाद्य खोज सबमिट करें' : isEs ? 'Buscar alimento' : 'Submit food search'}
               dropdownAlign="full"
             />
           }
@@ -697,8 +815,10 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
             filteredResults.length > 0 && firstResult?.category
               ? `${firstResult.category}`
               : query
-                ? `${isHi ? 'खोज परिणाम' : isEs ? 'Resultados para' : 'Search results for'} ${query}`
-                : isHi
+                ? `${isTa ? 'தேடல் முடிவுகள்' : isHi ? 'खोज परिणाम' : isEs ? 'Resultados para' : 'Search results for'} ${query}`
+                : isTa
+                  ? 'ஆரோக்கிய உணவுகளின் தொகுப்பு'
+                  : isHi
                   ? 'स्वस्थ खाद्य पदार्थों का संग्रह'
                   : isEs
                     ? 'Selección de alimentos saludables'
@@ -708,9 +828,13 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
         <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/70 dark:border-slate-800 shadow-2xs">
           <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
-            {isHi ? 'कुल ' : isEs ? 'Se encontraron ' : 'Found '}
+            {isTa ? 'மொத்தம் ' : isHi ? 'कुल ' : isEs ? 'Se encontraron ' : 'Found '}
             <span className="text-emerald-700 dark:text-emerald-400 font-extrabold">{filteredResults.length}</span>{' '}
-            {isHi
+            {isTa
+              ? query
+                ? `"${query}"-க்கான முடிவுகள்`
+                : 'உணவு முடிவுகள் பட்டியலில் உள்ளன'
+              : isHi
               ? query
                 ? `"${query}" के लिए परिणाम मिले`
                 : 'खाद्य परिणाम सूची में उपलब्ध'
@@ -726,8 +850,8 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               value={sortBy}
               onChange={setSortBy}
               options={SEARCH_SORT_OPTIONS}
-              label={isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
-              ariaLabel={isHi ? 'परिणाम क्रमबद्ध करें' : isEs ? 'Ordenar resultados' : 'Sort search results'}
+              label={isTa ? 'வரிசைப்படுத்து:' : isHi ? 'क्रमबद्ध करें:' : isEs ? 'Ordenar por:' : 'Sort by:'}
+              ariaLabel={isTa ? 'தேடல் முடிவுகளை வரிசைப்படுத்து' : isHi ? 'परिणाम क्रमबद्ध करें' : isEs ? 'Ordenar resultados' : 'Sort search results'}
             />
 
             <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
@@ -738,7 +862,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                     ? 'bg-[#1c6628] text-white'
                     : 'text-slate-500 hover:text-slate-800 dark:hover:text-white'
                 }`}
-                aria-label={isHi ? 'ग्रिड दृश्य' : isEs ? 'Vista en Cuadrícula' : 'Grid View'}
+                aria-label={isTa ? 'கட்டக் காட்சி' : isHi ? 'ग्रिड दृश्य' : isEs ? 'Vista en Cuadrícula' : 'Grid View'}
               >
                 <LayoutGrid className="w-4 h-4" />
               </button>
@@ -749,7 +873,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                     ? 'bg-[#1c6628] text-white'
                     : 'text-slate-500 hover:text-slate-800 dark:hover:text-white'
                 }`}
-                aria-label={isHi ? 'सूची दृश्य' : isEs ? 'Vista en Lista' : 'List View'}
+                aria-label={isTa ? 'பட்டியல் காட்சி' : isHi ? 'सूची दृश्य' : isEs ? 'Vista en Lista' : 'List View'}
               >
                 <ListIcon className="w-4 h-4" />
               </button>
@@ -770,7 +894,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 <div className="flex items-center gap-2">
                   <Filter className="w-4 h-4 text-emerald-700 dark:text-emerald-400 shrink-0" />
                   <h2 className="text-xs sm:text-sm font-black text-slate-900 dark:text-white uppercase tracking-wider">
-                    {isHi ? 'परिणाम फ़िल्टर करें' : isEs ? 'Filtrar Resultados' : 'Filter Results'}
+                    {isTa ? 'முடிவுகளை வடிகட்டு' : isHi ? 'परिणाम फ़िल्टर करें' : isEs ? 'Filtrar Resultados' : 'Filter Results'}
                   </h2>
                   {activeFilterCount > 0 && (
                     <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-extrabold">
@@ -791,7 +915,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={handleClearAllFilters}
                   className="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer shrink-0 pl-2"
                 >
-                  {isHi ? 'सभी हटाएँ' : isEs ? 'Limpiar' : 'Clear All'}
+                  {isTa ? 'அனைத்தையும் நீக்கு' : isHi ? 'सभी हटाएँ' : isEs ? 'Limpiar' : 'Clear All'}
                 </button>
               )}
             </div>
@@ -807,7 +931,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={() => toggleFilterSection('categories')}
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
-                  <span>{isHi ? 'श्रेणियाँ' : isEs ? 'Categorías' : 'Categories'}</span>
+                  <span>{isTa ? 'வகைகள்' : isHi ? 'श्रेणियाँ' : isEs ? 'Categorías' : 'Categories'}</span>
                   <ChevronDown
                     aria-hidden="true"
                     className={`w-4 h-4 text-slate-400 transition-transform duration-300 ${
@@ -848,7 +972,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span>{isHi ? 'स्वास्थ्य लाभ' : isEs ? 'Beneficio para la Salud' : 'Health Benefit'}</span>
+                    <span>{isTa ? 'ஆரோக்கிய நன்மைகள்' : isHi ? 'स्वास्थ्य लाभ' : isEs ? 'Beneficio para la Salud' : 'Health Benefit'}</span>
                     {selectedBenefits.length > 0 && (
                       <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
                         {selectedBenefits.length}
@@ -898,7 +1022,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span>{isHi ? 'आहार प्रकार' : isEs ? 'Tipo de Alimento' : 'Food Type'}</span>
+                    <span>{isTa ? 'உணவு வகை' : isHi ? 'आहार प्रकार' : isEs ? 'Tipo de Alimento' : 'Food Type'}</span>
                     {selectedFoodTypes.length > 0 && (
                       <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
                         {selectedFoodTypes.length}
@@ -948,7 +1072,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   className="w-full flex items-center justify-between py-1 text-xs font-bold text-slate-800 dark:text-slate-200 cursor-pointer"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span>{isHi ? 'आहार शैली' : isEs ? 'Tipo de Dieta' : 'Diet Type'}</span>
+                    <span>{isTa ? 'உணவு முறை' : isHi ? 'आहार शैली' : isEs ? 'Tipo de Dieta' : 'Diet Type'}</span>
                     {selectedDietTypes.length > 0 && (
                       <span className="px-1.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold">
                         {selectedDietTypes.length}
@@ -992,16 +1116,16 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
               <div className="bg-[#f0f3eb] dark:bg-slate-800 p-4 rounded-2xl border border-emerald-100 dark:border-slate-700 space-y-2 text-center">
                 <h4 className="text-xs font-black text-slate-900 dark:text-white">
-                  {isHi ? 'जो खोज रहे हैं वह नहीं मिला?' : isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
+                  {isTa ? 'நீங்கள் தேடுவது கிடைக்கவில்லையா?' : isHi ? 'जो खोज रहे हैं वह नहीं मिला?' : isEs ? '¿No encuentras lo que buscas?' : "Can't find what you're looking for?"}
                 </h4>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
-                  {isHi ? 'हमें बताएँ, हम इसे जोड़ देंगे!' : isEs ? '¡Cuéntanos y lo agregaremos!' : "Let us know and we'll add it!"}
+                  {isTa ? 'எங்களுக்குத் தெரியப்படுத்துங்கள், நாங்கள் சேர்க்கிறோம்!' : isHi ? 'हमें बताएँ, हम इसे जोड़ देंगे!' : isEs ? '¡Cuéntanos y lo agregaremos!' : "Let us know and we'll add it!"}
                 </p>
                 <button
                   onClick={() => setShowRequestModal(true)}
                   className="w-full py-2 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs transition-colors cursor-pointer"
                 >
-                  {isHi ? 'नया आहार सुझाएँ' : isEs ? 'Solicitar Alimento' : 'Request a Food'}
+                  {isTa ? 'புதிய உணவைப் பரிந்துரைக்க' : isHi ? 'नया आहार सुझाएँ' : isEs ? 'Solicitar Alimento' : 'Request a Food'}
                 </button>
               </div>
             </div>
@@ -1012,10 +1136,12 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               <div className="bg-white dark:bg-slate-900 rounded-[28px] p-8 border border-slate-200/70 dark:border-slate-800 text-center space-y-3">
                 <Search className="w-10 h-10 text-slate-400 mx-auto" />
                 <h3 className="text-base font-black text-slate-900 dark:text-white">
-                  {isHi ? 'कोई खाद्य परिणाम नहीं मिला' : isEs ? 'No se encontraron alimentos' : 'No food results found'}
+                  {isTa ? 'உணவு முடிவுகள் எதுவும் கிடைக்கவில்லை' : isHi ? 'कोई खाद्य परिणाम नहीं मिला' : isEs ? 'No se encontraron alimentos' : 'No food results found'}
                 </h3>
                 <p className="text-xs text-slate-500 font-medium">
-                  {isHi
+                  {isTa
+                    ? 'உங்கள் தற்போதைய தேடல் அல்லது வடிகட்டிகளுக்குப் பொருந்தும் உணவுகள் எதுவும் கிடைக்கவில்லை.'
+                    : isHi
                     ? 'आपकी वर्तमान खोज या फ़िल्टर के अनुसार कोई खाद्य पदार्थ नहीं मिला।'
                     : isEs
                     ? 'No encontramos alimentos que coincidan con tu búsqueda o filtros actuales.'
@@ -1025,7 +1151,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={handleClearAllFilters}
                   className="px-4 py-2 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-bold hover:bg-emerald-200 transition-colors cursor-pointer"
                 >
-                  {isHi ? 'सभी फ़िल्टर हटाएँ' : isEs ? 'Limpiar Todos los Filtros' : 'Clear All Filters'}
+                  {isTa ? 'அனைத்து வடிகட்டிகளையும் நீக்கு' : isHi ? 'सभी फ़िल्टर हटाएँ' : isEs ? 'Limpiar Todos los Filtros' : 'Clear All Filters'}
                 </button>
               </div>
             ) : (
@@ -1067,7 +1193,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               viewMode={viewMode}
               variant="food"
               count={viewMode === 'grid' ? 3 : 2}
-              itemTypeLabel={isHi ? 'परिणाम' : isEs ? 'resultados' : 'results'}
+              itemTypeLabel={isTa ? 'முடிவுகள்' : isHi ? 'परिणाम' : isEs ? 'resultados' : 'results'}
             />
           </div>
 
@@ -1078,7 +1204,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               <div className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
                 <Flame className="w-4 h-4 fill-amber-500 text-amber-500" />
                 <h3 className="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">
-                  {isHi ? 'लोकप्रिय खोजें' : isEs ? 'Búsquedas Populares' : 'Popular Searches'}
+                  {isTa ? 'பிரபலமான தேடல்கள்' : isHi ? 'लोकप्रिय खोजें' : isEs ? 'Búsquedas Populares' : 'Popular Searches'}
                 </h3>
               </div>
 
@@ -1102,16 +1228,12 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
 
             <div className="bg-white dark:bg-slate-900 rounded-[28px] p-5 border border-slate-200/70 dark:border-slate-800 shadow-2xs space-y-3">
               <h3 className="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">
-                {isHi ? 'संबंधित प्रमुख आहार' : isEs ? 'Alimentos Destacados' : 'Related Foods'}
+                {isTa ? 'தொடர்புடைய முக்கிய உணவுகள்' : isHi ? 'संबंधित प्रमुख आहार' : isEs ? 'Alimentos Destacados' : 'Related Foods'}
               </h3>
 
               <div className="space-y-2.5">
                 {searchData.relatedFoods.map((rf) => {
-                  const rfName = isHi
-                    ? HI_FOOD_GUIDES[rf.id]?.name || rf.name
-                    : isEs
-                    ? ES_FOOD_GUIDES[rf.id]?.name || rf.name
-                    : rf.name;
+                  const rfName = isTa || isHi || isEs ? localeGuides[rf.id]?.name || rf.name : rf.name;
                   return (
                     <button
                       key={`${rf.category || 'rel'}-${rf.id}`}
@@ -1145,7 +1267,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   onClick={() => router.push(localizePath('/healthy-foods', locale))}
                   className="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
-                  <span>{isHi ? 'सभी श्रेणियाँ देखें' : isEs ? 'Ver todas las categorías' : 'View all categories'}</span>
+                  <span>{isTa ? 'அனைத்து வகைகளையும் காண்க' : isHi ? 'सभी श्रेणियाँ देखें' : isEs ? 'Ver todas las categorías' : 'View all categories'}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -1155,12 +1277,14 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               <div className="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400">
                 <Heart className="w-4 h-4 fill-emerald-600 text-emerald-600" />
                 <h3 className="text-xs font-black tracking-tight text-slate-900 dark:text-white">
-                  {isHi ? 'स्वस्थ खाएँ, स्वस्थ जिएँ!' : isEs ? '¡Come Sano, Vive Mejor!' : 'Eat Healthy, Live Healthy!'}
+                  {isTa ? 'நலமாக உண்ணுங்கள், நலமாக வாழுங்கள்!' : isHi ? 'स्वस्थ खाएँ, स्वस्थ जिएँ!' : isEs ? '¡Come Sano, Vive Mejor!' : 'Eat Healthy, Live Healthy!'}
                 </h3>
               </div>
 
               <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
-                {isHi
+                {isTa
+                  ? 'சிறந்த வாழ்க்கைக்கு மேலும் பல சத்தான உணவுகள் மற்றும் தினசரி ஆரோக்கிய குறிப்புகளை ஆராயுங்கள்.'
+                  : isHi
                   ? 'बेहतर जीवन के लिए और अधिक पौष्टिक आहार व दैनिक सुझाव देखें।'
                   : isEs
                   ? 'Explora más alimentos naturales y consejos diarios para tu bienestar.'
@@ -1171,7 +1295,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 onClick={() => router.push(localizePath('/healthy-foods', locale))}
                 className="w-full py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs transition-colors cursor-pointer"
               >
-                {isHi ? 'अभी देखें' : isEs ? 'Explorar Ahora' : 'Explore Now'}
+                {isTa ? 'இப்போது காண்க' : isHi ? 'अभी देखें' : isEs ? 'Explorar Ahora' : 'Explore Now'}
               </button>
             </div>
           </aside>
@@ -1182,7 +1306,7 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
             <div className="bg-white dark:bg-slate-900 rounded-[28px] max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
               <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
                 <h3 className="text-base font-black text-slate-900 dark:text-white">
-                  {isHi ? 'नया खाद्य पदार्थ सुझाएँ' : isEs ? 'Solicitar un Alimento' : 'Request a Food Item'}
+                  {isTa ? 'புதிய உணவைப் பரிந்துரைக்கவும்' : isHi ? 'नया खाद्य पदार्थ सुझाएँ' : isEs ? 'Solicitar un Alimento' : 'Request a Food Item'}
                 </h3>
                 <button
                   onClick={() => setShowRequestModal(false)}
@@ -1196,10 +1320,12 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                 <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-center space-y-2">
                   <CheckCircle2 className="w-8 h-8 text-emerald-600 mx-auto" />
                   <h4 className="text-sm font-bold text-emerald-900 dark:text-emerald-200">
-                    {isHi ? 'अनुरोध प्राप्त हुआ!' : isEs ? '¡Solicitud Enviada!' : 'Food Request Submitted!'}
+                    {isTa ? 'கோரிக்கை சமர்ப்பிக்கப்பட்டது!' : isHi ? 'अनुरोध प्राप्त हुआ!' : isEs ? '¡Solicitud Enviada!' : 'Food Request Submitted!'}
                   </h4>
                   <p className="text-xs text-emerald-700 dark:text-emerald-300 font-medium">
-                    {isHi
+                    {isTa
+                      ? 'நன்றி! எங்கள் ஊட்டச்சத்து நிபுணர்கள் விரைவில் இதை மதிப்பாய்வு செய்து பட்டியலில் சேர்ப்பார்கள்.'
+                      : isHi
                       ? 'धन्यवाद! हमारी पोषण टीम शीघ्र ही इसकी समीक्षा कर सूची में जोड़ेगी।'
                       : isEs
                       ? '¡Gracias! Nuestro equipo editorial lo revisará pronto.'
@@ -1209,7 +1335,9 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
               ) : (
                 <form onSubmit={handleRequestSubmit} className="space-y-4">
                   <p className="text-xs text-slate-600 dark:text-slate-400 font-medium">
-                    {isHi
+                    {isTa
+                      ? 'எங்கள் வழிகாட்டியில் நீங்கள் தேடும் உணவு இல்லையா? அதன் பெயரைக் குறிப்பிடுங்கள், அதன் ஊட்டச்சத்து விவரங்களைச் சேர்ப்போம்!'
+                      : isHi
                       ? 'क्या हमारी निर्देशिका में कोई आहार नहीं मिला? उसका नाम बताएँ और हम उसका पोषण विवरण जोड़ देंगे!'
                       : isEs
                       ? '¿No encuentras algún alimento? Dinos su nombre para incluir su perfil nutricional.'
@@ -1219,9 +1347,11 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                   <input
                     type="text"
                     required
-                    aria-label={isHi ? 'खाद्य पदार्थ का नाम' : isEs ? 'Nombre del alimento' : 'Missing food name'}
+                    aria-label={isTa ? 'உணவுப் பொருளின் பெயர்' : isHi ? 'खाद्य पदार्थ का नाम' : isEs ? 'Nombre del alimento' : 'Missing food name'}
                     placeholder={
-                      isHi
+                      isTa
+                        ? 'உணவின் பெயரை உள்ளிடவும் (எ.கா. டிராகன் பழம், சியா விதை)'
+                        : isHi
                         ? 'नाम लिखें (जैसे ड्रैगन फ्रूट, चिया बीज)'
                         : isEs
                         ? 'Ingresa el nombre (ej. Pitahaya, Chía)'
@@ -1238,13 +1368,13 @@ function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
                       onClick={() => setShowRequestModal(false)}
                       className="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-600 text-xs font-bold cursor-pointer"
                     >
-                      {isHi ? 'रद्द करें' : isEs ? 'Cancelar' : 'Cancel'}
+                      {isTa ? 'ரத்து செய்' : isHi ? 'रद्द करें' : isEs ? 'Cancelar' : 'Cancel'}
                     </button>
                     <button
                       type="submit"
                       className="px-6 py-2.5 rounded-xl bg-[#1c6628] hover:bg-[#15501f] text-white font-extrabold text-xs shadow-2xs cursor-pointer"
                     >
-                      {isHi ? 'अनुरोध भेजें' : isEs ? 'Enviar Solicitud' : 'Submit Request'}
+                      {isTa ? 'கோரிக்கையை அனுப்பு' : isHi ? 'अनुरोध भेजें' : isEs ? 'Enviar Solicitud' : 'Submit Request'}
                     </button>
                   </div>
                 </form>
@@ -1264,7 +1394,7 @@ export default function SearchClient({ locale = 'en' }: { locale?: SupportedLoca
     <Suspense
       fallback={
         <div className="min-h-screen bg-[#eef2f6] flex items-center justify-center">
-          {locale === 'es' ? 'Cargando resultados...' : 'Loading Search Results...'}
+          {locale === 'ta' ? 'தேடல் முடிவுகள் ஏற்றப்படுகின்றன...' : locale === 'es' ? 'Cargando resultados...' : 'Loading Search Results...'}
         </div>
       }
     >

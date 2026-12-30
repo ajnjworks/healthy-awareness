@@ -18,11 +18,19 @@ const HI_TRUST_FEATURES = [
   { title: 'दैनिक उपयोग में सरल', subtitle: 'हर भोजन में आसान शामिल', iconName: 'Smile' },
 ];
 
+const TA_TRUST_FEATURES = [
+  { title: '100% இயற்கையானது', subtitle: 'தீங்கு விளைவிக்கும் கலப்பற்றது', iconName: 'Leaf' },
+  { title: 'ஊட்டச்சத்து மிகுந்தது', subtitle: 'வைட்டமின்கள் & தாதுக்கள்', iconName: 'Sprout' },
+  { title: 'சிறந்த செரிமானம்', subtitle: 'இயற்கை நார்ச்சத்து நிறைந்தது', iconName: 'Utensils' },
+  { title: 'தினசரிப் பயன்பாடு', subtitle: 'ஒவ்வொரு வேளையும் எளிது', iconName: 'Smile' },
+];
+
 export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const getIcon = (iconName: string) => {
     switch (iconName) {
       case 'Leaf':
@@ -49,11 +57,19 @@ export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
         fact: 'बादाम के भूरे छिलके में हल्का कड़वापन और टैनिन होते हैं जो खनिजों के अवशोषण को कम करते हैं; रात भर 8 घंटे भिगोकर छिलका उतारने से इसके पोषक तत्व और पाचन क्षमता बेहतर होती है।',
         image: quickFactsRaw.didYouKnow.image,
       }
+    : isTa
+    ? {
+        title: 'உங்களுக்குத் தெரியுமா?',
+        fact: 'பாதாமின் பழுப்புத் தோலில் லேசான துவர்ப்பும் டானின்களும் உள்ளதால் தாதுக்கள் உறிஞ்சப்படுவது குறையலாம்; இரவு முழுவதும் 8 மணி நேரம் ஊறவைத்துத் தோல் நீக்கி உண்பதால் அதன் ஊட்டச்சத்து முழுமையாகக் கிடைக்கும்.',
+        image: quickFactsRaw.didYouKnow.image,
+      }
     : quickFactsRaw.didYouKnow;
   const trustFeatures = isEs
     ? ES_TRUST_FEATURES
     : isHi
     ? HI_TRUST_FEATURES
+    : isTa
+    ? TA_TRUST_FEATURES
     : quickFactsRaw.trustFeatures;
 
   return (

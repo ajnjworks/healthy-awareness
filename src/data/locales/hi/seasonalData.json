@@ -83,7 +83,7 @@
           "image": "/vegetables/images/mint-leaves.webp"
         },
         {
-          "id": "muskmelon",
+          "id": "musk-melon",
           "name": "खरबूज़ा",
           "subtitle": "कम कैलोरी में प्राकृतिक पानी, पोटैशियम और फाइबर प्रदान करता है।",
           "tag": "हाइड्रेटिंग",
@@ -95,6 +95,62 @@
           "subtitle": "विटामिन C का प्रमुख स्रोत जो आयरन अवशोषण और ताज़गी बढ़ाता है।",
           "tag": "विटामिन C",
           "image": "/fruits/images/lemon.webp"
+        },
+        {
+          "id": "bottle-gourd",
+          "name": "लौकी (घीया)",
+          "subtitle": "95% से अधिक पानी व सुपाच्य फाइबर युक्त सब्ज़ी जो लू व गर्मी में पेट ठंडा रखती है।",
+          "tag": "हल्का व शीतल",
+          "image": "/vegetables/images/bottle-gourd.webp"
+        },
+        {
+          "id": "ice-apple",
+          "name": "ताड़गोला",
+          "subtitle": "पोटैशियम और प्राकृतिक इलेक्ट्रोलाइट्स से भरपूर पारदर्शी शीतल ताड़ फल।",
+          "tag": "लू से राहत",
+          "image": "/fruits/images/ice-apple.webp"
+        },
+        {
+          "id": "lychee",
+          "name": "लीची",
+          "subtitle": "विटामिन C और एंटीऑक्सीडेंट पॉलीफेनॉल से भरपूर रसीला ग्रीष्मकालीन फल।",
+          "tag": "विटामिन C युक्त",
+          "image": "/fruits/images/lychee.webp"
+        },
+        {
+          "id": "wood-apple",
+          "name": "कैंथ फल",
+          "subtitle": "पाचन को ठंडक देने वाला खट्टा-मीठा व उच्च फाइबर युक्त देसी फल।",
+          "tag": "पाचन शीतलक",
+          "image": "/fruits/images/wood-apple.webp"
+        },
+        {
+          "id": "ridge-gourd",
+          "name": "तोरी (तुरई)",
+          "subtitle": "कम कैलोरी और प्रीबायोटिक फाइबर से भरपूर हल्की गर्मी की सब्ज़ी।",
+          "tag": "क्षारीय व हल्की",
+          "image": "/vegetables/images/ridge-gourd.webp"
+        },
+        {
+          "id": "ash-gourd",
+          "name": "सफ़ेद पेठा",
+          "subtitle": "एसिडिटी शांत करने और शरीर में जल संतुलन बनाए रखने वाली श्रेष्ठ सब्ज़ी।",
+          "tag": "अम्लता शामक",
+          "image": "/vegetables/images/ash-gourd.webp"
+        },
+        {
+          "id": "kokum",
+          "name": "कोकम",
+          "subtitle": "गर्मी की थकान व प्यास दूर करने वाला खट्टा-एंटीऑक्सीडेंट फल।",
+          "tag": "इलेक्ट्रोलाइट संतुलन",
+          "image": "/fruits/images/kokum.webp"
+        },
+        {
+          "id": "phalsa",
+          "name": "फालसा",
+          "subtitle": "आयरन, कैल्शियम व शीतल खनिजों से भरपूर गहरी लाल ग्रीष्मकालीन बेरी।",
+          "tag": "एंथोसायनिन",
+          "image": "/fruits/images/phalsa.webp"
         }
       ]
     },
@@ -108,7 +164,7 @@
       "tagline": "प्रतिरक्षा और पाचन सुरक्षा",
       "foods": [
         {
-          "id": "sweet-corn",
+          "id": "corn-sweet",
           "name": "मीठा भुट्टा",
           "subtitle": "ल्यूटीन और फाइबर से भरपूर जो निरंतर ऊर्जा व पाचन सहायता देता है।",
           "tag": "फाइबर युक्त",
@@ -119,14 +175,14 @@
           "name": "अदरक",
           "subtitle": "सूजन रोधी और गरम तासीर वाली जड़ जो मानसूनी सर्दी-खांसी में लाभकारी है।",
           "tag": "प्रतिरक्षा रक्षक",
-          "image": "/vegetables/images/ginger.webp"
+          "image": "/spices/images/ginger.webp"
         },
         {
           "id": "garlic",
           "name": "लहसुन",
           "subtitle": "रोगाणुरोधी गुणों से भरपूर जो रोग प्रतिरोधक क्षमता और हृदय को सहारा देता है।",
           "tag": "रोगाणुरोधी",
-          "image": "/vegetables/images/garlic.webp"
+          "image": "/spices/images/garlic.webp"
         },
         {
           "id": "turmeric",
@@ -134,6 +190,90 @@
           "subtitle": "करक्यूमिन से भरपूर सुनहरा मसाला जो संक्रमण व सूजन से बचाव करता है।",
           "tag": "सूजन रोधी",
           "image": "/spices/images/turmeric.webp"
+        },
+        {
+          "id": "black-pepper",
+          "name": "काली मिर्च",
+          "subtitle": "पाइपेरिन से भरपूर जो श्वसन मार्ग साफ करती है और पोषण अवशोषण बढ़ाती है।",
+          "tag": "श्वसन सहायक",
+          "image": "/spices/images/black-pepper.webp"
+        },
+        {
+          "id": "cinnamon",
+          "name": "दालचीनी",
+          "subtitle": "रक्त संचार और ब्लड शुगर संतुलन में मददगार सुगंधित गरम मसाला।",
+          "tag": "ऊष्म मसाला",
+          "image": "/spices/images/cinnamon.webp"
+        },
+        {
+          "id": "tulsi",
+          "name": "तुलसी के पत्ते",
+          "subtitle": "मौसमी सर्दी-जुकाम से बचाव और रोग प्रतिरोधक शक्ति बढ़ाने वाली औषधीय पत्तियाँ।",
+          "tag": "प्राकृतिक रक्षा",
+          "image": "/spices/images/tulsi.webp"
+        },
+        {
+          "id": "jamun",
+          "name": "जामुन",
+          "subtitle": "जाम्बोलिन और एंथोसायनिन से युक्त मानसून का श्रेष्ठ ग्लाइसेमिक-अनुकूल फल।",
+          "tag": "शुगर संतुलन",
+          "image": "/fruits/images/jamun.webp"
+        },
+        {
+          "id": "pear",
+          "name": "नाशपाती",
+          "subtitle": "बरसात के सुस्त पाचन के लिए सुपाच्य घुलनशील पेक्टिन फाइबर से भरपूर।",
+          "tag": "सौम्य फाइबर",
+          "image": "/fruits/images/pear.webp"
+        },
+        {
+          "id": "plum",
+          "name": "आलूबुखारा",
+          "subtitle": "विटामिन C व एंटीऑक्सीडेंट युक्त जो प्रतिरक्षा और आयरन अवशोषण बढ़ाता है।",
+          "tag": "एंटीऑक्सीडेंट",
+          "image": "/fruits/images/plum.webp"
+        },
+        {
+          "id": "peach",
+          "name": "आड़ू",
+          "subtitle": "पोटैशियम, ल्यूटिन और विटामिन A-C प्रदान करने वाला हल्का व सुपाच्य फल।",
+          "tag": "त्वचा व पाचन",
+          "image": "/fruits/images/peach.webp"
+        },
+        {
+          "id": "bitter-gourd",
+          "name": "करेला",
+          "subtitle": "यकृत शोधन और रक्त शर्करा संतुलन में सहायक पारंपरिक सब्ज़ी।",
+          "tag": "रक्त शोधक",
+          "image": "/vegetables/images/bitter-gourd.webp"
+        },
+        {
+          "id": "pointed-gourd",
+          "name": "परवल",
+          "subtitle": "विटामिन A और खनिजों से समृद्ध, मानसून में पेट के लिए अत्यंत सुपाच्य।",
+          "tag": "सुपाच्य सब्ज़ी",
+          "image": "/vegetables/images/pointed-gourd.webp"
+        },
+        {
+          "id": "pomegranate",
+          "name": "अनार",
+          "subtitle": "पॉलीफेनॉल्स से भरपूर जो रक्त निर्माण और हृदय स्वास्थ्य मज़बूत करता है।",
+          "tag": "हृदय रक्षक",
+          "image": "/fruits/images/pomegranate.webp"
+        },
+        {
+          "id": "papaya",
+          "name": "पपीता",
+          "subtitle": "पपाइन एंजाइम से भरपूर जो बरसात में पेट की भारीपन व अपच को दूर रखता है।",
+          "tag": "पाचक एंजाइम",
+          "image": "/fruits/images/papaya.webp"
+        },
+        {
+          "id": "bael",
+          "name": "बेल फल",
+          "subtitle": "मार्मेलोसिन युक्त पारंपरिक फल जो मानसूनी पेट विकारों को शांत करता है।",
+          "tag": "आंत कवच",
+          "image": "/fruits/images/bael.webp"
         }
       ]
     },
@@ -173,6 +313,90 @@
           "subtitle": "बीटा-कैरोटीन और जटिल कार्बोहाइड्रेट से स्थिर ऊर्जा प्रदान करता है।",
           "tag": "स्थिर ऊर्जा",
           "image": "/vegetables/images/sweet-potato.webp"
+        },
+        {
+          "id": "carrot",
+          "name": "गाजर",
+          "subtitle": "आँखों की रोशनी व प्रतिरक्षा के लिए प्रोविटामिन A कैरोटीनॉयड से भरपूर।",
+          "tag": "प्रोविटामिन A",
+          "image": "/vegetables/images/carrot.webp"
+        },
+        {
+          "id": "beetroot",
+          "name": "चुकंदर",
+          "subtitle": "सर्दियों में रक्त संचार व स्टैमिना बढ़ाने वाले प्राकृतिक नाइट्रेट्स का स्रोत।",
+          "tag": "नाइट्रिक ऑक्साइड",
+          "image": "/vegetables/images/beetroot.webp"
+        },
+        {
+          "id": "guava",
+          "name": "अमरूद",
+          "subtitle": "सर्दियों का सुपरफ्रूट जिसमें संतरों से कई गुना अधिक विटामिन C और फाइबर है।",
+          "tag": "उच्च फाइबर",
+          "image": "/fruits/images/guava.webp"
+        },
+        {
+          "id": "orange",
+          "name": "संतरा",
+          "subtitle": "सर्दियों की प्रतिरक्षा के लिए विटामिन C और हेस्पेरिडिन बायोफ्लेवोनॉइड्स युक्त।",
+          "tag": "विटामिन C",
+          "image": "/fruits/images/orange.webp"
+        },
+        {
+          "id": "fenugreek-leaves",
+          "name": "मेथी के पत्ते",
+          "subtitle": "आयरन, कैल्शियम और घुलनशील फाइबर से भरपूर सर्दियों का गर्म साग।",
+          "tag": "चयापचय साग",
+          "image": "/vegetables/images/fenugreek-leaves.webp"
+        },
+        {
+          "id": "pearl-millet",
+          "name": "बाजरा",
+          "subtitle": "गर्म तासीर वाला ग्लूटेन-मुक्त अनाज जो सर्दियों में टिकाऊ ऊर्जा देता है।",
+          "tag": "सर्दियों का अनाज",
+          "image": "/millets/images/pearl-millet.webp"
+        },
+        {
+          "id": "finger-millet",
+          "name": "रागी (मडुआ)",
+          "subtitle": "हड्डियों की मजबूती के लिए प्राकृतिक वनस्पति कैल्शियम का उत्कृष्ट स्रोत।",
+          "tag": "प्राकृतिक कैल्शियम",
+          "image": "/millets/images/finger-millet.webp"
+        },
+        {
+          "id": "date",
+          "name": "खजूर",
+          "subtitle": "आयरन, पोटैशियम और प्राकृतिक ऊर्जा प्रदान करने वाला खनिज-समृद्ध फल।",
+          "tag": "प्राकृतिक ऊर्जा",
+          "image": "/fruits/images/date.webp"
+        },
+        {
+          "id": "sesame-seeds",
+          "name": "तिल के बीज",
+          "subtitle": "कैल्शियम, ज़िंक और स्वस्थ वसा से भरपूर सर्दियों का पारंपरिक ऊष्म आहार।",
+          "tag": "हड्डी व ऊष्मा",
+          "image": "/seeds/images/sesame-seeds.webp"
+        },
+        {
+          "id": "broccoli",
+          "name": "ब्रोकली",
+          "subtitle": "सल्फोराफेन, विटामिन C व विटामिन K से भरपूर कुरकुरी सर्दियों की सब्ज़ी।",
+          "tag": "कोशिकीय शुद्धि",
+          "image": "/vegetables/images/broccoli.webp"
+        },
+        {
+          "id": "green-peas",
+          "name": "ताज़ा हरे मटर",
+          "subtitle": "वनस्पति प्रोटीन, फोलेट व ल्यूटिन से भरपूर ताज़ा शीतकालीन फली।",
+          "tag": "वनस्पति प्रोटीन",
+          "image": "/vegetables/images/green-peas.webp"
+        },
+        {
+          "id": "radish",
+          "name": "मूली",
+          "subtitle": "सर्दियों में भारी भोजन के पाचन व यकृत शोधन में सहायक कुरकुरी जड़ सब्ज़ी।",
+          "tag": "पाचक जड़",
+          "image": "/vegetables/images/radish.webp"
         }
       ]
     }

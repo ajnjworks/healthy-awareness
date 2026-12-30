@@ -1,3 +1,5 @@
+import type { SupportedLocale } from '@/i18n/config';
+
 export interface FoodMetric {
   raw: number;
   formatted: string;
@@ -41,10 +43,18 @@ export function parseFirstNumber(val: unknown): number {
 export function buildComparisonVerdict(
   foodA: ComparedFoodData,
   foodB: ComparedFoodData,
-  locale: 'en' | 'es' | 'hi' = 'en'
+  locale: SupportedLocale = 'en'
 ): string {
   const higherProtein = foodA.metrics.protein.raw >= foodB.metrics.protein.raw ? foodA : foodB;
   const lowerCal = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA : foodB;
+
+  if (locale === 'ta') {
+    if (higherProtein.id === lowerCal.id) {
+      const other = higherProtein.id === foodA.id ? foodB.name : foodA.name;
+      return `இரு உணவுகளும் சிறந்த ஊட்டச்சத்து மதிப்பைத் தருகின்றன. ${higherProtein.name} குறைந்த கலோரிகளுடன் கூடுதல் புரதத்தை (${higherProtein.metrics.protein.formatted}) வழங்குகிறது; அதே சமயம் ${other} கூடுதல் நுண்ணூட்டச்சத்துகள் மற்றும் நன்மை தரும் தாவரச் சத்துகளில் சிறந்து விளங்குகிறது.`;
+    }
+    return `தசை வலிமைக்கும் அதிக நார்ச்சத்திற்கும் (${higherProtein.metrics.fiber.formatted}) ${higherProtein.name} சிறந்த தேர்வாகும். குறைந்த கலோரி (${lowerCal.metrics.calories.formatted}) உணவிற்கு ${lowerCal.name} ஏற்றது. இரண்டையும் வார உணவில் மாற்றி மாற்றிச் சேர்த்துக்கொள்வது முழுமையான ஊட்டச்சத்து சமநிலையைத் தரும்.`;
+  }
 
   if (locale === 'hi') {
     if (higherProtein.id === lowerCal.id) {

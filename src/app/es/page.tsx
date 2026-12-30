@@ -24,6 +24,7 @@ export const metadata: Metadata = createPageMetadata({
     en: SITE_URL,
     es: `${SITE_URL}/es/`,
     hi: `${SITE_URL}/hi/`,
+    ta: `${SITE_URL}/ta/`,
     'x-default': SITE_URL,
   },
 });

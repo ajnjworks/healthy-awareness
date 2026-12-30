@@ -67,16 +67,17 @@ function buildShareTemplateHtml(opts: {
   cardLabel?: string;
   isEs?: boolean;
   isHi?: boolean;
+  isTa?: boolean;
 }): string {
   const hasScore = typeof opts.score === 'number' && Number.isFinite(opts.score);
   const safeScore = hasScore ? opts.score! : 8.5;
   const isDanger = safeScore < 6;
   const isModerate = safeScore >= 6 && safeScore < 8;
   const tierLabel = isDanger
-    ? opts.isHi ? 'निम्न' : opts.isEs ? 'Bajo' : 'Poor'
+    ? opts.isTa ? 'குறைவு' : opts.isHi ? 'निम्न' : opts.isEs ? 'Bajo' : 'Poor'
     : isModerate
-    ? opts.isHi ? 'मध्यम' : opts.isEs ? 'Moderado' : 'Moderate'
-    : opts.isHi ? 'उत्कृष्ट' : opts.isEs ? 'Excelente' : 'Excellent';
+    ? opts.isTa ? 'நடுத்தரம்' : opts.isHi ? 'मध्यम' : opts.isEs ? 'Moderado' : 'Moderate'
+    : opts.isTa ? 'மிகச்சிறந்தது' : opts.isHi ? 'उत्कृष्ट' : opts.isEs ? 'Excelente' : 'Excellent';
   const tierBg = isDanger ? '#dc2626' : isModerate ? '#d97706' : '#059669';
   const pillBorder = isDanger ? '#fecdd3' : isModerate ? '#fde68a' : '#a7f3d0';
   const pillBg = isDanger ? '#fff1f2' : isModerate ? '#fffbeb' : '#ecfdf5';
@@ -85,7 +86,7 @@ function buildShareTemplateHtml(opts: {
     ? `<span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:#f1f5f9;border:1px solid #cbd5e1;color:#334155;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;margin-right:6px;">${escapeHtml(opts.category)}</span>`
     : '';
 
-  const ratingLabel = opts.isHi ? 'स्वास्थ्य स्कोर' : opts.isEs ? 'Puntuación' : 'Health Rating';
+  const ratingLabel = opts.isTa ? 'ஆரோக்கிய மதிப்பீடு' : opts.isHi ? 'स्वास्थ्य स्कोर' : opts.isEs ? 'Puntuación' : 'Health Rating';
   const scoreHtml = hasScore
     ? `<span style="display:inline-block;padding:4px 10px;border-radius:999px;background-color:${pillBg};border:1px solid ${pillBorder};font-size:11px;font-weight:700;color:#334155;">${ratingLabel} <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${safeScore.toFixed(1)}/10</strong> <span style="display:inline-block;padding:2px 8px;border-radius:999px;background-color:${tierBg};color:#ffffff;font-size:10px;font-weight:800;margin-left:4px;">${tierLabel}</span></span>`
     : '';
@@ -105,14 +106,18 @@ function buildShareTemplateHtml(opts: {
     : '';
 
   const defaultCardLabel = hasScore
-    ? opts.isHi ? 'पोषण तथ्य कार्ड' : opts.isEs ? 'FICHA NUTRICIONAL' : 'FOOD FACT CARD'
-    : opts.isHi ? 'स्वास्थ्य मार्गदर्शिका' : opts.isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE';
+    ? opts.isTa ? 'ஊட்டச்சத்து தகவல் அட்டை' : opts.isHi ? 'पोषण तथ्य कार्ड' : opts.isEs ? 'FICHA NUTRICIONAL' : 'FOOD FACT CARD'
+    : opts.isTa ? 'ஆரோக்கிய வழிகாட்டி' : opts.isHi ? 'स्वास्थ्य मार्गदर्शिका' : opts.isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE';
   const footerLine = hasScore
-    ? opts.isHi
+    ? opts.isTa
+      ? `${escapeHtml(opts.title)} மற்றும் முழு உணவு ஊட்டச்சத்து வழிகாட்டிகளைக் காண்க &rarr;`
+      : opts.isHi
       ? `${escapeHtml(opts.title)} और संपूर्ण आहार पोषण मार्गदर्शिकाएँ देखें &rarr;`
       : opts.isEs
       ? `Descubre ${escapeHtml(opts.title)} y guías de nutrición natural &rarr;`
       : `Discover ${escapeHtml(opts.title)} &amp; whole food nutrition guides &rarr;`
+    : opts.isTa
+    ? `Healthy Awareness தளத்தில் ${escapeHtml(opts.title)} மேலும் படிக்க... &rarr;`
     : opts.isHi
     ? `Healthy Awareness पर ${escapeHtml(opts.title)} आगे पढ़ें... &rarr;`
     : opts.isEs
@@ -195,6 +200,7 @@ async function buildStatusCardBlob(opts: {
   footerSubtext?: string;
   isEs?: boolean;
   isHi?: boolean;
+  isTa?: boolean;
 }): Promise<Blob | null> {
   if (typeof document === 'undefined') return null;
 
@@ -204,13 +210,19 @@ async function buildStatusCardBlob(opts: {
     upperLabel.includes('DID YOU KNOW') ||
     upperLabel.includes('SABÍAS QUE') ||
     upperLabel.includes('SABIAS QUE') ||
-    rawLabel.includes('क्या आप जानते हैं');
-  const isTipCard = upperLabel.includes('TIP') || upperLabel.includes('CONSEJO') || rawLabel.includes('सुझाव');
+    rawLabel.includes('क्या आप जानते हैं') ||
+    rawLabel.includes('உங்களுக்குத் தெரியுமா');
+  const isTipCard =
+    upperLabel.includes('TIP') ||
+    upperLabel.includes('CONSEJO') ||
+    rawLabel.includes('सुझाव') ||
+    rawLabel.includes('குறிப்பு');
   const isWarmCard =
     isDidYouKnow ||
     upperLabel.includes('TIP OF THE DAY') ||
     upperLabel.includes('CONSEJO DEL DÍA') ||
-    rawLabel.includes('आज का सुझाव');
+    rawLabel.includes('आज का सुझाव') ||
+    rawLabel.includes('இன்றைய குறிப்பு');
   const hasScore = typeof opts.score === 'number' && Number.isFinite(opts.score);
   const safeScore = hasScore ? opts.score! : 8.5;
   const cleanSiteName =
@@ -266,8 +278,8 @@ async function buildStatusCardBlob(opts: {
   // Top-right badge pill
   ctx.font = 'bold 24px system-ui, -apple-system, sans-serif';
   const defaultPill = hasScore
-    ? opts.isHi ? 'पोषण तथ्य कार्ड' : opts.isEs ? 'FICHA NUTRICIONAL' : 'FOOD FACT CARD'
-    : opts.isHi ? 'स्वास्थ्य मार्गदर्शिका' : opts.isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE';
+    ? opts.isTa ? 'ஊட்டச்சத்து தகவல் அட்டை' : opts.isHi ? 'पोषण तथ्य कार्ड' : opts.isEs ? 'FICHA NUTRICIONAL' : 'FOOD FACT CARD'
+    : opts.isTa ? 'ஆரோக்கிய வழிகாட்டி' : opts.isHi ? 'स्वास्थ्य मार्गदर्शिका' : opts.isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE';
   const topPill = (opts.cardLabel || defaultPill).toUpperCase();
   const topPillW = ctx.measureText(topPill).width + 44;
   ctx.fillStyle = isWarmCard ? '#fef3c7' : '#ffffff';
@@ -344,15 +356,15 @@ async function buildStatusCardBlob(opts: {
   const isDanger = safeScore < 6;
   const isModerate = safeScore >= 6 && safeScore < 8;
   const tierLabel = isDanger
-    ? opts.isHi ? 'निम्न' : opts.isEs ? 'Bajo' : 'Poor'
+    ? opts.isTa ? 'குறைவு' : opts.isHi ? 'निम्न' : opts.isEs ? 'Bajo' : 'Poor'
     : isModerate
-    ? opts.isHi ? 'मध्यम' : opts.isEs ? 'Moderado' : 'Moderate'
-    : opts.isHi ? 'उत्कृष्ट' : opts.isEs ? 'Excelente' : 'Excellent';
+    ? opts.isTa ? 'நடுத்தரம்' : opts.isHi ? 'मध्यम' : opts.isEs ? 'Moderado' : 'Moderate'
+    : opts.isTa ? 'மிகச்சிறந்தது' : opts.isHi ? 'उत्कृष्ट' : opts.isEs ? 'Excelente' : 'Excellent';
   const tierBg = isDanger ? '#dc2626' : isModerate ? '#d97706' : '#059669';
   const pillBorder = isDanger ? '#fecdd3' : isModerate ? '#fde68a' : '#a7f3d0';
   const pillBg = isDanger ? '#fff1f2' : isModerate ? '#fffbeb' : '#ecfdf5';
 
-  const labelText = opts.isHi ? 'स्वास्थ्य स्कोर' : opts.isEs ? 'Puntuación' : 'Health Rating';
+  const labelText = opts.isTa ? 'ஆரோக்கிய மதிப்பீடு' : opts.isHi ? 'स्वास्थ्य स्कोर' : opts.isEs ? 'Puntuación' : 'Health Rating';
   const scoreText = `${safeScore.toFixed(1)}/10`;
 
   const labelFont = '700 22px system-ui, -apple-system, sans-serif';
@@ -370,7 +382,7 @@ async function buildStatusCardBlob(opts: {
   const starDiameter = 26;
   const ratingW = 22 + labelW + 10 + starDiameter + 8 + scoreW + 14 + tierPillW + 10;
 
-  const catLabel = (opts.category || (opts.isHi ? 'प्राकृतिक आहार' : opts.isEs ? 'ALIMENTO INTEGRAL' : 'WHOLE FOOD')).toUpperCase();
+  const catLabel = (opts.category || (opts.isTa ? 'இயற்கை உணவு' : opts.isHi ? 'प्राकृतिक आहार' : opts.isEs ? 'ALIMENTO INTEGRAL' : 'WHOLE FOOD')).toUpperCase();
   ctx.font = catFont;
   const catW = ctx.measureText(catLabel).width + 38;
 
@@ -553,7 +565,9 @@ async function buildStatusCardBlob(opts: {
   ctx.font = '600 24px system-ui, -apple-system, sans-serif';
   ctx.fillText(
     opts.footerSubtext ||
-      (opts.isHi
+      (opts.isTa
+        ? `${opts.title} மற்றும் 1,000+ ஊட்டச்சத்து வழிகாட்டிகளைக் காண்க`
+        : opts.isHi
         ? `${opts.title} और 1,000+ पोषण मार्गदर्शिकाएँ देखें`
         : opts.isEs
         ? `Descubre ${opts.title} y más de 1,000 guías de nutrición`
@@ -590,6 +604,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   const activeLocale = propLocale ?? getLocaleFromPathname(pathname);
   const isEs = activeLocale === 'es';
   const isHi = activeLocale === 'hi';
+  const isTa = activeLocale === 'ta';
   const [copiedMode, setCopiedMode] = useState<'template' | 'link' | null>(null);
   const [supportsMobileShare, setSupportsMobileShare] = useState(false);
   const [supportsFileShare, setSupportsFileShare] = useState(false);
@@ -608,24 +623,32 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   const isDanger = numericScore < 6;
   const isModerate = numericScore >= 6 && numericScore < 8;
   const tierLabel = isDanger
-    ? isHi ? 'निम्न' : isEs ? 'Bajo' : 'Poor'
+    ? isTa ? 'குறைவு' : isHi ? 'निम्न' : isEs ? 'Bajo' : 'Poor'
     : isModerate
-    ? isHi ? 'मध्यम' : isEs ? 'Moderado' : 'Moderate'
-    : isHi ? 'उत्कृष्ट' : isEs ? 'Excelente' : 'Excellent';
+    ? isTa ? 'நடுத்தரம்' : isHi ? 'मध्यम' : isEs ? 'Moderado' : 'Moderate'
+    : isTa ? 'மிகச்சிறந்தது' : isHi ? 'उत्कृष्ट' : isEs ? 'Excelente' : 'Excellent';
   const upperModalCardLabel = (cardLabel || '').toUpperCase();
   const isDidYouKnowCard =
     upperModalCardLabel.includes('DID YOU KNOW') ||
     upperModalCardLabel.includes('SABÍAS QUE') ||
     upperModalCardLabel.includes('SABIAS QUE') ||
-    (cardLabel || '').includes('क्या आप जानते हैं');
+    (cardLabel || '').includes('क्या आप जानते हैं') ||
+    (cardLabel || '').includes('உங்களுக்குத் தெரியுமா');
   const isTipCard =
     upperModalCardLabel.includes('TIP') ||
     upperModalCardLabel.includes('CONSEJO') ||
-    (cardLabel || '').includes('सुझाव');
+    (cardLabel || '').includes('सुझाव') ||
+    (cardLabel || '').includes('குறிப்பு');
   const shortDescription = getShortDescription(description, isDidYouKnowCard || isTipCard ? 310 : 210);
   const resolvedDownloadLabel =
     downloadLabel ||
-    (isHi
+    (isTa
+      ? isDidYouKnowCard
+        ? 'தகவல் அட்டையைப் பதிவிறக்கவும்'
+        : isTipCard
+        ? 'ஆரோக்கிய குறிப்பு அட்டை'
+        : 'உணவு அட்டை'
+      : isHi
       ? isDidYouKnowCard
         ? 'तथ्य स्टेटस कार्ड डाउनलोड करें'
         : isTipCard
@@ -646,7 +669,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
   const tagsKey = displayTags.join('|');
 
   const shareTextSummary = hasHealthRating
-    ? `${title} — ${isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Rating'}: ${numericScore.toFixed(1)}/10 (${tierLabel})\n\n${shortDescription}`
+    ? `${title} — ${isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Rating'}: ${numericScore.toFixed(1)}/10 (${tierLabel})\n\n${shortDescription}`
     : `${title}\n\n${shortDescription}`;
 
   useEffect(() => {
@@ -728,6 +751,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       footerSubtext,
       isEs,
       isHi,
+      isTa,
     })
       .then((blob) => {
         if (cancelled || !blob) return;
@@ -751,12 +775,12 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
 
   if (!isOpen) return null;
 
-  const tagsLine = displayTags.length > 0 ? `\n${isHi ? 'मुख्य बिंदु' : isEs ? 'Puntos clave' : 'Highlights'}: ${displayTags.join(' • ')}` : '';
-  const readMorePrefix = hasHealthRating ? '' : (isHi ? 'आगे पढ़ें... ' : isEs ? 'Leer más... ' : 'Read more... ');
+  const tagsLine = displayTags.length > 0 ? `\n${isTa ? 'முக்கிய அம்சங்கள்' : isHi ? 'मुख्य बिंदु' : isEs ? 'Puntos clave' : 'Highlights'}: ${displayTags.join(' • ')}` : '';
+  const readMorePrefix = hasHealthRating ? '' : (isTa ? 'மேலும் படிக்க... ' : isHi ? 'आगे पढ़ें... ' : isEs ? 'Leer más... ' : 'Read more... ');
   const fullShareText = `${shareTextSummary}${tagsLine}\n\n${readMorePrefix}${shareUrl}`;
   const fullEmailBody = hasHealthRating
-    ? `${title} — ${isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Rating'}: ${numericScore.toFixed(1)}/10 (${tierLabel})\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\n${isHi ? 'मुख्य बिंदु' : isEs ? 'Puntos clave' : 'Highlights'}: ${displayTags.join(' • ')}` : ''}\r\n\r\n${shareUrl}`
-    : `${title}\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\n${isHi ? 'मुख्य बिंदु' : isEs ? 'Puntos clave' : 'Highlights'}: ${displayTags.join(' • ')}` : ''}\r\n\r\n${isHi ? 'आगे पढ़ें... ' : isEs ? 'Leer más... ' : 'Read more... '}${shareUrl}`;
+    ? `${title} — ${isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Rating'}: ${numericScore.toFixed(1)}/10 (${tierLabel})\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\n${isTa ? 'முக்கிய அம்சங்கள்' : isHi ? 'मुख्य बिंदु' : isEs ? 'Puntos clave' : 'Highlights'}: ${displayTags.join(' • ')}` : ''}\r\n\r\n${shareUrl}`
+    : `${title}\r\n\r\n${shortDescription}${displayTags.length > 0 ? `\r\n${isTa ? 'முக்கிய அம்சங்கள்' : isHi ? 'मुख्य बिंदु' : isEs ? 'Puntos clave' : 'Highlights'}: ${displayTags.join(' • ')}` : ''}\r\n\r\n${isTa ? 'மேலும் படிக்க... ' : isHi ? 'आगे पढ़ें... ' : isEs ? 'Leer más... ' : 'Read more... '}${shareUrl}`;
 
   const absoluteImageUrl = templateImgSrc || resolveAbsoluteAssetUrl(imageSrc, siteOrigin);
 
@@ -777,6 +801,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       footerSubtext,
       isEs,
       isHi,
+      isTa,
     });
   };
 
@@ -793,6 +818,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
       cardLabel,
       isEs,
       isHi,
+      isTa,
     });
 
     try {
@@ -832,7 +858,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
     if (typeof navigator === 'undefined' || typeof navigator.share !== 'function') return;
 
     const shareTitle = hasHealthRating
-      ? `${title} (${numericScore.toFixed(1)}/10 ${isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Rating'})`
+      ? `${title} (${numericScore.toFixed(1)}/10 ${isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación de Salud' : 'Health Rating'})`
       : title;
 
     try {
@@ -913,14 +939,14 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
     : 'bg-emerald-50 border-emerald-200 dark:bg-emerald-950/60 dark:border-emerald-800/80';
 
   const emailSubject = hasHealthRating
-    ? `${title} (${numericScore.toFixed(1)}/10 ${isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}) — Healthy Awareness`
+    ? `${title} (${numericScore.toFixed(1)}/10 ${isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}) — Healthy Awareness`
     : `${title} — Healthy Awareness`;
   const whatsappHref = hasHealthRating
-    ? `https://wa.me/?text=${encodeURIComponent(`*${title}* (${isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}: ${numericScore.toFixed(1)}/10)\n${shortDescription}\n${shareUrl}`)}`
+    ? `https://wa.me/?text=${encodeURIComponent(`*${title}* (${isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}: ${numericScore.toFixed(1)}/10)\n${shortDescription}\n${shareUrl}`)}`
     : `https://wa.me/?text=${encodeURIComponent(`*${title}*\n${shortDescription}\n${shareUrl}`)}`;
   const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(fullEmailBody)}`;
   const xHref = hasHealthRating
-    ? `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title} — ${isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}: ${numericScore.toFixed(1)}/10\n${shortDescription}`)}&url=${encodeURIComponent(shareUrl)}`
+    ? `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title} — ${isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}: ${numericScore.toFixed(1)}/10\n${shortDescription}`)}&url=${encodeURIComponent(shareUrl)}`
     : `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title}\n${shortDescription}`)}&url=${encodeURIComponent(shareUrl)}`;
   const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
 
@@ -951,7 +977,11 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
             <h2 id="share-food-modal-title" className="text-base font-extrabold text-slate-900 dark:text-white">
               {useStatusCard
                 ? modalTitle ||
-                  (isHi
+                  (isTa
+                    ? isDidYouKnowCard
+                      ? 'WhatsApp / Instagram / Facebook தகவல் அட்டை'
+                      : 'WhatsApp / Instagram / Facebook உணவு அட்டை'
+                    : isHi
                     ? isDidYouKnowCard
                       ? 'WhatsApp / Instagram / Facebook तथ्य स्टेटस कार्ड'
                       : 'WhatsApp / Instagram / Facebook खाद्य स्टेटस कार्ड'
@@ -963,7 +993,11 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                     ? 'WhatsApp / Instagram / Facebook Fact Status Card'
                     : 'WhatsApp / Instagram / Facebook Food Status Card')
                 : modalTitle ||
-                  (isHi
+                  (isTa
+                    ? hasHealthRating
+                      ? 'உணவு விவரங்களைப் பகிர்'
+                      : 'வழிகாட்டியைப் பகிர்'
+                    : isHi
                     ? hasHealthRating
                       ? 'आहार विवरण साझा करें'
                       : 'मार्गदर्शिका साझा करें'
@@ -979,7 +1013,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            aria-label={isHi ? 'साझा संवाद बंद करें' : isEs ? 'Cerrar diálogo de compartir' : 'Close share dialog'}
+            aria-label={isTa ? 'பகிர்வு சாளரத்தை மூடு' : isHi ? 'साझा संवाद बंद करें' : isEs ? 'Cerrar diálogo de compartir' : 'Close share dialog'}
             className="p-1.5 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" />
@@ -994,14 +1028,14 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                 {statusPreviewUrl ? (
                   <img
                     src={statusPreviewUrl}
-                    alt={isHi ? `${title} 9:16 स्टेटस कार्ड पूर्वावलोकन` : isEs ? `Vista previa de tarjeta 9:16 de ${title}` : `${title} 9:16 Status Card preview`}
+                    alt={isTa ? `${title} 9:16 நிலை அட்டை முன்னோட்டம்` : isHi ? `${title} 9:16 स्टेटस कार्ड पूर्वावलोकन` : isEs ? `Vista previa de tarjeta 9:16 de ${title}` : `${title} 9:16 Status Card preview`}
                     className="h-auto max-h-[60vh] w-auto max-w-full aspect-[9/16] rounded-xl shadow-md border border-slate-200/80 dark:border-slate-700/80 object-contain"
                   />
                 ) : (
                   <div className="w-full max-w-[260px] aspect-[9/16] rounded-xl bg-emerald-50/70 dark:bg-slate-800 animate-pulse flex items-center justify-center text-xs font-bold text-emerald-700 dark:text-emerald-300">
                     {isRenderingPreview
-                      ? isHi ? 'पूर्वावलोकन बन रहा है...' : isEs ? 'Generando vista previa...' : 'Generating preview...'
-                      : isHi ? 'स्टेटस कार्ड तैयार हो रहा है...' : isEs ? 'Preparando tarjeta...' : 'Preparing Status Card...'}
+                      ? isTa ? 'முன்னோட்டம் உருவாகிறது...' : isHi ? 'पूर्वावलोकन बन रहा है...' : isEs ? 'Generando vista previa...' : 'Generating preview...'
+                      : isTa ? 'நிலை அட்டை தயாராகிறது...' : isHi ? 'स्टेटस कार्ड तैयार हो रहा है...' : isEs ? 'Preparando tarjeta...' : 'Preparing Status Card...'}
                   </div>
                 )}
               </div>
@@ -1011,11 +1045,11 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                   type="button"
                   onClick={handleDownloadCard}
                   disabled={isDownloading || isRenderingPreview}
-                  aria-label={isHi ? `${resolvedDownloadLabel} डाउनलोड करें` : isEs ? `Descargar ${resolvedDownloadLabel}` : `Download ${resolvedDownloadLabel}`}
+                  aria-label={isTa ? `${resolvedDownloadLabel} பதிவிறக்கு` : isHi ? `${resolvedDownloadLabel} डाउनलोड करें` : isEs ? `Descargar ${resolvedDownloadLabel}` : `Download ${resolvedDownloadLabel}`}
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition-colors cursor-pointer disabled:opacity-60"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
-                  <span>{isDownloading ? (isHi ? 'सहेजा जा रहा है...' : isEs ? 'Guardando...' : 'Saving...') : resolvedDownloadLabel}</span>
+                  <span>{isDownloading ? (isTa ? 'சேமிக்கப்படுகிறது...' : isHi ? 'सहेजा जा रहा है...' : isEs ? 'Guardando...' : 'Saving...') : resolvedDownloadLabel}</span>
                 </button>
 
                 {supportsFileShare && (
@@ -1026,7 +1060,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                     className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-extrabold transition-colors cursor-pointer disabled:opacity-60"
                   >
                     <Share2 className="w-4 h-4" aria-hidden="true" />
-                    <span>{isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
+                    <span>{isTa ? 'பகிர்' : isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
                   </button>
                 )}
               </div>
@@ -1043,8 +1077,8 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                   <span className="px-2 py-0.5 rounded-full bg-white dark:bg-slate-800 border border-emerald-200 dark:border-slate-700 text-[9px] font-extrabold tracking-wider text-emerald-700 dark:text-emerald-300">
                     {cardLabel ||
                       (hasHealthRating
-                        ? isEs ? 'FICHA NUTRICIONAL' : 'FOOD FACT CARD'
-                        : isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE')}
+                        ? isTa ? 'ஊட்டச்சத்து தகவல் அட்டை' : isHi ? 'पोषण तथ्य कार्ड' : isEs ? 'FICHA NUTRICIONAL' : 'FOOD FACT CARD'
+                        : isTa ? 'ஆரோக்கிய வழிகாட்டி' : isHi ? 'स्वास्थ्य मार्गदर्शिका' : isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE')}
                   </span>
                 </div>
 
@@ -1076,7 +1110,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                     )}
                     {hasHealthRating && (
                       <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold text-slate-700 dark:text-slate-200 ${ratingPillTintClass}`}>
-                        <span>{isEs ? 'Puntuación' : 'Health Rating'}</span>
+                        <span>{isTa ? 'ஆரோக்கிய மதிப்பீடு' : isHi ? 'स्वास्थ्य स्कोर' : isEs ? 'Puntuación' : 'Health Rating'}</span>
                         <Star className="w-2.5 h-2.5 text-yellow-500 fill-yellow-500" aria-hidden="true" />
                         <strong className="text-slate-900 dark:text-white">{numericScore.toFixed(1)}/10</strong>
                         <span className={`px-1.5 py-0.5 rounded-full text-[9px] font-extrabold leading-none ${tierBadgeClass}`}>
@@ -1112,11 +1146,15 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                   <div className="text-xs font-extrabold text-white">{siteUrlLabel}</div>
                   <div className="text-[10px] font-medium text-emerald-200 truncate">
                     {hasHealthRating
-                      ? isHi
+                      ? isTa
+                        ? `${title} மற்றும் 1,000+ ஊட்டச்சத்து வழிகாட்டிகளைக் காண்க →`
+                        : isHi
                         ? `${title} और 1,000+ पोषण मार्गदर्शिकाएँ देखें →`
                         : isEs
                         ? `Descubre ${title} y más de 1,000 guías nutricionales →`
                         : `Discover ${title} & 1,000+ whole food nutrition guides →`
+                      : isTa
+                      ? `Healthy Awareness தளத்தில் ${title} மேலும் படிக்க... →`
                       : isHi
                       ? `Healthy Awareness पर ${title} आगे पढ़ें... →`
                       : isEs
@@ -1137,12 +1175,12 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                     {copiedMode === 'template' ? (
                       <>
                         <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>{isHi ? 'कार्ड कॉपी हुआ!' : isEs ? '¡Plantilla copiada!' : 'Template Copied!'}</span>
+                        <span>{isTa ? 'அட்டை நகலெடுக்கப்பட்டது!' : isHi ? 'कार्ड कॉपी हुआ!' : isEs ? '¡Plantilla copiada!' : 'Template Copied!'}</span>
                       </>
                     ) : (
                       <>
                         <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>{isHi ? 'कार्ड टेम्पलेट कॉपी करें' : isEs ? 'Copiar tarjeta' : 'Copy Card Template'}</span>
+                        <span>{isTa ? 'அட்டை மாதிரியை நகலெடு' : isHi ? 'कार्ड टेम्पलेट कॉपी करें' : isEs ? 'Copiar tarjeta' : 'Copy Card Template'}</span>
                       </>
                     )}
                   </button>
@@ -1155,12 +1193,12 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                     {copiedMode === 'link' ? (
                       <>
                         <Check className="w-3.5 h-3.5 text-emerald-600" aria-hidden="true" />
-                        <span>{isHi ? 'लिंक कॉपी हुआ!' : isEs ? '¡Enlace copiado!' : 'Link Copied!'}</span>
+                        <span>{isTa ? 'இணைப்பு நகலெடுக்கப்பட்டது!' : isHi ? 'लिंक कॉपी हुआ!' : isEs ? '¡Enlace copiado!' : 'Link Copied!'}</span>
                       </>
                     ) : (
                       <>
                         <LinkIcon className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>{isHi ? 'लिंक कॉपी करें' : isEs ? 'Copiar enlace' : 'Copy Link'}</span>
+                        <span>{isTa ? 'இணைப்பை நகலெடு' : isHi ? 'लिंक कॉपी करें' : isEs ? 'Copiar enlace' : 'Copy Link'}</span>
                       </>
                     )}
                   </button>
@@ -1172,12 +1210,16 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
                       className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-extrabold transition-colors cursor-pointer"
                     >
                       <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>{isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
+                      <span>{isTa ? 'பகிர்' : isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
                     </button>
                   )}
                 </div>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 text-center">
-                  {isHi ? (
+                  {isTa ? (
+                    <>
+                      படம் மற்றும் இணைப்புடன் கூடிய முழு அட்டைக்கு Gmail அல்லது மின்னஞ்சலில் நகலெடுத்த மாதிரியை ஒட்டவும் (<kbd className="font-bold">Ctrl+V</kbd>).
+                    </>
+                  ) : isHi ? (
                     <>
                       इमेज और लिंक वाले पूर्ण कार्ड के लिए Gmail या ईमेल में कॉपी किए गए टेम्पलेट को पेस्ट (<kbd className="font-bold">Ctrl+V</kbd>) करें।
                     </>
@@ -1196,7 +1238,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
               {/* Direct Social Share */}
               <div className="space-y-2 pt-0.5">
                 <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                  {isHi ? 'सीधे साझा करें' : isEs ? 'Compartir directamente en' : 'Share Directly To'}
+                  {isTa ? 'நேரடியாகப் பகிர' : isHi ? 'सीधे साझा करें' : isEs ? 'Compartir directamente en' : 'Share Directly To'}
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                   <a

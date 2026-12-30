@@ -14,6 +14,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/disclaimer/`,
     es: `${SITE_URL}/es/disclaimer/`,
     hi: `${SITE_URL}/hi/disclaimer/`,
+    ta: `${SITE_URL}/ta/disclaimer/`,
     'x-default': `${SITE_URL}/disclaimer/`,
   },
 });

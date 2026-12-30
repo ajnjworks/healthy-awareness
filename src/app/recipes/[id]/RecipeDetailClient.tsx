@@ -40,6 +40,7 @@ export default function RecipeDetailClient({
 }) {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const router = useRouter();
   const { darkMode, toggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Healthy Recipes');
@@ -88,10 +89,12 @@ export default function RecipeDetailClient({
             <Utensils className="w-10 h-10" />
           </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
-            {isHi ? 'व्यंजन नहीं मिला' : isEs ? 'Receta No Encontrada' : 'Recipe Not Found'}
+            {isTa ? 'சமையல் குறிப்பு கிடைக்கவில்லை' : isHi ? 'व्यंजन नहीं मिला' : isEs ? 'Receta No Encontrada' : 'Recipe Not Found'}
           </h1>
           <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md">
-            {isHi
+            {isTa
+              ? 'நீங்கள் தேடும் சமையல் குறிப்பை எங்களால் கண்டறிய முடியவில்லை. அது மாற்றப்பட்டிருக்கலாம் அல்லது புதுப்பிக்கப்பட்டிருக்கலாம்.'
+              : isHi
               ? 'आप जो व्यंजन खोज रहे हैं वह हमें नहीं मिला। संभवतः इसे हटाया या अपडेट किया गया है।'
               : isEs
               ? 'No encontramos la receta que buscas. Es posible que se haya movido o actualizado.'
@@ -102,7 +105,7 @@ export default function RecipeDetailClient({
             className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-emerald-600 text-white font-bold text-sm shadow-md hover:bg-emerald-700 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            {isHi ? 'सभी व्यंजन देखें' : isEs ? 'Ver Todas las Recetas' : 'Browse All Recipes'}
+            {isTa ? 'அனைத்து சமையல்களையும் காண்க' : isHi ? 'सभी व्यंजन देखें' : isEs ? 'Ver Todas las Recetas' : 'Browse All Recipes'}
           </Link>
         </main>
         <Footer locale={locale} />
@@ -113,11 +116,17 @@ export default function RecipeDetailClient({
   const recipesIndexPath = localizePath('/recipes', locale);
   const homePath = localizePath('/', locale);
   const breadcrumbItems = [
-    { label: isHi ? 'पौष्टिक व्यंजन' : isEs ? 'Recetas Saludables' : 'Healthy Recipes', path: recipesIndexPath },
+    { label: isTa ? 'சத்தான சமையல்' : isHi ? 'पौष्टिक व्यंजन' : isEs ? 'Recetas Saludables' : 'Healthy Recipes', path: recipesIndexPath },
     { label: recipe.title },
   ];
 
-  const recipePath = isHi ? `/hi/recipes/${recipe.id}` : isEs ? `/es/recipes/${recipe.id}` : `/recipes/${recipe.id}`;
+  const recipePath = isTa
+    ? `/ta/recipes/${recipe.id}`
+    : isHi
+      ? `/hi/recipes/${recipe.id}`
+      : isEs
+        ? `/es/recipes/${recipe.id}`
+        : `/recipes/${recipe.id}`;
 
   return (
     <div lang={locale} className="min-h-screen bg-[#eef2f6] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans transition-colors duration-300">
@@ -179,7 +188,7 @@ export default function RecipeDetailClient({
       {/* Main Container */}
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb Navigation */}
-        <Breadcrumb items={breadcrumbItems} homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={homePath} />
+        <Breadcrumb items={breadcrumbItems} homeLabel={isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={homePath} />
 
         {/* Hero Section */}
         <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-6">
@@ -290,7 +299,7 @@ export default function RecipeDetailClient({
                     title="Share recipe card & status card"
                   >
                     <Share2 className="w-3.5 h-3.5" />
-                    <span>{isHi ? 'कार्ड साझा करें' : isEs ? 'Compartir Tarjeta' : 'Share Card'}</span>
+                    <span>{isTa ? 'கார்டைப் பகிர்க' : isHi ? 'कार्ड साझा करें' : isEs ? 'Compartir Tarjeta' : 'Share Card'}</span>
                   </button>
                 </div>
               </div>
@@ -312,7 +321,7 @@ export default function RecipeDetailClient({
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isHi ? 'तैयारी समय' : isEs ? 'Preparación' : 'Prep Time'}</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isTa ? 'தயாரிப்பு நேரம்' : isHi ? 'तैयारी समय' : isEs ? 'Preparación' : 'Prep Time'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.prepTime}</span>
                   </div>
                 </div>
@@ -322,7 +331,7 @@ export default function RecipeDetailClient({
                     <Utensils className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isHi ? 'पकाने का समय' : isEs ? 'Cocción' : 'Cook Time'}</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isTa ? 'சமையல் நேரம்' : isHi ? 'पकाने का समय' : isEs ? 'Cocción' : 'Cook Time'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.cookTime}</span>
                   </div>
                 </div>
@@ -332,7 +341,7 @@ export default function RecipeDetailClient({
                     <Users className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isHi ? 'सर्विंग' : isEs ? 'Porciones' : 'Servings'}</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isTa ? 'பரிமாறல்கள்' : isHi ? 'सर्विंग' : isEs ? 'Porciones' : 'Servings'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.servings}</span>
                   </div>
                 </div>
@@ -342,7 +351,7 @@ export default function RecipeDetailClient({
                     <Flame className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories'}</span>
+                    <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">{isTa ? 'கலோரி' : isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories'}</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">{recipe.calories}</span>
                   </div>
                 </div>
@@ -363,7 +372,7 @@ export default function RecipeDetailClient({
                     )}
                     <div>
                       <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                        {isHi ? 'प्रमुख प्राकृतिक सामग्री' : isEs ? 'Ingrediente Natural Destacado' : 'Featuring Wholesome Food'}
+                        {isTa ? 'முக்கிய இயற்கைப் பொருள்' : isHi ? 'प्रमुख प्राकृतिक सामग्री' : isEs ? 'Ingrediente Natural Destacado' : 'Featuring Wholesome Food'}
                       </span>
                       <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
                         {recipe.foodName}
@@ -374,7 +383,7 @@ export default function RecipeDetailClient({
                     href={recipe.foodUrl}
                     className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors shrink-0"
                   >
-                    <span>{isHi ? 'पोषण देखें' : isEs ? 'Ver Nutrición' : 'View Nutrition'}</span>
+                    <span>{isTa ? 'ஊட்டச்சத்து காண்க' : isHi ? 'पोषण देखें' : isEs ? 'Ver Nutrición' : 'View Nutrition'}</span>
                     <ExternalLink className="w-3 h-3" />
                   </Link>
                 </div>
@@ -396,10 +405,10 @@ export default function RecipeDetailClient({
                   </div>
                   <div>
                     <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                      {isHi ? 'सामग्री' : isEs ? 'Ingredientes' : 'Ingredients'}
+                      {isTa ? 'தேவையான பொருட்கள்' : isHi ? 'सामग्री' : isEs ? 'Ingredientes' : 'Ingredients'}
                     </h3>
                     <p className="text-[11px] text-slate-500 font-medium">
-                      {isHi ? 'तैयारी करते समय प्रत्येक सामग्री पर टिक लगाएँ' : isEs ? 'Marca cada ingrediente mientras preparas' : 'Check items as you prep'}
+                      {isTa ? 'தயாரிக்கும்போது ஒவ்வொரு பொருளையும் டிக் செய்யவும்' : isHi ? 'तैयारी करते समय प्रत्येक सामग्री पर टिक लगाएँ' : isEs ? 'Marca cada ingrediente mientras preparas' : 'Check items as you prep'}
                     </p>
                   </div>
                 </div>
@@ -457,10 +466,10 @@ export default function RecipeDetailClient({
                 </div>
                 <div>
                   <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                    {isHi ? 'अनुमानित पोषण' : isEs ? 'Nutrición Estimada' : 'Estimated Nutrition'}
+                    {isTa ? 'மதிப்பீட்டு ஊட்டச்சத்து' : isHi ? 'अनुमानित पोषण' : isEs ? 'Nutrición Estimada' : 'Estimated Nutrition'}
                   </h3>
                   <p className="text-[11px] text-slate-500 font-medium">
-                    {isHi ? 'प्रति सर्विंग विवरण' : isEs ? 'Desglose por porción' : 'Per serving breakdown'}
+                    {isTa ? 'ஒரு பரிமாறலுக்கான விவரம்' : isHi ? 'प्रति सर्विंग विवरण' : isEs ? 'Desglose por porción' : 'Per serving breakdown'}
                   </p>
                 </div>
               </div>
@@ -482,7 +491,9 @@ export default function RecipeDetailClient({
               </div>
 
               <p className="text-[10px] text-slate-400 font-medium leading-relaxed italic">
-                {isHi
+                {isTa
+                  ? '*ஊட்டச்சத்து மதிப்புகள் நிலையான சமையல் பரிமாறல்களின் அடிப்படையில் கணக்கிடப்பட்டவை; பயன்படுத்தும் பொருட்களின் தரத்திற்கேற்ப சிறிது மாறுபடலாம்.'
+                  : isHi
                   ? '*पोषण मान मानक पाक मात्रा के आधार पर अनुमानित हैं और सामग्री के स्रोत के अनुसार थोड़ा भिन्न हो सकते हैं।'
                   : isEs
                   ? '*Los valores nutricionales se calculan según porciones culinarias estándar y pueden variar ligeramente según los ingredientes utilizados.'
@@ -502,15 +513,15 @@ export default function RecipeDetailClient({
                   </div>
                   <div>
                     <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-                      {isHi ? 'बनाने की विधि (चरणबद्ध)' : isEs ? 'Instrucciones Paso a Paso' : 'Step-by-Step Instructions'}
+                      {isTa ? 'படிப்படியான செய்முறை' : isHi ? 'बनाने की विधि (चरणबद्ध)' : isEs ? 'Instrucciones Paso a Paso' : 'Step-by-Step Instructions'}
                     </h3>
                     <p className="text-[11px] text-slate-500 font-medium">
-                      {isHi ? 'स्वास्थ्यवर्धक और स्वादिष्ट व्यंजन के लिए प्रत्येक चरण का पालन करें' : isEs ? 'Sigue cada paso para una preparación saludable perfecta' : 'Follow along for the perfect healthy preparation'}
+                      {isTa ? 'சத்தான சுவையான உணவு தயாரிக்க ஒவ்வொரு படியையும் பின்பற்றவும்' : isHi ? 'स्वास्थ्यवर्धक और स्वादिष्ट व्यंजन के लिए प्रत्येक चरण का पालन करें' : isEs ? 'Sigue cada paso para una preparación saludable perfecta' : 'Follow along for the perfect healthy preparation'}
                     </p>
                   </div>
                 </div>
                 <span className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
-                  {Object.values(completedSteps).filter(Boolean).length} {isHi ? '/' : isEs ? 'de' : 'of'} {recipe.instructions.length} {isHi ? 'पूर्ण' : isEs ? 'listos' : 'done'}
+                  {Object.values(completedSteps).filter(Boolean).length} {isTa ? '/' : isHi ? '/' : isEs ? 'de' : 'of'} {recipe.instructions.length} {isTa ? 'முடிந்தது' : isHi ? 'पूर्ण' : isEs ? 'listos' : 'done'}
                 </span>
               </div>
 
@@ -569,7 +580,7 @@ export default function RecipeDetailClient({
                   <Lightbulb className="w-5 h-5 fill-amber-400" />
                 </div>
                 <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                  {isHi ? 'शेफ़ के पोषण और पाक सुझाव' : isEs ? 'Consejos Culinarios y Nutricionales del Chef' : "Chef's Nutrition & Culinary Tips"}
+                  {isTa ? 'சமையல் நிபுணரின் ஊட்டச்சத்து & சமையல் குறிப்புகள்' : isHi ? 'शेफ़ के पोषण और पाक सुझाव' : isEs ? 'Consejos Culinarios y Nutricionales del Chef' : "Chef's Nutrition & Culinary Tips"}
                 </h3>
               </div>
 
@@ -590,7 +601,7 @@ export default function RecipeDetailClient({
                 className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" />
-                <span>{isHi ? 'अन्य पौष्टिक व्यंजन देखें' : isEs ? 'Explorar Más Recetas Saludables' : 'Explore More Healthy Recipes'}</span>
+                <span>{isTa ? 'மேலும் சத்தான சமையல்களைக் காண்க' : isHi ? 'अन्य पौष्टिक व्यंजन देखें' : isEs ? 'Explorar Más Recetas Saludables' : 'Explore More Healthy Recipes'}</span>
               </Link>
 
               {recipe.foodUrl && (
@@ -598,7 +609,7 @@ export default function RecipeDetailClient({
                   href={recipe.foodUrl}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors"
                 >
-                  <span>{isHi ? `${recipe.foodName} की पूरी मार्गदर्शिका देखें` : isEs ? `Ver Guía de ${recipe.foodName}` : `Learn More About ${recipe.foodName}`}</span>
+                  <span>{isTa ? `${recipe.foodName} முழு வழிகாட்டியைக் காண்க` : isHi ? `${recipe.foodName} की पूरी मार्गदर्शिका देखें` : isEs ? `Ver Guía de ${recipe.foodName}` : `Learn More About ${recipe.foodName}`}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               )}
@@ -620,10 +631,12 @@ export default function RecipeDetailClient({
         tags={[recipe.prepTime, recipe.calories, recipe.difficulty, recipe.servings].filter(Boolean)}
         sharePath={recipePath}
         useStatusCard={true}
-        modalTitle={isHi ? 'व्यंजन साझा करें' : isEs ? 'Compartir Receta' : 'Share Recipe'}
-        cardLabel={isHi ? 'पौष्टिक व्यंजन' : isEs ? 'RECETA SALUDABLE' : 'HEALTHY RECIPE'}
+        modalTitle={isTa ? 'சமையல் குறிப்பைப் பகிர்க' : isHi ? 'व्यंजन साझा करें' : isEs ? 'Compartir Receta' : 'Share Recipe'}
+        cardLabel={isTa ? 'சத்தான சமையல்' : isHi ? 'पौष्टिक व्यंजन' : isEs ? 'RECETA SALUDABLE' : 'HEALTHY RECIPE'}
         downloadLabel={
-          isHi
+          isTa
+            ? 'சமையல் ஸ்டேட்டஸ் கார்டைப் பதிவிறக்குக (WhatsApp, Instagram, Facebook)'
+            : isHi
             ? 'रेसिपी स्टेटस कार्ड डाउनलोड करें (WhatsApp, Instagram, Facebook)'
             : isEs
             ? 'Descargar Tarjeta de Estado (WhatsApp, Instagram, Facebook)'

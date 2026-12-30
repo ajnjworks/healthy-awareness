@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useCallback, useRef } from 'react';
+import { usePathname } from 'next/navigation';
 import {
   X,
   ZoomIn,
@@ -9,6 +10,7 @@ import {
   Maximize2,
   Sparkles,
 } from 'lucide-react';
+import { getLocaleFromPathname, type SupportedLocale } from '@/i18n/config';
 
 export interface ImageLightboxModalProps {
   isOpen: boolean;
@@ -29,6 +31,8 @@ export const ImageLightboxModal: React.FC<ImageLightboxModalProps> = ({
   subtitle,
   badge,
 }) => {
+  const pathname = usePathname();
+  const locale: SupportedLocale = getLocaleFromPathname(pathname || '/');
   const [zoomLevel, setZoomLevel] = useState<number>(1);
   const dialogRef = useRef<HTMLDivElement>(null);
 
@@ -216,14 +220,20 @@ export const ImageLightboxModal: React.FC<ImageLightboxModalProps> = ({
 
         {/* Keyboard Shortcut Hint */}
         <span className="text-[11px] text-slate-400 font-medium hidden sm:inline">
-          Esc to close • Click to zoom
+          {locale === 'ta'
+            ? 'மூட Esc • பெரிதாக்க கிளிக் செய்யவும்'
+            : locale === 'hi'
+              ? 'बंद करने के लिए Esc • ज़ूम के लिए क्लिक करें'
+              : locale === 'es'
+                ? 'Esc para cerrar • Clic para ampliar'
+                : 'Esc to close • Click to zoom'}
         </span>
 
         <button
           onClick={onClose}
           className="text-xs font-bold text-slate-300 hover:text-white px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 transition-colors cursor-pointer sm:hidden"
         >
-          Close
+          {locale === 'ta' ? 'மூடு' : locale === 'hi' ? 'बंद करें' : locale === 'es' ? 'Cerrar' : 'Close'}
         </button>
       </div>
     </div>

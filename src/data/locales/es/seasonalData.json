@@ -83,8 +83,8 @@
           "image": "/vegetables/images/mint-leaves.webp"
         },
         {
-          "id": "muskmelon",
-          "name": "Melón",
+          "id": "musk-melon",
+          "name": "Melón Reticulado",
           "subtitle": "Aporta agua, fibra y dulzor suave con pocas calorías.",
           "tag": "Hidratante",
           "image": "/fruits/images/musk-melon.webp"
@@ -95,6 +95,62 @@
           "subtitle": "Fuente concentrada de vitamina C que estimula la digestión y absorción de hierro.",
           "tag": "Vitamina C",
           "image": "/fruits/images/lemon.webp"
+        },
+        {
+          "id": "bottle-gourd",
+          "name": "Calabaza Larga",
+          "subtitle": "Más de 95 % de agua con fibra suave para una digestión veraniega ligera.",
+          "tag": "Suave y Fresca",
+          "image": "/vegetables/images/bottle-gourd.webp"
+        },
+        {
+          "id": "ice-apple",
+          "name": "Fruto de Palma Palmyra",
+          "subtitle": "Pulpa translúcida muy hidratante rica en potasio y electrolitos naturales.",
+          "tag": "Anti-Calor",
+          "image": "/fruits/images/ice-apple.webp"
+        },
+        {
+          "id": "lychee",
+          "name": "Lichi",
+          "subtitle": "Fruta jugosa de verano con vitamina C y polifenoles antioxidantes.",
+          "tag": "Vitamina C",
+          "image": "/fruits/images/lychee.webp"
+        },
+        {
+          "id": "wood-apple",
+          "name": "Manzana de Madera",
+          "subtitle": "Pulpa ácida rica en fibra que refresca la digestión y repone energía.",
+          "tag": "Calmante Digestivo",
+          "image": "/fruits/images/wood-apple.webp"
+        },
+        {
+          "id": "ridge-gourd",
+          "name": "Calabacita Acostillada",
+          "subtitle": "Hortaliza ligera hidratante con celulosa prebiótica y bajas calorías.",
+          "tag": "Alcalinizante",
+          "image": "/vegetables/images/ridge-gourd.webp"
+        },
+        {
+          "id": "ash-gourd",
+          "name": "Calabaza Blanca",
+          "subtitle": "Verdura sumamente ligera que calma la acidez y equilibra líquidos.",
+          "tag": "Equilibrio Ácido",
+          "image": "/vegetables/images/ash-gourd.webp"
+        },
+        {
+          "id": "kokum",
+          "name": "Kokum (Garcinia)",
+          "subtitle": "Fruto ácido tradicional rico en antioxidantes contra el agotamiento por calor.",
+          "tag": "Electrolitos",
+          "image": "/fruits/images/kokum.webp"
+        },
+        {
+          "id": "phalsa",
+          "name": "Baya Falsa",
+          "subtitle": "Pequeña baya estival con hierro, calcio y antocianinas refrescantes.",
+          "tag": "Antocianinas",
+          "image": "/fruits/images/phalsa.webp"
         }
       ]
     },
@@ -108,7 +164,7 @@
       "tagline": "Refuerzo inmunitario y digestivo",
       "foods": [
         {
-          "id": "sweet-corn",
+          "id": "corn-sweet",
           "name": "Maíz Dulce",
           "subtitle": "Rico en luteína y fibra para energía sostenida y buena digestión.",
           "tag": "Rico en Fibra",
@@ -119,14 +175,14 @@
           "name": "Jengibre",
           "subtitle": "Raíz antiinflamatoria natural ideal contra resfriados estacionales.",
           "tag": "Defensas",
-          "image": "/vegetables/images/ginger.webp"
+          "image": "/spices/images/ginger.webp"
         },
         {
           "id": "garlic",
           "name": "Ajo",
           "subtitle": "Alimento antimicrobiano clásico que respalda defensas y corazón.",
           "tag": "Antimicrobiano",
-          "image": "/vegetables/images/garlic.webp"
+          "image": "/spices/images/garlic.webp"
         },
         {
           "id": "turmeric",
@@ -134,6 +190,90 @@
           "subtitle": "Especia dorada rica en curcumina con fuerte efecto antiinflamatorio.",
           "tag": "Antiinflamatorio",
           "image": "/spices/images/turmeric.webp"
+        },
+        {
+          "id": "black-pepper",
+          "name": "Pimienta Negra",
+          "subtitle": "Aporta piperina que despeja vías respiratorias y potencia la curcumina.",
+          "tag": "Vías Respiratorias",
+          "image": "/spices/images/black-pepper.webp"
+        },
+        {
+          "id": "cinnamon",
+          "name": "Canela",
+          "subtitle": "Corteza cálida aromática que apoya el control glucémico y circulación.",
+          "tag": "Especia Cálida",
+          "image": "/spices/images/cinnamon.webp"
+        },
+        {
+          "id": "tulsi",
+          "name": "Albahaca Sagrada (Tulsi)",
+          "subtitle": "Hojas adaptógenas aromáticas que fortalecen la inmunidad estacional.",
+          "tag": "Adaptógeno",
+          "image": "/spices/images/tulsi.webp"
+        },
+        {
+          "id": "jamun",
+          "name": "Ciruela de Java",
+          "subtitle": "Baya estacional rica en antocianinas y compuestos de apoyo glucémico.",
+          "tag": "Glucosa Estable",
+          "image": "/fruits/images/jamun.webp"
+        },
+        {
+          "id": "pear",
+          "name": "Pera",
+          "subtitle": "Fuente de pectina soluble muy amable con digestiones lentas en días húmedos.",
+          "tag": "Fibra Suave",
+          "image": "/fruits/images/pear.webp"
+        },
+        {
+          "id": "plum",
+          "name": "Ciruela",
+          "subtitle": "Fruta antioxidante que apoya las defensas y absorción mineral.",
+          "tag": "Antioxidante",
+          "image": "/fruits/images/plum.webp"
+        },
+        {
+          "id": "peach",
+          "name": "Durazno (Melocotón)",
+          "subtitle": "Aporta potasio, luteína y vitaminas A y C con textura ligera.",
+          "tag": "Piel y Digestión",
+          "image": "/fruits/images/peach.webp"
+        },
+        {
+          "id": "bitter-gourd",
+          "name": "Melón Amargo",
+          "subtitle": "Péptidos vegetales amargos que apoyan el hígado y equilibrio glucémico.",
+          "tag": "Depurativo",
+          "image": "/vegetables/images/bitter-gourd.webp"
+        },
+        {
+          "id": "pointed-gourd",
+          "name": "Calabacita Puntiaguda",
+          "subtitle": "Verdura de muy fácil digestión rica en minerales y vitamina A.",
+          "tag": "Digestión Ligera",
+          "image": "/vegetables/images/pointed-gourd.webp"
+        },
+        {
+          "id": "pomegranate",
+          "name": "Granada",
+          "subtitle": "Polifenoles que fortalecen la salud vascular y recuperación celular.",
+          "tag": "Salud Cardíaca",
+          "image": "/fruits/images/pomegranate.webp"
+        },
+        {
+          "id": "papaya",
+          "name": "Papaya",
+          "subtitle": "Contiene enzima papaína natural para aliviar la pesadez estomacal.",
+          "tag": "Enzima Digestiva",
+          "image": "/fruits/images/papaya.webp"
+        },
+        {
+          "id": "bael",
+          "name": "Membrillo de Bengala (Bael)",
+          "subtitle": "Fruto tradicional calmante de la mucosa digestiva y flora intestinal.",
+          "tag": "Escudo Intestinal",
+          "image": "/fruits/images/bael.webp"
         }
       ]
     },
@@ -148,7 +288,7 @@
       "foods": [
         {
           "id": "amla",
-          "name": "Amla (Grosella India)",
+          "name": "Grosella Espinosa India (Amla)",
           "subtitle": "Fruto con altísima vitamina C natural para defensas y piel radiante.",
           "tag": "Alta Vitamina C",
           "image": "/fruits/images/amla.webp"
@@ -173,6 +313,90 @@
           "subtitle": "Fuente de betacarotenos y energía compleja reconfortante.",
           "tag": "Energía Estable",
           "image": "/vegetables/images/sweet-potato.webp"
+        },
+        {
+          "id": "carrot",
+          "name": "Zanahoria",
+          "subtitle": "Raíz dulce invernal cargada de provitamina A para vista y defensas.",
+          "tag": "Provitamina A",
+          "image": "/vegetables/images/carrot.webp"
+        },
+        {
+          "id": "beetroot",
+          "name": "Remolacha",
+          "subtitle": "Rica en nitratos dietéticos y betalaínas para circulación en climas fríos.",
+          "tag": "Óxido Nítrico",
+          "image": "/vegetables/images/beetroot.webp"
+        },
+        {
+          "id": "guava",
+          "name": "Guayaba",
+          "subtitle": "Campeona invernal de vitamina C con más antioxidantes que los cítricos.",
+          "tag": "Alta Fibra",
+          "image": "/fruits/images/guava.webp"
+        },
+        {
+          "id": "orange",
+          "name": "Naranja",
+          "subtitle": "Bioflavonoides cítricos y hesperidina para reforzar defensas de invierno.",
+          "tag": "Vitamina C",
+          "image": "/fruits/images/orange.webp"
+        },
+        {
+          "id": "fenugreek-leaves",
+          "name": "Hojas de Fenogreco",
+          "subtitle": "Hojas cálidas de invierno con hierro, calcio y fibra soluble.",
+          "tag": "Hoja Metabólica",
+          "image": "/vegetables/images/fenugreek-leaves.webp"
+        },
+        {
+          "id": "pearl-millet",
+          "name": "Mijo Perla",
+          "subtitle": "Cereal cálido naturalmente sin gluten de liberación energética lenta.",
+          "tag": "Grano Invernal",
+          "image": "/millets/images/pearl-millet.webp"
+        },
+        {
+          "id": "finger-millet",
+          "name": "Mijo Africano (Ragi)",
+          "subtitle": "Mijo muy rico en calcio vegetal para densidad ósea y saciedad.",
+          "tag": "Calcio Vegetal",
+          "image": "/millets/images/finger-millet.webp"
+        },
+        {
+          "id": "date",
+          "name": "Dátil",
+          "subtitle": "Fruto energético natural con potasio, hierro y fibra prebiótica.",
+          "tag": "Energía Natural",
+          "image": "/fruits/images/date.webp"
+        },
+        {
+          "id": "sesame-seeds",
+          "name": "Semillas de Sésamo",
+          "subtitle": "Semillas cálidas tradicionales ricas en calcio, zinc y aceites sanos.",
+          "tag": "Huesos y Calor",
+          "image": "/seeds/images/sesame-seeds.webp"
+        },
+        {
+          "id": "broccoli",
+          "name": "Brócoli",
+          "subtitle": "Crucífera invernal rica en sulforafano, vitamina C y vitamina K.",
+          "tag": "Detox Celular",
+          "image": "/vegetables/images/broccoli.webp"
+        },
+        {
+          "id": "green-peas",
+          "name": "Chícharos Verdes",
+          "subtitle": "Vainas frescas de invierno con proteína vegetal, folato y luteína.",
+          "tag": "Proteína Vegetal",
+          "image": "/vegetables/images/green-peas.webp"
+        },
+        {
+          "id": "radish",
+          "name": "Rábano",
+          "subtitle": "Raíz crujiente ligeramente picante ideal para digestión invernal.",
+          "tag": "Raíz Digestiva",
+          "image": "/vegetables/images/radish.webp"
         }
       ]
     }

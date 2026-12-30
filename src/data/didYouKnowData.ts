@@ -1,4 +1,5 @@
 import didYouKnowHiRaw from './locales/hi/didYouKnowHi.json';
+import didYouKnowTaRaw from './locales/ta/didYouKnowTa.json';
 
 export interface DidYouKnowFact {
   id: string;
@@ -797,13 +798,16 @@ export function normalizeCategoryKey(rawCategory?: string): string {
 }
 
 export const CATEGORY_DID_YOU_KNOW_HI = didYouKnowHiRaw as Record<string, DidYouKnowFact[]>;
+export const CATEGORY_DID_YOU_KNOW_TA = didYouKnowTaRaw as Record<string, DidYouKnowFact[]>;
 
 /**
  * Returns all facts across all categories.
  */
 export function getAllFacts(locale?: string): DidYouKnowFact[] {
   const dataset =
-    locale === 'hi'
+    locale === 'ta'
+      ? CATEGORY_DID_YOU_KNOW_TA
+      : locale === 'hi'
       ? CATEGORY_DID_YOU_KNOW_HI
       : locale === 'es'
       ? CATEGORY_DID_YOU_KNOW_ES
@@ -816,7 +820,9 @@ export function getAllFacts(locale?: string): DidYouKnowFact[] {
  */
 export function getFactsForCategory(category?: string, locale?: string): DidYouKnowFact[] {
   const dataset =
-    locale === 'hi'
+    locale === 'ta'
+      ? CATEGORY_DID_YOU_KNOW_TA
+      : locale === 'hi'
       ? CATEGORY_DID_YOU_KNOW_HI
       : locale === 'es'
       ? CATEGORY_DID_YOU_KNOW_ES

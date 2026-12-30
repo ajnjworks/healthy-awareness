@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/dairy/`,
     es: `${SITE_URL}/es/healthy-foods/dairy/`,
     hi: `${SITE_URL}/hi/healthy-foods/dairy/`,
+    ta: `${SITE_URL}/ta/healthy-foods/dairy/`,
     'x-default': `${SITE_URL}/healthy-foods/dairy/`,
   },
 });

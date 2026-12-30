@@ -40,6 +40,7 @@ export default function ContactUsClient({
 }: ContactUsClientProps) {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [activeNav, setActiveNav] = useState('Contact Us');
@@ -58,7 +59,7 @@ export default function ContactUsClient({
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
-    subject: contactData.form.subjects[0] || (isHi ? 'सामान्य पूछताछ' : isEs ? 'Consulta general' : 'General Inquiry'),
+    subject: contactData.form.subjects[0] || (isTa ? 'பொதுவான விசாரணை' : isHi ? 'सामान्य पूछताछ' : isEs ? 'Consulta general' : 'General Inquiry'),
     message: '',
     agree: true,
   });
@@ -83,7 +84,9 @@ export default function ContactUsClient({
     setSubmitError(null);
     if (!formData.agree) {
       setSubmitError(
-        isHi
+        isTa
+          ? 'தொடர தயவுசெய்து தனியுரிமைக் கொள்கை மற்றும் விதிமுறைகள் & நிபந்தனைகளை ஏற்கவும்.'
+          : isHi
           ? 'आगे बढ़ने के लिए कृपया गोपनीयता नीति तथा नियम एवं शर्तें स्वीकार करें।'
           : isEs
             ? 'Acepta la Política de Privacidad y los Términos y Condiciones para continuar.'
@@ -125,7 +128,9 @@ export default function ContactUsClient({
       router.push(localizePath('/thank-you', locale));
     } catch {
       setSubmitError(
-        isHi
+        isTa
+          ? 'தற்போது செய்தியை அனுப்ப முடியவில்லை. தயவுசெய்து மீண்டும் முயற்சிக்கவும் அல்லது ajnjworks@gmail.com முகவரிக்கு நேரடியாக மின்னஞ்சல் அனுப்பவும்.'
+          : isHi
           ? 'इस समय संदेश नहीं भेजा जा सका। कृपया पुनः प्रयास करें या सीधे ajnjworks@gmail.com पर ईमेल करें।'
           : isEs
             ? 'No pudimos enviar tu mensaje ahora. Inténtalo de nuevo o escribe a ajnjworks@gmail.com.'
@@ -149,7 +154,9 @@ export default function ContactUsClient({
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'ContactPage',
-            name: isHi
+            name: isTa
+              ? 'தொடர்பு கொள்ள - Healthy Awareness'
+              : isHi
               ? 'संपर्क करें - Healthy Awareness'
               : isEs
                 ? 'Contáctanos - Healthy Awareness'
@@ -173,9 +180,9 @@ export default function ContactUsClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={contactData.hero.breadcrumbHome || (isHi ? 'होम' : isEs ? 'Inicio' : 'Home')}
+          homeLabel={contactData.hero.breadcrumbHome || (isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home')}
           homeHref={homePath}
-          items={[{ label: contactData.hero.breadcrumbCurrent || (isHi ? 'संपर्क करें' : isEs ? 'Contáctanos' : 'Contact Us') }]}
+          items={[{ label: contactData.hero.breadcrumbCurrent || (isTa ? 'தொடர்பு கொள்ள' : isHi ? 'संपर्क करें' : isEs ? 'Contáctanos' : 'Contact Us') }]}
         />
 
         {/* 1. HERO HEADER BANNER */}
@@ -214,7 +221,9 @@ export default function ContactUsClient({
           }
           heroImage="/images/banners/contact-us.webp"
           heroAlt={
-            isHi
+            isTa
+              ? 'இலை முத்திரையிடப்பட்ட பச்சைக் கடித உறை, செய்தி அட்டை, மூலிகை தேநீர், புதினா மற்றும் பழங்கள்'
+              : isHi
               ? 'पत्ते की मुहर वाला लिफाफा, संदेश कार्ड, हर्बल चाय, पुदीना और ताज़े जामुन'
               : isEs
                 ? 'Sobre verde con sello de hoja, tarjeta de mensaje, té de hierbas, menta y frutos rojos'
@@ -241,10 +250,12 @@ export default function ContactUsClient({
                   <CheckCircle2 className="w-6 h-6" />
                 </div>
                 <h3 className="text-lg font-black text-emerald-900 dark:text-emerald-200">
-                  {isHi ? 'संदेश सफलतापूर्वक भेजा गया!' : isEs ? '¡Mensaje Enviado!' : 'Message Sent Successfully!'}
+                  {isTa ? 'செய்தி வெற்றிகரமாக அனுப்பப்பட்டது!' : isHi ? 'संदेश सफलतापूर्वक भेजा गया!' : isEs ? '¡Mensaje Enviado!' : 'Message Sent Successfully!'}
                 </h3>
                 <p className="text-xs sm:text-sm text-emerald-700 dark:text-emerald-300 font-medium leading-relaxed">
-                  {isHi
+                  {isTa
+                    ? 'Healthy Awareness தளத்தைத் தொடர்பு கொண்டமைக்கு நன்றி. எங்கள் குழு உங்கள் செய்தியை விரைவில் பரிசீலித்து பதிலளிக்கும்.'
+                    : isHi
                     ? 'Healthy Awareness से संपर्क करने के लिए धन्यवाद। हमारी टीम जल्द ही आपके संदेश की समीक्षा कर उत्तर देगी।'
                     : isEs
                       ? 'Gracias por escribir a Healthy Awareness. Nuestro equipo revisará tu mensaje muy pronto.'
@@ -260,7 +271,7 @@ export default function ContactUsClient({
                       <input
                         type="text"
                         required
-                        aria-label={isHi ? 'पूरा नाम' : isEs ? 'Nombre completo' : 'Full Name'}
+                        aria-label={isTa ? 'முழுப் பெயர்' : isHi ? 'पूरा नाम' : isEs ? 'Nombre completo' : 'Full Name'}
                         placeholder={contactData.form.fullNamePlaceholder}
                         value={formData.fullName}
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
@@ -271,7 +282,7 @@ export default function ContactUsClient({
                       <input
                         type="email"
                         required
-                        aria-label={isHi ? 'ईमेल पता' : isEs ? 'Correo electrónico' : 'Email Address'}
+                        aria-label={isTa ? 'மின்னஞ்சல் முகவரி' : isHi ? 'ईमेल पता' : isEs ? 'Correo electrónico' : 'Email Address'}
                         placeholder={contactData.form.emailPlaceholder}
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -283,7 +294,7 @@ export default function ContactUsClient({
                   {/* Row 2: Subject Dropdown */}
                   <div className="space-y-1">
                     <select
-                      aria-label={isHi ? 'संदेश का विषय' : isEs ? 'Asunto del mensaje' : 'Message Subject'}
+                      aria-label={isTa ? 'செய்தியின் பொருள்' : isHi ? 'संदेश का विषय' : isEs ? 'Asunto del mensaje' : 'Message Subject'}
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                       className="w-full px-4 py-3 rounded-2xl bg-slate-50/70 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-900 dark:text-white font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-500/50 cursor-pointer"
@@ -301,7 +312,7 @@ export default function ContactUsClient({
                     <textarea
                       required
                       rows={5}
-                      aria-label={isHi ? 'आपका संदेश' : isEs ? 'Tu mensaje' : 'Your Message'}
+                      aria-label={isTa ? 'உங்கள் செய்தி' : isHi ? 'आपका संदेश' : isEs ? 'Tu mensaje' : 'Your Message'}
                       placeholder={contactData.form.messagePlaceholder}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -318,15 +329,15 @@ export default function ContactUsClient({
                       className="w-4 h-4 accent-emerald-600 rounded cursor-pointer"
                     />
                     <span>
-                      {isHi ? 'मैं ' : isEs ? 'Acepto la ' : 'I agree to the '}
+                      {isTa ? 'நான் ' : isHi ? 'मैं ' : isEs ? 'Acepto la ' : 'I agree to the '}
                       <strong className="text-emerald-700 dark:text-emerald-400 hover:underline">
-                        {isHi ? 'गोपनीयता नीति' : isEs ? 'Política de Privacidad' : 'Privacy Policy'}
+                        {isTa ? 'தனியுரிமைக் கொள்கை' : isHi ? 'गोपनीयता नीति' : isEs ? 'Política de Privacidad' : 'Privacy Policy'}
                       </strong>
-                      {isHi ? ' और ' : isEs ? ' y los ' : ' and '}
+                      {isTa ? ' மற்றும் ' : isHi ? ' और ' : isEs ? ' y los ' : ' and '}
                       <strong className="text-emerald-700 dark:text-emerald-400 hover:underline">
-                        {isHi ? 'नियम एवं शर्तों' : isEs ? 'Términos y Condiciones' : 'Terms & Conditions'}
+                        {isTa ? 'விதிமுறைகள் & நிபந்தனைகளை' : isHi ? 'नियम एवं शर्तों' : isEs ? 'Términos y Condiciones' : 'Terms & Conditions'}
                       </strong>
-                      {isHi ? ' से सहमत हूँ।' : '.'}
+                      {isTa ? ' ஏற்கிறேன்.' : isHi ? ' से सहमत हूँ।' : '.'}
                     </span>
                   </label>
 
@@ -341,7 +352,7 @@ export default function ContactUsClient({
                         href={`mailto:ajnjworks@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
                         className="underline font-bold hover:text-rose-900 dark:hover:text-rose-100"
                       >
-                        {isHi ? 'ऐप से ईमेल भेजें →' : isEs ? 'Enviar por Correo →' : 'Email via App →'}
+                        {isTa ? 'மின்னஞ்சல் செயலி வழியாக அனுப்பு →' : isHi ? 'ऐप से ईमेल भेजें →' : isEs ? 'Enviar por Correo →' : 'Email via App →'}
                       </a>
                     </div>
                   )}
@@ -356,7 +367,9 @@ export default function ContactUsClient({
                   >
                     <span>
                       {isSubmitting
-                        ? isHi
+                        ? isTa
+                          ? 'அனுப்பப்படுகிறது...'
+                          : isHi
                           ? 'भेजा जा रहा है...'
                           : isEs
                             ? 'Enviando...'

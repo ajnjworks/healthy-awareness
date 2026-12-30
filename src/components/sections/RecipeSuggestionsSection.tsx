@@ -7,6 +7,7 @@ import { Clock, ArrowUpRight, ChefHat, AlertTriangle } from 'lucide-react';
 import recipesRaw from '../../data/recipesData.json';
 import esRecipesRaw from '../../data/locales/es/recipesData.json';
 import hiRecipesRaw from '../../data/locales/hi/recipesData.json';
+import taRecipesRaw from '../../data/locales/ta/recipesData.json';
 import { localizePath, type SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
 
@@ -54,7 +55,8 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
   const dict = getDictionary(locale);
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
-  const displayName = foodName || (isEs ? 'Alimentos Saludables' : isHi ? 'स्वस्थ आहार' : 'Healthy Foods');
+  const isTa = locale === 'ta';
+  const displayName = foodName || (isEs ? 'Alimentos Saludables' : isHi ? 'स्वस्थ आहार' : isTa ? 'ஆரோக்கிய உணவுகள்' : 'Healthy Foods');
 
   const validCustomRecipes = (customRecipes || []).filter(
     (r): r is RawRecipe => Boolean(r && typeof r === 'object' && r.id && r.title)
@@ -80,6 +82,8 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                   ? 'Orientación culinaria y nutricional'
                   : isHi
                     ? 'पाककला और पोषण मार्गदर्शन'
+                    : isTa
+                    ? 'சமையல் மற்றும் ஊட்டச்சத்து வழிகாட்டுதல்'
                     : 'Culinary nutrition & health guidance'}
               </p>
             </div>
@@ -102,6 +106,8 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                 ? `Lo sentimos, no se recomiendan recetas saludables con ${displayName}.`
                 : isHi
                   ? `क्षमा करें, ${displayName} के साथ कोई स्वास्थ्यवर्धक व्यंजन अनुशंसित नहीं है।`
+                  : isTa
+                  ? `மன்னிக்கவும், ${displayName} கொண்டு ஆரோக்கிய சமையல் பரிந்துரைக்கப்படவில்லை.`
                   : `Sorry, no healthy recipes are recommended with ${displayName}.`}
             </p>
             <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
@@ -109,6 +115,8 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                 ? 'Este producto conlleva una advertencia de salud, refinamiento o moderación. Elige alternativas integrales de nuestro directorio de recetas.'
                 : isHi
                   ? 'इस उत्पाद के लिए स्वास्थ्य, प्रोसेसिंग या सीमित मात्रा की चेतावनी है। कृपया हमारे रेसिपी संग्रह से साबुत व प्राकृतिक विकल्प चुनें।'
+                  : isTa
+                  ? 'இந்தப் பொருளுக்கு ஆரோக்கியம் அல்லது அளவு கட்டுப்பாடு குறித்த எச்சரிக்கை உள்ளது. எங்கள் சமையல் தொகுப்பிலிருந்து இயற்கை மாற்றுகளைத் தேர்ந்தெடுக்கவும்.'
                   : 'This item carries a health, refinement, or moderation warning. Choose whole, minimally processed alternatives from our recipe directory instead.'}
             </p>
           </div>
@@ -116,7 +124,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
             href={localizePath('/recipes', locale)}
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors shadow-xs"
           >
-            <span>{isEs ? 'Ver Recetas Saludables' : isHi ? 'पौष्टिक व्यंजन देखें' : 'Browse Healthy Recipes'}</span>
+            <span>{isEs ? 'Ver Recetas Saludables' : isHi ? 'पौष्टिक व्यंजन देखें' : isTa ? 'ஆரோக்கிய சமையலைக் காண்க' : 'Browse Healthy Recipes'}</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -127,7 +135,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
   const rawList: RawRecipe[] =
     validCustomRecipes.length > 0
       ? validCustomRecipes
-      : ((isEs ? esRecipesRaw : isHi ? hiRecipesRaw : recipesRaw) as RawRecipe[]);
+      : ((isEs ? esRecipesRaw : isHi ? hiRecipesRaw : isTa ? taRecipesRaw : recipesRaw) as RawRecipe[]);
 
   // Normalize fields across both dataset structures
   const normalizedRecipes: NormalizedRecipe[] = rawList.slice(0, 3).map((r, idx) => ({
@@ -228,7 +236,7 @@ export const RecipeSuggestionsSection: React.FC<RecipeSuggestionsSectionProps> =
                 {recipe.prepTime}
               </span>
               <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-extrabold group-hover:translate-x-0.5 transition-transform">
-                {isEs ? 'Ver Receta' : isHi ? 'रेसिपी देखें' : 'View Recipe'} &rarr;
+                {isEs ? 'Ver Receta' : isHi ? 'रेसिपी देखें' : isTa ? 'சமையலைக் காண்க' : 'View Recipe'} &rarr;
               </span>
             </div>
           </Link>

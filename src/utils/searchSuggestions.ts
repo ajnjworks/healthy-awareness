@@ -29,6 +29,8 @@ let cachedEsData: SearchSuggestionsData | null = null;
 let loadEsPromise: Promise<SearchSuggestionsData> | null = null;
 let cachedHiData: SearchSuggestionsData | null = null;
 let loadHiPromise: Promise<SearchSuggestionsData> | null = null;
+let cachedTaData: SearchSuggestionsData | null = null;
+let loadTaPromise: Promise<SearchSuggestionsData> | null = null;
 
 export const ES_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
   beverages: 'Bebidas',
@@ -70,6 +72,27 @@ export const HI_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
   sprouts: 'अंकुरित अनाज व माइक्रोग्रीन्स',
   sweeteners: 'प्राकृतिक मिठास',
   vegetables: 'सब्ज़ियाँ',
+};
+
+export const TA_CATEGORY_LABELS_BY_SLUG: Record<string, string> = {
+  beverages: 'ஆரோக்கிய பானங்கள்',
+  'cooking-oils': 'சமையல் எண்ணெய்கள்',
+  dairy: 'பால் & பால் பொருட்கள்',
+  eggs: 'முட்டை',
+  fishes: 'மீன் & கடல் உணவுகள்',
+  fruits: 'பழங்கள்',
+  'grains-cereals': 'தானியங்கள்',
+  greens: 'கீரைகள் & பச்சை இலைகள்',
+  groceries: 'மளிகைப் பொருட்கள்',
+  meats: 'இறைச்சி & கோழி',
+  millets: 'பாரம்பரிய சிறுதானியங்கள்',
+  'nuts-seeds': 'உலர் பழங்கள் & கொட்டைகள்',
+  pulses: 'பருப்பு வகைகள்',
+  seeds: 'சத்து விதைகள்',
+  spices: 'மசாலா & மூலிகைகள்',
+  sprouts: 'முளைகட்டிய தானியங்கள்',
+  sweeteners: 'இயற்கை இனிப்புகள்',
+  vegetables: 'காய்கறிகள்',
 };
 
 /** Lazy-load the compact search suggestions index once on client interaction. */
@@ -148,6 +171,39 @@ export function loadHindiSearchSuggestions(): Promise<SearchSuggestionsData> {
     });
   }
   return loadHiPromise;
+}
+
+/** Lazy-load localized Tamil food & category suggestions built on top of the base index. */
+export function loadTamilSearchSuggestions(): Promise<SearchSuggestionsData> {
+  if (cachedTaData) return Promise.resolve(cachedTaData);
+  if (!loadTaPromise) {
+    loadTaPromise = Promise.all([
+      loadSearchSuggestions(),
+      import('../data/locales/ta/foodGuidesTa.json'),
+    ]).then(([baseData, taMod]) => {
+      const taMap = (taMod.default || taMod) as Record<
+        string,
+        { categorySlug?: string; name?: string }
+      >;
+      cachedTaData = {
+        categories: baseData.categories.map((cat) => ({
+          ...cat,
+          label: TA_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
+        })),
+        foods: baseData.foods.map((food) => {
+          const taFood = taMap[food.id];
+          const taCat = TA_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
+          return {
+            ...food,
+            n: taFood?.name || food.n,
+            c: taCat,
+          };
+        }),
+      };
+      return cachedTaData;
+    });
+  }
+  return loadTaPromise;
 }
 
 function foldDiacritics(raw: string): string {

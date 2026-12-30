@@ -63,6 +63,8 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
                 ? 'Desplazar categorías a la izquierda'
                 : locale === 'hi'
                 ? 'श्रेणियाँ बाईं ओर स्क्रॉल करें'
+                : locale === 'ta'
+                ? 'பிரிவுகளை இடதுபுறம் நகர்த்தவும்'
                 : 'Scroll categories left'
             }
             disabled={!canScrollLeft}
@@ -107,6 +109,8 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({
                 ? 'Desplazar categorías a la derecha'
                 : locale === 'hi'
                 ? 'श्रेणियाँ दाईं ओर स्क्रॉल करें'
+                : locale === 'ta'
+                ? 'பிரிவுகளை வலதுபுறம் நகர்த்தவும்'
                 : 'Scroll categories right'
             }
             disabled={!canScrollRight}

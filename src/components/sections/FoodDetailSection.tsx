@@ -97,7 +97,7 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
             </div>
           </div>
           <Link
-            href={`/healthy-foods/${categoryMeta.slug}`}
+            href={localizePath(`/healthy-foods/${categoryMeta.slug}`, locale)}
             className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 hover:border-emerald-500 transition-colors shadow-2xs group"
           >
             <span>
@@ -176,6 +176,8 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
                   ? 'Explora Más Alimentos Naturales'
                   : locale === 'hi'
                   ? 'अधिक प्राकृतिक आहार जानें'
+                  : locale === 'ta'
+                  ? 'மேலும் இயற்கை உணவுகளை அறியுங்கள்'
                   : 'Explore More Whole Foods'}
               </span>
               <h4 className="text-lg sm:text-xl font-extrabold tracking-tight">
@@ -183,6 +185,8 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
                   ? `¿Buscas más opciones en ${localizedCategoryName}?`
                   : locale === 'hi'
                   ? `${localizedCategoryName} में और विकल्प खोज रहे हैं?`
+                  : locale === 'ta'
+                  ? `${localizedCategoryName} பிரிவில் மேலும் பல உணவுகளைத் தேடுகிறீர்களா?`
                   : `Looking for more in ${categoryMeta.name}?`}
               </h4>
               <p className="text-xs sm:text-sm text-emerald-100 max-w-xl">
@@ -190,6 +194,8 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
                   ? `Explora nuestro directorio completo de ${categoryMeta.count} opciones de ${localizedCategoryName.toLowerCase()} con datos nutricionales, puntuaciones de salud y recomendaciones prácticas.`
                   : locale === 'hi'
                   ? `पोषण तथ्यों, स्वास्थ्य स्कोर और व्यावहारिक सुझावों के साथ ${localizedCategoryName} के ${categoryMeta.count} खाद्य पदार्थों की पूरी निर्देशिका देखें।`
+                  : locale === 'ta'
+                  ? `${localizedCategoryName} பிரிவில் உள்ள ${categoryMeta.count} உணவுகளின் ஊட்டச்சத்து தகவல்கள், ஆரோக்கிய மதிப்பெண் மற்றும் பயனுள்ள வழிகாட்டுதல்களைக் காண்க.`
                   : `Explore our complete directory of ${categoryMeta.count} verified ${categoryMeta.name.toLowerCase()} with research-backed nutrition facts, health scores, and dietary recommendations.`}
               </p>
             </div>
@@ -202,6 +208,8 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
                   ? `Ver todos en ${localizedCategoryName}`
                   : locale === 'hi'
                   ? `${localizedCategoryName} के सभी विकल्प देखें`
+                  : locale === 'ta'
+                  ? `அனைத்து ${localizedCategoryName} காண்க`
                   : `Browse all ${categoryMeta.name}`}
               </span>
               <ArrowRight className="w-4 h-4" />

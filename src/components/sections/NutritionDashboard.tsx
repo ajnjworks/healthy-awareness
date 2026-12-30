@@ -35,6 +35,7 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
   const dict = getDictionary(locale);
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const [showNutritionModal, setShowNutritionModal] = useState(false);
 
   const safeRings = Array.isArray(nutritionRings) ? nutritionRings : [];
@@ -77,11 +78,13 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
                 ? 'संपूर्ण विस्तृत पोषण तालिका देखें'
                 : isEs
                   ? 'Ver tabla nutricional detallada completa'
+                  : isTa
+                  ? 'முழு விரிவான ஊட்டச்சத்து அட்டவணையைக் காண்க'
                   : 'View Full Detailed Nutritional Table'
             }
             className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-0.5 cursor-pointer"
           >
-            {isHi ? 'पूरा पोषण देखें' : isEs ? 'Ver Nutrición Completa' : 'View Full Nutrition'} <ChevronRight className="w-3.5 h-3.5" />
+            {isHi ? 'पूरा पोषण देखें' : isEs ? 'Ver Nutrición Completa' : isTa ? 'முழு ஊட்டச்சத்தையும் காண்க' : 'View Full Nutrition'} <ChevronRight className="w-3.5 h-3.5" />
           </button>
         </div>
 
@@ -111,11 +114,15 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
                       ? 'Valor Nutricional Nulo (No Nutritivo / Sintético)'
                       : isHi
                       ? 'शून्य पोषण मूल्य (गैर-पौष्टिक / सिंथेटिक)'
+                      : isTa
+                      ? 'பூஜ்ஜிய ஊட்டச்சத்து மதிப்பு (செயற்கை / ஊட்டமற்றது)'
                       : 'Zero Nutritional Value (Non-Nutritive / Synthetic)'
                     : isEs
                     ? 'Perfil Botánico Sin Calorías ni Azúcar'
                     : isHi
                     ? 'कैलोरी और चीनी रहित वनस्पति प्रोफ़ाइल'
+                    : isTa
+                    ? 'கலோரி மற்றும் சர்க்கரையற்ற தாவரவியல் விவரம்'
                     : 'Zero-Calorie & Sugar-Free Botanical Profile'}
                 </h3>
                 <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
@@ -124,11 +131,15 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
                       ? `${foodName || 'Este producto'} aporta 0 kcal, 0 g de proteína y 0 g de fibra dietética, sin vitaminas ni nutrientes esenciales.`
                       : isHi
                       ? `${foodName || 'यह उत्पाद'} 0 kcal ऊर्जा, 0 ग्राम प्रोटीन और 0 ग्राम फाइबर देता है — इसमें आवश्यक विटामिन या पोषण नहीं होता।`
+                      : isTa
+                      ? `${foodName || 'இந்த உணவு'} 0 kcal ஆற்றல், 0 கி புரதம் மற்றும் 0 கி நார்ச்சத்து மட்டுமே கொண்டுள்ளது — இதில் அத்தியாவசிய வைட்டமின்களோ சத்துகளோ இல்லை.`
                       : `${foodName || 'This item'} provides 0 kcal energy, 0 g protein, and 0 g dietary fiber—no vitamins or essential macro nourishment.`
                     : isEs
                     ? `${foodName || 'Este extracto botánico'} contiene de forma natural 0 kcal y 0 g de azúcares por porción, aportando fitonutrientes sin elevar la glucosa.`
                     : isHi
                     ? `${foodName || 'यह वनस्पति अर्क'} प्राकृतिक रूप से प्रति सर्विंग 0 kcal और 0 ग्राम चीनी रखता है तथा ब्लड शुगर बढ़ाए बिना फाइटोन्यूट्रिएंट्स देता है।`
+                    : isTa
+                    ? `${foodName || 'இந்தத் தாவரப் பொருள்'} இயற்கையாகவே 0 kcal ஆற்றலும் 0 கி சர்க்கரையும் கொண்டுள்ளதால் இரத்த சர்க்கரையை உயர்த்தாமல் தாவரச் சத்துகளைத் தருகிறது.`
                     : `${foodName || 'This botanical extract'} naturally contains 0 kcal and 0 g sugars per serving while supplying plant phytonutrients without spiking blood glucose.`}
                 </p>
               </div>
@@ -193,6 +204,7 @@ export const NutritionDashboard: React.FC<NutritionDashboardProps> = ({
         calories={calories}
         nutritionRings={nutritionRings}
         quickNutrients={quickNutrients}
+        locale={locale}
       />
     </>
   );

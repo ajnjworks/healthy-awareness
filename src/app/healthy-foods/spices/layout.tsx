@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/spices/`,
     es: `${SITE_URL}/es/healthy-foods/spices/`,
     hi: `${SITE_URL}/hi/healthy-foods/spices/`,
+    ta: `${SITE_URL}/ta/healthy-foods/spices/`,
     'x-default': `${SITE_URL}/healthy-foods/spices/`,
   },
 });

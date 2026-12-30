@@ -11,6 +11,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/healthy-foods/grains-cereals/`,
     es: `${SITE_URL}/es/healthy-foods/grains-cereals/`,
     hi: `${SITE_URL}/hi/healthy-foods/grains-cereals/`,
+    ta: `${SITE_URL}/ta/healthy-foods/grains-cereals/`,
     'x-default': `${SITE_URL}/healthy-foods/grains-cereals/`,
   },
 });

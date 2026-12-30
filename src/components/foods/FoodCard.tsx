@@ -35,11 +35,12 @@ export const FoodCard: React.FC<FoodCardProps> = ({
   const activeLocale = propLocale ?? getLocaleFromPathname(pathname || '/');
   const isEs = activeLocale === 'es';
   const isHi = activeLocale === 'hi';
+  const isTa = activeLocale === 'ta';
 
   // If user is on a category page e.g. /healthy-foods/groceries or /es/healthy-foods/groceries,
   // preserve that category in the detail page URL!
   const rawParts = pathname ? pathname.split('/').filter(Boolean) : [];
-  const pathParts = rawParts[0] === 'es' || rawParts[0] === 'hi' ? rawParts.slice(1) : rawParts;
+  const pathParts = rawParts[0] === 'es' || rawParts[0] === 'hi' || rawParts[0] === 'ta' ? rawParts.slice(1) : rawParts;
   const detectedCategory =
     pathParts[0] === 'healthy-foods' && pathParts[1] && pathParts[1] !== item.id
       ? pathParts[1]
@@ -92,7 +93,9 @@ export const FoodCard: React.FC<FoodCardProps> = ({
         role="button"
         tabIndex={0}
         aria-label={
-          isHi
+          isTa
+            ? `${item.name} ஊட்டச்சத்து விவரங்களைக் காண்க`
+            : isHi
             ? `${item.name} के पोषण विवरण देखें`
             : isEs
               ? `Ver detalles nutricionales de ${item.name}`
@@ -133,6 +136,7 @@ export const FoodCard: React.FC<FoodCardProps> = ({
               <HealthRatingBadge
                 score={numericScore}
                 tooltipAlign="left"
+                locale={activeLocale}
                 wrapperClassName="shrink-0"
                 pillClassName={`px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-extrabold ${isDangerScore
                     ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300'
@@ -143,8 +147,8 @@ export const FoodCard: React.FC<FoodCardProps> = ({
               >
                 {numericScore.toFixed(1)}{' '}
                 {isDangerScore
-                  ? isHi ? 'सीमित / बचें' : isEs ? 'Moderar / Evitar' : 'Limit / Avoid'
-                  : isHi ? 'रेटिंग' : isEs ? 'Puntuación' : 'Rating'}
+                  ? isTa ? 'குறைக்க / தவிர்க்க' : isHi ? 'सीमित / बचें' : isEs ? 'Moderar / Evitar' : 'Limit / Avoid'
+                  : isTa ? 'மதிப்பீடு' : isHi ? 'रेटिंग' : isEs ? 'Puntuación' : 'Rating'}
               </HealthRatingBadge>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed line-clamp-1 sm:line-clamp-2">
@@ -177,7 +181,9 @@ export const FoodCard: React.FC<FoodCardProps> = ({
       role="button"
       tabIndex={0}
       aria-label={
-        isHi
+        isTa
+          ? `${item.name} ஊட்டச்சத்து விவரங்களைக் காண்க`
+          : isHi
           ? `${item.name} के पोषण विवरण देखें`
           : isEs
             ? `Ver detalles nutricionales de ${item.name}`
@@ -214,6 +220,7 @@ export const FoodCard: React.FC<FoodCardProps> = ({
         <HealthRatingBadge
           score={numericScore}
           tooltipAlign="right"
+          locale={activeLocale}
           wrapperClassName="absolute top-2.5 right-2.5 z-30"
           pillClassName={`px-2.5 py-1 rounded-xl text-white font-extrabold text-xs ${isDangerScore
               ? 'bg-rose-600'

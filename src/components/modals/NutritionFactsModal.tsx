@@ -44,6 +44,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
   const activeLocale = propLocale ?? getLocaleFromPathname(pathname);
   const isEs = activeLocale === 'es';
   const isHi = activeLocale === 'hi';
+  const isTa = activeLocale === 'ta';
   const [activeTab, setActiveTab] = useState<'label' | 'macros' | 'micros' | 'health'>('label');
   const [portionMode, setPortionMode] = useState<'100g' | 'serving'>('100g');
   const closeBtnRef = useRef<HTMLButtonElement>(null);
@@ -153,8 +154,8 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
   const isNutOrSeed = isNutCategory || catLower.includes('seed') || catLower.includes('semilla');
   const standardServingWeight = isNutOrSeed ? 28 : 100;
   const servingLabel = isNutOrSeed
-    ? isHi ? '28 ग्राम (लगभग 1 औंस / मुट्ठी भर)' : isEs ? '28g (aprox. 1 oz / puñado)' : '28g (approx. 1 oz / 19 halves)'
-    : isHi ? '100 ग्राम (मानक संदर्भ)' : isEs ? '100g (Referencia estándar)' : '100g (Standard Reference)';
+    ? isTa ? '28 கி (சுமார் 1 அவுன்ஸ் / ஒரு கைப்பிடி)' : isHi ? '28 ग्राम (लगभग 1 औंस / मुट्ठी भर)' : isEs ? '28g (aprox. 1 oz / puñado)' : '28g (approx. 1 oz / 19 halves)'
+    : isTa ? '100 கி (தரநிலை அளவு)' : isHi ? '100 ग्राम (मानक संदर्भ)' : isEs ? '100g (Referencia estándar)' : '100g (Standard Reference)';
   const multiplier = portionMode === 'serving' ? standardServingWeight / 100 : 1;
 
   // Active values based on selected portion
@@ -226,7 +227,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
-                  {isHi ? 'विस्तृत पोषण विवरण' : isEs ? 'Información Nutricional Detallada' : 'Detailed Nutrition Facts'}
+                  {isTa ? 'விரிவான ஊட்டச்சத்து விவரங்கள்' : isHi ? 'विस्तृत पोषण विवरण' : isEs ? 'Información Nutricional Detallada' : 'Detailed Nutrition Facts'}
                 </span>
                 <span className="text-[10px] px-2 py-0.5 rounded-full font-bold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300">
                   {category}
@@ -245,7 +246,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
             ref={closeBtnRef}
             type="button"
             onClick={onClose}
-            aria-label={isHi ? 'संवाद बंद करें' : isEs ? 'Cerrar diálogo' : 'Close dialog'}
+            aria-label={isTa ? 'உரையாடலை மூடு' : isHi ? 'संवाद बंद करें' : isEs ? 'Cerrar diálogo' : 'Close dialog'}
             className="p-2 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
@@ -264,7 +265,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
-              {isHi ? 'प्रति 100 ग्राम' : isEs ? 'Por cada 100g' : 'Per 100g Reference'}
+              {isTa ? '100 கி அளவிற்கு' : isHi ? 'प्रति 100 ग्राम' : isEs ? 'Por cada 100g' : 'Per 100g Reference'}
             </button>
             <button
               onClick={() => setPortionMode('serving')}
@@ -274,7 +275,9 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
               }`}
             >
-              {isHi
+              {isTa
+                ? `ஒரு பரிமாறல் (${isNutOrSeed ? '28 கி' : 'தரநிலை'})`
+                : isHi
                 ? `प्रति सर्विंग (${isNutOrSeed ? '28 ग्राम' : 'मानक'})`
                 : isEs
                 ? `Por porción (${isNutOrSeed ? '28g / 1 oz' : 'Estándar'})`
@@ -292,7 +295,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              {isHi ? 'पोषण लेबल' : isEs ? 'Etiqueta FDA' : 'FDA Label'}
+              {isTa ? 'ஊட்டச்சத்து அட்டவணை' : isHi ? 'पोषण लेबल' : isEs ? 'Etiqueta FDA' : 'FDA Label'}
             </button>
             <button
               onClick={() => setActiveTab('macros')}
@@ -302,7 +305,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              {isHi ? 'मैक्रोज़' : 'Macros'}
+              {isTa ? 'பேரூட்டச்சத்துக்கள்' : isHi ? 'मैक्रोज़' : 'Macros'}
             </button>
             <button
               onClick={() => setActiveTab('micros')}
@@ -312,7 +315,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              {isHi ? 'विटामिन व खनिज' : isEs ? 'Vitaminas y Minerales' : 'Vitamins & Minerals'}
+              {isTa ? 'வைட்டமின் & தாதுக்கள்' : isHi ? 'विटामिन व खनिज' : isEs ? 'Vitaminas y Minerales' : 'Vitamins & Minerals'}
             </button>
             <button
               onClick={() => setActiveTab('health')}
@@ -322,7 +325,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
-              {isHi ? 'स्वास्थ्य प्रोफ़ाइल' : isEs ? 'Perfil de Salud' : 'Health Profile'}
+              {isTa ? 'ஆரோக்கிய விவரம்' : isHi ? 'स्वास्थ्य प्रोफ़ाइल' : isEs ? 'Perfil de Salud' : 'Health Profile'}
             </button>
           </div>
         </div>
@@ -336,93 +339,93 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
               <div className="md:col-span-7 bg-white dark:bg-slate-900 border-4 border-slate-900 dark:border-slate-100 p-4 rounded-xl font-sans text-slate-900 dark:text-slate-100 shadow-sm">
                 <div className="border-b-8 border-slate-900 dark:border-slate-100 pb-1 mb-1">
                   <h3 className="text-3xl font-black tracking-tight leading-none">
-                    {isHi ? 'पोषण तथ्य' : isEs ? 'Datos Nutricionales' : 'Nutrition Facts'}
+                    {isTa ? 'ஊட்டச்சத்து விவரங்கள்' : isHi ? 'पोषण तथ्य' : isEs ? 'Datos Nutricionales' : 'Nutrition Facts'}
                   </h3>
                   <div className="text-xs font-semibold text-slate-700 dark:text-slate-300 pt-1">
-                    {isHi ? 'सर्विंग का आकार:' : isEs ? 'Tamaño de la porción:' : 'Serving size:'}{' '}
-                    <span className="font-bold">{portionMode === 'serving' ? servingLabel : isHi ? '100 ग्राम' : '100g'}</span>
+                    {isTa ? 'பரிமாறல் அளவு:' : isHi ? 'सर्विंग का आकार:' : isEs ? 'Tamaño de la porción:' : 'Serving size:'}{' '}
+                    <span className="font-bold">{portionMode === 'serving' ? servingLabel : isTa ? '100 கி' : isHi ? '100 ग्राम' : '100g'}</span>
                   </div>
                 </div>
 
                 <div className="border-b-4 border-slate-900 dark:border-slate-100 py-1.5 flex items-baseline justify-between">
                   <div>
                     <div className="text-xs font-bold uppercase tracking-wider">
-                      {isHi ? 'प्रति सर्विंग मात्रा' : isEs ? 'Cantidad por porción' : 'Amount per serving'}
+                      {isTa ? 'ஒரு பரிமாறலில் உள்ள அளவு' : isHi ? 'प्रति सर्विंग मात्रा' : isEs ? 'Cantidad por porción' : 'Amount per serving'}
                     </div>
-                    <div className="text-3xl font-black">{isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories'}</div>
+                    <div className="text-3xl font-black">{isTa ? 'கலோரி' : isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories'}</div>
                   </div>
                   <div className="text-4xl font-black tracking-tight">{cal}</div>
                 </div>
 
                 <div className="text-right text-[11px] font-bold py-1 border-b border-slate-900 dark:border-slate-100">
-                  {isHi ? '% दैनिक मान *' : isEs ? '% Valor Diario *' : '% Daily Value *'}
+                  {isTa ? '% தினசரி மதிப்பு *' : isHi ? '% दैनिक मान *' : isEs ? '% Valor Diario *' : '% Daily Value *'}
                 </div>
 
                 {/* Nutrients List */}
                 <div className="text-xs divide-y divide-slate-300 dark:divide-slate-700 border-b-8 border-slate-900 dark:border-slate-100">
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      {isHi ? 'कुल वसा' : isEs ? 'Grasa Total' : 'Total Fat'} <span className="font-normal">{fat}g</span>
+                      {isTa ? 'மொத்த கொழுப்பு' : isHi ? 'कुल वसा' : isEs ? 'Grasa Total' : 'Total Fat'} <span className="font-normal">{fat}g</span>
                     </span>
                     <span>{dvFat}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      {isHi ? 'संतृप्त वसा' : isEs ? 'Grasa Saturada' : 'Saturated Fat'} <span className="font-normal">{satFat}g</span>
+                      {isTa ? 'நிறைவுற்ற கொழுப்பு' : isHi ? 'संतृप्त वसा' : isEs ? 'Grasa Saturada' : 'Saturated Fat'} <span className="font-normal">{satFat}g</span>
                     </span>
                     <span className="font-bold text-slate-900 dark:text-slate-100">{dvSatFat}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      {isHi ? 'ट्रांस वसा' : isEs ? 'Grasa Trans' : 'Trans Fat'} <span className="font-normal">0g</span>
+                      {isTa ? 'மாறுநிலை கொழுப்பு' : isHi ? 'ट्रांस वसा' : isEs ? 'Grasa Trans' : 'Trans Fat'} <span className="font-normal">0g</span>
                     </span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      {isHi ? 'पॉलीअनसैचुरेटेड वसा' : isEs ? 'Grasa Poliinsaturada' : 'Polyunsaturated Fat'} <span className="font-normal">{polyFat}g</span>
+                      {isTa ? 'பலநிறைவுறா கொழுப்பு' : isHi ? 'पॉलीअनसैचुरेटेड वसा' : isEs ? 'Grasa Poliinsaturada' : 'Polyunsaturated Fat'} <span className="font-normal">{polyFat}g</span>
                     </span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      {isHi ? 'मोनोअनसैचुरेटेड वसा' : isEs ? 'Grasa Monoinsaturada' : 'Monounsaturated Fat'} <span className="font-normal">{monoFat}g</span>
+                      {isTa ? 'ஒற்றைநிறைவுறா கொழுப்பு' : isHi ? 'मोनोअनसैचुरेटेड वसा' : isEs ? 'Grasa Monoinsaturada' : 'Monounsaturated Fat'} <span className="font-normal">{monoFat}g</span>
                     </span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      {isHi ? 'कोलेस्ट्रॉल' : isEs ? 'Colesterol' : 'Cholesterol'} <span className="font-normal">{chol}mg</span>
+                      {isTa ? 'கொலஸ்ட்ரால்' : isHi ? 'कोलेस्ट्रॉल' : isEs ? 'Colesterol' : 'Cholesterol'} <span className="font-normal">{chol}mg</span>
                     </span>
                     <span>{dvChol}%</span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      {isHi ? 'सोडियम' : isEs ? 'Sodio' : 'Sodium'} <span className="font-normal">{sod}mg</span>
+                      {isTa ? 'சோடியம்' : isHi ? 'सोडियम' : isEs ? 'Sodio' : 'Sodium'} <span className="font-normal">{sod}mg</span>
                     </span>
                     <span>{dvSod}%</span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      {isHi ? 'कुल कार्बोहाइड्रेट' : isEs ? 'Carbohidratos Totales' : 'Total Carbohydrate'} <span className="font-normal">{carbs}g</span>
+                      {isTa ? 'மொத்த மாவுச்சத்து' : isHi ? 'कुल कार्बोहाइड्रेट' : isEs ? 'Carbohidratos Totales' : 'Total Carbohydrate'} <span className="font-normal">{carbs}g</span>
                     </span>
                     <span>{dvCarb}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      {isHi ? 'आहार फाइबर' : isEs ? 'Fibra Dietética' : 'Dietary Fiber'} <span className="font-normal">{fiber}g</span>
+                      {isTa ? 'உணவு நார்ச்சத்து' : isHi ? 'आहार फाइबर' : isEs ? 'Fibra Dietética' : 'Dietary Fiber'} <span className="font-normal">{fiber}g</span>
                     </span>
                     <span className="font-bold text-slate-900 dark:text-slate-100">{dvFiber}%</span>
                   </div>
                   <div className="py-1 pl-4 flex justify-between text-slate-600 dark:text-slate-400">
                     <span>
-                      {isHi ? 'कुल शर्करा' : isEs ? 'Azúcares Totales' : 'Total Sugars'} <span className="font-normal">{sugars}g</span>
+                      {isTa ? 'மொத்த சர்க்கரை' : isHi ? 'कुल शर्करा' : isEs ? 'Azúcares Totales' : 'Total Sugars'} <span className="font-normal">{sugars}g</span>
                     </span>
                   </div>
                   <div className="py-1 pl-8 flex justify-between text-slate-500 dark:text-slate-400 text-[11px]">
-                    <span>{isHi ? 'अतिरिक्त शर्करा 0g शामिल' : isEs ? 'Incluye 0g de azúcares añadidos' : 'Includes 0g Added Sugars'}</span>
+                    <span>{isTa ? 'கூடுதல் சர்க்கரை 0g உட்பட' : isHi ? 'अतिरिक्त शर्करा 0g शामिल' : isEs ? 'Incluye 0g de azúcares añadidos' : 'Includes 0g Added Sugars'}</span>
                     <span className="font-bold text-slate-900 dark:text-slate-100">0%</span>
                   </div>
                   <div className="py-1 flex justify-between font-bold">
                     <span>
-                      {isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} <span className="font-normal">{protein}g</span>
+                      {isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} <span className="font-normal">{protein}g</span>
                     </span>
                     <span>{dvProtein}%</span>
                   </div>
@@ -431,25 +434,27 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Key Micronutrients */}
                 <div className="text-xs divide-y divide-slate-200 dark:divide-slate-800 pt-1 pb-1">
                   <div className="py-1 flex justify-between">
-                    <span>{isHi ? 'विटामिन D 0mcg' : isEs ? 'Vitamina D 0mcg' : 'Vitamin D 0mcg'}</span>
+                    <span>{isTa ? 'வைட்டமின் D 0mcg' : isHi ? 'विटामिन D 0mcg' : isEs ? 'Vitamina D 0mcg' : 'Vitamin D 0mcg'}</span>
                     <span className="font-bold">0%</span>
                   </div>
                   <div className="py-1 flex justify-between">
-                    <span>{isHi ? 'कैल्शियम' : isEs ? 'Calcio' : 'Calcium'} {calciumMg}mg</span>
+                    <span>{isTa ? 'கால்சியம்' : isHi ? 'कैल्शियम' : isEs ? 'Calcio' : 'Calcium'} {calciumMg}mg</span>
                     <span className="font-bold">{dvCalcium}%</span>
                   </div>
                   <div className="py-1 flex justify-between">
-                    <span>{isHi ? 'आयरन' : isEs ? 'Hierro' : 'Iron'} {ironMg}mg</span>
+                    <span>{isTa ? 'இரும்புச்சத்து' : isHi ? 'आयरन' : isEs ? 'Hierro' : 'Iron'} {ironMg}mg</span>
                     <span className="font-bold">{dvIron}%</span>
                   </div>
                   <div className="py-1 flex justify-between">
-                    <span>{isHi ? 'पोटैशियम' : isEs ? 'Potasio' : 'Potassium'} {pot}mg</span>
+                    <span>{isTa ? 'பொட்டாசியம்' : isHi ? 'पोटैशियम' : isEs ? 'Potasio' : 'Potassium'} {pot}mg</span>
                     <span className="font-bold">{dvPot}%</span>
                   </div>
                 </div>
 
                 <div className="text-[10px] text-slate-500 dark:text-slate-400 pt-2 border-t border-slate-900 dark:border-slate-100 leading-tight">
-                  {isHi
+                  {isTa
+                    ? '* % தினசரி மதிப்பு (DV) ஒரு பரிமாறலில் உள்ள ஊட்டச்சத்து தினசரி உணவிற்கு எவ்வளவு பங்களிக்கிறது என்பதைக் காட்டுகிறது. பொது ஊட்டச்சத்து ஆலோசனைக்கு நாளொன்றுக்கு 2,000 கலோரி அளவுகோலாகப் பயன்படுகிறது.'
+                    : isHi
                     ? '* % दैनिक मान (DV) बताता है कि एक सर्विंग में पोषक तत्व दैनिक आहार में कितना योगदान करते हैं। सामान्य पोषण सलाह के लिए 2,000 कैलोरी प्रति दिन का मानक उपयोग होता है।'
                     : isEs
                     ? '* El % de Valor Diario (VD) indica cuánto aporta un nutriente en una porción a la dieta diaria. Se utiliza una dieta general de 2,000 calorías al día como referencia.'
@@ -462,24 +467,24 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-4 border border-slate-200 dark:border-slate-700/80 space-y-3">
                   <h4 className="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
                     <Activity className="w-4 h-4 text-emerald-600" />
-                    {isHi ? 'मैक्रो विभाजन' : isEs ? 'Distribución de Macros' : 'Macro Breakdown'}
+                    {isTa ? 'பேரூட்டச்சத்து பிரிவு' : isHi ? 'मैक्रो विभाजन' : isEs ? 'Distribución de Macros' : 'Macro Breakdown'}
                   </h4>
                   {/* Calorie Proportion Bar */}
                   <div className="space-y-1.5">
                     <div className="h-3 w-full rounded-full overflow-hidden flex bg-slate-200 dark:bg-slate-700">
-                      <div style={{ width: `${fatPercent}%` }} className="bg-amber-500 transition-all" title={`${isHi ? 'वसा' : isEs ? 'Grasas' : 'Fat'}: ${fatPercent}%`} />
-                      <div style={{ width: `${carbPercent}%` }} className="bg-sky-500 transition-all" title={`${isHi ? 'कार्ब्स' : isEs ? 'Carbos' : 'Carbs'}: ${carbPercent}%`} />
-                      <div style={{ width: `${proteinPercent}%` }} className="bg-emerald-500 transition-all" title={`${isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'}: ${proteinPercent}%`} />
+                      <div style={{ width: `${fatPercent}%` }} className="bg-amber-500 transition-all" title={`${isTa ? 'கொழுப்பு' : isHi ? 'वसा' : isEs ? 'Grasas' : 'Fat'}: ${fatPercent}%`} />
+                      <div style={{ width: `${carbPercent}%` }} className="bg-sky-500 transition-all" title={`${isTa ? 'மாவுச்சத்து' : isHi ? 'कार्ब्स' : isEs ? 'Carbos' : 'Carbs'}: ${carbPercent}%`} />
+                      <div style={{ width: `${proteinPercent}%` }} className="bg-emerald-500 transition-all" title={`${isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'}: ${proteinPercent}%`} />
                     </div>
                     <div className="flex justify-between text-[11px] font-semibold text-slate-600 dark:text-slate-400 pt-1">
                       <span className="flex items-center gap-1">
-                        <span className="w-2 h-2 rounded-full bg-amber-500" /> {isHi ? 'वसा' : isEs ? 'Grasa' : 'Fat'} {fatPercent}%
+                        <span className="w-2 h-2 rounded-full bg-amber-500" /> {isTa ? 'கொழுப்பு' : isHi ? 'वसा' : isEs ? 'Grasa' : 'Fat'} {fatPercent}%
                       </span>
                       <span className="flex items-center gap-1">
-                        <span className="w-2 h-2 rounded-full bg-sky-500" /> {isHi ? 'कार्ब्स' : isEs ? 'Carbos' : 'Carbs'} {carbPercent}%
+                        <span className="w-2 h-2 rounded-full bg-sky-500" /> {isTa ? 'மாவுச்சத்து' : isHi ? 'कार्ब्स' : isEs ? 'Carbos' : 'Carbs'} {carbPercent}%
                       </span>
                       <span className="flex items-center gap-1">
-                        <span className="w-2 h-2 rounded-full bg-emerald-500" /> {isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} {proteinPercent}%
+                        <span className="w-2 h-2 rounded-full bg-emerald-500" /> {isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} {proteinPercent}%
                       </span>
                     </div>
                   </div>
@@ -489,12 +494,14 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="bg-emerald-50 dark:bg-emerald-950/40 rounded-2xl p-4 border border-emerald-200 dark:border-emerald-800/80 space-y-2">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-emerald-900 dark:text-emerald-300">
-                      {isHi ? 'शुद्ध कार्ब्स (Net Carbs)' : isEs ? 'Carbohidratos Netos' : 'Net Carbs'}
+                      {isTa ? 'நிகர மாவுச்சத்து (Net Carbs)' : isHi ? 'शुद्ध कार्ब्स (Net Carbs)' : isEs ? 'Carbohidratos Netos' : 'Net Carbs'}
                     </span>
                     <span className="text-lg font-black text-emerald-700 dark:text-emerald-400">{netCarbs}g</span>
                   </div>
                   <p className="text-[11px] text-emerald-800 dark:text-emerald-300 leading-snug">
-                    {isHi
+                    {isTa
+                      ? `மொத்த மாவுச்சத்து (${carbs}g) கழித்தல் உணவு நார்ச்சத்து (${fiber}g). அதிக நார்ச்சத்து குளுக்கோஸ் உறிஞ்சுதலைச் சீராக்கி நீண்ட நேரப் பசியின்மையைத் தருகிறது.`
+                      : isHi
                       ? `कुल कार्बोहाइड्रेट (${carbs}g) घटा आहार फाइबर (${fiber}g)। उच्च फाइबर ग्लूकोज़ अवशोषण को नियंत्रित रखता है और तृप्ति देता है।`
                       : isEs
                       ? `Carbohidratos totales (${carbs}g) menos Fibra dietética (${fiber}g). La fibra ayuda a regular la absorción de glucosa y favorece la saciedad.`
@@ -507,10 +514,14 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   <div className="bg-sky-50 dark:bg-sky-950/40 rounded-2xl p-4 border border-sky-200 dark:border-sky-800/80 space-y-1.5">
                     <div className="flex items-center gap-1.5 text-xs font-bold text-sky-900 dark:text-sky-300">
                       <Heart className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-                      {isHi ? 'हृदय-रक्षक लिपिड्स' : isEs ? 'Lípidos Cardioprotectores' : 'Cardioprotective Lipids'}
+                      {isTa ? 'இதயப் பாதுகாப்பு கொழுப்புகள்' : isHi ? 'हृदय-रक्षक लिपिड्स' : isEs ? 'Lípidos Cardioprotectores' : 'Cardioprotective Lipids'}
                     </div>
                     <p className="text-[11px] text-sky-800 dark:text-sky-300 leading-relaxed">
-                      {isHi ? (
+                      {isTa ? (
+                        <>
+                          ஆரோக்கியமான LDL/HDL சமநிலையை ஆதரிக்கும் <span className="font-bold">{monoFat}g</span> ஒற்றைநிறைவுறா கொழுப்பு அமிலங்கள் (ஒலிக் அமிலம்) நிறைந்தது.
+                        </>
+                      ) : isHi ? (
                         <>
                           <span className="font-bold">{monoFat}g</span> मोनोअनसैचुरेटेड फैटी एसिड (ओलेइक एसिड) से भरपूर, जो स्वस्थ LDL/HDL संतुलन में सहायक हैं।
                         </>
@@ -538,21 +549,21 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="bg-amber-50 dark:bg-amber-950/30 p-4 rounded-2xl border border-amber-200 dark:border-amber-800/60 space-y-2">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-amber-900 dark:text-amber-300 uppercase">
-                      {isHi ? 'कुल वसा' : isEs ? 'Grasa Total' : 'Total Fat'}
+                      {isTa ? 'மொத்த கொழுப்பு' : isHi ? 'कुल वसा' : isEs ? 'Grasa Total' : 'Total Fat'}
                     </span>
                     <span className="text-xl font-black text-amber-700 dark:text-amber-400">{fat}g</span>
                   </div>
                   <div className="text-[11px] text-amber-800 dark:text-amber-300/90 space-y-1 pt-1 border-t border-amber-200/80 dark:border-amber-800/60">
                     <div className="flex justify-between">
-                      <span>{isHi ? 'मोनोअनसैचुरेटेड:' : isEs ? 'Monoinsaturadas:' : 'Monounsaturated:'}</span>
+                      <span>{isTa ? 'ஒற்றைநிறைவுறா:' : isHi ? 'मोनोअनसैचुरेटेड:' : isEs ? 'Monoinsaturadas:' : 'Monounsaturated:'}</span>
                       <span className="font-bold">{monoFat}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>{isHi ? 'पॉलीअनसैचुरेटेड:' : isEs ? 'Poliinsaturadas:' : 'Polyunsaturated:'}</span>
+                      <span>{isTa ? 'பலநிறைவுறா:' : isHi ? 'पॉलीअनसैचुरेटेड:' : isEs ? 'Poliinsaturadas:' : 'Polyunsaturated:'}</span>
                       <span className="font-bold">{polyFat}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>{isHi ? 'संतृप्त:' : isEs ? 'Saturadas:' : 'Saturated:'}</span>
+                      <span>{isTa ? 'நிறைவுற்றது:' : isHi ? 'संतृप्त:' : isEs ? 'Saturadas:' : 'Saturated:'}</span>
                       <span className="font-bold">{satFat}g</span>
                     </div>
                   </div>
@@ -562,21 +573,21 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="bg-sky-50 dark:bg-sky-950/30 p-4 rounded-2xl border border-sky-200 dark:border-sky-800/60 space-y-2">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-sky-900 dark:text-sky-300 uppercase">
-                      {isHi ? 'कार्बोहाइड्रेट' : isEs ? 'Carbohidratos' : 'Carbohydrates'}
+                      {isTa ? 'மாவுச்சத்து' : isHi ? 'कार्बोहाइड्रेट' : isEs ? 'Carbohidratos' : 'Carbohydrates'}
                     </span>
                     <span className="text-xl font-black text-sky-700 dark:text-sky-400">{carbs}g</span>
                   </div>
                   <div className="text-[11px] text-sky-800 dark:text-sky-300/90 space-y-1 pt-1 border-t border-sky-200/80 dark:border-sky-800/60">
                     <div className="flex justify-between">
-                      <span>{isHi ? 'आहार फाइबर:' : isEs ? 'Fibra Dietética:' : 'Dietary Fiber:'}</span>
+                      <span>{isTa ? 'உணவு நார்ச்சத்து:' : isHi ? 'आहार फाइबर:' : isEs ? 'Fibra Dietética:' : 'Dietary Fiber:'}</span>
                       <span className="font-bold">{fiber}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>{isHi ? 'शुद्ध पचने योग्य:' : isEs ? 'Netos Digeribles:' : 'Net Digestible:'}</span>
+                      <span>{isTa ? 'நிகர மாவுச்சத்து:' : isHi ? 'शुद्ध पचने योग्य:' : isEs ? 'Netos Digeribles:' : 'Net Digestible:'}</span>
                       <span className="font-bold">{netCarbs}g</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>{isHi ? 'प्राकृतिक शर्करा:' : isEs ? 'Azúcares Naturales:' : 'Natural Sugars:'}</span>
+                      <span>{isTa ? 'இயற்கை சர்க்கரை:' : isHi ? 'प्राकृतिक शर्करा:' : isEs ? 'Azúcares Naturales:' : 'Natural Sugars:'}</span>
                       <span className="font-bold">{sugars}g</span>
                     </div>
                   </div>
@@ -586,22 +597,22 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="bg-emerald-50 dark:bg-emerald-950/30 p-4 rounded-2xl border border-emerald-200 dark:border-emerald-800/60 space-y-2">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-emerald-900 dark:text-emerald-300 uppercase">
-                      {isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'}
+                      {isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'}
                     </span>
                     <span className="text-xl font-black text-emerald-700 dark:text-emerald-400">{protein}g</span>
                   </div>
                   <div className="text-[11px] text-emerald-800 dark:text-emerald-300/90 space-y-1 pt-1 border-t border-emerald-200/80 dark:border-emerald-800/60">
                     <div className="flex justify-between">
-                      <span>{isHi ? 'दैनिक मान:' : isEs ? 'Valor Diario:' : 'Daily Value:'}</span>
+                      <span>{isTa ? 'தினசரி மதிப்பு:' : isHi ? 'दैनिक मान:' : isEs ? 'Valor Diario:' : 'Daily Value:'}</span>
                       <span className="font-bold">{dvProtein}%</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>{isHi ? 'कैलोरी हिस्सा:' : isEs ? 'Aporte Calórico:' : 'Calorie Share:'}</span>
+                      <span>{isTa ? 'கலோரி பங்கு:' : isHi ? 'कैलोरी हिस्सा:' : isEs ? 'Aporte Calórico:' : 'Calorie Share:'}</span>
                       <span className="font-bold">{proteinPercent}%</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>{isHi ? 'जैव-उपलब्धता:' : isEs ? 'Biodisponibilidad:' : 'Bioavailability:'}</span>
-                      <span className="font-bold">{isHi ? 'उच्च' : isEs ? 'Alta' : 'High'}</span>
+                      <span>{isTa ? 'உயிர் கிடைப்புத்தன்மை:' : isHi ? 'जैव-उपलब्धता:' : isEs ? 'Biodisponibilidad:' : 'Bioavailability:'}</span>
+                      <span className="font-bold">{isTa ? 'உயர்' : isHi ? 'उच्च' : isEs ? 'Alta' : 'High'}</span>
                     </div>
                   </div>
                 </div>
@@ -612,7 +623,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="flex items-center gap-2">
                   <Flame className="w-4 h-4 text-orange-500" />
                   <h4 className="text-xs font-bold text-slate-800 dark:text-white uppercase tracking-wider">
-                    {isHi ? `कुल ऊर्जा: ${cal} kcal` : isEs ? `Energía Total: ${cal} kcal` : `Total Energy: ${cal} kcal`}
+                    {isTa ? `மொத்த ஆற்றல்: ${cal} kcal` : isHi ? `कुल ऊर्जा: ${cal} kcal` : isEs ? `Energía Total: ${cal} kcal` : `Total Energy: ${cal} kcal`}
                   </h4>
                 </div>
                 <div className="space-y-2">
@@ -630,15 +641,15 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   <div className="grid grid-cols-3 gap-2 text-center text-xs font-semibold text-slate-600 dark:text-slate-400">
                     <div>
                       <span className="text-amber-600 dark:text-amber-400 font-bold">{fatCalories} kcal</span>{' '}
-                      {isHi ? 'वसा से' : isEs ? 'de Grasas' : 'from Fat'}
+                      {isTa ? 'கொழுப்பிலிருந்து' : isHi ? 'वसा से' : isEs ? 'de Grasas' : 'from Fat'}
                     </div>
                     <div>
                       <span className="text-sky-600 dark:text-sky-400 font-bold">{carbCalories} kcal</span>{' '}
-                      {isHi ? 'कार्ब्स से' : isEs ? 'de Carbohidratos' : 'from Carbs'}
+                      {isTa ? 'மாவுச்சத்திலிருந்து' : isHi ? 'कार्ब्स से' : isEs ? 'de Carbohidratos' : 'from Carbs'}
                     </div>
                     <div>
                       <span className="text-emerald-600 dark:text-emerald-400 font-bold">{proteinCalories} kcal</span>{' '}
-                      {isHi ? 'प्रोटीन से' : isEs ? 'de Proteína' : 'from Protein'}
+                      {isTa ? 'புரதத்திலிருந்து' : isHi ? 'प्रोटीन से' : isEs ? 'de Proteína' : 'from Protein'}
                     </div>
                   </div>
                 </div>
@@ -650,7 +661,9 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
           {activeTab === 'micros' && (
             <div className="space-y-4">
               <div className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-                {isHi
+                {isTa
+                  ? `பெரியவர்களுக்கான பரிந்துரைக்கப்பட்ட தினசரி அளவு (RDA) அடிப்படையில் ${portionMode === 'serving' ? servingLabel : '100 கி'} அளவிலான வைட்டமின்கள் மற்றும் அத்தியாவசியத் தாதுக்கள்.`
+                  : isHi
                   ? `वयस्कों की अनुशंसित दैनिक मात्रा (RDA) के अनुसार प्रति ${portionMode === 'serving' ? servingLabel : '100 ग्राम'} विटामिन और आवश्यक खनिज।`
                   : isEs
                   ? `Vitaminas y minerales esenciales evaluados por ${portionMode === 'serving' ? servingLabel : 'porción de 100g'} según las ingestas diarias recomendadas para adultos.`
@@ -661,16 +674,18 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Potassium */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">{isHi ? 'पोटैशियम' : isEs ? 'Potasio' : 'Potassium'}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'பொட்டாசியம்' : isHi ? 'पोटैशियम' : isEs ? 'Potasio' : 'Potassium'}</span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
-                      {pot} mg ({dvPot}% {isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
+                      {pot} mg ({dvPot}% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvPot)}%` }} className="h-full bg-emerald-500" />
                   </div>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi
+                    {isTa
+                      ? 'இரத்த அழுத்த சமநிலை மற்றும் செல்களின் நீர்ச்சத்திற்கு அவசியமான எலக்ட்ரோலைட்.'
+                      : isHi
                       ? 'रक्तचाप संतुलन और कोशिकीय जलयोजन के लिए आवश्यक इलेक्ट्रोलाइट।'
                       : isEs
                       ? 'Electrolito esencial para el equilibrio de la presión arterial e hidratación celular.'
@@ -681,16 +696,18 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Magnesium */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">{isHi ? 'मैग्नीशियम' : isEs ? 'Magnesio' : 'Magnesium'}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'மெக்னீசியம்' : isHi ? 'मैग्नीशियम' : isEs ? 'Magnesio' : 'Magnesium'}</span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
-                      {magnesiumMg} mg ({dvMagnesium}% {isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
+                      {magnesiumMg} mg ({dvMagnesium}% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvMagnesium)}%` }} className="h-full bg-emerald-500" />
                   </div>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi
+                    {isTa
+                      ? '300+ நொதி வினைகள், நரம்பு இயக்கம் மற்றும் தசை மீட்புக்கு உதவுகிறது.'
+                      : isHi
                       ? '300+ एंजाइम क्रियाओं, तंत्रिका संचार और मांसपेशी रिकवरी में सहायक।'
                       : isEs
                       ? 'Impulsa más de 300 reacciones enzimáticas, conducción nerviosa y recuperación muscular.'
@@ -701,16 +718,18 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Zinc */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">{isHi ? 'ज़िंक (जस्ता)' : 'Zinc'}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'துத்தநாகம் (Zinc)' : isHi ? 'ज़िंक (जस्ता)' : 'Zinc'}</span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
-                      {zincMg} mg ({dvZinc}% {isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
+                      {zincMg} mg ({dvZinc}% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvZinc)}%` }} className="h-full bg-emerald-500" />
                   </div>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi
+                    {isTa
+                      ? 'டி.என்.ஏ உருவாக்கம், நோய் எதிர்ப்பு சக்தி மற்றும் திசு மீட்புக்குத் தேவையான நுண் தாது.'
+                      : isHi
                       ? 'डीएनए संश्लेषण, रोग प्रतिरोधक क्षमता और ऊतक मरम्मत के लिए आवश्यक।'
                       : isEs
                       ? 'Oligoelemento clave para la síntesis de ADN, función inmune y regeneración.'
@@ -721,16 +740,18 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Iron */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">{isHi ? 'आयरन (लौह)' : isEs ? 'Hierro' : 'Iron'}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'இரும்புச்சத்து' : isHi ? 'आयरन (लौह)' : isEs ? 'Hierro' : 'Iron'}</span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
-                      {ironMg} mg ({dvIron}% {isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
+                      {ironMg} mg ({dvIron}% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvIron)}%` }} className="h-full bg-emerald-500" />
                   </div>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi
+                    {isTa
+                      ? 'இரத்த ஹீமோகுளோபினில் ஆக்சிஜன் கடத்தல் மற்றும் ஆற்றல் உற்பத்திக்கு உதவுகிறது.'
+                      : isHi
                       ? 'रक्त हीमोग्लोबिन में ऑक्सीजन परिवहन और ऊर्जा उत्पादन में सहायक।'
                       : isEs
                       ? 'Facilita el transporte de oxígeno en la hemoglobina y la producción energética.'
@@ -741,16 +762,18 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Calcium */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">{isHi ? 'कैल्शियम' : isEs ? 'Calcio' : 'Calcium'}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'கால்சியம்' : isHi ? 'कैल्शियम' : isEs ? 'Calcio' : 'Calcium'}</span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
-                      {calciumMg} mg ({dvCalcium}% {isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
+                      {calciumMg} mg ({dvCalcium}% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: `${Math.min(100, dvCalcium)}%` }} className="h-full bg-emerald-500" />
                   </div>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi
+                    {isTa
+                      ? 'எலும்பு உறுதி, இரத்த நாளச் சுருக்கம் மற்றும் நரம்பு சமிக்ஞைகளை ஆதரிக்கிறது.'
+                      : isHi
                       ? 'हड्डियों के घनत्व, रक्त वाहिका संकुचन और तंत्रिका संकेतों में मददगार।'
                       : isEs
                       ? 'Favorece la densidad ósea, la contracción vascular y la señalización nerviosa.'
@@ -762,17 +785,19 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
                     <span className="font-bold text-slate-800 dark:text-white">
-                      {isHi ? 'विटामिन E (टोकोफ़ेरॉल)' : isEs ? 'Vitamina E (Tocoferoles)' : 'Vitamin E (Tocopherols)'}
+                      {isTa ? 'வைட்டமின் E (டோக்கோஃபெரால்)' : isHi ? 'विटामिन E (टोकोफ़ेरॉल)' : isEs ? 'Vitamina E (Tocoferoles)' : 'Vitamin E (Tocopherols)'}
                     </span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
-                      1.4 mg (9% {isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
+                      1.4 mg (9% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>
                   </div>
                   <div className="h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                     <div style={{ width: '9%' }} className="h-full bg-emerald-500" />
                   </div>
                   <span className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi
+                    {isTa
+                      ? 'செல் சவ்வுகளை ஆக்சிஜனேற்ற சேதத்திலிருந்து காக்கும் கொழுப்பில் கரையும் ஆன்டிஆக்ஸிடன்ட்.'
+                      : isHi
                       ? 'वसा-घुलनशील एंटीऑक्सीडेंट जो कोशिका झिल्लियों को ऑक्सीडेटिव क्षति से बचाता है।'
                       : isEs
                       ? 'Antioxidante liposoluble que protege las membranas celulares del estrés oxidativo.'
@@ -790,40 +815,40 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-center space-y-1">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mx-auto" />
                   <div className="text-xs font-bold text-slate-800 dark:text-white">
-                    {isHi ? 'प्राकृतिक पूर्ण आहार' : isEs ? '100% Origen Vegetal' : '100% Plant-Based'}
+                    {isTa ? 'இயற்கை முழு உணவு' : isHi ? 'प्राकृतिक पूर्ण आहार' : isEs ? '100% Origen Vegetal' : '100% Plant-Based'}
                   </div>
                   <div className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi ? 'संतुलित दैनिक पोषण' : isEs ? 'Apto vegano y vegetariano' : 'Vegan & Vegetarian'}
+                    {isTa ? 'சமச்சீர் தினசரி ஊட்டச்சத்து' : isHi ? 'संतुलित दैनिक पोषण' : isEs ? 'Apto vegano y vegetariano' : 'Vegan & Vegetarian'}
                   </div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800/60 text-center space-y-1">
                   <Heart className="w-5 h-5 text-sky-600 dark:text-sky-400 mx-auto" />
                   <div className="text-xs font-bold text-slate-800 dark:text-white">
-                    {isHi ? 'हृदय स्वास्थ्य' : isEs ? 'Salud Cardiovascular' : 'Heart Healthy'}
+                    {isTa ? 'இதய நலம்' : isHi ? 'हृदय स्वास्थ्य' : isEs ? 'Salud Cardiovascular' : 'Heart Healthy'}
                   </div>
                   <div className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi ? 'स्वस्थ लिपिड प्रोफ़ाइल' : isEs ? 'Cero colesterol dietético' : 'Zero Dietary Cholesterol'}
+                    {isTa ? 'ஆரோக்கிய கொழுப்பு விவரம்' : isHi ? 'स्वस्थ लिपिड प्रोफ़ाइल' : isEs ? 'Cero colesterol dietético' : 'Zero Dietary Cholesterol'}
                   </div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-200 dark:border-purple-800/60 text-center space-y-1">
                   <ShieldCheck className="w-5 h-5 text-purple-600 dark:text-purple-400 mx-auto" />
                   <div className="text-xs font-bold text-slate-800 dark:text-white">
-                    {isHi ? 'ग्लूटेन-मुक्त' : isEs ? 'Sin Gluten' : 'Gluten-Free'}
+                    {isTa ? 'குளூட்டன் இல்லாதது' : isHi ? 'ग्लूटेन-मुक्त' : isEs ? 'Sin Gluten' : 'Gluten-Free'}
                   </div>
                   <div className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi ? 'प्राकृतिक रूप से ग्लूटेन रहित' : isEs ? 'Libre de gluten de forma natural' : 'Naturally grain-free'}
+                    {isTa ? 'இயற்கையாகவே குளூட்டன் அற்றது' : isHi ? 'प्राकृतिक रूप से ग्लूटेन रहित' : isEs ? 'Libre de gluten de forma natural' : 'Naturally grain-free'}
                   </div>
                 </div>
 
                 <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 text-center space-y-1">
                   <Sparkles className="w-5 h-5 text-amber-600 dark:text-amber-400 mx-auto" />
                   <div className="text-xs font-bold text-slate-800 dark:text-white">
-                    {isHi ? 'निम्न ग्लाइसेमिक' : isEs ? 'Bajo Índice Glucémico' : 'Low Glycemic'}
+                    {isTa ? 'குறைந்த கிளைசெமிக்' : isHi ? 'निम्न ग्लाइसेमिक' : isEs ? 'Bajo Índice Glucémico' : 'Low Glycemic'}
                   </div>
                   <div className="text-[10px] text-slate-500 dark:text-slate-400">
-                    {isHi ? 'स्थिर रक्त शर्करा' : isEs ? 'Mínimo pico de insulina' : 'Minimal insulin spike'}
+                    {isTa ? 'சீரான இரத்த சர்க்கரை' : isHi ? 'स्थिर रक्त शर्करा' : isEs ? 'Mínimo pico de insulina' : 'Minimal insulin spike'}
                   </div>
                 </div>
               </div>
@@ -832,15 +857,17 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
               <div className="bg-slate-50 dark:bg-slate-800/50 rounded-2xl p-4 border border-slate-200 dark:border-slate-700/80 space-y-3">
                 <h4 className="text-xs font-bold text-slate-800 dark:text-white uppercase tracking-wider flex items-center gap-1.5">
                   <Zap className="w-4 h-4 text-emerald-600" />
-                  {isHi ? 'प्रमुख बायोएक्टिव यौगिक' : isEs ? 'Compuestos Bioactivos Clave' : 'Key Bioactive Compounds'}
+                  {isTa ? 'முக்கிய உயிர்செயல் சேர்மங்கள்' : isHi ? 'प्रमुख बायोएक्टिव यौगिक' : isEs ? 'Compuestos Bioactivos Clave' : 'Key Bioactive Compounds'}
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                   <div className="p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
                     <div className="font-bold text-slate-900 dark:text-white">
-                      {isHi ? 'पॉलीफेनॉल्स व फ्लेवोनॉइड्स' : isEs ? 'Polifenoles y Flavonoides Vegetales' : 'Plant Polyphenols & Flavonoids'}
+                      {isTa ? 'தாவர பாலிஃபீனால்கள் & ஃபிளாவனாய்டுகள்' : isHi ? 'पॉलीफेनॉल्स व फ्लेवोनॉइड्स' : isEs ? 'Polifenoles y Flavonoides Vegetales' : 'Plant Polyphenols & Flavonoids'}
                     </div>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400 pt-0.5">
-                      {isHi
+                      {isTa
+                        ? 'தனி உறுப்புகளைச் சமநிலைப்படுத்தி இரத்த நாள ஆரோக்கியத்தை ஆதரிக்கின்றன.'
+                        : isHi
                         ? 'मुक्त कणों को निष्क्रिय कर रक्त वाहिका स्वास्थ्य का समर्थन करते हैं।'
                         : isEs
                         ? 'Neutralizan radicales libres y respaldan la función del endotelio vascular.'
@@ -849,10 +876,12 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                   </div>
                   <div className="p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
                     <div className="font-bold text-slate-900 dark:text-white">
-                      {isHi ? 'फाइटोस्टेरॉल्स (बीटा-सिटोस्टेरॉल)' : isEs ? 'Fitoesteroles (Beta-Sitosterol)' : 'Phytosterols (Beta-Sitosterol)'}
+                      {isTa ? 'பைட்டோஸ்டெரால்கள் (பீட்டா-சிட்டோஸ்டெரால்)' : isHi ? 'फाइटोस्टेरॉल्स (बीटा-सिटोस्टेरॉल)' : isEs ? 'Fitoesteroles (Beta-Sitosterol)' : 'Phytosterols (Beta-Sitosterol)'}
                     </div>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400 pt-0.5">
-                      {isHi
+                      {isTa
+                        ? 'ஆரோக்கியமான கொழுப்பு சமநிலையை ஊக்குவிக்கக் குடலில் கூடுதல் கொலஸ்ட்ரால் உறிஞ்சுதலைத் தடுக்கிறது.'
+                        : isHi
                         ? 'स्वस्थ लिपिड संतुलन हेतु आंत में अतिरिक्त कोलेस्ट्रॉल अवशोषण को नियंत्रित करते हैं।'
                         : isEs
                         ? 'Compiten estructuralmente con el colesterol dietético en el intestino para equilibrar los lípidos.'
@@ -870,7 +899,9 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
           <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
             <Info className="w-3.5 h-3.5" />
             <span>
-              {isHi
+              {isTa
+                ? 'கல்விப் பயன்பாட்டிற்காக நம்பகமான பொது ஊட்டச்சத்து ஆதாரங்களிலிருந்து தொகுக்கப்பட்ட மதிப்புகள்.'
+                : isHi
                 ? 'शैक्षिक उपयोग के लिए विश्वसनीय सार्वजनिक पोषण संदर्भों से संकलित मान।'
                 : isEs
                 ? 'Valores nutricionales recopilados de referencias públicas confiables con fines educativos.'
@@ -881,7 +912,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
             onClick={onClose}
             className="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors cursor-pointer shadow-xs"
           >
-            {isHi ? 'पोषण विवरण बंद करें' : isEs ? 'Cerrar Información Nutricional' : 'Close Nutrition Facts'}
+            {isTa ? 'ஊட்டச்சத்து விவரங்களை மூடு' : isHi ? 'पोषण विवरण बंद करें' : isEs ? 'Cerrar Información Nutricional' : 'Close Nutrition Facts'}
           </button>
         </div>
       </div>

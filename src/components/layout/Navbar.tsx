@@ -308,6 +308,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           ? 'Frutas y verduras frescas de cada estación'
           : activeLocale === 'hi'
           ? 'हर मौसम के अनुसार ताज़े फल और सब्ज़ियाँ'
+          : activeLocale === 'ta'
+          ? 'ஒவ்வொரு பருவத்திற்கும் ஏற்ற புதிய பழங்கள் & காய்கறிகள்'
           : 'Discover fresh & in-season produce',
       icon: <Calendar className="w-4 h-4 text-emerald-500" />,
       path: localizePath('/seasonal-foods', activeLocale),
@@ -320,6 +322,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           ? 'Comparación nutricional lado a lado'
           : activeLocale === 'hi'
           ? 'दो खाद्य पदार्थों की सीधी पोषण तुलना'
+          : activeLocale === 'ta'
+          ? 'இரு உணவுகளின் நேரடி ஊட்டச்சத்து ஒப்பீடு'
           : 'Side-by-side nutritional comparison',
       icon: <ArrowLeftRight className="w-4 h-4 text-amber-500" />,
       path: localizePath('/compare-foods', activeLocale),
@@ -332,6 +336,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           ? 'Guías y consejos basados en ciencia'
           : activeLocale === 'hi'
           ? 'शोध-आधारित पोषण लेख और मार्गदर्शिका'
+          : activeLocale === 'ta'
+          ? 'ஆய்வு சார்ந்த ஊட்டச்சத்து வழிகாட்டிகளும் கட்டுரைகளும்'
           : 'Science-backed nutrition guides & tips',
       icon: <BookOpen className="w-4 h-4 text-sky-500" />,
       path: localizePath('/articles', activeLocale),
@@ -344,6 +350,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           ? 'Platos, batidos y comidas saludables'
           : activeLocale === 'hi'
           ? 'पौष्टिक कटोरे, स्मूदी और संतुलित व्यंजन'
+          : activeLocale === 'ta'
+          ? 'சத்தான கிண்ண உணவுகள், ஸ்மூத்தி & எளிய சமையல்'
           : 'Wholesome bowls, smoothies & clean meals',
       icon: <Utensils className="w-4 h-4 text-rose-500" />,
       path: localizePath('/recipes', activeLocale),

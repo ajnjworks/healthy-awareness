@@ -83,8 +83,8 @@
           "image": "/vegetables/images/mint-leaves.webp"
         },
         {
-          "id": "muskmelon",
-          "name": "Muskmelon",
+          "id": "musk-melon",
+          "name": "Cantaloupe (Muskmelon)",
           "subtitle": "Rich in water and fiber. Helps in hydration and weight management.",
           "tag": "Hydrating",
           "image": "/fruits/images/musk-melon.webp"
@@ -95,6 +95,62 @@
           "subtitle": "Rich in vitamin C, aids digestion and detoxifies the body.",
           "tag": "Detoxifying",
           "image": "/fruits/images/lemon.webp"
+        },
+        {
+          "id": "bottle-gourd",
+          "name": "Bottle Gourd",
+          "subtitle": "Over 95% water with soothing soluble fiber for gentle summer digestion.",
+          "tag": "Light & Cooling",
+          "image": "/vegetables/images/bottle-gourd.webp"
+        },
+        {
+          "id": "ice-apple",
+          "name": "Palmyra Ice Apple",
+          "subtitle": "Translucent cooling fruit jelly packed with potassium and natural electrolytes.",
+          "tag": "Heat Cooler",
+          "image": "/fruits/images/ice-apple.webp"
+        },
+        {
+          "id": "lychee",
+          "name": "Lychee",
+          "subtitle": "Juicy summer fruit rich in vitamin C and oligonol polyphenols.",
+          "tag": "Vitamin C Rich",
+          "image": "/fruits/images/lychee.webp"
+        },
+        {
+          "id": "wood-apple",
+          "name": "Wood Apple",
+          "subtitle": "Tangy fiber-dense pulp that cools digestion and replenishes energy.",
+          "tag": "Gut Soothing",
+          "image": "/fruits/images/wood-apple.webp"
+        },
+        {
+          "id": "ridge-gourd",
+          "name": "Ridge Gourd",
+          "subtitle": "Low-calorie hydrating gourd rich in prebiotic cellulose and vitamins.",
+          "tag": "Alkalizing",
+          "image": "/vegetables/images/ridge-gourd.webp"
+        },
+        {
+          "id": "ash-gourd",
+          "name": "Ash Gourd (Winter Melon)",
+          "subtitle": "Ultra-light cooling vegetable that calms acidity and restores fluid balance.",
+          "tag": "Acid Balancer",
+          "image": "/vegetables/images/ash-gourd.webp"
+        },
+        {
+          "id": "kokum",
+          "name": "Garcinia (Kokum Fruit)",
+          "subtitle": "Tart cooling superfruit rich in antioxidants that prevents heat fatigue.",
+          "tag": "Electrolyte Balance",
+          "image": "/fruits/images/kokum.webp"
+        },
+        {
+          "id": "phalsa",
+          "name": "Falsa Berry",
+          "subtitle": "Dark ruby summer berry with iron, calcium, and natural cooling minerals.",
+          "tag": "Anthocyanins",
+          "image": "/fruits/images/phalsa.webp"
         }
       ]
     },
@@ -108,7 +164,7 @@
       "tagline": "Immunity boosting foods",
       "foods": [
         {
-          "id": "sweet-corn",
+          "id": "corn-sweet",
           "name": "Sweet Corn",
           "subtitle": "High in lutein and fiber. Great for digestion and energy.",
           "tag": "Fiber Rich",
@@ -119,14 +175,14 @@
           "name": "Ginger",
           "subtitle": "Natural anti-inflammatory spice. Helps fight seasonal colds.",
           "tag": "Immunity Booster",
-          "image": "/vegetables/images/ginger.webp"
+          "image": "/spices/images/ginger.webp"
         },
         {
           "id": "garlic",
           "name": "Garlic",
           "subtitle": "Potent antimicrobial herb. Enhances gut health and infection immunity.",
           "tag": "Antimicrobial",
-          "image": "/vegetables/images/garlic.webp"
+          "image": "/spices/images/garlic.webp"
         },
         {
           "id": "turmeric",
@@ -134,6 +190,90 @@
           "subtitle": "Curcumin-rich golden spice that calms internal inflammation.",
           "tag": "Anti-Inflammatory",
           "image": "/spices/images/turmeric.webp"
+        },
+        {
+          "id": "black-pepper",
+          "name": "Black Pepper",
+          "subtitle": "Contains piperine to clear airways and boost nutrient absorption.",
+          "tag": "Respiratory Aid",
+          "image": "/spices/images/black-pepper.webp"
+        },
+        {
+          "id": "cinnamon",
+          "name": "Cinnamon",
+          "subtitle": "Warming aromatic bark supporting blood sugar stability and circulation.",
+          "tag": "Warming Spice",
+          "image": "/spices/images/cinnamon.webp"
+        },
+        {
+          "id": "tulsi",
+          "name": "Holy Basil",
+          "subtitle": "Adaptogenic aromatic leaves valued for seasonal respiratory wellness.",
+          "tag": "Adaptogen",
+          "image": "/spices/images/tulsi.webp"
+        },
+        {
+          "id": "jamun",
+          "name": "Java Plum",
+          "subtitle": "Purple monsoon berry with jamboline and deep anthocyanin antioxidants.",
+          "tag": "Glycemic Friendly",
+          "image": "/fruits/images/jamun.webp"
+        },
+        {
+          "id": "pear",
+          "name": "Pear",
+          "subtitle": "Soft soluble pectin fiber gentle on sluggish rainy-season digestion.",
+          "tag": "Gentle Fiber",
+          "image": "/fruits/images/pear.webp"
+        },
+        {
+          "id": "plum",
+          "name": "Plum",
+          "subtitle": "Tart crimson fruit supporting antioxidant defense and iron uptake.",
+          "tag": "Antioxidant Rich",
+          "image": "/fruits/images/plum.webp"
+        },
+        {
+          "id": "peach",
+          "name": "Peach",
+          "subtitle": "Light stone fruit supplying potassium, lutein, and gentle vitamins A & C.",
+          "tag": "Skin & Gut",
+          "image": "/fruits/images/peach.webp"
+        },
+        {
+          "id": "bitter-gourd",
+          "name": "Bitter Gourd",
+          "subtitle": "Bitter plant peptides supporting liver cleansing and glucose balance.",
+          "tag": "Blood Purifier",
+          "image": "/vegetables/images/bitter-gourd.webp"
+        },
+        {
+          "id": "pointed-gourd",
+          "name": "Pointed Gourd",
+          "subtitle": "Light easily digested gourd rich in minerals and vitamin A.",
+          "tag": "Gut Gentle",
+          "image": "/vegetables/images/pointed-gourd.webp"
+        },
+        {
+          "id": "pomegranate",
+          "name": "Pomegranate",
+          "subtitle": "Polyphenol-rich seeds strengthening vascular health and blood recovery.",
+          "tag": "Cardio Defense",
+          "image": "/fruits/images/pomegranate.webp"
+        },
+        {
+          "id": "papaya",
+          "name": "Papaya",
+          "subtitle": "Rich in natural papain enzymes that keep sluggish digestion smooth.",
+          "tag": "Digestive Enzyme",
+          "image": "/fruits/images/papaya.webp"
+        },
+        {
+          "id": "bael",
+          "name": "Bengal Quince (Bael)",
+          "subtitle": "Soothing marmelosin fruit prized for calming digestive upset.",
+          "tag": "Gut Shield",
+          "image": "/fruits/images/bael.webp"
         }
       ]
     },
@@ -148,8 +288,8 @@
       "foods": [
         {
           "id": "amla",
-          "name": "Amla (Indian Gooseberry)",
-          "subtitle": "Concentrated vitamin C superberry for immune warmth and skin radiant glow.",
+          "name": "Indian Gooseberry",
+          "subtitle": "Concentrated vitamin C superfruit for immune strength and radiant skin.",
           "tag": "Vitamin C Heavy",
           "image": "/fruits/images/amla.webp"
         },
@@ -173,6 +313,90 @@
           "subtitle": "Beta-carotene complex carb offering sustained thermal warmth.",
           "tag": "Energy Sustained",
           "image": "/vegetables/images/sweet-potato.webp"
+        },
+        {
+          "id": "carrot",
+          "name": "Carrot",
+          "subtitle": "Sweet winter root overflowing with provitamin A carotenoids for eye health.",
+          "tag": "Provitamin A",
+          "image": "/vegetables/images/carrot.webp"
+        },
+        {
+          "id": "beetroot",
+          "name": "Beetroot",
+          "subtitle": "Rich in dietary nitrates and betalains to boost circulation in cold weather.",
+          "tag": "Nitric Oxide",
+          "image": "/vegetables/images/beetroot.webp"
+        },
+        {
+          "id": "guava",
+          "name": "Guava",
+          "subtitle": "Winter vitamin C champion packing more antioxidants than citrus fruits.",
+          "tag": "High Fiber",
+          "image": "/fruits/images/guava.webp"
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "subtitle": "Juicy citrus bioflavonoids and hesperidin supporting winter immunity.",
+          "tag": "Immunity C",
+          "image": "/fruits/images/orange.webp"
+        },
+        {
+          "id": "fenugreek-leaves",
+          "name": "Fenugreek Leaves",
+          "subtitle": "Warming winter greens packed with iron, calcium, and soluble fiber.",
+          "tag": "Metabolic Leaf",
+          "image": "/vegetables/images/fenugreek-leaves.webp"
+        },
+        {
+          "id": "pearl-millet",
+          "name": "Pearl Millet",
+          "subtitle": "Naturally warming gluten-free grain providing slow-release winter energy.",
+          "tag": "Winter Grain",
+          "image": "/millets/images/pearl-millet.webp"
+        },
+        {
+          "id": "finger-millet",
+          "name": "Finger Millet",
+          "subtitle": "Calcium-dense whole millet supporting bone strength and steady fullness.",
+          "tag": "Plant Calcium",
+          "image": "/millets/images/finger-millet.webp"
+        },
+        {
+          "id": "date",
+          "name": "Dates",
+          "subtitle": "Mineral-rich natural energy fruit supplying potassium, iron, and fiber.",
+          "tag": "Natural Energy",
+          "image": "/fruits/images/date.webp"
+        },
+        {
+          "id": "sesame-seeds",
+          "name": "Sesame Seeds",
+          "subtitle": "Traditional warming seeds brimming with calcium, zinc, and healthy oils.",
+          "tag": "Bone & Warmth",
+          "image": "/seeds/images/sesame-seeds.webp"
+        },
+        {
+          "id": "broccoli",
+          "name": "Broccoli",
+          "subtitle": "Crisp winter crucifer rich in sulforaphane, vitamin C, and vitamin K.",
+          "tag": "Cellular Detox",
+          "image": "/vegetables/images/broccoli.webp"
+        },
+        {
+          "id": "green-peas",
+          "name": "Green Peas",
+          "subtitle": "Sweet fresh winter pods supplying plant protein, folate, and lutein.",
+          "tag": "Plant Protein",
+          "image": "/vegetables/images/green-peas.webp"
+        },
+        {
+          "id": "radish",
+          "name": "Radish",
+          "subtitle": "Peppery crunchy root vegetable aiding digestion and winter detox.",
+          "tag": "Digestive Root",
+          "image": "/vegetables/images/radish.webp"
         }
       ]
     }
@@ -212,7 +436,7 @@
   ],
   "popularFoods": [
     {
-      "name": "Amla",
+      "name": "Indian Gooseberry",
       "season": "Winter",
       "image": "/fruits/images/amla.webp"
     },

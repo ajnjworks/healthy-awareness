@@ -265,6 +265,7 @@ export function getHindiRecipeMetadata(rawId: string): Metadata {
       en: `${SITE_URL}/recipes/${recipe.id}/`,
       es: `${SITE_URL}/es/recipes/${recipe.id}/`,
       hi: `${SITE_URL}/hi/recipes/${recipe.id}/`,
+      ta: `${SITE_URL}/ta/recipes/${recipe.id}/`,
       'x-default': `${SITE_URL}/recipes/${recipe.id}/`,
     },
   });
@@ -302,6 +303,7 @@ export function getHindiArticleMetadata(rawId: string): Metadata {
       en: `${SITE_URL}/articles/${article.id}/`,
       es: `${SITE_URL}/es/articles/${article.id}/`,
       hi: `${SITE_URL}/hi/articles/${article.id}/`,
+      ta: `${SITE_URL}/ta/articles/${article.id}/`,
       'x-default': `${SITE_URL}/articles/${article.id}/`,
     },
   });

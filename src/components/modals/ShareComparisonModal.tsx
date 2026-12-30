@@ -40,7 +40,12 @@ interface ShareComparisonModalProps {
   locale?: SupportedLocale;
 }
 
-function getLocalizedTierLabel(label: string, isEs?: boolean, isHi?: boolean): string {
+function getLocalizedTierLabel(label: string, isEs?: boolean, isHi?: boolean, isTa?: boolean): string {
+  if (isTa) {
+    if (label === 'Excellent') return 'சிறப்பு';
+    if (label === 'Moderate') return 'நடுத்தரம்';
+    return 'குறைவு';
+  }
   if (isHi) {
     if (label === 'Excellent') return 'उत्कृष्ट';
     if (label === 'Moderate') return 'मध्यम';
@@ -62,27 +67,30 @@ function buildComparisonTemplateHtml(opts: {
   siteUrlLabel: string;
   isEs?: boolean;
   isHi?: boolean;
+  isTa?: boolean;
 }): string {
   const renderFoodCell = (food: ComparedFoodData, imgUrl: string) => {
     const tier = getRatingTierInfo(food.score);
-    const tierText = getLocalizedTierLabel(tier.label, opts.isEs, opts.isHi);
+    const tierText = getLocalizedTierLabel(tier.label, opts.isEs, opts.isHi, opts.isTa);
     return `<td style="width:46%;vertical-align:top;padding:12px;background-color:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;text-align:center;">
       <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(food.name)}" width="84" height="84" style="display:block;margin:0 auto 8px;width:84px;height:84px;object-fit:contain;border-radius:12px;background-color:#ffffff;border:1px solid #e2e8f0;padding:4px;" />
       <div style="font-size:10px;font-weight:800;text-transform:uppercase;color:#059669;letter-spacing:0.5px;">${escapeHtml(food.category)}</div>
       <div style="font-size:15px;font-weight:900;color:#0f172a;margin:2px 0 6px;">${escapeHtml(food.name)}</div>
       <div style="display:inline-block;padding:3px 8px;border-radius:999px;background-color:${tier.pillBgHex};border:1px solid ${tier.pillBorderHex};font-size:10px;font-weight:700;color:#334155;">
-        ${opts.isHi ? 'स्कोर' : opts.isEs ? 'Puntuación' : 'Health Rating'} <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${food.score.toFixed(1)}</strong>
+        ${opts.isTa ? 'மதிப்பெண்' : opts.isHi ? 'स्कोर' : opts.isEs ? 'Puntuación' : 'Health Rating'} <span style="color:#eab308;">&#9733;</span> <strong style="color:#0f172a;">${food.score.toFixed(1)}</strong>
         <span style="display:inline-block;padding:1px 6px;border-radius:999px;background-color:${tier.tierBgHex};color:#ffffff;font-size:9px;font-weight:800;margin-left:3px;">${tierText}</span>
       </div>
       <div style="margin-top:8px;font-size:11px;color:#475569;line-height:1.5;">
-        ${escapeHtml(food.metrics.calories.formatted)} &bull; ${opts.isHi ? 'प्रोटीन' : opts.isEs ? 'Proteína' : 'Protein'}: ${escapeHtml(food.metrics.protein.formatted)}<br/>
-        ${opts.isHi ? 'फाइबर' : opts.isEs ? 'Fibra' : 'Fiber'}: ${escapeHtml(food.metrics.fiber.formatted)}
+        ${escapeHtml(food.metrics.calories.formatted)} &bull; ${opts.isTa ? 'புரதம்' : opts.isHi ? 'प्रोटीन' : opts.isEs ? 'Proteína' : 'Protein'}: ${escapeHtml(food.metrics.protein.formatted)}<br/>
+        ${opts.isTa ? 'நார்ச்சத்து' : opts.isHi ? 'फाइबर' : opts.isEs ? 'Fibra' : 'Fiber'}: ${escapeHtml(food.metrics.fiber.formatted)}
       </div>
     </td>`;
   };
 
-  const badgeTitle = opts.isHi ? 'आहार तुलना' : opts.isEs ? 'COMPARATIVA DE ALIMENTOS' : 'FOOD COMPARISON';
-  const compareFooterText = opts.isHi
+  const badgeTitle = opts.isTa ? 'உணவு ஒப்பீடு' : opts.isHi ? 'आहार तुलना' : opts.isEs ? 'COMPARATIVA DE ALIMENTOS' : 'FOOD COMPARISON';
+  const compareFooterText = opts.isTa
+    ? `${escapeHtml(opts.foodA.name)} மற்றும் ${escapeHtml(opts.foodB.name)} ஊட்டச்சத்து விவரங்களை ஒப்பிடுக &rarr;`
+    : opts.isHi
     ? `${escapeHtml(opts.foodA.name)} बनाम ${escapeHtml(opts.foodB.name)} के पोषण तथ्यों की तुलना करें &rarr;`
     : opts.isEs
     ? `Compara la nutrición de ${escapeHtml(opts.foodA.name)} vs ${escapeHtml(opts.foodB.name)} &rarr;`
@@ -136,10 +144,11 @@ export async function buildComparisonStatusCardBlob(opts: {
   siteUrlLabel: string;
   isEs?: boolean;
   isHi?: boolean;
+  isTa?: boolean;
 }): Promise<Blob | null> {
   if (typeof document === 'undefined') return null;
 
-  const { foodA, foodB, summaryText, siteUrlLabel, isEs, isHi } = opts;
+  const { foodA, foodB, summaryText, siteUrlLabel, isEs, isHi, isTa } = opts;
   const cleanSiteName = (siteUrlLabel || '').replace(/^https?:\/\//i, '').trim() || 'Healthy Awareness';
 
   const canvas = document.createElement('canvas');
@@ -183,7 +192,7 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.fillText('Awareness', 192, headerY + 86);
 
   // Top-right badge pill
-  const topPill = isHi ? 'पोषण तुलना' : isEs ? 'COMPARATIVA NUTRICIONAL' : 'FOOD COMPARISON';
+  const topPill = isTa ? 'ஊட்டச்சத்து ஒப்பீடு' : isHi ? 'पोषण तुलना' : isEs ? 'COMPARATIVA NUTRICIONAL' : 'FOOD COMPARISON';
   ctx.font = 'bold 23px system-ui, -apple-system, sans-serif';
   const topPillW = ctx.measureText(topPill).width + 44;
   ctx.fillStyle = '#ffffff';
@@ -268,7 +277,7 @@ export async function buildComparisonStatusCardBlob(opts: {
     ctx.fillStyle = accentHex;
     ctx.font = '800 19px system-ui, -apple-system, sans-serif';
     ctx.fillText(
-      (food.category || (isHi ? 'प्राकृतिक आहार' : isEs ? 'ALIMENTO INTEGRAL' : 'WHOLE FOOD')).toUpperCase(),
+      (food.category || (isTa ? 'இயற்கை முழு உணவு' : isHi ? 'प्राकृतिक आहार' : isEs ? 'ALIMENTO INTEGRAL' : 'WHOLE FOOD')).toUpperCase(),
       cx,
       imgY + imgSize + 36,
       boxW - 36
@@ -281,7 +290,7 @@ export async function buildComparisonStatusCardBlob(opts: {
 
     // Compact Health Rating Pill
     const tier = getRatingTierInfo(food.score);
-    const tierLabelText = getLocalizedTierLabel(tier.label, isEs, isHi);
+    const tierLabelText = getLocalizedTierLabel(tier.label, isEs, isHi, isTa);
     const scoreStr = food.score.toFixed(1);
     const scoreFont = '800 22px system-ui, -apple-system, sans-serif';
     const tierFont = '800 18px system-ui, -apple-system, sans-serif';
@@ -347,11 +356,11 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.textAlign = 'center';
   ctx.fillStyle = '#64748b';
   ctx.font = '800 21px system-ui, -apple-system, sans-serif';
-  ctx.fillText(isHi ? 'बुनियादी पोषण तुलना' : isEs ? 'COMPARATIVA NUTRICIONAL BÁSICA' : 'BASIC NUTRITION COMPARISON', 540, 816);
+  ctx.fillText(isTa ? 'அடிப்படை ஊட்டச்சத்து ஒப்பீடு' : isHi ? 'बुनियादी पोषण तुलना' : isEs ? 'COMPARATIVA NUTRICIONAL BÁSICA' : 'BASIC NUTRITION COMPARISON', 540, 816);
 
   const metricRows = [
     {
-      label: isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories',
+      label: isTa ? 'கலோரி' : isHi ? 'कैलोरी' : isEs ? 'Calorías' : 'Calories',
       valA: foodA.metrics.calories.formatted,
       valB: foodB.metrics.calories.formatted,
       winner:
@@ -362,7 +371,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein',
+      label: isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein',
       valA: foodA.metrics.protein.formatted,
       valB: foodB.metrics.protein.formatted,
       winner:
@@ -373,7 +382,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: isHi ? 'आहार फाइबर' : isEs ? 'Fibra dietética' : 'Dietary Fiber',
+      label: isTa ? 'உணவு நார்ச்சத்து' : isHi ? 'आहार फाइबर' : isEs ? 'Fibra dietética' : 'Dietary Fiber',
       valA: foodA.metrics.fiber.formatted,
       valB: foodB.metrics.fiber.formatted,
       winner:
@@ -384,7 +393,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: isHi ? 'कुल कार्ब्स' : isEs ? 'Carbohidratos' : 'Total Carbs',
+      label: isTa ? 'மொத்த மாவுச்சத்து' : isHi ? 'कुल कार्ब्स' : isEs ? 'Carbohidratos' : 'Total Carbs',
       valA: foodA.metrics.carbs.formatted,
       valB: foodB.metrics.carbs.formatted,
       winner:
@@ -395,7 +404,7 @@ export async function buildComparisonStatusCardBlob(opts: {
           : 'TIE',
     },
     {
-      label: isHi ? 'स्वस्थ वसा' : isEs ? 'Grasas saludables' : 'Healthy Fats',
+      label: isTa ? 'ஆரோக்கிய கொழுப்பு' : isHi ? 'स्वस्थ वसा' : isEs ? 'Grasas saludables' : 'Healthy Fats',
       valA: foodA.metrics.fat.formatted,
       valB: foodB.metrics.fat.formatted,
       winner: 'TIE',
@@ -437,7 +446,13 @@ export async function buildComparisonStatusCardBlob(opts: {
   const calWinner = foodA.metrics.calories.raw <= foodB.metrics.calories.raw ? foodA.name : foodB.name;
   const fiberWinner = foodA.metrics.fiber.raw >= foodB.metrics.fiber.raw ? foodA.name : foodB.name;
 
-  const highlightTags = isHi
+  const highlightTags = isTa
+    ? [
+        `தசை: ${proteinWinner}`,
+        `குறைந்த கலோரி: ${calWinner}`,
+        `நார்ச்சத்து: ${fiberWinner}`,
+      ]
+    : isHi
     ? [
         `मांसपेशी: ${proteinWinner}`,
         `कम कैलोरी: ${calWinner}`,
@@ -494,7 +509,7 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.textAlign = 'center';
   ctx.fillStyle = '#047857';
   ctx.font = '800 21px system-ui, -apple-system, sans-serif';
-  ctx.fillText(isHi ? 'त्वरित निष्कर्ष' : isEs ? 'VEREDICTO RÁPIDO' : 'QUICK VERDICT', 540, 1388);
+  ctx.fillText(isTa ? 'விரைவுத் தீர்ப்பு' : isHi ? 'त्वरित निष्कर्ष' : isEs ? 'VEREDICTO RÁPIDO' : 'QUICK VERDICT', 540, 1388);
 
   ctx.fillStyle = '#1e293b';
   ctx.font = '500 28px system-ui, -apple-system, sans-serif';
@@ -512,7 +527,9 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.fillStyle = '#ffffff';
   ctx.font = '800 32px system-ui, -apple-system, sans-serif';
   ctx.fillText(
-    isHi
+    isTa
+      ? `முழு ஒப்பீட்டைப் பார்க்க - ${cleanSiteName}`
+      : isHi
       ? `पूरी तुलना देखें - ${cleanSiteName}`
       : isEs
       ? `Comparativa completa en - ${cleanSiteName}`
@@ -525,7 +542,9 @@ export async function buildComparisonStatusCardBlob(opts: {
   ctx.fillStyle = '#a7f3d0';
   ctx.font = '600 24px system-ui, -apple-system, sans-serif';
   ctx.fillText(
-    isHi
+    isTa
+      ? `Healthy Awareness • ${foodA.name} மற்றும் ${foodB.name} முழு ஊட்டச்சத்து ஒப்பீடு`
+      : isHi
       ? `Healthy Awareness • ${foodA.name} बनाम ${foodB.name} की पूर्ण पोषण तुलना`
       : isEs
       ? `Healthy Awareness • Compara nutrición y beneficios de ${foodA.name} vs ${foodB.name}`
@@ -554,6 +573,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
   const activeLocale = propLocale ?? getLocaleFromPathname(pathname);
   const isEs = activeLocale === 'es';
   const isHi = activeLocale === 'hi';
+  const isTa = activeLocale === 'ta';
   const [copiedMode, setCopiedMode] = useState<'template' | 'link' | null>(null);
   const [supportsMobileShare, setSupportsMobileShare] = useState(false);
   const [supportsFileShare, setSupportsFileShare] = useState(false);
@@ -647,6 +667,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       siteUrlLabel,
       isEs,
       isHi,
+      isTa,
     })
       .then((blob) => {
         if (cancelled || !blob) return;
@@ -665,7 +686,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       cancelled = true;
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
-  }, [isOpen, useStatusCard, foodA, foodB, shortSummary, siteUrlLabel, isEs, isHi]);
+  }, [isOpen, useStatusCard, foodA, foodB, shortSummary, siteUrlLabel, isEs, isHi, isTa]);
 
   if (!isOpen) return null;
 
@@ -681,13 +702,22 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       siteUrlLabel,
       isEs,
       isHi,
+      isTa,
     });
   };
 
-  const tierALabel = getLocalizedTierLabel(tierA.label, isEs, isHi);
-  const tierBLabel = getLocalizedTierLabel(tierB.label, isEs, isHi);
+  const tierALabel = getLocalizedTierLabel(tierA.label, isEs, isHi, isTa);
+  const tierBLabel = getLocalizedTierLabel(tierB.label, isEs, isHi, isTa);
 
-  const plainComparisonText = isHi
+  const plainComparisonText = isTa
+    ? [
+        `${foodA.name} vs ${foodB.name} — Healthy Awareness ஒப்பீடு`,
+        `• ${foodA.name}: ஆரோக்கிய மதிப்பெண் ${foodA.score.toFixed(1)}/10 (${tierALabel}) | ${foodA.metrics.calories.formatted} | புரதம் ${foodA.metrics.protein.formatted} | நார்ச்சத்து ${foodA.metrics.fiber.formatted}`,
+        `• ${foodB.name}: ஆரோக்கிய மதிப்பெண் ${foodB.score.toFixed(1)}/10 (${tierBLabel}) | ${foodB.metrics.calories.formatted} | புரதம் ${foodB.metrics.protein.formatted} | நார்ச்சத்து ${foodB.metrics.fiber.formatted}`,
+        shortSummary,
+        shareUrl,
+      ].join('\n\n')
+    : isHi
     ? [
         `${foodA.name} बनाम ${foodB.name} — Healthy Awareness तुलना`,
         `• ${foodA.name}: स्वास्थ्य रेटिंग ${foodA.score.toFixed(1)}/10 (${tierALabel}) | ${foodA.metrics.calories.formatted} | प्रोटीन ${foodA.metrics.protein.formatted} | फाइबर ${foodA.metrics.fiber.formatted}`,
@@ -711,7 +741,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
         shareUrl,
       ].join('\n\n');
 
-  const emailSubject = isHi
+  const emailSubject = isTa
+    ? `${foodA.name} vs ${foodB.name} (${foodA.score.toFixed(1)} vs ${foodB.score.toFixed(1)} ஆரோக்கிய மதிப்பெண்) — Healthy Awareness`
+    : isHi
     ? `${foodA.name} बनाम ${foodB.name} (${foodA.score.toFixed(1)} vs ${foodB.score.toFixed(1)} स्वास्थ्य स्कोर) — Healthy Awareness`
     : isEs
     ? `${foodA.name} vs ${foodB.name} (${foodA.score.toFixed(1)} vs ${foodB.score.toFixed(1)} Puntuación) — Healthy Awareness`
@@ -729,6 +761,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
       siteUrlLabel,
       isEs,
       isHi,
+      isTa,
     });
     const ok = await copyHtmlTemplateAndText(html, plainComparisonText);
     if (ok) {
@@ -749,7 +782,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
 
   const handleNativeShare = async () => {
     if (typeof navigator === 'undefined' || typeof navigator.share !== 'function') return;
-    const shareTitle = isHi
+    const shareTitle = isTa
+      ? `${foodA.name} vs ${foodB.name} — ஊட்டச்சத்து ஒப்பீடு`
+      : isHi
       ? `${foodA.name} बनाम ${foodB.name} — पोषण तुलना`
       : isEs
       ? `${foodA.name} vs ${foodB.name} — Comparativa Nutricional`
@@ -763,7 +798,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
           if (navigator.canShare({ files: [file] })) {
             await navigator.share({
               title: shareTitle,
-              text: isHi
+              text: isTa
+                ? `${foodA.name} vs ${foodB.name}\nமுழு ஒப்பீட்டைப் பார்க்க - ${cleanSiteName}\n${shareUrl}`
+                : isHi
                 ? `${foodA.name} बनाम ${foodB.name}\nपूरी तुलना देखें - ${cleanSiteName}\n${shareUrl}`
                 : isEs
                 ? `${foodA.name} vs ${foodB.name}\nComparativa completa en - ${cleanSiteName}\n${shareUrl}`
@@ -799,11 +836,13 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
   };
 
   const whatsappHref = `https://wa.me/?text=${encodeURIComponent(
-    `*${foodA.name} vs ${foodB.name}*\n• ${foodA.name}: ${foodA.score.toFixed(1)}/10 (${foodA.metrics.calories.formatted}, ${isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} ${foodA.metrics.protein.formatted})\n• ${foodB.name}: ${foodB.score.toFixed(1)}/10 (${foodB.metrics.calories.formatted}, ${isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} ${foodB.metrics.protein.formatted})\n${shareUrl}`
+    `*${foodA.name} vs ${foodB.name}*\n• ${foodA.name}: ${foodA.score.toFixed(1)}/10 (${foodA.metrics.calories.formatted}, ${isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} ${foodA.metrics.protein.formatted})\n• ${foodB.name}: ${foodB.score.toFixed(1)}/10 (${foodB.metrics.calories.formatted}, ${isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'Proteína' : 'Protein'} ${foodB.metrics.protein.formatted})\n${shareUrl}`
   )}`;
   const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
   const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
-    isHi
+    isTa
+      ? `${foodA.name} (${foodA.score.toFixed(1)}/10) vs ${foodB.name} (${foodB.score.toFixed(1)}/10) ஊட்டச்சத்து ஒப்பீடு:`
+      : isHi
       ? `${foodA.name} (${foodA.score.toFixed(1)}/10) बनाम ${foodB.name} (${foodB.score.toFixed(1)}/10) पोषण तुलना:`
       : isEs
       ? `Comparativa nutricional de ${foodA.name} (${foodA.score.toFixed(1)}/10) vs ${foodB.name} (${foodB.score.toFixed(1)}/10):`
@@ -841,11 +880,15 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
             </div>
             <h2 id="share-comparison-modal-title" className="text-base font-extrabold text-slate-900 dark:text-white">
               {useStatusCard
-                ? isHi
+                ? isTa
+                  ? 'WhatsApp / Instagram / Facebook ஒப்பீட்டு ஸ்டேட்டஸ் கார்டு'
+                  : isHi
                   ? 'WhatsApp / Instagram / Facebook तुलना स्टेटस कार्ड'
                   : isEs
                   ? 'Tarjeta Comparativa para WhatsApp / Instagram / Facebook'
                   : 'WhatsApp / Instagram / Facebook Compare Status Card'
+                : isTa
+                ? 'உணவு ஒப்பீட்டைப் பகிர்க'
                 : isHi
                 ? 'आहार तुलना साझा करें'
                 : isEs
@@ -856,7 +899,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            aria-label={isHi ? 'तुलना संवाद बंद करें' : isEs ? 'Cerrar diálogo de comparativa' : 'Close comparison share dialog'}
+            aria-label={isTa ? 'ஒப்பீட்டுப் பகிர்வு சாளரத்தை மூடு' : isHi ? 'तुलना संवाद बंद करें' : isEs ? 'Cerrar diálogo de comparativa' : 'Close comparison share dialog'}
             className="p-1.5 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" />
@@ -871,7 +914,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                   <img
                     src={statusPreviewUrl}
                     alt={
-                      isHi
+                      isTa
+                        ? `${foodA.name} vs ${foodB.name} 9:16 ஸ்டேட்டஸ் கார்டு முன்னோட்டம்`
+                        : isHi
                         ? `${foodA.name} बनाम ${foodB.name} 9:16 स्टेटस कार्ड पूर्वावलोकन`
                         : isEs
                         ? `Vista previa de tarjeta comparativa 9:16 ${foodA.name} vs ${foodB.name}`
@@ -882,8 +927,8 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 ) : (
                   <div className="w-full max-w-[260px] aspect-[9/16] rounded-xl bg-emerald-50/70 dark:bg-slate-800 animate-pulse flex items-center justify-center text-xs font-bold text-emerald-700 dark:text-emerald-300">
                     {isRenderingPreview
-                      ? isHi ? 'पूर्वावलोकन तैयार हो रहा है...' : isEs ? 'Generando vista previa...' : 'Generating preview...'
-                      : isHi ? 'स्टेटस कार्ड तैयार हो रहा है...' : isEs ? 'Preparando tarjeta...' : 'Preparing Status Card...'}
+                      ? isTa ? 'முன்னோட்டம் தயாராகிறது...' : isHi ? 'पूर्वावलोकन तैयार हो रहा है...' : isEs ? 'Generando vista previa...' : 'Generating preview...'
+                      : isTa ? 'ஸ்டேட்டஸ் கார்டு தயாராகிறது...' : isHi ? 'स्टेटस कार्ड तैयार हो रहा है...' : isEs ? 'Preparando tarjeta...' : 'Preparing Status Card...'}
                   </div>
                 )}
               </div>
@@ -893,14 +938,14 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                   type="button"
                   onClick={handleDownloadStatusCard}
                   disabled={isDownloading || isRenderingPreview}
-                  aria-label={isHi ? 'तुलना स्टेटस कार्ड डाउनलोड करें' : isEs ? 'Descargar Tarjeta Comparativa' : 'Download Compare Status Card'}
+                  aria-label={isTa ? 'ஒப்பீட்டு ஸ்டேட்டஸ் கார்டைப் பதிவிறக்கவும்' : isHi ? 'तुलना स्टेटस कार्ड डाउनलोड करें' : isEs ? 'Descargar Tarjeta Comparativa' : 'Download Compare Status Card'}
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition-colors cursor-pointer disabled:opacity-60"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
                   <span>
                     {isDownloading
-                      ? isHi ? 'सहेजा जा रहा है...' : isEs ? 'Guardando...' : 'Saving...'
-                      : isHi ? 'तुलना स्टेटस कार्ड डाउनलोड' : isEs ? 'Tarjeta Comparativa' : 'Compare Status Card'}
+                      ? isTa ? 'சேமிக்கப்படுகிறது...' : isHi ? 'सहेजा जा रहा है...' : isEs ? 'Guardando...' : 'Saving...'
+                      : isTa ? 'ஒப்பீட்டு ஸ்டேட்டஸ் கார்டு' : isHi ? 'तुलना स्टेटस कार्ड डाउनलोड' : isEs ? 'Tarjeta Comparativa' : 'Compare Status Card'}
                   </span>
                 </button>
 
@@ -912,7 +957,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                     className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-extrabold transition-colors cursor-pointer disabled:opacity-60"
                   >
                     <Share2 className="w-4 h-4" aria-hidden="true" />
-                    <span>{isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
+                    <span>{isTa ? 'பகிர்க' : isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
                   </button>
                 )}
               </div>
@@ -927,7 +972,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">Awareness</span>
               </div>
               <span className="px-2 py-0.5 rounded-full bg-white dark:bg-slate-800 border border-emerald-200 dark:border-slate-700 text-[9px] font-extrabold tracking-wider text-emerald-700 dark:text-emerald-300">
-                {isHi ? 'आहार तुलना' : isEs ? 'COMPARATIVA DE ALIMENTOS' : 'FOOD COMPARISON'}
+                {isTa ? 'உணவு ஒப்பீடு' : isHi ? 'आहार तुलना' : isEs ? 'COMPARATIVA DE ALIMENTOS' : 'FOOD COMPARISON'}
               </span>
             </div>
 
@@ -969,7 +1014,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                         </span>
                       </span>
                       <div className="text-[10px] text-slate-500 dark:text-slate-400 font-medium leading-tight">
-                        {food.metrics.calories.formatted} • {food.metrics.protein.formatted} {isHi ? 'प्रोटीन' : isEs ? 'proteína' : 'protein'}
+                        {food.metrics.calories.formatted} • {food.metrics.protein.formatted} {isTa ? 'புரதம்' : isHi ? 'प्रोटीन' : isEs ? 'proteína' : 'protein'}
                       </div>
                     </div>
                   </React.Fragment>
@@ -984,7 +1029,9 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
             <div className="rounded-xl bg-emerald-800 dark:bg-emerald-900 px-3 py-2 text-center">
               <div className="text-xs font-extrabold text-white">{siteUrlLabel}</div>
               <div className="text-[10px] font-medium text-emerald-200 truncate">
-                {isHi
+                {isTa
+                  ? `${foodA.name} மற்றும் ${foodB.name} ஊட்டச்சத்து விவரங்களை ஒப்பிடுக →`
+                  : isHi
                   ? `${foodA.name} बनाम ${foodB.name} के पोषण तथ्यों की तुलना करें →`
                   : isEs
                   ? `Compara datos nutricionales de ${foodA.name} vs ${foodB.name} →`
@@ -1004,12 +1051,12 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 {copiedMode === 'template' ? (
                   <>
                     <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>{isHi ? 'कार्ड कॉपी हुआ!' : isEs ? '¡Plantilla copiada!' : 'Template Copied!'}</span>
+                    <span>{isTa ? 'கார்டு நகலானது!' : isHi ? 'कार्ड कॉपी हुआ!' : isEs ? '¡Plantilla copiada!' : 'Template Copied!'}</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>{isHi ? 'कार्ड टेम्पलेट कॉपी करें' : isEs ? 'Copiar tarjeta' : 'Copy Card Template'}</span>
+                    <span>{isTa ? 'கார்டு மாதிரியை நகலெடு' : isHi ? 'कार्ड टेम्पलेट कॉपी करें' : isEs ? 'Copiar tarjeta' : 'Copy Card Template'}</span>
                   </>
                 )}
               </button>
@@ -1022,12 +1069,12 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 {copiedMode === 'link' ? (
                   <>
                     <Check className="w-3.5 h-3.5 text-emerald-600" aria-hidden="true" />
-                    <span>{isHi ? 'लिंक कॉपी हुआ!' : isEs ? '¡Enlace copiado!' : 'Link Copied!'}</span>
+                    <span>{isTa ? 'இணைப்பு நகலானது!' : isHi ? 'लिंक कॉपी हुआ!' : isEs ? '¡Enlace copiado!' : 'Link Copied!'}</span>
                   </>
                 ) : (
                   <>
                     <LinkIcon className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>{isHi ? 'लिंक कॉपी करें' : isEs ? 'Copiar enlace' : 'Copy Link'}</span>
+                    <span>{isTa ? 'இணைப்பை நகலெடு' : isHi ? 'लिंक कॉपी करें' : isEs ? 'Copiar enlace' : 'Copy Link'}</span>
                   </>
                 )}
               </button>
@@ -1039,12 +1086,16 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                   className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-extrabold transition-colors cursor-pointer"
                 >
                   <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>{isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
+                  <span>{isTa ? 'பகிர்க' : isHi ? 'साझा करें' : isEs ? 'Compartir' : 'Share'}</span>
                 </button>
               )}
             </div>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 text-center">
-              {isHi ? (
+              {isTa ? (
+                <>
+                  இரு உணவுக் கார்டுகள், ஊட்டச்சத்து மற்றும் இணைப்பிற்கு Gmail-இல் நகலெடுத்த மாதிரியை ஒட்ட (<kbd className="font-bold">Ctrl+V</kbd>) அழுத்தவும்.
+                </>
+              ) : isHi ? (
                 <>
                   दोनों खाद्य कार्ड, पोषण और लिंक के लिए Gmail में कॉपी किए गए टेम्पलेट को पेस्ट (<kbd className="font-bold">Ctrl+V</kbd>) करें।
                 </>
@@ -1063,7 +1114,7 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
           {/* Direct Social Share */}
           <div className="space-y-2 pt-0.5">
             <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-              {isHi ? 'सीधे साझा करें' : isEs ? 'Compartir directamente en' : 'Share Directly To'}
+              {isTa ? 'நேரடியாகப் பகிர்க' : isHi ? 'सीधे साझा करें' : isEs ? 'Compartir directamente en' : 'Share Directly To'}
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
               <a

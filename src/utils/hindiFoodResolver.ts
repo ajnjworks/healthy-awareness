@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import foodGuidesHiRaw from '../data/locales/hi/foodGuidesHi.json';
+import allRecipesIndexHiRaw from '../data/locales/hi/allRecipesIndexHi.json';
+import { getTamilFoodPathIfPublished } from './tamilFoodResolver';
 import { resolveFoodDetailProps, type ResolvedFoodPageProps } from './foodDetailResolver';
 import { createPageMetadata, DEFAULT_OG_IMAGE, SITE_URL } from './seoBase';
 
@@ -31,6 +33,20 @@ export interface HindiFoodGuideOverride {
 }
 
 const HI_FOOD_GUIDES = foodGuidesHiRaw as Record<string, HindiFoodGuideOverride>;
+const HI_RECIPE_MAP = new Map(
+  (allRecipesIndexHiRaw as Array<{
+    id: string;
+    title: string;
+    category: string;
+    subCategory?: string;
+    prepTime: string;
+    calories?: string;
+    difficulty?: string;
+    description: string;
+    image: string;
+    badgeColor: string;
+  }>).map((r) => [r.id.toLowerCase(), r])
+);
 
 const NUTRIENT_LABEL_HI: Record<string, string> = {
   'Energy / Cal': 'ऊर्जा / कैलोरी',
@@ -144,6 +160,7 @@ export function resolveHindiFoodDetailProps(rawId: string): ResolvedFoodPageProp
   const mergedBenefits = guide.benefits.map((b, idx) => ({
     ...(baseBenefits[idx] || {}),
     title: b.title,
+    description: b.desc,
     desc: b.desc,
   }));
 
@@ -190,12 +207,23 @@ export function resolveHindiFoodDetailProps(rawId: string): ResolvedFoodPageProp
     return simGuide ? { ...sim, name: simGuide.name } : sim;
   });
 
+  const localizeComparedBenefits = (
+    sourceBenefits: Array<{ title: string; desc: string; icon?: string }> | undefined,
+    g: HindiFoodGuideOverride
+  ) =>
+    g.benefits.slice(0, 3).map((b, idx) => ({
+      title: b.title,
+      desc: b.desc,
+      icon: sourceBenefits?.[idx]?.icon || (idx === 0 ? 'Heart' : idx === 1 ? 'Brain' : 'Sun'),
+    }));
+
   const localizedTarget = resolved.comparedTarget
     ? {
         ...resolved.comparedTarget,
         name: guide.name,
         category: guide.type,
         description: guide.description,
+        benefits: localizeComparedBenefits(resolved.comparedTarget.benefits, guide),
       }
     : undefined;
 
@@ -208,10 +236,28 @@ export function resolveHindiFoodDetailProps(rawId: string): ResolvedFoodPageProp
               name: compGuide.name,
               category: compGuide.type,
               description: compGuide.description,
+              benefits: localizeComparedBenefits(resolved.comparedCompetitor.benefits, compGuide),
             }
           : resolved.comparedCompetitor;
       })()
     : undefined;
+
+  const localizedRecipes = Array.isArray(baseRecord.recipes)
+    ? baseRecord.recipes.map((rec: any) => {
+        if (!rec || typeof rec !== 'object' || !rec.id) return rec;
+        const hiRec = HI_RECIPE_MAP.get(String(rec.id).toLowerCase());
+        return hiRec
+          ? {
+              ...rec,
+              title: hiRec.title,
+              category: hiRec.subCategory || hiRec.category,
+              prepTime: hiRec.prepTime,
+              difficulty: hiRec.difficulty || rec.difficulty,
+              description: hiRec.description,
+            }
+          : rec;
+      })
+    : baseRecord.recipes;
 
   return {
     foodKey: resolved.foodKey,
@@ -237,6 +283,7 @@ export function resolveHindiFoodDetailProps(rawId: string): ResolvedFoodPageProp
         fact: guide.didYouKnow.fact,
       },
       faqs: guide.faqs,
+      ...(localizedRecipes ? { recipes: localizedRecipes } : {}),
       ...(mergedComparison ? { comparison: mergedComparison } : {}),
     },
     similarFoods: localizedSimilarFoods,
@@ -254,6 +301,7 @@ export function getHindiFoodMetadata(rawId: string, categorySlug: string): Metad
   const name = guide?.name || resolved.detailRecord?.name || id;
   const description = guide?.description || resolved.detailRecord?.description || '';
   const image = resolved.detailRecord?.image || DEFAULT_OG_IMAGE;
+  const taPath = getTamilFoodPathIfPublished(id);
 
   return createPageMetadata({
     title:
@@ -275,6 +323,7 @@ export function getHindiFoodMetadata(rawId: string, categorySlug: string): Metad
       en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
       es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/`,
       hi: `${SITE_URL}/hi/healthy-foods/${categorySlug}/${id}/`,
+      ...(taPath ? { ta: `${SITE_URL}${taPath}` } : {}),
       'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
     },
   });

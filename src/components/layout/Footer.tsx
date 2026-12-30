@@ -98,7 +98,15 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
                 className="p-3 rounded-2xl bg-emerald-950/80 border border-emerald-800 text-emerald-300 flex items-center gap-2 text-xs font-bold animate-fade-in"
               >
                 <Check aria-hidden="true" className="w-4 h-4 text-emerald-400" />
-                <span>Thank you for subscribing! Healthy tips on the way.</span>
+                <span>
+                  {locale === 'ta'
+                    ? 'சந்தா சேர்ந்தமைக்கு நன்றி! ஆரோக்கிய குறிப்புகள் விரைவில் வரும்.'
+                    : locale === 'hi'
+                    ? 'सदस्यता लेने के लिए धन्यवाद! स्वास्थ्य सुझाव जल्द ही मिलेंगे।'
+                    : locale === 'es'
+                    ? '¡Gracias por suscribirte! Pronto recibirás consejos saludables.'
+                    : 'Thank you for subscribing! Healthy tips on the way.'}
+                </span>
               </div>
             ) : (
               <form onSubmit={handleSubscribe} className="flex items-center gap-2">

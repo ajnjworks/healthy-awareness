@@ -94,7 +94,7 @@
     "tip": "Consejo: Consume una variedad de alimentos naturales cada día para nutrir tu organismo."
   },
   "footer": {
-    "brandDescription": "Impulsando tu bienestar diario con datos nutricionales respaldados por la ciencia, comparaciones claras y guías prácticas para una vida más saludable.",
+    "brandDescription": "Cuidamos tu bienestar diario con datos nutricionales respaldados por la ciencia, comparaciones claras y guías prácticas para una vida más saludable.",
     "explore": "Descubrir",
     "categories": "Categorías",
     "stayUpdated": "Mantente al Día",
@@ -124,7 +124,7 @@
         "titlePart1": "Nutrición Real",
         "titlePart2": "Para Cada ",
         "titleHighlight": "Mesa",
-        "subtitle": "Descubre calorías, vitaminas, puntuaciones de salud y beneficios comprobados de más de 450 alimentos naturales."
+        "subtitle": "Descubre calorías, vitaminas, puntuaciones de salud y beneficios comprobados de más de 1,000 alimentos naturales."
       },
       {
         "categoryLabel": "Comparar Alimentos Lado a Lado",
@@ -139,6 +139,14 @@
         "titlePart2": "Bienestar ",
         "titleHighlight": "Duradero",
         "subtitle": "Explora consejos prácticos de salud, alimentos de temporada y guías nutricionales pensadas para toda la familia."
+      },
+      {
+        "categoryLabel": "Frutos Secos, Semillas y Grasas Saludables",
+        "titlePart1": "Frutos Secos y Semillas.",
+        "titlePart2": "Cuida Corazón y ",
+        "titleHighlight": "Enfoque.",
+        "subtitle": "Impulsa la claridad mental y la salud cardiovascular con frutos secos ricos en omega, semillas y frutas desecadas nutritivas.",
+        "alt": "Cuenco con almendras, nueces, pistachos, dátiles, chía y linaza"
       }
     ]
   },
@@ -174,9 +182,9 @@
     "waPill": "Estado de WhatsApp",
     "igPill": "Historias de Instagram",
     "fbPill": "Historias de Facebook",
-    "pngPill": "PNG 9:16 • etc.",
-    "heading": "Comparte Conocimiento Saludable en WhatsApp, Instagram, Facebook y Más",
-    "subtitle": "Cada guía de alimentos, consejo saludable y comparación incluye 4 tarjetas móviles en formato 9:16 listas para descargar en PNG o compartir en WhatsApp, Instagram, Facebook, etc.",
+    "pngPill": "Tarjetas PNG 9:16",
+    "heading": "Comparte Hábitos Saludables en WhatsApp, Instagram y Facebook",
+    "subtitle": "Cada guía de alimentos, consejo saludable y comparación incluye 4 tarjetas móviles en formato 9:16 listas para descargar en PNG o compartir al instante.",
     "ctaFoods": "Explorar Tarjetas de Alimentos",
     "ctaCompare": "Comparar Alimentos",
     "cards": [

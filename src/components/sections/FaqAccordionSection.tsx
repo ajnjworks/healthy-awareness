@@ -59,16 +59,34 @@ const defaultFaqsHi: FaqItem[] = [
   },
 ];
 
+const defaultFaqsTa: FaqItem[] = [
+  {
+    question: 'புத்துணர்ச்சியைக் காக்க இந்த உணவை எவ்வாறு சேமிக்க வேண்டும்?',
+    answer: 'சுவை, தன்மை மற்றும் ஊட்டச்சத்துக்களைப் பாதுகாக்க காற்றுப் புகாத பாத்திரத்தில் குளிர்ந்த, உலர்ந்த இடத்தில் (அல்லது தேவைக்கேற்ப குளிர்சாதனப் பெட்டியில்) சேமிக்கவும்.',
+  },
+  {
+    question: 'இந்த உணவை உண்பதற்கான சிறந்த நேரம் எது?',
+    answer: 'காலையிலோ அல்லது சமச்சீரான முக்கிய உணவுகளுடனோ இயற்கை உணவுகளைச் சேர்த்துக்கொள்வது சீரான ஆற்றலையும் சத்துக்கள் எளிதில் உறிஞ்சப்படுவதையும் ஆதரிக்கிறது.',
+  },
+  {
+    question: 'இது தினசரி செரிமானத்திற்கும் ஆரோக்கியத்திற்கும் உதவுமா?',
+    answer: 'ஆம். இதில் உள்ள அத்தியாவசிய நுண்ணூட்டச்சத்துக்கள், வைட்டமின்கள் மற்றும் இயற்கை நார்ச்சத்து குடல் நலனையும் ஒட்டுமொத்த ஆரோக்கியத்தையும் மேம்படுத்துகின்றன.',
+  },
+];
+
 export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
   faqs: customFaqs,
   locale = 'en',
 }) => {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const faqs =
     customFaqs && customFaqs.length > 0
       ? customFaqs
-      : isHi
+      : isTa
+        ? defaultFaqsTa
+        : isHi
         ? defaultFaqsHi
         : isEs
           ? defaultFaqsEs
@@ -86,7 +104,7 @@ export const FaqAccordionSection: React.FC<FaqAccordionSectionProps> = ({
           <HelpCircle className="w-5 h-5" />
         </div>
         <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-          {isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
+          {isTa ? 'அடிக்கடி கேட்கப்படும் கேள்விகள்' : isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
         </h3>
       </div>
 

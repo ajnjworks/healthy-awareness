@@ -4,8 +4,11 @@ import { getSpanishFoodStaticParams } from '@/utils/spanishFoodResolver';
 import { getAllSpanishCategorySlugs } from '@/utils/spanishCategoryHelper';
 import { getHindiFoodStaticParams } from '@/utils/hindiFoodResolver';
 import { getAllHindiCategorySlugs } from '@/utils/hindiCategoryHelper';
+import { getTamilFoodStaticParams } from '@/utils/tamilFoodResolver';
+import { getAllTamilCategorySlugs } from '@/utils/tamilCategoryHelper';
 import { getAllSpanishRecipeIds, getAllSpanishArticleIds } from '@/utils/spanishContentResolver';
 import { getAllHindiRecipeIds, getAllHindiArticleIds } from '@/utils/hindiContentResolver';
+import { getAllTamilRecipeIds, getAllTamilArticleIds } from '@/utils/tamilContentResolver';
 import { getAllRecipeIds } from '@/utils/recipeHelper';
 import articlesRaw from '@/data/articlesData.json';
 import { GUIDE_ARTICLES } from '@/data/articleGuidesData';
@@ -40,45 +43,59 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/', changeFrequency: 'daily', priority: 1.0 },
     { path: '/es/', changeFrequency: 'daily', priority: 0.95 },
     { path: '/hi/', changeFrequency: 'daily', priority: 0.95 },
+    { path: '/ta/', changeFrequency: 'daily', priority: 0.95 },
     { path: '/healthy-foods/', changeFrequency: 'daily', priority: 0.95 },
     { path: '/es/healthy-foods/', changeFrequency: 'daily', priority: 0.92 },
     { path: '/hi/healthy-foods/', changeFrequency: 'daily', priority: 0.92 },
+    { path: '/ta/healthy-foods/', changeFrequency: 'daily', priority: 0.92 },
     { path: '/healthy-tips/', changeFrequency: 'daily', priority: 0.9 },
     { path: '/es/healthy-tips/', changeFrequency: 'daily', priority: 0.88 },
     { path: '/hi/healthy-tips/', changeFrequency: 'daily', priority: 0.88 },
+    { path: '/ta/healthy-tips/', changeFrequency: 'daily', priority: 0.88 },
     { path: '/recipes/', changeFrequency: 'daily', priority: 0.9 },
     { path: '/es/recipes/', changeFrequency: 'daily', priority: 0.88 },
     { path: '/hi/recipes/', changeFrequency: 'daily', priority: 0.88 },
+    { path: '/ta/recipes/', changeFrequency: 'daily', priority: 0.88 },
     { path: '/seasonal-foods/', changeFrequency: 'weekly', priority: 0.85 },
     { path: '/es/seasonal-foods/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/hi/seasonal-foods/', changeFrequency: 'weekly', priority: 0.82 },
+    { path: '/ta/seasonal-foods/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/articles/', changeFrequency: 'weekly', priority: 0.85 },
     { path: '/es/articles/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/hi/articles/', changeFrequency: 'weekly', priority: 0.82 },
+    { path: '/ta/articles/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/compare-foods/', changeFrequency: 'weekly', priority: 0.85 },
     { path: '/es/compare-foods/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/hi/compare-foods/', changeFrequency: 'weekly', priority: 0.82 },
+    { path: '/ta/compare-foods/', changeFrequency: 'weekly', priority: 0.82 },
     { path: '/faqs/', changeFrequency: 'weekly', priority: 0.8 },
     { path: '/es/faqs/', changeFrequency: 'weekly', priority: 0.78 },
     { path: '/hi/faqs/', changeFrequency: 'weekly', priority: 0.78 },
+    { path: '/ta/faqs/', changeFrequency: 'weekly', priority: 0.78 },
     { path: '/about-us/', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/es/about-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/hi/about-us/', changeFrequency: 'monthly', priority: 0.68 },
+    { path: '/ta/about-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/contact-us/', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/es/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/hi/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
+    { path: '/ta/contact-us/', changeFrequency: 'monthly', priority: 0.68 },
     { path: '/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/es/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/hi/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
+    { path: '/ta/sitemap/', changeFrequency: 'weekly', priority: 0.6 },
     { path: '/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/hi/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/ta/privacy-policy/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/hi/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/ta/terms-and-conditions/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/es/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/hi/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
+    { path: '/ta/disclaimer/', changeFrequency: 'monthly', priority: 0.4 },
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
@@ -182,19 +199,51 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
+  const taCategoryEntries: MetadataRoute.Sitemap = getAllTamilCategorySlugs().map((slug) => ({
+    url: `${SITE_URL}/ta/healthy-foods/${slug}/`,
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.85,
+  }));
+
+  const taFoodEntries: MetadataRoute.Sitemap = getTamilFoodStaticParams().map(({ category, id }) => ({
+    url: `${SITE_URL}/ta/healthy-foods/${category}/${id}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.78,
+  }));
+
+  const taArticleEntries: MetadataRoute.Sitemap = getAllTamilArticleIds().map((id) => ({
+    url: `${SITE_URL}/ta/articles/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
+  const taRecipeEntries: MetadataRoute.Sitemap = getAllTamilRecipeIds().map((id) => ({
+    url: `${SITE_URL}/ta/recipes/${encodeURIComponent(id)}/`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
   return [
     ...staticEntries,
     ...categoryEntries,
     ...esCategoryEntries,
     ...hiCategoryEntries,
+    ...taCategoryEntries,
     ...foodEntries,
     ...esFoodEntries,
     ...hiFoodEntries,
+    ...taFoodEntries,
     ...articleEntries,
     ...esArticleEntries,
     ...hiArticleEntries,
+    ...taArticleEntries,
     ...recipeEntries,
     ...esRecipeEntries,
     ...hiRecipeEntries,
+    ...taRecipeEntries,
   ];
 }

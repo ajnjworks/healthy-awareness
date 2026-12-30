@@ -59,6 +59,7 @@ export default function ArticleDetailClient({
 }: ArticleDetailClientProps = {}) {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
+  const isTa = locale === 'ta';
   const params = useParams();
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
@@ -196,7 +197,13 @@ export default function ArticleDetailClient({
     ...article.keyTakeaways.slice(0, 2).map((t) => formatHighlightTag(t)).filter(Boolean),
   ];
 
-  const articlePath = isHi ? `/hi/articles/${article.id}` : isEs ? `/es/articles/${article.id}` : `/articles/${article.id}`;
+  const articlePath = isTa
+    ? `/ta/articles/${article.id}`
+    : isHi
+      ? `/hi/articles/${article.id}`
+      : isEs
+        ? `/es/articles/${article.id}`
+        : `/articles/${article.id}`;
   const homePath = localizePath('/', locale);
   const articlesIndexPath = localizePath('/articles', locale);
   const foodsIndexPath = localizePath('/healthy-foods', locale);
@@ -229,8 +236,8 @@ export default function ArticleDetailClient({
                 },
               },
               buildBreadcrumbJsonLd([
-                { name: isHi ? 'होम' : isEs ? 'Inicio' : 'Home', path: homePath },
-                { name: isHi ? 'लेख' : isEs ? 'Artículos' : 'Articles', path: articlesIndexPath },
+                { name: isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home', path: homePath },
+                { name: isTa ? 'கட்டுரைகள்' : isHi ? 'लेख' : isEs ? 'Artículos' : 'Articles', path: articlesIndexPath },
                 { name: article.title, path: articlePath },
               ]),
             ],
@@ -251,11 +258,11 @@ export default function ArticleDetailClient({
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 w-full min-w-0 overflow-hidden">
         {/* Breadcrumb */}
         <Breadcrumb
-          homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
+          homeLabel={isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home'}
           homeHref={homePath}
           items={[
-            { label: isHi ? 'स्वस्थ आहार' : isEs ? 'Alimentos Saludables' : 'Healthy Foods', path: foodsIndexPath },
-            { label: isHi ? 'लेख' : isEs ? 'Artículos' : 'Articles', path: articlesIndexPath },
+            { label: isTa ? 'ஆரோக்கிய உணவுகள்' : isHi ? 'स्वस्थ आहार' : isEs ? 'Alimentos Saludables' : 'Healthy Foods', path: foodsIndexPath },
+            { label: isTa ? 'கட்டுரைகள்' : isHi ? 'लेख' : isEs ? 'Artículos' : 'Articles', path: articlesIndexPath },
             { label: article.category },
           ]}
         />
@@ -287,7 +294,7 @@ export default function ArticleDetailClient({
                   className="w-6 h-6 rounded-full object-contain bg-emerald-50 dark:bg-emerald-950/60 p-0.5"
                 />
                 <span className="text-slate-900 dark:text-white font-bold">
-                  {isHi ? `लेखक: ${article.author.name}` : isEs ? `Por ${article.author.name}` : `By ${article.author.name}`}
+                  {isTa ? `ஆசிரியர்: ${article.author.name}` : isHi ? `लेखक: ${article.author.name}` : isEs ? `Por ${article.author.name}` : `By ${article.author.name}`}
                 </span>
               </div>
             </div>
@@ -310,7 +317,7 @@ export default function ArticleDetailClient({
         <div className="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-3">
             <span className="text-xs font-bold text-slate-700 dark:text-slate-300">
-              {isHi ? 'इस गाइड को साझा करें' : isEs ? 'Compartir esta guía' : 'Share this guide'}
+              {isTa ? 'இந்த வழிகாட்டியைப் பகிர்க' : isHi ? 'इस गाइड को साझा करें' : isEs ? 'Compartir esta guía' : 'Share this guide'}
             </span>
             <div className="flex flex-wrap items-center gap-2">
               <button
@@ -396,7 +403,7 @@ export default function ArticleDetailClient({
               </button>
               {copied && (
                 <span className="text-[11px] font-bold text-emerald-600 animate-fade-in">
-                  {isHi ? 'लिंक कॉपी हो गया!' : isEs ? '¡Enlace copiado!' : 'Copied to clipboard!'}
+                  {isTa ? 'இணைப்பு நகலெடுக்கப்பட்டது!' : isHi ? 'लिंक कॉपी हो गया!' : isEs ? '¡Enlace copiado!' : 'Copied to clipboard!'}
                 </span>
               )}
             </div>
@@ -408,7 +415,7 @@ export default function ArticleDetailClient({
             className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-emerald-200 dark:border-emerald-800/70 bg-emerald-50 dark:bg-emerald-950/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors cursor-pointer shrink-0"
           >
             <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>{isHi ? 'कार्ड साझा करें' : isEs ? 'Compartir Tarjeta' : 'Share Card Template'}</span>
+            <span>{isTa ? 'கார்டைப் பகிர்க' : isHi ? 'कार्ड साझा करें' : isEs ? 'Compartir Tarjeta' : 'Share Card Template'}</span>
           </button>
         </div>
 
@@ -482,7 +489,7 @@ export default function ArticleDetailClient({
                         <Utensils className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                         <div>
                           <span className="font-extrabold text-emerald-800 dark:text-emerald-300 mr-1.5">
-                            {isHi ? 'मुख्य सुझाव:' : isEs ? 'Recomendación Clave:' : 'Best Practice:'}
+                            {isTa ? 'முக்கியப் பரிந்துரை:' : isHi ? 'मुख्य सुझाव:' : isEs ? 'Recomendación Clave:' : 'Best Practice:'}
                           </span>
                           <span>{sec.bestPractice}</span>
                         </div>
@@ -555,7 +562,7 @@ export default function ArticleDetailClient({
                 <div className="flex items-center gap-2">
                   <HelpCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                   <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-                    {isHi ? 'सामान्य प्रश्न (FAQ)' : isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
+                    {isTa ? 'அடிக்கடி கேட்கப்படும் கேள்விகள்' : isHi ? 'सामान्य प्रश्न (FAQ)' : isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
                   </h3>
                 </div>
 
@@ -600,7 +607,7 @@ export default function ArticleDetailClient({
               <div className="flex items-center gap-2 text-emerald-800 dark:text-emerald-300">
                 <CheckCircle2 className="w-5 h-5 fill-emerald-600 text-white" />
                 <h3 className="text-sm font-extrabold uppercase tracking-wider">
-                  {isHi ? 'मुख्य बातें' : isEs ? 'Puntos Clave' : 'Key Takeaways'}
+                  {isTa ? 'முக்கியக் குறிப்புகள்' : isHi ? 'मुख्य बातें' : isEs ? 'Puntos Clave' : 'Key Takeaways'}
                 </h3>
               </div>
               <ul className="space-y-3">
@@ -618,13 +625,13 @@ export default function ArticleDetailClient({
               <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
                 <div className="flex items-center justify-between">
                   <h3 className="text-sm font-extrabold text-slate-900 dark:text-white uppercase tracking-wider">
-                    {isHi ? 'प्रमुख संपूर्ण आहार' : isEs ? 'Alimentos Destacados' : 'Featured Whole Foods'}
+                    {isTa ? 'சிறப்பு முழு உணவுகள்' : isHi ? 'प्रमुख संपूर्ण आहार' : isEs ? 'Alimentos Destacados' : 'Featured Whole Foods'}
                   </h3>
                   <Link
                     href={localizePath('/healthy-foods/fruits', locale)}
                     className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline"
                   >
-                    {isHi ? 'सभी देखें' : isEs ? 'Ver Todos' : 'View All'}
+                    {isTa ? 'அனைத்தும் காண்க' : isHi ? 'सभी देखें' : isEs ? 'Ver Todos' : 'View All'}
                   </Link>
                 </div>
 
@@ -665,13 +672,21 @@ export default function ArticleDetailClient({
             {/* Popular Articles Sidebar */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
               <h3 className="text-sm font-extrabold text-slate-900 dark:text-white uppercase tracking-wider">
-                {isHi ? 'लोकप्रिय लेख' : isEs ? 'Artículos Populares' : 'Popular Articles'}
+                {isTa ? 'பிரபலமான கட்டுரைகள்' : isHi ? 'लोकप्रिय लेख' : isEs ? 'Artículos Populares' : 'Popular Articles'}
               </h3>
               <div className="space-y-3">
                 {sidebarPopularList.map((pop) => (
                   <Link
                     key={pop.id}
-                    href={isHi ? `/hi/articles/${pop.id}/` : isEs ? `/es/articles/${pop.id}/` : `/articles/${pop.id}`}
+                    href={
+                      isTa
+                        ? `/ta/articles/${pop.id}/`
+                        : isHi
+                          ? `/hi/articles/${pop.id}/`
+                          : isEs
+                            ? `/es/articles/${pop.id}/`
+                            : `/articles/${pop.id}`
+                    }
                     className="group flex items-center gap-3 p-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
                   >
                     <div className="w-7 h-7 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-black flex items-center justify-center shrink-0">
@@ -741,8 +756,8 @@ export default function ArticleDetailClient({
         category={article.category}
         tags={modalHighlightTags}
         sharePath={articlePath}
-        modalTitle={isHi ? 'गाइड साझा करें' : isEs ? 'Compartir Guía' : 'Share Guide'}
-        cardLabel={isHi ? 'स्वास्थ्य मार्गदर्शिका' : isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE'}
+        modalTitle={isTa ? 'வழிகாட்டியைப் பகிர்க' : isHi ? 'गाइड साझा करें' : isEs ? 'Compartir Guía' : 'Share Guide'}
+        cardLabel={isTa ? 'ஆரோக்கிய வழிகாட்டி' : isHi ? 'स्वास्थ्य मार्गदर्शिका' : isEs ? 'GUÍA DE SALUD' : 'HEALTH GUIDE'}
       />
     </div>
   );

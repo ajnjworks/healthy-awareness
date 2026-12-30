@@ -34,6 +34,7 @@ import {
 import enLegalData from '../../data/legalData.json';
 import esLegalData from '../../data/locales/es/legalData.json';
 import hiLegalData from '../../data/locales/hi/legalData.json';
+import taLegalData from '../../data/locales/ta/legalData.json';
 
 interface PrivacyPolicyClientProps {
   locale?: SupportedLocale;
@@ -48,9 +49,10 @@ export default function PrivacyPolicyClient({ locale = 'en' }: PrivacyPolicyClie
 
   const isEs = locale === 'es';
   const isHi = locale === 'hi';
-  const legal = isHi ? hiLegalData : isEs ? esLegalData : enLegalData;
+  const isTa = locale === 'ta';
+  const legal = isTa ? taLegalData : isHi ? hiLegalData : isEs ? esLegalData : enLegalData;
   const privacy = legal.privacy;
-  const ui = isHi ? hiLegalData.ui : isEs ? esLegalData.ui : null;
+  const ui = isTa ? taLegalData.ui : isHi ? hiLegalData.ui : isEs ? esLegalData.ui : null;
 
   const handleNavClick = (navItem: string) => {
     setActiveNav(navItem);
@@ -122,7 +124,7 @@ export default function PrivacyPolicyClient({ locale = 'en' }: PrivacyPolicyClie
       />
 
       <main id="main-content" tabIndex={-1} className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
-        <Breadcrumb homeLabel={isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={isHi ? '/hi/' : isEs ? '/es/' : '/'} items={[{ label: privacy.title }]} />
+        <Breadcrumb homeLabel={isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home'} homeHref={isTa ? '/ta/' : isHi ? '/hi/' : isEs ? '/es/' : '/'} items={[{ label: privacy.title }]} />
 
         <HeroBanner
           title={privacy.title}

@@ -20,6 +20,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/compare-foods/`,
     es: `${SITE_URL}/es/compare-foods/`,
     hi: `${SITE_URL}/hi/compare-foods/`,
+    ta: `${SITE_URL}/ta/compare-foods/`,
     'x-default': `${SITE_URL}/compare-foods/`,
   },
 });

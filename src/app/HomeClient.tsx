@@ -63,43 +63,43 @@ export default function HomeClient({
   const handleSelectCategory = (categoryId: string) => {
     setSelectedCategory(categoryId);
     if (categoryId === 'fruits') {
-      router.push('/healthy-foods/fruits');
+      router.push(localizePath('/healthy-foods/fruits', locale));
     } else if (categoryId === 'vegetables') {
-      router.push('/healthy-foods/vegetables');
+      router.push(localizePath('/healthy-foods/vegetables', locale));
     } else if (categoryId === 'greens' || categoryId === 'spinach' || categoryId === 'keeraigal') {
-      router.push('/healthy-foods/greens');
+      router.push(localizePath('/healthy-foods/greens', locale));
     } else if (categoryId === 'grains-cereals' || categoryId === 'grains') {
-      router.push('/healthy-foods/grains-cereals');
+      router.push(localizePath('/healthy-foods/grains-cereals', locale));
     } else if (categoryId === 'groceries') {
-      router.push('/healthy-foods/groceries');
+      router.push(localizePath('/healthy-foods/groceries', locale));
     } else if (categoryId === 'nuts-seeds') {
-      router.push('/healthy-foods/nuts-seeds');
+      router.push(localizePath('/healthy-foods/nuts-seeds', locale));
     } else if (categoryId === 'fishes' || categoryId === 'fish-seafood' || categoryId === 'meat-seafood') {
-      router.push('/healthy-foods/fishes');
+      router.push(localizePath('/healthy-foods/fishes', locale));
     } else if (categoryId === 'meats' || categoryId === 'meat-poultry') {
-      router.push('/healthy-foods/meats');
+      router.push(localizePath('/healthy-foods/meats', locale));
     } else if (categoryId === 'eggs') {
-      router.push('/healthy-foods/eggs');
+      router.push(localizePath('/healthy-foods/eggs', locale));
     } else if (categoryId === 'cooking-oils' || categoryId === 'oils') {
-      router.push('/healthy-foods/cooking-oils');
+      router.push(localizePath('/healthy-foods/cooking-oils', locale));
     } else if (categoryId === 'beverages' || categoryId === 'drinks') {
-      router.push('/healthy-foods/beverages');
+      router.push(localizePath('/healthy-foods/beverages', locale));
     } else if (categoryId === 'sweeteners' || categoryId === 'sugars') {
-      router.push('/healthy-foods/sweeteners');
+      router.push(localizePath('/healthy-foods/sweeteners', locale));
     } else if (categoryId === 'millets') {
-      router.push('/healthy-foods/millets');
+      router.push(localizePath('/healthy-foods/millets', locale));
     } else if (categoryId === 'pulses' || categoryId === 'dals' || categoryId === 'legumes') {
-      router.push('/healthy-foods/pulses');
+      router.push(localizePath('/healthy-foods/pulses', locale));
     } else if (categoryId === 'dairy' || categoryId === 'milk') {
-      router.push('/healthy-foods/dairy');
+      router.push(localizePath('/healthy-foods/dairy', locale));
     } else if (categoryId === 'seeds') {
-      router.push('/healthy-foods/seeds');
+      router.push(localizePath('/healthy-foods/seeds', locale));
     } else if (categoryId === 'spices' || categoryId === 'herbs' || categoryId === 'herbs-spices') {
-      router.push('/healthy-foods/spices');
+      router.push(localizePath('/healthy-foods/spices', locale));
     } else if (categoryId === 'sprouts' || categoryId === 'microgreens') {
-      router.push('/healthy-foods/sprouts');
+      router.push(localizePath('/healthy-foods/sprouts', locale));
     } else {
-      router.push(`/healthy-foods/${categoryId}`);
+      router.push(localizePath(`/healthy-foods/${categoryId}`, locale));
     }
   };
 

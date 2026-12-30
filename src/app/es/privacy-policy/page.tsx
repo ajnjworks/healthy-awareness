@@ -14,6 +14,7 @@ export const metadata: Metadata = createPageMetadata({
     en: `${SITE_URL}/privacy-policy/`,
     es: `${SITE_URL}/es/privacy-policy/`,
     hi: `${SITE_URL}/hi/privacy-policy/`,
+    ta: `${SITE_URL}/ta/privacy-policy/`,
     'x-default': `${SITE_URL}/privacy-policy/`,
   },
 });

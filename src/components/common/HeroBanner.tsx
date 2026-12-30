@@ -57,7 +57,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
           {badge && <div>{badge}</div>}
 
           {typeof title === 'string' ? (
-            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight break-words">
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-snug break-words">
               {title}
             </h1>
           ) : (

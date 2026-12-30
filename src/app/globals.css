@@ -71,6 +71,10 @@ body {
   font-family: var(--font-noto-devanagari), var(--font-geist-sans), sans-serif;
 }
 
+[lang="ta"] {
+  font-family: var(--font-noto-tamil), var(--font-geist-sans), sans-serif;
+}
+
 /* Fluid responsive image safety */
 img, video {
   max-width: 100%;

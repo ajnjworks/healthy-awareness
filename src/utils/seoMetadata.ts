@@ -6,6 +6,7 @@ import { getCategorySlug } from '@/utils/foodUrl';
 import { getRecipeById } from '@/utils/recipeHelper';
 import { isSpanishFoodPublished } from '@/utils/spanishFoodResolver';
 import { isHindiFoodPublished } from '@/utils/hindiFoodResolver';
+import { isTamilFoodPublished } from '@/utils/tamilFoodResolver';
 import { PUBLISHED_LOCALE_ROUTES } from '@/i18n/config';
 import {
   createPageMetadata,
@@ -118,12 +119,14 @@ export function getFoodDetailMetadata(rawId: string, routeCategorySlug?: string)
 
   const hasEsTranslation = isSpanishFoodPublished(id, categorySlug);
   const hasHiTranslation = isHindiFoodPublished(id, categorySlug);
+  const hasTaTranslation = isTamilFoodPublished(id, categorySlug);
   const foodLanguages: Record<string, string> | undefined =
-    hasEsTranslation || hasHiTranslation
+    hasEsTranslation || hasHiTranslation || hasTaTranslation
       ? {
           en: `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
           ...(hasEsTranslation ? { es: `${SITE_URL}/es/healthy-foods/${categorySlug}/${id}/` } : {}),
           ...(hasHiTranslation ? { hi: `${SITE_URL}/hi/healthy-foods/${categorySlug}/${id}/` } : {}),
+          ...(hasTaTranslation ? { ta: `${SITE_URL}/ta/healthy-foods/${categorySlug}/${id}/` } : {}),
           'x-default': `${SITE_URL}/healthy-foods/${categorySlug}/${id}/`,
         }
       : undefined;
@@ -183,12 +186,14 @@ export function getArticleMetadata(rawId: string): Metadata {
 
   const hasEs = PUBLISHED_LOCALE_ROUTES.es.has(`/articles/${id}/`);
   const hasHi = PUBLISHED_LOCALE_ROUTES.hi.has(`/articles/${id}/`);
+  const hasTa = PUBLISHED_LOCALE_ROUTES.ta.has(`/articles/${id}/`);
   const articleLanguages: Record<string, string> | undefined =
-    hasEs || hasHi
+    hasEs || hasHi || hasTa
       ? {
           en: `${SITE_URL}/articles/${id}/`,
           ...(hasEs ? { es: `${SITE_URL}/es/articles/${id}/` } : {}),
           ...(hasHi ? { hi: `${SITE_URL}/hi/articles/${id}/` } : {}),
+          ...(hasTa ? { ta: `${SITE_URL}/ta/articles/${id}/` } : {}),
           'x-default': `${SITE_URL}/articles/${id}/`,
         }
       : undefined;
@@ -219,12 +224,14 @@ export function getRecipeMetadata(rawId: string): Metadata {
 
   const hasEs = PUBLISHED_LOCALE_ROUTES.es.has(`/recipes/${recipe.id}/`);
   const hasHi = PUBLISHED_LOCALE_ROUTES.hi.has(`/recipes/${recipe.id}/`);
+  const hasTa = PUBLISHED_LOCALE_ROUTES.ta.has(`/recipes/${recipe.id}/`);
   const recipeLanguages: Record<string, string> | undefined =
-    hasEs || hasHi
+    hasEs || hasHi || hasTa
       ? {
           en: `${SITE_URL}/recipes/${recipe.id}/`,
           ...(hasEs ? { es: `${SITE_URL}/es/recipes/${recipe.id}/` } : {}),
           ...(hasHi ? { hi: `${SITE_URL}/hi/recipes/${recipe.id}/` } : {}),
+          ...(hasTa ? { ta: `${SITE_URL}/ta/recipes/${recipe.id}/` } : {}),
           'x-default': `${SITE_URL}/recipes/${recipe.id}/`,
         }
       : undefined;

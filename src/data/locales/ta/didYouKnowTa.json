@@ -1,0 +1,368 @@
+{
+  "vegetables": [
+    {
+      "id": "veg-carrot-beta-carotene",
+      "category": "vegetables",
+      "foodName": "கேரட்",
+      "badge": "பீட்டா-கரோட்டின் ஆற்றல்",
+      "nutrientTag": "புரோவைட்டமின் A",
+      "fact": "கேரட்டில் உடல் வைட்டமின் A-ஆக மாற்றும் பீட்டா-கரோட்டின் நிறைந்துள்ளது. கேரட்டை சிறிதளவு ஆலிவ் எண்ணெய் அல்லது நெய்யுடன் இலேசாகச் சமைத்து உண்ணும்போது பீட்டா-கரோட்டின் உறிஞ்சுதல் 300% வரை அதிகரிக்கிறது!",
+      "image": "/vegetables/images/carrot.webp",
+      "foodUrl": "/healthy-foods/vegetables/carrot"
+    },
+    {
+      "id": "veg-spinach-lutein",
+      "category": "vegetables",
+      "foodName": "பசலைக்கீரை",
+      "badge": "கண் மற்றும் விழித்திரைப் பாதுகாப்பு",
+      "nutrientTag": "லூட்டின் & ஜியாக்சாந்தின்",
+      "fact": "பசலைக்கீரையில் உள்ள லூட்டின் மற்றும் ஜியாக்சாந்தின் ஆகிய பாதுகாப்பு கரோட்டினாய்டுகள் கண்களின் விழித்திரையில் சேர்ந்து நீல ஒளி மற்றும் ஆக்ஸிஜனேற்ற அழுத்தத்திலிருந்து கண்களைப் பாதுகாக்கின்றன.",
+      "image": "/vegetables/images/spinach.webp",
+      "foodUrl": "/healthy-foods/vegetables/spinach"
+    },
+    {
+      "id": "veg-broccoli-sulforaphane",
+      "category": "vegetables",
+      "foodName": "புரோக்கோலி",
+      "badge": "செல் சுத்திகரிப்பு",
+      "nutrientTag": "சல்ஃபோராபேன்",
+      "fact": "பச்சையாகவோ அல்லது இலேசாக ஆவியில் வேகவைத்த புரோக்கோலியை மென்று உண்ணும்போது மைரோசினேஸ் நொதி செயல்பட்டு சல்ஃபோராபேன் வெளியாகிறது; இது உடலின் இயற்கை நச்சு நீக்க அமைப்பைத் தூண்டுகிறது.",
+      "image": "/vegetables/images/broccoli.webp",
+      "foodUrl": "/healthy-foods/vegetables/broccoli"
+    },
+    {
+      "id": "veg-garlic-allicin",
+      "category": "vegetables",
+      "foodName": "பூண்டு",
+      "badge": "10-நிமிட செயலூக்க விதி",
+      "nutrientTag": "அலிசின் & பயோஃபிளவனாய்டுகள்",
+      "fact": "பூண்டின் இதயப் பாதுகாப்பு சேர்மமான அலிசின், பூண்டுப் பற்களை நசுக்கிய பிறகே உருவாகிறது. சமைப்பதற்கு முன் நறுக்கிய பூண்டை 10 நிமிடங்கள் வைத்திருந்தால் நொதிகள் முழுமையாகச் செயல்படும்.",
+      "image": "/vegetables/images/garlic.webp",
+      "foodUrl": "/healthy-foods/vegetables/garlic"
+    },
+    {
+      "id": "veg-beetroot-nitric-oxide",
+      "category": "vegetables",
+      "foodName": "பீட்ரூட்",
+      "badge": "இரத்த ஓட்டம் & சகிப்புத்தன்மை",
+      "nutrientTag": "இயற்கை நைட்ரேட்டுகள்",
+      "fact": "பீட்ரூட்டில் உள்ள இயற்கை நைட்ரேட்டுகளை உடல் நைட்ரிக் ஆக்சைடாக மாற்றுகிறது. இது இரத்த நாளங்களைத் தளர்த்தி இரத்த அழுத்தத்தைச் சமப்படுத்தி உடல் ஆற்றலை அதிகரிக்கிறது.",
+      "image": "/vegetables/images/beetroot.webp",
+      "foodUrl": "/healthy-foods/vegetables/beetroot"
+    },
+    {
+      "id": "veg-yellow-cooking-cucumber",
+      "category": "vegetables",
+      "foodName": "மஞ்சள் சமையல் வெள்ளரிக்காய்",
+      "badge": "நீரேற்றம் & நார்ச்சத்து",
+      "nutrientTag": "கரையும் பெக்டின்",
+      "fact": "பாரம்பரிய மஞ்சள் வெள்ளரிக்காயில் 95% நீர்ச்சத்து, கரையும் பெக்டின் மற்றும் இயற்கை எலக்ட்ரோலைட்டுகள் உள்ளன; இது வெயில் காலத்தில் வயிற்றைக் குளிர்ச்சியாகவும் இலேசாகவும் வைத்திருக்க உதவுகிறது.",
+      "image": "/vegetables/images/dosakaya.webp",
+      "foodUrl": "/healthy-foods/vegetables/dosakaya"
+    }
+  ],
+  "greens": [
+    {
+      "id": "greens-moringa-multivitamin",
+      "category": "greens",
+      "foodName": "முருங்கைக் கீரை",
+      "badge": "இயற்கை மல்டிவைட்டமின்",
+      "nutrientTag": "இரும்பு & கால்சியம்",
+      "fact": "புதிய முருங்கைக் கீரையில் ஆரஞ்சுப் பழத்தை விட 7 மடங்கு அதிக வைட்டமின் C, பாலை விட 4 மடங்கு அதிக கால்சியம் மற்றும் அத்தியாவசிய அமினோ அமிலங்கள் நிறைந்துள்ளன.",
+      "image": "/greens/images/moringa-leaves.webp",
+      "foodUrl": "/healthy-foods/greens/moringa-leaves"
+    },
+    {
+      "id": "greens-fenugreek-glucose",
+      "category": "greens",
+      "foodName": "வெந்தயக் கீரை",
+      "badge": "சர்க்கரை சமநிலை",
+      "nutrientTag": "கேலக்டோமன்னன் நார்ச்சத்து",
+      "fact": "வெந்தயக் கீரையில் உள்ள கரையும் கேலக்டோமன்னன் நார்ச்சத்து செரிமானத்தையும் குளுக்கோஸ் உறிஞ்சுதலையும் மெதுவாக்கி உணவுக்குப் பிந்தைய இன்சுலின் உணர்திறனை மேம்படுத்த உதவுகிறது.",
+      "image": "/greens/images/fenugreek-leaves.webp",
+      "foodUrl": "/healthy-foods/greens/fenugreek-leaves"
+    }
+  ],
+  "fruits": [
+    {
+      "id": "fruit-blueberry-neuroprotection",
+      "category": "fruits",
+      "foodName": "புளூபெர்ரி",
+      "badge": "மூளைப் பாதுகாப்பு",
+      "nutrientTag": "ஆந்தோசயனின்",
+      "fact": "புளூபெர்ரியில் உள்ள ஆந்தோசயனின்கள் மூளையின் நினைவாற்றல் பகுதிகளில் செயல்பட்டு நரம்பணுத் தொடர்புகளையும் அறிவாற்றல் தெளிவையும் மேம்படுத்துகின்றன.",
+      "image": "/fruits/images/blueberry.webp",
+      "foodUrl": "/healthy-foods/fruits/blueberry"
+    },
+    {
+      "id": "fruit-avocado-nutrient-booster",
+      "category": "fruits",
+      "foodName": "அவகேடோ",
+      "badge": "ஊட்டச்சத்து உறிஞ்சி",
+      "nutrientTag": "நல்ல ஒற்றை-நிறைவுறா கொழுப்பு",
+      "fact": "பச்சைக் காய்கறி சாலட்டில் பாதி அவகேடோவைச் சேர்ப்பதால் மற்ற காய்கறிகளில் உள்ள கொழுப்பில் கரையும் பீட்டா-கரோட்டின் மற்றும் லூட்டின் உறிஞ்சுதல் 15 மடங்கு வரை அதிகரிக்கக்கூடும்!",
+      "image": "/fruits/images/avocado.webp",
+      "foodUrl": "/healthy-foods/fruits/avocado"
+    },
+    {
+      "id": "fruit-amla-vitamin-c",
+      "category": "fruits",
+      "foodName": "நெல்லிக்காய்",
+      "badge": "20 மடங்கு வைட்டமின் C",
+      "nutrientTag": "அஸ்கார்பிக் அமிலம் & டானின்",
+      "fact": "ஒரு சிறிய நெல்லிக்காயில் பல ஆரஞ்சுப் பழங்களுக்கு இணையான இயற்கை வைட்டமின் C உள்ளது; இதில் உள்ள டானின்கள் இலேசாகச் சமைத்தாலும் வைட்டமின் C சிதையாமல் காக்கின்றன.",
+      "image": "/fruits/images/amla.webp",
+      "foodUrl": "/healthy-foods/fruits/amla"
+    },
+    {
+      "id": "fruit-ice-apple-hydration",
+      "category": "fruits",
+      "foodName": "நுங்கு",
+      "badge": "கோடை குளிர்ச்சி",
+      "nutrientTag": "இயற்கை எலக்ட்ரோலைட்டுகள்",
+      "fact": "இளமையான பனை நுங்கில் தாது எலக்ட்ரோலைட்டுகளும் குளிர்ந்த நீர்ச்சத்தும் நிறைந்துள்ளன; இவை கோடை வெப்பச் சோர்வு, வியர்க்குரு மற்றும் வயிற்று அமிலத்தன்மையைத் தணிக்கின்றன.",
+      "image": "/fruits/images/ice-apple.webp",
+      "foodUrl": "/healthy-foods/fruits/ice-apple"
+    }
+  ],
+  "nuts-seeds": [
+    {
+      "id": "nut-walnut-ala-omega3",
+      "category": "nuts-seeds",
+      "foodName": "வால்நட் (அக்ரூட்)",
+      "badge": "மூளை நலத் தோழன்",
+      "nutrientTag": "தாவர ஒமேகா-3 (ALA)",
+      "fact": "மூளையின் வடிவத்தை ஒத்திருக்கும் வால்நட் மட்டுமே தாவர அடிப்படையிலான ALA ஒமேகா-3 கொழுப்பு அமிலங்களை (ஒரு பரிமாறலில் 2.5 கிராம்) மிக அதிக அளவில் கொண்ட மரக்கொட்டையாகும்.",
+      "image": "/nuts-seeds/images/walnuts.webp",
+      "foodUrl": "/healthy-foods/nuts-seeds/walnut"
+    },
+    {
+      "id": "nut-almond-soaking-benefit",
+      "category": "nuts-seeds",
+      "foodName": "பாதாம்",
+      "badge": "இரவு ஊறவைப்பதன் நன்மை",
+      "nutrientTag": "வைட்டமின் E & மெக்னீசியம்",
+      "fact": "பச்சைப் பாதாமை இரவு முழுவதும் நீரில் ஊறவைப்பதால் பைடிக் அமிலம் மற்றும் நொதித் தடுப்பான்கள் குறைந்து, வைட்டமின் E, துத்தநாகம் மற்றும் மெக்னீசியம் எளிதில் ஜீரணமாகின்றன.",
+      "image": "/nuts-seeds/images/almonds.webp",
+      "foodUrl": "/healthy-foods/nuts-seeds/almond"
+    }
+  ],
+  "seeds": [
+    {
+      "id": "seed-chia-hydrophilic",
+      "category": "seeds",
+      "foodName": "சியா விதைகள்",
+      "badge": "கரையும் ஜெல் அமைப்பு",
+      "nutrientTag": "பிரீபயாடிக் மியூசிலேஜ்",
+      "fact": "சியா விதைகள் தங்கள் எடையை விட 12 மடங்கு அதிக நீரை உறிஞ்சி ஜெல் போல் மாறுகின்றன; இது கார்போஹைட்ரேட் செரிமானத்தை மெதுவாக்கி நீண்ட நேரத் திருப்தியையும் நீரேற்றத்தையும் தருகிறது.",
+      "image": "/seeds/images/chia-seeds.webp",
+      "foodUrl": "/healthy-foods/seeds/chia-seeds"
+    },
+    {
+      "id": "seed-flax-grind-rule",
+      "category": "seeds",
+      "foodName": "ஆளி விதைகள்",
+      "badge": "அரைத்து உண்பதன் அவசியம்",
+      "nutrientTag": "லிக்னன்கள் & ALA",
+      "fact": "முழு ஆளி விதைகளின் கடினமான மேல் உறை காரணமாக அவை செரிக்காமல் வெளியேறக்கூடும். அவற்றின் இதயப் பாதுகாப்பு லிக்னன்களையும் ஒமேகா-3 சத்தையும் பெற உண்பதற்கு முன் அரைத்துப் பயன்படுத்துங்கள்.",
+      "image": "/seeds/images/flax-seeds.webp",
+      "foodUrl": "/healthy-foods/seeds/flax-seeds"
+    }
+  ],
+  "eggs": [
+    {
+      "id": "egg-yolk-choline-brain",
+      "category": "eggs",
+      "foodName": "முழு முட்டை (மஞ்சள் கரு)",
+      "badge": "கோலின் சத்தின் சுரங்கம்",
+      "nutrientTag": "கோலின் & லூட்டின்",
+      "fact": "முட்டையின் மஞ்சள் கருவைத் தவிர்க்காதீர்கள்! முட்டையின் கொழுப்பில் கரையும் வைட்டமின்களும் மூளையின் அசிட்டைல்கோலின் நரம்புக் கடத்திக்குத் தேவையான கோலின் சத்தும் மஞ்சள் கருவிலேயே உள்ளன.",
+      "image": "/eggs/images/pasture-raised-egg.webp",
+      "foodUrl": "/healthy-foods/eggs"
+    }
+  ],
+  "fishes": [
+    {
+      "id": "fish-salmon-astaxanthin",
+      "category": "fishes",
+      "foodName": "காட்டு சால்மன் மீன்",
+      "badge": "அஸ்டாக்சாந்தின் கவசம்",
+      "nutrientTag": "அஸ்டாக்சாந்தின் & ஒமேகா-3",
+      "fact": "சால்மன் மீனின் இளஞ்சிவப்பு நிறத்திற்குக் காரணமான அஸ்டாக்சாந்தின் என்ற கடல்சார் ஆன்டிஆக்ஸிடன்ட் செல்களை ஆக்ஸிஜனேற்ற அழுத்தத்திலிருந்து காப்பதில் மிகுந்த ஆற்றல் வாய்ந்தது.",
+      "image": "/fishes/images/salmon.webp",
+      "foodUrl": "/healthy-foods/fishes/salmon"
+    },
+    {
+      "id": "fish-spiny-loach-calcium",
+      "category": "fishes",
+      "foodName": "அயிரை மீன்",
+      "badge": "இயற்கை கால்சியம்",
+      "nutrientTag": "பாஸ்பரஸ் & இரும்பு",
+      "fact": "மெல்லிய முட்களுடன் முழுமையாகச் சமைக்கப்படும் சிறிய நன்னீர் மீன்கள் ஒரு பரிமாறலில் 280 மி.கி.க்கும் அதிகமான எளிதில் உறிஞ்சப்படும் கால்சியத்தையும் பாஸ்போலிப்பிட்களையும் தருகின்றன.",
+      "image": "/fishes/images/spiny-loach.webp",
+      "foodUrl": "/healthy-foods/fishes/spiny-loach"
+    }
+  ],
+  "millets": [
+    {
+      "id": "millet-ragi-calcium-giant",
+      "category": "millets",
+      "foodName": "கேழ்வரகு (ராகி)",
+      "badge": "தாவர கால்சியம் களஞ்சியம்",
+      "nutrientTag": "344 மி.கி. கால்சியம் / 100 கி",
+      "fact": "கேழ்வரகில் 100 கிராமுக்கு சுமார் 344 மி.கி. கால்சியம் உள்ளது—இது சம அளவு பாலை விட மூன்று மடங்கு அதிகமாகும் மற்றும் எலும்பு உறுதியை மேம்படுத்தச் சிறந்தது.",
+      "image": "/millets/images/finger-millet.webp",
+      "foodUrl": "/healthy-foods/millets/finger-millet"
+    }
+  ],
+  "pulses": [
+    {
+      "id": "pulse-lentil-soaking",
+      "category": "pulses",
+      "foodName": "பருப்பு வகைகள்",
+      "badge": "பைடேஸ் செயலூக்க விதி",
+      "nutrientTag": "சமைப்பதற்கு முன் ஊறவைத்தல்",
+      "fact": "உலர்ந்த பருப்பு வகைகளை 4 முதல் 8 மணி நேரம் ஊறவைப்பதால் பைடேஸ் நொதிகள் செயல்பட்டு பைடிக் அமிலத்தை உடைக்கின்றன; இதனால் வயிற்று உப்புசம் குறைந்து இரும்புச்சத்து உறிஞ்சுதல் அதிகரிக்கிறது.",
+      "image": "/pulses/images/masoor-dal.webp",
+      "foodUrl": "/healthy-foods/pulses"
+    }
+  ],
+  "spices": [
+    {
+      "id": "spice-turmeric-piperine",
+      "category": "spices",
+      "foodName": "மஞ்சள் + கருமிளகு",
+      "badge": "2000% அதிக உறிஞ்சுதல்",
+      "nutrientTag": "குர்குமின் & பைப்பரின்",
+      "fact": "மஞ்சளில் உள்ள குர்குமின் தனியாகக் குறைவாகவே உறிஞ்சப்படுகிறது. அதனுடன் ஒரு சிட்டிகை கருமிளகு (பைப்பரின்) சேர்க்கும்போது உடலில் குர்குமின் உறிஞ்சுதல் 2,000% வரை அதிகரிக்கலாம்!",
+      "image": "/spices/images/turmeric.webp",
+      "foodUrl": "/healthy-foods/spices"
+    }
+  ],
+  "grains-cereals": [
+    {
+      "id": "grains-barley-beta-glucan",
+      "category": "grains-cereals",
+      "foodName": "முழு பார்லி",
+      "badge": "கொழுப்பு சமநிலை",
+      "nutrientTag": "பீட்டா-குளுக்கன் நார்ச்சத்து",
+      "fact": "முழு பார்லியில் உள்ள பீட்டா-குளுக்கன் என்ற கரையும் நார்ச்சத்து செரிமானப் பாதையில் அதிகப்படியான கொழுப்பைப் பிணைத்து இயற்கையாக வெளியேற்ற உதவுகிறது.",
+      "image": "/grains-cereals/images/barley.webp",
+      "foodUrl": "/healthy-foods/grains-cereals/barley"
+    },
+    {
+      "id": "grain-oats-beta-glucan",
+      "category": "grains-cereals",
+      "foodName": "முழு ஓட்ஸ்",
+      "badge": "அவெனந்த்ராமைடு பாதுகாப்பு",
+      "nutrientTag": "கரையும் பீட்டா-குளுக்கன்",
+      "fact": "ஓட்ஸில் உள்ள ஜெல் உருவாக்கும் பீட்டா-குளுக்கன் நார்ச்சத்து சிறுகுடலில் பித்த அமிலங்களுடன் இணைந்து இரத்தத்திலிருந்து அதிகப்படியான LDL கொழுப்பைக் குறைக்க கல்லீரலுக்கு உதவுகிறது.",
+      "image": "/grains-cereals/images/oats.webp",
+      "foodUrl": "/healthy-foods/grains-cereals/oats"
+    }
+  ],
+  "dairy": [
+    {
+      "id": "dairy-curd-probiotic",
+      "category": "dairy",
+      "foodName": "புதிய தயிர்",
+      "badge": "உயிருள்ள புரோபயாடிக்",
+      "nutrientTag": "லாக்டோபேசில்லஸ் நன்மை பாக்டீரியா",
+      "fact": "பாரம்பரியமாக உறை ஊற்றித் தயாரித்த தயிரில் கோடிக்கணக்கான உயிருள்ள லாக்டிக் அமில பாக்டீரியாக்கள் உள்ளன; இவை குடல் சுவரை வலுப்படுத்தி லாக்டோஸை எளிதில் செரிக்க உதவுகின்றன.",
+      "image": "/dairy/images/plain-curd.webp",
+      "foodUrl": "/healthy-foods/dairy"
+    },
+    {
+      "id": "dairy-colostrum-immunoglobulins",
+      "category": "dairy",
+      "foodName": "சீம்பால்",
+      "badge": "இயற்கை நோய் எதிர்ப்பு சத்து",
+      "nutrientTag": "இம்யூனோகுளோபுலின் & லாக்டோஃபெரின்",
+      "fact": "சீம்பாலில் இம்யூனோகுளோபுலின் (IgG) மற்றும் லாக்டோஃபெரின் போன்ற இயற்கைப் புரதங்கள் உள்ளன; இவை குடல் சவ்விற்கு ஊட்டமளித்து நோய் எதிர்ப்பு சக்தியை வலுப்படுத்த உதவுகின்றன.",
+      "image": "/dairy/images/colostrum-milk.webp",
+      "foodUrl": "/healthy-foods/dairy/colostrum-milk"
+    }
+  ],
+  "cooking-oils": [
+    {
+      "id": "oil-cold-pressed-polyphenols",
+      "category": "cooking-oils",
+      "foodName": "செக்கு எண்ணெய் (குளிர் அழுத்தம்)",
+      "badge": "சுத்திகரிக்கப்படாத தூய்மை",
+      "nutrientTag": "இயற்கை டோகோஃபெரால்",
+      "fact": "இரசாயன கரைப்பான்கள் இன்றி 45°C-க்கும் குறைவான வெப்பநிலையில் ஆட்டப்படும் செக்கு எண்ணெய்கள் விதைகளின் 100% இயற்கை வைட்டமின் E மற்றும் ஆன்டிஆக்ஸிடன்ட் பாலிபீனால்களைப் பாதுகாக்கின்றன.",
+      "image": "/cooking-oils/images/groundnut-oil.webp",
+      "foodUrl": "/healthy-foods/cooking-oils"
+    }
+  ],
+  "beverages": [
+    {
+      "id": "bev-palm-nectar-sap",
+      "category": "beverages",
+      "foodName": "புதிய பதநீர்",
+      "badge": "இயற்கை தாவர பானம்",
+      "nutrientTag": "எலக்ட்ரோலைட்டுகள் & வைட்டமின் C",
+      "fact": "அதிகாலையில் பனை மரத்திலிருந்து இறக்கப்படும் நொதிக்காத புதிய பதநீர் பொட்டாசியம், இரும்புச்சத்து மற்றும் இயற்கை தாதுக்கள் நிறைந்த காரத்தன்மை கொண்ட குளிர்ச்சியான பானமாகும்.",
+      "image": "/beverages/images/palm-nectar.webp",
+      "foodUrl": "/healthy-foods/beverages/palm-nectar"
+    }
+  ],
+  "meats": [
+    {
+      "id": "meats-chicken-breast-lean-protein",
+      "category": "meats",
+      "foodName": "சிக்கன் மார்பு இறைச்சி",
+      "badge": "கொழுப்பு குறைந்த தசைப் புரதம்",
+      "nutrientTag": "முழுப் புரதம் & வைட்டமின் B3",
+      "fact": "தோல் நீக்கப்பட்ட சிக்கன் மார்பு இறைச்சி 100 கிராமுக்கு சுமார் 31 கிராம் உயர்தரப் புரதத்தையும் ஆற்றல் வளர்சிதை மாற்றத்திற்கு உதவும் நியாசின் (வைட்டமின் B3) சத்தையும் தருகிறது.",
+      "image": "/meats/images/chicken-breast.webp",
+      "foodUrl": "/healthy-foods/meats/chicken-breast"
+    }
+  ],
+  "sprouts": [
+    {
+      "id": "sprouts-broccoli-sulforaphane",
+      "category": "sprouts",
+      "foodName": "புரோக்கோலி முளைகள்",
+      "badge": "சல்ஃபோராபேன் களஞ்சியம்",
+      "nutrientTag": "குளுக்கோராபனின் & சல்ஃபோராபேன்",
+      "fact": "புரோக்கோலியின் இளமுளைகளில் வளர்ந்த புரோக்கோலியை விட 20 முதல் 50 மடங்கு அதிக குளுக்கோராபனின் உள்ளது; இது செல்களின் பாதுகாப்பு அமைப்பைத் தூண்டுகிறது.",
+      "image": "/sprouts/images/broccoli-sprouts.webp",
+      "foodUrl": "/healthy-foods/sprouts/broccoli-sprouts"
+    },
+    {
+      "id": "sprouts-palmyra-panangkilangu",
+      "category": "sprouts",
+      "foodName": "பனங்கிழங்கு",
+      "badge": "உயர் பிரீபயாடிக் நார்ச்சத்து",
+      "nutrientTag": "நார்ச்சத்து & இரும்பு",
+      "fact": "பனை விதையிலிருந்து மண்ணுக்கு அடியில் வளரும் பனங்கிழங்கு 100 கிராமுக்கு 5 கிராமுக்கு மேல் பிரீபயாடிக் நார்ச்சத்து தந்து மெதுவான செரிமானத்திற்கும் குடல் நலத்திற்கும் உதவுகிறது.",
+      "image": "/sprouts/images/palmyra-sprout.webp",
+      "foodUrl": "/healthy-foods/sprouts/palmyra-sprout"
+    }
+  ],
+  "sweeteners": [
+    {
+      "id": "sweeteners-palm-jaggery-iron",
+      "category": "sweeteners",
+      "foodName": "பனை வெல்லம் (கருப்பட்டி)",
+      "badge": "தாதுக்கள் நிறைந்த இயற்கை இனிப்பு",
+      "nutrientTag": "இயற்கை இரும்பு & பொட்டாசியம்",
+      "fact": "பாரம்பரிய பனை கருப்பட்டி சுத்திகரிக்கப்படாத இயற்கை இனிப்பாகும்; வெள்ளைச் சர்க்கரையை விடக் குறைந்த கிளைசெமிக் தாக்கத்துடன் இயற்கை இரும்புச்சத்தையும் பொட்டாசியத்தையும் கொண்டுள்ளது.",
+      "image": "/sweeteners/images/palm-jaggery.webp",
+      "foodUrl": "/healthy-foods/sweeteners/palm-jaggery"
+    }
+  ],
+  "groceries": [
+    {
+      "id": "groceries-brown-rice-bran",
+      "category": "groceries",
+      "foodName": "கைக்குத்தல் பழுப்பு அரிசி",
+      "badge": "முழு தானிய நார்ச்சத்து",
+      "nutrientTag": "B வைட்டமின்கள் & தாதுக்கள்",
+      "fact": "பாலிஷ் செய்யப்பட்ட வெள்ளை அரிசியைப் போலன்றி, பழுப்பு அரிசியில் தவிட்டும் முளையும் பாதுகாக்கப்படுவதால் 300% அதிக மெக்னீசியமும் சீரான ஆற்றலும் கிடைக்கிறது.",
+      "image": "/groceries/images/brown-rice.webp",
+      "foodUrl": "/healthy-foods/groceries/brown-rice"
+    }
+  ]
+}

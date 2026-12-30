@@ -1,4 +1,4 @@
-export const SUPPORTED_LOCALES = ['en', 'es', 'hi'] as const;
+export const SUPPORTED_LOCALES = ['en', 'es', 'hi', 'ta'] as const;
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
 
 export const DEFAULT_LOCALE: SupportedLocale = 'en';
@@ -36,6 +36,14 @@ export const LOCALE_META: Record<SupportedLocale, LocaleMeta> = {
     pathPrefix: '/hi',
     htmlLang: 'hi',
     ogLocale: 'hi_IN',
+  },
+  ta: {
+    code: 'ta',
+    nativeLabel: 'தமிழ்',
+    shortLabel: 'TA',
+    pathPrefix: '/ta',
+    htmlLang: 'ta',
+    ogLocale: 'ta_IN',
   },
 };
 
@@ -3067,10 +3075,18 @@ export const PUBLISHED_LOCALE_ROUTES: Record<SupportedLocale, Set<string>> = {
     ...SPANISH_ARTICLE_ROUTES,
     ...SPANISH_LEGAL_ROUTES,
   ]),
+  ta: new Set([
+    ...CORE_PUBLISHED_ROUTES,
+    ...SPANISH_CATEGORY_ROUTES,
+    ...SPANISH_TOP_FOOD_ROUTES,
+    ...SPANISH_RECIPE_ROUTES,
+    ...SPANISH_ARTICLE_ROUTES,
+    ...SPANISH_LEGAL_ROUTES,
+  ]),
 };
 
 export function isSupportedLocale(value?: string | null): value is SupportedLocale {
-  return value === 'en' || value === 'es' || value === 'hi';
+  return value === 'en' || value === 'es' || value === 'hi' || value === 'ta';
 }
 
 export function getLocaleFromPathname(pathname?: string | null): SupportedLocale {
