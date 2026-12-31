@@ -52,7 +52,12 @@ import {
   markLocaleSwitchHomePreservation,
   saveLocaleScrollSnapshot,
 } from '@/utils/localeScrollPreserver';
-import { isNonVegCategorySlug, useVegMode } from '@/utils/vegMode';
+import {
+  getLocalizedFoodsMenuStrings,
+  getLocalizedNavCategoryInfo,
+  getLocalizedNavColumnInfo,
+} from '@/utils/navCategoryMeta';
+import { isNonVegCategorySlug, isNonVegRoutePath, useVegMode } from '@/utils/vegMode';
 import enDict from '../../data/i18n/en.json';
 
 interface NavbarProps {
@@ -186,6 +191,8 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'Contact Us', label: activeLocale === 'ta' ? compactTaNavLabels['Contact Us'] : dict.nav.contactUs, path: localizePath('/contact-us', activeLocale) },
   ];
 
+  const foodsMenuStrings = getLocalizedFoodsMenuStrings(activeLocale);
+
   const categorySubmenu = [
     {
       id: 'fruits',
@@ -313,7 +320,17 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: <Sprout className="w-4 h-4 text-emerald-500" />,
       path: '/healthy-foods/sprouts',
     },
-  ];
+  ].map((item) => {
+    const localized = getLocalizedNavCategoryInfo(activeLocale, item.id, {
+      label: item.label,
+      subtitle: item.subtitle,
+    });
+    return {
+      ...item,
+      label: localized.label,
+      subtitle: localized.subtitle,
+    };
+  });
 
   const exploreSubmenu = [
     {
@@ -399,7 +416,17 @@ export const Navbar: React.FC<NavbarProps> = ({
       badgeColor: 'text-purple-700 bg-purple-50 dark:text-purple-300 dark:bg-purple-950/60',
       ids: ['nuts-seeds', 'seeds', 'spices', 'cooking-oils', 'sweeteners'],
     },
-  ];
+  ].map((col, idx) => {
+    const localized = getLocalizedNavColumnInfo(activeLocale, idx, {
+      title: col.title,
+      badge: col.badge,
+    });
+    return {
+      ...col,
+      title: localized.title,
+      badge: localized.badge,
+    };
+  });
 
   const renderLanguageDropdown = (slot: 'desktop' | 'mobile') => {
     const isOpen = languageMenuOpen === slot;
@@ -566,11 +593,16 @@ export const Navbar: React.FC<NavbarProps> = ({
       role="switch"
       aria-checked={vegOnly}
       onClick={() => {
+        const enablingVeg = !vegOnly;
         trackAnalyticsEvent('veg_mode_toggle', {
-          enabled: !vegOnly,
+          enabled: enablingVeg,
           locale: activeLocale,
         });
         toggleVegOnly();
+        if (enablingVeg && isNonVegRoutePath(pathname)) {
+          setMobileMenuOpen(false);
+          router.push(localizePath('/healthy-foods', activeLocale));
+        }
       }}
       title={vegLabelFull}
       aria-label={vegLabelFull}
@@ -639,7 +671,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center justify-between gap-2 xl:gap-3 h-16 lg:h-20">
           {/* Logo */}
           <Link
-            href="/"
+            href={activeLocale === 'en' ? '/' : `${LOCALE_META[activeLocale].pathPrefix}/`}
             onClick={() => onNavClick('Home')}
             aria-label="Healthy Awareness — Go to homepage"
             className="flex items-center gap-1.5 xl:gap-2 cursor-pointer select-none shrink-0 rounded-xl"
@@ -747,10 +779,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                               <div className="flex items-center justify-between px-1 pb-2.5 mb-3 border-b border-slate-100 dark:border-slate-800">
                                 <div className="flex items-center gap-2">
                                   <span className="text-xs font-black uppercase tracking-wider text-slate-800 dark:text-white">
-                                    Healthy Food Categories
+                                    {foodsMenuStrings.heading}
                                   </span>
                                   <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">
-                                    {vegOnly ? 15 : 18} Categories
+                                    {vegOnly ? 15 : 18} {foodsMenuStrings.categoriesSuffix}
                                   </span>
                                 </div>
                                 <Link
@@ -758,7 +790,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                                   onClick={() => setIsOpen(false)}
                                   className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:underline flex items-center gap-1 group"
                                 >
-                                  <span>Browse All Categories</span>
+                                  <span>{foodsMenuStrings.browseAll}</span>
                                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                                 </Link>
                               </div>
@@ -810,7 +842,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                               <div className="flex items-center justify-between px-3.5 py-2 bg-slate-50/90 dark:bg-slate-800/60 rounded-xl border border-slate-100 dark:border-slate-800/80 mt-3">
                                 <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
                                   <Sparkles className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                                  <span>Explore <strong>{siteStats.totalFoods}+</strong> everyday foods curated from trusted nutrition references</span>
+                                  <span>
+                                    {foodsMenuStrings.explorePrefix} <strong>{siteStats.totalFoods}+</strong> {foodsMenuStrings.exploreSuffix}
+                                  </span>
                                 </div>
                                 <div className="flex items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
                                   <Link
@@ -914,9 +948,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             {renderGlobalSearchForm('w-full', 'w-full pl-8 pr-9 py-1.5 text-xs')}
           </div>
 
-          {/* Mobile & Tablet menu (veg + language + theme + hamburger) */}
+          {/* Mobile & Tablet menu (language + theme + hamburger; veg toggle moves next to search on < md) */}
           <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
-            {renderVegToggleButton(true)}
+            <span className="hidden md:inline-flex">{renderVegToggleButton(true)}</span>
             {renderLanguageDropdown('mobile')}
             {renderThemeToggleButton()}
             <button
@@ -932,9 +966,12 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </div>
 
-        {/* Mobile Global Search Bar (< 768px) */}
-        <div className="md:hidden pb-2.5">
-          {renderGlobalSearchForm('w-full', 'w-full pl-9 pr-9 py-2 text-xs sm:text-sm', 'full')}
+        {/* Mobile Global Search Bar + Veg Toggle (< 768px) */}
+        <div className="md:hidden pb-2.5 flex items-center gap-2">
+          <div className="flex-1 min-w-0">
+            {renderGlobalSearchForm('w-full', 'w-full pl-9 pr-9 py-2 text-xs sm:text-sm', 'full')}
+          </div>
+          <div className="shrink-0">{renderVegToggleButton(true)}</div>
         </div>
       </div>
 
@@ -995,7 +1032,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       {items.map((sub) => (
                         <Link
                           key={sub.id}
-                          href={sub.path}
+                          href={localizePath(sub.path, activeLocale)}
                           onClick={() => {
                             onNavClick(sub.label);
                             setMobileMenuOpen(false);

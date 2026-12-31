@@ -360,8 +360,8 @@ export default function RecipeDetailClient({
 
               {/* Featuring Food Card Banner with Direct Food Link */}
               {recipe.foodName && recipe.foodUrl && (
-                <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-200/80 dark:border-emerald-800/80 flex items-center justify-between gap-4">
-                  <div className="flex items-center gap-3">
+                <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-200/80 dark:border-emerald-800/80 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                  <div className="flex items-center gap-3 min-w-0 flex-1">
                     {recipe.foodImage && (
                       <div className="w-10 h-10 rounded-xl overflow-hidden bg-white dark:bg-slate-800 p-0.5 border border-emerald-200 dark:border-emerald-800 shrink-0">
                         <img
@@ -371,18 +371,18 @@ export default function RecipeDetailClient({
                         />
                       </div>
                     )}
-                    <div>
-                      <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
+                    <div className="min-w-0 flex-1">
+                      <span className="block text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
                         {isTa ? 'முக்கிய இயற்கைப் பொருள்' : isHi ? 'प्रमुख प्राकृतिक सामग्री' : isEs ? 'Ingrediente Natural Destacado' : 'Featuring Wholesome Food'}
                       </span>
-                      <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
+                      <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white break-words">
                         {recipe.foodName}
                       </h4>
                     </div>
                   </div>
                   <Link
                     href={recipe.foodUrl}
-                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors shrink-0"
+                    className="self-start sm:self-auto inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs transition-colors shrink-0 whitespace-nowrap"
                   >
                     <span>{isTa ? 'ஊட்டச்சத்து காண்க' : isHi ? 'पोषण देखें' : isEs ? 'Ver Nutrición' : 'View Nutrition'}</span>
                     <ExternalLink className="w-3 h-3" />
@@ -399,12 +399,12 @@ export default function RecipeDetailClient({
           <div className="lg:col-span-5 space-y-6">
             {/* Ingredients Checklist Card */}
             <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2.5">
-                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">
+              <div className="flex items-center justify-between gap-3">
+                <div className="flex items-center gap-2.5 min-w-0 flex-1">
+                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 shrink-0">
                     <Utensils className="w-4 h-4" />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
                       {isTa ? 'தேவையான பொருட்கள்' : isHi ? 'सामग्री' : isEs ? 'Ingredientes' : 'Ingredients'}
                     </h3>
@@ -413,7 +413,7 @@ export default function RecipeDetailClient({
                     </p>
                   </div>
                 </div>
-                <span className="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                <span className="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 shrink-0 whitespace-nowrap">
                   {recipe.servings}
                 </span>
               </div>

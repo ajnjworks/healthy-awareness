@@ -872,8 +872,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
           if (navigator.canShare({ files: [file] })) {
             await navigator.share({
               title: shareTitle,
-              text: fullShareText,
-              url: shareUrl,
+              text: `${shareTitle}\n${shareUrl}`,
               files: [file],
             });
             return;
@@ -896,7 +895,6 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
               await navigator.share({
                 title: shareTitle,
                 text: fullShareText,
-                url: shareUrl,
                 files: [thumbFile],
               });
               return;
@@ -907,7 +905,7 @@ export const ShareFoodModal: React.FC<ShareFoodModalProps> = ({
 
       await navigator.share({
         title: shareTitle,
-        text: shareTextSummary,
+        text: useStatusCard ? shareTitle : shareTextSummary,
         url: shareUrl,
       });
     } catch {

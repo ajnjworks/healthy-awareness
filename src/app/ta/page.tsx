@@ -30,8 +30,8 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function TamilHomePage() {
-  const initialDailyPick = formatFoodForDailyPick('almonds');
-  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id);
+  const initialDailyPick = formatFoodForDailyPick('almonds', 'ta');
+  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'ta');
 
   return (
     <HomeClient

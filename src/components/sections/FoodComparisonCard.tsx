@@ -104,6 +104,139 @@ const FALLBACK_BENCHMARKS: Record<string, FoodComparison> = {
   },
 };
 
+const BENCHMARK_TEXT_TRANSLATIONS: Record<
+  Exclude<SupportedLocale, 'en'>,
+  Array<{ match: (id: string, name: string) => boolean; name: string; bestFor: string }>
+> = {
+  es: [
+    {
+      match: (id, name) => id.startsWith('dormant-seed') || name.toLowerCase().includes('dormant unsprouted seed'),
+      name: 'Semilla Sin Germinar',
+      bestFor: 'Referencia latente (ácido fítico e inhibidores enzimáticos)',
+    },
+    {
+      match: (id, name) => id === 'cold-water' || name.toLowerCase().includes('ice-cold water'),
+      name: 'Agua Helada (<5 °C)',
+      bestFor: 'Enfriamiento deportivo (evitar en comidas)',
+    },
+    {
+      match: (id, name) => id === 'commercial-soda' || name.toLowerCase().includes('soft drink'),
+      name: 'Refresco Comercial / Soda',
+      bestFor: 'Azúcar procesado (perjudicial)',
+    },
+    {
+      match: (id, name) => id === 'greek-yogurt' || name.toLowerCase() === 'greek yogurt',
+      name: 'Yogur Griego',
+      bestFor: 'Probióticos y proteína concentrada',
+    },
+  ],
+  hi: [
+    {
+      match: (id, name) => id.startsWith('dormant-seed') || name.toLowerCase().includes('dormant unsprouted seed'),
+      name: 'बिना अंकुरित बीज',
+      bestFor: 'साधारण बीज (फाइटिक एसिड और एंजाइम अवरोधक युक्त)',
+    },
+    {
+      match: (id, name) => id === 'cold-water' || name.toLowerCase().includes('ice-cold water'),
+      name: 'अत्यंत ठंडा पानी (<5°C)',
+      bestFor: 'तीव्र गर्मी से राहत (भोजन के साथ न पिएँ)',
+    },
+    {
+      match: (id, name) => id === 'commercial-soda' || name.toLowerCase().includes('soft drink'),
+      name: 'बाज़ारी सॉफ्ट ड्रिंक / सोडा',
+      bestFor: 'अधिक प्रसंस्कृत शर्करा (हानिकारक)',
+    },
+    {
+      match: (id, name) => id === 'greek-yogurt' || name.toLowerCase() === 'greek yogurt',
+      name: 'ग्रीक योगर्ट',
+      bestFor: 'प्रोबायोटिक्स और उच्च प्रोटीन',
+    },
+  ],
+  ta: [
+    {
+      match: (id, name) => id.startsWith('dormant-seed') || name.toLowerCase().includes('dormant unsprouted seed'),
+      name: 'முளைக்கட்டாத விதை',
+      bestFor: 'சாதாரண விதை (பைடிக் அமிலம் & நொதித் தடுப்பிகள் கொண்டது)',
+    },
+    {
+      match: (id, name) => id === 'cold-water' || name.toLowerCase().includes('ice-cold water'),
+      name: 'மிகக் குளிர்ந்த நீர் (<5°C)',
+      bestFor: 'அதிக வெப்பம் தணிக்க மட்டும் (உணவுடன் தவிர்க்கவும்)',
+    },
+    {
+      match: (id, name) => id === 'commercial-soda' || name.toLowerCase().includes('soft drink'),
+      name: 'செயற்கை குளிர்பானம் / சோடா',
+      bestFor: 'சுத்திகரிக்கப்பட்ட சர்க்கரை (தீங்கானது)',
+    },
+    {
+      match: (id, name) => id === 'greek-yogurt' || name.toLowerCase() === 'greek yogurt',
+      name: 'கிரீக் யோகர்ட்',
+      bestFor: 'புரோபயாடிக் & செறிவூட்டப்பட்ட புரதம்',
+    },
+  ],
+};
+
+function localizeServingLabel(serving: string, locale: SupportedLocale): string {
+  if (locale === 'en' || !serving) return serving;
+  const s = serving.trim();
+  const low = s.toLowerCase();
+  const prefix = locale === 'ta' ? 'அளவு: ' : locale === 'hi' ? 'मात्रा: ' : 'Porción: ';
+
+  if (low.includes('250ml')) {
+    return locale === 'ta' ? 'அளவு: 250 மி.லி' : locale === 'hi' ? 'मात्रा: 250 मिली' : 'Porción: 250 ml';
+  }
+  if (low.includes('100ml')) {
+    return locale === 'ta' ? 'அளவு: 100 மி.லி' : locale === 'hi' ? 'मात्रा: 100 मिली' : 'Porción: 100 ml';
+  }
+  if (low.includes('micro-portion')) {
+    return locale === 'ta'
+      ? 'அளவு: 100 கி (மூலிகை)'
+      : locale === 'hi'
+      ? 'मात्रा: 100 ग्राम (जड़ी-बूटी)'
+      : 'Porción: 100 g (hierba)';
+  }
+  if (low.includes('fresh')) {
+    return locale === 'ta'
+      ? 'அளவு: 100 கி (புதியது)'
+      : locale === 'hi'
+      ? 'मात्रा: 100 ग्राम (ताज़ा)'
+      : 'Porción: 100 g Fresco';
+  }
+  if (low.includes('dry')) {
+    return locale === 'ta'
+      ? 'அளவு: 100 கி (உலர்)'
+      : locale === 'hi'
+      ? 'मात्रा: 100 ग्राम (सूखा)'
+      : 'Porción: 100 g Seco';
+  }
+  if (low.includes('raw')) {
+    return locale === 'ta'
+      ? 'அளவு: 100 கி (பச்சை)'
+      : locale === 'hi'
+      ? 'मात्रा: 100 ग्राम (कच्चा)'
+      : 'Porción: 100 g Crudo';
+  }
+  if (low.includes('100g')) {
+    return locale === 'ta' ? 'அளவு: 100 கி' : locale === 'hi' ? 'मात्रा: 100 ग्राम' : 'Porción: 100 g';
+  }
+  return s.replace(/^Per\s+/i, prefix);
+}
+
+function localizeComparisonEntry(side: FoodComparison, locale: SupportedLocale): FoodComparison {
+  if (locale === 'en') return side;
+  const id = String(side.id || '').toLowerCase().trim();
+  const name = String(side.name || '');
+  const list = BENCHMARK_TEXT_TRANSLATIONS[locale] || [];
+  const matched = list.find((item) => item.match(id, name));
+
+  return {
+    ...side,
+    name: matched?.name || side.name,
+    bestFor: matched?.bestFor || side.bestFor,
+    serving: localizeServingLabel(side.serving, locale),
+  };
+}
+
 export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
   target,
   competitor,
@@ -116,7 +249,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
   const isHi = locale === 'hi';
   const isTa = locale === 'ta';
   const [isStatusCardOpen, setIsStatusCardOpen] = useState(false);
-  const t = { ...defaultTarget, ...target };
+  const t = localizeComparisonEntry({ ...defaultTarget, ...target }, locale);
   let comp = { ...defaultCompetitor, ...competitor };
 
   // Safety check: ensure target and competitor are never identical
@@ -136,6 +269,7 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
       comp = FALLBACK_BENCHMARKS.walnuts;
     }
   }
+  comp = localizeComparisonEntry(comp, locale);
 
   const comparePath = `${localizePath('/compare-foods', locale)}?foodA=${encodeURIComponent(t.id || 'almonds')}&foodB=${encodeURIComponent(comp.id || 'walnuts')}`;
 
@@ -147,6 +281,27 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
     () => comparedCompetitor || buildComparedFoodFromSummary(comp),
     [comparedCompetitor, comp.id, comp.name, comp.image, comp.calories, comp.protein, comp.fiber, comp.bestFor]
   );
+  const localizeOmegaLabel = (val?: string) => {
+    const raw = (val || 'Low').trim();
+    if (locale === 'en') return raw;
+    const low = raw.toLowerCase();
+    if (low === 'very high' || low === 'high') {
+      return isTa ? 'மிக அதிகம்' : isHi ? 'बहुत अधिक' : 'Muy Alto';
+    }
+    if (low === 'moderate' || low === 'medium') {
+      return isTa ? 'மிதமானது' : isHi ? 'मध्यम' : 'Moderado';
+    }
+    if (low === 'low') {
+      return isTa ? 'குறைவு' : isHi ? 'कम' : 'Bajo';
+    }
+    if (low === 'none' || low === '0' || low === 'trace') {
+      return isTa ? 'இல்லை' : isHi ? 'नहीं' : 'Nulo';
+    }
+    if (low === 'vitamin e rich') {
+      return isTa ? 'வைட்டமின் E மிகுதி' : isHi ? 'विटामिन E युक्त' : 'Rico en Vitamina E';
+    }
+    return raw;
+  };
   const comparisonVerdict = useMemo(
     () => buildComparisonVerdict(comparedA, comparedB),
     [comparedA, comparedB]
@@ -225,9 +380,9 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
           <span className="text-[11px] font-semibold text-slate-500">{t.serving}</span>
         </div>
 
-        {/* VS Badge Floating Centered Between Target and Competitor Foods */}
-        <div className="absolute left-1/2 sm:left-[66.666%] top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 pointer-events-none">
-          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-emerald-600 text-white font-black text-[10px] sm:text-xs flex items-center justify-center shadow-md border-2 border-white dark:border-slate-900">
+        {/* VS Badge Floating Centered Between Target and Competitor Images */}
+        <div className="absolute left-1/2 sm:left-[66.666%] top-11 sm:top-12 -translate-x-1/2 -translate-y-1/2 z-10 pointer-events-none">
+          <div className="min-w-8 h-7 sm:min-w-9 sm:h-8 px-2 rounded-full bg-emerald-600 text-white font-black text-[10px] sm:text-xs flex items-center justify-center shadow-md border-2 border-white dark:border-slate-900 whitespace-nowrap">
             {dict.comparison.vs}
           </div>
         </div>
@@ -251,34 +406,34 @@ export const FoodComparisonCard: React.FC<FoodComparisonCardProps> = ({
 
       {/* Comparison Attribute Table */}
       <div className="space-y-1.5 text-xs sm:text-sm font-medium pt-1">
-        <div className="grid grid-cols-12 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
+        <div className="grid grid-cols-12 gap-2 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
           <span className="col-span-4 text-slate-500 font-semibold">{dict.comparison.calories}</span>
           <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white">{t.calories} kcal</span>
           <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{comp.calories} kcal</span>
         </div>
 
-        <div className="grid grid-cols-12 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
+        <div className="grid grid-cols-12 gap-2 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
           <span className="col-span-4 text-slate-500 font-semibold">{dict.comparison.protein}</span>
           <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white">{t.protein}</span>
           <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{comp.protein}</span>
         </div>
 
-        <div className="grid grid-cols-12 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
+        <div className="grid grid-cols-12 gap-2 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
           <span className="col-span-4 text-slate-500 font-semibold">{dict.comparison.fiber}</span>
           <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white">{t.fiber}</span>
           <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{comp.fiber}</span>
         </div>
 
-        <div className="grid grid-cols-12 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
+        <div className="grid grid-cols-12 gap-2 py-2 border-b border-slate-100 dark:border-slate-800/80 items-center">
           <span className="col-span-4 text-slate-500 font-semibold">{dict.comparison.omega3}</span>
-          <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white">{t.omega3}</span>
-          <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{comp.omega3}</span>
+          <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white">{localizeOmegaLabel(t.omega3)}</span>
+          <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{localizeOmegaLabel(comp.omega3)}</span>
         </div>
 
-        <div className="grid grid-cols-12 py-2 items-center">
+        <div className="grid grid-cols-12 gap-2 py-2 items-center">
           <span className="col-span-4 text-slate-500 font-semibold">{dict.comparison.bestFor}</span>
-          <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white">{t.bestFor}</span>
-          <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300">{comp.bestFor}</span>
+          <span className="col-span-4 font-extrabold text-center text-slate-900 dark:text-white px-1 break-words">{t.bestFor}</span>
+          <span className="col-span-4 font-bold text-center text-slate-600 dark:text-slate-300 px-1 break-words">{comp.bestFor}</span>
         </div>
       </div>
 

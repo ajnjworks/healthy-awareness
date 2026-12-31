@@ -3137,14 +3137,18 @@ export function localizePath(
   path: string,
   locale: SupportedLocale = DEFAULT_LOCALE
 ): string {
-  const clean = path.startsWith('/') ? path : `/${path}`;
+  const [withoutHash, hashPart] = path.split('#');
+  const [pathnamePart, queryPart] = withoutHash.split('?');
+  const suffix = `${queryPart ? `?${queryPart}` : ''}${hashPart ? `#${hashPart}` : ''}`;
+  const clean = pathnamePart.startsWith('/') ? pathnamePart : `/${pathnamePart}`;
   const normalized = clean === '/' ? '/' : `${clean.replace(/\/$/, '')}/`;
   if (locale === DEFAULT_LOCALE) {
-    return clean;
+    return `${clean}${suffix}`;
   }
   const prefix = LOCALE_META[locale].pathPrefix;
   if (PUBLISHED_LOCALE_ROUTES[locale].has(normalized)) {
-    return normalized === '/' ? prefix || '/' : `${prefix}${clean}`;
+    const localized = normalized === '/' ? prefix || '/' : `${prefix}${clean}`;
+    return `${localized}${suffix}`;
   }
-  return clean;
+  return `${clean}${suffix}`;
 }

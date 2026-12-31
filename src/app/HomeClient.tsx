@@ -65,15 +65,15 @@ export default function HomeClient({
       Array.isArray(preserved.trendingIds) &&
       preserved.trendingIds.length > 0
     ) {
-      setDailyPick(formatFoodForDailyPick(preserved.dailyPickId));
+      setDailyPick(formatFoodForDailyPick(preserved.dailyPickId, locale));
       setSelectedFoodId(preserved.selectedFoodId);
-      setTrendingFoods(getTrendingFoodsByIds(preserved.trendingIds));
+      setTrendingFoods(getTrendingFoodsByIds(preserved.trendingIds, locale));
       return;
     }
 
-    const freshPick = getRandomDailyPick(undefined, vegOnly);
-    const freshSpotlight = getRandomDailyPick(freshPick.id, vegOnly);
-    const freshTrending = getRandomTrendingFoods(freshPick.id, vegOnly);
+    const freshPick = getRandomDailyPick(undefined, vegOnly, locale);
+    const freshSpotlight = getRandomDailyPick(freshPick.id, vegOnly, locale);
+    const freshTrending = getRandomTrendingFoods(freshPick.id, vegOnly, locale);
     setDailyPick(freshPick);
     setSelectedFoodId(freshSpotlight.id);
     setTrendingFoods(freshTrending);
@@ -83,7 +83,7 @@ export default function HomeClient({
       selectedFoodId: freshSpotlight.id,
       trendingIds: freshTrending.map((t) => t.id),
     });
-  }, [vegOnly]);
+  }, [vegOnly, locale]);
 
   const handleSearch = (query: string) => {
     setSearchQuery(query);

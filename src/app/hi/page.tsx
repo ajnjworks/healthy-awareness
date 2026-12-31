@@ -30,8 +30,8 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function HindiHomePage() {
-  const initialDailyPick = formatFoodForDailyPick('almonds');
-  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id);
+  const initialDailyPick = formatFoodForDailyPick('almonds', 'hi');
+  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'hi');
 
   return (
     <HomeClient

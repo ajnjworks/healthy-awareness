@@ -63,18 +63,18 @@ export const SortDropdown: React.FC<SortDropdownProps> = ({
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-label={ariaLabel}
-        className={`inline-flex items-center justify-between gap-3 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700/80 px-3.5 py-2 rounded-xl border border-slate-200/90 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500 whitespace-nowrap ${
-          label ? 'min-w-[210px]' : 'min-w-[165px]'
+        className={`inline-flex items-center justify-between gap-2 sm:gap-3 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700/80 px-2.5 sm:px-3.5 py-2 rounded-xl border border-slate-200/90 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500 whitespace-nowrap ${
+          label ? 'min-w-0 sm:min-w-[210px]' : 'min-w-0 sm:min-w-[165px]'
         }`}
       >
-        <span className="inline-flex items-center gap-2 min-w-0">
+        <span className="inline-flex items-center gap-1.5 sm:gap-2 min-w-0">
           <SlidersHorizontal className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 shrink-0" />
           {label && (
             <span className="text-slate-500 dark:text-slate-400 font-semibold hidden sm:inline">
               {label}
             </span>
           )}
-          <span className="font-extrabold text-slate-900 dark:text-white">
+          <span className="font-extrabold text-slate-900 dark:text-white truncate max-w-[130px] sm:max-w-none">
             {selectedOption?.label}
           </span>
         </span>
@@ -91,7 +91,7 @@ export const SortDropdown: React.FC<SortDropdownProps> = ({
           aria-label={ariaLabel}
           className={`absolute ${
             menuAlign === 'left' ? 'left-0' : 'right-0'
-          } mt-2 w-full z-50 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-700 shadow-xl p-1.5 space-y-1`}
+          } mt-2 min-w-[210px] w-max max-w-[calc(100vw-2rem)] sm:w-full z-50 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-700 shadow-xl p-1.5 space-y-1`}
         >
           {options.map((opt) => {
             const isSelected = opt.value === value;

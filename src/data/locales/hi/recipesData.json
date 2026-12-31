@@ -2,7 +2,7 @@
   {
     "id": "green-detox-smoothie",
     "title": "ताज़ा ग्रीन एंटीऑक्सीडेंट स्मूदी",
-    "category": "Breakfast",
+    "category": "नाश्ता",
     "prepTime": "5 मिनट",
     "calories": "110 kcal",
     "difficulty": "आसान",
@@ -14,7 +14,7 @@
   {
     "id": "oats-berry-bowl",
     "title": "ओट्स और बेरी का पौष्टिक बाउल",
-    "category": "Breakfast",
+    "category": "नाश्ता",
     "prepTime": "10 मिनट",
     "calories": "210 kcal",
     "difficulty": "सुपरफूड",
@@ -26,7 +26,7 @@
   {
     "id": "quinoa-veggie-bowl",
     "title": "क्विनोआ और भुनी सब्ज़ियों का बाउल",
-    "category": "Lunch",
+    "category": "दोपहर का भोजन",
     "prepTime": "20 मिनट",
     "calories": "290 kcal",
     "difficulty": "त्वरित",
@@ -38,7 +38,7 @@
   {
     "id": "moong-dal-soup",
     "title": "हल्का मूंग दाल सूप",
-    "category": "Lunch",
+    "category": "दोपहर का भोजन",
     "prepTime": "5 मिनट",
     "calories": "140 kcal",
     "difficulty": "आसान",
@@ -50,7 +50,7 @@
   {
     "id": "stuffed-bell-peppers",
     "title": "क्विनोआ भरवां शिमला मिर्च",
-    "category": "Dinner",
+    "category": "रात्रि भोजन",
     "prepTime": "30 मिनट",
     "calories": "240 kcal",
     "difficulty": "मध्यम",
@@ -62,7 +62,7 @@
   {
     "id": "paneer-tikka",
     "title": "तवा मसाला पनीर टिक्का",
-    "category": "Dinner",
+    "category": "रात्रि भोजन",
     "prepTime": "25 मिनट",
     "calories": "260 kcal",
     "difficulty": "त्वरित",
@@ -74,7 +74,7 @@
   {
     "id": "roasted-chickpeas",
     "title": "कुरकुरे भुने काबुली चने",
-    "category": "Snacks",
+    "category": "स्नैक्स",
     "prepTime": "25 मिनट",
     "calories": "180 kcal",
     "difficulty": "आसान",
@@ -86,7 +86,7 @@
   {
     "id": "fruit-chaat",
     "title": "नींबू मसाला ताज़ा फ्रूट चाट",
-    "category": "Snacks",
+    "category": "स्नैक्स",
     "prepTime": "10 मिनट",
     "calories": "130 kcal",
     "difficulty": "सुपरफूड",
@@ -98,7 +98,7 @@
   {
     "id": "chia-pudding",
     "title": "चिया सीड्स और बेरी पुडिंग",
-    "category": "Desserts",
+    "category": "मीठा",
     "prepTime": "15 मिनट",
     "calories": "190 kcal",
     "difficulty": "आसान",

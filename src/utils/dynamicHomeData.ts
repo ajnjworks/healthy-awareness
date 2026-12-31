@@ -1,8 +1,42 @@
 import homeShowcaseRaw from '../data/homeShowcaseData.json';
+import esSpotlightRaw from '../data/locales/es/homeSpotlightData.json';
+import hiSpotlightRaw from '../data/locales/hi/homeSpotlightData.json';
+import taSpotlightRaw from '../data/locales/ta/homeSpotlightData.json';
 import { ALMONDS_DATA } from '../data/foodsData';
 import { FoodItem } from '../types/food';
+import type { SupportedLocale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/getDictionary';
 
 const productDetailsRaw = homeShowcaseRaw as Record<string, any>;
+const LOCALE_SPOTLIGHT_MAP: Record<Exclude<SupportedLocale, 'en'>, Record<string, any>> = {
+  es: esSpotlightRaw as Record<string, any>,
+  hi: hiSpotlightRaw as Record<string, any>,
+  ta: taSpotlightRaw as Record<string, any>,
+};
+
+function getLocaleSpotlightOverride(foodId: string | undefined, locale: SupportedLocale = 'en') {
+  if (!foodId || locale === 'en') return undefined;
+  const map = LOCALE_SPOTLIGHT_MAP[locale];
+  const key = foodId.toLowerCase().trim();
+  return map?.[key];
+}
+
+function getLocalizedCategoryName(
+  slug: string,
+  fallbackName: string,
+  locale: SupportedLocale = 'en'
+): string {
+  if (locale === 'en') return fallbackName;
+  const dict = getDictionary(locale) as any;
+  return dict?.categoryNames?.[slug] || fallbackName;
+}
+
+function localizeViewsCount(viewsText: string, locale: SupportedLocale = 'en'): string {
+  if (locale === 'en') return viewsText;
+  const unit =
+    locale === 'ta' ? 'பார்வைகள்' : locale === 'hi' ? 'व्यूज़' : locale === 'es' ? 'vistas' : 'views';
+  return String(viewsText || '1.1k views').replace(/\s*views\b/i, ` ${unit}`);
+}
 
 export interface CategoryMeta {
   slug: string;
@@ -149,20 +183,31 @@ function resolveShowcaseRecord(foodId?: string): Record<string, any> | undefined
   );
 }
 
-export function formatFoodForDailyPick(foodId: string): DailyPickItem {
+export function formatFoodForDailyPick(
+  foodId: string,
+  locale: SupportedLocale = 'en'
+): DailyPickItem {
   const rawItem = resolveShowcaseRecord(foodId) || ALMONDS_DATA;
+  const actualId = rawItem.id || foodId;
   const meta = getCategoryMeta(rawItem.category);
+  const override = getLocaleSpotlightOverride(actualId, locale);
+  const localizedCat = getLocalizedCategoryName(meta.slug, meta.name, locale);
+  const localizedBullets =
+    override && Array.isArray(override.benefits) && override.benefits.length >= 4
+      ? override.benefits.slice(0, 4).map((b: any) => b.title || b.desc)
+      : undefined;
+
   return {
-    id: rawItem.id || foodId,
-    name: rawItem.name || 'Almonds',
-    category: meta.name,
+    id: actualId,
+    name: override?.name || rawItem.name || 'Almonds',
+    category: localizedCat,
     categorySlug: meta.slug,
-    categoryDisplayName: meta.name,
-    badge: rawItem.badge || 'Super Food',
+    categoryDisplayName: localizedCat,
+    badge: override?.badge || rawItem.badge || 'Super Food',
     badgeType: rawItem.badgeType || 'superfood',
     rating: rawItem.rating || 5,
     image: rawItem.image || '/nuts-seeds/images/almonds.webp',
-    bullets: getFoodBulletPoints(rawItem),
+    bullets: localizedBullets || getFoodBulletPoints(rawItem),
   };
 }
 
@@ -189,7 +234,11 @@ function isVegShowcaseId(foodId: string): boolean {
   return !NON_VEG_HOME_CATEGORIES.has(slug);
 }
 
-export function getRandomDailyPick(excludeId?: string, vegOnly = false): DailyPickItem {
+export function getRandomDailyPick(
+  excludeId?: string,
+  vegOnly = false,
+  locale: SupportedLocale = 'en'
+): DailyPickItem {
   const excludedRecord = resolveShowcaseRecord(excludeId);
   const excludedActualId = excludedRecord?.id;
   let eligible = excludeId
@@ -203,13 +252,14 @@ export function getRandomDailyPick(excludeId?: string, vegOnly = false): DailyPi
   }
   const randomIndex = Math.floor(Math.random() * eligible.length);
   const selectedId = eligible[randomIndex] || 'almonds';
-  return formatFoodForDailyPick(selectedId);
+  return formatFoodForDailyPick(selectedId, locale);
 }
 
 function buildTrendingFoods(
   chooseFromPool: (candidates: string[], index: number) => string,
   excludeDailyId?: string,
-  vegOnly = false
+  vegOnly = false,
+  locale: SupportedLocale = 'en'
 ): DynamicTrendingItem[] {
   const viewsList = ['1.5k views', '1.3k views', '1.1k views', '980 views', '870 views', '760 views'];
   const excludedActualId = resolveShowcaseRecord(excludeDailyId)?.id;
@@ -231,16 +281,18 @@ function buildTrendingFoods(
     if (seenIds.has(itemId)) return;
     seenIds.add(itemId);
     const meta = getCategoryMeta(raw.category);
+    const override = getLocaleSpotlightOverride(itemId, locale);
+    const rawViews = raw.views
+      ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
+      : (viewsList[index] || '1.1k views');
     results.push({
       id: itemId,
-      name: raw.name || 'Healthy Food',
-      category: meta.name,
+      name: override?.name || raw.name || 'Healthy Food',
+      category: getLocalizedCategoryName(meta.slug, meta.name, locale),
       categorySlug: meta.slug,
-      badge: raw.badge || 'Super Food',
+      badge: override?.badge || raw.badge || 'Super Food',
       badgeType: raw.badgeType || 'superfood',
-      views: raw.views
-        ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
-        : (viewsList[index] || '1.1k views'),
+      views: localizeViewsCount(String(rawViews), locale),
       image: raw.image || '/fruits/images/apple.webp',
     });
   });
@@ -248,19 +300,31 @@ function buildTrendingFoods(
   return results;
 }
 
-export function getInitialTrendingFoods(excludeDailyId?: string, vegOnly = false): DynamicTrendingItem[] {
-  return buildTrendingFoods((candidates) => candidates[0], excludeDailyId, vegOnly);
+export function getInitialTrendingFoods(
+  excludeDailyId?: string,
+  vegOnly = false,
+  locale: SupportedLocale = 'en'
+): DynamicTrendingItem[] {
+  return buildTrendingFoods((candidates) => candidates[0], excludeDailyId, vegOnly, locale);
 }
 
-export function getRandomTrendingFoods(excludeDailyId?: string, vegOnly = false): DynamicTrendingItem[] {
+export function getRandomTrendingFoods(
+  excludeDailyId?: string,
+  vegOnly = false,
+  locale: SupportedLocale = 'en'
+): DynamicTrendingItem[] {
   return buildTrendingFoods(
     (candidates) => candidates[Math.floor(Math.random() * candidates.length)] || candidates[0],
     excludeDailyId,
-    vegOnly
+    vegOnly,
+    locale
   );
 }
 
-export function getTrendingFoodsByIds(ids: string[]): DynamicTrendingItem[] {
+export function getTrendingFoodsByIds(
+  ids: string[],
+  locale: SupportedLocale = 'en'
+): DynamicTrendingItem[] {
   const viewsList = ['1.5k views', '1.3k views', '1.1k views', '980 views', '870 views', '760 views'];
   const seenIds = new Set<string>();
   const items: DynamicTrendingItem[] = [];
@@ -270,52 +334,79 @@ export function getTrendingFoodsByIds(ids: string[]): DynamicTrendingItem[] {
     if (seenIds.has(itemId)) return;
     seenIds.add(itemId);
     const meta = getCategoryMeta(raw.category);
+    const override = getLocaleSpotlightOverride(itemId, locale);
+    const rawViews = raw.views
+      ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
+      : (viewsList[index] || '1.1k views');
     items.push({
       id: itemId,
-      name: raw.name || 'Healthy Food',
-      category: meta.name,
+      name: override?.name || raw.name || 'Healthy Food',
+      category: getLocalizedCategoryName(meta.slug, meta.name, locale),
       categorySlug: meta.slug,
-      badge: raw.badge || 'Super Food',
+      badge: override?.badge || raw.badge || 'Super Food',
       badgeType: raw.badgeType || 'superfood',
-      views: raw.views
-        ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
-        : (viewsList[index] || '1.1k views'),
+      views: localizeViewsCount(String(rawViews), locale),
       image: raw.image || '/fruits/images/apple.webp',
     });
   });
   return items;
 }
 
-export function getShowcaseFood(foodId?: string): FoodItem {
-  if (!foodId) return ALMONDS_DATA;
-  const rawItem = resolveShowcaseRecord(foodId);
+export function getShowcaseFood(foodId?: string, locale: SupportedLocale = 'en'): FoodItem {
+  const rawItem = (foodId ? resolveShowcaseRecord(foodId) : undefined) || ALMONDS_DATA;
+  const actualId = rawItem.id || foodId || 'almonds';
+  const override = getLocaleSpotlightOverride(actualId, locale);
 
-  if (!rawItem) {
-    return ALMONDS_DATA;
-  }
-
-  // Merge defensively with ALMONDS_DATA so all complex interactive sections work reliably
-  const safeBenefits =
+  const rawBenefits =
     Array.isArray(rawItem.benefits) && rawItem.benefits.length >= 3
       ? rawItem.benefits
       : ALMONDS_DATA.benefits;
 
-  const safeNutritionRings =
+  const safeBenefits =
+    override && Array.isArray(override.benefits) && override.benefits.length > 0
+      ? override.benefits.map((b: any, idx: number) => ({
+          ...(rawBenefits[idx] || {}),
+          title: b.title,
+          description: b.desc,
+          desc: b.desc,
+        }))
+      : rawBenefits;
+
+  const baseRings =
     Array.isArray(rawItem.nutritionRings) && rawItem.nutritionRings.length > 0
       ? rawItem.nutritionRings
       : ALMONDS_DATA.nutritionRings;
 
-  const safeQuickNutrients =
+  const safeNutritionRings =
+    override && Array.isArray(override.ringLabels)
+      ? baseRings.map((ring: any, idx: number) => ({
+          ...ring,
+          label: override.ringLabels[idx] || ring.label,
+        }))
+      : baseRings;
+
+  const baseQuick =
     Array.isArray(rawItem.quickNutrients) && rawItem.quickNutrients.length > 0
       ? rawItem.quickNutrients
       : ALMONDS_DATA.quickNutrients;
 
-  const safeComparison =
+  const safeQuickNutrients =
+    override && Array.isArray(override.quickLabels)
+      ? baseQuick.map((q: any, idx: number) => ({
+          ...q,
+          label: override.quickLabels[idx] || q.label,
+        }))
+      : baseQuick;
+
+  const rawComparison =
     rawItem.comparison && rawItem.comparison.target && rawItem.comparison.competitor
       ? rawItem.comparison
       : {
           target: {
+            id: actualId,
             name: rawItem.name || 'Selected Food',
+            serving: 'Per 100g',
+            image: rawItem.image,
             calories: rawItem.calories || '120 kcal',
             protein: '3.5g',
             fiber: '4.0g',
@@ -324,8 +415,37 @@ export function getShowcaseFood(foodId?: string): FoodItem {
           competitor: ALMONDS_DATA.comparison.competitor,
         };
 
+  const localizeComparisonSide = (side: any, sideOverride?: any) => {
+    if (!side) return side;
+    const compId = String(side.id || '').toLowerCase().trim();
+    const resolvedSide = sideOverride || getLocaleSpotlightOverride(compId, locale);
+    const localizedServing =
+      locale !== 'en' && typeof side.serving === 'string'
+        ? side.serving.replace(
+            /^Per /i,
+            locale === 'ta' ? 'அளவு: ' : locale === 'hi' ? 'मात्रा: ' : 'Porción: '
+          )
+        : side.serving;
+    return {
+      ...side,
+      ...(resolvedSide?.name ? { name: resolvedSide.name } : {}),
+      serving: localizedServing,
+      bestFor: resolvedSide?.comparisonBestFor || resolvedSide?.bestFor || side.bestFor,
+    };
+  };
+
+  const safeComparison = {
+    target: localizeComparisonSide(
+      { ...rawComparison.target, id: rawComparison.target?.id || actualId },
+      override
+    ),
+    competitor: localizeComparisonSide(rawComparison.competitor),
+  };
+
   const safeBestTime =
-    rawItem.bestTime && typeof rawItem.bestTime === 'object'
+    override?.bestTime && typeof override.bestTime === 'object' && Object.keys(override.bestTime).length > 0
+      ? override.bestTime
+      : rawItem.bestTime && typeof rawItem.bestTime === 'object'
       ? rawItem.bestTime
       : typeof rawItem.bestTime === 'string' && rawItem.bestTime.trim().length > 0
       ? { afternoon: rawItem.bestTime.trim() }
@@ -334,6 +454,17 @@ export function getShowcaseFood(foodId?: string): FoodItem {
   return {
     ...ALMONDS_DATA,
     ...rawItem,
+    ...(override
+      ? {
+          name: override.name || rawItem.name,
+          badge: override.badge || rawItem.badge,
+          type: override.type || rawItem.type,
+          origin: override.origin || rawItem.origin,
+          bestFor: override.bestFor || rawItem.bestFor,
+          description: override.description || rawItem.description,
+          ...(Array.isArray(override.recipes) ? { recipes: override.recipes } : {}),
+        }
+      : {}),
     benefits: safeBenefits,
     nutritionRings: safeNutritionRings,
     quickNutrients: safeQuickNutrients,

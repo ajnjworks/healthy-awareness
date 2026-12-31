@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import ogImageDimsRaw from '@/data/ogImageDims.json';
 
 const isGithubActions = process.env.GITHUB_ACTIONS === 'true';
 const repoFullName = process.env.GITHUB_REPOSITORY || 'ajnjworks/healthy-awareness';
@@ -19,6 +20,38 @@ export const SITE_URL =
     : serverSiteUrl;
 export const SITE_NAME = 'Healthy Awareness';
 export const DEFAULT_OG_IMAGE = '/images/hero-banner.webp';
+
+const OG_IMAGE_DIMS = ogImageDimsRaw as Record<string, number[]>;
+
+/**
+ * Resolves a page or food asset path to a WhatsApp/Meta-compatible JPEG Open Graph image
+ * with explicit dimensions and MIME type.
+ */
+export function resolveOgImageInfo(image = DEFAULT_OG_IMAGE): {
+  url: string;
+  width?: number;
+  height?: number;
+  type?: string;
+} {
+  const clean = (image || DEFAULT_OG_IMAGE).trim();
+  if (/^https?:\/\//i.test(clean)) {
+    return { url: clean };
+  }
+  const normalized = clean.startsWith('/') ? clean : `/${clean}`;
+  if (/\.webp$/i.test(normalized) && !normalized.startsWith('/og/')) {
+    const dims = OG_IMAGE_DIMS[normalized] ?? [800, 800];
+    const ogPath = `/og${normalized.replace(/\.webp$/i, '.jpg')}`;
+    return {
+      url: `${SITE_URL}${ogPath}`,
+      width: dims[0],
+      height: dims[1],
+      type: 'image/jpeg',
+    };
+  }
+  return {
+    url: `${SITE_URL}${normalized}`,
+  };
+}
 
 /**
  * Builds a deterministic absolute URL using the configured build-time site URL
@@ -83,7 +116,7 @@ export function createPageMetadata({
     normalizedPath === '/'
       ? SITE_URL
       : `${SITE_URL}${normalizedPath.replace(/\/$/, '')}/`;
-  const imageUrl = image.startsWith('http') ? image : `${SITE_URL}${image}`;
+  const ogImage = resolveOgImageInfo(image);
 
   return {
     title,
@@ -115,7 +148,10 @@ export function createPageMetadata({
       type,
       images: [
         {
-          url: imageUrl,
+          url: ogImage.url,
+          ...(ogImage.width ? { width: ogImage.width } : {}),
+          ...(ogImage.height ? { height: ogImage.height } : {}),
+          ...(ogImage.type ? { type: ogImage.type } : {}),
           alt: title,
         },
       ],
@@ -124,7 +160,7 @@ export function createPageMetadata({
       card: 'summary_large_image',
       title: `${title} | ${SITE_NAME}`,
       description,
-      images: [imageUrl],
+      images: [ogImage.url],
     },
   };
 }

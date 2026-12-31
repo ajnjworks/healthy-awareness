@@ -21,6 +21,7 @@ import { SortDropdown, type SortOption } from '@/components/ui/SortDropdown';
 import { useTheme } from '@/utils/useTheme';
 import { scoreSmartMatch } from '@/utils/smartSearchMatcher';
 import { isNonVegCategorySlug, useVegMode } from '@/utils/vegMode';
+import { compareAbcBeveragePriority } from '@/utils/beveragesPriority';
 import type {
   TamilCategoryFoodCard,
   TamilCategoryMeta,
@@ -46,8 +47,12 @@ export default function TamilCategoryClient({
   const { darkMode, toggleDarkMode } = useTheme();
   const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Foods');
+  const isBeverages = meta.slug === 'beverages';
+  const sortOptions: SortOption[] = isBeverages
+    ? [{ value: 'featured', label: 'சிறப்புத் தேர்வு (ABC)' }, ...SORT_OPTIONS]
+    : SORT_OPTIONS;
   const [searchQuery, setSearchQuery] = useState('');
-  const [sortBy, setSortBy] = useState('score');
+  const [sortBy, setSortBy] = useState(isBeverages ? 'featured' : 'score');
 
   const filteredFoods = useMemo(() => {
     const q = searchQuery.trim();
@@ -65,9 +70,13 @@ export default function TamilCategoryClient({
     return [...list].sort((a, b) => {
       if (sortBy === 'name') return a.name.localeCompare(b.name, 'ta');
       if (sortBy === 'name-desc') return b.name.localeCompare(a.name, 'ta');
+      if (sortBy === 'featured' && isBeverages) {
+        const abcCmp = compareAbcBeveragePriority(a.id, b.id);
+        if (abcCmp !== 0) return abcCmp;
+      }
       return b.score - a.score || a.name.localeCompare(b.name, 'ta');
     });
-  }, [foods, searchQuery, sortBy]);
+  }, [foods, searchQuery, sortBy, isBeverages]);
 
   const visibleCategories = vegOnly
     ? allCategories.filter((c) => !isNonVegCategorySlug(c.slug))
@@ -156,7 +165,7 @@ export default function TamilCategoryClient({
                 <SortDropdown
                   value={sortBy}
                   onChange={setSortBy}
-                  options={SORT_OPTIONS}
+                  options={sortOptions}
                   label="வரிசைப்படுத்து:"
                   ariaLabel={`${meta.name} வரிசைப்படுத்து`}
                 />

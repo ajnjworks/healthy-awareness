@@ -89,10 +89,20 @@ export default function SeasonalFoodsClient({
   };
 
   const activeSeason = seasonalRaw.seasons.find((s) => s.id === activeTab) || seasonalRaw.seasons[0];
+  const activeSeasonIndex = seasonalRaw.seasons.findIndex((s) => s.id === activeSeason.id);
+  const nextSeason =
+    seasonalRaw.seasons[(activeSeasonIndex + 1) % seasonalRaw.seasons.length] || seasonalRaw.seasons[0];
   const hasMoreSeasonFoods = activeSeason.foods.length > INITIAL_SEASON_FOODS;
   const displayedSeasonFoods = showAllSeasonFoods
     ? activeSeason.foods
     : activeSeason.foods.slice(0, INITIAL_SEASON_FOODS);
+
+  const handleExploreNextSeason = () => {
+    selectSeason(nextSeason.id);
+    if (typeof document !== 'undefined') {
+      document.getElementById('season-tabs-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
   const getSeasonIcon = (iconName: string, className = 'w-4 h-4') => {
     switch (iconName) {
@@ -177,20 +187,20 @@ export default function SeasonalFoodsClient({
             </div>
           }
           extraContent={
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 pt-2">
               {seasonalRaw.hero.badges.map((badge) => (
                 <div
                   key={badge.id}
-                  className="flex flex-col items-start p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 space-y-1.5"
+                  className="flex flex-col items-start p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 space-y-1.5 min-w-0"
                 >
-                  <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/80">
+                  <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/80 shrink-0">
                     {getBadgeIcon(badge.icon)}
                   </div>
-                  <div>
-                    <h4 className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug">
+                  <div className="min-w-0 w-full">
+                    <h4 className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug break-words">
                       {badge.label}
                     </h4>
-                    <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium leading-tight">
+                    <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium leading-tight break-words">
                       {badge.desc}
                     </p>
                   </div>
@@ -211,23 +221,23 @@ export default function SeasonalFoodsClient({
         />
 
         {/* 2. SEASON TABS BAR */}
-        <div className="bg-white dark:bg-slate-900 p-2 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-3 gap-2">
+        <div id="season-tabs-bar" className="scroll-mt-24 bg-white dark:bg-slate-900 p-2 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm grid grid-cols-3 gap-2">
           {seasonalRaw.seasons.map((season) => {
             const isSelected = activeTab === season.id;
             return (
               <button
                 key={season.id}
                 onClick={() => selectSeason(season.id)}
-                className={`flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-xs sm:text-sm font-extrabold transition-all cursor-pointer ${
+                className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2.5 sm:py-3 px-2 sm:px-4 rounded-xl text-[11px] sm:text-sm font-extrabold transition-all cursor-pointer min-w-0 text-center ${
                   isSelected
                     ? 'bg-emerald-50 text-emerald-700 border-2 border-emerald-500 dark:bg-emerald-950/80 dark:text-emerald-300 shadow-xs'
                     : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800/60'
                 }`}
               >
-                {getSeasonIcon(season.icon, `w-4 h-4 ${isSelected ? 'text-amber-500 fill-amber-500' : 'text-slate-400'}`)}
-                <div className="flex flex-col sm:flex-row sm:items-center gap-0.5 sm:gap-1 text-left sm:text-center">
-                  <span>{season.name}</span>
-                  <span className="text-[10px] sm:text-xs font-normal opacity-80">({season.months})</span>
+                {getSeasonIcon(season.icon, `w-4 h-4 shrink-0 ${isSelected ? 'text-amber-500 fill-amber-500' : 'text-slate-400'}`)}
+                <div className="flex flex-col sm:flex-row sm:items-center gap-0.5 sm:gap-1 text-center min-w-0 w-full sm:w-auto">
+                  <span className="leading-tight break-words">{season.name}</span>
+                  <span className="text-[9.5px] sm:text-xs font-normal opacity-80 leading-tight break-words">({season.months})</span>
                 </div>
               </button>
             );
@@ -302,23 +312,26 @@ export default function SeasonalFoodsClient({
                 ))}
               </div>
 
-              {hasMoreSeasonFoods && (
+              {(hasMoreSeasonFoods || showAllSeasonFoods) && (
                 <div className="flex justify-center pt-2">
                   <button
                     type="button"
-                    aria-expanded={showAllSeasonFoods}
-                    onClick={() => setShowAllSeasonFoods((prev) => !prev)}
+                    onClick={
+                      showAllSeasonFoods
+                        ? handleExploreNextSeason
+                        : () => setShowAllSeasonFoods(true)
+                    }
                     className="inline-flex items-center gap-1.5 px-6 py-2.5 rounded-full border border-emerald-500 text-emerald-700 dark:text-emerald-400 text-xs font-bold hover:bg-emerald-50 dark:hover:bg-emerald-950/60 transition-colors shadow-xs cursor-pointer"
                   >
                     <span>
                       {showAllSeasonFoods
                         ? isTa
-                          ? 'குறைவாகக் காட்டு'
+                          ? `${nextSeason.name} உணவுகளை ஆராய்க`
                           : isHi
-                          ? 'कम दिखाएँ'
+                          ? `${nextSeason.name} के खाद्य पदार्थ देखें`
                           : isEs
-                            ? 'Mostrar Menos'
-                            : `Show Fewer ${activeSeason.name} Foods`
+                            ? `Explorar Alimentos de ${nextSeason.name}`
+                            : `Explore ${nextSeason.name} Foods`
                         : isTa
                           ? `${activeSeason.name} — அனைத்து ${activeSeason.foods.length} உணவுகளையும் காண்க`
                           : isHi
@@ -327,7 +340,7 @@ export default function SeasonalFoodsClient({
                             ? `Ver Todos los Alimentos de ${activeSeason.name} (${activeSeason.foods.length})`
                             : `View All ${activeSeason.name} Foods (${activeSeason.foods.length})`}
                     </span>
-                    <ArrowRight className={`w-3.5 h-3.5 transition-transform ${showAllSeasonFoods ? '-rotate-90' : ''}`} />
+                    <ArrowRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
               )}

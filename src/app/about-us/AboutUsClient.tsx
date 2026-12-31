@@ -166,7 +166,13 @@ export default function AboutUsClient({
           leftSpanCols="lg:col-span-6"
           rightSpanCols="lg:col-span-6"
           title={
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-[1.15]">
+            <h1
+              className={`font-black tracking-tight text-slate-900 dark:text-white break-words ${
+                isTa || isHi
+                  ? 'text-xl sm:text-2xl lg:text-3xl leading-[1.28]'
+                  : 'text-2xl sm:text-3xl lg:text-4xl leading-snug'
+              }`}
+            >
               {aboutData.hero.title}{' '}
               <span className="text-emerald-600 dark:text-emerald-400">
                 {aboutData.hero.titleHighlight}
@@ -179,12 +185,12 @@ export default function AboutUsClient({
               {aboutData.hero.badges.map((badge) => (
                 <div
                   key={badge.id}
-                  className="flex flex-col items-center text-center p-3 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/40 space-y-2"
+                  className="flex flex-col items-center text-center p-3 rounded-2xl bg-emerald-50/60 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/40 space-y-2 min-w-0"
                 >
-                  <div className="p-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-300">
+                  <div className="p-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-300 shrink-0">
                     {renderBadgeIcon(badge.icon)}
                   </div>
-                  <span className="text-xs font-bold text-slate-800 dark:text-slate-200 leading-tight">
+                  <span className="text-xs font-bold text-slate-800 dark:text-slate-200 leading-tight break-words w-full">
                     {badge.label}
                   </span>
                 </div>
@@ -229,7 +235,13 @@ export default function AboutUsClient({
                 </span>
               </div>
 
-              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight leading-snug">
+              <h2
+                className={`font-black text-slate-900 dark:text-white tracking-tight ${
+                  isTa || isHi
+                    ? 'text-xl sm:text-2xl lg:text-[1.75rem] leading-[1.3]'
+                    : 'text-2xl sm:text-3xl leading-snug'
+                }`}
+              >
                 {aboutData.purpose.title}
               </h2>
 
@@ -355,21 +367,21 @@ export default function AboutUsClient({
             <span>🌿</span>
           </h3>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-3.5">
             {aboutData.whatWeProvide.map((item, idx) => {
               const style = PROVIDE_CARD_STYLES[idx % PROVIDE_CARD_STYLES.length];
               return (
                 <div
                   key={item.id}
-                  className={`p-3.5 rounded-2xl flex flex-col items-center text-center space-y-2 ${style.box}`}
+                  className={`p-3 sm:p-3.5 rounded-2xl flex flex-col items-center text-center space-y-2 min-w-0 ${style.box}`}
                 >
-                  <div className={`p-2.5 rounded-full ${style.iconBg}`}>
+                  <div className={`p-2.5 rounded-full shrink-0 ${style.iconBg}`}>
                     {renderBadgeIcon(item.icon)}
                   </div>
-                  <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
+                  <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white break-words w-full">
                     {item.title}
                   </h4>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium break-words w-full">
                     {item.description}
                   </p>
                 </div>
@@ -397,7 +409,13 @@ export default function AboutUsClient({
 
             {/* Center Content & Button (5 cols) */}
             <div className="lg:col-span-5 space-y-4 text-left">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
+              <h2
+                className={`font-black text-slate-900 dark:text-white tracking-tight ${
+                  isTa || isHi
+                    ? 'text-xl sm:text-2xl lg:text-3xl leading-[1.28]'
+                    : 'text-2xl sm:text-3xl lg:text-4xl leading-tight'
+                }`}
+              >
                 {aboutData.cta.title}{' '}
                 <span className="text-emerald-600 dark:text-emerald-400">
                   {aboutData.cta.titleHighlight}
@@ -420,16 +438,16 @@ export default function AboutUsClient({
             </div>
 
             {/* Right 4 Lifestyle Badges (4 cols) */}
-            <div className="lg:col-span-4 grid grid-cols-2 gap-3">
+            <div className="lg:col-span-4 grid grid-cols-2 gap-2.5 sm:gap-3">
               {aboutData.cta.pills.map((pill, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center gap-2.5 p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 shadow-2xs"
+                  className="flex flex-col sm:flex-row items-center text-center sm:text-left gap-2 sm:gap-2.5 p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 shadow-2xs min-w-0"
                 >
-                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300">
+                  <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                     {renderBadgeIcon(pill.icon, 'w-4 h-4')}
                   </div>
-                  <span className="text-xs font-bold text-slate-800 dark:text-slate-200">
+                  <span className="text-xs font-bold text-slate-800 dark:text-slate-200 leading-snug break-words min-w-0">
                     {pill.label}
                   </span>
                 </div>
@@ -450,23 +468,23 @@ export default function AboutUsClient({
               : 'Healthy Awareness in Numbers'}
           </h3>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {aboutData.stats.map((stat, idx) => {
               const isGoalCard = idx === aboutData.stats.length - 1;
               return (
                 <div
                   key={idx}
-                  className="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex items-center gap-4"
+                  className="bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row items-center text-center sm:text-left gap-2.5 sm:gap-4 min-w-0"
                 >
-                  <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
+                  <div className="p-2.5 sm:p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                     {renderBadgeIcon(stat.icon, `w-6 h-6 ${isGoalCard ? 'fill-emerald-600 text-emerald-600' : ''}`)}
                   </div>
-                  <div className="text-left space-y-0.5">
+                  <div className="space-y-0.5 min-w-0 w-full flex-1">
                     <span
                       className={
                         isGoalCard
-                          ? 'block text-xs font-extrabold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider'
-                          : 'block text-xl sm:text-2xl font-black text-slate-900 dark:text-white'
+                          ? 'block text-xs font-extrabold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider break-words'
+                          : 'block text-xl sm:text-2xl font-black text-slate-900 dark:text-white break-words'
                       }
                     >
                       {stat.number}
@@ -474,8 +492,8 @@ export default function AboutUsClient({
                     <span
                       className={
                         isGoalCard
-                          ? 'text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white'
-                          : 'text-xs font-semibold text-slate-500 dark:text-slate-400'
+                          ? 'block text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white leading-snug break-words'
+                          : 'block text-xs font-semibold text-slate-500 dark:text-slate-400 leading-snug break-words'
                       }
                     >
                       {stat.label}

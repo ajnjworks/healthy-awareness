@@ -24,6 +24,9 @@ import {
   Lightbulb,
   ChevronDown,
   ArrowRight,
+  Copy,
+  Check,
+  ExternalLink,
 } from 'lucide-react';
 
 import enContactData from '../../data/contactUsData.json';
@@ -71,6 +74,17 @@ export default function ContactUsClient({
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [emailCopied, setEmailCopied] = useState(false);
+
+  const handleCopyContactEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(contactData.info.email.address);
+      setEmailCopied(true);
+      setTimeout(() => setEmailCopied(false), 2200);
+    } catch {
+      // Ignore if clipboard blocked
+    }
+  };
 
   const homePath = localizePath('/', locale);
   const foodsPath = localizePath('/healthy-foods', locale);
@@ -233,8 +247,14 @@ export default function ContactUsClient({
         }),
       });
 
-      if (!response.ok) {
-        throw new Error(`Submission failed with status ${response.status}`);
+      const resData = (await response.json().catch(() => null)) as {
+        success?: boolean | string;
+        message?: string;
+      } | null;
+
+      if (!response.ok || resData?.success === false || resData?.success === 'false') {
+        const serverMsg = String(resData?.message || '').trim();
+        throw new Error(serverMsg || `Submission failed with status ${response.status}`);
       }
 
       setIsSubmitted(true);
@@ -250,9 +270,19 @@ export default function ContactUsClient({
         agree: true,
       });
       router.push(localizePath('/thank-you', locale));
-    } catch {
+    } catch (err) {
+      const errMsg = err instanceof Error ? err.message : '';
+      const needsActivation = /activat/i.test(errMsg);
       setSubmitError(
-        isTa
+        needsActivation
+          ? isTa
+            ? 'இந்த தளத்திற்கான படிவத்தை செயல்படுத்த ajnjworks@gmail.com மின்னஞ்சலுக்கு அனுப்பப்பட்ட FormSubmit உறுதிப்படுத்தல் இணைப்பை முதலில் கிளிக் செய்யவும்.'
+            : isHi
+            ? 'इस डोमेन पर फ़ॉर्म सक्रिय करने के लिए कृपया ajnjworks@gmail.com पर भेजे गए FormSubmit सत्यापन लिंक पर क्लिक करें।'
+            : isEs
+              ? 'Activa el formulario haciendo clic en el enlace de confirmación de FormSubmit enviado al correo receptor, o escribe a contact@healthyfoodawareness.com.'
+              : 'Form activation required for this domain — please check the recipient inbox (including Spam) and click the FormSubmit "Activate Form" link, or email contact@healthyfoodawareness.com directly.'
+          : isTa
           ? 'தற்போது செய்தியை அனுப்ப முடியவில்லை. தயவுசெய்து மீண்டும் முயற்சிக்கவும் அல்லது contact@healthyfoodawareness.com முகவரிக்கு நேரடியாக மின்னஞ்சல் அனுப்பவும்.'
           : isHi
           ? 'इस समय संदेश नहीं भेजा जा सका। कृपया पुनः प्रयास करें या सीधे contact@healthyfoodawareness.com पर ईमेल करें।'
@@ -318,21 +348,21 @@ export default function ContactUsClient({
           title={contactData.hero.title}
           subtitle={contactData.hero.subtitle}
           extraContent={
-            <div className="flex flex-wrap items-center gap-6 sm:gap-8 pt-2">
-              <div className="flex items-center gap-3.5 pr-6 sm:pr-8 border-r border-slate-200/80 dark:border-slate-800">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center gap-4 sm:gap-8 pt-2">
+              <div className="flex items-center gap-3.5 sm:pr-8 sm:border-r border-slate-200/80 dark:border-slate-800">
                 <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-200/90 dark:border-slate-700/80 flex items-center justify-center shrink-0">
                   <Headphones className="w-5 h-5 text-emerald-700 dark:text-emerald-400 stroke-[1.8]" />
                 </div>
-                <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug max-w-[115px]">
+                <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug max-w-[140px]">
                   {contactData.hero.badges[0]?.label || "We're here to help"}
                 </div>
               </div>
 
-              <div className="flex items-center gap-3.5 pr-6 sm:pr-8 border-r border-slate-200/80 dark:border-slate-800">
+              <div className="flex items-center gap-3.5 sm:pr-8 sm:border-r border-slate-200/80 dark:border-slate-800">
                 <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-200/90 dark:border-slate-700/80 flex items-center justify-center shrink-0">
                   <Clock className="w-5 h-5 text-emerald-700 dark:text-emerald-400 stroke-[1.8]" />
                 </div>
-                <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug max-w-[105px]">
+                <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug max-w-[140px]">
                   {contactData.hero.badges[1]?.label || 'Quick responses'}
                 </div>
               </div>
@@ -341,7 +371,7 @@ export default function ContactUsClient({
                 <div className="w-11 h-11 rounded-full bg-white dark:bg-slate-800 shadow-2xs border border-slate-200/90 dark:border-slate-700/80 flex items-center justify-center shrink-0">
                   <Heart className="w-5 h-5 text-emerald-700 dark:text-emerald-400 stroke-[1.8]" />
                 </div>
-                <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug max-w-[125px]">
+                <div className="text-xs font-extrabold text-slate-900 dark:text-white leading-snug max-w-[160px]">
                   {contactData.hero.badges[2]?.label || 'Your health matters to us'}
                 </div>
               </div>
@@ -473,15 +503,26 @@ export default function ContactUsClient({
                   {submitError && (
                     <div
                       role="alert"
-                      className="p-3.5 rounded-2xl bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800/80 text-xs font-semibold text-rose-700 dark:text-rose-300 flex flex-wrap items-center justify-between gap-2"
+                      className="p-3.5 rounded-2xl bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800/80 text-xs font-semibold text-rose-700 dark:text-rose-300 space-y-2"
                     >
-                      <span>{submitError}</span>
-                      <a
-                        href={`mailto:contact@healthyfoodawareness.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
-                        className="underline font-bold hover:text-rose-900 dark:hover:text-rose-100"
-                      >
-                        {isTa ? 'மின்னஞ்சல் செயலி வழியாக அனுப்பு →' : isHi ? 'ऐप से ईमेल भेजें →' : isEs ? 'Enviar por Correo →' : 'Email via App →'}
-                      </a>
+                      <p>{submitError}</p>
+                      <div className="flex flex-wrap items-center gap-3 pt-0.5">
+                        <a
+                          href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactData.info.email.address)}&su=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 underline font-bold hover:text-rose-900 dark:hover:text-rose-100"
+                        >
+                          <span>{isTa ? 'Gmail வழியாக அனுப்பு' : isHi ? 'Gmail से भेजें' : isEs ? 'Abrir en Gmail' : 'Open in Gmail'}</span>
+                          <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                        </a>
+                        <a
+                          href={`mailto:${contactData.info.email.address}?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(formData.message)}`}
+                          className="underline font-bold hover:text-rose-900 dark:hover:text-rose-100"
+                        >
+                          {isTa ? 'மின்னஞ்சல் செயலி வழியாக அனுப்பு →' : isHi ? 'ऐप से ईमेल भेजें →' : isEs ? 'Enviar por Correo →' : 'Email via App →'}
+                        </a>
+                      </div>
                     </div>
                   )}
                 </div>
@@ -528,17 +569,45 @@ export default function ContactUsClient({
                 <div className="p-3 rounded-2xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-300 shrink-0">
                   <Mail className="w-5 h-5" />
                 </div>
-                <div className="space-y-0.5">
+                <div className="space-y-1 min-w-0 flex-1">
                   <h3 className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
                     {contactData.info.email.title}
                   </h3>
                   <a
                     href={`mailto:${contactData.info.email.address}`}
-                    className="text-xs sm:text-sm font-bold text-emerald-700 dark:text-emerald-400 hover:underline block"
+                    className="text-xs sm:text-sm font-bold text-emerald-700 dark:text-emerald-400 hover:underline block break-all"
                   >
                     {contactData.info.email.address}
                   </a>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+                  <div className="flex flex-wrap items-center gap-2 pt-1">
+                    <a
+                      href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactData.info.email.address)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-emerald-200/80 dark:border-slate-700 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-slate-800 transition-colors"
+                    >
+                      <span>{isTa ? 'Gmail-இல் எழுத' : isHi ? 'Gmail में लिखें' : isEs ? 'Abrir en Gmail' : 'Open in Gmail'}</span>
+                      <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                    </a>
+                    <button
+                      type="button"
+                      onClick={handleCopyContactEmail}
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                    >
+                      {emailCopied ? (
+                        <>
+                          <Check className="w-3 h-3 text-emerald-600" aria-hidden="true" />
+                          <span>{isTa ? 'நகலெடுக்கப்பட்டது' : isHi ? 'कॉपी हो गया' : isEs ? 'Copiado' : 'Copied'}</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="w-3 h-3" aria-hidden="true" />
+                          <span>{isTa ? 'மின்னஞ்சலை நகலெடு' : isHi ? 'ईमेल कॉपी करें' : isEs ? 'Copiar correo' : 'Copy Email'}</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium pt-0.5">
                     {contactData.info.email.subtext}
                   </p>
                 </div>

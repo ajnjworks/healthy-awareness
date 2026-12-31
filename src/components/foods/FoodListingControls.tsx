@@ -80,7 +80,7 @@ export const FoodListingControls: React.FC<FoodListingControlsProps> = ({
       </div>
 
       {/* Right Controls: Count, Sort Dropdown & View Mode Switcher */}
-      <div className="flex items-center justify-between md:justify-end gap-2 sm:gap-3 flex-wrap min-w-0">
+      <div className="flex items-center justify-between md:justify-end gap-2 sm:gap-3 min-w-0">
         <span className="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 whitespace-nowrap">
           {totalItems === 0
             ? '0 items'
@@ -89,43 +89,45 @@ export const FoodListingControls: React.FC<FoodListingControlsProps> = ({
             : `${totalItems} ${i18n.listing.items}`}
         </span>
 
-        {/* Sort Dropdown */}
-        <SortDropdown
-          value={sortBy}
-          onChange={onSortChange}
-          options={FOOD_SORT_OPTIONS}
-          label={i18n.listing.sortBy}
-          ariaLabel="Sort products"
-        />
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+          {/* Sort Dropdown */}
+          <SortDropdown
+            value={sortBy}
+            onChange={onSortChange}
+            options={FOOD_SORT_OPTIONS}
+            label={i18n.listing.sortBy}
+            ariaLabel="Sort products"
+          />
 
-        {/* View Switchers */}
-        <div className="flex items-center gap-1 bg-slate-50 dark:bg-slate-800 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700">
-          <button
-            type="button"
-            onClick={() => onViewModeChange('grid')}
-            aria-label="Switch to Grid View"
-            aria-pressed={viewMode === 'grid'}
-            className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
-              viewMode === 'grid'
-                ? 'bg-emerald-600 text-white shadow-xs'
-                : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
-            }`}
-          >
-            <LayoutGrid className="w-4 h-4" />
-          </button>
-          <button
-            type="button"
-            onClick={() => onViewModeChange('list')}
-            aria-label="Switch to List View"
-            aria-pressed={viewMode === 'list'}
-            className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
-              viewMode === 'list'
-                ? 'bg-emerald-600 text-white shadow-xs'
-                : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
-            }`}
-          >
-            <List className="w-4 h-4" />
-          </button>
+          {/* View Switchers */}
+          <div className="flex items-center gap-1 bg-slate-50 dark:bg-slate-800 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700 shrink-0">
+            <button
+              type="button"
+              onClick={() => onViewModeChange('grid')}
+              aria-label="Switch to Grid View"
+              aria-pressed={viewMode === 'grid'}
+              className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
+                viewMode === 'grid'
+                  ? 'bg-emerald-600 text-white shadow-xs'
+                  : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
+              }`}
+            >
+              <LayoutGrid className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => onViewModeChange('list')}
+              aria-label="Switch to List View"
+              aria-pressed={viewMode === 'list'}
+              className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
+                viewMode === 'list'
+                  ? 'bg-emerald-600 text-white shadow-xs'
+                  : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
+              }`}
+            >
+              <List className="w-4 h-4" />
+            </button>
+          </div>
         </div>
       </div>
     </div>

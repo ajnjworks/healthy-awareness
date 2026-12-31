@@ -30,8 +30,8 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function SpanishHomePage() {
-  const initialDailyPick = formatFoodForDailyPick('almonds');
-  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id);
+  const initialDailyPick = formatFoodForDailyPick('almonds', 'es');
+  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'es');
 
   return (
     <HomeClient

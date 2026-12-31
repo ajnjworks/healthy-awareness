@@ -21,6 +21,7 @@ import { SortDropdown, type SortOption } from '@/components/ui/SortDropdown';
 import { useTheme } from '@/utils/useTheme';
 import { scoreSmartMatch } from '@/utils/smartSearchMatcher';
 import { isNonVegCategorySlug, useVegMode } from '@/utils/vegMode';
+import { compareAbcBeveragePriority } from '@/utils/beveragesPriority';
 import type {
   HindiCategoryFoodCard,
   HindiCategoryMeta,
@@ -46,8 +47,12 @@ export default function HindiCategoryClient({
   const { darkMode, toggleDarkMode } = useTheme();
   const [vegOnly] = useVegMode();
   const [activeNav, setActiveNav] = useState('Foods');
+  const isBeverages = meta.slug === 'beverages';
+  const sortOptions: SortOption[] = isBeverages
+    ? [{ value: 'featured', label: 'विशेष चयन (ABC)' }, ...SORT_OPTIONS]
+    : SORT_OPTIONS;
   const [searchQuery, setSearchQuery] = useState('');
-  const [sortBy, setSortBy] = useState('score');
+  const [sortBy, setSortBy] = useState(isBeverages ? 'featured' : 'score');
 
   const filteredFoods = useMemo(() => {
     const q = searchQuery.trim();
@@ -65,9 +70,13 @@ export default function HindiCategoryClient({
     return [...list].sort((a, b) => {
       if (sortBy === 'name') return a.name.localeCompare(b.name, 'hi');
       if (sortBy === 'name-desc') return b.name.localeCompare(a.name, 'hi');
+      if (sortBy === 'featured' && isBeverages) {
+        const abcCmp = compareAbcBeveragePriority(a.id, b.id);
+        if (abcCmp !== 0) return abcCmp;
+      }
       return b.score - a.score || a.name.localeCompare(b.name, 'hi');
     });
-  }, [foods, searchQuery, sortBy]);
+  }, [foods, searchQuery, sortBy, isBeverages]);
 
   const visibleCategories = vegOnly
     ? allCategories.filter((c) => !isNonVegCategorySlug(c.slug))
@@ -156,7 +165,7 @@ export default function HindiCategoryClient({
                 <SortDropdown
                   value={sortBy}
                   onChange={setSortBy}
-                  options={SORT_OPTIONS}
+                  options={sortOptions}
                   label="क्रमबद्ध करें:"
                   ariaLabel={`${meta.name} क्रमबद्ध करें`}
                 />

@@ -145,7 +145,15 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                 tabIndex={0}
                 onClick={() => onSelectFood(pick.id)}
                 className="col-span-5 relative aspect-square rounded-2xl overflow-hidden shadow-xs border border-slate-200/70 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-800/60 p-2 flex items-center justify-center cursor-pointer group"
-                title={`Click to view ${pick.name} details`}
+                title={
+                  locale === 'ta'
+                    ? `${pick.name} விவரங்களைக் காண சொடுக்கவும்`
+                    : locale === 'hi'
+                    ? `${pick.name} का विवरण देखने के लिए क्लिक करें`
+                    : locale === 'es'
+                    ? `Haz clic para ver detalles de ${pick.name}`
+                    : `Click to view ${pick.name} details`
+                }
               >
                 <img
                   src={pick.image}
@@ -162,7 +170,7 @@ export const TrendingAndPickSection: React.FC<TrendingAndPickSectionProps> = ({
                 <div className="space-y-1">
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/70 px-2 py-0.5 rounded-md border border-emerald-200/50 dark:border-emerald-800/50">
-                      {pick.categoryDisplayName}
+                      {localizedPickCategory}
                     </span>
                     <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 dark:text-slate-400">
                       {pick.badge}

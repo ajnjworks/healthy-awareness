@@ -100,7 +100,7 @@ export const ProgressRing: React.FC<ProgressRingProps> = ({
           </span>
         </div>
       </div>
-      <span className="mt-2 text-xs font-semibold text-slate-700 dark:text-slate-300">
+      <span className="mt-2 text-xs font-semibold text-slate-700 dark:text-slate-300 text-center leading-snug break-words max-w-full px-1">
         {label}
       </span>
     </div>

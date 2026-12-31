@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Noto_Sans_Devanagari, Noto_Sans_Tamil } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/utils/seoBase";
+import { DEFAULT_OG_IMAGE, resolveOgImageInfo, SITE_NAME, SITE_URL } from "@/utils/seoBase";
 import siteStats from "@/data/siteStats.json";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { LocaleScrollRestorer } from "@/components/layout/LocaleScrollRestorer";
@@ -26,6 +26,8 @@ const notoTamil = Noto_Sans_Tamil({
   variable: "--font-noto-tamil",
   subsets: ["tamil"],
 });
+
+const defaultOg = resolveOgImageInfo(DEFAULT_OG_IMAGE);
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -84,9 +86,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
-        width: 1200,
-        height: 630,
+        url: defaultOg.url,
+        width: defaultOg.width ?? 800,
+        height: defaultOg.height ?? 800,
+        ...(defaultOg.type ? { type: defaultOg.type } : {}),
         alt: "Healthy Awareness nutritional encyclopedia banner",
       },
     ],
@@ -96,7 +99,7 @@ export const metadata: Metadata = {
     title: "Healthy Awareness — Explore Nutrition & Health Benefits of Foods",
     description:
       "Discover research-backed nutritional facts, health scores, and dietary benefits of fruits, vegetables, nuts, millets, and superfoods.",
-    images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
+    images: [defaultOg.url],
   },
 };
 

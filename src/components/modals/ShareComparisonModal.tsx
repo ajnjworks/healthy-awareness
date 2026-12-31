@@ -806,7 +806,6 @@ export const ShareComparisonModal: React.FC<ShareComparisonModalProps> = ({
                 : isEs
                 ? `${foodA.name} vs ${foodB.name}\nComparativa completa en - ${cleanSiteName}\n${shareUrl}`
                 : `${foodA.name} vs ${foodB.name}\nFor full comparison visit - ${cleanSiteName}\n${shareUrl}`,
-              url: shareUrl,
               files: [file],
             });
             return;

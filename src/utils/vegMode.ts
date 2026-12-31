@@ -17,6 +17,21 @@ export function isNonVegCategorySlug(slug?: string | null): boolean {
   return NON_VEG_CATEGORY_SLUGS.has(String(slug).toLowerCase().trim());
 }
 
+/**
+ * Returns true if the URL path points to a non-vegetarian category or food detail page
+ * (with or without a locale prefix such as /ta, /es, /hi).
+ */
+export function isNonVegRoutePath(pathname?: string | null): boolean {
+  if (!pathname) return false;
+  const parts = pathname.split('/').filter(Boolean);
+  const offset = parts[0] === 'es' || parts[0] === 'hi' || parts[0] === 'ta' ? 1 : 0;
+  const first = parts[offset]?.toLowerCase();
+  if (first === 'healthy-foods') {
+    return isNonVegCategorySlug(parts[offset + 1]);
+  }
+  return isNonVegCategorySlug(first);
+}
+
 export function isVegetarianFoodEntry(entry: {
   categorySlug?: string;
   categoryId?: string;

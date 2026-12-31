@@ -105,6 +105,45 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score, locale 
 
   const itemsToRender = breakdownEntries.length > 0 ? breakdownEntries : defaultEntries;
 
+  const EXTRA_BREAKDOWN_LABELS: Record<string, Record<string, string>> = {
+    es: {
+      muscle: 'Músculo',
+      blood: 'Sangre',
+      bone: 'Huesos',
+      eye: 'Visión',
+      eyes: 'Visión',
+      liver: 'Hígado',
+      metabolism: 'Metabolismo',
+      digestion: 'Digestión',
+      hydration: 'Hidratación',
+      gut: 'Intestino',
+    },
+    hi: {
+      muscle: 'मांसपेशियाँ',
+      blood: 'रक्त स्वास्थ्य',
+      bone: 'हड्डियाँ',
+      eye: 'नेत्र स्वास्थ्य',
+      eyes: 'नेत्र स्वास्थ्य',
+      liver: 'लिवर',
+      metabolism: 'मेटाबॉलिज़्म',
+      digestion: 'पाचन',
+      hydration: 'जलयोजन',
+      gut: 'आंत स्वास्थ्य',
+    },
+    ta: {
+      muscle: 'தசை வலிமை',
+      blood: 'இரத்த நலம்',
+      bone: 'எலும்பு நலம்',
+      eye: 'கண் நலம்',
+      eyes: 'கண் நலம்',
+      liver: 'கல்லீரல்',
+      metabolism: 'வளர்சிதை மாற்றம்',
+      digestion: 'செரிமானம்',
+      hydration: 'நீரேற்றம்',
+      gut: 'குடல் நலம்',
+    },
+  };
+
   return (
     <section
       className={`bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border shadow-sm space-y-3 w-full h-full flex flex-col ${
@@ -147,7 +186,10 @@ export const HealthScoreCard: React.FC<HealthScoreCardProps> = ({ score, locale 
         {/* Individual Breakdown Bars */}
         <div className="flex-1 space-y-2">
           {itemsToRender.map(([key, val]) => {
-            const i18nLabel = (dict.healthScore.breakdown as Record<string, string>)[key];
+            const lowerKey = key.toLowerCase().trim();
+            const i18nLabel =
+              (dict.healthScore.breakdown as Record<string, string>)[lowerKey] ||
+              EXTRA_BREAKDOWN_LABELS[locale]?.[lowerKey];
             const label = i18nLabel || (key.charAt(0).toUpperCase() + key.slice(1));
             const numVal = typeof val === 'number' ? (val > 10 ? val / 10 : val) : 8.0;
             return (

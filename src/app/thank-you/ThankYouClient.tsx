@@ -238,7 +238,13 @@ export default function ThankYouClient({ locale = 'en' }: ThankYouClientProps) {
           }
           title={
             <div className="space-y-2">
-              <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
+              <h1
+                className={`font-black tracking-tight text-slate-900 dark:text-white leading-tight ${
+                  isTa || isHi
+                    ? 'text-2xl sm:text-3xl'
+                    : 'text-2xl sm:text-3xl lg:text-4xl'
+                }`}
+              >
                 {isTa ? 'நன்றி!' : isHi ? 'धन्यवाद!' : isEs ? '¡Gracias!' : 'Thank You!'}
               </h1>
               <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-extrabold text-base sm:text-lg">

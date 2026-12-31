@@ -2,7 +2,7 @@
   {
     "id": "green-detox-smoothie",
     "title": "Batido Verde Antioxidante",
-    "category": "Breakfast",
+    "category": "Desayuno",
     "prepTime": "5 min",
     "calories": "110 kcal",
     "difficulty": "Fácil",
@@ -14,7 +14,7 @@
   {
     "id": "oats-berry-bowl",
     "title": "Tazón de Avena y Frutos Rojos",
-    "category": "Breakfast",
+    "category": "Desayuno",
     "prepTime": "10 min",
     "calories": "210 kcal",
     "difficulty": "Superalimento",
@@ -26,7 +26,7 @@
   {
     "id": "quinoa-veggie-bowl",
     "title": "Bol de Quinoa y Verduras",
-    "category": "Lunch",
+    "category": "Almuerzo",
     "prepTime": "20 min",
     "calories": "290 kcal",
     "difficulty": "Rápida",
@@ -38,7 +38,7 @@
   {
     "id": "moong-dal-soup",
     "title": "Sopa Ligera de Lenteja Amarilla",
-    "category": "Lunch",
+    "category": "Almuerzo",
     "prepTime": "5 min",
     "calories": "140 kcal",
     "difficulty": "Fácil",
@@ -50,7 +50,7 @@
   {
     "id": "stuffed-bell-peppers",
     "title": "Pimientos Rellenos de Quinoa",
-    "category": "Dinner",
+    "category": "Cena",
     "prepTime": "30 min",
     "calories": "240 kcal",
     "difficulty": "Media",
@@ -62,7 +62,7 @@
   {
     "id": "paneer-tikka",
     "title": "Queso Fresco Especiado a la Plancha",
-    "category": "Dinner",
+    "category": "Cena",
     "prepTime": "25 min",
     "calories": "260 kcal",
     "difficulty": "Rápida",
@@ -74,7 +74,7 @@
   {
     "id": "roasted-chickpeas",
     "title": "Garbanzos Tostados Crujientes",
-    "category": "Snacks",
+    "category": "Meriendas",
     "prepTime": "25 min",
     "calories": "180 kcal",
     "difficulty": "Fácil",
@@ -86,7 +86,7 @@
   {
     "id": "fruit-chaat",
     "title": "Ensalada Cítrica de Frutas Frescas",
-    "category": "Snacks",
+    "category": "Meriendas",
     "prepTime": "10 min",
     "calories": "130 kcal",
     "difficulty": "Superalimento",
@@ -98,7 +98,7 @@
   {
     "id": "chia-pudding",
     "title": "Pudín Cremoso de Chía y Frutos Rojos",
-    "category": "Desserts",
+    "category": "Postres",
     "prepTime": "15 min",
     "calories": "190 kcal",
     "difficulty": "Fácil",

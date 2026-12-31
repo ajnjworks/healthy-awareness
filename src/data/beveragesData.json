@@ -43,6 +43,237 @@
   ],
   "beveragesList": [
     {
+      "id": "abc-juice",
+      "name": "ABC Miracle Juice (Apple, Beetroot & Carrot)",
+      "score": 9.9,
+      "subtitle": "The world-famous 'miracle detox elixir' harmonizing crisp apples, earthy red beetroots, an...",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Global Fresh Press",
+      "badge": "Miracle Detox & Hemoglobin",
+      "badgeType": "trending",
+      "views": "3600 views",
+      "image": "/beverages/images/abc-juice.webp",
+      "benefits": [
+        "skin",
+        "digestion",
+        "immunity"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 280mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "abcd-juice",
+      "name": "ABCD Juice (Apple, Beetroot, Carrot, Dates)",
+      "score": 9.7,
+      "subtitle": "Classic ABC miracle trio enriched with 1–2 pitted Medjool/Kimiya dates for natural iron, potassium, and sustained athletic stamina.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Clinical & Ayurvedic Hydration",
+      "badge": "Hemoglobin & Iron Boost",
+      "badgeType": "popular",
+      "views": "4.8k views",
+      "image": "/beverages/images/abcd-juice.webp",
+      "benefits": [
+        "energy",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 64 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 12.5mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 265mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 64,
+      "calories": 64
+    },
+    {
+      "id": "abcg-juice",
+      "name": "ABCG Juice (Apple, Beetroot, Carrot, Ginger)",
+      "score": 9.8,
+      "subtitle": "The classic ABC skin-and-blood elixir elevated with pungent fresh ginger root to ignite digestion and cut earthy heaviness.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Holistic & Ayurvedic Juice Bars",
+      "badge": "Warming Bioactive Gingerols",
+      "badgeType": "popular",
+      "views": "5.1k views",
+      "image": "/beverages/images/abcg-juice.webp",
+      "benefits": [
+        "digestion",
+        "immunity",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 42 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 15.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 225mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 42,
+      "calories": 42
+    },
+    {
+      "id": "abcl-juice",
+      "name": "ABCL Juice (Apple, Beetroot, Carrot, Lemon)",
+      "score": 9.8,
+      "subtitle": "Classic ABC juice finished with fresh squeezed lemon to boost vitamin C iron absorption and brighten flavor.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Clinical Functional Juice Bars",
+      "badge": "Enhanced Iron Absorption",
+      "badgeType": "popular",
+      "views": "4.3k views",
+      "image": "/beverages/images/abcl-juice.webp",
+      "benefits": [
+        "immunity",
+        "heart",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 41 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 26.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 220mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 41,
+      "calories": 41
+    },
+    {
+      "id": "abcp-juice",
+      "name": "ABCP Juice (Apple, Beetroot, Carrot, Pomegranate)",
+      "score": 9.8,
+      "subtitle": "Powerhouse ruby quartet uniting classic ABC nutrition with punicalagin-rich pomegranate arils for arterial and blood health.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Wellness Clinics & Modern Kitchens",
+      "badge": "Punicalagin + Nitrate Duo",
+      "badgeType": "trending",
+      "views": "3.9k views",
+      "image": "/beverages/images/abcp-juice.webp",
+      "benefits": [
+        "heart",
+        "skin",
+        "energy"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 48 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 18.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 240mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 48,
+      "calories": 48
+    },
+    {
+      "id": "abc-amla-juice",
+      "name": "ABC + Amla Juice (Apple, Beetroot, Carrot, Indian Gooseberry)",
+      "score": 9.9,
+      "subtitle": "The ultimate hair, skin, and immunity tonic fusing classic ABC juice with vitamin-C-dense wild Amla (Indian Gooseberry).",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Indian Holistic & Ayurvedic Nutrition",
+      "badge": "Extreme Vitamin C Collagen Blend",
+      "badgeType": "popular",
+      "views": "5.4k views",
+      "image": "/beverages/images/abc-amla-juice.webp",
+      "benefits": [
+        "immunity",
+        "skin",
+        "heart"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 43 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 95.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 235mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 43,
+      "calories": 43
+    },
+    {
+      "id": "green-abc-juice",
+      "name": "Green ABC (Green Apple, Spinach, Cucumber, Celery)",
+      "score": 9.7,
+      "subtitle": "Refreshing emerald green answer to ABC juice—uniting crisp Granny Smith apple, baby spinach, cucumber, and celery.",
+      "category": "ABC & Functional Blends",
+      "originClimate": "Modern Clean-Eating Movement",
+      "badge": "Chlorophyll & Nitrate Cleanse",
+      "badgeType": "popular",
+      "views": "4.6k views",
+      "image": "/beverages/images/green-abc-juice.webp",
+      "benefits": [
+        "digestion",
+        "weight",
+        "skin"
+      ],
+      "nutrients": [
+        {
+          "label": "Cal: 24 kcal",
+          "icon": "Zap"
+        },
+        {
+          "label": "Vit C: 14.0mg",
+          "icon": "Droplets"
+        },
+        {
+          "label": "Potassium: 238mg",
+          "icon": "Sparkles"
+        }
+      ],
+      "calories_kcal": 24,
+      "calories": 24
+    },
+    {
       "id": "water",
       "name": "Pure Drinking Water",
       "score": 9.9,
@@ -205,39 +436,6 @@
       ],
       "calories_kcal": 45,
       "calories": 45
-    },
-    {
-      "id": "abc-juice",
-      "name": "ABC Miracle Juice (Apple, Beetroot & Carrot)",
-      "score": 9.9,
-      "subtitle": "The world-famous 'miracle detox elixir' harmonizing crisp apples, earthy red beetroots, an...",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Global Fresh Press",
-      "badge": "Miracle Detox & Hemoglobin",
-      "badgeType": "trending",
-      "views": "3600 views",
-      "image": "/beverages/images/abc-juice.webp",
-      "benefits": [
-        "skin",
-        "digestion",
-        "immunity"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 48 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 14.5mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 280mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 48,
-      "calories": 48
     },
     {
       "id": "ash-gourd-juice",
@@ -2832,171 +3030,6 @@
       "calories": 68
     },
     {
-      "id": "abcd-juice",
-      "name": "ABCD Juice (Apple, Beetroot, Carrot, Dates)",
-      "score": 9.7,
-      "subtitle": "Classic ABC miracle trio enriched with 1–2 pitted Medjool/Kimiya dates for natural iron, potassium, and sustained athletic stamina.",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Modern Clinical & Ayurvedic Hydration",
-      "badge": "Hemoglobin & Iron Boost",
-      "badgeType": "popular",
-      "views": "4.8k views",
-      "image": "/beverages/images/abcd-juice.webp",
-      "benefits": [
-        "energy",
-        "heart",
-        "skin"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 64 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 12.5mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 265mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 64,
-      "calories": 64
-    },
-    {
-      "id": "abcg-juice",
-      "name": "ABCG Juice (Apple, Beetroot, Carrot, Ginger)",
-      "score": 9.8,
-      "subtitle": "The classic ABC skin-and-blood elixir elevated with pungent fresh ginger root to ignite digestion and cut earthy heaviness.",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Modern Holistic & Ayurvedic Juice Bars",
-      "badge": "Warming Bioactive Gingerols",
-      "badgeType": "popular",
-      "views": "5.1k views",
-      "image": "/beverages/images/abcg-juice.webp",
-      "benefits": [
-        "digestion",
-        "immunity",
-        "skin"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 42 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 15.0mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 225mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 42,
-      "calories": 42
-    },
-    {
-      "id": "abcl-juice",
-      "name": "ABCL Juice (Apple, Beetroot, Carrot, Lemon)",
-      "score": 9.8,
-      "subtitle": "Classic ABC juice finished with fresh squeezed lemon to boost vitamin C iron absorption and brighten flavor.",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Clinical Functional Juice Bars",
-      "badge": "Enhanced Iron Absorption",
-      "badgeType": "popular",
-      "views": "4.3k views",
-      "image": "/beverages/images/abcl-juice.webp",
-      "benefits": [
-        "immunity",
-        "heart",
-        "skin"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 41 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 26.0mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 220mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 41,
-      "calories": 41
-    },
-    {
-      "id": "abcp-juice",
-      "name": "ABCP Juice (Apple, Beetroot, Carrot, Pomegranate)",
-      "score": 9.8,
-      "subtitle": "Powerhouse ruby quartet uniting classic ABC nutrition with punicalagin-rich pomegranate arils for arterial and blood health.",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Wellness Clinics & Modern Kitchens",
-      "badge": "Punicalagin + Nitrate Duo",
-      "badgeType": "trending",
-      "views": "3.9k views",
-      "image": "/beverages/images/abcp-juice.webp",
-      "benefits": [
-        "heart",
-        "skin",
-        "energy"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 48 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 18.0mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 240mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 48,
-      "calories": 48
-    },
-    {
-      "id": "abc-amla-juice",
-      "name": "ABC + Amla Juice (Apple, Beetroot, Carrot, Indian Gooseberry)",
-      "score": 9.9,
-      "subtitle": "The ultimate hair, skin, and immunity tonic fusing classic ABC juice with vitamin-C-dense wild Amla (Indian Gooseberry).",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Indian Holistic & Ayurvedic Nutrition",
-      "badge": "Extreme Vitamin C Collagen Blend",
-      "badgeType": "popular",
-      "views": "5.4k views",
-      "image": "/beverages/images/abc-amla-juice.webp",
-      "benefits": [
-        "immunity",
-        "skin",
-        "heart"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 43 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 95.0mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 235mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 43,
-      "calories": 43
-    },
-    {
       "id": "carrot-orange-ginger-juice",
       "name": "Carrot + Orange + Ginger Juice",
       "score": 9.7,
@@ -3160,39 +3193,6 @@
       ],
       "calories_kcal": 28,
       "calories": 28
-    },
-    {
-      "id": "green-abc-juice",
-      "name": "Green ABC (Green Apple, Spinach, Cucumber, Celery)",
-      "score": 9.7,
-      "subtitle": "Refreshing emerald green answer to ABC juice—uniting crisp Granny Smith apple, baby spinach, cucumber, and celery.",
-      "category": "ABC & Functional Blends",
-      "originClimate": "Modern Clean-Eating Movement",
-      "badge": "Chlorophyll & Nitrate Cleanse",
-      "badgeType": "popular",
-      "views": "4.6k views",
-      "image": "/beverages/images/green-abc-juice.webp",
-      "benefits": [
-        "digestion",
-        "weight",
-        "skin"
-      ],
-      "nutrients": [
-        {
-          "label": "Cal: 24 kcal",
-          "icon": "Zap"
-        },
-        {
-          "label": "Vit C: 14.0mg",
-          "icon": "Droplets"
-        },
-        {
-          "label": "Potassium: 238mg",
-          "icon": "Sparkles"
-        }
-      ],
-      "calories_kcal": 24,
-      "calories": 24
     },
     {
       "id": "cucumber-mint-lemon-ginger-juice",

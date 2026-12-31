@@ -153,33 +153,33 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
 
           {/* Quick Metadata Stats Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2">
-            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
+            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5 min-w-0">
+              <span className="block text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
                 {isEs ? 'Tipo' : isHi ? 'प्रकार' : isTa ? 'வகை' : 'Type'}
               </span>
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{food.type}</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white break-words">{food.type}</p>
             </div>
-            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
+            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5 min-w-0">
+              <span className="block text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
                 {isEs ? 'Origen' : isHi ? 'मूल स्रोत' : isTa ? 'பிறப்பிடம்' : 'Origin'}
               </span>
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{food.origin}</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white break-words">{food.origin}</p>
             </div>
-            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5">
-              <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
+            <div className="bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-700/60 space-y-0.5 min-w-0">
+              <span className="block text-[11px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
                 {isEs ? 'Calorías' : isHi ? 'कैलोरी' : isTa ? 'கலோரிகள்' : 'Calories'}
               </span>
-              <p className="text-sm font-bold text-slate-900 dark:text-white">{food.calories}</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white break-words">{food.calories}</p>
             </div>
             <div
-              className={`p-3 rounded-2xl border space-y-0.5 ${
+              className={`p-3 rounded-2xl border space-y-0.5 min-w-0 ${
                 isDanger
                   ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800/70'
                   : 'bg-slate-50 dark:bg-slate-800/60 border-slate-100 dark:border-slate-700/60'
               }`}
             >
               <span
-                className={`text-[11px] font-semibold uppercase tracking-wider ${
+                className={`block text-[11px] font-semibold uppercase tracking-wider ${
                   isDanger ? 'text-rose-600 dark:text-rose-400' : 'text-slate-400 dark:text-slate-500'
                 }`}
               >
@@ -199,7 +199,7 @@ export const FoodHeaderCard: React.FC<FoodHeaderCardProps> = ({
                   ? 'எதற்கு சிறந்தது'
                   : 'Best For'}
               </span>
-              <p className={`text-sm font-bold ${isDanger ? 'text-rose-900 dark:text-rose-200' : 'text-slate-900 dark:text-white'}`}>
+              <p className={`text-sm font-bold break-words ${isDanger ? 'text-rose-900 dark:text-rose-200' : 'text-slate-900 dark:text-white'}`}>
                 {food.bestFor}
               </p>
             </div>

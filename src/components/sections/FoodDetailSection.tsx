@@ -32,11 +32,11 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   const dict = getDictionary(locale);
   const [activeSection, setActiveSection] = useState('overview');
 
-  // Dynamically resolve showcase food record based on foodId
+  // Dynamically resolve showcase food record based on foodId and locale
   const foodData = useMemo(() => {
     if (!foodId) return null;
-    return getShowcaseFood(foodId);
-  }, [foodId]);
+    return getShowcaseFood(foodId, locale);
+  }, [foodId, locale]);
 
   if (!foodData) {
     return (
@@ -165,8 +165,8 @@ export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
             </div>
             <div className="lg:col-span-6 flex">
               <RecipeSuggestionsSection
-                foodName={locale === 'en' ? foodData.name : undefined}
-                recipes={locale === 'en' ? foodData.recipes : undefined}
+                foodName={foodData.name}
+                recipes={foodData.recipes}
                 locale={locale}
               />
             </div>

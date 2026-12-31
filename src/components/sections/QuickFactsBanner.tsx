@@ -147,15 +147,15 @@ export const QuickFactsBanner: React.FC<{ locale?: SupportedLocale }> = ({
           {/* Right Column: 4 Trust Features Row */}
           <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-4">
             {trustFeatures.map((feat, idx) => (
-              <div key={idx} className="flex items-center gap-2.5">
+              <div key={idx} className="flex flex-col sm:flex-row items-center text-center sm:text-left gap-2 sm:gap-2.5 min-w-0">
                 <div className="p-2 rounded-xl bg-white dark:bg-slate-900 shadow-xs shrink-0 border border-emerald-100 dark:border-slate-800">
                   {getIcon(feat.iconName)}
                 </div>
-                <div className="space-y-0.5 min-w-0">
-                  <h5 className="text-xs font-bold text-slate-900 dark:text-white truncate">
+                <div className="space-y-0.5 min-w-0 w-full flex-1">
+                  <h5 className="text-xs font-bold text-slate-900 dark:text-white leading-snug break-words">
                     {feat.title}
                   </h5>
-                  <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400 truncate">
+                  <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400 leading-snug break-words">
                     {feat.subtitle}
                   </p>
                 </div>
