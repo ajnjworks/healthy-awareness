@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/private/', '/maintenance/', '/404/', '/thank-you/'],
+      disallow: ['/private/', '/maintenance.html', '/maintenance/', '/404/', '/thank-you/'],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
     host: SITE_URL,

@@ -9,7 +9,7 @@ Track live production bugs, UI/layout glitches, translation fixes, and content u
 | ID | Status | Severity | Area / Page URL | Language | Short Description | Rebuild Needed? |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `ISS-001` | Code Fixed | High | `/contact-us/` ([ContactUsClient.tsx](file:///e:/projects/healthy/healthylife/src/app/contact-us/ContactUsClient.tsx), [contact.php](file:///e:/projects/healthy/healthylife/public/api/contact.php)) | All (`en`, `es`, `hi`, `ta`) | Replaced dead `formsubmit.co` endpoint (`NXDOMAIN`) with self-hosted cPanel PHP `/api/contact.php` | Pending rebuild |
-| `ISS-002` | Code Fixed | Medium | All pages ([Footer.tsx](file:///e:/projects/healthy/healthylife/src/components/layout/Footer.tsx#L21-L25), [maintenance/page.tsx](file:///e:/projects/healthy/healthylife/src/app/maintenance/page.tsx#L27-L31)) | All (`en`, `es`, `hi`, `ta`) | Copyright year initialized at `2027` (`Math.max(2027, new Date().getFullYear())` in `useEffect`) | Pending rebuild |
+| `ISS-002` | Code Fixed | Medium | All pages ([Footer.tsx](file:///e:/projects/healthy/healthylife/src/components/layout/Footer.tsx#L21-L25), [maintenance.html](file:///e:/projects/healthy/healthylife/public/maintenance.html)) | All (`en`, `es`, `hi`, `ta`) | Copyright year initialized at `2027` (`Math.max(2027, new Date().getFullYear())` in `useEffect`) | Pending rebuild |
 | `ISS-003` | Fixed & Deployed | High | All routes ([public/.htaccess](file:///e:/projects/healthy/healthylife/public/.htaccess)) | All (`en`, `es`, `hi`, `ta`) | Mapped Next.js 16 dotted `__next.<seg1>.<seg2>.__PAGE__.txt` prefetch URLs to slash folders (`200 OK` live) | No (fixed live) |
 | `ISS-004` | Fixed Live (`.htaccess`) + Code Fixed | Medium | 6 Category Pages ([FoodSubCategoryBar.tsx](file:///e:/projects/healthy/healthylife/src/components/foods/FoodSubCategoryBar.tsx#L22-L50)) | `en` | Mapped 6 missing `guideTitle` entries (`greens-cooking-prep-guide` + 5 others); 301 redirects already live via `.htaccess` | Live via `.htaccess`; code pending rebuild |
 | `ISS-005` | Code Fixed | Medium | Home Daily Pick ([TrendingAndPickSection.tsx](file:///e:/projects/healthy/healthylife/src/components/sections/TrendingAndPickSection.tsx#L202-L206), [dynamicHomeData.ts](file:///e:/projects/healthy/healthylife/src/utils/dynamicHomeData.ts)) | All (`en`, `es`, `hi`, `ta`) | **Learn More** navigates directly to the food detail page using verified `slug` + `routeCategorySlug` (`316/316` routes verified) | Pending rebuild |
@@ -39,9 +39,9 @@ Track live production bugs, UI/layout glitches, translation fixes, and content u
 - **Status:** Code Fixed (pending rebuild + deploy)
 - **Severity:** Medium
 - **Reported Date:** 2026-12-31
-- **Page URL:** All pages (`Footer.tsx`, `maintenance/page.tsx`)
+- **Page URL:** All pages (`Footer.tsx`, `public/maintenance.html`)
 - **Resolution Notes:**
-  - Updated [Footer.tsx](file:///e:/projects/healthy/healthylife/src/components/layout/Footer.tsx#L21-L25) and [maintenance/page.tsx](file:///e:/projects/healthy/healthylife/src/app/maintenance/page.tsx#L27-L31) to initialize `copyrightYear` at `2027` and update `Math.max(2027, new Date().getFullYear())` inside `useEffect`.
+  - Updated [Footer.tsx](file:///e:/projects/healthy/healthylife/src/components/layout/Footer.tsx#L21-L25) to initialize `copyrightYear` at `2027` and update `Math.max(2027, new Date().getFullYear())` inside `useEffect`, and moved Maintenance into standalone [public/maintenance.html](file:///e:/projects/healthy/healthylife/public/maintenance.html) (`© 2027`).
 
 ### `ISS-004` — Broken Category Guide Article Links (`greens-cooking-prep-guide` & 5 Others)
 - **Status:** Fixed Live via `.htaccess` + Code Fixed (pending rebuild)

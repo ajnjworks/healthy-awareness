@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Scheduled Maintenance | Healthy Awareness</title>
+  <style>
+    :root {
+      --bg: #eef2f6;
+      --card: #ffffff;
+      --card-soft: #f0fdf4;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #16a34a;
+      --accent-dark: #15803d;
+      --accent-soft: #dcfce7;
+      --accent-text: #166534;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #020617;
+        --card: #0f172a;
+        --card-soft: #052e16;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #22c55e;
+        --accent-dark: #16a34a;
+        --accent-soft: #052e16;
+        --accent-text: #86efac;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+    }
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand-title { font-size: 18px; font-weight: 800; line-height: 1.05; }
+    .brand-sub { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 0.04em; }
+    .tagline { font-size: 12px; font-weight: 600; color: var(--muted); }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .panel {
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    h1 span { color: var(--accent); }
+    .lead {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .box {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .box-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .box-val { font-size: 14px; font-weight: 800; color: var(--text); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--text);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 20px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    @media (max-width: 560px) {
+      .panel { padding: 24px 20px; }
+      .tagline { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="66 52 268 270" width="44" height="44" aria-hidden="true">
+          <defs>
+            <linearGradient id="tG" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#389854"/><stop offset="100%" stop-color="#84C446"/></linearGradient>
+            <linearGradient id="aG" x1="0%" y1="100%" x2="50%" y2="0%"><stop offset="0%" stop-color="#1794A0"/><stop offset="100%" stop-color="#22B8C2"/></linearGradient>
+            <linearGradient id="cG" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#EC853B"/><stop offset="100%" stop-color="#F7A754"/></linearGradient>
+            <linearGradient id="hG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F7A754"/><stop offset="100%" stop-color="#EE883E"/></linearGradient>
+            <linearGradient id="lD" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#359654"/><stop offset="100%" stop-color="#60B354"/></linearGradient>
+            <linearGradient id="lL" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#76BE43"/><stop offset="100%" stop-color="#A6D448"/></linearGradient>
+          </defs>
+          <path d="M 88 320 Q 200 282 312 320 Q 200 296 88 320 Z" fill="#46A156"/>
+          <path d="M 178 302 C 188 278 190 250 187 224 C 182 204 170 192 162 178 C 156 166 155 150 160 135 C 162 148 166 160 175 172 C 183 182 192 192 197 204 C 202 190 212 176 226 165 C 238 156 248 148 254 138 C 252 152 244 164 232 174 C 220 184 211 196 208 210 C 222 202 238 196 254 195 C 242 202 226 210 210 222 C 207 248 210 278 222 302 Z" fill="url(#tG)"/>
+          <path d="M 200 172 C 192 162 177 153 177 140 C 177 130 185 124 193 124 C 197 124 199 126 200 129 C 201 126 203 124 207 124 C 215 124 223 130 223 140 C 223 153 208 162 200 172 Z" fill="url(#hG)"/>
+          <circle cx="136" cy="182" r="14" fill="url(#aG)"/>
+          <path d="M 118 206 C 126 204 138 202 148 197 C 159 191 170 178 177 166 C 180 162 185 164 184 170 C 180 186 168 204 154 214 L 154 252 L 162 303 L 149 306 L 139 264 L 126 309 L 113 312 L 124 250 L 124 224 C 116 229 109 237 104 246 C 101 251 95 248 97 241 C 101 226 108 211 118 206 Z" fill="url(#aG)"/>
+          <circle cx="256" cy="222" r="11" fill="url(#cG)"/>
+          <path d="M 223 206 C 222 202 226 200 229 204 C 235 214 243 226 252 232 C 258 235 264 235 270 237 C 278 240 285 247 290 255 C 292 258 288 261 285 258 C 279 253 274 249 269 247 L 276 276 L 265 278 L 274 307 L 263 305 L 256 280 L 249 303 L 239 301 L 246 277 L 237 275 L 245 246 C 235 237 227 222 223 206 Z" fill="url(#cG)"/>
+          <path d="M 200 112 C 188 94 189 72 200 54 C 211 72 212 94 200 112 Z" fill="url(#lL)"/>
+          <path d="M 183 120 C 166 106 161 86 166 66 C 181 79 188 99 183 120 Z" fill="url(#lD)"/>
+          <path d="M 217 120 C 212 99 219 79 234 66 C 239 86 234 106 217 120 Z" fill="url(#lL)"/>
+          <path d="M 157 129 C 137 119 127 101 128 80 C 146 89 158 107 157 129 Z" fill="url(#lL)"/>
+          <path d="M 243 129 C 242 107 254 89 272 80 C 273 101 263 119 243 129 Z" fill="url(#lD)"/>
+          <path d="M 134 154 C 112 151 95 138 86 120 C 106 121 124 134 134 154 Z" fill="url(#lD)"/>
+          <path d="M 266 154 C 276 134 294 121 314 120 C 305 138 288 151 266 154 Z" fill="url(#lL)"/>
+        </svg>
+        <div>
+          <div class="brand-title">Healthy</div>
+          <div class="brand-sub">Awareness</div>
+        </div>
+      </a>
+      <div class="tagline">Live Healthy, Live Better</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="panel">
+      <div class="badge">We'll Be Back Soon</div>
+      <h1>We're Under <span>Maintenance</span></h1>
+      <p class="lead">
+        We are currently uploading updates and improvements to Healthy Food Awareness. Everything will be back online in just a few moments — thank you for your patience!
+      </p>
+
+      <div class="grid">
+        <div class="box">
+          <div class="box-label">Status</div>
+          <div class="box-val">Scheduled Site Update</div>
+        </div>
+        <div class="box">
+          <div class="box-label">Need Assistance?</div>
+          <div class="box-val">contact@healthyfoodawareness.com</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" onclick="window.location.href='/'">Check Site Again</button>
+        <a class="btn btn-secondary" href="mailto:contact@healthyfoodawareness.com">Email Support</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2027 Healthy Awareness &bull; HealthyFoodAwareness.com
+  </footer>
+</body>
+</html>
