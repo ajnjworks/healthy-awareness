@@ -153,7 +153,11 @@ function buildHindiRecipeFromIndex(item: HindiRecipeIndexItem): EnrichedRecipe {
       : rawFoodId;
   const hiFood = foodId ? HI_FOODS[foodId] : undefined;
   const foodName = item.foodName || hiFood?.name || 'प्राकृतिक आहार';
-  const category = item.subCategory || CAT_HI_LABELS[item.category] || 'पौष्टिक व्यंजन';
+  const category =
+    CAT_HI_LABELS[item.subCategory || ''] ||
+    item.subCategory ||
+    CAT_HI_LABELS[item.category] ||
+    'पौष्टिक व्यंजन';
   const prepTime = item.prepTime || '15 मिनट';
   const calories = item.calories || '210 kcal';
   const caloriesNum = calories.replace(/[^0-9]/g, '') || '210';

@@ -28,6 +28,11 @@ export default function MaintenancePage() {
   const router = useRouter();
   const { darkMode, toggleDarkMode: handleToggleDarkMode } = useTheme();
   const [notifyOpen, setNotifyOpen] = useState(false);
+  const [copyrightYear, setCopyrightYear] = useState(2027);
+
+  useEffect(() => {
+    setCopyrightYear(Math.max(2027, new Date().getFullYear()));
+  }, []);
   const [email, setEmail] = useState('');
   const [notified, setNotified] = useState(false);
   const [footerEmail, setFooterEmail] = useState('');
@@ -396,7 +401,7 @@ export default function MaintenancePage() {
           </div>
 
           <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
-            <p>© {new Date().getFullYear()} Healthy Awareness. All rights reserved.</p>
+            <p>© {copyrightYear} Healthy Awareness. All rights reserved.</p>
             <div className="flex items-center gap-3">
               <a href="/privacy-policy" className="hover:text-emerald-600 transition-colors">Privacy Policy</a>
               <span>|</span>

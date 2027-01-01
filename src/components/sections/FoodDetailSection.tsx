@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { FoodSidebarNav } from './FoodSidebarNav';
@@ -13,11 +13,14 @@ import { FoodComparisonCard } from './FoodComparisonCard';
 import { RecipeSuggestionsSection } from './RecipeSuggestionsSection';
 import { QuickFactsBanner } from './QuickFactsBanner';
 import { getShowcaseFood, getCategoryMeta } from '../../utils/dynamicHomeData';
+import { getCachedLocaleSpotlight, loadLocaleSpotlight } from '../../utils/localeSpotlightLoader';
 import { localizePath, type SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
+import type { FoodItem } from '../../types/food';
 
 interface FoodDetailSectionProps {
   foodId?: string | null;
+  initialFoodData?: FoodItem;
   onSelectFood: (foodId: string) => void;
   hideActions?: boolean;
   locale?: SupportedLocale;
@@ -25,18 +28,45 @@ interface FoodDetailSectionProps {
 
 export const FoodDetailSection: React.FC<FoodDetailSectionProps> = ({
   foodId,
+  initialFoodData,
   onSelectFood,
   hideActions = true,
   locale = 'en',
 }) => {
   const dict = getDictionary(locale);
   const [activeSection, setActiveSection] = useState('overview');
+  const [spotlightVersion, setSpotlightVersion] = useState(() =>
+    locale === 'en' || Boolean(getCachedLocaleSpotlight(locale)) ? 1 : 0
+  );
+
+  useEffect(() => {
+    if (locale === 'en' || getCachedLocaleSpotlight(locale)) {
+      setSpotlightVersion((v) => (v === 0 ? 1 : v));
+      return;
+    }
+    let cancelled = false;
+    loadLocaleSpotlight(locale).then(() => {
+      if (!cancelled) setSpotlightVersion((v) => v + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [locale]);
 
   // Dynamically resolve showcase food record based on foodId and locale
   const foodData = useMemo(() => {
     if (!foodId) return null;
+    if (
+      locale !== 'en' &&
+      !getCachedLocaleSpotlight(locale) &&
+      initialFoodData &&
+      initialFoodData.id === foodId
+    ) {
+      return initialFoodData;
+    }
     return getShowcaseFood(foodId, locale);
-  }, [foodId, locale]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [foodId, locale, spotlightVersion, initialFoodData]);
 
   if (!foodData) {
     return (

@@ -1,9 +1,10 @@
 import React from 'react';
-import { Flame, Eye } from 'lucide-react';
-import { Badge } from '../ui/Badge';
+import Link from 'next/link';
+import { Flame } from 'lucide-react';
 
 interface TrendingCardProps {
   id: string;
+  href?: string;
   name: string;
   badge: string;
   badgeType: any;
@@ -16,6 +17,7 @@ interface TrendingCardProps {
 
 export const TrendingCard: React.FC<TrendingCardProps> = ({
   id,
+  href,
   name,
   badge,
   badgeType,
@@ -25,20 +27,11 @@ export const TrendingCard: React.FC<TrendingCardProps> = ({
   categorySlug,
   onClick,
 }) => {
-  return (
-    <div
-      role="button"
-      tabIndex={0}
-      aria-label={`View nutrition details for ${name}`}
-      onClick={() => onClick(id)}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          onClick(id);
-        }
-      }}
-      className="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 cursor-pointer h-48 sm:h-52 flex flex-col justify-end p-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
-    >
+  const cardClass =
+    'group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 cursor-pointer h-48 sm:h-52 flex flex-col justify-end p-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500';
+
+  const cardInner = (
+    <>
       {/* Background Image */}
       <img
         src={image}
@@ -68,6 +61,32 @@ export const TrendingCard: React.FC<TrendingCardProps> = ({
           <span>{views}</span>
         </div>
       </div>
+    </>
+  );
+
+  if (href) {
+    return (
+      <Link href={href} aria-label={`View nutrition details for ${name}`} className={cardClass}>
+        {cardInner}
+      </Link>
+    );
+  }
+
+  return (
+    <div
+      role="button"
+      tabIndex={0}
+      aria-label={`View nutrition details for ${name}`}
+      onClick={() => onClick(id)}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onClick(id);
+        }
+      }}
+      className={cardClass}
+    >
+      {cardInner}
     </div>
   );
 };

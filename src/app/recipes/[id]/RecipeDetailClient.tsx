@@ -163,8 +163,8 @@ export default function RecipeDetailClient({
                 },
               },
               buildBreadcrumbJsonLd([
-                { name: isHi ? 'होम' : isEs ? 'Inicio' : 'Home', path: homePath },
-                { name: isHi ? 'पौष्टिक व्यंजन' : isEs ? 'Recetas Saludables' : 'Healthy Recipes', path: recipesIndexPath },
+                { name: isTa ? 'முகப்பு' : isHi ? 'होम' : isEs ? 'Inicio' : 'Home', path: homePath },
+                { name: isTa ? 'ஆரோக்கிய சமையல் குறிப்புகள்' : isHi ? 'पौष्टिक व्यंजन' : isEs ? 'Recetas Saludables' : 'Healthy Recipes', path: recipesIndexPath },
                 { name: recipe.title, path: recipePath },
               ]),
             ],

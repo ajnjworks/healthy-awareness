@@ -1,22 +1,19 @@
 import homeShowcaseRaw from '../data/homeShowcaseData.json';
-import esSpotlightRaw from '../data/locales/es/homeSpotlightData.json';
-import hiSpotlightRaw from '../data/locales/hi/homeSpotlightData.json';
-import taSpotlightRaw from '../data/locales/ta/homeSpotlightData.json';
 import { ALMONDS_DATA } from '../data/foodsData';
 import { FoodItem } from '../types/food';
 import type { SupportedLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/getDictionary';
+import { getCachedLocaleSpotlight } from './localeSpotlightLoader';
 
 const productDetailsRaw = homeShowcaseRaw as Record<string, any>;
-const LOCALE_SPOTLIGHT_MAP: Record<Exclude<SupportedLocale, 'en'>, Record<string, any>> = {
-  es: esSpotlightRaw as Record<string, any>,
-  hi: hiSpotlightRaw as Record<string, any>,
-  ta: taSpotlightRaw as Record<string, any>,
-};
 
-function getLocaleSpotlightOverride(foodId: string | undefined, locale: SupportedLocale = 'en') {
+function getLocaleSpotlightOverride(
+  foodId: string | undefined,
+  locale: SupportedLocale = 'en',
+  externalMap?: Record<string, any>
+) {
   if (!foodId || locale === 'en') return undefined;
-  const map = LOCALE_SPOTLIGHT_MAP[locale];
+  const map = externalMap || getCachedLocaleSpotlight(locale);
   const key = foodId.toLowerCase().trim();
   return map?.[key];
 }
@@ -100,9 +97,11 @@ export function getCategoryDisplayName(category?: string): string {
 
 export interface DailyPickItem {
   id: string;
+  slug?: string;
   name: string;
   category: string;
   categorySlug: string;
+  routeCategorySlug?: string;
   categoryDisplayName: string;
   badge: string;
   badgeType: string;
@@ -113,9 +112,11 @@ export interface DailyPickItem {
 
 export interface DynamicTrendingItem {
   id: string;
+  slug?: string;
   name: string;
   category: string;
   categorySlug: string;
+  routeCategorySlug?: string;
   badge: string;
   badgeType: string;
   views: string;
@@ -185,12 +186,15 @@ function resolveShowcaseRecord(foodId?: string): Record<string, any> | undefined
 
 export function formatFoodForDailyPick(
   foodId: string,
-  locale: SupportedLocale = 'en'
+  locale: SupportedLocale = 'en',
+  spotlightMap?: Record<string, any>
 ): DailyPickItem {
   const rawItem = resolveShowcaseRecord(foodId) || ALMONDS_DATA;
   const actualId = rawItem.id || foodId;
   const meta = getCategoryMeta(rawItem.category);
-  const override = getLocaleSpotlightOverride(actualId, locale);
+  const override =
+    getLocaleSpotlightOverride(actualId, locale, spotlightMap) ||
+    getLocaleSpotlightOverride(foodId, locale, spotlightMap);
   const localizedCat = getLocalizedCategoryName(meta.slug, meta.name, locale);
   const localizedBullets =
     override && Array.isArray(override.benefits) && override.benefits.length >= 4
@@ -199,9 +203,11 @@ export function formatFoodForDailyPick(
 
   return {
     id: actualId,
+    slug: foodId,
     name: override?.name || rawItem.name || 'Almonds',
     category: localizedCat,
     categorySlug: meta.slug,
+    routeCategorySlug: override?.categorySlug || meta.slug,
     categoryDisplayName: localizedCat,
     badge: override?.badge || rawItem.badge || 'Super Food',
     badgeType: rawItem.badgeType || 'superfood',
@@ -259,7 +265,8 @@ function buildTrendingFoods(
   chooseFromPool: (candidates: string[], index: number) => string,
   excludeDailyId?: string,
   vegOnly = false,
-  locale: SupportedLocale = 'en'
+  locale: SupportedLocale = 'en',
+  spotlightMap?: Record<string, any>
 ): DynamicTrendingItem[] {
   const viewsList = ['1.5k views', '1.3k views', '1.1k views', '980 views', '870 views', '760 views'];
   const excludedActualId = resolveShowcaseRecord(excludeDailyId)?.id;
@@ -281,15 +288,19 @@ function buildTrendingFoods(
     if (seenIds.has(itemId)) return;
     seenIds.add(itemId);
     const meta = getCategoryMeta(raw.category);
-    const override = getLocaleSpotlightOverride(itemId, locale);
+    const override =
+      getLocaleSpotlightOverride(itemId, locale, spotlightMap) ||
+      getLocaleSpotlightOverride(chosenId, locale, spotlightMap);
     const rawViews = raw.views
       ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
       : (viewsList[index] || '1.1k views');
     results.push({
       id: itemId,
+      slug: chosenId,
       name: override?.name || raw.name || 'Healthy Food',
       category: getLocalizedCategoryName(meta.slug, meta.name, locale),
       categorySlug: meta.slug,
+      routeCategorySlug: override?.categorySlug || meta.slug,
       badge: override?.badge || raw.badge || 'Super Food',
       badgeType: raw.badgeType || 'superfood',
       views: localizeViewsCount(String(rawViews), locale),
@@ -303,27 +314,31 @@ function buildTrendingFoods(
 export function getInitialTrendingFoods(
   excludeDailyId?: string,
   vegOnly = false,
-  locale: SupportedLocale = 'en'
+  locale: SupportedLocale = 'en',
+  spotlightMap?: Record<string, any>
 ): DynamicTrendingItem[] {
-  return buildTrendingFoods((candidates) => candidates[0], excludeDailyId, vegOnly, locale);
+  return buildTrendingFoods((candidates) => candidates[0], excludeDailyId, vegOnly, locale, spotlightMap);
 }
 
 export function getRandomTrendingFoods(
   excludeDailyId?: string,
   vegOnly = false,
-  locale: SupportedLocale = 'en'
+  locale: SupportedLocale = 'en',
+  spotlightMap?: Record<string, any>
 ): DynamicTrendingItem[] {
   return buildTrendingFoods(
     (candidates) => candidates[Math.floor(Math.random() * candidates.length)] || candidates[0],
     excludeDailyId,
     vegOnly,
-    locale
+    locale,
+    spotlightMap
   );
 }
 
 export function getTrendingFoodsByIds(
   ids: string[],
-  locale: SupportedLocale = 'en'
+  locale: SupportedLocale = 'en',
+  spotlightMap?: Record<string, any>
 ): DynamicTrendingItem[] {
   const viewsList = ['1.5k views', '1.3k views', '1.1k views', '980 views', '870 views', '760 views'];
   const seenIds = new Set<string>();
@@ -334,15 +349,19 @@ export function getTrendingFoodsByIds(
     if (seenIds.has(itemId)) return;
     seenIds.add(itemId);
     const meta = getCategoryMeta(raw.category);
-    const override = getLocaleSpotlightOverride(itemId, locale);
+    const override =
+      getLocaleSpotlightOverride(itemId, locale, spotlightMap) ||
+      getLocaleSpotlightOverride(id, locale, spotlightMap);
     const rawViews = raw.views
       ? (typeof raw.views === 'number' ? (raw.views >= 1000 ? (raw.views / 1000).toFixed(1) + 'k' : raw.views) + ' views' : raw.views)
       : (viewsList[index] || '1.1k views');
     items.push({
       id: itemId,
+      slug: id,
       name: override?.name || raw.name || 'Healthy Food',
       category: getLocalizedCategoryName(meta.slug, meta.name, locale),
       categorySlug: meta.slug,
+      routeCategorySlug: override?.categorySlug || meta.slug,
       badge: override?.badge || raw.badge || 'Super Food',
       badgeType: raw.badgeType || 'superfood',
       views: localizeViewsCount(String(rawViews), locale),
@@ -352,10 +371,16 @@ export function getTrendingFoodsByIds(
   return items;
 }
 
-export function getShowcaseFood(foodId?: string, locale: SupportedLocale = 'en'): FoodItem {
+export function getShowcaseFood(
+  foodId?: string,
+  locale: SupportedLocale = 'en',
+  spotlightMap?: Record<string, any>
+): FoodItem {
   const rawItem = (foodId ? resolveShowcaseRecord(foodId) : undefined) || ALMONDS_DATA;
   const actualId = rawItem.id || foodId || 'almonds';
-  const override = getLocaleSpotlightOverride(actualId, locale);
+  const override =
+    getLocaleSpotlightOverride(actualId, locale, spotlightMap) ||
+    getLocaleSpotlightOverride(foodId, locale, spotlightMap);
 
   const rawBenefits =
     Array.isArray(rawItem.benefits) && rawItem.benefits.length >= 3
@@ -418,14 +443,19 @@ export function getShowcaseFood(foodId?: string, locale: SupportedLocale = 'en')
   const localizeComparisonSide = (side: any, sideOverride?: any) => {
     if (!side) return side;
     const compId = String(side.id || '').toLowerCase().trim();
-    const resolvedSide = sideOverride || getLocaleSpotlightOverride(compId, locale);
-    const localizedServing =
-      locale !== 'en' && typeof side.serving === 'string'
-        ? side.serving.replace(
-            /^Per /i,
-            locale === 'ta' ? 'அளவு: ' : locale === 'hi' ? 'मात्रा: ' : 'Porción: '
-          )
-        : side.serving;
+    const resolvedSide = sideOverride || getLocaleSpotlightOverride(compId, locale, spotlightMap);
+    let localizedServing = side.serving;
+    if (locale !== 'en' && typeof side.serving === 'string') {
+      localizedServing = side.serving
+        .replace(
+          /^Per /i,
+          locale === 'ta' ? 'அளவு: ' : locale === 'hi' ? 'मात्रा: ' : 'Porción: '
+        )
+        .replace(/\bDry\b/gi, locale === 'ta' ? 'உலர்ந்தது' : locale === 'hi' ? 'सूखा' : 'Seco')
+        .replace(/\bFresh\b/gi, locale === 'ta' ? 'புதியது' : locale === 'hi' ? 'ताज़ा' : 'Fresco')
+        .replace(/\bRaw\b/gi, locale === 'ta' ? 'பச்சையானது' : locale === 'hi' ? 'कच्चा' : 'Crudo')
+        .replace(/\bCooked\b/gi, locale === 'ta' ? 'சமைத்தது' : locale === 'hi' ? 'पका हुआ' : 'Cocido');
+    }
     return {
       ...side,
       ...(resolvedSide?.name ? { name: resolvedSide.name } : {}),

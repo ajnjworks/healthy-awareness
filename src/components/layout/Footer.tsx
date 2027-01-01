@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Send, Check } from 'lucide-react';
 import { BrandLogoMark } from '../common/BrandLogoMark';
@@ -18,6 +18,11 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
   const [vegOnly] = useVegMode();
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
+  const [copyrightYear, setCopyrightYear] = useState(2027);
+
+  useEffect(() => {
+    setCopyrightYear(Math.max(2027, new Date().getFullYear()));
+  }, []);
 
   const handleSubscribe = (e: React.FormEvent) => {
     e.preventDefault();
@@ -140,7 +145,7 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
 
         {/* Bottom Copyright & Legal Links */}
         <div className="pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© {new Date().getFullYear()} {dict.footer.copyright}</p>
+          <p>© {copyrightYear} {dict.footer.copyright}</p>
           <div className="flex items-center gap-3 sm:gap-4 text-slate-300 flex-wrap">
             <Link href={localizePath('/privacy-policy', locale)} className="hover:text-emerald-400 transition-colors">{dict.nav.privacyPolicy}</Link>
             <span aria-hidden="true">|</span>

@@ -4,7 +4,43 @@ import React, { useState } from 'react';
 import { POPULAR_TAGS } from '../../data/foodsData';
 import type { SupportedLocale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/getDictionary';
+import { useVegMode } from '../../utils/vegMode';
 import { SearchAutocomplete } from '../search/SearchAutocomplete';
+
+const NON_VEG_TAG_QUERIES = new Set([
+  'egg',
+  'eggs',
+  'chicken',
+  'fish',
+  'fishes',
+  'salmon',
+  'meat',
+  'meats',
+  'mutton',
+  'pork',
+  'beef',
+  'prawn',
+  'shrimp',
+]);
+
+const VEG_REPLACEMENT_TAGS: Record<SupportedLocale, { label: string; query: string }[]> = {
+  en: [
+    { label: 'Apple', query: 'Apple' },
+    { label: 'Walnuts', query: 'Walnuts' },
+  ],
+  es: [
+    { label: 'Manzana', query: 'Apple' },
+    { label: 'Nueces', query: 'Walnuts' },
+  ],
+  hi: [
+    { label: 'सेब', query: 'Apple' },
+    { label: 'अखरोट', query: 'Walnuts' },
+  ],
+  ta: [
+    { label: 'ஆப்பிள்', query: 'Apple' },
+    { label: 'அக்ரூட்', query: 'Walnuts' },
+  ],
+};
 
 interface FoodSearchBarProps {
   onSearch: (query: string) => void;
@@ -14,6 +50,7 @@ interface FoodSearchBarProps {
 
 export const FoodSearchBar: React.FC<FoodSearchBarProps> = ({ onSearch, activeQuery, locale = 'en' }) => {
   const dict = getDictionary(locale);
+  const [vegOnly] = useVegMode();
   const [inputVal, setInputVal] = useState(activeQuery);
 
   const handleTagClick = (query: string) => {
@@ -21,10 +58,17 @@ export const FoodSearchBar: React.FC<FoodSearchBarProps> = ({ onSearch, activeQu
     onSearch(query);
   };
 
-  const searchTags =
+  const baseTags =
     locale !== 'en' && 'popularSearchTags' in dict
       ? (dict as { popularSearchTags: { label: string; query: string }[] }).popularSearchTags
       : POPULAR_TAGS.map((tag) => ({ label: tag, query: tag }));
+
+  const searchTags = vegOnly
+    ? [
+        ...baseTags.filter((t) => !NON_VEG_TAG_QUERIES.has(t.query.toLowerCase().trim())),
+        ...(VEG_REPLACEMENT_TAGS[locale] || VEG_REPLACEMENT_TAGS.en),
+      ].slice(0, baseTags.length)
+    : baseTags;
 
   return (
     <div className="w-full space-y-3">

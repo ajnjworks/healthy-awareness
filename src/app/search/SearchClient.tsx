@@ -274,54 +274,6 @@ function parseSearchNutrientChip(raw: string, locale: SupportedLocale = 'en'): {
   return value ? { label, value, icon } : { label, icon };
 }
 
-const CATEGORY_META: Record<string, { heroImg: string; fact: string; factImg: string }> = {
-  fruits: {
-    heroImg: '/images/categories/fruits.webp',
-    fact: 'Eating fresh whole fruits daily supplies vital antioxidants like Vitamin C, flavonoids, and dietary fiber that naturally strengthen your immune system and protect against cellular oxidation.',
-    factImg: '/images/categories/fruits.webp',
-  },
-  vegetables: {
-    heroImg: '/images/categories/vegetables.webp',
-    fact: 'Cruciferous vegetables and dark leafy greens contain glucosinolates and folate, powerful natural compounds that support cellular regeneration and liver detoxification.',
-    factImg: '/images/categories/vegetables.webp',
-  },
-  groceries: {
-    heroImg: '/images/categories/groceries.webp',
-    fact: 'Whole pantry staples such as unpolished grains and cold-pressed oils preserve essential micronutrients, healthy lipids, and minerals lost during heavy industrial refining.',
-    factImg: '/images/categories/groceries.webp',
-  },
-  'nuts-seeds': {
-    heroImg: '/images/categories/nuts-seeds.webp',
-    fact: 'Almonds and nutrient-dense seeds provide alpha-tocopherol (natural Vitamin E), magnesium, and plant sterols that actively protect cardiovascular cell membranes.',
-    factImg: '/images/categories/nuts-seeds.webp',
-  },
-  fishes: {
-    heroImg: '/images/categories/fishes.webp',
-    fact: 'Cold-water seafood is the premier dietary source of EPA and DHA long-chain omega-3 fatty acids, proven to enhance cognitive clarity and lower triglycerides.',
-    factImg: '/images/categories/fishes.webp',
-  },
-  meats: {
-    heroImg: '/images/categories/meats.webp',
-    fact: 'Lean poultry and grass-fed meats supply bioavailable heme iron, zinc, and complete protein complexes needed for tissue repair and sustained athletic stamina.',
-    factImg: '/images/categories/meats.webp',
-  },
-  dairy: {
-    heroImg: '/images/categories/dairy.webp',
-    fact: 'Fermented dairy products such as curd and kefir supply active probiotics and bioavailable calcium that nourish your gut microbiome and bone density.',
-    factImg: '/images/categories/dairy.webp',
-  },
-  millets: {
-    heroImg: '/images/categories/millets.webp',
-    fact: 'Ancient millets are rich in slow-release complex carbohydrates and resistant starches that prevent blood sugar spikes and sustain balanced daily energy.',
-    factImg: '/images/categories/millets.webp',
-  },
-  spices: {
-    heroImg: '/images/categories/spices.webp',
-    fact: 'Culinary spices like turmeric, ginger, and cinnamon carry potent polyphenols with natural anti-inflammatory and cellular longevity benefits.',
-    factImg: '/images/categories/spices.webp',
-  },
-};
-
 function SearchResultsContent({ locale = 'en' }: { locale?: SupportedLocale }) {
   const isEs = locale === 'es';
   const isHi = locale === 'hi';

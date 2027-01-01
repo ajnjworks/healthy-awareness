@@ -718,7 +718,7 @@ export const NutritionFactsModal: React.FC<NutritionFactsModalProps> = ({
                 {/* Zinc */}
                 <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-1.5">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'துத்தநாகம் (Zinc)' : isHi ? 'ज़िंक (जस्ता)' : 'Zinc'}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{isTa ? 'துத்தநாகம் (Zinc)' : isHi ? 'ज़िंक (जस्ता)' : isEs ? 'Zinc' : 'Zinc'}</span>
                     <span className="font-extrabold text-emerald-600 dark:text-emerald-400">
                       {zincMg} mg ({dvZinc}% {isTa ? 'தினசரி மதிப்பு' : isHi ? 'दैनिक मान' : isEs ? 'VD' : 'DV'})
                     </span>

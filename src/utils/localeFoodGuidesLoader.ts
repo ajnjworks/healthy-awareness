@@ -43,11 +43,11 @@ export function loadLocaleFoodGuides(
 
   let loader: Promise<{ default: unknown }>;
   if (locale === 'ta') {
-    loader = import('../data/locales/ta/foodGuidesTa.json');
+    loader = import('../data/locales/ta/foodGuidesLite.json');
   } else if (locale === 'hi') {
-    loader = import('../data/locales/hi/foodGuidesHi.json');
+    loader = import('../data/locales/hi/foodGuidesLite.json');
   } else {
-    loader = import('../data/locales/es/foodGuidesEs.json');
+    loader = import('../data/locales/es/foodGuidesLite.json');
   }
 
   const promise = loader

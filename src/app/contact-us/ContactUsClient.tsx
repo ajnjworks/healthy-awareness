@@ -231,7 +231,7 @@ export default function ContactUsClient({
 
     setIsSubmitting(true);
     try {
-      const response = await fetch('https://formsubmit.co/ajax/ajnjworks@gmail.com', {
+      const response = await fetch('/api/contact.php', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -240,10 +240,9 @@ export default function ContactUsClient({
         body: JSON.stringify({
           name: formData.fullName,
           email: formData.email,
-          _replyto: formData.email,
-          _subject: `[Healthy Awareness] ${formData.subject}`,
-          _template: 'table',
+          subject: formData.subject,
           message: formData.message,
+          _gotcha: '',
         }),
       });
 
@@ -270,19 +269,9 @@ export default function ContactUsClient({
         agree: true,
       });
       router.push(localizePath('/thank-you', locale));
-    } catch (err) {
-      const errMsg = err instanceof Error ? err.message : '';
-      const needsActivation = /activat/i.test(errMsg);
+    } catch {
       setSubmitError(
-        needsActivation
-          ? isTa
-            ? 'இந்த தளத்திற்கான படிவத்தை செயல்படுத்த ajnjworks@gmail.com மின்னஞ்சலுக்கு அனுப்பப்பட்ட FormSubmit உறுதிப்படுத்தல் இணைப்பை முதலில் கிளிக் செய்யவும்.'
-            : isHi
-            ? 'इस डोमेन पर फ़ॉर्म सक्रिय करने के लिए कृपया ajnjworks@gmail.com पर भेजे गए FormSubmit सत्यापन लिंक पर क्लिक करें।'
-            : isEs
-              ? 'Activa el formulario haciendo clic en el enlace de confirmación de FormSubmit enviado al correo receptor, o escribe a contact@healthyfoodawareness.com.'
-              : 'Form activation required for this domain — please check the recipient inbox (including Spam) and click the FormSubmit "Activate Form" link, or email contact@healthyfoodawareness.com directly.'
-          : isTa
+        isTa
           ? 'தற்போது செய்தியை அனுப்ப முடியவில்லை. தயவுசெய்து மீண்டும் முயற்சிக்கவும் அல்லது contact@healthyfoodawareness.com முகவரிக்கு நேரடியாக மின்னஞ்சல் அனுப்பவும்.'
           : isHi
           ? 'इस समय संदेश नहीं भेजा जा सका। कृपया पुनः प्रयास करें या सीधे contact@healthyfoodawareness.com पर ईमेल करें।'

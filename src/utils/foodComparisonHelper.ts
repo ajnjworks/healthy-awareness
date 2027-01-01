@@ -1,4 +1,4 @@
-import foodComparisonCatalog from '../data/foodComparisonCatalog.json';
+import foodComparisonCore from '../data/foodComparisonCore.json';
 import {
   buildComparisonVerdict,
   parseFirstNumber,
@@ -10,12 +10,46 @@ import {
 export { buildComparisonVerdict, parseFirstNumber };
 export type { ComparedFoodData, FoodComparisonMetrics, FoodMetric };
 
-const catalogData = foodComparisonCatalog as {
+const coreData = foodComparisonCore as {
   records: Record<string, any>;
   aliases: Record<string, string>;
 };
-const detailsMap = catalogData.records;
-const aliasMap = catalogData.aliases;
+let detailsMap: Record<string, any> = { ...coreData.records };
+let aliasMap: Record<string, string> = { ...coreData.aliases };
+let fullCatalogLoaded = false;
+let fullCatalogPromise: Promise<void> | null = null;
+
+export function isFullComparisonCatalogLoaded(): boolean {
+  return fullCatalogLoaded;
+}
+
+/** Fetches the full ~1.9 MB comparison catalog from public/data/ on demand so it stays out of the JS bundle. */
+export function loadFullComparisonCatalog(): Promise<void> {
+  if (fullCatalogLoaded) return Promise.resolve();
+  if (fullCatalogPromise) return fullCatalogPromise;
+  if (typeof window === 'undefined') return Promise.resolve();
+
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+  fullCatalogPromise = fetch(`${basePath}/data/foodComparisonCatalog.json`)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((fullData: { records?: Record<string, any>; aliases?: Record<string, string> }) => {
+      if (fullData?.records) {
+        detailsMap = { ...detailsMap, ...fullData.records };
+      }
+      if (fullData?.aliases) {
+        aliasMap = { ...aliasMap, ...fullData.aliases };
+      }
+      fullCatalogLoaded = true;
+    })
+    .catch(() => {
+      fullCatalogPromise = null;
+    });
+
+  return fullCatalogPromise;
+}
 
 // Find nutrient from quickNutrients or nutritionRings
 function findNutrientValue(item: any, patterns: string[]): number | null {

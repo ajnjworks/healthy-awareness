@@ -3,7 +3,9 @@ import HomeClient from '../HomeClient';
 import {
   formatFoodForDailyPick,
   getInitialTrendingFoods,
+  getShowcaseFood,
 } from '../../utils/dynamicHomeData';
+import hiSpotlightRaw from '../../data/locales/hi/homeSpotlightData.json';
 import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
@@ -30,14 +32,21 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function HindiHomePage() {
-  const initialDailyPick = formatFoodForDailyPick('almonds', 'hi');
-  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'hi');
+  const spotlightMap = hiSpotlightRaw as Record<string, any>;
+  const initialDailyPick = formatFoodForDailyPick('almonds', 'hi', spotlightMap);
+  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'hi', spotlightMap);
+  const initialSpotlightFood = getShowcaseFood(
+    initialDailyPick.id === 'almonds' ? 'avocado' : 'almonds',
+    'hi',
+    spotlightMap
+  );
 
   return (
     <HomeClient
       locale="hi"
       initialDailyPick={initialDailyPick}
       initialTrendingFoods={initialTrendingFoods}
+      initialSpotlightFood={initialSpotlightFood}
     />
   );
 }

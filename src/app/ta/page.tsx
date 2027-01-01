@@ -3,7 +3,9 @@ import HomeClient from '../HomeClient';
 import {
   formatFoodForDailyPick,
   getInitialTrendingFoods,
+  getShowcaseFood,
 } from '../../utils/dynamicHomeData';
+import taSpotlightRaw from '../../data/locales/ta/homeSpotlightData.json';
 import { createPageMetadata, SITE_URL } from '@/utils/seoBase';
 
 export const metadata: Metadata = createPageMetadata({
@@ -30,14 +32,21 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function TamilHomePage() {
-  const initialDailyPick = formatFoodForDailyPick('almonds', 'ta');
-  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'ta');
+  const spotlightMap = taSpotlightRaw as Record<string, any>;
+  const initialDailyPick = formatFoodForDailyPick('almonds', 'ta', spotlightMap);
+  const initialTrendingFoods = getInitialTrendingFoods(initialDailyPick.id, false, 'ta', spotlightMap);
+  const initialSpotlightFood = getShowcaseFood(
+    initialDailyPick.id === 'almonds' ? 'avocado' : 'almonds',
+    'ta',
+    spotlightMap
+  );
 
   return (
     <HomeClient
       locale="ta"
       initialDailyPick={initialDailyPick}
       initialTrendingFoods={initialTrendingFoods}
+      initialSpotlightFood={initialSpotlightFood}
     />
   );
 }

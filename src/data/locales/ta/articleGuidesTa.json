@@ -1305,13 +1305,13 @@
     ],
     "relatedFoods": [
       {
-        "name": "ragi",
+        "name": "கேழ்வரகு",
         "url": "/ta/healthy-foods/millets/ragi/",
         "image": "/millets/images/ragi.webp",
         "tag": "சத்தான உணவு"
       },
       {
-        "name": "bajra",
+        "name": "கம்பு",
         "url": "/ta/healthy-foods/millets/bajra/",
         "image": "/millets/images/bajra.webp",
         "tag": "சத்தான உணவு"

@@ -14,6 +14,27 @@ ErrorDocument 404 /404.html
 
   RewriteCond %{HTTPS} !=on
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Fix broken category guide article slugs immediately without waiting for rebuild (ISS-004)
+  RewriteRule ^((?:es|hi|ta)/)?articles/greens-cooking-prep-guide/?$ /$1articles/vegetable-cooking-guide/ [L,R=301]
+  RewriteRule ^((?:es|hi|ta)/)?articles/mindful-hydration-guide/?$ /$1articles/herbal-teas-immunity/ [L,R=301]
+  RewriteRule ^((?:es|hi|ta)/)?articles/healthy-cooking-fats-guide/?$ /$1articles/foods-that-support-healthy-heart/ [L,R=301]
+  RewriteRule ^((?:es|hi|ta)/)?articles/dairy-culture-guide/?$ /$1articles/calcium-rich-foods/ [L,R=301]
+  RewriteRule ^((?:es|hi|ta)/)?articles/living-enzyme-guide/?$ /$1articles/plant-protein-guide/ [L,R=301]
+  RewriteRule ^((?:es|hi|ta)/)?articles/mindful-sweetener-guide/?$ /$1articles/diabetes-management-foods/ [L,R=301]
+
+  # Map Next.js 16 dotted RSC prefetch URLs (__next.seg1.seg2...txt) to slash folders (__next.seg1/seg2/...txt)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.*__next\.[^/.]+)\.([^/.]+)\.([^/.]+)\.([^/.]+)\.([^/.]+)\.txt$ /$1/$2/$3/$4/$5.txt [L]
+
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.*__next\.[^/.]+)\.([^/.]+)\.([^/.]+)\.([^/.]+)\.txt$ /$1/$2/$3/$4.txt [L]
+
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.*__next\.[^/.]+)\.([^/.]+)\.([^/.]+)\.txt$ /$1/$2/$3.txt [L]
+
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.*__next\.[^/.]+)\.([^/.]+)\.txt$ /$1/$2.txt [L]
 </IfModule>
 
 <IfModule mod_expires.c>

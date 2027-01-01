@@ -24,6 +24,8 @@ import {
   DailyPickItem,
   DynamicTrendingItem,
 } from '../utils/dynamicHomeData';
+import { getCachedLocaleSpotlight, loadLocaleSpotlight } from '../utils/localeSpotlightLoader';
+import type { FoodItem } from '../types/food';
 import {
   getPreservedHomeSelection,
   isPreservingHomeOnLocaleSwitch,
@@ -35,12 +37,14 @@ import { trackAnalyticsEvent } from '../utils/analytics';
 interface HomeClientProps {
   initialDailyPick: DailyPickItem;
   initialTrendingFoods: DynamicTrendingItem[];
+  initialSpotlightFood?: FoodItem;
   locale?: SupportedLocale;
 }
 
 export default function HomeClient({
   initialDailyPick,
   initialTrendingFoods,
+  initialSpotlightFood,
   locale = 'en',
 }: HomeClientProps) {
   const router = useRouter();
@@ -56,33 +60,49 @@ export default function HomeClient({
   );
 
   useEffect(() => {
-    const preserved = getPreservedHomeSelection();
-    if (
-      isPreservingHomeOnLocaleSwitch() &&
-      preserved.vegOnly === vegOnly &&
-      preserved.dailyPickId &&
-      preserved.selectedFoodId &&
-      Array.isArray(preserved.trendingIds) &&
-      preserved.trendingIds.length > 0
-    ) {
-      setDailyPick(formatFoodForDailyPick(preserved.dailyPickId, locale));
-      setSelectedFoodId(preserved.selectedFoodId);
-      setTrendingFoods(getTrendingFoodsByIds(preserved.trendingIds, locale));
-      return;
+    let cancelled = false;
+    const applySelections = () => {
+      if (cancelled) return;
+      const preserved = getPreservedHomeSelection();
+      if (
+        isPreservingHomeOnLocaleSwitch() &&
+        preserved.vegOnly === vegOnly &&
+        preserved.dailyPickId &&
+        preserved.selectedFoodId &&
+        Array.isArray(preserved.trendingIds) &&
+        preserved.trendingIds.length > 0
+      ) {
+        setDailyPick(formatFoodForDailyPick(preserved.dailyPickId, locale));
+        setSelectedFoodId(preserved.selectedFoodId);
+        setTrendingFoods(getTrendingFoodsByIds(preserved.trendingIds, locale));
+        return;
+      }
+
+      const freshPick = getRandomDailyPick(undefined, vegOnly, locale);
+      const freshSpotlight = getRandomDailyPick(freshPick.id, vegOnly, locale);
+      const freshTrending = getRandomTrendingFoods(freshPick.id, vegOnly, locale);
+      setDailyPick(freshPick);
+      setSelectedFoodId(freshSpotlight.id);
+      setTrendingFoods(freshTrending);
+      updatePreservedHomeSelection({
+        vegOnly,
+        dailyPickId: freshPick.slug || freshPick.id,
+        selectedFoodId: freshSpotlight.id,
+        trendingIds: freshTrending.map((t) => t.slug || t.id),
+      });
+    };
+
+    if (locale === 'en' || getCachedLocaleSpotlight(locale)) {
+      applySelections();
+    } else {
+      loadLocaleSpotlight(locale)
+        .then(applySelections)
+        .catch(applySelections);
     }
 
-    const freshPick = getRandomDailyPick(undefined, vegOnly, locale);
-    const freshSpotlight = getRandomDailyPick(freshPick.id, vegOnly, locale);
-    const freshTrending = getRandomTrendingFoods(freshPick.id, vegOnly, locale);
-    setDailyPick(freshPick);
-    setSelectedFoodId(freshSpotlight.id);
-    setTrendingFoods(freshTrending);
-    updatePreservedHomeSelection({
-      vegOnly,
-      dailyPickId: freshPick.id,
-      selectedFoodId: freshSpotlight.id,
-      trendingIds: freshTrending.map((t) => t.id),
-    });
+    return () => {
+      cancelled = true;
+    };
   }, [vegOnly, locale]);
 
   const handleSearch = (query: string) => {
@@ -225,6 +245,7 @@ export default function HomeClient({
         <div id="food-details-section" className="scroll-mt-24">
           <FoodDetailSection
             foodId={selectedFoodId}
+            initialFoodData={initialSpotlightFood}
             onSelectFood={handleSelectFood}
             locale={locale}
           />

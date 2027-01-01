@@ -31,6 +31,8 @@ import {
   buildComparedFood,
   buildComparisonVerdict,
   getAllUniqueFoods,
+  isFullComparisonCatalogLoaded,
+  loadFullComparisonCatalog,
   POPULAR_COMPARISONS,
   ComparedFoodData,
 } from '../../utils/foodComparisonHelper';
@@ -107,9 +109,21 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const [modalTarget, setModalTarget] = useState<'A' | 'B' | null>(null);
   const [shareModalMode, setShareModalMode] = useState<'share' | 'status' | null>(null);
   const [activeNav, setActiveNav] = useState('Compare');
+  const [catalogLoaded, setCatalogLoaded] = useState(() => isFullComparisonCatalogLoaded());
   const [localeGuides, setLocaleGuides] = useState<Record<string, LocaleFoodGuideEntry>>(
     () => getCachedLocaleFoodGuides(locale) || {}
   );
+
+  useEffect(() => {
+    if (catalogLoaded) return;
+    let cancelled = false;
+    loadFullComparisonCatalog().then(() => {
+      if (!cancelled) setCatalogLoaded(isFullComparisonCatalogLoaded());
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [catalogLoaded]);
 
   useEffect(() => {
     if (locale === 'en') {
@@ -159,7 +173,7 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
         };
       })
       .sort((a, b) => a.name.localeCompare(b.name, locale));
-  }, [isEs, isHi, isTa, locale, localeGuides, vegOnly]);
+  }, [isEs, isHi, isTa, locale, localeGuides, vegOnly, catalogLoaded]);
 
   useEffect(() => {
     const qA = searchParams?.get('foodA');
@@ -245,12 +259,12 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
   const foodA: ComparedFoodData = useMemo(
     () => localizeComparedFood(buildComparedFood(foodAId, portionA)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [foodAId, portionA, isEs, isHi, isTa, localeGuides]
+    [foodAId, portionA, isEs, isHi, isTa, localeGuides, catalogLoaded]
   );
   const foodB: ComparedFoodData = useMemo(
     () => localizeComparedFood(buildComparedFood(foodBId, portionB)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [foodBId, portionB, isEs, isHi, isTa, localeGuides]
+    [foodBId, portionB, isEs, isHi, isTa, localeGuides, catalogLoaded]
   );
 
   const handleSwap = () => {
@@ -507,7 +521,9 @@ function CompareFoodsContent({ locale = 'en' }: CompareFoodsContentProps) {
             <span>{isTa ? 'பிரபலமான ஒப்பீடுகள்:' : isHi ? 'लोकप्रिय तुलनाएँ:' : isEs ? 'Comparaciones Populares:' : 'Popular Comparisons:'}</span>
           </div>
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
-            {POPULAR_COMPARISONS.map((preset) => {
+            {POPULAR_COMPARISONS.filter(
+              (preset) => !vegOnly || !/(salmon|chicken|egg|meat|fish)/i.test(`${preset.foodA} ${preset.foodB}`)
+            ).map((preset) => {
               const isActive =
                 (foodAId === preset.foodA && foodBId === preset.foodB) ||
                 (foodAId === preset.foodB && foodBId === preset.foodA);

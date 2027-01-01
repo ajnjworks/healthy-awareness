@@ -119,12 +119,9 @@ export function loadSpanishSearchSuggestions(): Promise<SearchSuggestionsData> {
   if (!loadEsPromise) {
     loadEsPromise = Promise.all([
       loadSearchSuggestions(),
-      import('../data/locales/es/foodGuidesEs.json'),
+      import('../data/locales/es/foodSearchNames.json'),
     ]).then(([baseData, esMod]) => {
-      const esMap = (esMod.default || esMod) as Record<
-        string,
-        { categorySlug?: string; name?: string }
-      >;
+      const esMap = (esMod.default || esMod) as Record<string, string>;
       cachedEsData = {
         categories: baseData.categories.map((cat) => ({
           ...cat,
@@ -132,13 +129,13 @@ export function loadSpanishSearchSuggestions(): Promise<SearchSuggestionsData> {
           label: ES_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
         })),
         foods: baseData.foods.map((food) => {
-          const esFood = esMap[food.id];
+          const esName = esMap[food.id];
           const esCat = ES_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
           return {
             ...food,
             en: food.n,
             ec: food.c,
-            n: esFood?.name || food.n,
+            n: esName || food.n,
             c: esCat,
           };
         }),
@@ -155,12 +152,9 @@ export function loadHindiSearchSuggestions(): Promise<SearchSuggestionsData> {
   if (!loadHiPromise) {
     loadHiPromise = Promise.all([
       loadSearchSuggestions(),
-      import('../data/locales/hi/foodGuidesHi.json'),
+      import('../data/locales/hi/foodSearchNames.json'),
     ]).then(([baseData, hiMod]) => {
-      const hiMap = (hiMod.default || hiMod) as Record<
-        string,
-        { categorySlug?: string; name?: string }
-      >;
+      const hiMap = (hiMod.default || hiMod) as Record<string, string>;
       cachedHiData = {
         categories: baseData.categories.map((cat) => ({
           ...cat,
@@ -168,13 +162,13 @@ export function loadHindiSearchSuggestions(): Promise<SearchSuggestionsData> {
           label: HI_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
         })),
         foods: baseData.foods.map((food) => {
-          const hiFood = hiMap[food.id];
+          const hiName = hiMap[food.id];
           const hiCat = HI_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
           return {
             ...food,
             en: food.n,
             ec: food.c,
-            n: hiFood?.name || food.n,
+            n: hiName || food.n,
             c: hiCat,
           };
         }),
@@ -191,12 +185,9 @@ export function loadTamilSearchSuggestions(): Promise<SearchSuggestionsData> {
   if (!loadTaPromise) {
     loadTaPromise = Promise.all([
       loadSearchSuggestions(),
-      import('../data/locales/ta/foodGuidesTa.json'),
+      import('../data/locales/ta/foodSearchNames.json'),
     ]).then(([baseData, taMod]) => {
-      const taMap = (taMod.default || taMod) as Record<
-        string,
-        { categorySlug?: string; name?: string }
-      >;
+      const taMap = (taMod.default || taMod) as Record<string, string>;
       cachedTaData = {
         categories: baseData.categories.map((cat) => ({
           ...cat,
@@ -204,13 +195,13 @@ export function loadTamilSearchSuggestions(): Promise<SearchSuggestionsData> {
           label: TA_CATEGORY_LABELS_BY_SLUG[cat.slug] || cat.label,
         })),
         foods: baseData.foods.map((food) => {
-          const taFood = taMap[food.id];
+          const taName = taMap[food.id];
           const taCat = TA_CATEGORY_LABELS_BY_SLUG[food.cs] || food.c;
           return {
             ...food,
             en: food.n,
             ec: food.c,
-            n: taFood?.name || food.n,
+            n: taName || food.n,
             c: taCat,
           };
         }),

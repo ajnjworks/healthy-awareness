@@ -422,10 +422,28 @@ export default function ProductDetailClient({
                         }`}
                     >
                       {isDangerItem
-                        ? 'Health Problems & Risks (Limit / Avoid)'
+                        ? isTa
+                          ? 'உடல்நலப் பிரச்சினைகள் & அபாயங்கள் (குறைக்கவும் / தவிர்க்கவும்)'
+                          : isHi
+                            ? 'स्वास्थ्य समस्याएँ और जोखिम (सीमित करें / बचें)'
+                            : isEs
+                              ? 'Problemas de Salud y Riesgos (Limitar / Evitar)'
+                              : 'Health Problems & Risks (Limit / Avoid)'
                         : isLowScoreWarning
-                          ? 'Things to Watch Out For (Use Sparingly)'
-                          : 'Health Notes & Minor Precautions'}
+                          ? isTa
+                            ? 'கவனத்தில் கொள்ள வேண்டியவை (அளவோடு பயன்படுத்தவும்)'
+                            : isHi
+                              ? 'ध्यान रखने योग्य बातें (सीमित मात्रा में लें)'
+                              : isEs
+                                ? 'Aspectos a Vigilar (Consumir con Moderación)'
+                                : 'Things to Watch Out For (Use Sparingly)'
+                          : isTa
+                            ? 'உடல்நலக் குறிப்புகள் & சிறிய முன்னெச்சரிக்கைகள்'
+                            : isHi
+                              ? 'स्वास्थ्य नोट्स और सामान्य सावधानियाँ'
+                              : isEs
+                                ? 'Notas de Salud y Precauciones Menores'
+                                : 'Health Notes & Minor Precautions'}
                     </h2>
                     <p
                       className={`text-xs font-semibold ${isDangerItem
@@ -436,10 +454,28 @@ export default function ProductDetailClient({
                         }`}
                     >
                       {isDangerItem
-                        ? 'Key downsides and metabolic concerns you should know before consuming:'
+                        ? isTa
+                          ? 'இதை உட்கொள்ளும் முன் நீங்கள் அறிந்திருக்க வேண்டிய முக்கிய எதிர்மறை விளைவுகள் மற்றும் வளர்சிதை மாற்றக் கவலைகள்:'
+                          : isHi
+                            ? 'सेवन से पहले जानने योग्य प्रमुख नुकसान और मेटाबॉलिक चिंताएँ:'
+                            : isEs
+                              ? 'Desventajas clave y riesgos metabólicos que conviene conocer antes de consumirlo:'
+                              : 'Key downsides and metabolic concerns you should know before consuming:'
                         : isLowScoreWarning
-                          ? 'Moderation notes and nutritional trade-offs:'
-                          : 'Potential sensitivities, interactions, or preparation precautions to keep in mind:'}
+                          ? isTa
+                            ? 'அளவான பயன்பாட்டுக் குறிப்புகள் மற்றும் ஊட்டச்சத்து சமநிலைக் கருத்துகள்:'
+                            : isHi
+                              ? 'संतुलित सेवन नोट्स और पोषण संबंधी सावधानियाँ:'
+                              : isEs
+                                ? 'Notas de moderación y compensaciones nutricionales:'
+                                : 'Moderation notes and nutritional trade-offs:'
+                          : isTa
+                            ? 'கவனத்தில் கொள்ள வேண்டிய சாத்தியமான ஒவ்வாமைகள், எதிர்வினைகள் அல்லது தயாரிப்பு முன்னெச்சரிக்கைகள்:'
+                            : isHi
+                              ? 'ध्यान रखने योग्य संभावित संवेदनशीलता, परस्पर क्रिया या तैयारी संबंधी सावधानियाँ:'
+                              : isEs
+                                ? 'Posibles sensibilidades, interacciones o precauciones de preparación a considerar:'
+                                : 'Potential sensitivities, interactions, or preparation precautions to keep in mind:'}
                     </p>
                   </div>
                 </div>

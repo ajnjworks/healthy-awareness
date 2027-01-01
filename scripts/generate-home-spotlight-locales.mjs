@@ -146,6 +146,64 @@ const NUTRIENT_TRANSLATIONS = {
   },
 };
 
+// Benchmark competitors used only inside comparison cards without full foodGuide pages
+const EXTRA_COMPETITOR_TRANSLATIONS = {
+  es: {
+    'greek-yogurt': {
+      name: 'Yogur Griego',
+      comparisonBestFor: 'Probióticos y Proteína Concentrada',
+    },
+    'dormant-seed-mung-bean-sprouts': {
+      name: 'Semilla Latente Sin Germinar',
+      comparisonBestFor: 'Referencia Latente (Contiene Ácido Fítico)',
+    },
+    'dormant-seed-alfalfa-sprouts': {
+      name: 'Semilla Latente Sin Germinar',
+      comparisonBestFor: 'Referencia Latente (Contiene Ácido Fítico)',
+    },
+    'commercial-soda': {
+      name: 'Refresco Comercial / Soda',
+      comparisonBestFor: 'Referencia de Azúcar Procesada (Perjudicial)',
+    },
+  },
+  hi: {
+    'greek-yogurt': {
+      name: 'ग्रीक दही',
+      comparisonBestFor: 'प्रोबायोटिक्स और सघन प्रोटीन',
+    },
+    'dormant-seed-mung-bean-sprouts': {
+      name: 'बिना अंकुरित सूखा बीज',
+      comparisonBestFor: 'सामान्य तुलना (फ़ाइटिक एसिड युक्त)',
+    },
+    'dormant-seed-alfalfa-sprouts': {
+      name: 'बिना अंकुरित सूखा बीज',
+      comparisonBestFor: 'सामान्य तुलना (फ़ाइटिक एसिड युक्त)',
+    },
+    'commercial-soda': {
+      name: 'बाज़ारी सोडा / कोल्ड ड्रिंक',
+      comparisonBestFor: 'प्रोसेस्ड चीनी तुलना (हानिकारक)',
+    },
+  },
+  ta: {
+    'greek-yogurt': {
+      name: 'கிரேக்க தயிர் (Greek Yogurt)',
+      comparisonBestFor: 'நல்ல பாக்டீரியா & செறிவூட்டப்பட்ட புரதம்',
+    },
+    'dormant-seed-mung-bean-sprouts': {
+      name: 'முளைகட்டாத உலர்ந்த விதை',
+      comparisonBestFor: 'உலர்ந்த விதை ஒப்பீடு (பைடிக் அமிலம் உள்ளது)',
+    },
+    'dormant-seed-alfalfa-sprouts': {
+      name: 'முளைகட்டாத உலர்ந்த விதை',
+      comparisonBestFor: 'உலர்ந்த விதை ஒப்பீடு (பைடிக் அமிலம் உள்ளது)',
+    },
+    'commercial-soda': {
+      name: 'செயற்கை குளிர்பானம் / சோடா',
+      comparisonBestFor: 'பதப்படுத்தப்பட்ட சர்க்கரை ஒப்பீடு (தீங்கானது)',
+    },
+  },
+};
+
 for (const loc of ['es', 'hi', 'ta']) {
   const cap = loc[0].toUpperCase() + loc.slice(1);
   const guides = JSON.parse(
@@ -156,12 +214,20 @@ for (const loc of ['es', 'hi', 'ta']) {
   );
   const recipeMap = new Map(recipeIdx.map((r) => [String(r.id).toLowerCase(), r]));
   const nutMap = NUTRIENT_TRANSLATIONS[loc];
+  const extraComp = EXTRA_COMPETITOR_TRANSLATIONS[loc] || {};
   const out = {};
 
   for (const id of [...TARGET_IDS].sort()) {
-    const g = guides[id];
-    if (!g) continue;
     const base = showcase[id] || {};
+    const actualId = String(base.id || id).toLowerCase().trim();
+    const g = guides[id] || guides[actualId];
+    if (!g) {
+      if (extraComp[id]) {
+        out[id] = extraComp[id];
+      }
+      continue;
+    }
+
     const baseRecipes = Array.isArray(base.recipes) ? base.recipes : [];
     const mappedRecipes = baseRecipes
       .map((rec) => {
@@ -186,7 +252,8 @@ for (const loc of ['es', 'hi', 'ta']) {
       ? base.quickNutrients.map((q) => nutMap[q.label] || q.label)
       : undefined;
 
-    out[id] = {
+    const entry = {
+      ...(g.categorySlug ? { categorySlug: g.categorySlug } : {}),
       name: g.name,
       badge: g.badge,
       type: g.type,
@@ -200,10 +267,15 @@ for (const loc of ['es', 'hi', 'ta']) {
       ...(quickLabels ? { quickLabels } : {}),
       ...(mappedRecipes.length > 0 ? { recipes: mappedRecipes } : {}),
     };
+
+    out[id] = entry;
+    if (actualId && actualId !== id) {
+      out[actualId] = entry;
+    }
   }
 
   const outPath = path.join(ROOT, `src/data/locales/${loc}/homeSpotlightData.json`);
   fs.writeFileSync(outPath, JSON.stringify(out) + '\n', 'utf8');
   const kb = (fs.statSync(outPath).size / 1024).toFixed(1);
-  console.log(`${loc}: ${Object.keys(out).length} spotlight items -> ${kb} KB`);
+  console.log(`${loc}: ${Object.keys(out).length} spotlight keys -> ${kb} KB`);
 }
