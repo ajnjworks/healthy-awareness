@@ -1,6 +1,8 @@
 # Healthy Awareness — Multi-Language Rollout Roadmap
 
 > **Core Rule**: **Pure Natural Language Only** — Never use machine translation or auto-translate widgets. Every published language page must be written in clean, culturally natural prose, with proper `hreflang` tags, localized SEO metadata, and matching Status Cards.
+>
+> **Scaling Note (50–100 Languages):** See [MULTILINGUAL_SCALE_ARCHITECTURE.md](./MULTILINGUAL_SCALE_ARCHITECTURE.md) for the planned migration from static export (`output: 'export'`) to `[locale]` routing, database-backed translations, On-Demand ISR, and VPS + Cloudflare hosting before scaling past ~6–8 languages.
 
 ---
 
